@@ -1,13 +1,12 @@
 ---
 title: "Till-ee"
 source: "https://starwars.fandom.com/wiki/Till-ee"
-revision: 13855980
-archived: 2026-12-03
+revision: 15909023
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
-  - "[[Category - Jedi assault team members]]"
   - "[[Category - Jedi of the Jedi Order]]"
   - "[[Category - Mirialans]]"
 continuity: "Canon"

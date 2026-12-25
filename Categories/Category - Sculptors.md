@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (27)
 
 - [[Anmor-Anmor]]
 - [[Covik]]
@@ -38,7 +38,6 @@ In other languages
 - [[Sarah Lynn Reynolds]]
 - [[Shale]]
 - [[Sidoras Bey]]
-- [[Tarka-Null]]
 - [[TK-24 - 7|TK-24/7]]
 - [[Unidentified Naboo girl]]
 - [[Unidentified sculptor]]

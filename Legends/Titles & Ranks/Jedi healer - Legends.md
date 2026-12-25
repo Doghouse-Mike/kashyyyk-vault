@@ -5,9 +5,10 @@ aliases:
   - "Jedi Healer"
   - "Jedi Healers"
 source: "https://starwars.fandom.com/wiki/Jedi_healer/Legends"
-revision: 15802118
-archived: 2026-12-02
+revision: 15907170
+archived: 2026-12-25
 categories:
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Medical occupations]]"
 counterpart: "[[Jedi healer]]"
@@ -85,4 +86,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Jedihelare)
 
 - Related categories:
-- Jedi healers
+- [[Category - Jedi healers|Jedi healers]]

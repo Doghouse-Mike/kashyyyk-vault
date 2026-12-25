@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Nikto artisan"
 source: "https://starwars.fandom.com/wiki/Unidentified_Nikto_artisan"
-revision: 15902688
-archived: 2026-12-21
+revision: 15907385
+archived: 2026-12-25
 categories:
   - "[[Category - Artisans]]"
   - "[[Category - Canon articles]]"

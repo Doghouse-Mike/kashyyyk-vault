@@ -26,7 +26,7 @@ In other languages
 - [[Category - Sentient subspecies|Category:Sentient subspecies]]
 - [[Category - Species by biology|Category:Species by biology]]
 - [[Category - Species by sentience|Category:Species by sentience]]
-- [[Dettandelles]]
+- [[Derrandelles]]
 - [[Gravalin]]
 - [[Precursor species]]
 - [[Snoozbird]]

@@ -1,8 +1,8 @@
 ---
 title: "New Republic commando"
 source: "https://starwars.fandom.com/wiki/New_Republic_commando"
-revision: 15817038
-archived: 2026-12-02
+revision: 15908608
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - New Republic soldier variants]]"

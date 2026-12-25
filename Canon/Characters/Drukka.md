@@ -1,8 +1,8 @@
 ---
 title: "Drukka"
 source: "https://starwars.fandom.com/wiki/Drukka"
-revision: 15906405
-archived: 2026-12-21
+revision: 15906981
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
@@ -35,6 +35,10 @@ tags:
 >
 
 **Drukka** was a [[Hutt]] of the [[Desilijic]] [[Kajidic|kajidic]] who was a cousin of [[Jabba Desilijic Tiure]].[^Race-for-Jabba-s-Bounty-1] Between [[2 BBY]] and [[1 BBY]],[^Date-2] Drukka stole a [[Ceramite|ceramite]] statue of his great-grandmother [[Flarga]], which concealed a [[Datacard|datacard]] full of blackmail. He brought the bust to a camp on [[Nar Kaaga]]. Jabba subsequently placed an open [[Bounty|bounty]] on stealing the bust back from Drukka. The Hutt was tracked by [[Bounty hunter|bounty hunter]] [[Boba Fett]], but before Fett could apprehend Drukka, the [[Lepi]] [[Smuggler|smuggler]] [[Jaxxon T. Tumperakki]] ambushed Drukka, kicking the bust free. When Fett attempted to snatch the bust from Tumperakki, Drukka tossed a [[Thermal detonator (2)|thermal detonator]] into the scuffle and used the chaos to flee.[^Race-for-Jabba-s-Bounty-1]
+
+## Behind the scenes
+
+Drukka was an original character created for the [[2026]] [[Mad Cave Studios]] graphic novel *[[Smugglers and Scoundrels - The Race for Jabba's Bounty|Smugglers and Scoundrels: The Race for Jabba's Bounty]]*, written by [[Cavan Scott]] and illustrated by [[Christian Colbert]].[^Race-for-Jabba-s-Bounty-1]
 
 ## Appearances
 

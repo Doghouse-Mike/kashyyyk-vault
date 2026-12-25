@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Clone Advisor"
 source: "https://starwars.fandom.com/wiki/Unidentified_Clone_Advisor"
-revision: 15873788
-archived: 2026-12-03
+revision: 15907523
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
@@ -42,7 +42,7 @@ A **Clone Advisor** was a member of the [[Special Operations Brigade]] who overs
 
 ## Biography
 
-![The Clone Advisor oversaw the actions of Delta Squad (pictured) during the Clone Wars.|300](https://static.wikia.nocookie.net/starwars/images/5/54/DeltaSquadSev-TCWs3BR2.png/revision/latest/scale-to-width-down/800)
+![The Clone Advisor oversaw the actions of Delta Squad (pictured) during the Clone Wars.|350](https://static.wikia.nocookie.net/starwars/images/2/23/DeltaSquad-SideshowFixer.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The Clone Advisor oversaw the actions of Delta Squad (pictured) during the Clone Wars.

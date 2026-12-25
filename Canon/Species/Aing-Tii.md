@@ -1,8 +1,8 @@
 ---
 title: "Aing-Tii"
 source: "https://starwars.fandom.com/wiki/Aing-Tii"
-revision: 15897813
-archived: 2026-12-21
+revision: 15908791
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -25,7 +25,7 @@ The **Aing-Tii** were a [[Sentience|sentient]] [[Species|species]]. Their neural
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], the Aing-Tii were mentioned in the [[2019]] reference book *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*, written by [[Pablo Hidalgo]].[^TROS-VD-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Aing-Tii - Legends|Aing-Tii]] [[Species - Legends|species]] first appeared in the story "[[Galaxy's Edge]]," published by [[West End Games]] in [[1996]] as part of *[[The Kathol Outback]]*, a supplement for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*. The story included an illustration of species drawn by [[Tim Eldred]].[^Galaxy-s-Edge-2]
+In the current *[[Star Wars]]* [[Canon|canon]], the Aing-Tii were mentioned in the [[2019]] reference book *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*, written by [[Pablo Hidalgo]].[^TROS-VD-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the [[Aing-Tii - Legends|Aing-Tii]] [[Species - Legends|species]] first appeared in the story "[[Galaxy's Edge]]," published by [[West End Games]] in [[1996]] as part of *[[The Kathol Outback]]*, a supplement for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*. The story included an illustration of the species drawn by [[Tim Eldred]].[^Galaxy-s-Edge-2]
 
 ## Sources
 

@@ -8,8 +8,8 @@ aliases:
   - "Shore trooper"
   - "Shoretrooper"
 source: "https://starwars.fandom.com/wiki/Coastal_defender_stormtrooper"
-revision: 15891979
-archived: 2026-12-21
+revision: 15909303
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper variants]]"

@@ -1,8 +1,10 @@
 ---
 title: "Bothese"
+aliases:
+  - "Bothuese"
 source: "https://starwars.fandom.com/wiki/Bothese"
-revision: 15759527
-archived: 2026-12-02
+revision: 15907771
+archived: 2026-12-25
 categories:
   - "[[Category - Bothan culture]]"
   - "[[Category - Languages]]"
@@ -165,7 +167,7 @@ Bothese also influenced the early form of [[Galactic Basic Standard - Legends|Ga
 
 ## Sources
 
-| - *[[The Essential Guide to Planets and Moons]]* (as Bothan) - [Species - Bothan](https://web.archive.org/web/20021204131207/http://starwarsgalaxies.station.sony.com/species/species_bothan.jsp) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/species/species_bothan.jsp) is defunct) - [[Star Wars Gamer 5\|*Star Wars Gamer* 5]] - *[[The Dark Side Sourcebook]]* (as Bothan) - *[[Rebellion Era Sourcebook]]* (as Bothan) - [[Star Wars Gamer 8\|*Star Wars Gamer* 8]] - *[[The New Jedi Order Sourcebook]]* (as Bothan) - [[Star Wars Gamer 10\|*Star Wars Gamer* 10]] - *[[Power of the Jedi Sourcebook]]* (as Bothan) - *[[Coruscant and the Core Worlds]]* (as Bothese) - *[[Ultimate Alien Anthology]]* (as Bothese) - *[[Galactic Campaign Guide]]* - *[[Geonosis and the Outer Rim Worlds]]* (as Bothan, Bothawui, Bothese) - *[[Ultimate Adversaries]]* (as Bothese) - [Furry and Fury](https://web.archive.org/web/20090603071648/http://www.wizards.com/default.asp?x=starwars/article/sw20041216b) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20041216b) is defunct) (as Bothawui) - *[[Knights of the Old Republic Campaign Guide]]* - [[Scum and Villainy (sourcebook)\|*Scum and Villainy*]] - *[[The Clone Wars Campaign Guide]]* (as Bothan, Bothese) - *[[Legacy Era Campaign Guide]]* (as Bothan, Bothese) - *[[Rebellion Era Campaign Guide]]* - *[[The Essential Atlas]]* (as Bothan) - *[[Galaxy of Intrigue]]* (as Bothese) - [New Republic Stat Pack](http://www.wizards.com/default.asp?x=starwars/article/NewRepublicStatPack) on [[Wizards.com]] (content obsolete and backup link not available) (as Bothese) - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - [[Stay on Target (sourcebook)\|*Stay on Target*]] |
+| - *[[The Essential Guide to Planets and Moons]]* (as Bothan) - *[[Living Force Campaign Guide]]* (as Bothuese) - [Species - Bothan](https://web.archive.org/web/20021204131207/http://starwarsgalaxies.station.sony.com/species/species_bothan.jsp) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/species/species_bothan.jsp) is defunct) - [[Star Wars Gamer 5\|*Star Wars Gamer* 5]] - *[[The Dark Side Sourcebook]]* (as Bothan) - *[[Rebellion Era Sourcebook]]* (as Bothan) - [[Star Wars Gamer 8\|*Star Wars Gamer* 8]] - *[[The New Jedi Order Sourcebook]]* (as Bothan) - [[Star Wars Gamer 10\|*Star Wars Gamer* 10]] - *[[Power of the Jedi Sourcebook]]* (as Bothan) - *[[Coruscant and the Core Worlds]]* (as Bothese) - *[[Ultimate Alien Anthology]]* - *[[Galactic Campaign Guide]]* - *[[Geonosis and the Outer Rim Worlds]]* (as Bothan, Bothawui, Bothese) - *[[Ultimate Adversaries]]* - [Furry and Fury](https://web.archive.org/web/20090603071648/http://www.wizards.com/default.asp?x=starwars/article/sw20041216b) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20041216b) is defunct) (as Bothawui) - *[[Knights of the Old Republic Campaign Guide]]* - [[Scum and Villainy (sourcebook)\|*Scum and Villainy*]] - *[[The Clone Wars Campaign Guide]]* (as Bothan, Bothese) - *[[Legacy Era Campaign Guide]]* (as Bothan, Bothese) - *[[Rebellion Era Campaign Guide]]* - *[[The Essential Atlas]]* (as Bothan) - *[[Galaxy of Intrigue]]* (as Bothese) - [New Republic Stat Pack](http://www.wizards.com/default.asp?x=starwars/article/NewRepublicStatPack) on [[Wizards.com]] (content obsolete and backup link not available) (as Bothese) - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - [[Stay on Target (sourcebook)\|*Stay on Target*]] |
 | --- |
 
 ## Notes and references

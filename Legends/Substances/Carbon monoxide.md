@@ -1,8 +1,8 @@
 ---
 title: "Carbon monoxide"
 source: "https://starwars.fandom.com/wiki/Carbon_monoxide"
-revision: 13888106
-archived: 2026-12-02
+revision: 15907584
+archived: 2026-12-25
 categories:
   - "[[Category - Compounds]]"
   - "[[Category - Gases]]"
@@ -19,3 +19,7 @@ The gas **carbon monoxide (CO)** was a molecule composed of one [[Carbon - Legen
 - *[[Jedi's Honor]]* (First appearance)
 - [[Operation - Elrood (book)|*Operation: Elrood*]]
 - *[[Fate of the Jedi - Backlash|Fate of the Jedi: Backlash]]* (and [[Fate of the Jedi - Backlash (audiobook)|audiobook]])
+
+## Sources
+
+- *[[Living Force Campaign Guide]]*

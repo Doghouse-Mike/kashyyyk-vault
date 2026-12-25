@@ -1,8 +1,8 @@
 ---
 title: "Rock Rogues"
 source: "https://starwars.fandom.com/wiki/Rock_Rogues"
-revision: 15298648
-archived: 2026-12-03
+revision: 15906812
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Pirate organizations]]"
@@ -22,7 +22,7 @@ The **Rock Rogues** was a [[Pirate - Legends|pirate]] group that operated during
 
 ## History
 
-In about [[32 BBY - Legends|32 BBY]], the Rock Rogues entered a partnership with [[The Syndicate|the Syndicate]], a criminal organization that was led by the [[Human - Legends|Human]] [[Alina Impeveri]]. The Rogues would attack [[Metatheran Cartel]] merchant ships just outside the [[Cularin system - Legends|Cularin system]], then seize their cargo and take it to the Syndicate's base of operations, in the [[Ishkik caverns]] on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. However, the [[Heroes of Cularin]] traveled to the caverns and attacked the Syndicate and the Rogues, stopping their operation in the Cularin system.
+In about [[32 BBY - Legends|32 BBY]], the Rock Rogues entered a partnership with [[The Syndicate|the Syndicate]], a criminal organization that was led by the [[Human - Legends|Human]] [[Alina Impeveri]]. The Rogues would attack [[Metatheran Cartel]] merchant ships just outside the [[Cularin system - Legends|Cularin system]], then seize their cargo and take it to the Syndicate's base of operations, in the [[Ishkik Caverns]] on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. However, the [[Heroes of Cularin]] traveled to the caverns and attacked the Syndicate and the Rogues, stopping their operation in the Cularin system.
 
 ## Appearances
 

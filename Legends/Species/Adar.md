@@ -1,8 +1,8 @@
 ---
 title: "Adar"
 source: "https://starwars.fandom.com/wiki/Adar"
-revision: 14949390
-archived: 2026-12-02
+revision: 15909405
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of the Mid Rim]]"
   - "[[Category - Herd and pack creatures]]"
@@ -55,7 +55,8 @@ The Adars native to the [[Planet - Legends|planet]] [[Omiddelon III]] were force
 
 ## Sources
 
-- *[[Creatures of the Galaxy]]*
+- *[[Creatures of the Galaxy]]* (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references
 

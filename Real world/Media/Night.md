@@ -1,8 +1,8 @@
 ---
 title: "Night"
 source: "https://starwars.fandom.com/wiki/Night"
-revision: 15696767
-archived: 2026-12-02
+revision: 15909199
+archived: 2026-12-25
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -50,13 +50,13 @@ Seeking to save Fandar, Osha fires on the Master with her [[Blaster|blaster]] se
 
 ### Fight and flight
 
-While Sol makes a stand against the mysterious Master, Fandar, and Osha catch up with [[Bazil]]. Osha tells Fandar they have to go back but Fandar reiterates that Sol has given him an order and warns her that he doesn't want to subdue her. The Master addresses Sol, who asks who he is. The Master says that he is surprised that Sol does not recognize him, prompting Sol to sense that he is familiar with his adversary. The Master engages in a lightsaber duel with Sol. During a break, Sol says that the Master carries a Jedi weapon but is no Jedi.
+While Sol makes a stand against the mysterious Master, Fandar, and Osha catch up with [[Bazil]]. Osha tells Fandar they have to go back but Fandar reiterates that Sol has given him an order and warns her that he does not want to subdue her. The Master addresses Sol, who asks who he is. The Master says that he is surprised that Sol does not recognize him, prompting Sol to sense that he is familiar with his adversary. The Master engages in a lightsaber duel with Sol. During a break, Sol says that the Master carries a Jedi weapon but is no Jedi.
 
 Mae exits Kelnacca's hut but is ambushed by [[Padawan]] [[Jecki Lon]]. The two engaged in hand to hand combat. Using [[The Force|the Force]], Lon hurls Mae inside Kelnacca's hut before attempting to arrest her. However, Mae fights back. Lon attempts to force [[Stuncuffs]] around Mae's hands while stating that Mae is under arrest for the murders of Master [[Indara]], [[Torbin]], [[Kelnacca]], and her own family. Mae screams and breaks free of her captor and engages in a second round of fighting. She throws daggers at Lon, who dodges her blades.
 
 Meanwhile, the Master parries with Master Sol. During a break, Sol says that the Master trained Mae and demands that his adversary reveal his face. The stranger is unwilling to let Sol read his thoughts. When Sol asks what Master hides his face from his pupil, the Master throws back the question before resuming the fight. Elsewhere, Lon fights Mae in the forest. Osha wants to help Lon but Fandar insists on following Sol's orders. Sol loses the Master and searches his surroundings.
 
-Osha asks Fandar about their mysterious enemy. Fandar admits he doesn't know but observes that their opponent does not follow the rules of combat and lacks a methodology to his movements. Fandar says that their enemy is capable of telepathy, which leads Osha to recall her late mother [[Aniseya]]'s ability to get inside a Jedi's thoughts. Fandar leads the way but finds Bazil has disappeared.
+Osha asks Fandar about their mysterious enemy. Fandar admits he does not know but observes that their opponent does not follow the rules of combat and lacks a methodology to his movements. Fandar says that their enemy is capable of telepathy, which leads Osha to recall her late mother [[Aniseya]]'s ability to get inside a Jedi's thoughts. Fandar leads the way but finds Bazil has disappeared.
 
 Elsewhere, Mae traps Lon in a headlock and attempts to stab her in the neck. However, the Padawan breaks free and pins her down. Lon retrieves Kelnacca's lightsaber. Sensing movement, she crouches and fends off an attack by the mysterious Master. The Padawan clashes with the Master, who knocks her to the ground. The Master tells Mae that she can learn from Lon, whom he describes as a loyal pupil. The two resume fighting and Lon's green lightsaber short-circuits. Lon manages to adjust her lightsaber and also draws a second green lightsaber from her holster. She fights the Master with both blades while a handcuffed Mae flees into the forest. The Master destroys one of Lon's lightsabers before pursuing Mae.
 
@@ -81,7 +81,7 @@ Before the Stranger can deal with Sol and Mae, he is ambushed by Fandar who has 
 
 However, Sol is interrupted by Osha. The Stranger takes advantage of the interruption to sow doubt in Osha about her former Jedi Master. Sol counters that the Stranger is twisted by darkness. The Stranger responds that he has embraced his darkness and asks Sol what he has done with his darkness. Sol steps away from the Stranger and deactivates his lightsaber. Just then, Pip senses movement in the trees above and alerts Osha. When Osha calls out to Sol, the Jedi Master says that the Jedi do not attack the unarmed. This prompts the Stranger to taunt Sol about the perceived legalism of the Jedi.
 
-Osha tells Pip that she loves him before sticking him onto the Stranger's back. The droid acts as a beacon for several umbramoths, who surround the Stranger. The Stranger cuts down a few with his lightsaber but the others carry him away into the forest. When the two are alone, Osha asks Sol why she can't trust him and asks what he did in the past. Sol promises to explain but is stunned by Mae.
+Osha tells Pip that she loves him before sticking him onto the Stranger's back. The droid acts as a beacon for several umbramoths, who surround the Stranger. The Stranger cuts down a few with his lightsaber but the others carry him away into the forest. When the two are alone, Osha asks Sol why she cannot trust him and asks what he did in the past. Sol promises to explain but is stunned by Mae.
 
 ### A bitter reunion
 

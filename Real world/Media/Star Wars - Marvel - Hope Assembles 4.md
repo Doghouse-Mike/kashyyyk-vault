@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 4"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_4"
-revision: 15639167
-archived: 2026-12-03
+revision: 15908415
+archived: 2026-12-25
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"

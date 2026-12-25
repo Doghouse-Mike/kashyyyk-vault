@@ -5,10 +5,10 @@ aliases:
   - "Jedi Artisan"
   - "Jedi artisans"
 source: "https://starwars.fandom.com/wiki/Jedi_artisan/Legends"
-revision: 15508868
-archived: 2026-12-02
+revision: 15907165
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Sentinel specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi artisan]]"
 government:
@@ -73,4 +73,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Artesano_Jedi/Leyendas)
 
 - Related categories:
-- Jedi artisans
+- [[Category - Jedi artisans|Jedi artisans]]

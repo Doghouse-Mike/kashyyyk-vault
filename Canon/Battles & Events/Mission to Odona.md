@@ -1,8 +1,8 @@
 ---
 title: "Mission to Odona"
 source: "https://starwars.fandom.com/wiki/Mission_to_Odona"
-revision: 15475160
-archived: 2026-12-02
+revision: 15908667
+archived: 2026-12-25
 categories:
   - "[[Category - Battles of Odona]]"
   - "[[Category - Canon articles]]"
@@ -21,7 +21,7 @@ tags:
 > | Objective | • Scout [[Odona]] for a possible [[Alliance to Restore the Republic\|Rebel]] base (Alliance objective)[^SW-Annual-1]<br>• Kill [[Han Solo]] ([[Frax]]'s objective)[^SW-Annual-1] |
 > | Date | Sometime after [[0 ABY]][^SW-Annual-1] |
 > | Place | Odona[^SW-Annual-1] |
-> | Outcome | Unsuccessful (Both parties) |
+> | Outcome | Unsuccessful (Both parties)[^SW-Annual-1] |
 
 [[Han Solo]] and [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] traveled to the [[Planet|planet]] [[Odona]] on a **mission** to see if it was viable for a Rebel base.[^SW-Annual-1]
 

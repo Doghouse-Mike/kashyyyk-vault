@@ -3,11 +3,11 @@ title: "Republic Defense Coalition troop"
 aliases:
   - "Galactic Republic trooper"
 source: "https://starwars.fandom.com/wiki/Republic_Defense_Coalition_troop"
-revision: 15717295
-archived: 2026-12-03
+revision: 15907109
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Republic Defense Coalition units]]"
 affiliation:
   - "[[Galactic Republic]]"

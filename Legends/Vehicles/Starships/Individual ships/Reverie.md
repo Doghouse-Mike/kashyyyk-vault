@@ -1,8 +1,8 @@
 ---
 title: "Reverie"
 source: "https://starwars.fandom.com/wiki/Reverie"
-revision: 15448579
-archived: 2026-12-03
+revision: 15908102
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Luxury liners]]"
@@ -37,4 +37,10 @@ The Strom brothers were seemingly killed when the ship was torn apart by junkers
 
 ## Appearances
 
-- *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*
+- *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]* (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First mentioned)

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
 - [[Chandrilan whiskey]]
 - [[Cheedoan whiskey]]
@@ -29,6 +29,7 @@ In other languages
 - [[Dalnan whiskey]]
 - [[Dodbri whiskey]]
 - [[Hedrett oil-rig whiskey]]
+- [[Hedrett whiskey]]
 - [[Ithorian Mist]]
 - [[Johrian whiskey]]
 - [[Longrin whiskey]]

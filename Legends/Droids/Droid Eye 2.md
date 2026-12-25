@@ -1,11 +1,11 @@
 ---
 title: "Droid Eye 2"
 source: "https://starwars.fandom.com/wiki/Droid_Eye_2"
-revision: 15904675
-archived: 2026-12-21
+revision: 15909137
+archived: 2026-12-25
 categories:
   - "[[Category - Droids with it - its pronouns]]"
-  - "[[Category - Droids with no gender programming]]"
+  - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Individual droids]]"
   - "[[Category - Legends articles]]"
   - "[[Category - TT-8L gatekeeper droids]]"
@@ -38,7 +38,7 @@ tags:
 
 A [[TT-8L gatekeeper droid - Legends|TT-8L gatekeeper]] **droid** with an [[Color - Legends|orange]] [[Photoreceptor - Legends|photoreceptor]] served the [[Crime lord - Legends|crime lord]] [[Ka'Pa]] the [[Hutt - Legends|Hutt]] at his [[Ka'Pa's palace|palace]]. It was installed next to the back gate into the headquarters of [[Ka'Pa's criminal empire]], and it screened visitors for those acceptable to admit into the inner chambers.[^MOTS-1]
 
-In [[10 ABY - Legends|10 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] flew to the palace to [[Mission to negotiate supplies from Ka'Pa the Hutt|negotiate]] for supplies on behalf of the [[New Republic - Legends|New Republic]]. However, the [[Droid Eye|front gate TT-8L droid]] rejected Jade over Ka'Pa's anti-Jedi sentiments following the Jedi [[Luke Skywalker - Legends|Luke Skywalker's]] involvement in [[Jabba Desilijic Tiure - Legends|Jabba the Hutt's]] [[Death - Legends|death]]. Determined to find a way in, Jade encountered [[Grave Tuskens]], a group of [[Tusken Raider - Legends|Tusken]] [[Mercenary - Legends|mercenaries]], in the surrounding area and stole their [[Clothing - Legends|clothes]] to sneak through the back gate. The [[Droid - Legends|droid]] spoke to a disguised Jade and mistook her for one of the Grave Tuskens that worked around and lived in Ka'Pa's palace. It then granted her entrance.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] flew to the palace to [[Mission to negotiate supplies from Ka'Pa the Hutt|negotiate]] for supplies on behalf of the [[New Republic - Legends|New Republic]]. However, the [[Droid Eye|front gate TT-8L droid]] rejected Jade over Ka'Pa's [[Anti-Jedi sentiment - Legends|anti-Jedi sentiments]] following the Jedi [[Luke Skywalker - Legends|Luke Skywalker's]] involvement in [[Jabba Desilijic Tiure - Legends|Jabba the Hutt's]] [[Death - Legends|death]]. Determined to find a way in, Jade encountered [[Grave Tuskens]], a group of [[Tusken Raider - Legends|Tusken]] [[Mercenary - Legends|mercenaries]], in the surrounding area and stole their [[Clothing - Legends|clothes]] to sneak through the back gate. The [[Droid - Legends|droid]] spoke to a disguised Jade and mistook her for one of the Grave Tuskens that worked around and lived in Ka'Pa's palace. It then granted her entrance.[^MOTS-1]
 
 ## Behind the scenes
 

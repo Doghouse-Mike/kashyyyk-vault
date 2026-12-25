@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (188)
+## Pages in this category (190)
 
 - [[925-H]]
 - [[Aka Du]]
@@ -101,6 +101,7 @@ In other languages
 - [[Frostfire]]
 - [[Futon]]
 - [[Gamma ray]]
+- [[Gar Jan Rue]]
 - [[Goblosh]]
 - [[Gorbal]]
 - [[Gorezh]]
@@ -185,6 +186,7 @@ In other languages
 - [[Spirit Heart]]
 - [[Stellar goniophotometer]]
 - [[Stifling]]
+- [[Stones of Braan]]
 - [[Strawberry]]
 - [[Stun]]
 - [[Stun - Legends|Stun/Legends]]

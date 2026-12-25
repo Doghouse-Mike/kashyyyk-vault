@@ -3,8 +3,8 @@ title: "Edmon Rampart"
 aliases:
   - "Vice Admiral Rampart"
 source: "https://starwars.fandom.com/wiki/Edmon_Rampart"
-revision: 15882640
-archived: 2026-12-02
+revision: 15908990
+archived: 2026-12-25
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Canon articles]]"
@@ -342,6 +342,10 @@ Rampart and Nala Se shortly before their deaths.
 
 Rampart was detained in the facility's cells when he was met by Hemlock, who criticized him for aiding insurgents. Rampart was surprised by how calm Hemlock was given that the "secure" facility had been compromised by rogue clones and suggested that the Emperor would likely be displeased. Hemlock refuted that all that time Rampart spent on Kamino had been wasted by failing to understand how clones think and stated he had anticipated that Clone Force 99 would eventually find Tantiss in their efforts to rescue Omega. Rampart failed to understand why the young clone was so valuable to Hemlock, though Hemlock stated that unlike him, he was indispensable to the Empire with his projects. Rampart would remain in his cell until Echo and Omega arrived to free all of the prisoners, including Rampart himself. When Echo asked the freed clones if they would aid in rescuing his brothers, Rampart made a clear objection, believing that their best course of action was to flee the base. Echo told him that clones would never abandon their brothers and managed to convince the clones to assist him in freeing the rest of the Bad Batch. After the clones left, Rampart followed [[Nala Se]] to her laboratory, grabbing an RK-3 blaster from a fallen TK trooper in the process. Wondering what was so important about [[Project Necromancer]], he demanded that Se tell him everything about it. As she explained that it could only be understood by Kaminoans, Rampart, knowing that the Empire would be willing to give anything for the data, including Omega's importance, decided to keep the information as a "bargaining chip." As he shot and killed Se, the Kaminoan dropped an activated [[Thermal detonator (2)|thermal detonator]], and as it touched his feet, he was caught by surprise and perished in the resulting explosion.[^TCHA-2]
 
+### Legacy
+
+Rampart is mentioned a few times in [[Beaumont Kin]]'s novel, *[[The Rise and Fall of the Galactic Empire]]*. Kin commented that Rampart wouldn't have ordered Tipoca City's destruction without the orders of more senior officials.[^RiseFall-28]
+
 ## Personality and traits
 
 > "*Rampart is a mere cog in the machine.*"
@@ -356,7 +360,7 @@ Rampart was detained in the facility's cells when he was met by Hemlock, who cri
 
 Edmon Rampart was a human male who dedicated himself to the new Imperial regime and his own career advancement.
 
-A [[Human|human]] male, Edmon Rampart had [[Color|brown]] [[Hair|hair]], brown [[Eye|eyes]], and light skin. Vice Admiral Rampart eagerly took on his role in the newly-formed Galactic Empire, which aimed to instill order in the [[Galaxy|galaxy]].[^Hasbro-28] Despite the connections he would forge with high ranking Imperial officials, including Governor Tarkin[^Replacements-4] and [[Grand Vizier]] [[Mas Amedda]], Rampart was, in truth, an unimportant cog in the Imperial machine. For all the actions he would perform in the name of the Empire, the regime was free to cast him aside should he prove to be an inconvenience.[^Truth-and-Consequences-23] Rampart, for all his loyalty to the new regime[^Replacements-4] and his orders,[^Truth-and-Consequences-23] was also willing to break protocol in the name of protecting his own safety and career, such as when he worked to falsify an official report on Serenno.[^Ruins-of-War-20]
+A [[Human|human]] male, Edmon Rampart had [[Color|brown]] [[Hair|hair]], brown [[Eye|eyes]], and light skin. Vice Admiral Rampart eagerly took on his role in the newly-formed Galactic Empire, which aimed to instill order in the [[Galaxy|galaxy]].[^Hasbro-29] Despite the connections he would forge with high ranking Imperial officials, including Governor Tarkin[^Replacements-4] and [[Grand Vizier]] [[Mas Amedda]], Rampart was, in truth, an unimportant cog in the Imperial machine. For all the actions he would perform in the name of the Empire, the regime was free to cast him aside should he prove to be an inconvenience.[^Truth-and-Consequences-23] Rampart, for all his loyalty to the new regime[^Replacements-4] and his orders,[^Truth-and-Consequences-23] was also willing to break protocol in the name of protecting his own safety and career, such as when he worked to falsify an official report on Serenno.[^Ruins-of-War-20]
 
 Rampart perceived the end of the Clone Wars and the formation of the Empire as a chance for peace, claiming it would bring with it opportunity and prosperity.[^Cut-and-Run-3] He saw importance in laying a strong foundation for the new Empire and believed that an increase in soldiers was necessary to maintain order and permit a strong ruling government. As such, Rampart's efforts in [[Project War-Mantle]] sought to produce loyal soldiers without the need for clones, and he was confident that his proposal would strengthen the future of the Empire. Rampart felt that the loyalty of those who willingly enlisted was more valuable than the training underwent by clone troopers, believing that with training, his forces would be unlike anything the galaxy had seen.[^Replacements-4]
 
@@ -367,7 +371,7 @@ Rampart perceived the end of the Clone Wars and the formation of the Empire as a
 
 Edmon Rampart's hair grew out during his imprisonment on Erebus.
 
-In the effort to expand Imperial presence and power across the galaxy, Rampart was particularly patient, cunning and opportunistic in his approach. On [[Ryloth]], he opted to momentarily surrender against [[Cham Syndulla]]'s forces in order to preserve himself until reinforcements arrived, and in doing so, allowed Imperial forces to regroup and eventually capture Syndulla and frame him for the attempted assassination of [[Orn Free Taa]] in the process.[^Devil-s-Deal-13] Rampart was also very pragmatic. When his Elite Squad returned from its mission having lost one trooper, Rampart saw the loss as unfortunate, but was not concerned, claiming that soldiers knew the risks associated with battle.[^Replacements-4] Rampart was willing to kill Wilco and falsify an official report to protect his reputation.[^Ruins-of-War-20] In his message regarding chain codes, Rampart asserted the generosity of the Empire in allowing citizens to exchange for Imperial credits.[^Cut-and-Run-3] During his time in Imperial Custody on Erebus, Rampart's hair had become messy and unkept, and he had grown out a beard.[^Juggernaut-episode--29]
+In the effort to expand Imperial presence and power across the galaxy, Rampart was particularly patient, cunning and opportunistic in his approach. On [[Ryloth]], he opted to momentarily surrender against [[Cham Syndulla]]'s forces in order to preserve himself until reinforcements arrived, and in doing so, allowed Imperial forces to regroup and eventually capture Syndulla and frame him for the attempted assassination of [[Orn Free Taa]] in the process.[^Devil-s-Deal-13] Rampart was also very pragmatic. When his Elite Squad returned from its mission having lost one trooper, Rampart saw the loss as unfortunate, but was not concerned, claiming that soldiers knew the risks associated with battle.[^Replacements-4] Rampart was willing to kill Wilco and falsify an official report to protect his reputation.[^Ruins-of-War-20] In his message regarding chain codes, Rampart asserted the generosity of the Empire in allowing citizens to exchange for Imperial credits.[^Cut-and-Run-3] During his time in Imperial Custody on Erebus, Rampart's hair had become messy and unkept, and he had grown out a beard.[^Juggernaut-episode--30]
 
 ## Equipment
 
@@ -382,7 +386,7 @@ Edmon Rampart wore the [[Imperial officer's uniform|uniform]] of an Imperial [[O
 
 ## Behind the scenes
 
-Vice Admiral Rampart was first unveiled for the series *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* on [[May 4]], [[2021]], in a figure for [[Hasbro]]'s *[[Star Wars - The Black Series|Star Wars: The Black Series]]*.[^Reveal-30] He subsequently appeared via hologram in "[[Cut and Run]]," the second episode of the series,[^Cut-and-Run-3] released on [[Disney+]] on [[May 7]], 2021,[^D23-31] in which he was voiced by [[Noshir Dalal]] and identified in the credits.[^Cut-and-Run-3]
+Vice Admiral Rampart was first unveiled for the series *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* on [[May 4]], [[2021]], in a figure for [[Hasbro]]'s *[[Star Wars - The Black Series|Star Wars: The Black Series]]*.[^Reveal-31] He subsequently appeared via hologram in "[[Cut and Run]]," the second episode of the series,[^Cut-and-Run-3] released on [[Disney+]] on [[May 7]], 2021,[^D23-32] in which he was voiced by [[Noshir Dalal]] and identified in the credits.[^Cut-and-Run-3]
 
 ## Appearances
 
@@ -438,10 +442,11 @@ Vice Admiral Rampart was first unveiled for the series *[[Star Wars - The Bad Ba
 [^TC-25]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Truth and Consequences]]"
 [^Breach-26]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Into the Breach]]"
 [^Flash-Strike-27]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Flash Strike]]"
-[^Hasbro-28]: *[[Star Wars - The Black Series|Star Wars: The Black Series]]* (*Star Wars: The Bad Batch* Figure: [#08: Vice Admiral Rampart](https://www.walmart.com/ip/Star-Wars-The-Black-Series-Vice-Admiral-Rampart-Star-Wars-The-Bad-Batch-Action-Figure/176203378))  ([backup link](https://web.archive.org/web/20220209200728/https://www.walmart.com/ip/Star-Wars-The-Black-Series-Vice-Admiral-Rampart-Star-Wars-The-Bad-Batch-Action-Figure/176203378))
-[^Juggernaut-episode--29]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Juggernaut (episode)|Juggernaut]]"
-[^Reveal-30]: [Fan First Tuesday: Star Wars Day Livestream](https://www.youtube.com/watch?v=v_F177wQZOY) on the official Hasbro Pulse [YouTube channel](https://www.youtube.com/@hasbropulse) ([backup link](https://web.archive.org/web/20221011215628/https://www.youtube.com/watch?v=v_F177wQZOY))
-[^D23-31]: [Everything New You Can Stream on Disney+ in May 2021](https://web.archive.org/web/20210416211807/https://d23.com/everything-new-you-can-stream-on-disney-in-may-2021) on [D23.com](https://d23.com)  ([original link](https://d23.com/everything-new-you-can-stream-on-disney-in-may-2021) is obsolete)
+[^RiseFall-28]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+[^Hasbro-29]: *[[Star Wars - The Black Series|Star Wars: The Black Series]]* (*Star Wars: The Bad Batch* Figure: [#08: Vice Admiral Rampart](https://www.walmart.com/ip/Star-Wars-The-Black-Series-Vice-Admiral-Rampart-Star-Wars-The-Bad-Batch-Action-Figure/176203378))  ([backup link](https://web.archive.org/web/20220209200728/https://www.walmart.com/ip/Star-Wars-The-Black-Series-Vice-Admiral-Rampart-Star-Wars-The-Bad-Batch-Action-Figure/176203378))
+[^Juggernaut-episode--30]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Juggernaut (episode)|Juggernaut]]"
+[^Reveal-31]: [Fan First Tuesday: Star Wars Day Livestream](https://www.youtube.com/watch?v=v_F177wQZOY) on the official Hasbro Pulse [YouTube channel](https://www.youtube.com/@hasbropulse) ([backup link](https://web.archive.org/web/20221011215628/https://www.youtube.com/watch?v=v_F177wQZOY))
+[^D23-32]: [Everything New You Can Stream on Disney+ in May 2021](https://web.archive.org/web/20210416211807/https://d23.com/everything-new-you-can-stream-on-disney-in-may-2021) on [D23.com](https://d23.com)  ([original link](https://d23.com/everything-new-you-can-stream-on-disney-in-may-2021) is obsolete)
 
 ## External links
 

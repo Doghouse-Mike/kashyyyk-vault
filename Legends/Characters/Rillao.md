@@ -1,8 +1,8 @@
 ---
 title: "Rillao"
 source: "https://starwars.fandom.com/wiki/Rillao"
-revision: 15771221
-archived: 2026-12-03
+revision: 15909283
+archived: 2026-12-25
 categories:
   - "[[Category - Dark side adepts]]"
   - "[[Category - Females]]"
@@ -57,21 +57,33 @@ After being reunited with Tigris, who Hethrir brainwashed into thinking his moth
 
 ## Sources
 
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[New Horizons]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]] (First mentioned) (Indirect mention only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 24|*Star Wars Insider* 24]]
 - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars 101|*Star Wars* 101]]" — [[Star Wars Galaxy Magazine 5|*Star Wars Galaxy Magazine* 5]]
-- *[[The Essential Guide to Characters]]*
+- *[[The Essential Guide to Characters]]* (First pictured)
 - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
 
    "[[The Deadly Dozen]]" — [[Star Wars Galaxy Magazine 8|*Star Wars Galaxy Magazine* 8]]
+- *[[Diplomatic Corps Entrance Exam]]*
+- *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
+- *[[The Dark Side Sourcebook]]*
+- *[[The New Essential Guide to Characters]]*
 - [[The Official Star Wars Fact File 104|*The Official Star Wars Fact File* 104]] RIL 1-2: Rillao
 - *[[The New Essential Chronology]]*
 - [[Aliens in the Empire]] - [Part 2: To a Traitor Go the Spoils](http://www.starwars.com/hyperspace/member/insideronline/97/indexp4.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Jedi Academy Training Manual]]*
+- *[[The Essential Reader's Companion]]*
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "White Loth-cat"
 source: "https://starwars.fandom.com/wiki/White_Loth-cat"
-revision: 15829187
-archived: 2026-12-03
+revision: 15908058
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force-sensitives]]"
@@ -68,7 +68,11 @@ At some point following the [[Battle of Endor]], Ezra's friend Sabine Wren rode 
 
 The white Loth-cat served as a guide for Ezra Bridger.
 
-The white Loth-cat had white [[Hair|fur]], blue [[Eye|eyes]], triangular ears, and a tail. It had a special connection to [[The Force|the Force]] and was able to manifest in Ezra's Force visions. While the Loth-cat was initially skittish around Ezra, it appeared to be acquainted with Ryder and even rode on his speeder bike.[^Legacy-1] The white Loth-cat later helped Ezra hide a stolen TIE/D Defender Elite hyperdrive unit and also introduced him to the white Loth-wolf, another creature which had a strong connection to the Force on Lothal.[^FOTD-6] The white Loth-cat later helped Ezra and his rebel comrades recover the TIE/D Defender Elite hyperdrive, which enabled them to bring intelligence about Thrawn's TIE/D Defender program to the Rebel Alliance.[^Kindred-3]
+The white Loth-cat had [[Color|white]] [[Hair|fur]], blue [[Eye|eyes]], triangular ears, and a tail. It had a special connection to [[The Force|the Force]] and was able to manifest in Ezra's Force visions. While the Loth-cat was initially skittish around Ezra, it appeared to be acquainted with Ryder and even rode on his speeder bike.[^Legacy-1] The white Loth-cat later helped Ezra hide a stolen TIE/D Defender Elite hyperdrive unit and also introduced him to the white Loth-wolf, another creature which had a strong connection to the Force on Lothal.[^FOTD-6] The white Loth-cat later helped Ezra and his rebel comrades recover the TIE/D Defender Elite hyperdrive, which enabled them to bring intelligence about Thrawn's TIE/D Defender program to the Rebel Alliance.[^Kindred-3]
+
+## Behind the scenes
+
+This white Loth-cat first appeared in "[[Legacy (episode)|Legacy]],"[^Legacy-1] an episode from the [[Star Wars Rebels Season Two|second season]] of the animated television series *[[Star Wars Rebels]]*, which premiered on [[December 9]], [[2015]].[^Legacy-release-date-8]
 
 ## Appearances
 
@@ -120,6 +124,7 @@ The white Loth-cat had white [[Hair|fur]], blue [[Eye|eyes]], triangular ears, a
 [^Flight-of-the-Defender-date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Flight of the Defender]]" to [[3 BBY]].
 [^FOTD-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Flight of the Defender]]"
 [^FRAF-7]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Family Reunion – and Farewell]]"
+[^Legacy-release-date-8]: [Star Wars Rebels: Legacy](http://affiliate.zap2it.com/tv/star-wars-rebels/EP018796240040?aid=dxd) on Disney XD Official Schedule ([backup link](https://web.archive.org/web/20170825020030/http://affiliate.zap2it.com/tv/star-wars-rebels/EP018796240040?aid=dxd))
 
 In other languages
 

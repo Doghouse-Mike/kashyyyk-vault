@@ -3,10 +3,10 @@ title: "Jedi Researcher"
 aliases:
   - "Jedi Geologist"
 source: "https://starwars.fandom.com/wiki/Jedi_Researcher"
-revision: 15802130
-archived: 2026-12-02
+revision: 15907169
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 government:
   - "Council of First Knowledge"

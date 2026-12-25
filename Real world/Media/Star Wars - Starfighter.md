@@ -7,8 +7,8 @@ aliases:
   - "Untitled Star Wars film (2027)"
   - "Untitled Star Wars film (Shawn Levy)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Starfighter"
-revision: 15900768
-archived: 2026-12-21
+revision: 15908495
+archived: 2026-12-25
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon films]]"
@@ -190,7 +190,7 @@ Locations
 
 Organizations and titles
 
-| - Sector Patrol[^Teaser-25] |
+| - [[Sector Patrol (Kade Auberon)\|Sector Patrol]] (Mentioned only)[^Teaser-25] |
 | --- |
 
 Sentient species
@@ -234,7 +234,7 @@ Miscellanea
    "[[Launchpad]]" — [[Star Wars Insider 237|*Star Wars Insider* 237]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "The SFXperience" — [[Star Wars Insider 237|*Star Wars Insider* 237]]
+   "[[The SFXperience]]" — [[Star Wars Insider 237|*Star Wars Insider* 237]]
 - ***Star Wars: Starfighter*** — [*D23: The Ultimate Disney Fan Event*](https://en.wikipedia.org/wiki/D23_(Disney%29) exclusive trailer
 - [D23 2026: Ryan Gosling is Kade Auberon in *Star Wars: Starfighter*](https://www.starwars.com/news/d23-star-wars-starfighter) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260815043644/https://www.starwars.com/news/d23-star-wars-starfighter))
 - [*Star Wars* (1977) and *Star Wars: Starfighter* Debut in IMAX 70mm in 2027](https://www.starwars.com/news/star-wars-50-imax) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260908170406/https://www.starwars.com/news/star-wars-50-imax))

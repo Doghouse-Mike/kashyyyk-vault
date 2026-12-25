@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (185)
+## Pages in this category (186)
 
 - [[2-1B]]
 - [[2-1B - Legends|2-1B/Legends]]
@@ -60,6 +60,7 @@ In other languages
 - [[EG-127]]
 - [[EG-4]]
 - [[EG-4 - Legends|EG-4/Legends]]
+- [[EG-7 (droid)]]
 - [[EG-86]]
 - [[Essfour]]
 - [[Exo (2)|Exo]]

@@ -16,14 +16,12 @@ Maintenance categories tracking high-priority template usage issues, MediaWiki e
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (9)
+## Pages in this category (7)
 
 - [[Category - Citation template usages without cardname|Category:Citation template usages without cardname]]
-- [[Category - Infoboxes without name or title value|Category:Infoboxes without name or title value]]
 - [[Category - MediaCat uses with mismatched category and article names|Category:MediaCat uses with mismatched category and article names]]
 - [[Category - Pages using maintenance header templates without a parameter|Category:Pages using maintenance header templates without a parameter]]
 - [[Category - Pages with missing shared permanent archival links|Category:Pages with missing shared permanent archival links]]
 - [[Category - Pages with reference errors|Category:Pages with reference errors]]
 - [[Category - Social media citations with missing shared permanent archival links|Category:Social media citations with missing shared permanent archival links]]
-- [[Category - Web citation template usages with custom archivedate and nolive flag|Category:Web citation template usages with custom archivedate and nolive flag]]
-- [[Category - Web citation template usages with invalid URL parameters|Category:Web citation template usages with invalid URL parameters]]
+- [[Category - SWCT usages with physical Topps set|Category:SWCT usages with physical Topps set]]

@@ -1,8 +1,8 @@
 ---
 title: "Revan"
 source: "https://starwars.fandom.com/wiki/Revan"
-revision: 15898300
-archived: 2026-12-21
+revision: 15907563
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -29,7 +29,7 @@ tags:
 > ―Cultists of the Sith Eternal speak Revan's name
 >
 
-**Revan** was a [[Sith Lord]] and the namesake of the [[Sith Eternal]] [[Sith Eternal army|army's]] [[Revan Legion]]. Since the [[Timeline of galactic history|history]] of the [[Sith]] was kept hidden from [[The galaxy|the galaxy]], only [[Sith cultist|Sith cultists]] knew the significance of Revan's name.[^TROS-VD-1] In [[3 ABY]],[^SotS-date-3] cultists searching the catacombs beneath the [[Sith Citadel]] on the [[Planet|planet]] [[Exegol]] repeated Revan's name in something similar to a chant, along with the names of other Sith.[^SotS-2]
+**Revan** was a [[Sith Lord]] and the namesake of the [[Sith Eternal]] [[Sith Eternal army|army's]] [[Revan Legion]]. Since the [[Timeline of galactic history|history]] of the [[Sith]] was kept hidden from [[The galaxy|the galaxy]], only [[Sith cultist|Sith cultists]] knew the significance of Revan's name.[^TROS-VD-1] In [[3 ABY]],[^SotS-date-3] cultists searching the [[Catacombs|catacombs]] beneath the [[Sith Citadel]] on the [[Planet|planet]] [[Exegol]] repeated Revan's name in something similar to a chant, along with the names of other Sith.[^SotS-2]
 
 [[Sith trooper]] [[Legion|legions]] were each numerically identified and additionally named after an ancient Sith Lord. The Revan Legion was activated[^TROS-VD-1] in [[35 ABY]][^TROS-date-4] along with the rest of the [[Sith Eternal military|Sith Eternal forces]] during the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]].[^TROS-VD-1]
 

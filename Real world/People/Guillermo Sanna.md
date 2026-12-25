@@ -1,8 +1,8 @@
 ---
 title: "Guillermo Sanna"
 source: "https://starwars.fandom.com/wiki/Guillermo_Sanna"
-revision: 15901802
-archived: 2026-12-21
+revision: 15909416
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"

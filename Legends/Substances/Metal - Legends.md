@@ -4,8 +4,8 @@ aliases:
   - "Metal/Legends"
   - "Erkinite"
 source: "https://starwars.fandom.com/wiki/Metal/Legends"
-revision: 15905145
-archived: 2026-12-21
+revision: 15907868
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"
@@ -69,6 +69,7 @@ tags:
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Death Star II Limited]]* Card: [Force Pike](https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Dark/large/forcepike.gif) ([backup link](https://web.archive.org/web/20210825210524/https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Dark/large/forcepike.gif))
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [Rescued Aliens: Swamp Slug and Stone Mite](https://web.archive.org/web/20090602012924/http://www.wizards.com/starwars/article.asp?x=sw20011115a_slug&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20011115a_slug&c=rpg) is defunct)
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]

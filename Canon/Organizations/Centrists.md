@@ -3,8 +3,8 @@ title: "Centrists"
 aliases:
   - "Centrist"
 source: "https://starwars.fandom.com/wiki/Centrists"
-revision: 15895359
-archived: 2026-12-21
+revision: 15908987
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order organizations]]"
@@ -160,6 +160,8 @@ The successful secession of the First Order from the New Republic marked its pub
 Embracing the tenets of Neo-Imperialism, the First Order set out to conquer the galaxy through military might.
 
 The First Order, driven by a political ideology known as [[Neo-Imperialism]],[^Battles-that-Changed-the-Galaxy-2] heralded the return of [[Fascism|fascism]] and militarism in the galaxy.[^TROS-VD-5] Following the Cold War, the First Order embarked on a campaign of galactic conquest, [[Hosnian Cataclysm|destroying]] Hosnian Prime and overthrowing the New Republic[^TSWB-13] in [[34 ABY]].[^GA-9] Its forces subsequently conquered much of the known galaxy in spite of continued opposition from the [[Resistance]].[^TROS-VD-5] In the last [[Standard day|days]] of the First Order–Resistance War, the First Order and the [[Sith]] Eternal cemented their alliance under the guidance of the [[Transference|resurrected]] Darth Sidious. Despite this, the [[Sith Lord]] and his [[Sith cultist|Sith cultists]] were destroyed during the [[Battle of Exegol]][^TSWB-13] in [[35 ABY]],[^35-ABY-note-17] resulting in the [[Uprising against the First Order|fall of the First Order]] throughout the galaxy.[^TSWB-13]
+
+[[Beaumont Kin]] would describe how the Centrists weakened the New Republic in his novel, *[[The Rise and Fall of the Galactic Empire]]*. In its final chapter, he remarked regardless of what the Centrists, the First Order or Neo-Imperials believed, the galaxy didn't desire to return to the rule of the Galactic Empire.[^Rise-and-Fall-12]
 
 ## Centrist worlds
 

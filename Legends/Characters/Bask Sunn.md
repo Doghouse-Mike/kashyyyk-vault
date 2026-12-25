@@ -1,8 +1,8 @@
 ---
 title: "Bask Sunn"
 source: "https://starwars.fandom.com/wiki/Bask_Sunn"
-revision: 15795077
-archived: 2026-12-02
+revision: 15907925
+archived: 2026-12-25
 categories:
   - "[[Category - Dar'manda]]"
   - "[[Category - Hidden Chain members]]"
@@ -84,3 +84,7 @@ In the following **Update 7.3: Old Wounds**, if the player had chosen to destroy
 [^Quick-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — The message *Quick question* from Bask Sunn
 [^Digging-Deeper-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Digging Deeper" on [[Carrick Station]]
 [^battle-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Showdown on Ruhnuk" on [[Ruhnuk]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Bask_Sunn)

@@ -21,7 +21,7 @@ This category is for battles of the [[Third Galactic War]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12)
+## Pages in this category (13)
 
 - [[Attack on a Sith Empire fleet]]
 - [[Attack on Odessen]]
@@ -34,4 +34,5 @@ This category is for battles of the [[Third Galactic War]].
 - [[Dantooine Incursion]]
 - [[Invasion of Manaan]]
 - [[Invasion of Ossus]]
+- [[Mission to Ryloth (Alliance Commander)]]
 - [[Mission to the Enigma]]

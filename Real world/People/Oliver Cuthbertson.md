@@ -1,8 +1,8 @@
 ---
 title: "Oliver Cuthbertson"
 source: "https://starwars.fandom.com/wiki/Oliver_Cuthbertson"
-revision: 15900276
-archived: 2026-12-21
+revision: 15907493
+archived: 2026-12-25
 categories:
   - "[[Category - Cover artists]]"
 kind: "People"
@@ -60,7 +60,7 @@ When creating the cover, Cuthbertson considered working with the book's publishe
 
 Cuthbertson's *The Living Force* cover
 
-Cuthbertson also illustated the cover art for [[John Jackson Miller]]'s novel *[[The Living Force]]*[^The-Living-Force-excerpt-10] and its [[The Living Force (audiobook)|audiobook version]].[^The-Living-Force-audio-11] He was announced as the book's cover artist in a StarWars.com article containing an excerpt of the work on [[February 26]], [[2024]].[^The-Living-Force-excerpt-10] Cuthbertson's work was intended to mimic the mood and style of the movie poster of[^WookInterview-12] the [[1999]] [[Prequel trilogy|prequel trilogy]][^YBY-13] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. [[Random House Worlds]] Senior Editor [[Tom Hoeler]] praised Cuthbertson's ability to fit twelve [[Jedi Master|Jedi Masters]] into one cover. Having assumed it would be a daunting task, Hoeler was suprised when Cuthbertson's original sketch received minimal feedback, resulting in the final cover being nearly the same.[^WookInterview-12]
+Cuthbertson also illustated the cover art for [[John Jackson Miller]]'s novel *[[The Living Force]]*[^The-Living-Force-excerpt-10] and its [[The Living Force (audiobook)|audiobook version]].[^The-Living-Force-audio-11] He was announced as the book's cover artist in a StarWars.com article containing an excerpt of the work on [[February 26]], [[2024]].[^The-Living-Force-excerpt-10] Cuthbertson's work was intended to mimic the mood and style of the movie poster of[^WookInterview-12] the [[1999]] [[Prequel trilogy|prequel trilogy]][^YBY-13] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. [[Random House Worlds]] Senior Editor [[Tom Hoeler]] praised Cuthbertson's ability to fit twelve [[Jedi Master|Jedi Masters]] into one cover. Having assumed it would be a daunting task, Hoeler was surprised when Cuthbertson's original sketch received minimal feedback, resulting in the final cover being nearly the same.[^WookInterview-12]
 
 The artist remarked that he had enjoyed illustrating lesser-known *Star Wars* characters and considered drawing the [[Jedi High Council]] one of the biggest privileges of his career. The novel was released on [[April 9]] of the same year. The [Barnes & Noble](https://en.wikipedia.org/wiki/Barnes_%26_Noble) exclusive edition of the book included a double-sided poster, one side of which featured a painting made by Cuthbertson.[^The-Living-Force-excerpt-10] Cuthbertson thanked his agents for helping with securing him the work to illustrate the covers for *The Princess and the Scoundrel* and *The Living Force*, noting that drawing for [[Lucasfilm]] was an item on a list of things he wanted to accomplish that he had written as a child.[^Instagram2-4]
 

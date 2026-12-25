@@ -1,10 +1,10 @@
 ---
 title: "Friends of the Force"
 source: "https://starwars.fandom.com/wiki/Friends_of_the_Force"
-revision: 15762309
-archived: 2026-12-02
+revision: 15907009
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 kind: "Companies"
 tags:
   - fandom/starwars
@@ -41,7 +41,7 @@ The podcast attended [[Celebration Anaheim (2022)|Celebration Anaheim]][^Email-1
 
 - [Official website](https://www.friendsoftheforcepod.com) ([backup link](https://web.archive.org/web/20241128040246/https://www.friendsoftheforcepod.com))
 - [Friends of the Force: A Star Wars Podcast](https://podcasts.apple.com/us/podcast/friends-of-the-force-a-star-wars-podcast/id1465666160) on [Apple Podcasts](https://www.apple.com/) ([backup link](https://web.archive.org/web/20240619204230/https://podcasts.apple.com/us/podcast/friends-of-the-force-a-star-wars-podcast/id1465666160))
-- Friends of the Force Podcast ([@friendsoftheforce.bsky.social](https://bsky.app/profile/friendsoftheforce.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://web.archive.org/web/20241009204329/https://bsky.app/profile/friendsoftheforce.bsky.social))
+- Friends of the Force Podcast ([@friendsoftheforce.bsky.social](https://bsky.app/profile/friendsoftheforce.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://web.archive.org/web/20241009204329/https://bsky.app/profile/friendsoftheforce.bsky.social))
 - Friends Of The Force: A Star Wars Podcast ([@friendsoftheforce](https://instagram.com/friendsoftheforce)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1114-1049-32/https://www.instagram.com:443/friendsoftheforce))
 - [Friends of the Force: A Star Wars Podcast](https://open.spotify.com/show/1d9Hwoj9XrD7M3GIDJhSJh) on [Spotify](https://en.wikipedia.org/wiki/Spotify) ([backup link](https://web.archive.org/web/20241001221823/https://open.spotify.com/show/1d9Hwoj9XrD7M3GIDJhSJh))
 - Friends of the Force ([@FriendsOfForce](https://twitter.com/FriendsOfForce)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20241118145355/https://twitter.com/FriendsOfForce))

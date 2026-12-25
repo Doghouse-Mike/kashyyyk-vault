@@ -5,8 +5,8 @@ aliases:
   - "Fi'ek Sirch"
   - "Sirch Fi-Ek"
 source: "https://starwars.fandom.com/wiki/Fi-Ek_Sirch/Legends"
-revision: 15766755
-archived: 2026-12-02
+revision: 15909492
+archived: 2026-12-25
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Jedi assault team members]]"
@@ -50,9 +50,10 @@ A toy of the character labeled "Nikto Jedi Knight," was released by [[Hasbro]] i
 
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] ('02 Basic Figure: [#21: Nikto (Jedi Knight)](https://www.rebelscum.com/saganiktojedi.asp))  ([backup link](https://web.archive.org/web/20190824191312/https://www.rebelscum.com/saganiktojedi.asp))
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette (as Fi'ek Sirch)
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (First identified as Fi-Ek Sirch)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 68|*Star Wars Insider* 68]] (First identified as Fi-Ek Sirch)
+   "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 68|*Star Wars Insider* 68]]
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)

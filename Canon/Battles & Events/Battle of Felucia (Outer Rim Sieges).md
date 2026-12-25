@@ -4,8 +4,8 @@ aliases:
   - "3rd Felucia"
   - "Death of Aayla secura"
 source: "https://starwars.fandom.com/wiki/Battle_of_Felucia_(Outer_Rim_Sieges)"
-revision: 15901049
-archived: 2026-12-21
+revision: 15909117
+archived: 2026-12-25
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Felucia]]"
@@ -162,6 +162,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Schlacht_von_Felucia_(19_VSY%29%23kanon)
 - [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%9C%CE%AC%CF%87%CE%B7_%CF%84%CE%BF%CF%85_%CE%A6%CE%B5%CE%BB%CE%BF%CF%8D%CF%83%CE%B9%CE%B1_(%CE%A0%CE%BF%CE%BB%CE%B9%CE%BF%CF%81%CE%BA%CE%AF%CE%B5%CF%82_%CF%84%CE%BF%CF%85_%CE%95%CE%BE%CF%89%CF%84%CE%B5%CF%81%CE%B9%CE%BA%CE%BF%CF%8D_%CE%94%CE%B1%CE%BA%CF%84%CF%85%CE%BB%CE%AF%CE%BF%CF%85%29)
-- [español](https://starwars.fandom.com/es/wiki/Batalla_de_Felucia)
+- [español](https://starwars.fandom.com/es/wiki/Batalla_de_Felucia_(Asedios_del_Borde_Exterior%29)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%95%E3%82%A7%E3%83%AB%E3%83%BC%E3%82%B7%E3%82%A2%E3%81%AE%E6%88%A6%E3%81%84%EF%BC%88%E3%82%A2%E3%82%A6%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%AA%E3%83%A0%E5%8C%85%E5%9B%B2%E4%BD%9C%E6%88%A6%EF%BC%89)
 - [polski](https://www.ossus.pl/biblioteka/Bitwa_o_Felucj%C4%99_(19_BBY%29)

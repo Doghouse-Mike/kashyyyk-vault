@@ -1,8 +1,8 @@
 ---
 title: "Leinil Francis Yu"
 source: "https://starwars.fandom.com/wiki/Leinil_Francis_Yu"
-revision: 15762769
-archived: 2026-12-02
+revision: 15908555
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -43,5 +43,6 @@ His work includes Marvel's [*Wolverine*](https://marvel.fandom.com/wiki/Wolverin
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Leinil_Francis_Yu)
+- [français](https://starwars.fandom.com/fr/wiki/Leinil_Francis_Yu)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9A%E1%83%94%E1%83%98%E1%83%9C%E1%83%98%E1%83%9A_%E1%83%A4%E1%83%A0%E1%83%94%E1%83%9C%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%98%E1%83%A3)
 - [polski](https://www.ossus.pl/biblioteka/Leinil_Francis_Yu)

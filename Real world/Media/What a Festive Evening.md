@@ -3,8 +3,8 @@ title: "What a Festive Evening"
 aliases:
   - "What a Festive Evening!"
 source: "https://starwars.fandom.com/wiki/What_a_Festive_Evening"
-revision: 15904843
-archived: 2026-12-21
+revision: 15909194
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -113,9 +113,9 @@ Following the briefing, Sartha warns everyone to obey orders and that those who 
 
 Elsewhere on Coruscant, Caleen retrieves a vial from a pouch hidden in the ceiling and consumes a drug. Andor wakes up to find Caleen out of bed. He finds Caleen staring out the window and picks up a pair of [[Macrobinoculars|macrobinoculars]]. She points out a flashing light, signifying a mission from Rael. She says that whatever the mission is, she will follow Andor, and he agrees. Andor comforts her and hugs her.
 
-In private, Sartha and Kaz discuss the mission. Sartha says they can walk away if things don't feel right. Kaz thinks that the getaway driver Dreena should be with them at the top. When Sartha asks if Dreena said something, Kaz says she doesn't feel comfortable with Dreena being given a crucial role. Sartha suggests finding another driver.
+In private, Sartha and Kaz discuss the mission. Sartha says they can walk away if things do not feel right. Kaz thinks that the getaway driver Dreena should be with them at the top. When Sartha asks if Dreena said something, Kaz says she does not feel comfortable with Dreena being given a crucial role. Sartha suggests finding another driver.
 
-Kaz looks at Sartha mournfully and apologizes, saying she was confused. Sartha says that Rael should have told her that Kaz was in trouble. Kaz says that she wasn't thinking right when she accepted the mission. Sartha is angry at Rael for endangering her lover but Kaz says they are worth more to him separately than together. Sartha says they will need to speak with Rael. Kaz approaches Sartha. The two then kiss, romantically embracing each other.
+Kaz looks at Sartha mournfully and apologizes, saying she was confused. Sartha says that Rael should have told her that Kaz was in trouble. Kaz says that she was not thinking right when she accepted the mission. Sartha is angry at Rael for endangering her lover but Kaz says they are worth more to him separately than together. Sartha says they will need to speak with Rael. Kaz approaches Sartha. The two then kiss, romantically embracing each other.
 
 ### The life of a Senator
 
@@ -169,7 +169,7 @@ Samm tries to persuade a male pedestrian named [[Lezine]] to walk away but the m
 
 Lezine volunteers to carry Kaz. Karn reports the incident to Partagaz and Meero. Partagaz orders him to summon Imperial reinforcements. Sartha watches Lezine and the helpers carry Kaz's body into the getaway vehicle as sirens ring above. She stands frozen with grief until Dilan ushers her into the vehicle. Karn watches the scene while emergency vehicles respond to the heist. The escape vehicle drives along a canal. Sartha watches as Samm grieves over his role in Kaz's death. The other Ghormans look mournful.
 
-Sartha confronts Samm, who cannot bring himself to face her. After she repeats herself, he turns to face her. Sartha tells him that she doesn't have to tell him to remember this because he has to live with the consequences of his actions. She tells him that he is taking Kaz with him for the rest of his life. Sartha says that Kaz was a bloodied, fearless warrior and someone whom he aspired to be. Sartha adds that Kaz will be mourned in ways he will never understand. Sartha rebukes Samm and tells him that he does not deserve to cry for Kaz. Dilan and Enza watch silently.
+Sartha confronts Samm, who cannot bring himself to face her. After she repeats herself, he turns to face her. Sartha tells him that she does not have to tell him to remember this because he has to live with the consequences of his actions. She tells him that he is taking Kaz with him for the rest of his life. Sartha says that Kaz was a bloodied, fearless warrior and someone whom he aspired to be. Sartha adds that Kaz will be mourned in ways he will never understand. Sartha rebukes Samm and tells him that he does not deserve to cry for Kaz. Dilan and Enza watch silently.
 
 ### A night to remember
 

@@ -1,8 +1,8 @@
 ---
 title: "Luke Ross"
 source: "https://starwars.fandom.com/wiki/Luke_Ross"
-revision: 15455984
-archived: 2026-12-02
+revision: 15908506
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -96,6 +96,7 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Luke_Ross)
+- [français](https://starwars.fandom.com/fr/wiki/Luke_Ross)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9A%E1%83%A3%E1%83%99_%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AB%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%AD%E3%82%B9)
 - [polski](https://www.ossus.pl/biblioteka/Luke_Ross)

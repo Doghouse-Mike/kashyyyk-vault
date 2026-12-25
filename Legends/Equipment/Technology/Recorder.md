@@ -1,11 +1,12 @@
 ---
 title: "Recorder"
 aliases:
+  - "Audio recording unit"
   - "Audiorecorder"
   - "Microrecorder"
 source: "https://starwars.fandom.com/wiki/Recorder"
-revision: 15789713
-archived: 2026-12-02
+revision: 15908773
+archived: 2026-12-25
 categories:
   - "[[Category - Data storage mediums]]"
   - "[[Category - Legends articles]]"
@@ -14,7 +15,7 @@ kind: "Technology"
 tags:
   - fandom/starwars
 ---
-A **recorder**, also called **audiorecorder** and **microrecorder**, was a device that could be used to capture sounds and replay them. [[Mara Jade Skywalker|Mara Jade]] used three recorders with [[Morodin - Legends|Morodin]] growls on them to rescue [[Talon Karrde]] from the [[Krish - Legends|Krish]] crimelord [[Gamgalon]].
+A **recorder**,[^FC-1] also called an **audiorecorder**, a **microrecorder**,[^CRO-2] or an **audio recording unit**,[^LFCG-3] was a device that could be used to capture sounds and replay them.[^FC-1] They could be installed on [[Droid - Legends|droids]].[^LFCG-3] [[Mara Jade Skywalker|Mara Jade]] used three recorders with [[Morodin - Legends|Morodin]] growls on them to rescue [[Talon Karrde]] from the [[Krish - Legends|Krish]] crimelord [[Gamgalon]].[^FC-1]
 
 ## Appearances
 
@@ -31,4 +32,11 @@ A **recorder**, also called **audiorecorder** and **microrecorder**, was a devic
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Zirtran's Anchor (article)|Zirtran's Anchor]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]]
+- *[[Living Force Campaign Guide]]* (as audio recording unit)
 - *[[Desperate Allies]]*
+
+## Notes and references
+
+[^FC-1]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[First Contact]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
+[^CRO-2]: *[[Cracken's Rebel Operatives]]*
+[^LFCG-3]: *[[Living Force Campaign Guide]]*

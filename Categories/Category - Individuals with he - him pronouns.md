@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7,915)
+## Pages in this category (7,922)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Deathfire'|"Deathfire"]]
@@ -1033,4 +1033,4 @@ In other languages
 - [[Byph]]
 - [[Byrco Hansid]]
 
-*…and 6,915 more — see this note's backlinks.*
+*…and 6,922 more — see this note's backlinks.*

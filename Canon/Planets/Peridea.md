@@ -3,8 +3,8 @@ title: "Peridea"
 aliases:
   - "Peridia"
 source: "https://starwars.fandom.com/wiki/Peridea"
-revision: 15817535
-archived: 2026-12-02
+revision: 15909318
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Extragalactic planets]]"
@@ -123,7 +123,7 @@ Baylan Skoll discovered the myths of Peridea's graveyards in the Jedi Archives
 
 Due to its [[Extragalactic|extragalactic]] location, much that was known about Peridea to the inhabitants of the galaxy came from legends and tales. One such tale was the [[Pathway to Peridea]], popular among the [[Youngling|Younglings]] of the [[Imperial Palace|Jedi Temple]] on [[Coruscant]] during the time when Baylan Skoll studied there. The tale of the Pathway described Peridea as a legendary planet outside of the main galaxy, which could be reached by following the Pathway starting from the planet [[Seatos]] on the [[Denab system]]. Skoll initially considered the stories to be mere children's tales,[^Part-2-4] however he eventually discovered the same legends on the [[Jedi Archives]]; there, Peridea was described as the end of the purrgils' last migration route, where they would go to pass away among their kind in a vast planetary "graveyard" ring.[^Part-6-1]
 
-Another legend about Peridea existed among the [[Nightsisters]] of [[Dathomir]]; it described the planet as the original home of their people, who rode the purrgil to travel between galaxies.[^Part-6-1] A [[Star map|star map]] depicting the route from Seatos to Peridea was constructed at some point long before the [[New Republic Era]] and hidden in the [[Nightsisters' Temple]] on [[Arcana]].[^Part-1-5] By combining the map and the [[Seatos reflex point|reflex point]] on the henge temple on Seatos, a Witch could activate a [[Holograph|holographic]] map which would give detailed instructions on how to reach Peridea, going as far as to provide usable [[Hyperspace|hyperspace]] coordinates.[^Part-2-4]
+Another legend about Peridea existed among the [[Nightsisters]] of [[Dathomir]]; it described the planet as the original home of their people, who rode the purrgil to travel between galaxies.[^Part-6-1] A [[Star map (2)|star map]] depicting the route from Seatos to Peridea was constructed at some point long before the [[New Republic Era]] and hidden in the [[Nightsisters' Temple]] on [[Arcana]].[^Part-1-5] By combining the map and the [[Seatos reflex point|reflex point]] on the henge temple on Seatos, a Witch could activate a [[Holograph|holographic]] map which would give detailed instructions on how to reach Peridea, going as far as to provide usable [[Hyperspace|hyperspace]] coordinates.[^Part-2-4]
 
 ### Ancient history
 
@@ -170,7 +170,7 @@ Morgan Elsbeth's forces constructed the *Eye of Sion* in secret over Seatos
 
 Following the end of the Civil War and the establishment of the [[New Republic]] in the place of the Galactic Empire, Morgan Elsbeth, having learned of Thrawn's fate by the Great Mothers' reaching out, began researching his possible whereabouts and actively working for his return. At some point around 9 ABY, her efforts caught the attention of former [[Jedi]] [[Padawan]] [[Ahsoka Tano]], who tracked her down to her hiding place in the village of [[Calodan]] on [[Corvus]] and, with the help of [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] apprehended her[^Chapter-13-13] to New Republic custody.[^Part-1-5] Unbeknownst to Tano, [[Morgan Elsbeth's forces|Elsbeth's forces]] had already concluded Thrawn's extragalactic location and began constructing a massive [[Hyperspace transport ring|hyperspace transport ring]], the *[[Eye of Sion]]*, to retrieve the Grand Admiral from his exile.[^Part-2-4]
 
-With Elsbeth herself swiftly [[Attack on the Vesper|rescued from captivity]] by mercenaries Baylan Skoll and his apprentice [[Shin Hati]],[^Part-1-5] and Hati taking possession of the Nightsister star map from Arcana,[^Part-2-4] Elsbeth's [[Star Navigator droid|Star Navigator droids]] interpolated the coordinates to Peridea and, following a brief [[Incident on Seatos|skirmish]] with Tano[^Part-4-14] successfully executed the jump through the [[Intergalactic void|intergalactic void]] to the legendary planet. Upon their arrival, they were greeted by the Great Mothers in the temple, and finally rendezvoused with Thrawn after his decades in exile. Meanwhile, Tano's Padawan [[Sabine Wren]], who had surrendered the star map to Skoll in exchange for passage to Peridea, discovered Bridger living as a nomad among the native Noti, and joined their clan.[^Part-6-1]
+With Elsbeth herself swiftly [[Attack on the Vesper|rescued from captivity]] by mercenaries Baylan Skoll and his apprentice [[Shin Hati]],[^Part-1-5] and Hati taking possession of the Nightsister star map from Arcana,[^Part-2-4] Elsbeth's [[Star Navigator droid|Star Navigator droids]] interpolated the coordinates to Peridea and, following a brief [[Incident on Seatos|skirmish]] with Tano[^Part-4-14] successfully executed the jump through the [[Intergalactic void (2)|intergalactic void]] to the legendary planet. Upon their arrival, they were greeted by the Great Mothers in the temple, and finally rendezvoused with Thrawn after his decades in exile. Meanwhile, Tano's Padawan [[Sabine Wren]], who had surrendered the star map to Skoll in exchange for passage to Peridea, discovered Bridger living as a nomad among the native Noti, and joined their clan.[^Part-6-1]
 
 #### Friends and enemies reunited
 
@@ -280,7 +280,7 @@ Peridea first appeared in the [[Disney+]] television series *[[Star Wars - Ahsok
 [^Date-9]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Part-7-10]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]"
 [^Born-Rebel-11]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Born to Rebel]]" — [[Star Wars Insider 227|*Star Wars Insider* 227]]
-[^Careful-Plan-12]: *[[Star Wars]]* UK ([@StarWarsUK](https://twitter.com/StarWarsUK)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWarsUK/status/1730889552955376043) on [[December 2]], [[2023]]): "Thrawn carefully planned his return from the depths of Peridea. Discover his intentions on @DisneyPlusUK." ([backup link](https://archive.ph/AaWDZ))
+[^Careful-Plan-12]: *[[Star Wars]]* UK ([@StarWarsUK](https://twitter.com/StarWarsUK)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWarsUK/status/1730889552955376043) on [[December 2]], [[2023]]): "Thrawn carefully planned his return from the depths of Peridea. Discover his intentions on @DisneyPlusUK." ([backup link](https://megalodon.jp/2026-1130-2351-44/https://x.com:443/StarWarsUK/status/1730889552955376043))
 [^Chapter-13-13]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 13 - The Jedi|Chapter 13: The Jedi]]"
 [^Part-4-14]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Four - Fallen Jedi|Part Four: Fallen Jedi]]"
 [^2018-Zahn-Interview-15]: [Timothy Zahn Full Interview – Dragon Con 2018](https://www.youtube.com/watch?v=GYUk_LmQKz4) on the [Star Wars Explained](https://www.youtube.com/@StarWarsExplained) [YouTube channel](https://www.youtube.com/@StarWarsExplained) ([[September 8]], [[2018]]) ([backup link](https://web.archive.org/web/20200116163911/https://www.youtube.com/watch?v=GYUk_LmQKz4))
@@ -289,7 +289,7 @@ Peridea first appeared in the [[Disney+]] television series *[[Star Wars - Ahsok
 
 ## External links
 
-- *[[Star Wars]]* UK ([@StarWarsUK](https://twitter.com/StarWarsUK)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWarsUK/status/1730889552955376043) on [[December 2]], [[2023]]): "Thrawn carefully planned his return from the depths of Peridea. Discover his intentions on @DisneyPlusUK." ([backup link](https://archive.ph/AaWDZ))
+- *[[Star Wars]]* UK ([@StarWarsUK](https://twitter.com/StarWarsUK)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWarsUK/status/1730889552955376043) on [[December 2]], [[2023]]): "Thrawn carefully planned his return from the depths of Peridea. Discover his intentions on @DisneyPlusUK." ([backup link](https://megalodon.jp/2026-1130-2351-44/https://x.com:443/StarWarsUK/status/1730889552955376043))
 
 In other languages
 
@@ -303,4 +303,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9F%D0%B5%D1%80%D1%96%D0%B4%D1%96%D0%B0)
 
 - Related categories:
-- Peridea locations
+- [[Category - Peridea locations|Peridea locations]]

@@ -1,13 +1,12 @@
 ---
 title: "Spybot"
 source: "https://starwars.fandom.com/wiki/Spybot"
-revision: 15904807
-archived: 2026-12-21
+revision: 15907339
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with he - him pronouns]]"
   - "[[Category - Droids with unspecified gender programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Shadow Collective members]]"
   - "[[Category - Spy droids]]"
 class:

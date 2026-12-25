@@ -4,8 +4,8 @@ aliases:
   - "Fissona"
   - "Fisonna"
 source: "https://starwars.fandom.com/wiki/Fissona"
-revision: 15906108
-archived: 2026-12-21
+revision: 15909546
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin residents]]"
   - "[[Category - Legends articles]]"
@@ -23,7 +23,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Cularin - Legends\|Cularin]][^LFCG-1] |
-> | Born | [[40 BBY - Legends\|40 BBY]][^Birth-2] |
+> | Born | [[40 BBY - Legends\|40 BBY]][^Date-2] |
 > | **Descriptive information** | |
 > | Species | [[Tarasin]][^LFCG-1] |
 > | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
@@ -43,4 +43,4 @@ Fissona had very good control of his color-changing ability. He always wore roug
 ## Notes and references
 
 [^LFCG-1]: *[[Living Force Campaign Guide]]*
-[^Birth-2]: The events of the *[[Living Force Campaign Guide]]* take place one [[Standard year|year]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] per ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. Fissona is stated to be nine years old, giving a birthdate of [[40 BBY - Legends|40 BBY]].
+[^Date-2]: The *[[Living Force Campaign Guide]]* is set one [[Standard year - Legends|year]] after the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. *[[The New Essential Chronology]]* dates [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] to the year [[32 BBY - Legends|32 BBY]], giving a date of [[31 BBY - Legends|31 BBY]]. Fissona is stated to be nine years old, giving a birthdate of [[40 BBY - Legends|40 BBY]].

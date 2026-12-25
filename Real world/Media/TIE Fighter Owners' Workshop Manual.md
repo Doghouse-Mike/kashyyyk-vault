@@ -5,8 +5,8 @@ aliases:
   - "TFOWM"
   - "TIE Fighter Owner's Workshop Manual"
 source: "https://starwars.fandom.com/wiki/TIE_Fighter_Owners'_Workshop_Manual"
-revision: 15824848
-archived: 2026-12-03
+revision: 15909126
+archived: 2026-12-25
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon in-universe reference books]]"
@@ -71,7 +71,7 @@ Characters
 
 Droid models
 
-| - [[Astromech droid]]   - [[R2-series astromech droid]]     - [[R2-Q5]] (Picture only)   - [[R4 astromech droid]] - [[Battle droid]] (Indirect mention only) - [[Maintenance droid\|Repair droid]]   - [[MSE series]]     - [[MSE-6 series repair droid]] (Picture only) |
+| - [[Astromech droid]]   - [[R2-series astromech droid]]     - [[R2-Q5]] (Picture only)   - [[R4-series astromech droid\|R4 astromech droid]] - [[Battle droid]] (Indirect mention only) - [[Maintenance droid\|Repair droid]]   - [[MSE series]]     - [[MSE-6 series repair droid]] (Picture only) |
 | --- |
 
 Events
@@ -121,5 +121,5 @@ Miscellanea
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/TIE_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%9C%E1%83%9D%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/TIE_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D)
 - [polski](https://www.ossus.pl/biblioteka/TIE_Fighter_Owners%27_Workshop_Manual)

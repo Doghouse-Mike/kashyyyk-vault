@@ -4,8 +4,8 @@ aliases:
   - "R-3PO/Legends"
   - "Ar-Threepio"
 source: "https://starwars.fandom.com/wiki/R-3PO/Legends"
-revision: 15890183
-archived: 2026-12-21
+revision: 15909472
+archived: 2026-12-25
 categories:
   - "[[Category - 3PO-series protocol droids]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"
@@ -116,6 +116,7 @@ A discrepancy exists regarding the exact presentation of R-3PO's tattoo. The *Ho
 
    "[[Toy Box]]" — [[Star Wars Insider 72|*Star Wars Insider* 72]]
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] ('04 Basic Figure: [#02: R-3PO (Hoth Evacuation)](https://www.rebelscum.com/sw0402r3po.asp))  ([backup link](https://web.archive.org/web/20230326113028/https://www.rebelscum.com/sw0402r3po.asp))
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in Echo Base - The Unsung Rebels of the Battle of Hoth|Who's Who in Echo Base: The Unsung Rebels of the Battle of Hoth]]" — [[Star Wars Insider 74|*Star Wars Insider* 74]]

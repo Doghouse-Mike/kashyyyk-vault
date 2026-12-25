@@ -3,8 +3,8 @@ title: "Atzerri/Legends"
 aliases:
   - "Atzerri/Legends"
 source: "https://starwars.fandom.com/wiki/Atzerri/Legends"
-revision: 15794712
-archived: 2026-12-02
+revision: 15908109
+archived: 2026-12-25
 categories:
   - "[[Category - Confederation planets]]"
   - "[[Category - Galactic Alliance planets]]"
@@ -149,7 +149,7 @@ During the [[Second Galactic Civil War|Confederation-Galactic Alliance War]], At
 - [[Blood Ties 3|*Blood Ties* 3]]
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
 - *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
-- ![SWAJsmall|47](https://static.wikia.nocookie.net/starwars/images/e/ee/SWAJsmall.jpg/revision/latest/scale-to-width-down/800)
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[The Great Herdship Heist]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]] (Mentioned only)
 - *[[Shield of Lies]]* (First appearance)
@@ -169,6 +169,12 @@ During the [[Second Galactic Civil War|Confederation-Galactic Alliance War]], At
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 119|*Star Wars Insider* 119]] (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]] (Picture only)
 - *[[The Essential Reader's Companion]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
@@ -194,4 +200,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Atzerri)
 
 - Related categories:
-- Atzerri locations
+- [[Category - Atzerri locations|Atzerri locations]]

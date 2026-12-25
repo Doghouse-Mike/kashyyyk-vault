@@ -1,11 +1,11 @@
 ---
 title: "Thisspiasian warrior-monk"
 source: "https://starwars.fandom.com/wiki/Thisspiasian_warrior-monk"
-revision: 15533639
-archived: 2026-12-03
+revision: 15907103
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
 affiliation:
   - "[[Blood Monarchy]]"
   - "[[Galactic Republic]]"

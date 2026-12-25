@@ -3,8 +3,8 @@ title: "Dolva Prime/Legends"
 aliases:
   - "Dolva Prime/Legends"
 source: "https://starwars.fandom.com/wiki/Dolva_Prime/Legends"
-revision: 15098131
-archived: 2026-12-02
+revision: 15908095
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-16]]"
@@ -63,6 +63,12 @@ tags:
 ## Appearances
 
 - *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]* (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First pictured)
 
 ## Notes and references
 

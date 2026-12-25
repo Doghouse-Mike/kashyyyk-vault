@@ -1,10 +1,10 @@
 ---
 title: "Skytalkers"
 source: "https://starwars.fandom.com/wiki/Skytalkers"
-revision: 15628215
-archived: 2026-12-03
+revision: 15908034
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 kind: "Companies"
 tags:
   - fandom/starwars
@@ -40,7 +40,7 @@ Skytalkers was a host on the Podcast Stage at [[Celebration Chicago]],[^Email-1]
 
 - [Official website](https://skytalkers.com) ([backup link](https://web.archive.org/web/20241203044506/https://skytalkers.com))
 - [Skytalkers Podcast](https://podcasts.apple.com/us/podcast/skytalkers/id1197909615) on [Apple Podcasts](https://www.apple.com/) ([backup link](https://web.archive.org/web/20241011130342/https://podcasts.apple.com/us/podcast/skytalkers/id1197909615))
-- Skytalkers ([@skytalkers.bsky.social](https://bsky.app/profile/skytalkers.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://ghostarchive.org/archive/KEKCY))
+- Skytalkers ([@skytalkers.bsky.social](https://bsky.app/profile/skytalkers.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://ghostarchive.org/archive/KEKCY))
 - Skytalkers Podcast ([@skytalkerspod](https://www.facebook.com/skytalkerspod)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://web.archive.org/web/20241011130548/https://www.facebook.com/skytalkerspod))
 - Skytalkers ✨ Star Wars Podcast ([@skytalkerspodcast](https://instagram.com/skytalkerspodcast)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1103-1354-29/https://www.instagram.com:443/skytalkerspodcast))
 - [Skytalkers](https://open.spotify.com/show/7BM7ob41TeHpM91ukjfu3j) on [Spotify](https://en.wikipedia.org/wiki/Spotify) ([backup link](https://web.archive.org/web/20241011130340/https://open.spotify.com/show/7BM7ob41TeHpM91ukjfu3j))

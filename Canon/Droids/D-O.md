@@ -3,8 +3,8 @@ title: "D-O"
 aliases:
   - "D-0"
 source: "https://starwars.fandom.com/wiki/D-O"
-revision: 15819171
-archived: 2026-12-02
+revision: 15907293
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Custom-built droids]]"
@@ -12,7 +12,6 @@ categories:
   - "[[Category - Droids of the Sith]]"
   - "[[Category - Droids with he - him pronouns]]"
   - "[[Category - Droids with masculine programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Personnel of the Sith Eternal]]"
 affiliation:
   - "[[Sith Eternal]]"

@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (433)
+## Pages in this category (434)
 
 - [['Longshot' fire-control system|"Longshot" fire-control system]]
 - [['Pheromone Zone' Generator|"Pheromone Zone" Generator]]
@@ -166,6 +166,7 @@ In other languages
 - [[Disrupter box]]
 - [[Docking clamp]]
 - [[Door annunciator]]
+- [[Door scanner]]
 - [[Dream sucking device]]
 - [[Droid deactivator]]
 - [[Droid vision phoropter]]

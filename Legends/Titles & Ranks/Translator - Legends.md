@@ -5,8 +5,8 @@ aliases:
   - "Interpreter"
   - "Khan chita"
 source: "https://starwars.fandom.com/wiki/Translator/Legends"
-revision: 15774309
-archived: 2026-12-03
+revision: 15907289
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Linguistic occupations]]"
@@ -44,17 +44,15 @@ tags:
 - *[[The Black Sands of Socorro]]*
 - *[[The Essential Guide to Droids]]* (as interpreter)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Enhanced Jabba's Palace]]* Card: [See-Threepio](https://res.starwarsccg.org/cardlists/images/starwars/EnhancedJabbasPalace-Light/large/seethreepio.gif) ([backup link](https://web.archive.org/web/20210825213924/https://res.starwarsccg.org/cardlists/images/starwars/EnhancedJabbasPalace-Light/large/seethreepio.gif))
+- *[[Living Force Campaign Guide]]*
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - [We Don't Need That Scum](https://web.archive.org/web/20090603071210/http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) is defunct) (as translator)
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Lure of the Dark Side]]* Card: [4-LOM](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/lure-of-the-dark-side/4-lom-lure-of-the-dark-side-106-3)  ([backup link](https://web.archive.org/web/20220811082343/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/lure-of-the-dark-side/4-lom-lure-of-the-dark-side-106-3))
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [C-3PO](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★★))
-
-   [C-3PO (See-Threepio)](https://web.archive.org/web/20140106030507/http://starwars.com/explore/encyclopedia/characters/c3po) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c3po) is defunct)
-
-   [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (as "translator")
-
-   [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct) (as "translator")
+- [C-3PO (See-Threepio)](https://web.archive.org/web/20140106030507/http://starwars.com/explore/encyclopedia/characters/c3po) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/c3po) is defunct)
+- [Padmé Amidala](https://web.archive.org/web/20140608034201/http://starwars.com/explore/encyclopedia/characters/padmeamidala) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/padmeamidala) is defunct) (as "translator")
+- [Talz](https://web.archive.org/web/20140108203549/http://starwars.com/explore/encyclopedia/groups/talz) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/talz) is defunct) (as "translator")
 - [[Stay on Target (sourcebook)|*Stay on Target*]]
 - *[[Desperate Allies]]*
 
@@ -63,4 +61,4 @@ tags:
 [^Episode-4-1]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 
 - Related categories:
-- Translators and interpreters
+- [[Category - Translators and interpreters|Translators and interpreters]]

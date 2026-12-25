@@ -3,8 +3,8 @@ title: "Episode 10 (Grogu Cutest In The Galaxy)"
 aliases:
   - "Episode 10"
 source: "https://starwars.fandom.com/wiki/Episode_10_(Grogu_Cutest_In_The_Galaxy)"
-revision: 15790830
-archived: 2026-12-02
+revision: 15909216
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -25,8 +25,8 @@ tags:
 > | Air date | [[June 24]], [[2025]][^Instagram-1] |
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
-> | Prior episode | "[[Grogu's Jedi training gets interrupted\|Episode 9]]" |
-> | Next episode | "[[Grogu gets a tummy ache during a space chase\|Episode 11]]" |
+> | Prior episode | "[[Grogu's Jedi training gets interrupted]]" |
+> | Next episode | "[[Grogu gets a tummy ache during a space chase]]" |
 
 The **tenth episode** of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[June 24]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels).[^Instagram-1]
 

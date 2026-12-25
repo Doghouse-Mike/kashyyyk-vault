@@ -42,6 +42,7 @@ tags:
 > **Fauna:** [[Sagcatcher]], [[Scatalpen - Legends]]  
 
 > [!info] People & power
+> **Population:** 100–500 million (c. 25 ABY)  
 > **Other species:** Aleena  
 > **Languages:** [[Aleena (language) - Legends]]  
 > **Affiliation:** [[Galactic Republic - Legends]]  

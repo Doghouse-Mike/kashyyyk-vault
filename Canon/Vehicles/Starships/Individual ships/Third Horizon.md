@@ -1,8 +1,8 @@
 ---
 title: "Third Horizon"
 source: "https://starwars.fandom.com/wiki/Third_Horizon"
-revision: 15450201
-archived: 2026-12-03
+revision: 15909536
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Emissary-class Republic Cruisers]]"
@@ -18,6 +18,7 @@ shielding:
 armament:
   - "Laser batteries"
   - "External missile batteries"
+  - "Tractor beam"
 complement:
   - "Jedi Vectors"
   - "Longbeam cruisers (28)"
@@ -41,7 +42,7 @@ tags:
 > | Hyperdrive system | [[Hyperdrive\|Equipped]][^Light-of-the-Jedi-1] |
 > | Shielding | [[Deflector shield\|Equipped]][^Light-of-the-Jedi-1] |
 > | Sensor systems | [[Sensor\|Equipped]][^Light-of-the-Jedi-1] |
-> | Armament | • [[Laser]] batteries[^Light-of-the-Jedi-1]<br>• External [[Missile\|missile]] batteries[^Trials-of-the-Jedi-2] |
+> | Armament | • [[Laser]] batteries[^Light-of-the-Jedi-1]<br>• External [[Missile\|missile]] batteries[^Trials-of-the-Jedi-2]<br>• [[Tractor beam]][^Temptation-of-the-Force-3] |
 > | Complement | • [[Jedi Vector\|Jedi Vectors]][^Light-of-the-Jedi-1]<br>• [[Longbeam-class corvette\|Longbeam cruisers]] (28)[^Light-of-the-Jedi-1] |
 > | **Usage** | |
 > | Affiliation | • [[Galactic Republic]][^Light-of-the-Jedi-1]<br>• [[Republic Defense Coalition]][^Light-of-the-Jedi-1] |
@@ -57,9 +58,9 @@ During the [[Nihil conflict]], the *Third Horizon* was modified with new systems
 
 Commanded by [[Admiral]] [[Pevel Kronara]], the [[Cruiser|cruiser]] was part of the small peacekeeping [[Fleet|fleet]] maintained by the [[Republic Defense Coalition]]. When the [[Hetzal system]] was threatened by [[Hyperspace anomaly|hyperspace anomalies]] and sent out a [[Distress signal|distress signal]], the *Third Horizon* was sent by the Republic and the [[Jedi Order]] to save the [[Star system|star system]], with the effort being led by [[Jedi Master]] [[Avar Kriss]]. When Kriss determined that a large container of liquid [[Tibanna|tibanna]] was heading towards an [[R-class]] star, which would destroy the system, she left the *Third Horizon* to rally the Jedi to move the container with [[The Force|the Force]]. After refugees were loaded into the ship's hangar, Admiral Kronara took off to leave the system in case the Jedi failed.[^Light-of-the-Jedi-1]
 
-Nine months after the [[Destruction of Starlight Beacon]], Jedi Master [[Pra-Tre Veter]] and [[Jedi Knight|Jedi Knights]] [[Bell Zettifar]] and [[Burryaga Agaburry]] attended a meeting onboard *Third Horizon* where they were briefed on a [[Mission to the edge of the Stormwall|mission]] to [[Asternin]].[^SOS3-3]
+Nine months after the [[Destruction of Starlight Beacon]], Jedi Master [[Pra-Tre Veter]] and [[Jedi Knight|Jedi Knights]] [[Bell Zettifar]] and [[Burryaga Agaburry]] attended a meeting onboard *Third Horizon* where they were briefed on a [[Mission to the edge of the Stormwall|mission]] to [[Asternin]].[^SOS3-4]
 
-The ship was present on [[Eriadu]] during the [[Battle of Eriadu]].[^Fear-of-the-Jedi-3-4]
+The ship was present on [[Eriadu]] during the [[Battle of Eriadu]].[^Fear-of-the-Jedi-3-5]
 
 ## Appearances
 
@@ -87,8 +88,9 @@ The ship was present on [[Eriadu]] during the [[Battle of Eriadu]].[^Fear-of-the
 
 [^Light-of-the-Jedi-1]: *[[The High Republic - Light of the Jedi|The High Republic: Light of the Jedi]]*
 [^Trials-of-the-Jedi-2]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
-[^SOS3-3]: [[The High Republic – Shadows of Starlight 3|*The High Republic – Shadows of Starlight* 3]]
-[^Fear-of-the-Jedi-3-4]: [[The High Republic – Fear of the Jedi 3|*The High Republic – Fear of the Jedi* 3]]
+[^Temptation-of-the-Force-3]: *[[The High Republic - Temptation of the Force|The High Republic: Temptation of the Force]]*
+[^SOS3-4]: [[The High Republic – Shadows of Starlight 3|*The High Republic – Shadows of Starlight* 3]]
+[^Fear-of-the-Jedi-3-5]: [[The High Republic – Fear of the Jedi 3|*The High Republic – Fear of the Jedi* 3]]
 
 In other languages
 

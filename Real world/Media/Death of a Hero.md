@@ -3,8 +3,8 @@ title: "Death of a Hero"
 aliases:
   - "NorthCoast Roleplaying"
 source: "https://starwars.fandom.com/wiki/Death_of_a_Hero"
-revision: 15194696
-archived: 2026-12-02
+revision: 15909497
+archived: 2026-12-25
 categories:
   - "[[Category - 1989 miscellaneous releases]]"
   - "[[Category - Space Gamer - Fantasy Gamer adventures]]"
@@ -39,26 +39,41 @@ tags:
 
 Characters
 
-| - Muc Luck[^SGV2N1-1] - M'ass Straka[^SGV2N1-1] - Commander Stockwell[^SGV2N1-1] |
+| - [[John Comfield]] (First appearance) - [[Muc Luck]] (First appearance) - [[Stockwell]] (First appearance) - [[M'ass Straka]] (First appearance) |
 | --- |
 
 Organisms
 
-| - Google Bees[^NCRP5-3] - Hafran[^NCRP5-3] - Moofa[^NCRP5-3] |
+| - Google Bees (Cut content)[^NCRP5-3] - Hafran (Cut content)[^NCRP5-3] - Moofa (Cut content)[^NCRP5-3] |
 | --- |
 
 Locations
 
-| - [[Jeareh system]]   - Jeareh[^SGV2N1-1] - [[Kotchi system]]   - Kotchi[^SGV2N1-1] - [[Marshellon system]]   - Marshellon[^SGV2N1-1] |
+| - [[Jeareh system]] (First appearance)   - [[Jeareh]] (First appearance)     - [[Jeareh Central]] (First appearance)     - [[Stockwell's Base]] (First appearance) - [[Kotchi system]] (First appearance)   - [[Kotchi]] (First appearance) - [[Marshellon system]] (First appearance)   - [[Marshellon]] (First appearance)     - [[Forest Trail]] (First appearance)     - [[Port of Marshellon]] (First appearance)     - [[Temple of Breen]] (First appearance) |
+| --- |
+
+Organizations and titles
+
+| - [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]]   - [[Captain - Legends\|Captain]]   - [[Commander - Legends\|Commander]] - [[Bounty hunter - Legends\|Bounty hunter]] - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Stormtrooper - Legends\|Stormtrooper]] |
 | --- |
 
 Sentient species
 
-| - Jvava[^SGV2N1-1] |
+| - [[Jvava]] (First appearance) |
+| --- |
+
+Weapons and technology
+
+| - [[Blaster - Legends\|Blaster]] - [[Stones of Braan]] (First mentioned) |
+| --- |
+
+Miscellanea
+
+| - [[City - Legends\|City]] - [[Color - Legends\|Color]] - [[The Force - Legends\|The Force]] (Mentioned only) - [[Forest - Legends\|Forest]] - [[Gender - Legends\|Gender]] - [[Hair - Legends\|Hair]] - [[Mountain - Legends\|Mountain]] - [[Planet - Legends\|Planet]] - [[Swamp - Legends\|Swamp]] |
 | --- |
 
 ## Notes and references
 
 [^SGV2N1-1]: ![SpaceGamerCite|67](https://static.wikia.nocookie.net/starwars/images/b/bc/SpaceGamerCite.png/revision/latest/scale-to-width-down/800) "**Death of a Hero**" — *Space Gamer/Fantasy Gamer* Volume 2, Number 1 ([[List of unlicensed sources|Unlicensed]])
 [^VSF13-2]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]] (source) ([[List of unlicensed sources|Unlicensed]])
-[^NCRP5-3]: *NorthCoast RolePlaying* 5 *(Cut content)*
+[^NCRP5-3]: *NorthCoast RolePlaying* 5

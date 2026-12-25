@@ -3,8 +3,8 @@ title: "Star Wars Insider 237"
 aliases:
   - "Insider 237"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_237"
-revision: 15578719
-archived: 2026-12-03
+revision: 15907973
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -54,13 +54,13 @@ tags:
 ### Articles
 
 - "[[The Definitive Jedi Text - Four Decades of Star Wars Insider|The Definitive Jedi Text: Four Decades of *Star Wars Insider*]]"
-- "Kathleen Kennedy: The End Reel"
-- "*Star Wars: The Mandalorian and Grogu*: Strap In!"
+- "[[Kathleen Kennedy - The End Reel|Kathleen Kennedy: The End Reel]]"
+- "[[Star Wars - The Mandalorian and Grogu - Strap In!|*Star Wars: The Mandalorian and Grogu*: Strap In!]]"
 - "[[The Insider's Insider|The Insider's *Insider*]]"
-- "Cut to the Chase"
-- "The SFXperience"
-- "The Making of Maul"
-- "Everything but the Movie: *Star Wars: Shadows of the Empire* 30th Anniversary"
+- "[[Cut to the Chase (Star Wars Insider 237)|Cut to the Chase]]"
+- "[[The SFXperience]]"
+- "[[The Making of Maul (Star Wars Insider 237)|The Making of Maul]]"
+- "[[Everything but the Movie - Star Wars - Shadows of the Empire 30th Anniversary|Everything but the Movie: *Star Wars: Shadows of the Empire* 30th Anniversary]]"
 - "[[Galactic Tales - Another Face in the Crowd|Galactic Tales: Another Face in the Crowd]]"
 
 ### Departments
@@ -71,7 +71,7 @@ tags:
 - "[[A Certain Point of View (department)|A Certain Point of View]]"
 - "[[Worldwide]]"
 - "[[Jedi Master's Quiz]]"
-- "Afterword"
+- "[[Afterword]]"
 
 ## Development
 

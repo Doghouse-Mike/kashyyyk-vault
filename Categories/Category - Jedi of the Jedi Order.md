@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (168)
+## Pages in this category (169)
 
 - [[Ahmar]]
 - [[Aida Forte's Jedi Master]]
@@ -84,6 +84,7 @@ In other languages
 - [[Lah Kara]]
 - [[Lahzar]]
 - [[Larad Noon]]
+- [[Lokan]]
 - [[Lokan's apprentice]]
 - [[Ma-Dok Risto]]
 - [[Mari-Elan Nora]]

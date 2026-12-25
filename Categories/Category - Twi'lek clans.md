@@ -35,7 +35,7 @@ In other languages
 - [[Clan Secura]]
 - [[Clan Shak]]
 - [[Clan Tarkona]]
-- [[Daedala Family]]
+- [[Daedala family]]
 - [[Dira Clan]]
 - [[Drave's clan]]
 - [[Fortuna family]]

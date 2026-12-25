@@ -4,8 +4,8 @@ aliases:
   - "Episode 15"
   - "Episode 15 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_meets_The_Mandalorian"
-revision: 15879961
-archived: 2026-12-02
+revision: 15909212
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -26,9 +26,9 @@ tags:
 > | Air date | [[November 26]], [[2025]][^Instagram-1] |
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
-> | Prior episode | "[[Episode 14 (Grogu Cutest In The Galaxy)\|Episode 14]]" |
+> | Prior episode | "[[Hey there Grogu]]" |
 
-"**Grogu meets The Mandalorian**"[^YouTube-3] is the fifteen episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[November 26]], [[2025]]. The final episode, it was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
+"**Grogu meets The Mandalorian**"[^YouTube-3] is the fifteen and final episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[November 26]], [[2025]]. The final episode, it was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
 
 ## Official description
 

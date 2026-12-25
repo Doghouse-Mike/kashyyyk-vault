@@ -3,8 +3,8 @@ title: "Fishing/Legends"
 aliases:
   - "Fishing/Legends"
 source: "https://starwars.fandom.com/wiki/Fishing/Legends"
-revision: 15766914
-archived: 2026-12-02
+revision: 15907640
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sports]]"
@@ -70,6 +70,7 @@ Fishing was also one of the skills taught to [[Wookiee - Legends|Wookiee]] colon
 - *[[Alien Encounters]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Suns of Fortune]]*
@@ -90,4 +91,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Pesca/Leyendas)
 
 - Related categories:
-- Fishing
+- [[Category - Fishing|Fishing]]

@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Category - Redirects from abbreviations|Category:Redirects from abbreviations]]
 - [[Category - Redirects from aliases, nicknames, and pseudonyms|Category:Redirects from aliases, nicknames, and pseudonyms]]
@@ -34,4 +34,5 @@ In other languages
 - [[Category - Redirects from randomly generated NPC names|Category:Redirects from randomly generated NPC names]]
 - [[Category - Redirects from shortcuts|Category:Redirects from shortcuts]]
 - [[Category - Redirects from singular|Category:Redirects from singular]]
+- [[Category - Redirects to disambiguation pages|Category:Redirects to disambiguation pages]]
 - [[Category - Soft redirects|Category:Soft redirects]]

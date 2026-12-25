@@ -5,8 +5,8 @@ aliases:
   - "LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past"
   - "Pieces of the Past"
 source: "https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Rebuild_the_Galaxy_-_Pieces_of_the_Past"
-revision: 15833463
-archived: 2026-12-02
+revision: 15908484
+archived: 2026-12-25
 categories:
   - "[[Category - Animated television series]]"
   - "[[Category - Non-canon media]]"
@@ -51,6 +51,10 @@ On August 14, 2025, [[StarWars.com]] confirmed that [[Anthony Daniels]] would be
 The official trailer was released on [[August 14]], 2025.[^Official-Trailer-6][^Giant-Chewbacca-5] On [[September 4]], a second trailer featuring [[Revan]] and [[Obi-Wan Kenobi]] was released.[^Darth-Revan-7]
 
 The series premiered on Disney+ on September 19, 2025.[^Announcement-1]
+
+### Accolades
+
+On [[December 11]], [[2026]], the series' [[Part Four (Pieces of the Past)|fourth episode]] was nominated for Outstanding Sound Mixing and Sound Editing for a Children's or Young Teen Animated Program for the 5th Annual Children & Family Emmy Awards, which is scheduled to take place on [[March 23]], [[2027]].[^Burns-Dec-11-2026-8]
 
 ## Media
 
@@ -99,6 +103,7 @@ Official pre-release poster
 [^Giant-Chewbacca-5]: [A Giant Chewbacca Joins the Fight in New *LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past* Trailer](https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250815151735/https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-trailer))
 [^Official-Trailer-6]: [LEGO Star Wars: Rebuild the Galaxy: Pieces of the Pasy |Official Trailer | Disney+](https://www.youtube.com/watch?v=rr2UMWHgNqk) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250814162144/https://www.youtube.com/watch?v=rr2UMWHgNqk))
 [^Darth-Revan-7]: [LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past | Meet Darth Revan](https://www.youtube.com/watch?v=xnXFmyCiWp8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250904214842/https://www.youtube.com/watch?v=xnXFmyCiWp8))
+[^Burns-Dec-11-2026-8]: [Nominations for LEGO Star Wars: Rebuild the Galaxy and Young Jedi Adventures at Children's and Family Emmy Awards](https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards/) by James Burns on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20261223124246/https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards/))
 
 ## External links
 
@@ -109,4 +114,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/LEGO-%E1%83%A1_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%90%E1%83%A6%E1%83%90%E1%83%93%E1%83%92%E1%83%98%E1%83%9C%E1%83%94_%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%90:_%E1%83%AC%E1%83%90%E1%83%A0%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9C%E1%83%90%E1%83%AC%E1%83%98%E1%83%9A%E1%83%94%E1%83%91%E1%83%98)
 
 - Related categories:
-- LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past
+- [[Category - LEGO Star Wars - Rebuild the Galaxy - Pieces of the Past|LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past]]

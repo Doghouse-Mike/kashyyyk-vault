@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (524)
+## Pages in this category (526)
 
 - [['Living treasure'|"Living treasure"]]
 - [[Abesmi'jar]]
@@ -218,6 +218,7 @@ In other languages
 - [[Havac]]
 - [[Head Chef]]
 - [[Head Elder]]
+- [[Head Manager]]
 - [[Headman]]
 - [[Herd-mother]]
 - [[Hero of Tatooine]]
@@ -390,6 +391,7 @@ In other languages
 - [[Procurator of Justice]]
 - [[Project Coordinator]]
 - [[Project Engineer]]
+- [[Property manager]]
 - [[Protectorate (title)]]
 - [[Provost]]
 - [[Quality Assurance Investigator]]

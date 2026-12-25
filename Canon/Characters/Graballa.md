@@ -1,8 +1,8 @@
 ---
 title: "Graballa"
 source: "https://starwars.fandom.com/wiki/Graballa"
-revision: 15906377
-archived: 2026-12-21
+revision: 15906963
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -21,6 +21,8 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Hutt]][^Droidography-1] |
+> | **Family information** | |
+> | Family | [[Desilijic]][^Insider-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Hutt Clan]][^Insider-2] |
 

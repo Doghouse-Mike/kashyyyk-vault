@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (856)
+## Pages in this category (857)
 
 - [[Ab'Ugartte]]
 - [[Abron Mar's species]]
@@ -259,6 +259,7 @@ In other languages
 - [[Jodi's species]]
 - [[Judd's species]]
 - [[Jumurra]]
+- [[Jvava]]
 - [[K'Armyn Viraxo's species]]
 - [[K'Jtari - Legends|K'Jtari/Legends]]
 - [[Ka'aa]]

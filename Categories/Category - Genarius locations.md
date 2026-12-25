@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (45)
 
 - [[Air Avab]]
 - [[Apru Del]]
@@ -41,6 +41,7 @@ In other languages
 - [[Elso Magua]]
 - [[Falling Rodian]]
 - [[Five Star Entertainment]]
+- [[Floating city (2)|Floating city]]
 - [[Friz Harammel]]
 - [[Fuzzy's]]
 - [[Grande Game]]
@@ -48,6 +49,8 @@ In other languages
 - [[Hylios]]
 - [[Ipsus]]
 - [[Jedi Enclave (Genarius)]]
+- [[Line One]]
+- [[Line Two]]
 - [[Night Imperial]]
 - [[Nub Saar]]
 - [[Oluna Biqua]]

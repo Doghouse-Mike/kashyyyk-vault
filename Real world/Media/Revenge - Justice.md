@@ -4,8 +4,8 @@ aliases:
   - "Revenge / Justice"
   - "Revenge/Justice"
 source: "https://starwars.fandom.com/wiki/Revenge_/_Justice"
-revision: 15791686
-archived: 2026-12-03
+revision: 15909204
+archived: 2026-12-25
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -72,7 +72,7 @@ While concocting a drink, Qimir says that everyone has a weakness. The Jedi just
 
 ### Reflections
 
-Aboard the Jedi starship, Osha introduces her PIP droid to Master Sol. When Sol asks what is the droid, Osha attempts to explain that she was trying to sync the droid to his ship in order to gauge the vessel's fuel levels. Sol however is asking about her tattoo. Osha explains that she got in in [[Corporate Sector|CorpSec]] during a crazy night with some of her Meknek crew. When Osha remarks that he wouldn't have approved of her tattoo, Sol says it is not his business. He asks Osha if she believes that Mae was behind Indara's murder. Osha thinks this is the only plausible explanation despite both of them seemingly seeing Mae perish.
+Aboard the Jedi starship, Osha introduces her PIP droid to Master Sol. When Sol asks what is the droid, Osha attempts to explain that she was trying to sync the droid to his ship in order to gauge the vessel's fuel levels. Sol however is asking about her tattoo. Osha explains that she got in in [[Corporate Sector|CorpSec]] during a crazy night with some of her Meknek crew. When Osha remarks that he would not have approved of her tattoo, Sol says it is not his business. He asks Osha if she believes that Mae was behind Indara's murder. Osha thinks this is the only plausible explanation despite both of them seemingly seeing Mae perish.
 
 Osha reassures Sol that what happened that night on [[Brendok]] was not his fault. Sol replies that he has also made peace with the tragic events on Brendok. Osha accepts that Sol had been trying to teach her to make peace with the past but that she was not a very good student. Sol responds that perhaps he was not a very good teacher. Over the intercom, Fandar tells them that the are approaching Olega.
 
@@ -118,7 +118,7 @@ Following the unsuccessful capture attempt, Master Sol contacts Master Rwo via [
 
 The following day, Mae confronts Qimir for selling her out to the Jedi. Qimir says that he can make amends by getting them out of the city to the planet [[Khofar]]. He explains that it is the forest retreat where the Wookiee Jedi Kelnacca lives. Mae tells Qimir that Osha is alive. The two then flee just as they are spotted by the local Jedi.
 
-On the forest world of Khofar, two scavengers stumble upon what appears to be a crashed [[Starship|starship]]. They intend to salvage a [[Hyperdrive|hyperdrive]]. One of them spots a sign in an unfamiliar language but the other doesn't know. The two scavengers are confronted by Kelnacca who uses the Force to seize their [[Blaster|blaster]] and break it apart with his bare arms. The two scavengers flee as the Wookiee approaches his dwelling, which is made from starship parts built into a tree.
+On the forest world of Khofar, two scavengers stumble upon what appears to be a crashed [[Starship|starship]]. They intend to salvage a [[Hyperdrive|hyperdrive]]. One of them spots a sign in an unfamiliar language but the other does not know. The two scavengers are confronted by Kelnacca who uses the Force to seize their [[Blaster|blaster]] and break it apart with his bare arms. The two scavengers flee as the Wookiee approaches his dwelling, which is made from starship parts built into a tree.
 
 ## Credits
 

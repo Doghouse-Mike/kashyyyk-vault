@@ -3,8 +3,8 @@ title: "Strick"
 aliases:
   - "Orderly Strick"
 source: "https://starwars.fandom.com/wiki/Strick"
-revision: 15508760
-archived: 2026-12-03
+revision: 15908654
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -28,7 +28,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^Elderblock-2]<br>• [[Imperial Elderblock 26-0640]][^Elderblock-2] |
 
-> "*The galaxy needs the Jedi, now more than ever*"
+> "*The galaxy needs the Jedi, now more than ever.*"
 >
 > ―Strick, to Urbra Procura
 >

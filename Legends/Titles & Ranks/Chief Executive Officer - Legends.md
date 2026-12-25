@@ -3,8 +3,8 @@ title: "Chief Executive Officer/Legends"
 aliases:
   - "Chief Executive Officer/Legends"
 source: "https://starwars.fandom.com/wiki/Chief_Executive_Officer/Legends"
-revision: 15760610
-archived: 2026-12-02
+revision: 15909263
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -42,6 +42,7 @@ The **Chief Executive Officer**, or **CEO**, was the head of a company. [[Raith 
 - [[Galaxy Guide 2 - Yavin and Bespin (Second Edition)|*Galaxy Guide 2: Yavin and Bespin*, Second Edition]]
 - *[[Gamemaster Toolkit - Live-Action Adventures|Gamemaster Toolkit: Live-Action Adventures]]*
 - *[[Lords of the Expanse]]*
+- *[[Living Force Campaign Guide]]* (as Executive Officer)
 - *[[The New Essential Guide to Characters]]*
 - *[[Ultimate Adversaries]]*
 - *[[Galaxy of Intrigue]]*

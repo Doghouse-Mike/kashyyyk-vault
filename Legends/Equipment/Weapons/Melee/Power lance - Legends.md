@@ -3,8 +3,8 @@ title: "Power lance/Legends"
 aliases:
   - "Power lance/Legends"
 source: "https://starwars.fandom.com/wiki/Power_lance/Legends"
-revision: 15905803
-archived: 2026-12-21
+revision: 15909022
+archived: 2026-12-25
 categories:
   - "[[Category - Confederacy military]]"
   - "[[Category - Electrical weaponry]]"
@@ -59,8 +59,20 @@ Power lances were used by both [[Clone lancer trooper|clone lancer troopers]] an
 
 - [[Star Wars Insider 41|*Star Wars Insider* 41]]
 - *[[Star Wars - Clone Wars - Planetary Forces|Star Wars: Clone Wars: Planetary Forces]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Guide to the Grand Army of the Republic]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
+- *[[The New Essential Guide to Droids]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Bounty Hunters' Guild Handbook (article)|Bounty Hunters' Guild Handbook]]" — [[Star Wars Insider 99|*Star Wars Insider* 99]] (reprinted in [[Star Wars Insider Special Edition 2012|Special Edition 2012]])
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Rebellion Era Campaign Guide]]*
+- *[[The Unknown Regions]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Durge](https://web.archive.org/web/20110524235944/http://starwars.com/databank/character/durge/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/durge/index.html) is defunct)
+- *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 
 ## Notes and references
 

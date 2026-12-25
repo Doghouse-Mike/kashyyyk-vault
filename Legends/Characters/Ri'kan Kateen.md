@@ -4,8 +4,8 @@ aliases:
   - "Ri'kan"
   - "Rikan Kateen"
 source: "https://starwars.fandom.com/wiki/Ri'kan_Kateen"
-revision: 15899934
-archived: 2026-12-21
+revision: 15907908
+archived: 2026-12-25
 categories:
   - "[[Category - Force-sensitives]]"
   - "[[Category - Hidden Chain members]]"
@@ -241,4 +241,5 @@ In **Game Update 7.9: Legacy Reborn**, the player had two choices upon first spo
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Ri%27kan_Kateen)
 - [polski](https://www.ossus.pl/biblioteka/Ri%27kan_Kateen)

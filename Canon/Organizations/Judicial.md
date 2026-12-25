@@ -3,13 +3,12 @@ title: "Judicial"
 aliases:
   - "Judicials"
 source: "https://starwars.fandom.com/wiki/Judicial"
-revision: 15042013
-archived: 2026-12-02
+revision: 15907102
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Law enforcement occupations]]"
-  - "[[Category - Law enforcement ranks]]"
 counterpart: "[[Judicial - Legends]]"
 affiliation:
   - "[[Galactic Republic]]"
@@ -66,4 +65,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%AE%D1%81%D1%82%D0%B8%D1%86%D1%96%D0%B0%D1%80)
 
 - Related categories:
-- Judicial Department personnel
+- [[Category - Judicial Department personnel|Judicial Department personnel]]

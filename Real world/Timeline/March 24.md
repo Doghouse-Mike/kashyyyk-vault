@@ -3,8 +3,8 @@ title: "March 24"
 aliases:
   - "Mar 24"
 source: "https://starwars.fandom.com/wiki/March_24"
-revision: 15735138
-archived: 2026-12-02
+revision: 15909500
+archived: 2026-12-25
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -27,6 +27,7 @@ tags:
 - 2021 – [[Doctor Aphra (2020) 8|*Doctor Aphra* (2020) 8]] published.
 - [[2026]] – *[[Star Wars - Hyperspace Stories—Codebreaker (trade paperback)|Star Wars: Hyperspace Stories—Codebreaker (trade paperback)]]* published.
 - 2026 – *[[Star Wars - Tales From the Nightlands (hardcover)|Star Wars: Tales From the Nightlands (hardcover)]]* published.
+- [[2027]] – [[Star Wars - Marvel - Hope Assembles 3|*Star Wars/Marvel: Hope Assembles* 3]] to be published.
 
 ## Notes and references
 

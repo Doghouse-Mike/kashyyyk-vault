@@ -144,7 +144,7 @@ Droid models used in an official capacity by the [[Galactic Empire]].
 - [[Mark 1 droid walker]]
 - [[Mark IV recon droid]]
 - [[Mark IV sentry droid - Legends|Mark IV sentry droid/Legends]]
-- [[Mark One Pistoeka sabotage droid]]
+- [[Mark One buzz droid]]
 - [[Mark VII 'Inquisitor' Series Seeker Droid|Mark VII "Inquisitor" Series Seeker Droid]]
 - [[Marksman-H combat remote]]
 - [[Marksman-H training remote]]

@@ -3,8 +3,8 @@ title: "Flarga"
 aliases:
   - "Flarga the Flatulent"
 source: "https://starwars.fandom.com/wiki/Flarga"
-revision: 15899833
-archived: 2026-12-21
+revision: 15909297
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
@@ -42,3 +42,7 @@ tags:
 ## Appearances
 
 [^Race-for-Jabba-s-Bounty-1]: *[[Smugglers and Scoundrels - The Race for Jabba's Bounty|Smugglers and Scoundrels: The Race for Jabba's Bounty]]*
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A4%E1%83%9A%E1%83%90%E1%83%A0%E1%83%92%E1%83%90)

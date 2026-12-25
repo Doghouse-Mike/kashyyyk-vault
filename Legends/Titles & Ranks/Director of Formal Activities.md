@@ -1,8 +1,8 @@
 ---
 title: "Director of Formal Activities"
 source: "https://starwars.fandom.com/wiki/Director_of_Formal_Activities"
-revision: 14981790
-archived: 2026-12-02
+revision: 15907279
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Titles]]"
@@ -20,6 +20,7 @@ tags:
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]*
 - [Celebrate SoroSuub](https://web.archive.org/web/20090603045734/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20021127scenario) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20021127scenario) is defunct)
 
 ## Notes and references

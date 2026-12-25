@@ -1,8 +1,10 @@
 ---
 title: "Senior Counselor"
+aliases:
+  - "Senior counselor"
 source: "https://starwars.fandom.com/wiki/Senior_Counselor"
-revision: 14989858
-archived: 2026-12-03
+revision: 15907128
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Titles]]"
@@ -22,4 +24,5 @@ tags:
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]*
 - [Tramsig's Plan](https://web.archive.org/web/20091016001955/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20041209) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20041209) is defunct)

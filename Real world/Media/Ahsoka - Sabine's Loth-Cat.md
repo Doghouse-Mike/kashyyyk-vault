@@ -3,12 +3,12 @@ title: "Ahsoka: Sabine's Loth-Cat"
 aliases:
   - "Ahsoka: Sabine's Loth-Cat"
 source: "https://starwars.fandom.com/wiki/Ahsoka:_Sabine's_Loth-Cat"
-revision: 15886897
-archived: 2026-12-21
+revision: 15908038
+archived: 2026-12-25
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
-  - "[[Category - Disney+ Originals]]"
+  - "[[Category - YouTube series episodes]]"
 kind: "Media"
 tags:
   - fandom/starwars

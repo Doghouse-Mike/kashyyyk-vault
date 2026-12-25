@@ -4,10 +4,10 @@ aliases:
   - "Jedi seer"
   - "Jedi seers"
 source: "https://starwars.fandom.com/wiki/Jedi_Seer"
-revision: 15802132
-archived: 2026-12-02
+revision: 15907239
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 government:
   - "Jedi High Council"
@@ -62,4 +62,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Vidente_Jedi)
 
 - Related categories:
-- Jedi Seers
+- [[Category - Jedi Seers|Jedi Seers]]

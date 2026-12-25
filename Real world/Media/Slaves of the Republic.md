@@ -1,8 +1,8 @@
 ---
 title: "Slaves of the Republic"
 source: "https://starwars.fandom.com/wiki/Slaves_of_the_Republic"
-revision: 15586777
-archived: 2026-12-03
+revision: 15907415
+archived: 2026-12-25
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - Canon media]]"
@@ -163,12 +163,12 @@ Organizations and titles
 
 Canon organizations and titles
 
-| - [[Confederacy of Independent Systems]] - [[Enslaver]] - [[Galactic Republic]]   - [[Galactic Senate]] (Mentioned only)   - [[Republic Military]]     - [[Grand Army of the Republic]]       - [[Clone trooper]]         - [[Clone Captain]] - [[Governor]] - [[Hutt Clan]]   - [[Desilijic]]   - [[Gamorrean Warrior]] - [[Jedi]]   - [[Jedi Order]]     - [[Jedi Knight]]     - [[Jedi Master]]     - [[Padawan]] - [[Queen]] - [[Skywalker family]] - [[Zygerrian Slave Empire]]   - [[Keeper]] (First appearance)   - [[Prime Minister]]     - [[Prime minister (Zygerria)\|Prime minister]]   - [[Zygerrian Royal Guard\|Zygerrian royal guard]] (First appearance)   - [[Queen of Zygerria]] (First appearance) |
+| - [[Artisan]] - [[Confederacy of Independent Systems]] - [[Enslaver]] - [[Galactic Republic]]   - [[Galactic Senate]] (Mentioned only)   - [[Republic Military]]     - [[Grand Army of the Republic]]       - [[Clone trooper]]         - [[Clone Captain]] - [[Governor]] - [[Hutt Clan]]   - [[Desilijic]]   - [[Gamorrean Warrior]] - [[Jedi]]   - [[Jedi Order]]     - [[Jedi Knight]]     - [[Jedi Master]]     - [[Padawan]] - [[Queen]] - [[Skywalker family]] - [[Zygerrian Slave Empire]]   - [[Keeper]] (First appearance)   - [[Prime Minister]]     - [[Prime minister (Zygerria)\|Prime minister]]   - [[Zygerrian Royal Guard\|Zygerrian royal guard]] (First appearance)   - [[Queen of Zygerria]] (First appearance) |
 | --- |
 
 Legends organizations and titles
 
-| - [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Galactic Senate - Legends\|Galactic Senate]] (Mentioned only)   - [[Grand Army of the Republic - Legends\|Grand Army of the Republic]]     - [[Clone trooper - Legends\|Clone trooper]]     - [[Clone Captain - Legends\|Clone Captain]] - [[Governor - Legends\|Governor]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi - Legends\|Jedi]]   - [[Jedi Knight - Legends\|Jedi Knight]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Padawan - Legends\|Padawan]] - [[Zygerrian Slave Empire - Legends\|Zygerrian Slave Empire]]   - [[Keeper - Legends\|Keeper]]   - [[Prime Minister - Legends\|Prime Minister]]     - [[Prime minister (Zygerria) - Legends\|Prime minister]]   - [[Royal Zygerrian guard - Legends\|Royal Zygerrian guard]] (First appearance)   - [[Queen of Zygerria - Legends\|Queen of Zygerria]]   - [[Zygerrian Slavers Guild]] |
+| - [[Artisan - Legends\|Artisan]] - [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Galactic Senate - Legends\|Galactic Senate]] (Mentioned only)   - [[Grand Army of the Republic - Legends\|Grand Army of the Republic]]     - [[Clone trooper - Legends\|Clone trooper]]     - [[Clone Captain - Legends\|Clone Captain]] - [[Governor - Legends\|Governor]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi - Legends\|Jedi]]   - [[Jedi Knight - Legends\|Jedi Knight]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Padawan - Legends\|Padawan]] - [[Zygerrian Slave Empire - Legends\|Zygerrian Slave Empire]]   - [[Keeper - Legends\|Keeper]]   - [[Prime Minister - Legends\|Prime Minister]]     - [[Prime minister (Zygerria) - Legends\|Prime minister]]   - [[Royal Zygerrian guard - Legends\|Royal Zygerrian guard]] (First appearance)   - [[Queen of Zygerria - Legends\|Queen of Zygerria]]   - [[Zygerrian Slavers Guild]] |
 | --- |
 
 Sentient species

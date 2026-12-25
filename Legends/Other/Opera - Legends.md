@@ -3,8 +3,8 @@ title: "Opera/Legends"
 aliases:
   - "Opera/Legends"
 source: "https://starwars.fandom.com/wiki/Opera/Legends"
-revision: 15805496
-archived: 2026-12-02
+revision: 15907890
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Musical compositions]]"
@@ -74,6 +74,7 @@ The term was also used as a metonymy to designate houses in which such dramas we
 - *[[Lords of the Expanse]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[Alien Encounters]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 1](https://web.archive.org/web/20180311051325/https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-an-overview-of-popular-music-and-musicians-in-a-galaxy-far-far-away-part-1) is obsolete)
 - [[Slugthrowers - An Overview of Popular Music and Musicians in a Galaxy Far, Far Away|Slugthrowers: An Overview of Popular Music and Musicians in a Galaxy Far, Far Away]]: [Part 2](https://web.archive.org/web/20180414233101/https://www.starwars.com/news/slugthrowers-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/slugthrowers-part-2) is obsolete)
@@ -97,4 +98,4 @@ The term was also used as a metonymy to designate houses in which such dramas we
 - [Opera](https://en.wikipedia.org/wiki/Opera) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Operas
+- [[Category - Operas|Operas]]

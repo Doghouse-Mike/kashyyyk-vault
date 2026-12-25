@@ -1,8 +1,8 @@
 ---
 title: "Arachedron sculpture"
 source: "https://starwars.fandom.com/wiki/Arachedron_sculpture"
-revision: 15325077
-archived: 2026-12-02
+revision: 15908098
+archived: 2026-12-25
 categories:
   - "[[Category - Artifacts]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,12 @@ The **Arachedron sculpture** was an ancient relic of immense value. It was hoste
 ## Appearances
 
 - *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]* (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First mentioned) (Indirect mention only)
 
 ## Notes and references
 

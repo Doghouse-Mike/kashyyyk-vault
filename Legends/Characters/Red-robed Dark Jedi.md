@@ -3,8 +3,8 @@ title: "Red-robed Dark Jedi"
 aliases:
   - "Red robed Dark Jedi"
 source: "https://starwars.fandom.com/wiki/Red-robed_Dark_Jedi"
-revision: 15465925
-archived: 2026-12-02
+revision: 15909376
+archived: 2026-12-25
 categories:
   - "[[Category - Dark Jedi]]"
   - "[[Category - Humans]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Red-robed Dark Jedi
-> ![RedRobedDarkJedi-KotOR|250](https://static.wikia.nocookie.net/starwars/images/6/69/RedRobedDarkJedi-KotOR.jpg/revision/latest/scale-to-width-down/800)
+> ![RedRobedDarkJedi|250](https://static.wikia.nocookie.net/starwars/images/4/4a/RedRobedDarkJedi.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

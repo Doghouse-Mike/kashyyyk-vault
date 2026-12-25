@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (542)
+## Pages in this category (543)
 
 - [[Aalto]]
 - [[Agustin]]
@@ -285,6 +285,7 @@ In other languages
 - [[Lilith]]
 - [[Lilly]]
 - [[Lina Lascol]]
+- [[Lissarkh]]
 - [[Lizel Liit]]
 - [[Lo Bukk]]
 - [[Lo Pelkar]]

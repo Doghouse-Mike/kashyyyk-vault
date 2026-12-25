@@ -3,8 +3,8 @@ title: "Museum for Galactic Conflict"
 aliases:
   - "Museum of Galactic Conflict"
 source: "https://starwars.fandom.com/wiki/Museum_for_Galactic_Conflict"
-revision: 15873945
-archived: 2026-12-02
+revision: 15906757
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant places of learning]]"

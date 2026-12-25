@@ -1,8 +1,8 @@
 ---
 title: "Hylobon"
 source: "https://starwars.fandom.com/wiki/Hylobon"
-revision: 15905232
-archived: 2026-12-21
+revision: 15907892
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mid Rim sentient species]]"
@@ -53,10 +53,6 @@ Hylobons hailed form the [[Hylobi system]], located in the [[Taldot sector]][^Ap
 Several Hylobons served the [[Crimson Dawn]] [[Crime lord|crime lord]] [[Dryden Vos]] aboard the [[First Light]] during the reign of the [[Galactic Empire]][^Solo-4] as members of Dryden’s [[Hylobon Enforcers]].[^The-Official-Guide-1] The group was captained by the Hylobon [[Aemon Gremm]].[^gremmDB-2] Another Hylobon, [[Toht Ra]], served as an attendant aboard the First Light, where he confiscated guests’ weapons as they boarded.[^RaDB-8] Enforcers commonly wore helmets which hid their alien features.[^Solo-4]
 
 ## Behind the scenes
-
-![Concept art of the Hylobon species.|250](https://static.wikia.nocookie.net/starwars/images/0/04/DrydenVosHylobonConcept-AdamBrockbank.png/revision/latest/scale-to-width-down/800)
-
-Concept art of the Hylobon species.
 
 Hylobons were first developed for the [[2018]] film *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, directed by [[Ron Howard]].[^Solo-4] They were never identified on-screen but were named in the book *[[Solo - A Star Wars Story The Official Guide|Solo: A Star Wars Story The Official Guide]]*, from 2018, written by [[Pablo Hidalgo]].[^The-Official-Guide-1] In concept art by costume designer [[Glyn Dillon]], Hylobons are depicted with pointed ears positioned toward the back of their heads on each side. Another design by [[Adam Brockbank]] presents them with darker facial skin and a white ring of hair framing their face, shown alongside an early concept for [[Dryden Vos]]. A darker-skinned variant also appears in [[Matthew Savage]]’s three-quarter view of a Hylobon’s face, the design varies with two white stripes running from the face to the back of the head.[^Art-of-Solo-9]
 

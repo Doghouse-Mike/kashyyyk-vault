@@ -3,8 +3,8 @@ title: "Pyre"
 aliases:
   - "Commander Pyre"
 source: "https://starwars.fandom.com/wiki/Pyre"
-revision: 15882213
-archived: 2026-12-02
+revision: 15907366
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Colossus garrison members]]"
@@ -269,7 +269,8 @@ Pyre is a character created for the animated series *[[Star Wars Resistance]]*. 
 
 ## External links
 
-- [Star Wars Resistance characters leap from screen to Hasbro action figures](https://www.cnet.com/news/star-wars-resistance-action-figures-from-hasbro-are-coming-this-spring) on [www.cnet.com](https://www.cnet.com) ([backup link](https://archive.is/lZyxD)) (First identified as Pyre)
+- Buhlman, Jocelyn. "Welcome to the Resistance". *Disney twenty-three*, vol. X, no. III, [[The Walt Disney Company]], Fall, [[2018]]. (First mentioned)
+- [Star Wars Resistance characters leap from screen to Hasbro action figures](https://web.archive.org/web/20181004131954/https://www.cnet.com/news/star-wars-resistance-action-figures-from-hasbro-are-coming-this-spring) on [CNET](https://en.wikipedia.org/wiki/CNET) ([original page](https://www.cnet.com/news/star-wars-resistance-action-figures-from-hasbro-are-coming-this-spring) now obsolete) (First described)
 - Let's Draw *Star Wars*: [How to Draw CB-23 (and BB-8) from Star Wars Resistance!](https://web.archive.org/web/20190922055548/https://www.youtube.com/watch?v=DMnMI7Hwg_A) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=DMnMI7Hwg_A) is obsolete) (Video clip only)
 
 In other languages

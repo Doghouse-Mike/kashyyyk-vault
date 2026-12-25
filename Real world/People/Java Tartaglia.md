@@ -3,8 +3,8 @@ title: "Java Tartaglia"
 aliases:
   - "Javier Tartaglia"
 source: "https://starwars.fandom.com/wiki/Java_Tartaglia"
-revision: 14233729
-archived: 2026-12-02
+revision: 15908550
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -28,3 +28,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Java_Tartaglia)
+- [français](https://starwars.fandom.com/fr/wiki/Java_Tartaglia)

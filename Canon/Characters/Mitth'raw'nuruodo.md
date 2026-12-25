@@ -13,8 +13,8 @@ aliases:
   - "Thrawn"
   - "Vurawn"
 source: "https://starwars.fandom.com/wiki/Mitth'raw'nuruodo"
-revision: 15896906
-archived: 2026-12-21
+revision: 15908158
+archived: 2026-12-25
 categories:
   - "[[Category - 96th Task Force personnel]]"
   - "[[Category - Authors]]"
@@ -1235,7 +1235,7 @@ Thrawn was assigned to be [[Second weapons officer|second weapons officer]] of t
 
 The *Blood Crow*, where Thrawn and Vanto were first assigned after graduation
 
-For the first eighteen months of his service aboard the *Blood Crow*, Thrawn served under Captain [[Rik Virgilio]] hunting smugglers, aiding distressed vessels, and defusing political situations in the [[Mid Rim Territories|Mid]] and Outer Rims. Thrawn enjoyed his service under Virgilio, facing little to no discrimination and enjoying a quick promotion to [[First weapons officer|first weapons officer]]. Additionally, Virgilio granted Thrawn use of the *Blood Crow*'s previously unused Number Two storage bay to store the collection of Clone Wars–era technology that Thrawn was amassing. Thrawn was using the technology as a means to study the era and war, and by the end of the eighteen months, he had collected two [[Doonium|doonium]]-shelled [[Mark One Pistoeka sabotage droid|Mark One]] [[Pistoeka sabotage droid|Buzz Droids]], a [[Droideka]], half of a [[Single Trooper Aerial Platform]] (STAP), and most of a hyperdrive ring. This was not to last, however, as Virgilio was replaced suddenly and without explanation by Captain [[Filia Rossi]], who had previously served as first officer of an [[Ore freighter|ore freighter]].[^Thrawn-5]
+For the first eighteen months of his service aboard the *Blood Crow*, Thrawn served under Captain [[Rik Virgilio]] hunting smugglers, aiding distressed vessels, and defusing political situations in the [[Mid Rim Territories|Mid]] and Outer Rims. Thrawn enjoyed his service under Virgilio, facing little to no discrimination and enjoying a quick promotion to [[First weapons officer|first weapons officer]]. Additionally, Virgilio granted Thrawn use of the *Blood Crow*'s previously unused Number Two storage bay to store the collection of Clone Wars–era technology that Thrawn was amassing. Thrawn was using the technology as a means to study the era and war, and by the end of the eighteen months, he had collected two [[Doonium|doonium]]-shelled [[Mark One buzz droid|Mark One]] [[Pistoeka sabotage droid|Buzz Droids]], a [[Droideka]], half of a [[Single Trooper Aerial Platform]] (STAP), and most of a hyperdrive ring. This was not to last, however, as Virgilio was replaced suddenly and without explanation by Captain [[Filia Rossi]], who had previously served as first officer of an [[Ore freighter|ore freighter]].[^Thrawn-5]
 
 Thrawn found himself at odds with Rossi not long after she first set foot aboard the *Blood Crow*. Discovering Thrawn's stash of Clone Wars technologies while surveying the ship with First Officer [[Senior Lieutenant]] [[Nels Deyland]], Rossi demanded a meeting between the three of them in the storage bay. Rossi, eager to assert her dominance as captain, demanded that Thrawn's collection be dumped or otherwise destroyed. Thrawn, who still had plans for his collection, argued that he should be allowed to keep his collection due to the value of the pieces that he had accrued with his own credits. With the help of Deyland, Thrawn managed to argue Rossi down to a compromise. She told Thrawn that he was allowed to keep his collection until the *Blood Crow* reached the planet [[Ansion]]. In that time, he would be allowed to continue to attempt to repair the buzz droids in order to bring them up to their maximum market value. At that point, the collection would be turned over to her and she would be allowed to sell it. Thrawn agreed to the compromise. Unbeknownst to Rossi, Thrawn had already managed to get the buzz droids back to full working order.[^Thrawn-5]
 

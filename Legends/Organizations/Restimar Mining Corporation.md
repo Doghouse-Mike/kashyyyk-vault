@@ -1,8 +1,8 @@
 ---
 title: "Restimar Mining Corporation"
 source: "https://starwars.fandom.com/wiki/Restimar_Mining_Corporation"
-revision: 14984839
-archived: 2026-12-03
+revision: 15907267
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mining companies]]"
@@ -15,4 +15,5 @@ tags:
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]*
 - [Tilnes](https://web.archive.org/web/20060314171811/http://www.wizards.com/default.asp?x=starwars/livingforce/lf20050901tilnes) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/lf20050901tilnes) is defunct)

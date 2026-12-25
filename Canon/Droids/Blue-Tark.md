@@ -1,13 +1,12 @@
 ---
 title: "Blue-Tark"
 source: "https://starwars.fandom.com/wiki/Blue-Tark"
-revision: 15192370
-archived: 2026-12-02
+revision: 15907300
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with they - them pronouns]]"
   - "[[Category - Droids with unspecified gender programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Majordomos]]"
 counterpart: "[[Blue-Tark - Legends]]"
 continuity: "Canon"

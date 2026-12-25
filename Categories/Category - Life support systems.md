@@ -14,7 +14,7 @@ This category is for [[Life support - Legends|life support]] systems.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (53)
 
 - [[Air exchange filter]]
 - [[Air processor]]
@@ -23,6 +23,7 @@ This category is for [[Life support - Legends|life support]] systems.
 - [[Atmosphere exchanger]]
 - [[Atmospheric converter]]
 - [[Atmospheric converter - Legends|Atmospheric converter/Legends]]
+- [[Atmospheric regulator]]
 - [[Atmospheric reprocessor]]
 - [[Atmospheric scrubber]]
 - [[Biological converter]]

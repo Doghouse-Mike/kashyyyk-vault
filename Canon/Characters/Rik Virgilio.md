@@ -1,8 +1,8 @@
 ---
 title: "Rik Virgilio"
 source: "https://starwars.fandom.com/wiki/Rik_Virgilio"
-revision: 15607383
-archived: 2026-12-03
+revision: 15908315
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

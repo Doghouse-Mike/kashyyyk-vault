@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,908)
+## Pages in this category (2,905)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
@@ -418,7 +418,6 @@ In other languages
 - [[Constellation lichen]]
 - [[Cookie Crook]]
 - [[Copyright Crunch]]
-- [[Cor (Jedi master)]]
 - [[Corcillo]]
 - [[Core shaft 1]]
 - [[Core shaft 2]]
@@ -1025,5 +1024,6 @@ In other languages
 - [[How to build your own lightsaber]]
 - [[Howie (tauntaun)]]
 - [[Hsskhor]]
+- [[Huey, Chewy, and Gooey]]
 
-*…and 1,908 more — see this note's backlinks.*
+*…and 1,905 more — see this note's backlinks.*

@@ -1,8 +1,8 @@
 ---
 title: "Balyeg"
 source: "https://starwars.fandom.com/wiki/Balyeg"
-revision: 15756982
-archived: 2026-12-02
+revision: 15908112
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Predatory creatures]]"
@@ -76,6 +76,12 @@ The balyeg first appeared in [[Blood Ties 1|*Blood Ties* 1]].
 
 - [[Blood Ties - Boba Fett is Dead 3|*Blood Ties: Boba Fett is Dead* 3]] (Mentioned only)
 - [[Blood Ties 1|*Blood Ties* 1]] (First appearance) (In flashback(s))
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 119|*Star Wars Insider* 119]] (First pictured)
 
 ## Notes and references
 

@@ -35,7 +35,7 @@ In other languages
 - [[Category - Twi'leks|Category:Twi'leks]]
 - [[Clan Assembly]]
 - [[Clan Chief]]
-- [[Daedala Family]]
+- [[Daedala family]]
 - [[Dirge of Valaunt]]
 - [[DL-44 heavy blaster pistol]]
 - [[DLT-20A blaster rifle - Legends|DLT-20A blaster rifle/Legends]]

@@ -1,8 +1,8 @@
 ---
 title: "Varna Biqua"
 source: "https://starwars.fandom.com/wiki/Varna_Biqua"
-revision: 15676569
-archived: 2026-12-03
+revision: 15908942
+archived: 2026-12-25
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Genarius locations]]"
@@ -17,7 +17,7 @@ tags:
 > ―Motto of Varna Biqua
 >
 
-**Varna Biqua**, like its sister city [[Tolea Biqua]], was a floating city on [[Genarius]] that catered to vice industries, but Varna Biqua focused more on the vice and less on partying. The city sat enshrouded in a perpetual thick cloudbank, rumor saying that crimelord [[Riboga]] the [[Hutt - Legends|Hutt]] had enhanced the clouds to hide something.[^LFC-1]
+**Varna Biqua**, like its sister [[City - Legends|city]] [[Tolea Biqua]], was a [[Floating city (2)|floating city]] on [[Genarius]] that catered to vice industries, but Varna Biqua focused more on the vice and less on partying. The city sat enshrouded in a perpetual thick cloudbank, rumor saying that crimelord [[Riboga]] the [[Hutt - Legends|Hutt]] had enhanced the clouds to hide something.[^LFC-1]
 
 Varna Biqua supported a large black market. The trade in illegal substances and weapons were some of the city's biggest industries. For the right price, almost anything could be had in Varna Biqua. The city was a chaotic place, summed up by their motto. When a visitor stepped off their ship, they were on their own, or they can pay for the help of figures such as local "obtainer" [[Quaad Endac]].[^LFC-1]
 

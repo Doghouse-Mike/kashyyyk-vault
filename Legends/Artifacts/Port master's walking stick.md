@@ -1,8 +1,8 @@
 ---
 title: "Port master's walking stick"
 source: "https://starwars.fandom.com/wiki/Port_master's_walking_stick"
-revision: 15865452
-archived: 2026-12-02
+revision: 15909228
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Pau'an culture]]"
@@ -21,7 +21,7 @@ tags:
 **Other version:** [[Port master's walking cane|Canon]]
 
 > [!infobox|artifact] Port master's walking stick
-> ![Pauan ROTSVD|250](https://static.wikia.nocookie.net/starwars/images/b/ba/Pauan_ROTSVD.png/revision/latest/scale-to-width-down/800)
+> ![PortMastersStick-SWCTP|250](https://static.wikia.nocookie.net/starwars/images/6/68/PortMastersStick-SWCTP.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

@@ -1,8 +1,8 @@
 ---
 title: "House Taneel"
 source: "https://starwars.fandom.com/wiki/House_Taneel"
-revision: 15900911
-archived: 2026-12-21
+revision: 15908442
+archived: 2026-12-25
 categories:
   - "[[Category - Ancient Houses]]"
   - "[[Category - Legends articles]]"
@@ -60,7 +60,7 @@ Around this same [[Time - Legends|time]], Terr Taneel was being courted by [[Só
 
 ## Behind the scenes
 
-House Taneel, via Terr Taneel, first appeared in the novel *[[Labyrinth of Evil]]*, written by [[James Luceno]][^LoE-6] and released on [[January 25]], [[2005]].[^LoE-release-10] Terr Taneel was not identified as a member of a noble house until the release of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* by [[Stephen J. Sansweet]] and [[Pablo Hidalgo]][^SWCTP-7] on [[October 21]] of that same year.[^SWCTP-release-11] The house's name and backstory was identified in *[[The Essential Atlas]]*, written by [[Jason Fry]] and [[Daniel Wallace]] and released in [[2009]].[^TEA-2]
+House Taneel, via Terr Taneel, first appeared in the novel *[[Labyrinth of Evil]]*, written by [[James Luceno]][^LoE-6] and released on [[January 25]], [[2005]].[^LoE-release-10] Terr Taneel was not identified as a member of a noble house until the release of the reference book *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* by [[Stephen J. Sansweet]] and [[Pablo Hidalgo]][^SWCTP-7] on [[October 21]] of that same year.[^SWCTP-release-11] The house was identified by name in the reference book *[[The Essential Atlas]]*, written by [[Jason Fry]] and [[Daniel Wallace]] and released in [[2009]].[^TEA-2]
 
 ## Appearances
 
@@ -70,11 +70,28 @@ House Taneel, via Terr Taneel, first appeared in the novel *[[Labyrinth of Evil]
 
 ## Sources
 
-- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (Picture only)
+- *[[The Making of Star Wars Revenge of the Sith]]* (Picture only)
+- *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* (Picture only)
+- *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (Picture only)
+- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct) (Picture only)
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (First described)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]] (Indirect mention only)
+- [*Sith* Snapshots: The Politics of Standing](https://web.archive.org/web/20080213003210/https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) is defunct) (Picture only)
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Picture only)
 - *[[The Essential Atlas]]* (First identified as House Taneel)
+- *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]* (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Taneel, Terr](https://web.archive.org/web/20100209234242/http://starwars.com/databank/character/terrtaneel/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/terrtaneel/index.html) is defunct)
+- [[Star Wars Year by Year - A Visual Chronicle (updated edition)|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]] (Picture only)
+- *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]* (Picture only)
+- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* (Picture only)
+- *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]* (Picture only)
+- *[[The Star Wars Archives - Episodes I–VI, 1977–2005|The Star Wars Archives: Episodes I–VI, 1977–2005]]* (Picture only)
 
 ## Notes and references
 

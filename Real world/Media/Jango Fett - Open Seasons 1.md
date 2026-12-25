@@ -3,8 +3,8 @@ title: "Jango Fett: Open Seasons 1"
 aliases:
   - "Jango Fett: Open Seasons 1"
 source: "https://starwars.fandom.com/wiki/Jango_Fett:_Open_Seasons_1"
-revision: 15432429
-archived: 2026-12-02
+revision: 15909428
+archived: 2026-12-25
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends media]]"
@@ -61,6 +61,7 @@ Full cover art
 - [[Star Wars - Jango Fett - Open Seasons (trade paperback)|*Star Wars: Jango Fett: Open Seasons* trade paperback]]
 - *[[Star Wars Omnibus - Emissaries and Assassins|Star Wars Omnibus: Emissaries and Assassins]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

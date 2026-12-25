@@ -5,8 +5,8 @@ aliases:
   - "Sarin Virgillio"
   - "Virgilio"
 source: "https://starwars.fandom.com/wiki/Sarin_Virgilio"
-revision: 15782821
-archived: 2026-12-03
+revision: 15908316
+archived: 2026-12-25
 categories:
   - "[[Category - Alliance Fleet officers]]"
   - "[[Category - Humans]]"

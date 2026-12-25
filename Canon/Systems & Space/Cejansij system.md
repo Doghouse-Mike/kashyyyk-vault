@@ -1,8 +1,8 @@
 ---
 title: "Cejansij system"
 source: "https://starwars.fandom.com/wiki/Cejansij_system"
-revision: 15906169
-archived: 2026-12-21
+revision: 15908889
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Halla sector locations]]"

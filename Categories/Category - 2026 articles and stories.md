@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (47)
 
 - [[A Grievous Getaway]]
 - [[An Urgent Matter]]
@@ -30,10 +30,12 @@ In other languages
 - [[Claudia Gray - Verlorene Welten und Prinzessin Leia|Claudia Gray: Verlorene Welten und Prinzessin Leia]]
 - [[Confronting Kylo]]
 - [[Crab Invaders!]]
+- [[Cut to the Chase (Star Wars Insider 237)]]
 - [[Dark Squadron (comic story)]]
 - [[Darker Than Night]]
 - [[Draven on Deck - Alistair Petrie|Draven on Deck: Alistair Petrie]]
 - [[Droids, Troopers, and Snakes. Oh My!]]
+- [[Everything but the Movie - Star Wars - Shadows of the Empire 30th Anniversary|Everything but the Movie: Star Wars: Shadows of the Empire 30th Anniversary]]
 - [[From Top to Bottom]]
 - [[Galactic Tales - A Death in Elderblock 26-0640|Galactic Tales: A Death in Elderblock 26-0640]]
 - [[Galactic Tales - Another Face in the Crowd|Galactic Tales: Another Face in the Crowd]]
@@ -42,6 +44,7 @@ In other languages
 - [[Gone Fishing]]
 - [[Hiding in the Dark]]
 - [[Hostile Terrain]]
+- [[Kathleen Kennedy - The End Reel|Kathleen Kennedy: The End Reel]]
 - [[Last Road to Khar Shian]]
 - [[Master of Shadows]]
 - [[Night Patrol!]]
@@ -49,6 +52,7 @@ In other languages
 - [[Project Shockwave (comic story)]]
 - [[Slide and Capture]]
 - [[Spy Hunt]]
+- [[Star Wars - The Mandalorian and Grogu - Strap In!|Star Wars: The Mandalorian and Grogu: Strap In!]]
 - [[Tales of Destiny]]
 - [[The Best of the Best]]
 - [[The Bounty on Boba]]
@@ -57,6 +61,8 @@ In other languages
 - [[The Definitive Jedi Text - Four Decades of Star Wars Insider|The Definitive Jedi Text: Four Decades of Star Wars Insider]]
 - [[The Insider's Insider]]
 - [[The Legendary Lightsaber]]
+- [[The Making of Maul (Star Wars Insider 237)]]
+- [[The SFXperience]]
 - [[The Sound of Chaos]]
 - [[The Thrilling Flight]]
 - [[The Uncontained Cargo]]

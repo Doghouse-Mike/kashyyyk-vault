@@ -4,8 +4,8 @@ aliases:
   - "Yinchorri/Legends"
   - "Yinchori"
 source: "https://starwars.fandom.com/wiki/Yinchorri/Legends"
-revision: 15883055
-archived: 2026-12-03
+revision: 15908405
+archived: 2026-12-25
 categories:
   - "[[Category - Expansion Region sentient species]]"
   - "[[Category - Legends articles]]"
@@ -65,12 +65,9 @@ Later, the [[Galactic Empire - Legends|Galactic Empire]] took control of the [[Y
 
 ## Biology and appearance
 
-![Yinchorri females laid eggs but belly swells like a female humans.|230](https://static.wikia.nocookie.net/starwars/images/1/15/Vooma.jpg/revision/latest/scale-to-width-down/800)
+![A Yinchorri woman|230](https://static.wikia.nocookie.net/starwars/images/1/15/Vooma.jpg/revision/latest/scale-to-width-down/800)
 
-> [!quote] Image text
-> Yinchorri females laid eggs but belly swells like a female humans.
-
-Yinchorri females laid eggs but belly swells like a female humans.
+A Yinchorri woman
 
 The Yinchorri, also known as Yinchori,[^M86-4] were [[Sentience - Legends|sentient]], [[Reptile - Legends|reptilian]] [[Humanoid - Legends|humanoids]] with sturdy constitutions.[^AAUAA-1] Members of the [[Species - Legends|species]] were [[Turtle - Legends|turtle]]-like in several respects, such as the head; however, they were anthropomorphic with regard to [[Limb - Legends|limb]] position.[^M86-4][^JC-5] Although they were [[Reproduction - Legends|born]] in clutches from [[Egg - Legends|eggs]],[^AAUAA-1] women showed natural [[Breast - Legends|breasts]].[^DV1-2] There were no other appreciable differences between [[Gender - Legends|male and female]] Yinchorri. The Yinchorri body was covered by thick skin, which was dark green or brown in [[Color - Legends|color]].[^AAUAA-1]
 
@@ -311,4 +308,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Yinchorri)
 
 - Related categories:
-- Yinchorri
+- [[Category - Yinchorri|Yinchorri]]

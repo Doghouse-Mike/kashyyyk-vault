@@ -1,11 +1,10 @@
 ---
 title: "Martin de Diego Sádaba"
 source: "https://starwars.fandom.com/wiki/Martin_de_Diego_Sádaba"
-revision: 15877493
-archived: 2026-12-02
+revision: 15908601
+archived: 2026-12-25
 categories:
   - "[[Category - Card game artists]]"
-  - "[[Category - Citation template usages without cardname]]"
 kind: "People"
 tags:
   - fandom/starwars
@@ -40,28 +39,28 @@ tags:
 
 ## Sources
 
-- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Ancient Rivals]]* (**no card name specified**)
-- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Desperate Circumstances]]* (**no card name specified**)
-- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Swayed by the Dark Side]]* (**no card name specified**)
+- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Ancient Rivals]]*
+- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Desperate Circumstances]]*
+- [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Swayed by the Dark Side]]*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
-   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Legacies]]* (**no card name specified**)
+   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Legacies]]*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
-   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Way of the Force]]* (**no card name specified**)
+   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Way of the Force]]*
 - *[[Cyphers and Masks]]*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
-   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Across the Galaxy]]* (**no card name specified**)
+   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Across the Galaxy]]*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
-   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Convergence (Star Wars - Destiny)|Convergence]]* (**no card name specified**)
+   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Convergence (Star Wars - Destiny)|Convergence]]*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
-   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Spark of Hope]]* (**no card name specified**)
+   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Spark of Hope]]*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
-   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Covert Missions]]* (**no card name specified**)
+   [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Covert Missions]]*
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Indigo (Mandalorian)"
 source: "https://starwars.fandom.com/wiki/Indigo_(Mandalorian)"
-revision: 15869878
-archived: 2026-12-02
+revision: 15907943
+archived: 2026-12-25
 categories:
   - "[[Category - Dar'manda]]"
   - "[[Category - Legends articles]]"
@@ -55,3 +55,7 @@ If a Republic player sided with Indigo, he will later provide the Republic force
 [^Message-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — The message *IT WASN'T ME* from Indigo
 [^Message-Shae-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — The message *Heta Kol Update* from Shae Vizla
 [^MessageBask-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — The message *Good news* from Indigo
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Indigo)

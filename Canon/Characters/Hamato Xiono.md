@@ -3,8 +3,8 @@ title: "Hamato Xiono"
 aliases:
   - "Senator Xiono"
 source: "https://starwars.fandom.com/wiki/Hamato_Xiono"
-revision: 15873953
-archived: 2026-12-02
+revision: 15906767
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

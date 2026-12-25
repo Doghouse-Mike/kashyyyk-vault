@@ -3,10 +3,11 @@ title: "Category:Turquoise lightsabers"
 aliases:
   - "Category:Turquoise lightsabers"
 source: "https://starwars.fandom.com/wiki/Category:Turquoise_lightsabers"
-revision: 15498032
-archived: 2026-12-22
+revision: 15907049
+archived: 2026-12-25
 categories:
   - "[[Category - Blue lightsabers]]"
+  - "[[Category - Green lightsabers]]"
 kind: "Weapons"
 weapon_class: "Lightsabers"
 tags:

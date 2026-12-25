@@ -3,8 +3,8 @@ title: "Strategic Consulting Division"
 aliases:
   - "Strategic consulting division"
 source: "https://starwars.fandom.com/wiki/Strategic_Consulting_Division"
-revision: 15901254
-archived: 2026-12-21
+revision: 15908157
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems organizations]]"
@@ -30,7 +30,7 @@ tags:
 > ―WAC-47
 >
 
-The **Strategic Consulting Division** was a division of the [[InterGalactic Banking Clan]] involved in financial decisions. As part of the Banking Clan, they also worked with the [[Confederacy of Independent Systems]],[^OSWM-124-1] which the Banking Clan was allied with during the [[Clone Wars]].[^Attack-of-the-Clones-2] [[Muun|Muuns]] worked for the Strategic Consulting Division. After the price of [[Doonium|doonium]] skyrocketed, the Division recommended using a cheaper alternative as Separatist [[Mark One Pistoeka sabotage droid|Mark One Pistoeka sabotage droids]] used doonium. The Strategic Consulting Division as well as Separatist [[Neimoidian|Neimoidians]] underwent an internal consulting report and determined that the cost of doonium made its usage impractical, despite its tactical and defensive benefits. [[Colicoid Creation Nest]], who manufactured the droids, accepted these results and replaced doonium with cheaper [[Metal|metals]]. The Strategic Consulting Division was mentioned by [[WAC-47]] in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-1]
+The **Strategic Consulting Division** was a division of the [[InterGalactic Banking Clan]] involved in financial decisions. As part of the Banking Clan, they also worked with the [[Confederacy of Independent Systems]],[^OSWM-124-1] which the Banking Clan was allied with ahead of the [[Clone Wars]].[^Attack-of-the-Clones-2] [[Muun|Muuns]] worked for the Strategic Consulting Division. After the price of [[Doonium|doonium]] skyrocketed thanks to the [[Fall of Atraken]], the Division recommended using a cheaper alternative as Separatist [[Mark One buzz droid|Mark One buzz droids]] used doonium. The Strategic Consulting Division, as well as Separatist [[Neimoidian|Neimoidians]], carried out an internal consulting report and determined that the cost of doonium made its usage impractical, despite its tactical and defensive benefits. [[Colicoid Creation Nest]], which manufactured the droids, accepted these results and replaced doonium with cheaper [[Metal|metals]]. The Strategic Consulting Division was mentioned by [[WAC-47]] in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-1]
 
 ## Behind the scenes
 

@@ -5,8 +5,8 @@ aliases:
   - "Commander Appo"
   - "Sergeant Appo"
 source: "https://starwars.fandom.com/wiki/Appo"
-revision: 15906102
-archived: 2026-12-21
+revision: 15906660
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone stormtrooper officers of the Galactic Empire]]"
@@ -164,9 +164,9 @@ Padawan Zett Jukassa wounded Commander Appo while trying to escape from the Jedi
 
 The attack on the Jedi headquarters created a conflagration visible in the night sky of Coruscant's [[Federal District]], drawing the [[Alderaanian]] [[Senator]] [[Bail Prestor Organa]] to the [[Jedi temple]]. Appo, along with a contingent of clones, barred the senator from entering the facility. Repeating the idea[^Episode-III-6] enforced by his control chip,[^Orders-18] he claimed that the Jedi had mounted a "rebellion" which the 501st was suppressing. When Organa ignored the clone's attempt to block his path, Appo threatened the [[Politics|politician]] at the point of a [[Blaster|blaster]]. However, their encounter with Organa distracted the clones from the approaching surviving Padawan [[Zett Jukassa]], who managed to kill and wound several soldiers including Appo who was struck down in the [[Limb|lower leg]] by the apprentice's [[Lightsaber|lightsaber]].[^Episode-III-6] Jukassa was ultimately killed by [[Clone Lieutenant]] [[Bow (clone stormtrooper)|Bow]],[^Master-of-Evil-5] and Organa escaped the scene in horror with [[Clone Sergeant]] [[Fox (501st Legion)|Fox]] ordering his men to let the Senator go.[^Episode-III-6]
 
-### Imperial service
+### Imperial service and death
 
-Into the early weeks of the Imperial era, Appo had recovered from his wounds sustained during the attack on the Jedi Temple, with his right leg now being replaced with a prosthetic one. Appo, along with twenty other handpicked clone troopers from the 501st, including [[Clone Lieutenant]] Bow, were transferred into a small elite unit known as [[Shadow Platoon]] to accompany Darth Vader on a secret, personal mission.[^Master-of-Evil-5] Appo's [[Mission to Kashyyyk (Appo)|final mission]] for the Empire took place on[^HC16-German-20] the planet[^Kashyyyk-DB-21] [[Kashyyyk]], where the 501st searched for a group of Jedi. The group's leader, [[Roan Shryne (2)|Roan Shryne]], decapitated Appo with a lightsaber. Following Appo's death, the now Clone Commander Bow took his place as leader of the 501st Legion.[^HC16-German-20]
+Into the early weeks of the Imperial era, Appo had recovered from his wounds sustained during the attack on the Jedi Temple, with his right leg now being replaced with a prosthetic one. Appo, along with twenty other handpicked clone troopers from the 501st, including [[Clone Lieutenant]] Bow, were transferred into a small elite unit known as [[Shadow Platoon]] to accompany Darth Vader on a secret, personal mission.[^Master-of-Evil-5] Appo's [[Mission to Kashyyyk (Appo)|final mission]] for the Empire took place on[^HC16-German-20] the planet[^Kashyyyk-DB-21] [[Kashyyyk]], where the 501st searched for a group of surviving Jedi. The group's leader, [[Roan Shryne (2)|Roan Shryne]], decapitated Appo with a lightsaber. Following Appo's death, the now Clone Commander Bow took his place as leader of the 501st Legion.[^HC16-German-20]
 
 ## Personality and traits
 

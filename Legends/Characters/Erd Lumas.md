@@ -1,8 +1,8 @@
 ---
 title: "Erd Lumas"
 source: "https://starwars.fandom.com/wiki/Erd_Lumas"
-revision: 15906365
-archived: 2026-12-21
+revision: 15908295
+archived: 2026-12-25
 categories:
   - "[[Category - Genarius residents]]"
   - "[[Category - Ithorians]]"
@@ -29,11 +29,11 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Daedalus Gas Mines]][^LFCG-1] |
 
-**Erd Lumas** was an [[Ithorian - Legends|Ithorian]] [[Pilot - Legends|pilot]] who flew a [[AR-25 Bubbleship transport|Bubbleship]] for [[Daedalus Gas Mines]] on [[Genarius]].[^LFCG-1]
+**Erd Lumas** was an [[Ithorian - Legends|Ithorian]] [[Pilot - Legends|pilot]] who flew a [[AR-25 transport]] for [[Daedalus Gas Mines]] on [[Genarius]].[^LFCG-1]
 
 Lumas had an unusual affliction in that he was [[Allergy - Legends|allergic]] to the great [[Tree - Legends|trees]] of [[Ithor - Legends|Ithor]]. He was unwilling to live on another [[Planet - Legends|planet]] that had trees because they reminded him of the home he could not live on, so he spent nearly ten [[Standard year - Legends|years]] as a pilot on a [[Spice - Legends|spice]] [[Freighter - Legends|freighter]].[^LFCG-1]
 
-Upon visiting [[Genarius]], he fell in love with the freedom of the open skies, and with a beauty of a different kind from Ithor. He loved the air and flying, was enraptured by the shapes that clouds made, and felt that piloting a bubbleship looked like he was towing a cloud of his own.[^LFCG-1]
+Upon visiting [[Genarius]], he fell in love with the freedom of the open skies, and with a beauty of a different kind from Ithor. He loved the air and flying, was enraptured by the shapes that clouds made, and felt that piloting a Bubbleship looked like he was towing a cloud of his own.[^LFCG-1]
 
 ## Sources
 

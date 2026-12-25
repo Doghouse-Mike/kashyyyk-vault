@@ -3,8 +3,8 @@ title: "Cheese/Legends"
 aliases:
   - "Cheese/Legends"
 source: "https://starwars.fandom.com/wiki/Cheese/Legends"
-revision: 15049121
-archived: 2026-12-02
+revision: 15907644
+archived: 2026-12-25
 categories:
   - "[[Category - Dairy products]]"
   - "[[Category - Legends articles]]"
@@ -53,7 +53,8 @@ The [[Darker]] offered [[Chewbacca - Legends|Chewbacca]] a piece of cheese with 
 
 - *[[Shadows of the Empire Sourcebook]]*
 - *[[Lords of the Expanse]]*
+- *[[Living Force Campaign Guide]]*
 - [[Stay on Target (sourcebook)|*Stay on Target*]]
 
 - Related categories:
-- Cheeses
+- [[Category - Cheeses|Cheeses]]

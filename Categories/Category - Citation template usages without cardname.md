@@ -15,7 +15,6 @@ Usages of a card game citation template that does not include a cardname paramet
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2)
+## Pages in this category (1)
 
 - [[Kevin-John]]
-- [[Martin de Diego Sádaba]]

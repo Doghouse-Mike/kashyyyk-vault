@@ -3,8 +3,8 @@ title: "Wirutid/Legends"
 aliases:
   - "Wirutid/Legends"
 source: "https://starwars.fandom.com/wiki/Wirutid/Legends"
-revision: 15904696
-archived: 2026-12-21
+revision: 15908822
+archived: 2026-12-25
 categories:
   - "[[Category - Fungus sentient species]]"
   - "[[Category - Legends articles]]"
@@ -34,9 +34,9 @@ tags:
 > | Hair color | [[Color - Legends\|White]][^IWSW-1] |
 > | Distinctions | Hyper-intelligent[^IWSW-1] |
 
-The **Wirutid** were a [[Sentience - Legends|sentient]],[^IWSW-1] ambulatory[^WttJ-2] [[Species - Legends|species]] of [[Fungus - Legends|fungus]]. They were hyper-intelligent and evolved into a form that, outwardly,[^IWSW-1] was virtually indistinguishable from [[Near-Human|near-Human]] species. Through impersonating [[Human - Legends|Humans]],[^WttJ-2] they could secure shelter and trap their prey.[^IWSW-1] Wirutids had no known [[Homeworld - Legends|homeworld]] and were encountered in disreputable districts of[^WttJ-2] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^IWSW-1] [[Coruscant - Legends|Coruscant]].[^WttJ-2]
+The **Wirutid** were a [[Sentience - Legends|sentient]][^IWSW-1] ambulatory[^WttJ-2] [[Species - Legends|species]] of [[Fungus - Legends|fungus]]. They were hyper-intelligent and evolved into a form that, outwardly,[^IWSW-1] was virtually indistinguishable from [[Near-Human|near-Human]] species. Through impersonating [[Human - Legends|Humans]],[^WttJ-2] they could secure shelter and trap their prey.[^IWSW-1] Wirutids had no known [[Homeworld - Legends|homeworld]] and were encountered in disreputable districts of[^WttJ-2] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^IWSW-1] [[Coruscant - Legends|Coruscant]].[^WttJ-2]
 
-In [[22 BBY - Legends|22 BBY]],[^Date-3] a [[Unidentified Wirutid|member of the species]] was present on Coruscant and attended the [[Outlander Club - Legends|Outlander Club]],[^IWSW-1] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall[^CSWE-4] in the world's [[Uscru Entertainment District - Legends|Uscru Entertainment District]].[^IWSW-1] On the [[Local day - Legends|night]][^AOTC-5] they visited, the light-skinned and [[Color - Legends|white]]-[[Hair - Legends|haired]] Wirutid stood and drank with a [[Humanoid - Legends|humanoid]] at a table while the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] [[Plot to assassinate Senator Amidala - Legends|interrogated]] the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] outside the club.[^IWSW-1]
+In [[22 BBY - Legends|22 BBY]],[^Date-3] a [[Unidentified Wirutid|member]] of the species was present on Coruscant and attended the [[Outlander Club - Legends|Outlander Club]],[^IWSW-1] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall[^CSWE-4] in the world's [[Uscru Entertainment District - Legends|Uscru Entertainment District]].[^IWSW-1] On the [[Local day - Legends|night]][^AOTC-5] they visited, the light-skinned and [[Color - Legends|white]]-[[Hair - Legends|haired]] Wirutid stood and drank with a [[Humanoid - Legends|humanoid]] at a table while the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] [[Plot to assassinate Senator Amidala - Legends|interrogated]] the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] outside the club.[^IWSW-1]
 
 ## Behind the scenes
 

@@ -1,8 +1,8 @@
 ---
 title: "Bekell"
 source: "https://starwars.fandom.com/wiki/Bekell"
-revision: 15905066
-archived: 2026-12-21
+revision: 15907244
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic bureaucrats]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Bekell
-> ![Bekell|250](https://static.wikia.nocookie.net/starwars/images/6/6a/Bekell.jpg/revision/latest/scale-to-width-down/800)
+> ![Bekell-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/1/17/Bekell-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

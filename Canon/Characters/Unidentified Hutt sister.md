@@ -3,8 +3,8 @@ title: "Unidentified Hutt sister"
 aliases:
   - "Sister Hutt"
 source: "https://starwars.fandom.com/wiki/Unidentified_Hutt_sister"
-revision: 15904787
-archived: 2026-12-21
+revision: 15909391
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
@@ -112,7 +112,7 @@ In an interview with [*TVLine*](https://en.wikipedia.org/wiki/TVLine), [[Ming-Na
 - [The Mandalorian and Grogu First Teaser Trailer Revealed](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-1) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250922164039/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-1))
 - [The Mandalorian and Grogu | Official Trailer | In Theaters May 22](https://www.youtube.com/watch?v=IHWlvwu8t1w) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260217140303/https://www.youtube.com/watch?v=IHWlvwu8t1w))
 - [History of the Hutts](https://www.starwars.com/news/hutt-history) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260923130155/https://www.starwars.com/news/hutt-history))
-- [[2026 Topps Star Wars Chrome]] Card: [Hutt Sister](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405051/2026-Topps-Chrome-Star-Wars-35-Hutt-Sister)  ([backup link](https://web.archive.org/web/https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405051/2026-Topps-Chrome-Star-Wars-35-Hutt-Sister) **not verified!** ([https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405051/2026-Topps-Chrome-Star-Wars-35-Hutt-Sister](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405051/2026-Topps-Chrome-Star-Wars-35-Hutt-Sister))) (as Hutt Sister and Sister Hutt)
+- [[2026 Topps Star Wars Chrome]] Card: [Hutt Sister](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405051/2026-Topps-Chrome-Star-Wars-35-Hutt-Sister)  ([backup link](https://web.archive.org/web/20261221214408/https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405051/2026-Topps-Chrome-Star-Wars-35-Hutt-Sister)) (as Hutt Sister and Sister Hutt)
 - [Behind the Scenes of *Star Wars: The Mandalorian and Grogu* with Jon Favreau's Director's Commentary](https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261015135312/https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary))
 - [Rancor Keeper](https://www.starwars.com/databank/rancor-keeper) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220807071800/https://www.starwars.com/databank/rancor-keeper))
 - [The Twins](https://www.starwars.com/databank/the-twins) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220205061502/https://www.starwars.com/databank/the-twins))

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (315)
+## Pages in this category (316)
 
 - [['AutoTracker' Droid GPS Module|"AutoTracker" Droid GPS Module]]
 - [['Enforcer' stunner|"Enforcer" stunner]]
@@ -116,6 +116,7 @@ In other languages
 - [[ELG-5C hold-out blaster]]
 - [[Equalizer]]
 - [[F-187 fusioncutter]]
+- [[FA-26]]
 - [[FA-4 pilot droid]]
 - [[FA-4 pilot droid - Legends|FA-4 pilot droid/Legends]]
 - [[FA-5 valet droid]]

@@ -4,8 +4,8 @@ aliases:
   - "CS-1004"
   - "Sergeant Kano"
 source: "https://starwars.fandom.com/wiki/Kano"
-revision: 15592607
-archived: 2026-12-02
+revision: 15908330
+archived: 2026-12-25
 categories:
   - "[[Category - Clone trooper sergeants]]"
   - "[[Category - Individuals with he - him pronouns]]"

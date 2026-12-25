@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (142)
+## Pages in this category (143)
 
 - [[Ace Kallisto's crew]]
 - [[Adelhard coalition]]
@@ -123,6 +123,7 @@ In other languages
 - [[Registry Office]]
 - [[Sana Starros' crew]]
 - [[Sand Sisters]]
+- [[Sector Patrol (Kade Auberon)]]
 - [[Separatist Coalition]]
 - [[Shiortuun Syndicate]]
 - [[Sisters of the Ninth Plane]]

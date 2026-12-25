@@ -1,11 +1,12 @@
 ---
 title: "Fortress of Grakkus the Hutt"
 source: "https://starwars.fandom.com/wiki/Fortress_of_Grakkus_the_Hutt"
-revision: 15059107
-archived: 2026-12-02
+revision: 15908904
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fortresses]]"
+  - "[[Category - Megalox Beta locations]]"
 affiliation:
   - "[[Grakkus Jahibakti Tingi]]"
 continuity: "Canon"

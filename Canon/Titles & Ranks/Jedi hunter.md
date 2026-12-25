@@ -4,8 +4,8 @@ aliases:
   - "Jedi Hunter"
   - "Jedi hunting"
 source: "https://starwars.fandom.com/wiki/Jedi_hunter"
-revision: 15813824
-archived: 2026-12-02
+revision: 15906986
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Occupations]]"
@@ -64,9 +64,9 @@ During the Clone Wars, Grievous, the leader of the Separatist Alliance army, eli
 
 Thane [[Chulok]] was regarded as a Jedi killer and deadly warrior by Jedi Master [[Qui-Gon Jinn]], who survived a encounter with him. In a post-mortem message, he tasked Mace Windu with protecting the planet [[Metagos]] from his organization, leading to the Jedi Master to eventually confronting him several times before ultimately prevailing and killing him.[^Mace-Windu-The-Glass-Abyss-13]
 
-The [[Kaleesh]] [[Supreme Martial Commander of the Separatist Droid Armies|Supreme Commander]] of the [[Confederacy military|Separatist military]] [[General]] [[Grievous]] was trained in the art of [[Lightsaber combat|lightsaber combat]] by [[Count of Serenno|Count]] [[Dooku]] and claimed the [[Lightsaber|lightsabers]] of [[Jedi]] he slew as trophies.[^USW-8] As the [[Clone Wars]] progressed, Grievous garnered a fearsome reputation as a formidable Jedi killer, striking terror into the hearts of [[Galactic Republic|Republic]] citizens.[^CIS-history-gallery-9-14] Among Grievous' victims included [[Cardiff Baye]],[^HS-Grievous-15] [[Neebo]], [[Nahdar Vebb]],[^LoG-16] a [[Unidentified Mikkian Jedi|Mikkian Jedi]], and a [[Unidentified Jedi Padawan (Grievous)|human Padawan]].[^AoR-GG1-17] Like their [[Cyborg|cyborg]] master, the [[IG-100 MagnaGuard|IG-100 MagnaGuards]] were also notorious for being Jedi killers,[^HC-25-18] having been specifically constructed to take on [[Jedi Knight|Jedi Knights]].[^Star-Wars-9-19] With their [[Electrostaff|electrostaff]],[^Episode-III-20] the MagnaGuards were able to kill Jedi like [[Sannen]].[^BDOWD-Encyclopedia-21] A MagnaGuard station on [[Utapau]], used a [[Vilmarh's Revenge|precision laser dart]] to kill [[Jedi Master]] [[Tu-Anh]], which Kenobi recognized as a MagnaGuard due to the fact it is rare for a droid to kill a Jedi.[^A-Death-on-Utapau-22]
+The [[Kaleesh]] [[Supreme Martial Commander of the Separatist Droid Armies|Supreme Commander]] of the [[Confederacy military|Separatist military]] [[General]] [[Grievous]] was trained in the art of [[Lightsaber combat|lightsaber combat]] by [[Count of Serenno|Count]] [[Dooku]].[^USW-8] He harbored a deep hatred of the Jedi, whom he blamed for their intervention in the [[Kaleesh-Yam'rii war|conflict]] between the Kaleesh and the [[Yam'rii|Huk]] [[Standard decade|decades]] earlier. His hatred and desire for vengeance drove him to target [[Jedi]] individually, taking the [[Lightsaber|lightsabers]] of those he killed as trophies.[^HC-8-14] As the [[Clone Wars]] progressed, Grievous garnered a fearsome reputation as a formidable Jedi killer, striking terror into the hearts of [[Galactic Republic|Republic]] citizens.[^CIS-history-gallery-9-15] Among Grievous' victims included [[Cardiff Baye]],[^HS-Grievous-16] [[Neebo]], [[Nahdar Vebb]],[^LoG-17] a [[Unidentified Mikkian Jedi|Mikkian Jedi]], and a [[Unidentified Jedi Padawan (Grievous)|human Padawan]].[^AoR-GG1-18] Like their [[Cyborg|cyborg]] master, the [[IG-100 MagnaGuard|IG-100 MagnaGuards]] were also notorious for being Jedi killers,[^HC-25-19] having been specifically constructed to take on [[Jedi Knight|Jedi Knights]].[^Star-Wars-9-20] With their [[Electrostaff|electrostaff]],[^Episode-III-21] the MagnaGuards were able to kill Jedi like [[Sannen]].[^BDOWD-Encyclopedia-22] A MagnaGuard station on [[Utapau]], used a [[Vilmarh's Revenge|precision laser dart]] to kill [[Jedi Master]] [[Tu-Anh]], which Kenobi recognized as a MagnaGuard due to the fact it is rare for a droid to kill a Jedi.[^A-Death-on-Utapau-23]
 
-[[Bounty hunter|Bounty hunters]] were also sometimes employed as Jedi hunters, as the bounty hunter [[Cad Bane]] was known for killing Jedi during the Clone Wars.[^Cargo-of-Doom-23] The [[Sith assassin]] [[Ochi]] of [[Bestoon]] was a Jedi hunter who fought [[Jedi Master|Jedi Masters]] [[Depa Billaba]] and [[Mace Windu]] during the war.[^Shadow-of-the-Sith-24]
+[[Bounty hunter|Bounty hunters]] were also sometimes employed as Jedi hunters, as the bounty hunter [[Cad Bane]] was known for killing Jedi during the Clone Wars.[^Cargo-of-Doom-24] The [[Sith assassin]] [[Ochi]] of [[Bestoon]] was a Jedi hunter who fought [[Jedi Master|Jedi Masters]] [[Depa Billaba]] and [[Mace Windu]] during the war.[^Shadow-of-the-Sith-25]
 
 ### Imperial Era
 
@@ -82,9 +82,9 @@ The [[Kaleesh]] [[Supreme Martial Commander of the Separatist Droid Armies|Supre
 
 Ochi of Bestoon was one of several Jedi hunters that served Emperor Palpatine during the reign of the Empire.
 
-Following the [[Proclamation of the New Order|transformation]] of the Galactic Republic into the first [[Galactic Empire]], the [[Inquisitorius]] rose as an organization of Jedi hunters trained by [[Anakin Skywalker|Darth Vader]] to harness the [[Dark side of the Force|dark side of the Force]] and wield [[Double-bladed spinning lightsaber|double-bladed spinning lightsabers]] as they assisted in the Empire's [[Great Jedi Purge|extermination]] of the Jedi.[^beware-26][^Rise-of-the-Old-Masters-27] [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] decreed that captured former members of the Jedi Order were to be converted into [[Inquisitor|Inquisitors]], or otherwise be killed, further cementing the downfall of the Jedi [[Religion|religion]] and perversion of [[The Force|the Force]].[^Fallen-Order-28] The Inquisitors would be Jedi hunters sent to hunt down Jedi Master [[Eeko-Dio Daki]] and his Padawan [[Devon Izara]], as well as the former Sith Lord [[Maul]].[^Whispers-in-the-Unknown-7] Vader himself would also carry out hunts for Jedi, particularly for high-profile Jedi like [[Tensu Run]][^Inquisitors-4-29] and [[Obi-Wan Kenobi]].[^Part-VI-30] Along with the [[Marrok|First Brother]] and [[Eleventh Brother]], Vader also hunted former Sith Lord Maul on [[Janix]].[^The-Dark-Lord-31]
+Following the [[Proclamation of the New Order|transformation]] of the Galactic Republic into the first [[Galactic Empire]], the [[Inquisitorius]] rose as an organization of Jedi hunters trained by [[Anakin Skywalker|Darth Vader]] to harness the [[Dark side of the Force|dark side of the Force]] and wield [[Double-bladed spinning lightsaber|double-bladed spinning lightsabers]] as they assisted in the Empire's [[Great Jedi Purge|extermination]] of the Jedi.[^beware-27][^Rise-of-the-Old-Masters-28] [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] decreed that captured former members of the Jedi Order were to be converted into [[Inquisitor|Inquisitors]], or otherwise be killed, further cementing the downfall of the Jedi [[Religion|religion]] and perversion of [[The Force|the Force]].[^Fallen-Order-29] The Inquisitors would be Jedi hunters sent to hunt down Jedi Master [[Eeko-Dio Daki]] and his Padawan [[Devon Izara]], as well as the former Sith Lord [[Maul]].[^Whispers-in-the-Unknown-7] Vader himself would also carry out hunts for Jedi, particularly for high-profile Jedi like [[Tensu Run]][^Inquisitors-4-30] and [[Obi-Wan Kenobi]].[^Part-VI-31] Along with the [[Marrok|First Brother]] and [[Eleventh Brother]], Vader also hunted former Sith Lord Maul on [[Janix]].[^The-Dark-Lord-32]
 
-Ochi also remained in the Emperor's employ.[^Shadow-of-the-Sith-24] He was sent to kill Sidious's [[Sith apprentice]] [[Anakin Skywalker|Darth Vader]] and manage to put up a fight against the damaged [[Sith Lord]] and former Jedi Knight.[^Vader-6-32] During the [[New Republic Era]], the old Jedi hunter battled Jedi Master [[Luke Skywalker]] and his friend [[Landonis Balthazar Calrissian|Lando Calrissian]] during the [[Quest for Exegol|quest for Exegol]].[^Shadow-of-the-Sith-24]
+Ochi also remained in the Emperor's employ.[^Shadow-of-the-Sith-25] He was sent to kill Sidious's [[Sith apprentice]] [[Anakin Skywalker|Darth Vader]] and manage to put up a fight against the damaged [[Sith Lord]] and former Jedi Knight.[^Vader-6-33] During the [[New Republic Era]], the old Jedi hunter battled Jedi Master [[Luke Skywalker]] and his friend [[Landonis Balthazar Calrissian|Lando Calrissian]] during the [[Quest for Exegol|quest for Exegol]].[^Shadow-of-the-Sith-25]
 
 ## Appearances
 
@@ -127,25 +127,26 @@ Ochi also remained in the Emperor's employ.[^Shadow-of-the-Sith-24] He was sent 
 [^Grievous-Intrigue-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Grievous Intrigue]]"
 [^The-Living-Force-12]: *[[The Living Force]]*
 [^Mace-Windu-The-Glass-Abyss-13]: *[[Mace Windu - The Glass Abyss|Mace Windu: The Glass Abyss]]*
-[^CIS-history-gallery-9-14]: [Confederacy of Independent Systems History Gallery](https://www.starwars.com/confederacy-of-independent-systems-history-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161209092004/https://www.starwars.com/confederacy-of-independent-systems-history-gallery)) (Image 9 caption)
-[^HS-Grievous-15]: *[[Hyperspace Stories - Grievous|Hyperspace Stories: Grievous]]*
-[^LoG-16]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
-[^AoR-GG1-17]: [[Age of Republic - General Grievous 1|*Age of Republic - General Grievous* 1]]
-[^HC-25-18]: [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Databank A-Z: Hydroid Medusas–Imperial Academies
-[^Star-Wars-9-19]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
-[^Episode-III-20]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^BDOWD-Encyclopedia-21]: "[[Battle Droids and Other Droids of War]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (English version)
-[^A-Death-on-Utapau-22]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Death on Utapau]]"
-[^Cargo-of-Doom-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]"
-[^Shadow-of-the-Sith-24]: *[[Shadow of the Sith]]*
-[^Part-I-25]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part I]]"
-[^beware-26]: *[[Star Wars Rebels - Beware the Inquisitor!|Star Wars Rebels: Beware the Inquisitor!]]*
-[^Rise-of-the-Old-Masters-27]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Rise of the Old Masters]]"
-[^Fallen-Order-28]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
-[^Inquisitors-4-29]: [[Inquisitors 4|*Inquisitors* 4]]
-[^Part-VI-30]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]"
-[^The-Dark-Lord-31]: ![Maul-Shadow-Lord-final-logo|40](https://static.wikia.nocookie.net/starwars/images/5/59/Maul-Shadow-Lord-final-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Maul - Shadow Lord|Star Wars: Maul - Shadow Lord]]* — "[[Chapter 10 - The Dark Lord|Chapter 10: The Dark Lord]]"
-[^Vader-6-32]: [[Darth Vader (2020) 6|*Darth Vader* (2020) 6]]
+[^HC-8-14]: [[Star Wars Helmet Collection 8|*Star Wars Helmet Collection*: General Grievous]] Helmets: General Grievous
+[^CIS-history-gallery-9-15]: [Confederacy of Independent Systems History Gallery](https://www.starwars.com/confederacy-of-independent-systems-history-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161209092004/https://www.starwars.com/confederacy-of-independent-systems-history-gallery)) (Image 9 caption)
+[^HS-Grievous-16]: *[[Hyperspace Stories - Grievous|Hyperspace Stories: Grievous]]*
+[^LoG-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
+[^AoR-GG1-18]: [[Age of Republic - General Grievous 1|*Age of Republic - General Grievous* 1]]
+[^HC-25-19]: [[Star Wars Helmet Collection 25|*Star Wars Helmet Collection*: Commander Cody]] Databank A-Z: Hydroid Medusas–Imperial Academies
+[^Star-Wars-9-20]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
+[^Episode-III-21]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^BDOWD-Encyclopedia-22]: "[[Battle Droids and Other Droids of War]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* (English version)
+[^A-Death-on-Utapau-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Death on Utapau]]"
+[^Cargo-of-Doom-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cargo of Doom]]"
+[^Shadow-of-the-Sith-25]: *[[Shadow of the Sith]]*
+[^Part-I-26]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part I]]"
+[^beware-27]: *[[Star Wars Rebels - Beware the Inquisitor!|Star Wars Rebels: Beware the Inquisitor!]]*
+[^Rise-of-the-Old-Masters-28]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Rise of the Old Masters]]"
+[^Fallen-Order-29]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
+[^Inquisitors-4-30]: [[Inquisitors 4|*Inquisitors* 4]]
+[^Part-VI-31]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part VI]]"
+[^The-Dark-Lord-32]: ![Maul-Shadow-Lord-final-logo|40](https://static.wikia.nocookie.net/starwars/images/5/59/Maul-Shadow-Lord-final-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Maul - Shadow Lord|Star Wars: Maul - Shadow Lord]]* — "[[Chapter 10 - The Dark Lord|Chapter 10: The Dark Lord]]"
+[^Vader-6-33]: [[Darth Vader (2020) 6|*Darth Vader* (2020) 6]]
 
 In other languages
 
@@ -156,4 +157,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Jedi_avc%C4%B1s%C4%B1)
 
 - Related categories:
-- Jedi hunters
+- [[Category - Jedi hunters|Jedi hunters]]

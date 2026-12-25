@@ -1,8 +1,8 @@
 ---
 title: "Foreman"
 source: "https://starwars.fandom.com/wiki/Foreman"
-revision: 15905732
-archived: 2026-12-21
+revision: 15906927
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems titles]]"
@@ -36,6 +36,13 @@ tags:
 **Foreman** was the title used for several difference purposes across [[The galaxy|the galaxy]]. For example, it was used to indicate the leader of a group of workers in civilian work. Meanwhile, the [[Techno Union]] indicated its leader via the title of foreman.
 
 ## Description
+
+![The Foreman of the Techno Union was a figure of great importance in Skakoan culture (Foreman Wat Tambor, pictured).|300](https://static.wikia.nocookie.net/starwars/images/2/22/WatTambor-TotR.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Foreman of the Techno Union was a figure of great importance in Skakoan culture (Foreman Wat Tambor, pictured).
+
+The Foreman of the Techno Union was a figure of great importance in Skakoan culture (Foreman Wat Tambor, pictured).
 
 In civilian work, such as in [[Mining|mining]] operations, a foreman was a leader amongst a group of workers.[^A-New-Dawn-3] In the [[Techno Union]], the title of foreman indicated the individual who served as the organization's lead [[Engineer|engineer]].[^Emir-Wat-Tambor-4] The lead engineer, further, served as the Techno Union's leader.[^TechnoUnion-7] As such, the title of "Foreman" indicated who led the Techno Union.[^VisualEncyc-5] In [[Skakoan]] culture, the Techno Union's foreman was also a figure of great importance and leadership. The Skakoan [[Jul Tambor]] described the foreman as someone who would provide for the Skakoan people while, in turn, the foreman would be celebrated by the Skakoans.[^Vader-32-6]
 

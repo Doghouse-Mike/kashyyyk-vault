@@ -1,8 +1,8 @@
 ---
 title: "Gorothin Vagger"
 source: "https://starwars.fandom.com/wiki/Gorothin_Vagger"
-revision: 15897128
-archived: 2026-12-21
+revision: 15908524
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -67,6 +67,9 @@ Gorothin Vagger appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Nudo, Po](https://web.archive.org/web/20110517075600/http://starwars.com/databank/character/ponudo/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/ponudo/index.html) is defunct) (Indirect mention only)
 
 ## Notes and references
 

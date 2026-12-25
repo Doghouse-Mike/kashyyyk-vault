@@ -4,8 +4,8 @@ aliases:
   - "Master & Apprentice: A Special Look at Ahsoka"
   - "A New Star Wars Legacy"
 source: "https://starwars.fandom.com/wiki/Master_&_Apprentice:_A_Special_Look_at_Ahsoka"
-revision: 15541205
-archived: 2026-12-02
+revision: 15906793
+archived: 2026-12-25
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -23,7 +23,7 @@ tags:
 > | Published in | [[Disney+]] |
 > | Release date | • [[August 14]], [[2023]] (YouTube)[^Legacy-1]<br>• [[September 8]], 2023 ([[Disney+]])[^YouTube-2] |
 
-**Master & Apprentice: A Special Look at Ahsoka** also titled "**A New Star Wars Legacy**," is a special of the series *[[Star Wars - Ahsoka|Ahsoka]]*. It released on YouTube on [[August 14]], [[2023]],[^Legacy-1] and [[Disney+]] on [[September 8]], 2023.[^YouTube-2]
+***Master & Apprentice: A Special Look at Ahsoka*** also titled "**A New Star Wars Legacy**," is a special of the series *[[Star Wars - Ahsoka|Ahsoka]]*. It released on YouTube on [[August 14]], [[2023]],[^Legacy-1] and [[Disney+]] on [[September 8]], 2023.[^YouTube-2]
 
 ## Official description
 

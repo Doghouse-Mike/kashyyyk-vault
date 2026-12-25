@@ -26,7 +26,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (279)
+## Pages in this category (280)
 
 - [[05-D6]]
 - [[11-4D]]
@@ -55,6 +55,7 @@ In other languages
 - [[B6-24]]
 - [[Battered protocol droid]]
 - [[Blue (protocol droid)]]
+- [[BR-3PO]]
 - [[BT-9]]
 - [[C-04L]]
 - [[C-06N]]

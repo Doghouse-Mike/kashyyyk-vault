@@ -1,8 +1,8 @@
 ---
 title: "Nativum system"
 source: "https://starwars.fandom.com/wiki/Nativum_system"
-revision: 15906149
-archived: 2026-12-21
+revision: 15908896
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Halla sector locations]]"

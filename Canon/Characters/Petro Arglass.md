@@ -1,8 +1,8 @@
 ---
 title: "Petro Arglass"
 source: "https://starwars.fandom.com/wiki/Petro_Arglass"
-revision: 15716202
-archived: 2026-12-02
+revision: 15908213
+archived: 2026-12-25
 categories:
   - "[[Category - Admirals and generals]]"
   - "[[Category - Canon articles]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Petro Arglass
-> ![GeneralPetroArglass|250](https://static.wikia.nocookie.net/starwars/images/6/65/GeneralPetroArglass.png/revision/latest/scale-to-width-down/800)
+> ![PetroArglass-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/f/fd/PetroArglass-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

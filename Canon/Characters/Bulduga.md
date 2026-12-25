@@ -1,13 +1,14 @@
 ---
 title: "Bulduga"
 source: "https://starwars.fandom.com/wiki/Bulduga"
-revision: 15869098
-archived: 2026-12-02
+revision: 15909418
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Ithorians]]"
   - "[[Category - Males]]"
+  - "[[Category - Requests for protection]]"
 counterpart: "[[Bulduga - Legends]]"
 homeworld:
   - "[[Ithor]]"
@@ -111,8 +112,7 @@ Bulduga first appeared in the [[Star Wars - The Clone Wars|*Star Wars: The Clone
 
 ## Sources
 
-
-   [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct) (First identified as Bulduga)
+- [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct) (First identified as Bulduga)
 - [[Star Wars Helmet Collection 27|*Star Wars Helmet Collection*: Commander Gree]] Databank A-Z: InterGalactic Banking Clan–Jakku
 - [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*

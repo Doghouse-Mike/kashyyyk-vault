@@ -3,8 +3,8 @@ title: "Humbar"
 aliases:
   - "Humbar family"
 source: "https://starwars.fandom.com/wiki/Humbar"
-revision: 13921841
-archived: 2026-12-02
+revision: 15909326
+archived: 2026-12-25
 categories:
   - "[[Category - Families]]"
   - "[[Category - Legends articles]]"
@@ -21,7 +21,10 @@ The **Humbar** were an influential political dynasty within the [[Galactic Repub
 
 ## Sources
 
-- [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct)
+- [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct) (First mentioned)
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [TTSP Endnotes: Volume 1](https://blogs.starwars.com/valinkenobi/14/comments) — [[Nathan O'Keefe|ValinKenobi]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]] (screenshot) (content now obsolete)
 
 ## Notes and references
 

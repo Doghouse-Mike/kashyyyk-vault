@@ -3,11 +3,12 @@ title: "Kia Asamiya"
 aliases:
   - "Kia Asimiya"
 source: "https://starwars.fandom.com/wiki/Kia_Asamiya"
-revision: 15833983
-archived: 2026-12-02
+revision: 15909474
+archived: 2026-12-25
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Manga artists]]"
+  - "[[Category - Social media citations with missing shared permanent archival links]]"
 kind: "People"
 tags:
   - fandom/starwars
@@ -37,4 +38,5 @@ tags:
 ## External links
 
 - [Official website](http://www.tron.co.jp) ([backup link](https://web.archive.org/web/20011202132712/http://www.tron.co.jp))
+- 麻宮騎亜™ ([@kia\_asamiya](https://twitter.com/kia_asamiya)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/https://twitter.com/kia_asamiya)  needs confirmation (kia\_asamiya))
 - [Kia Asamiya](https://en.wikipedia.org/wiki/Kia_Asamiya) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)

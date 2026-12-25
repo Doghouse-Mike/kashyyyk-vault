@@ -3,8 +3,8 @@ title: "Adar Tallon/Legends"
 aliases:
   - "Adar Tallon/Legends"
 source: "https://starwars.fandom.com/wiki/Adar_Tallon/Legends"
-revision: 15902572
-archived: 2026-12-21
+revision: 15907574
+archived: 2026-12-25
 categories:
   - "[[Category - Alliance admirals and generals]]"
   - "[[Category - Humans]]"

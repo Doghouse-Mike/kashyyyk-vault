@@ -3,11 +3,11 @@ title: "Category:SWCT usages with physical Topps set"
 aliases:
   - "Category:SWCT usages with physical Topps set"
 source: "https://starwars.fandom.com/wiki/Category:SWCT_usages_with_physical_Topps_set"
-revision: 15734506
-archived: 2026-12-22
+revision: 15908858
+archived: 2026-12-25
 categories:
   - "[[Category - Hidden categories]]"
-  - "[[Category - High-priority template and page issues - Empty]]"
+  - "[[Category - High-priority template and page issues]]"
 tags:
   - fandom/starwars
 ---

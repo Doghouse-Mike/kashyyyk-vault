@@ -3,8 +3,8 @@ title: "Lyonie"
 aliases:
   - "Boss Lyonie"
 source: "https://starwars.fandom.com/wiki/Lyonie"
-revision: 15457630
-archived: 2026-12-02
+revision: 15908996
+archived: 2026-12-25
 categories:
   - "[[Category - Bosses]]"
   - "[[Category - Canon articles]]"
@@ -71,19 +71,17 @@ Lyonie wore a Gungan [[Crown|crown]] on his head.[^GA-1] He also wore a hypnotic
 
 ## Appearances
 
-- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gungan Attack]]" (First appearance)
+- [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] (First appearance)
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Gungan Attack]]" (First identified as Lyonie)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shadow Warrior]]"
 
 ## Sources
 
 - ["Gungan Attack" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110917084122/https://www.starwars.com/explore/the-clone-wars/ep402) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep402) is obsolete) (First mentioned)
 - ["Shadow Warrior" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110924044038/https://www.starwars.com/explore/the-clone-wars/ep404) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep404) is obsolete)
-
-   [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
-
-   [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
-
-   [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
+- [Boss Lyonie](https://web.archive.org/web/20131123172741/http://starwars.com/explore/encyclopedia/characters/bosslyonie) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/bosslyonie) is defunct)
+- [Otoh Gunga](https://web.archive.org/web/20140127043946/http://starwars.com/explore/encyclopedia/locations/otohgunga) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/otohgunga) is defunct)
+- [Rish Loo](https://web.archive.org/web/20131123174626/http://starwars.com/explore/encyclopedia/characters/rishloo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/rishloo) is defunct)
 - *[[Ultimate Star Wars]]*
 - [[Star Wars Helmet Collection 24|*Star Wars Helmet Collection*: MagnaGuard]] Weapons & Uniforms: Terror of the IG-100s
 - [[Star Wars Helmet Collection 37|*Star Wars Helmet Collection*: AT-RT Driver]] Databank A-Z: Luggabeast–Malakili

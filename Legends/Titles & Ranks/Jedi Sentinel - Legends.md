@@ -4,9 +4,10 @@ aliases:
   - "Jedi Sentinel/Legends"
   - "Jedi sentinel"
 source: "https://starwars.fandom.com/wiki/Jedi_Sentinel/Legends"
-revision: 15772833
-archived: 2026-12-02
+revision: 15907143
+archived: 2026-12-25
 categories:
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Law enforcement ranks]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi Sentinel]]"
@@ -187,9 +188,9 @@ The Jedi Sentinel is an advanced class for the Jedi Knight class in the *[[Star 
 [^LECG-5]: *[[Legacy Era Campaign Guide]]*
 [^FDCR-6]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 [^Campaign-guide-7]: *[[Knights of the Old Republic Campaign Guide]]*
-[^Holonet-Jedi-Knight-8]: [Jedi Knight](https://www.swtor.com/holonet/classes/jedi-knight) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190922203522/https://www.swtor.com/holonet/classes/jedi-knight))
+[^Holonet-Jedi-Knight-8]: [Jedi Knight](https://web.archive.org/web/20190922203522/https://www.swtor.com/holonet/classes/jedi-knight) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/classes/jedi-knight) is defunct)
 [^TORweb-STAR-WARS-The-Old-Republic-Fan-Friday-August-20-2010-9]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [STAR WARS: The Old Republic Fan Friday (August 20, 2010)](https://web.archive.org/web/20101130221303/https://www.swtor.com/news/news-article/20100820-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/news/news-article/20100820-0) is obsolete)
-[^Holonet-Sith-Warrior-10]: [Sith Warrior](https://www.swtor.com/holonet/classes/sith-warrior) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190709171349/https://www.swtor.com/holonet/classes/sith-warrior))
+[^Holonet-Sith-Warrior-10]: [Sith Warrior](https://web.archive.org/web/20190709171349/https://www.swtor.com/holonet/classes/sith-warrior) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/classes/sith-warrior) is defunct)
 
 In other languages
 
@@ -200,4 +201,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Stra%C5%BCnik_Jedi)
 
 - Related categories:
-- Jedi Sentinels
+- [[Category - Jedi Sentinels|Jedi Sentinels]]

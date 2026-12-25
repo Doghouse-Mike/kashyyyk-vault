@@ -1,8 +1,8 @@
 ---
 title: "Marshellon system"
 source: "https://starwars.fandom.com/wiki/Marshellon_system"
-revision: 15682228
-archived: 2026-12-02
+revision: 15909501
+archived: 2026-12-25
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Star systems]]"
@@ -25,7 +25,7 @@ tags:
 > | **Astrographical information** | |
 > | Region | [[Inner Rim - Legends\|Inner Rim]][^EAOC-1] |
 > | Sector | [[Vodilux sector]][^Voyages13-2] |
-> | Orbiting bodies | • Marshellon[^SG86-3] |
+> | Orbiting bodies | [[Marshellon]][^SG86-3] |
 > | **Societal information** | |
 > | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]][^SG86-3] |
 

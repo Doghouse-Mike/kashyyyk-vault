@@ -1,8 +1,8 @@
 ---
 title: "Lokan's apprentice"
 source: "https://starwars.fandom.com/wiki/Lokan's_apprentice"
-revision: 15906496
-archived: 2026-12-21
+revision: 15908184
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"

@@ -3,8 +3,8 @@ title: "Corv"
 aliases:
   - "Attendant Corv"
 source: "https://starwars.fandom.com/wiki/Corv"
-revision: 15811228
-archived: 2026-12-02
+revision: 15909403
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clerical workers and assistants]]"

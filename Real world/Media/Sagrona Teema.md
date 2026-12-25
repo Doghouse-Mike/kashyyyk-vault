@@ -1,8 +1,8 @@
 ---
 title: "Sagrona Teema"
 source: "https://starwars.fandom.com/wiki/Sagrona_Teema"
-revision: 15904840
-archived: 2026-12-21
+revision: 15909184
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -87,7 +87,7 @@ On Chandrila, Fertha goes on a mountain hike with [[Davo Sculdun]]. They are fol
 
 ### Caught in the middle
 
-Elsewhere, Andor waits with his quarrelsome captors, who are worried about their comrade [[Plug]]. One of the rebels say that their faction has the pilot while the others just have a starship that they don't know how to fly. One of the rebels thinks that Plug will trade them for food. Another rebel asks Andor if there is any food on the [[TIE Avenger prototype|TIE Avenger]] and he says no. Gerdis says they have the food while Flek reveals that he ate his meal bar. Shortly later, Plug returns with news that the rival rebel band is trying to turn the TIE Avenger around and aim its [[Laser cannon|laser cannons]] at them.
+Elsewhere, Andor waits with his quarrelsome captors, who are worried about their comrade [[Plug]]. One of the rebels say that their faction has the pilot while the others just have a starship that they do not know how to fly. One of the rebels thinks that Plug will trade them for food. Another rebel asks Andor if there is any food on the [[TIE Avenger prototype|TIE Avenger]] and he says no. Gerdis says they have the food while Flek reveals that he ate his meal bar. Shortly later, Plug returns with news that the rival rebel band is trying to turn the TIE Avenger around and aim its [[Laser cannon|laser cannons]] at them.
 
 The rival rebel band used ropes and vines to pull the TIE Avenger towards the other rebel faction's starship. Watching the commotion, Andor thinks that if the rival band is lucky, they would have moved the ship five meters by midnight, adding that they will be close. In response to Andor's advice, his rebel captors attack the rival band with blasters, driving them from the TIE Avenger.
 
@@ -99,13 +99,13 @@ In Coruscant, Dedra Meero is joined by Syril Karn in their apartment. The two ar
 
 On Chandrila, Mothma approaches [[Tay Kolma]], telling him that she has been looking for him. Kolma is impressed by the wedding festivities and says that nobody has seen this for a long time. Luthen Rael watches the two with concern. Kolma settle down to business with Mothma and discuss the Foundation. He claims that her financial irregularities have been smoothed over and Sculdon is pleased. Mothma is silent and does not make eye contact. Kolma confides that rebel activity has hurt his investments and says that he feels undervalued. Mothma struggles to hide her frustration and says that she wish that Kolma told her sooner. She promises to resolve the matter over the weekend and then walks away from Kolma. Rael tracks Mothma as she exits the hall in an upset state.
 
-Meanwhile on Mina-Rau, Kellen tells Brasso and his friends that the Imperials are leaving tomorrow. [[B2EMO]] moves on his rollers. When Caleen asks where they are going, Kellen thinks that the Imperial inspectors are visiting [[Council Three Hundred]] next. Caleen is anxious. Kellen adds that the Imperials have been arresting those who have been running away. [[Talia (Mina-Rau)|Talia]] offers to cover for Caleen and her friends since she is legal. Caleen wants to thank Kellen but he says don't thank him yet. Caleen and Brasso look at each other while B23MO wheels around.
+Meanwhile on Mina-Rau, Kellen tells Brasso and his friends that the Imperials are leaving tomorrow. [[B2EMO]] moves on his rollers. When Caleen asks where they are going, Kellen thinks that the Imperial inspectors are visiting [[Council Three Hundred]] next. Caleen is anxious. Kellen adds that the Imperials have been arresting those who have been running away. [[Talia (Mina-Rau)|Talia]] offers to cover for Caleen and her friends since she is legal. Caleen wants to thank Kellen but he says do not thank him yet. Caleen and Brasso look at each other while B23MO wheels around.
 
 On Coruscant, Marki enters the [[Galactic Antiquities and Objects of Interest]] gallery. She walks to a desk holding a [[Naboo]] headcrest and a [[Kel Dor]] breathing mask. She pulls out a control hatch and pulls out a key. She then goes into a chamber and activates a hidden listening machine.
 
 ### Perrin Fertha's toast
 
-Back on Chandrila, Mothma speaks with Rael about her problem with Kolma. When he asks if Kolma had a number, Mothma explains that he has some bad investments. Rael is concerned that Kolma might go over to Sculdon but Mothma says he can't. Mothma wants to leave to listen to Fertha's speech but Rael insists on resolving unfinished business. Mothma says she will set up a meeting with Kolma next week on Coruscant to find a number.
+Back on Chandrila, Mothma speaks with Rael about her problem with Kolma. When he asks if Kolma had a number, Mothma explains that he has some bad investments. Rael is concerned that Kolma might go over to Sculdon but Mothma says he cannot. Mothma wants to leave to listen to Fertha's speech but Rael insists on resolving unfinished business. Mothma says she will set up a meeting with Kolma next week on Coruscant to find a number.
 
 Fertha enters the hall to give a speech while Mothma sits beside Leida and a female Chandrilan noble. Fertha gives a speech, thanking the esteemed guests and issuing the Chandrila greeting *Sagrona Teema*. He offers a toast to their health. Turning his attention to Leida and Stekan, he offers them advice, warning them that they will encounter pain, trouble and disagreement in their lives and marriage. His hope is for them to reach past this "constant cloud of sadness" and find pleasure, gaiety and amusement in life. He describes them as the music buried beneath all the noise.
 

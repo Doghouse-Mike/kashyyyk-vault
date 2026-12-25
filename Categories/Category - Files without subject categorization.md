@@ -3,8 +3,8 @@ title: "Category:Files without subject categorization"
 aliases:
   - "Category:Files without subject categorization"
 source: "https://starwars.fandom.com/wiki/Category:Files_without_subject_categorization"
-revision: 15899493
-archived: 2026-12-21
+revision: 15909033
+archived: 2026-12-25
 categories:
   - "[[Category - File maintenance]]"
 tags:

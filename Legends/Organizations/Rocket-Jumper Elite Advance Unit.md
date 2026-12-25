@@ -7,10 +7,10 @@ aliases:
   - "Rocket jumper"
   - "Rocket-Jumpers"
 source: "https://starwars.fandom.com/wiki/Rocket-Jumper_Elite_Advance_Unit"
-revision: 15792153
-archived: 2026-12-03
+revision: 15907107
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Legends articles]]"
 affiliation:
   - "[[Galactic Republic - Legends]]"

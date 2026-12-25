@@ -5,8 +5,8 @@ aliases:
   - "Boba Fett and the Ship of Fear"
   - "Star Wars Adventures Volume 5: Boba Fett and the Ship of Fear"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures:_Boba_Fett_and_the_Ship_of_Fear"
-revision: 15502939
-archived: 2026-12-03
+revision: 15908093
+archived: 2026-12-25
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - Legends media]]"
@@ -103,6 +103,15 @@ Miscellanea
 
 [^Dark-Horse-1]: [Star Wars Adventures: Boba Fett and the Ship of Fear](https://www.darkhorse.com/Books/16-619/Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20181218035419/https://www.darkhorse.com/Books/16-619/Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear))
 [^Text-2]: Date established in narrative text.
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 119|*Star Wars Insider* 119]] (First mentioned) (as *Star Wars Adventures: Boba Fett and the Vault of Terror*)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]]
 
 ## External links
 

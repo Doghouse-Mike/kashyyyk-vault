@@ -3,8 +3,8 @@ title: "Star Wars Manga: The Phantom Menace 1"
 aliases:
   - "Star Wars Manga: The Phantom Menace 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Manga:_The_Phantom_Menace_1"
-revision: 15027870
-archived: 2026-12-03
+revision: 15909469
+archived: 2026-12-25
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -22,7 +22,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | [[George Lucas]] |
 > | Penciller | [[Kia Asamiya]] |
-> | Cover artist | [[Kia Asamiya]] |
+> | Cover artist | Kia Asamiya |
 > | Editor | [[David Land\|Dave Land]] |
 > | **Publication information** | |
 > | Publisher | [[Dark Horse Comics]] |
@@ -34,7 +34,7 @@ tags:
 > | Issue number | 1 of 2 |
 > | Followed by | [[Star Wars Manga - The Phantom Menace 2\|*Manga: The Phantom Menace* 2]] |
 
-***Star Wars Manga: The Phantom Menace* 1** **1** is the first issue in the *[[Star Wars Manga - The Phantom Menace|Star Wars Manga: The Phantom Menace]]* series of comics. It was published by [[Dark Horse Comics]] on [[December 22]], [[1999]].
+***Star Wars Manga: The Phantom Menace* 1** is the first issue in the *[[Star Wars Manga - The Phantom Menace|Star Wars Manga: The Phantom Menace]]* series of comics. It was published by [[Dark Horse Comics]] on [[December 22]], [[1999]].
 
 ## Publisher's summary
 

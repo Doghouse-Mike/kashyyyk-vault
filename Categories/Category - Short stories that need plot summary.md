@@ -11,7 +11,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (409)
+## Pages in this category (408)
 
 - [[A Bad Feeling About This]]
 - [[A Coruscant Solstice]]
@@ -298,7 +298,6 @@ tags:
 - [[Survival by Any Means]]
 - [[Swoop Gangs]]
 - [[Tales from the Occlusion Zone - Out with a Bang|Tales from the Occlusion Zone: Out with a Bang]]
-- [[Tales from the Occlusion Zone - Sparks Fly|Tales from the Occlusion Zone: Sparks Fly]]
 - [[Tales from the Occlusion Zone - The Will to Fight|Tales from the Occlusion Zone: The Will to Fight]]
 - [[Termination With Extreme Prejudice]]
 - [[That's Entertainment - The Tale of Salacious Crumb|That's Entertainment: The Tale of Salacious Crumb]]

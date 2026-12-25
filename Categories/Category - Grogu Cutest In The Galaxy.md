@@ -21,7 +21,6 @@ In other languages
 ## Pages in this category (15)
 
 - [[Episode 10 (Grogu Cutest In The Galaxy)]]
-- [[Episode 14 (Grogu Cutest In The Galaxy)]]
 - [[Grogu does repair work on the Razor Crest]]
 - [[Grogu gets a surprise in his soup]]
 - [[Grogu gets a tummy ache during a space chase]]
@@ -33,5 +32,6 @@ In other languages
 - [[Grogu wants The Mandalorian to go faster]]
 - [[Grogu wants to play with the ball]]
 - [[Grogu's Jedi training gets interrupted]]
+- [[Hey there Grogu]]
 - [[Peekaboo Grogu]]
 - [[Snacktime for Grogu]]

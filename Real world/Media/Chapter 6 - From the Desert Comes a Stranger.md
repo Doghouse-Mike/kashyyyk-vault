@@ -5,8 +5,8 @@ aliases:
   - "Chapter 6: From The Desert Comes A Stranger"
   - "From the Desert Comes a Stranger"
 source: "https://starwars.fandom.com/wiki/Chapter_6:_From_the_Desert_Comes_a_Stranger"
-revision: 15886031
-archived: 2026-12-21
+revision: 15909217
+archived: 2026-12-25
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -75,7 +75,7 @@ Meanwhile, Djarin is resting on his bench when he is startled by [[Ahsoka Tano]]
 
 When Djarin asks about the place, Tano replies that it is nothing now but that one day it will be a great school. She adds that Grogu will be its first student. When Djarin asks how Grogu is doing, Tano replies that he is doing fine. Djarin insists on seeing him, prompting R2-D2 to turn his head. Tano invites Djarin to accompany her on a walk through the bamboo forest.
 
-Tano recalls warning Djarin that his attachment to Grogu would be difficult to let go off. Djarin explains that Grogu was a Mandalorian [[Foundling|foundling]] in his care and that he just wants to make sure he is safe. Tano responds that there is no place in the galaxy safer than being with Luke. Djarin questions Tano letting Skywalker train the Child when she wouldn't. Tano exhales sharply and explains that it was Luke's decision, adding that she does not control the wants or choices of others. Djarin responds that it is just as much his choice to go and see Grogu then.
+Tano recalls warning Djarin that his attachment to Grogu would be difficult to let go off. Djarin explains that Grogu was a Mandalorian [[Foundling|foundling]] in his care and that he just wants to make sure he is safe. Tano responds that there is no place in the galaxy safer than being with Luke. Djarin questions Tano letting Skywalker train the Child when she would not. Tano exhales sharply and explains that it was Luke's decision, adding that she does not control the wants or choices of others. Djarin responds that it is just as much his choice to go and see Grogu then.
 
 Tano agrees to respect Djarin's wishes and motions to a hill where Skywalker is seated with Grogu. Djarin says alright. Tano asks him to consider if he is doing it for Grogu or just for himself. Djarin replies that he just wants to give him [[Beskar|beskar]] [[Grogu's chainmail shirt|armor]], which he explains that belongs to Grogu by right. Tano suggests that Grogu may be a [[Padawan]] now. Djarin reasons that this armor will protect him regardless of whether he chooses the Jedi or Mandalorian paths. Tano asks Djarin to consider letting her deliver it to him.
 
@@ -111,11 +111,11 @@ The three crime families of Mos Espa are willing to lay low and let the Pykes st
 
 Later, Djarin circles a [[Sandcrawler|sandcrawler]] carrying the skull of a [[Krayt dragon|krayt dragon]] in his N-1 starfighter. Several [[Jawa|Jawas]] watch and chatter in [[Jawaese]]. He lands his starship in Mos Pelgo. Djarin is greeted by deputy sheriff [[Scott]], who tells him to park is ship elsewhere. Djarin responds that he has business with Cobb Vanth, who agrees to meet with Djarin. Vanth explains that Scott is new and a bit jumpy. He takes an interest in Djarin's N-1 starfighter.
 
-Djarin remarks that he hasn't seen Vanth since he has given up his armor. Vanth says he is more careful and asks about Grogu. Djarin replies that Grogu is back with his own folk. Vanth observes that both of them have lost something they are fond off. Djarin offers to buy him a drink at the cantina. Inside the cantina, Djarin tells Vanth that he needs him to lead a garrison since his people are good fighters and that there is enough money to hire them.
+Djarin remarks that he has not seen Vanth since he has given up his armor. Vanth says he is more careful and asks about Grogu. Djarin replies that Grogu is back with his own folk. Vanth observes that both of them have lost something they are fond off. Djarin offers to buy him a drink at the cantina. Inside the cantina, Djarin tells Vanth that he needs him to lead a garrison since his people are good fighters and that there is enough money to hire them.
 
 Vanth explains that his people do not want to fight ever since they have taken out the krayt dragon. Djarin replies that Mos Pelgo may be safe for now but that they are part of the same planet. Djarin says that they need good people to fight or the spice is bound to come through these parts. Vanth says that as long as he is here this is not a problem. He asks why his people should risk their lives for Boba Fett. Djarin reiterates that Mos Pelgo might be good for now. [[Taanti]] reminds Djarin that the town is now called [[Freetown]], adding that it suits them better.
 
-Djarin reminds Vanth that he fought alongside the citizens of Freetown and that they are brave people. He explains that Boba Fett's forces are outnumbered by the Pyke Syndicate and that they need their help. The [[Weequay]] responds that the town wants no part of the city folk fight. Djarin asks Vanth if he agrees. Vanth replies that the two of them are even. Djarin asks if Vanth is still someone who won't back down in the face of bullies. Vanth remarks that he likes Djarin's big smile, which lets him get away with anything.
+Djarin reminds Vanth that he fought alongside the citizens of Freetown and that they are brave people. He explains that Boba Fett's forces are outnumbered by the Pyke Syndicate and that they need their help. The [[Weequay]] responds that the town wants no part of the city folk fight. Djarin asks Vanth if he agrees. Vanth replies that the two of them are even. Djarin asks if Vanth is still someone who will not back down in the face of bullies. Vanth remarks that he likes Djarin's big smile, which lets him get away with anything.
 
 Djarin says there is no easy way to ask for a favor. Vanth says that things are tough in Freetown but that he will see what he can do. Djarin later leaves in his N-1 starfighter. Vanth tells the Weequay to assemble all the men and women of fighting age for a meeting in the town hall. The Weequay thinks this dispute between Fett and the Pykes is not their problem but Vanth tells them that the people may change their minds after they hear what he has to say.
 

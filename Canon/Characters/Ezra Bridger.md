@@ -2,13 +2,14 @@
 title: "Ezra Bridger"
 aliases:
   - "Dev Morgan"
+  - "Elton"
   - "Ezar Bridger's lightsaber"
   - "Ezra"
   - "Ezra Brider"
   - "Spectre-6"
 source: "https://starwars.fandom.com/wiki/Ezra_Bridger"
-revision: 15896905
-archived: 2026-12-21
+revision: 15908621
+archived: 2026-12-25
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Alliance Military officers]]"

@@ -1,8 +1,8 @@
 ---
 title: "Battle of Jabo"
 source: "https://starwars.fandom.com/wiki/Battle_of_Jabo"
-revision: 14945802
-archived: 2026-12-02
+revision: 15907075
+archived: 2026-12-25
 categories:
   - "[[Category - Battles]]"
   - "[[Category - Non-canon articles]]"

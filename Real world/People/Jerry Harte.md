@@ -1,8 +1,8 @@
 ---
 title: "Jerry Harte"
 source: "https://starwars.fandom.com/wiki/Jerry_Harte"
-revision: 15499149
-archived: 2026-12-02
+revision: 15909408
+archived: 2026-12-25
 categories:
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
 kind: "People"

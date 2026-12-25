@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (597)
+## Pages in this category (598)
 
 - [[500 Republica - Legends|500 Republica/Legends]]
 - [[6609]]
@@ -467,6 +467,7 @@ In other languages
 - [[Pandion's vacation palace]]
 - [[Pantrosian Eye]]
 - [[Penal asteroid]]
+- [[Personal Property Annex]]
 - [[Petranaki Arena]]
 - [[Pilgrim's Gate]]
 - [[Pinnacle Keep]]

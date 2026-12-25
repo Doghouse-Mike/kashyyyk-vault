@@ -1,8 +1,8 @@
 ---
 title: "Unidentified sport"
 source: "https://starwars.fandom.com/wiki/Unidentified_sport"
-revision: 14537919
-archived: 2026-12-03
+revision: 15907577
+archived: 2026-12-25
 categories:
   - "[[Category - Ball sports]]"
   - "[[Category - Non-canon Legends articles]]"

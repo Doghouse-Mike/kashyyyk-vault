@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (277)
+## Pages in this category (276)
 
 - [[A.J|A.J.]]
 - [[Aidan Bok]]
@@ -140,7 +140,6 @@ In other languages
 - [[Laranth Tarak]]
 - [[Lari Oll]]
 - [[Lilit Twoseas]]
-- [[Lissarkh]]
 - [[Lobis Lobin]]
 - [[Loo Raelo]]
 - [[Lorana Jinzler]]

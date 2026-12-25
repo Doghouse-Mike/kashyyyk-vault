@@ -1,8 +1,8 @@
 ---
 title: "Edgar Delgado"
 source: "https://starwars.fandom.com/wiki/Edgar_Delgado"
-revision: 15877676
-archived: 2026-12-02
+revision: 15908353
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -67,3 +67,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Edgar_Delgado)
+- [français](https://starwars.fandom.com/fr/wiki/Edgar_Delgado)

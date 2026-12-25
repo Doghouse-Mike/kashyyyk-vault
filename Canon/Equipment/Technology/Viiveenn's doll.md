@@ -1,8 +1,8 @@
 ---
 title: "Viiveenn's doll"
 source: "https://starwars.fandom.com/wiki/Viiveenn's_doll"
-revision: 15711300
-archived: 2026-12-03
+revision: 15908088
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dolls]]"
@@ -117,7 +117,7 @@ Later Basch showed the doll to Leia Organa and the other rebels, who discovered 
 > ―[[Poe Dameron]] and Finn
 >
 
-During the [[Cold War|Rise of the First Order]], the doll was on the [[Planet|planet]] [[Karaxis]] in possession of the [[Kelvin Mann's family|family]] of [[Kelvin Mann]], an influential citizen. During an [[Mission to Karaxis|invasion]] of Karaxis lead by the [[First Order]], [[Ben Solo|Kylo Ren]] captured Mann. Ren recognized the artifact inside Viiveenn's doll was powerful in the Force, but was unaware of the source. [[Supreme Leader]] [[Snoke]] later informed Ren that objects could be powerful in the Force.[^HS8-11] Viiveenn's doll later made its way to the planet [[Kamil]], where it was recovered by [[Finn]], a [[Resistance]] agent. Finn later gave it to his friend [[Rey Skywalker|Rey]],[^HS3-9] who then returned the doll to Viiveenn on Kashyyyk following a [[Skirmish on Life Day|skirmish on Life Day]].[^HS4-13]
+During the [[Cold War|Rise of the First Order]], the doll was on the [[Planet|planet]] [[Karaxis]] in possession of the [[Kelvin Mann's family|family]] of [[Kelvin Mann]], an influential citizen. During an [[Mission to Karaxis|invasion]] of Karaxis led by the [[First Order]], [[Ben Solo|Kylo Ren]] captured Mann. Ren recognized the artifact inside Viiveenn's doll was powerful in the Force, but was unaware of the source. [[Supreme Leader]] [[Snoke]] later informed Ren that objects could be powerful in the Force.[^HS8-11] Viiveenn's doll later made its way to the planet [[Kamil]], where it was recovered by [[Finn]], a [[Resistance]] agent. Finn later gave it to his friend [[Rey Skywalker|Rey]],[^HS3-9] who then returned the doll to Viiveenn on Kashyyyk following a [[Skirmish on Life Day|skirmish on Life Day]].[^HS4-13]
 
 ## Behind the scenes
 

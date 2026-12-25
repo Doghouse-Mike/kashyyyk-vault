@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: The Hidden Empire"
   - "The Hidden Empire"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Hidden_Empire"
-revision: 15492698
-archived: 2026-12-03
+revision: 15907046
+archived: 2026-12-25
 categories:
   - "[[Category - Canon comic miniseries]]"
   - "[[Category - Canon media]]"
@@ -147,5 +147,5 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%93%E1%83%90%E1%83%9B%E1%83%90%E1%83%9A%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%90)
 
 - Related categories:
-- Star Wars: Hidden Empire crossover issues
-- Star Wars: Hidden Empire issues
+- [[Category - Star Wars - Hidden Empire crossover issues|Star Wars: Hidden Empire crossover issues]]
+- [[Category - Star Wars - Hidden Empire issues|Star Wars: Hidden Empire issues]]

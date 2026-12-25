@@ -1,8 +1,8 @@
 ---
 title: "Genarius"
 source: "https://starwars.fandom.com/wiki/Genarius"
-revision: 15141855
-archived: 2026-12-02
+revision: 15908937
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin system locations]]"
   - "[[Category - Gas giants]]"
@@ -91,7 +91,7 @@ tags:
 > ―The first overseer of [[Friz Harammel]]
 >
 
-**Genarius** was a [[Gas giant - Legends|gas giant]] in the [[Cularin system - Legends|Cularin system]]. Much like [[Bespin - Legends|Bespin]], it had floating cities, including a manufacturing city built by [[SoroSuub Corporation - Legends|SoroSuub Corporation]] in [[32 BBY - Legends|32 BBY]].[^LFC-3] The floating cities of Genarius were viewed as relatively lawless by the standards of the rest of the Cularin system.
+**Genarius** was a [[Gas giant - Legends|gas giant]] in the [[Cularin system - Legends|Cularin system]]. Much like [[Bespin - Legends|Bespin]], it had [[Floating city (2)|floating cities]], including a manufacturing city built by [[SoroSuub Corporation - Legends|SoroSuub Corporation]] in [[32 BBY - Legends|32 BBY]].[^LFC-3] The floating cities of Genarius were viewed as relatively lawless by the standards of the rest of the Cularin system.
 
 The mixture of gases in Genarius was unusually rare for the galaxy, with many existing in stable form due to mixing with others and the presence of [[Radiation - Legends|radiation]] from the planet's core. [[Argon - Legends|Argon]] mixed with heavy [[Beskium|beskium]], and three distinct [[Carbon - Legends|carbon]] isotopes in gaseous form, creating a blend of blue and orange in the atmosphere. In addition, over 150 elements existed in the atmosphere in trace amounts (less than 50 parts per million).[^LFC-3] [[Tibanna - Legends|Tibanna]] and [[Irolunn - Legends|irolunn gas]] could also be found on Genarius.
 
@@ -174,4 +174,4 @@ When the *[[Living Force Campaign Guide]]* discussed Riboga setting up the Centr
 [^tons-8]: [Tales of Nub Saar](https://web.archive.org/web/20091016004323/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20040408) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20040408) is defunct)
 
 - Related categories:
-- Genarius locations
+- [[Category - Genarius locations|Genarius locations]]

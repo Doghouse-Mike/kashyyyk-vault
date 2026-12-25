@@ -3,11 +3,11 @@ title: "Jedi seeker"
 aliases:
   - "Jedi seeker"
 source: "https://starwars.fandom.com/wiki/Jedi_seeker"
-revision: 15813834
-archived: 2026-12-02
+revision: 15907238
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Stubs]]"
 counterpart: "[[Jedi recruiter]]"
 affiliation:
@@ -88,4 +88,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Jedi_aray%C4%B1c%C4%B1)
 
 - Related categories:
-- Jedi seekers
+- [[Category - Jedi seekers|Jedi seekers]]

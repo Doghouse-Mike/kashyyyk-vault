@@ -4,8 +4,8 @@ aliases:
   - "Gem Sirrom/Legends"
   - "Jill Brooks's Opera House Patron"
 source: "https://starwars.fandom.com/wiki/Gem_Sirrom/Legends"
-revision: 15814685
-archived: 2026-12-02
+revision: 15908753
+archived: 2026-12-25
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic senators]]"
@@ -42,7 +42,7 @@ tags:
 
 ## Behind the scenes
 
-Gem Sirrom first appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-5] released on [[May 19]], [[2005]].[^Year-by-Year-6] The funeral scene that featured the character was filmed at [[Fox Studios, Sydney]] on [[September 16]], [[2003]].[^Making-Of-11] A [[Galaxies Opera House - Legends|Galaxies Opera House]] patron played by [[Jill Brooks]][^HSPotCE-12] could be seen wearing the same outfit earlier in the film.[^ROTS-5] The character at the funeral was identified as "Gem Sirrom" by the Japanese release of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*, written by [[Stephen J. Sansweet]] and [[Pablo Hidalgo]],[^SWC-TP-13] released on [[October 27]], 2005.[^SWCTP-date-14]
+Gem Sirrom first appeared in the final film of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]], [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]],[^ROTS-5] released on [[May 19]], [[2005]].[^Year-by-Year-6] The funeral scene that featured the character was filmed at [[Fox Studios, Sydney]] on [[September 16]], [[2003]].[^Making-Of-11] A [[Galaxies Opera House - Legends|Galaxies Opera House]] patron played by [[Jill Brooks]][^HSPotCE-12] could be seen wearing the same outfit earlier in the film.[^ROTS-5] The character at the funeral was identified as "Gem Sirrom" by the Japanese release of *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*, written by [[Stephen J. Sansweet]] and [[Pablo Hidalgo]],[^SWC-TP-13] and released on [[October 27]], 2005.[^SWCTP-date-14]
 
 ## Appearances
 
@@ -50,6 +50,7 @@ Gem Sirrom first appeared in the final film of the *[[Star Wars]]* [[Prequel tri
 
 ## Sources
 
+- *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (Deluxe edition only) (Picture only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version) (First identified as Gem Sirrom)
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

@@ -20,10 +20,9 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (32)
 
 - [[A Droid Story]]
-- [[Ahsoka - Sabine's Loth-Cat|Ahsoka: Sabine's Loth-Cat]]
 - [[Category - Disney+ Special Looks|Category:Disney+ Special Looks]]
 - [[Disney Gallery - The Book of Boba Fett|Disney Gallery: The Book of Boba Fett]]
 - [[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]

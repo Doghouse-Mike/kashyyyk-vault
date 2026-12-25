@@ -1,8 +1,8 @@
 ---
 title: "Jemas brothers"
 source: "https://starwars.fandom.com/wiki/Jemas_brothers"
-revision: 15897618
-archived: 2026-12-21
+revision: 15909266
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lorrdians]]"
@@ -18,7 +18,7 @@ The brothers Jemas were first mentioned by "[[Death in the Slave Pits of Lorrd]]
 
 ## Appearances
 
-- [[Death in the Slave Pits of Lorrd|Death in the Slave Pits of Lorrd: A Hyperspace Exclusive]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/fiction/feature20090531/index.html?page=1)) (content obsolete and backup link not available) (First mentioned) (in "Sebs Jemas Flight School")
+- [[Death in the Slave Pits of Lorrd|Death in the Slave Pits of Lorrd: A Hyperspace Exclusive]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/fiction/feature20090531/index.html?page=1)) (content obsolete and backup link not available) (First mentioned)
 
 ## Sources
 

@@ -3,8 +3,8 @@ title: "HB-9 rifle"
 aliases:
   - "HB-9"
 source: "https://starwars.fandom.com/wiki/HB-9_rifle"
-revision: 15465123
-archived: 2026-12-02
+revision: 15908218
+archived: 2026-12-25
 categories:
   - "[[Category - Blaster rifles]]"
   - "[[Category - Legends articles]]"
@@ -47,8 +47,12 @@ The **HB-9 rifle**,[^Chronicles-2] also known simply as the **HB-9**[^VD-1] or *
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (First identified as HB-9 rifle)
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+- *[[Star Wars Unleashed]]* (Battle Pack: [Utapau Warriors (Battle of Utapau)](https://www.rebelscum.com/sw06unlBOU-uw.asp))  ([backup link](https://web.archive.org/web/20200220220645/https://www.rebelscum.com/sw06unlBOU-uw.asp))
+- *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - Battles for the Galaxy|Star Wars: Battles for the Galaxy]]* (First identified as Utapaun Blaster Rifle)
+- [[The Official Star Wars Fact File Part 17|*The Official Star Wars Fact File Part* 17]] UTA 1-2: Utapaun Warrior Equipment
 
 ## Notes and references
 

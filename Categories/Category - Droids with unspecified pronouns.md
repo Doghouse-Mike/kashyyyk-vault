@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (538)
+## Pages in this category (539)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[0-1B]]
@@ -151,6 +151,7 @@ In other languages
 - [[DK-3]]
 - [[DNM-908]]
 - [[DRN-592]]
+- [[Droid Eye]]
 - [[DT-JZ]]
 - [[DUM-4]]
 - [[DV]]

@@ -1,12 +1,12 @@
 ---
 title: "Unidentified painter"
 source: "https://starwars.fandom.com/wiki/Unidentified_painter"
-revision: 15410566
-archived: 2026-12-03
+revision: 15906642
+archived: 2026-12-25
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Painters]]"
   - "[[Category - Twi'leks]]"
 continuity: "Non-canon"
@@ -18,14 +18,14 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Twi'lek]][^Revenge-1] |
+> | Species | [[Twi'lek - Legends\|Twi'lek]][^Revenge-1] |
 
 > "*Noody Pu is apprenticing with a Twi'lek painter,* \[…\]"
 >
 > ―Skia Ro
 >
 
-A [[Twi'lek]] **painter** was active at some point by[^Revenge-1] approximately [[180 BBY]].[^Date-2] [[Noody Pu]], the former [[Padawan|apprentice]] of [[Jedi Master]] [[Skia Ro]], eventually became apprenticed to the [[Artist|painter]] instead.[^Revenge-1]
+A [[Twi'lek - Legends|Twi'lek]] **painter** was active at some point by[^Revenge-1] approximately [[180 BBY]].[^Date-2] [[Noody Pu]], the former [[Padawan - Legends|apprentice]] of [[Jedi Master - Legends|Jedi Master]] [[Skia Ro]], eventually became apprenticed to the [[Artist|painter]] instead.[^Revenge-1]
 
 ## Appearances
 

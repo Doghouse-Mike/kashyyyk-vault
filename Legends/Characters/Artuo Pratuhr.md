@@ -3,8 +3,8 @@ title: "Artuo Pratuhr"
 aliases:
   - "Artuo"
 source: "https://starwars.fandom.com/wiki/Artuo_Pratuhr"
-revision: 15905758
-archived: 2026-12-21
+revision: 15909504
+archived: 2026-12-25
 categories:
   - "[[Category - Archaeologists]]"
   - "[[Category - Humans]]"
@@ -30,9 +30,9 @@ tags:
 > | Hair color | [[Color - Legends\|Brown]][^AoTC-1] |
 > | Skin color | Light[^AoTC-1] |
 
-**Artuo Pratuhr** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Archaeology - Legends|archaeologist]] and mentor of his assistant [[Zey Nep]]. In the final [[Standard day - Legends|days]] of the [[Galactic Republic - Legends|Galactic Republic]], he was a patron of the [[Outlander Club - Legends|Outlander Club]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]]. Pratuhr, at one point, contacted [[Seib Nod]], an ex-member of the religious group [[Sisterhood of the Beatific Countenance]], interested in selling her relics to the [[Galactic Museum - Legends|Galactic Museum]] on Coruscant.
+**Artuo Pratuhr** was a [[Human - Legends|Human]] [[Gender - Legends|male]] [[Archaeology - Legends|archaeologist]] and mentor of his assistant [[Zey Nep]]. In the final [[Standard day - Legends|days]] of the [[Galactic Republic - Legends|Galactic Republic]], he was a patron of the [[Outlander Club - Legends|Outlander Club]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]]. Pratuhr, at one point, contacted [[Seib Nod]], an ex-member of the religious group [[Sisterhood of the Beatific Countenance]], interested in selling her stolen relics to the [[Galactic Museum - Legends|Galactic Museum]] on Coruscant.
 
-In [[22 BBY - Legends|22 BBY]], Pratuhr, Nep, and her friends [[Dixon Just]] and [[Civ Sila]] visited the Outlander while [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] [[Plot to assassinate Senator Amidala - Legends|hid]] there from the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. After the bounty hunter's apprehension, Pratuhr and Nep met with Nod. The Lorridian, however, did not plan to part with her stolen relics, pulling a [[Blaster - Legends|blaster]] on the archaeologist and fleeing from the club. Using underground connections, Pratuhr eventually tracked down Nod at a Coruscant dock. With Nep's help, he took the thief to the authorities and returned the relics to the Sisterhood.
+In [[22 BBY - Legends|22 BBY]], Pratuhr, Nep, and her friends [[Dixon Just]] and [[Civ Sila]] visited the Outlander while [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] [[Plot to assassinate Senator Amidala - Legends|hid]] there from the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. After the bounty hunter's apprehension, Pratuhr and Nep met with Nod. The [[Lorrdian - Legends|Lorridian]], however, did not plan to part with her relics, and pulled a [[Blaster - Legends|blaster]] on the archaeologist before fleeing the club. Using underground connections, Pratuhr eventually tracked down Nod at a Coruscant dock. With Nep's help, he took the thief to the authorities and returned the relics to the Sisterhood.
 
 ## Biography
 
@@ -51,11 +51,11 @@ In 22 [[Galactic Standard Calendar|BBY]],[^NEC-Note-12] Pratuhr, his assistant, 
 
 Artuo Pratuhr and Zey Nep (center) walked by Obi-Wan Kenobi and Anakin Skywalker.
 
-On the [[Local day - Legends|night]] of the assassination attempt,[^AoTC-1] Pratuhr, Nep, and Sila visited the Outlander again, with Just now accompanying. Wesell ran into the club during the visit, trying to escape after her failure in assassinating Amidala.[^AoTC-1] [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] soon arrived at the club in search of the [[Assassin - Legends|assassin]]. While they scoped out their surroundings, Pratuhr and Nep walked behind them and stood there for a moment.[^AoTC-1] Pratuhr and his assistant later rejoined and talked with Just and Sila next to a[^AoTC-1] [[Turbolift - Legends|turbolift]].[^Complete-Locations-7] The group turned to stare when Kenobi [[Dismemberment - Legends|cut off]] Wesell's [[Limb - Legends|arm]] with his [[Lightsaber - Legends|lightsaber]] at the club's bar. After the Jedi helped the injured bounty hunter up, Skywalker told the clubgoers to go back to their drinks and left with Wesell.[^AoTC-1]
+On the [[Local day - Legends|night]] of the assassination attempt, Pratuhr, Nep, and Sila visited the Outlander again, with Just now accompanying. Wesell ran into the club during the visit, trying to escape after her failure in assassinating Amidala. [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] soon arrived at the club in search of the [[Assassin - Legends|assassin]]. While they scoped out their surroundings, Pratuhr and Nep walked behind them briefly stoping near the entrance. The archaelogist and his assistant later rejoined and talked with Just and Sila next to a[^AoTC-1] [[Turbolift - Legends|turbolift]].[^Complete-Locations-7]
 
-After the incident,[^SN-Date-9] Pratuhr and Nep met with Nod in an alcove of the club. Though he was suspicious, Nod assured the archaeologist that the sale was permitted by the Sisterhood in an attempt to quietly raise funds. In actuality, the criminality of Coruscant had changed her, and she pulled a [[Blaster - Legends|blaster]] on Pratuhr and stole his money before escaping the club. Not wanting to lose his money, Pratuhr used his underground connections to locate Nod as she attempted to flee Coruscant.[^sn-5]
+Pratuhr's group had their attention drawn when Kenobi, at the club's bar, [[Dismemberment - Legends|cut off]] Wesell's [[Limb - Legends|arm]] with his [[Lightsaber - Legends|lightsaber]]. After the Jedi helped the injured bounty hunter up, Skywalker told the clubgoers to go back to their drinks and left with Wesell.[^AoTC-1] Pratuhr and Nep[^sn-5] then[^SN-Date-9] met with Nod in an alcove of the club. Though he was suspicious, Nod assured the archaeologist that the sale was permitted by the Sisterhood in an attempt to quietly raise funds. In actuality, the criminality of Coruscant had changed her, and she pulled a [[Blaster - Legends|blaster]] on Pratuhr and stole his money before escaping the club. Not wanting to lose his money, Pratuhr used his underground connections to locate Nod as she attempted to flee Coruscant.[^sn-5]
 
-A few days later he located Nod[^CSWE3-10] racing unarmed to the dock she was using to leave, recognizing her from her [[Clothing - Legends|robes]] and facial [[Tattoo - Legends|tattoos]]. Nod thought he was foolish for coming unarmed, but she knew she was beaten when Nep, disguised as a refugee, jabbed a blaster in her back. The archaeologist turned the [[Gender - Legends|woman]] over to the authorities[^sn-5] who arrived at the scene shortly after, landing her charges of theft and armed robbery,[^CSWE3-10] and imprisonment at the [[CoCo Penitentiary]]. Pratuhr turned the relics back to the Sisterhood.[^sn-5]
+A few days later he located Nod[^CSWE3-10] racing unarmed to the dock she was using to leave, recognizing her from her [[Clothing - Legends|robes]] and facial [[Tattoo - Legends|tattoos]]. Nod thought he was foolish for coming unarmed, but she knew she was beaten when Nep, disguised as a refugee, jabbed a blaster in her back. The archaeologist turned the woman over to the authorities[^sn-5] who arrived at the scene shortly after, landing her charges of theft and armed robbery,[^CSWE3-10] and imprisonment at the [[CoCo Penitentiary]]. Pratuhr turned the relics back to the Sisterhood.[^sn-5]
 
 ## Personality and traits
 
@@ -72,16 +72,16 @@ While at the Outlander Club, Pratuhr wore a dark outift,[^AoTC-1] that appeared 
 > ―Daniel Wallace
 >
 
-![Don Bies (center, below ) of the Episode II's Droid Crew portrayed Artuo Pratuhr.|300](https://static.wikia.nocookie.net/starwars/images/2/2f/DroidCrew-BetterArtoo.jpg/revision/latest/scale-to-width-down/800)
+![Don Bies (center), of Episode II's Droid Unit, portrayed Artuo Pratuhr.|300](https://static.wikia.nocookie.net/starwars/images/1/1d/DonBiesSpaceman-OP.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Don Bies (center, below ) of the Episode II's Droid Crew portrayed Artuo Pratuhr.
+> Don Bies (center), of Episode II's Droid Unit, portrayed Artuo Pratuhr.
 
-Don Bies (center, below [[Zeynep Selcuk]]) of the Episode II's Droid Crew portrayed Artuo Pratuhr.
+Don Bies (center), of Episode II's Droid Unit, portrayed Artuo Pratuhr.
 
-Artuo Pratuhr appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], portrayed by Droid Unit supervisor[^AoTC-1] [[Don Bies]],[^Insider-4] in the Outlander Club scenes shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-2] Prior to the film's release, Pratuhr was first pictured in the web documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-14] released on [[July 31]], [[2001]].[^ATBP-Date-15]
+Artuo Pratuhr appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], portrayed by the film's Droid Unit supervisor[^AoTC-1] [[Don Bies]],[^Insider-4] in the Outlander Club scenes shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-2] Prior to the film's release, Pratuhr was first pictured in the web documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-14] released on [[July 31]], [[2001]].[^ATBP-Date-15]
 
-Pratuhr would go on to make his first appearance in an illustration in *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]*, a young readers book written by [[Eric Arnold]] and illustrated by [[Valerie Reckert]][^Jango-Fett-Bounty-Hunter-13] that was published on [[April 23]], [[2002]].[^Amazon-16] Episode II later released on [[May 16]], 2002.[^Year-17] Pratuhr was first identified on[^Insider-4] [[April 6]], [[2004]],[^SW-com-18] with the publication of "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]," an article written by [[Daniel Wallace]] in the [[Star Wars Insider 75|seventy-fifth issue]] of the *[[Star Wars Insider]]*. Pratuhr's name comes from "[[R2-D2 - Legends|R2-D2]] operator."[^Insider-4]
+Pratuhr would go on to make his first appearance in an illustration in *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]*, a young readers book written by [[Eric Arnold]], illustrated by [[Valerie Reckert]][^Jango-Fett-Bounty-Hunter-13] and published on [[April 23]], [[2002]].[^Amazon-16] The release of Episode II followed on [[May 16]], 2002.[^Year-17] Pratuhr was later identified on[^Insider-4] [[April 6]], [[2004]],[^SW-com-18] with the publication of "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]," an article written by [[Daniel Wallace]] in the [[Star Wars Insider 75|seventy-fifth issue]] of the *[[Star Wars Insider]]*. Pratuhr's name comes from "[[R2-D2 - Legends|R2-D2]] operator."[^Insider-4]
 
 ## Appearances
 
@@ -93,11 +93,11 @@ Pratuhr would go on to make his first appearance in an illustration in *[[Jango 
 - [[Making Episode II Webdocs]]: [Part 5: A Twinkle Beyond Pluto](https://www.starwars.com/video/a-twinkle-beyond-pluto) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191214132902/https://www.starwars.com/video/a-twinkle-beyond-pluto)) (First pictured)
 - *[[Star Wars - Attack of the Clones Scrapbook|Star Wars: Attack of the Clones Scrapbook]]* (Picture only)
 - *[[The Stars of Star Wars]]* (Picture only)
-- [[Image Attack]]: [Club Zed](https://web.archive.org/web/20050227191522/https://www.starwars.com/episode-ii/explore/attack/2002/10/imageattack20021029.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2002/10/imageattack20021029.html) is defunct) (Picture only)
-- *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ewan McGregor - Return of the Jedi|Ewan McGregor: Return of the Jedi]]" — [[Star Wars Insider 60|*Star Wars Insider* 60]] (Picture only)
+- [[Image Attack]]: [Club Zed](https://web.archive.org/web/20050227191522/https://www.starwars.com/episode-ii/explore/attack/2002/10/imageattack20021029.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2002/10/imageattack20021029.html) is defunct) (Picture only)
+- *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Set Piece|Set Piece: The Outlander Club]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]] (Picture only)
@@ -105,9 +105,11 @@ Pratuhr would go on to make his first appearance in an illustration in *[[Jango 
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons (Picture only)
 - [[The Official Star Wars Fact File 98|*The Official Star Wars Fact File* 98]] (Cover only)
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] ('03 Basic Figure: [#38: Ayy Vida (Outlander Nightclub Patron)](https://www.rebelscum.com/sw0338ayyvida.asp))  ([backup link](https://web.archive.org/web/20210126032252/https://www.rebelscum.com/sw0338ayyvida.asp)) (Picture only)
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (First identified as Artuo Pratuhr)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode II - Coruscant|Episode II: Coruscant]]" Featurette (Video clip only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

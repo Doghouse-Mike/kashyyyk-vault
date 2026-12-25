@@ -1,8 +1,8 @@
 ---
 title: "Kirk"
 source: "https://starwars.fandom.com/wiki/Kirk"
-revision: 15042682
-archived: 2026-12-02
+revision: 15907522
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crossover characters]]"
@@ -28,7 +28,7 @@ tags:
 
 Kirk (yellow shirt) in a panel of *[[Dark Force Rising 3]]*.
 
-The character Kirk is a reference to Captain [James T. Kirk](https://memory-alpha.fandom.com/wiki/James_T._Kirk). Captain Kirk was a male human who captained the USS Enterprise alongside first officer [Spock](https://memory-alpha.fandom.com/wiki/Spock).[^Star-Trek-2] Kirk had already appeared as easter egg in the [[Star Wars Legends|*Star Wars* Legends]] comic [[Dark Force Rising 3|*Dark Force Rising* 3]], the third issue of the [[Star Wars - Dark Force Rising (trade paperback)|adaptation]] of the novel *[[Dark Force Rising]]*.[^DF3-3]
+The character Kirk is a reference to Captain [James T. Kirk](https://memory-alpha.fandom.com/wiki/James_T._Kirk). Captain Kirk was a male human who captained the USS *Enterprise* alongside first officer [Spock](https://memory-alpha.fandom.com/wiki/Spock).[^Star-Trek-2] Kirk had already appeared as easter egg in the [[Star Wars Legends|*Star Wars* Legends]] comic [[Dark Force Rising 3|*Dark Force Rising* 3]], the third issue of the [[Star Wars - Dark Force Rising (trade paperback)|adaptation]] of the novel *[[Dark Force Rising]],* alongside Spock, several Starfleet officers, and a child carrying a model of the *Enterprise.*[^DF3-3]
 
 ## Appearances
 

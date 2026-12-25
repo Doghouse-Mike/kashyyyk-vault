@@ -4,10 +4,10 @@ aliases:
   - "Republic Senate Guardsman"
   - "Senate Hall Guards"
 source: "https://starwars.fandom.com/wiki/Senate_Hall_guards"
-revision: 13632142
-archived: 2026-12-03
+revision: 15907111
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Legends articles]]"
 affiliation:
   - "[[Galactic Republic - Legends]]"

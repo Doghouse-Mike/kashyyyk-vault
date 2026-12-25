@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,242)
+## Pages in this category (6,244)
 
 - [['Carrion eaters'|"Carrion eaters"]]
 - [['Feng'aa chicken'|"Feng'aa chicken"]]
@@ -1026,4 +1026,4 @@ In other languages
 - [[Chief Architect]]
 - [[Chief Architect - Legends|Chief Architect/Legends]]
 
-*…and 5,242 more — see this note's backlinks.*
+*…and 5,244 more — see this note's backlinks.*

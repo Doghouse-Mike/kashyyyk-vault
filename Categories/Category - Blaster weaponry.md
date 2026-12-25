@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (108)
+## Pages in this category (110)
 
 - [[500 riot gun]]
 - [[515 blaster]]
@@ -115,6 +115,7 @@ In other languages
 - [[T-32S light blaster]]
 - [[T-345]]
 - [[Target blaster]]
+- [[TC model]]
 - [[Telltrig-X blaster]]
 - [[TMG-4]]
 - [[Towani family's blaster]]
@@ -124,6 +125,7 @@ In other languages
 - [[TYX blaster]]
 - [[Ultra Turret]]
 - [[Unidentified blaster cannon]]
+- [[Unidentified outpost (Phaseera)]]
 - [[Utapaun bident]]
 - [[Utapaun bident - Legends|Utapaun bident/Legends]]
 - [[Vollusk hand bolt]]

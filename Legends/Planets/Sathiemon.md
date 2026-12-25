@@ -1,8 +1,8 @@
 ---
 title: "Sathiemon"
 source: "https://starwars.fandom.com/wiki/Sathiemon"
-revision: 15098027
-archived: 2026-12-02
+revision: 15908110
+archived: 2026-12-25
 categories:
   - "[[Category - Desert planets]]"
   - "[[Category - Illisurevimurasi sector locations]]"
@@ -56,6 +56,15 @@ tags:
 
 - [[Blood Ties - Boba Fett is Dead 1|*Blood Ties: Boba Fett is Dead* 1]] (First appearance)
 - [[Blood Ties - Boba Fett is Dead 2|*Blood Ties: Boba Fett is Dead* 2]] (In flashback(s))
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]] (First pictured)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Wars Insider Awards - The Results|*Star Wars Insider* Awards: The Results]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]] (Picture only)
 
 ## Notes and references
 

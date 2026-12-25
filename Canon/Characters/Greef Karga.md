@@ -3,8 +3,8 @@ title: "Greef Karga"
 aliases:
   - "Greef Carga"
 source: "https://starwars.fandom.com/wiki/Greef_Karga"
-revision: 15905236
-archived: 2026-12-21
+revision: 15907895
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty Hunters' Guild agents]]"
   - "[[Category - Canon articles]]"
@@ -115,7 +115,7 @@ Djarin left, but soon had a change of heart and attacked the Imperials and [[Inc
 
 Karga and the Guild surrounded Djarin
 
-Karga and the other hunters quickly took cover as Djarin began to slowly make his escape in the speeder. As the hunters and Djarin exchanged fire, Karga carefully took aim and shot the [[Astromech droid|astromech droid]] [[Pilot|piloting]] the speeder carrying Djarin and Grogu, causing the vehicle to crash. The other hunters began to close in, but Djarin opened fire with his [[Amban phase-pulse blaster]], disintegrating three of his attackers; including [[Chussido]], and causing the rest to retreat to cover. Djarin demanded he be allowed to pass, but Karga refused and he and the other renewed their attack. Djarin briefly held off the Guild with his [[Flamethrower|flamethrower]], but once it ran out of [[Fuel|fuel]], they closed in again. However, before they could reach Djarin, the hunters came under attack from the rest of Djarin's [[The Tribe|tribe]], who flew in with [[Jetpack|jetpacks]] and rained [[Missile|missiles]] down upon the Guild members.[^Chapter-3-8]
+Karga and the other hunters quickly took cover as Djarin began to slowly make his escape in the speeder. As the hunters and Djarin exchanged fire, Karga carefully took aim and shot the [[Astromech droid|astromech droid]] [[Pilot|piloting]] the speeder carrying Djarin and Grogu, causing the vehicle to crash. The other hunters began to close in, but Djarin opened fire with his [[Amban phase-pulse blaster]], disintegrating three of his attackers and causing the rest to retreat to cover. Djarin demanded he be allowed to pass, but Karga refused and he and the other renewed their attack. Djarin briefly held off the Guild with his [[Flamethrower|flamethrower]], but once it ran out of [[Fuel|fuel]], they closed in again. However, before they could reach Djarin, the hunters came under attack from the rest of Djarin's [[The Tribe|tribe]], who flew in with [[Jetpack|jetpacks]] and rained [[Missile|missiles]] down upon the Guild members.[^Chapter-3-8]
 
 Karga opened fire upon Djarin, but quickly fled as the other bounty hunters were overwhelmed. Karga headed to the *Razor Crest*, where he awaited Djarin's arrival by hiding in the upper deck. Once Djarin entered the hold, Karga confronted him at blasterpoint, but the bounty hunter managed to activate his [[Carbonite|carbonite]] freezing apparatus with his [[Whipcord launcher|whipcord launcher]], creating a cloud of gas that hid him from view. Karga fired blindly but missed, allowing Djarin to shoot him once in the chest and knock him back out of the ship. Despite taking fire from point blank range, the beskar plate in Karga's [[Clothing|jacket]] absorbed the hit and protected him from injury. Djarin managed to escape with Grogu, leaving Karga lying flat on his back on the dirt,[^Chapter-3-8] who commented on how the beskar saved his life.[^Mando-GN-10]
 

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (62)
+## Pages in this category (60)
 
 - [[Adi Gallia - Legends|Adi Gallia/Legends]]
 - [[Akial]]
@@ -48,8 +48,6 @@ In other languages
 - [[Genarra]]
 - [[Ikrit]]
 - [[Jedi Ambassador]]
-- [[Jedi Sage]]
-- [[Jedi Shadow]]
 - [[Jocasta Nu]]
 - [[Jolee Bindo]]
 - [[Jorus C'baoth]]

@@ -1,8 +1,8 @@
 ---
 title: "Neerok"
 source: "https://starwars.fandom.com/wiki/Neerok"
-revision: 15905609
-archived: 2026-12-21
+revision: 15908787
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Card games]]"

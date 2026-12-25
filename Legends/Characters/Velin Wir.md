@@ -1,8 +1,8 @@
 ---
 title: "Velin Wir"
 source: "https://starwars.fandom.com/wiki/Velin_Wir"
-revision: 15009411
-archived: 2026-12-03
+revision: 15906675
+archived: 2026-12-25
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Caarites]]"
@@ -67,6 +67,7 @@ The Metatheran Cartel destroyed Wir's jungle base and retired from Cularin, but 
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]* (First mentioned)
 - [New Crimelord: Rufus Trammel](https://web.archive.org/web/20021001231304/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010830a_trammel&c=swlfc) on [[Wizards.com]]  ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010830a_trammel&c=swlfc) is defunct)
 - [The Cartel's Gift](https://web.archive.org/web/20020417072409/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20011220a_gift&c=swlfc) on [[Wizards.com]]  ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20011220a_gift&c=swlfc) is defunct)
 - [A Changing Galaxy](https://web.archive.org/web/20030813173039/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20020725agalaxy&c=swlfc) on [[Wizards.com]]  ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20020725agalaxy&c=swlfc) is defunct)

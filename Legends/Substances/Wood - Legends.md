@@ -3,8 +3,8 @@ title: "Wood/Legends"
 aliases:
   - "Wood/Legends"
 source: "https://starwars.fandom.com/wiki/Wood/Legends"
-revision: 15885758
-archived: 2026-12-03
+revision: 15907952
+archived: 2026-12-25
 categories:
   - "[[Category - Botanical classifications]]"
   - "[[Category - Legends articles]]"
@@ -46,6 +46,7 @@ Those who harvested wood from trees professionally were known as [[Logger|logger
 - *[[The Essential Guide to Droids]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Endor Limited]]* Card: [Lumat](https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/lumat.gif) ([backup link](https://web.archive.org/web/20210825211523/https://res.starwarsccg.org/cardlists/images/starwars/Endor-Light/large/lumat.gif))
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
@@ -66,4 +67,4 @@ Those who harvested wood from trees professionally were known as [[Logger|logger
 - [Wood](https://en.wikipedia.org/wiki/Wood) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Tree barks and woods
+- [[Category - Tree barks and woods|Tree barks and woods]]

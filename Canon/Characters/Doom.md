@@ -1,8 +1,8 @@
 ---
 title: "Doom"
 source: "https://starwars.fandom.com/wiki/Doom"
-revision: 15898895
-archived: 2026-12-21
+revision: 15908623
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone trooper commanders]]"
@@ -38,7 +38,7 @@ tags:
 > ―Doom requests reinforcements on the Ringo Vinda space station
 >
 
-**Doom** was a [[Clone trooper|Clone]] [[Clone Commander|Commander]] who served [[Jedi]] [[Jedi General|Generals]] [[Tiplee]] and her sister [[Tiplar]] in the [[Battle of Ringo Vinda]] during the [[Clone Wars]]. Aided by [[Anakin Skywalker]] and the [[501st Legion]], Doom and his [[Doom's unit|unit]] engaged [[Droid|droid]] forces led by Separatist [[Admiral]] [[Trench]] aboard the space station orbiting Ringo Vinda. During the battle, 501st clone trooper [[Tup]] was seized by a premature activation of [[Order 66|Clone Protocol 66]] caused by a malfunction in his clone inhibitor chip, and murdered Doom's Jedi General Tiplar. Droid reinforcements capitalized on the disarray caused by Tup's betrayal, forcing Doom and his men to retreat under fire and investigate their general's murder.
+**Doom** was a [[Clone trooper|Clone]] [[Clone Commander|Commander]] who served [[Jedi]] [[Jedi General|Generals]] [[Tiplee]] and her sister [[Tiplar]] in the [[Battle of Ringo Vinda]] during the [[Clone Wars]]. Aided by [[Anakin Skywalker]] and the [[501st Legion]], Doom and his [[Doom's unit|unit]] engaged [[Droid|droid]] forces led by Separatist [[Admiral]] [[Trench]] aboard the space station orbiting Ringo Vinda. During the battle, 501st clone trooper [[Tup]] was seized by a premature activation of [[Order 66|Clone Protocol 66]] caused by a malfunction in his [[Behavioral modification biochip|clone inhibitor chip]], and murdered Doom's Jedi General Tiplar. Droid reinforcements capitalized on the disarray caused by Tup's betrayal, forcing Doom and his men to retreat under fire and investigate their general's murder.
 
 ## Biography
 

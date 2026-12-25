@@ -1,8 +1,8 @@
 ---
 title: "Tarasin"
 source: "https://starwars.fandom.com/wiki/Tarasin"
-revision: 15806769
-archived: 2026-12-03
+revision: 15906797
+archived: 2026-12-25
 categories:
   - "[[Category - Expansion Region sentient species]]"
   - "[[Category - Force-sensitive sentient species]]"
@@ -72,7 +72,7 @@ A team of Tarasin defenders ambush a [[Battle droid - Legends|war droid]] in a t
 
 This led to them being quick to trust the first offworlders who landed on Cularin. Though the Tarasin and outsiders were able to work together at first, soon the offworlders wanted to reap the resources of Cularin with quicker methods which would leave long-term damage, and the Tarasin resisted. The [[Tarasin Revolt]] ([[161 BBY - Legends|161 BBY]]–[[154 BBY]]) ensued, which was finally brought to an end with the [[Cularin Compact]]. This agreement granted the Tarasins some rights, and stopped outsiders from looting the planet's natural resources.[^LFC-1]
 
-During the revolt, some Tarasins took refuge and quarters in the [[Ishkik caverns]], discovering the local stone. After it, they returned to their irstat way of life, but began using the ishkik stones to build tools or as decoration.[^LFC-1]
+During the revolt, some Tarasins took refuge and quarters in the [[Ishkik Caverns]], discovering the local stone. After it, they returned to their irstat way of life, but began using the ishkik stones to build tools or as decoration.[^LFC-1]
 
 In [[119 BBY]], the [[Jedi Order - Legends|Jedi Order]] built an experimental [[Almas Academy|academy]] in nearby planet Almas. Soon, Tarasins began sending there their Force-sensitive children. Master [[Nerra Ziveri]] accepting applications of students that would have been deemed too old in other Jedi academies, specially among Tarasins, but always screening carefully every applicant to avoid potential dangers. Elder Tarasins were worried about their younglings finding the non-irstat environment too intimidating, which could lead them to fail in their Jedi training. As such, elder Tarasins exhorted young ones not to go, but this proved ineffective. Besides, Master Ziveri began new policies to adapt his Academy to the Tarasin students' needs (such as the [[Jedi quest|Jedi quests]] to solve the unease of Tarasins to leave their planetary system), and even constructed new buildings more adequate for them. The Elders eventually sent a Tarasin religious leader and force adept, Mother [[Missira]], to the Almas Academy, where she was to look after the Tarasin students and teach them their cultural heritage. The Almas Academy became since the *alma mater* of many Tarasin Jedi, some of whom left the system as Jedi Knights.[^LFC-1]
 
@@ -133,4 +133,4 @@ The Tarasin believed that the [[Ch'hala tree|ch'hala tree]] was sacred. This may
 [^hitc-4]: "[[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]"; it might be because Ta'Sen left the planet with the consent of his peers, while Duun simply eloped. Others such as [[Smooch]] from "[[Clouds of Genarius - Clouded Paths|Clouds of Genarius: Clouded Paths]]" were seen outside the planet Cularin, but they might easily be only on vacation, intending to return soon.
 
 - Related categories:
-- Tarasin
+- [[Category - Tarasin|Tarasin]]

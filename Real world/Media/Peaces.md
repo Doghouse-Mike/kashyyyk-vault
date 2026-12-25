@@ -1,8 +1,8 @@
 ---
 title: "Peaces"
 source: "https://starwars.fandom.com/wiki/Peaces"
-revision: 15369425
-archived: 2026-12-02
+revision: 15906804
+archived: 2026-12-25
 categories:
   - "[[Category - 2002 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -49,7 +49,7 @@ Events
 
 Locations
 
-| - [[Alderaan - Legends\|Alderaan]] (Mentioned only) - [[Corellia - Legends\|Corellia]] (Mentioned only) - [[Cularin system - Legends\|Cularin system]]   - [[Almas]] (Mentioned only)     - [[Almas Academy]] (Mentioned only)   - [[Cularin - Legends\|Cularin]]     - [[Cularin Swamp Run - Legends\|Cularin Swamp Run]]     - [[Gadrin]]       - [[Jedi enclave (Cularin)\|Gadrin Jedi Enclave]]       - [[Riboga's Barge]]     - [[Hedrett]] (Mentioned only)       - [[Hedrett Public Transport Facility\|Hedrett Groundport]] (Mentioned only)     - [[Ishkik caverns]] (Mentioned only)     - [[Tilnes]] (Mentioned only)   - [[Varna Biqua]] (Mentioned only)     - [[Raging Rancor Cantina]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim]] (Mentioned only)   - [[Hutt Space - Legends\|Hutt Space]] (Mentioned only)   - [[Malastare - Legends\|Malastare]] (Mentioned only) |
+| - [[Alderaan - Legends\|Alderaan]] (Mentioned only) - [[Corellia - Legends\|Corellia]] (Mentioned only) - [[Cularin system - Legends\|Cularin system]]   - [[Almas]] (Mentioned only)     - [[Almas Academy]] (Mentioned only)   - [[Cularin - Legends\|Cularin]]     - [[Cularin Swamp Run - Legends\|Cularin Swamp Run]]     - [[Gadrin]]       - [[Jedi enclave (Cularin)\|Gadrin Jedi Enclave]]       - [[Riboga's Barge]]     - [[Hedrett]] (Mentioned only)       - [[Hedrett Public Transport Facility\|Hedrett Groundport]] (Mentioned only)     - [[Ishkik Caverns]] (Mentioned only)     - [[Tilnes]] (Mentioned only)   - [[Varna Biqua]] (Mentioned only)     - [[Raging Rancor Cantina]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim]] (Mentioned only)   - [[Hutt Space - Legends\|Hutt Space]] (Mentioned only)   - [[Malastare - Legends\|Malastare]] (Mentioned only) |
 | --- |
 
 Organizations and titles

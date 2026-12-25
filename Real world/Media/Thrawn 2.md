@@ -4,8 +4,8 @@ aliases:
   - "Thrawn, Part 2"
   - "Thrawn, Part II"
 source: "https://starwars.fandom.com/wiki/Thrawn_2"
-revision: 15515443
-archived: 2026-12-03
+revision: 15908138
+archived: 2026-12-25
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -136,7 +136,7 @@ Characters
 
 Droid models
 
-| - [[Battle droid]]   - [[Droideka]] - [[Pistoeka sabotage droid]]   - [[Mark One Pistoeka sabotage droid]] (First pictured) |
+| - [[Battle droid]]   - [[Droideka]] - [[Pistoeka sabotage droid]]   - [[Mark One buzz droid]] (First pictured) |
 | --- |
 
 Events

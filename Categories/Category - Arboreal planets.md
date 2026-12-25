@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (218)
+## Pages in this category (220)
 
 - [[A-Foroon - Legends|A-Foroon/Legends]]
 - [[Achillea]]
@@ -108,6 +108,7 @@ In other languages
 - [[Isolt]]
 - [[Iyred]]
 - [[Jakku]]
+- [[Jeareh]]
 - [[Jereth VI]]
 - [[Jereth VI - Legends|Jereth VI/Legends]]
 - [[Jhosh]]
@@ -135,6 +136,7 @@ In other languages
 - [[Malastare - Legends|Malastare/Legends]]
 - [[Mandalore - Legends|Mandalore/Legends]]
 - [[Maridun - Legends|Maridun/Legends]]
+- [[Marshellon]]
 - [[Merson]]
 - [[Mimban]]
 - [[Mokivj]]

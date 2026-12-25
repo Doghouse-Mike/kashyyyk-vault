@@ -2,9 +2,10 @@
 title: "Cularin/Legends"
 aliases:
   - "Cularin/Legends"
+  - "Gadrin and Hedrett"
 source: "https://starwars.fandom.com/wiki/Cularin/Legends"
-revision: 15548234
-archived: 2026-12-02
+revision: 15906794
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin system locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -46,7 +47,7 @@ terrain:
 points_of_interest:
   - "[[Cloud Mountain]]"
   - "[[Hiironi irstat]]"
-  - "[[Ishkik caverns]]"
+  - "[[Ishkik Caverns]]"
   - "[[Kiallquis Mountain Range]]"
   - "[[Kiirloor]]"
   - "[[Sacred ch'hala tree grove]]"
@@ -113,7 +114,7 @@ tags:
 > | Class | Terrestrial[^LFC-3] |
 > | Climate | [[Temperature - Legends\|Tropical]][^LFC-3] |
 > | Terrain | • [[Forest - Legends\|Rain forest]]<br>• [[Jungle - Legends\|Jungle]]<br>• [[Mountain - Legends\|Mountainous]] jungle |
-> | Points of interest | • [[Cloud Mountain]][^LFC-3]<br>• [[Hiironi irstat]][^LFC-3]<br>• [[Ishkik caverns]][^LFC-3]<br>• [[Kiallquis Mountain Range]][^LFC-3]<br>• [[Kiirloor]][^LFC-3]<br>• [[Sacred ch'hala tree grove]][^LFC-3] |
+> | Points of interest | • [[Cloud Mountain]][^LFC-3]<br>• [[Hiironi irstat]][^LFC-3]<br>• [[Ishkik Caverns]][^LFC-3]<br>• [[Kiallquis Mountain Range]][^LFC-3]<br>• [[Kiirloor]][^LFC-3]<br>• [[Sacred ch'hala tree grove]][^LFC-3] |
 > | Flora | • [[Ch'hala tree]][^LFC-3]<br>• [[Greenbark tree]]<br>• [[Jo tree]]<br>• [[T'chira tree]] |
 > | Fauna | • [[Akcinor]][^KfH-4]<br>• [[Dua-wurm]]<br>• [[Emmosi lizard]][^JW-5]<br>• [[Great Flying Snake]]<br>• [[Juru ant]][^JW-5]<br>• [[Kilassin]][^LFC-3]<br>• [[Mulissiki]][^LFC-3]<br>• [[Swamp womp rat]] (possibly imported) |
 > | **Societal information** | |
@@ -182,8 +183,8 @@ In other languages
 - [magyar](https://starwars.fandom.com/hu/wiki/Cularin/Legend%C3%A1k)
 
 - Related categories:
-- Battles of Cularin
-- Creatures of Cularin
-- Cularin locations
-- Cularin residents
-- Plants of Cularin
+- [[Category - Battles of Cularin|Battles of Cularin]]
+- [[Category - Creatures of Cularin|Creatures of Cularin]]
+- [[Category - Cularin locations|Cularin locations]]
+- [[Category - Cularin residents|Cularin residents]]
+- [[Category - Plants of Cularin|Plants of Cularin]]

@@ -1,8 +1,8 @@
 ---
 title: "Goron"
 source: "https://starwars.fandom.com/wiki/Goron"
-revision: 15504007
-archived: 2026-12-02
+revision: 15908663
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Garnac's hunting guild members]]"
@@ -35,7 +35,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Garnac's hunting guild]][^PadLost-2] |
 
-> "*What the...?*"
+> "*What the…?*"
 >
 > ―Goron
 >
@@ -70,7 +70,7 @@ Goron grapples with O-Mer and Jinx
 
 On orders from Clutch Goron climbed out onto the long hull of the ship, [[Blaster rifle|blaster rifle]] in hand, and attempted to shoot the younglings while Tano climbed into the ship behind him. Goron was disarmed, and resorted to hand to hand combats. Although stronger than either O-Mer or Jinx individually, the two Jedi working together proved to be a handful. Meanwhile, Tano engaged Clutch in the [[Cockpit|cockpit]], which caused severe damage to the ship's controls and electronics, which caused the vessel to spin wildly and nearly throw Goron and O-Mer off of the ship. Both managed to hang on, with Goron hanging from a ledge just below the young [[Cerean]] Jedi. Goron grabbed O-Mer's leg in an attempt to drag him down, but the ship bucked and Goron lost his grip on the ship. Hanging from O-Mer's leg, Jinx intervened and kicked Goron away, sending the Trandoshan to his [[Death|death]] below.[^Wookiee-Hunt-3]
 
-Clutch was killed by Tano, and the ship crashed on the beach. Goron's fate was learned the next day, leading the hunter [[Lo-Taren]] to conclude that the Jedi had become bolder in their efforts in escaping. Subsequently leaving Garnac conclusions the Jedi youngling companions were significantly organized since having Chewbacca and too bold to give chase following the crash of the Trandoshan prisoner dropship on the hunting island shortly after the deaths of Clutch and Goron themselves.
+Clutch was killed by Tano, and the ship crashed on the beach. Goron's fate was learned the next day, leading the hunter [[Lo-Taren]] to conclude that the Jedi had become bolder in their efforts in escaping. Subsequently leaving Garnac conclusions the Jedi youngling companions were significantly organized since having Chewbacca and too bold to give chase following the crash of the Trandoshan prisoner dropship on the hunting island shortly after the deaths of Clutch and Goron themselves.[^Wookiee-Hunt-3]
 
 ## Personality and traits
 

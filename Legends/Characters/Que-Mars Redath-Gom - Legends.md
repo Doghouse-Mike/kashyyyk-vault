@@ -3,8 +3,8 @@ title: "Que-Mars Redath-Gom/Legends"
 aliases:
   - "Que-Mars Redath-Gom/Legends"
 source: "https://starwars.fandom.com/wiki/Que-Mars_Redath-Gom/Legends"
-revision: 15890115
-archived: 2026-12-21
+revision: 15909490
+archived: 2026-12-25
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -75,7 +75,7 @@ Que-Mars Redath-Gom first appeared in the[^AotC-6] [[2002]][^Year2-7] [[Prequel 
 
 ## Sources
 
-- *[[Star Wars Saga Daily Calendar 2003]]* (First identified as Que-Mars Redath-Gom)
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (First identified as Que-Mars Redath-Gom)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)

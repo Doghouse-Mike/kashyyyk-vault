@@ -4,8 +4,8 @@ aliases:
   - "Security systems tool kit"
   - "Security tool kit"
 source: "https://starwars.fandom.com/wiki/Security_Systems_Tool_Kit"
-revision: 15784191
-archived: 2026-12-03
+revision: 15907545
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tool kits]]"
@@ -64,6 +64,7 @@ A **Security Systems Tool Kit**, commonly known simply as a **security tool kit*
 - *[[Mos Eisley Adventure Set]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[The Far Orbit Project]]*
+- *[[Living Force Campaign Guide]]* (as security tool kit)
 
 ## Notes and references
 

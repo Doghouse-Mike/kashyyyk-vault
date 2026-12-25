@@ -3,8 +3,8 @@ title: "Artisan/Legends"
 aliases:
   - "Artisan/Legends"
 source: "https://starwars.fandom.com/wiki/Artisan/Legends"
-revision: 15826533
-archived: 2026-12-02
+revision: 15907420
+archived: 2026-12-25
 categories:
   - "[[Category - Engineering and manufacturing occupations]]"
   - "[[Category - Legends articles]]"
@@ -27,6 +27,9 @@ Despite being removed from the game as a playable profession, the term artisan w
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Kidnapped]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Slaves of the Republic]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Escape from Kadavo]]"
 - [[Kenobi (novel)|*Kenobi*]] (and [[Kenobi (audiobook)|audiobook]])
 - *[[Choices of One]]* (and [[Choices of One (audiobook)|audiobook]]) (Mentioned only)
 - "[[Lure of the Lost]]" — *[[Star Wars - Force and Destiny|Star Wars: Force and Destiny]]*
@@ -43,7 +46,13 @@ Despite being removed from the game as a playable profession, the term artisan w
 - *[[Alien Encounters]]*
 - *[[Secrets of Naboo]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
+- ["Kidnapped" - *The Clone Wars* Episode Guide"](https://web.archive.org/web/20111121204419/https://www.starwars.com/explore/the-clone-wars/ep411) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep411) is obsolete)
+- ["Slaves of the Republic" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111127070552/https://www.starwars.com/explore/the-clone-wars/ep412) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep412) is obsolete)
+- ["Escape from Kadavo" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120101104620/https://www.starwars.com/explore/the-clone-wars/ep413) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep413) is obsolete)
 - *[[Suns of Fortune]]*
+- [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct)
+- [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
+- [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - *[[Fly Casual]]*
 - *[[Desperate Allies]]*

@@ -1,8 +1,8 @@
 ---
 title: "Kotchi system"
 source: "https://starwars.fandom.com/wiki/Kotchi_system"
-revision: 15682223
-archived: 2026-12-02
+revision: 15909499
+archived: 2026-12-25
 categories:
   - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Star systems]]"
@@ -23,7 +23,7 @@ tags:
 > | **Astrographical information** | |
 > | Region | [[Inner Rim - Legends\|Inner Rim]][^EAOC-1] |
 > | Sector | [[Vodilux sector]][^Voyages13-2] |
-> | Orbiting bodies | • Kotchi[^SG86-3] |
+> | Orbiting bodies | [[Kotchi]][^SG86-3] |
 
 The **Kotchi system** was a part of the [[Vodilux sector]].[^Voyages13-2]
 

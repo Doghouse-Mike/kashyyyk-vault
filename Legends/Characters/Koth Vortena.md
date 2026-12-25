@@ -1,8 +1,8 @@
 ---
 title: "Koth Vortena"
 source: "https://starwars.fandom.com/wiki/Koth_Vortena"
-revision: 15324650
-archived: 2026-12-02
+revision: 15908363
+archived: 2026-12-25
 categories:
   - "[[Category - Captains]]"
   - "[[Category - Eternal Alliance individuals]]"
@@ -419,6 +419,7 @@ Koth lies dead onboard the *Gravestone*.
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (First appearance)
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
 
 ## Sources
 

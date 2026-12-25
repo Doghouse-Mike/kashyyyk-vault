@@ -4,10 +4,10 @@ aliases:
   - "Jedi librarian/Legends"
   - "Jedi Librarian"
 source: "https://starwars.fandom.com/wiki/Jedi_librarian/Legends"
-revision: 15792754
-archived: 2026-12-02
+revision: 15907155
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi librarian]]"
 government:
@@ -109,4 +109,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Jedibibliotekarie)
 
 - Related categories:
-- Lore Keepers
+- [[Category - Lore Keepers|Lore Keepers]]

@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (971)
+## Pages in this category (972)
 
 - [[2X-3KPR]]
 - [[A'Deen]]
@@ -263,6 +263,7 @@ In other languages
 - [[Edwind Vintue]]
 - [[Eet Ptaa]]
 - [[Efa]]
+- [[EG-7 (droid)]]
 - [[Egoreg]]
 - [[Elana Divini]]
 - [[Elly Banai]]

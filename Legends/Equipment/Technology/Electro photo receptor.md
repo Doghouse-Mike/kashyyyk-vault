@@ -9,8 +9,8 @@ aliases:
   - "Electrophoto receptor"
   - "Electrophotoreceptor"
 source: "https://starwars.fandom.com/wiki/Electro_photo_receptor"
-revision: 15765879
-archived: 2026-12-02
+revision: 15908346
+archived: 2026-12-25
 categories:
   - "[[Category - Droid sensors]]"
   - "[[Category - Legends articles]]"
@@ -31,12 +31,13 @@ tags:
 > | **Production information** | |
 > | Type | [[Sensor - Legends\|Sensor]][^SWS-1] |
 
-An **electro photo receptor** (**EPR**) was the simplest kind of [[Sensor - Legends|sensor]]. It integrated information from normal light, [[Ultraviolet telescope|ultraviolet]], and [[Infrared telescope|infrared telescopes]] to create a composite [[Hologram - Legends|hologram]] or two-dimensional image. The electro photo receptor was useful only at comparatively short ranges and was often used in [[Targeting sensor - Legends|targeting sensors]].[^SWS-1] [[Industrial Automaton - Legends|Industrial Automaton's]] [[R2-series astromech droid - Legends|R2-series astromech droids]] were fitted with electro photo receptors.[^TRG1-112-2] Some electro photo receptors, such as the ones in the primary [[Sensor array - Legends|sensor array]] aboard [[Incom Corporation - Legends|Incom Corporation's]] [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]], were manufactured by [[Tana Ire - Legends|Tana Ire]].[^SWS-1]
+An **electro photo receptor** (**EPR**) was the simplest kind of [[Sensor - Legends|sensor]]. It integrated information from normal light, [[Ultraviolet telescope|ultraviolet]], and [[Infrared telescope|infrared telescopes]] to create a composite [[Hologram - Legends|hologram]] or two-dimensional image. The electro photo receptor was useful only at comparatively short ranges and was often used in [[Targeting sensor - Legends|targeting sensors]].[^SWS-1] [[MSE-6 series repair droid - Legends|MSE-6 repair droids]][^Starfall-2] and [[Industrial Automaton - Legends|Industrial Automaton's]] [[R2-series astromech droid - Legends|R2-series astromech droids]] were fitted with electro photo receptors.[^TRG1-112-3] Some electro photo receptors, such as the ones in the primary [[Sensor array - Legends|sensor array]] aboard [[Incom Corporation - Legends|Incom Corporation's]] [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]], were manufactured by [[Tana Ire - Legends|Tana Ire]].[^SWS-1]
 
 ## Appearances
 
 - *[[Star Wars Adventures 1 - Hunt the Sun Runner|Star Wars Adventures 1: Hunt the Sun Runner]]*
 - "[[Infiltration (adventure)|Infiltration]]" — *[[Supernova (sourcebook)|Supernova]]*
+- [[Starfall (adventure)|*Starfall*]] (reprinted in *[[Classic Adventures - Volume Five|Classic Adventures: Volume Five]]*) (First identified as electro photoreceptor)
 - [[Otherspace (adventure)|*Otherspace*]]
 - *[[The Game Chambers of Questal]]* (reprinted in *[[Classic Adventures - Volume Five|Classic Adventures: Volume Five]]*)
 - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)
@@ -51,7 +52,8 @@ An **electro photo receptor** (**EPR**) was the simplest kind of [[Sensor - Lege
 ## Notes and references
 
 [^SWS-1]: *[[The Star Wars Sourcebook]]*
-[^TRG1-112-2]: [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]
+[^Starfall-2]: [[Starfall (adventure)|*Starfall*]]
+[^TRG1-112-3]: [[Star Wars - The Roleplaying Game (first edition)|*Star Wars: The Roleplaying Game*]]
 
 In other languages
 

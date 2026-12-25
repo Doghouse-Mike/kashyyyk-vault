@@ -3,8 +3,8 @@ title: "Blue-robed Dark Jedi"
 aliases:
   - "Blue robed Dark Jedi"
 source: "https://starwars.fandom.com/wiki/Blue-robed_Dark_Jedi"
-revision: 15463933
-archived: 2026-12-02
+revision: 15909373
+archived: 2026-12-25
 categories:
   - "[[Category - Dark Jedi]]"
   - "[[Category - Humans]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Blue-robed Dark Jedi
-> ![BlueRobedDarkJedi-KotOR|250](https://static.wikia.nocookie.net/starwars/images/c/c5/BlueRobedDarkJedi-KotOR.jpg/revision/latest/scale-to-width-down/800)
+> ![BlueRobedDarkJedi|250](https://static.wikia.nocookie.net/starwars/images/1/1c/BlueRobedDarkJedi.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

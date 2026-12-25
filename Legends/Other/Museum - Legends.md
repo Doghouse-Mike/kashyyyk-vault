@@ -3,8 +3,8 @@ title: "Museum/Legends"
 aliases:
   - "Museum/Legends"
 source: "https://starwars.fandom.com/wiki/Museum/Legends"
-revision: 15877065
-archived: 2026-12-02
+revision: 15907881
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Places of learning]]"
@@ -30,7 +30,7 @@ The [[Korsin Museum]] on [[Kesh - Legends|Kesh]] contained objects from the [[Lo
 
 ## Sources
 
-| - [[Star Wars - The Roleplaying Game (first edition)\|*Star Wars: The Roleplaying Game*]] - *[[Shadows of the Empire Sourcebook]]* - *[[Pirates & Privateers]]* - *[[Wretched Hives of Scum & Villainy]]* - *[[The Black Sands of Socorro]]* - *[[Stock Ships]]* - *[[Lords of the Expanse]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[From the Files of Corellia Antilles]]" — [[Star Wars Adventure Journal 14\|*Star Wars Adventure Journal* 14]] - *[[Gundark's Fantastic Technology - Personal Gear\|Gundark's Fantastic Technology: Personal Gear]]* - *[[Star Wars Trilogy Sourcebook, Special Edition]]* - *[[The Essential Guide to Weapons and Technology]]* - *[[Platt's Smugglers Guide]]* - *[[The Essential Guide to Planets and Moons]]* - *[[Secrets of Naboo]]* - *[[Star Wars - Attack of the Clones - The Illustrated Companion\|Star Wars: Attack of the Clones: The Illustrated Companion]]* - [A Traveler's Journals of Ralltiir](https://web.archive.org/web/20100221205115/http://www.wizards.com/default.asp?x=starwars/article/sw20030102ralltiirintro) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030102ralltiirintro) is defunct) - *[[Coruscant and the Core Worlds]]* - [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Dornean gunship](https://web.archive.org/web/20110821193752/http://starwars.com/databank/starship/dorneangunship/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/starship/dorneangunship/index.html) is defunct) - *[[The Essential Guide to Warfare]]* - *[[Suns of Fortune]]* - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - *[[Strongholds of Resistance]]* |
+| - [[Star Wars - The Roleplaying Game (first edition)\|*Star Wars: The Roleplaying Game*]] - *[[Shadows of the Empire Sourcebook]]* - *[[Pirates & Privateers]]* - *[[Wretched Hives of Scum & Villainy]]* - *[[The Black Sands of Socorro]]* - *[[Stock Ships]]* - *[[Lords of the Expanse]]* - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)     "[[From the Files of Corellia Antilles]]" — [[Star Wars Adventure Journal 14\|*Star Wars Adventure Journal* 14]] - *[[Gundark's Fantastic Technology - Personal Gear\|Gundark's Fantastic Technology: Personal Gear]]* - *[[Star Wars Trilogy Sourcebook, Special Edition]]* - *[[The Essential Guide to Weapons and Technology]]* - *[[Platt's Smugglers Guide]]* - *[[The Essential Guide to Planets and Moons]]* - *[[Secrets of Naboo]]* - *[[Living Force Campaign Guide]]* - *[[Star Wars - Attack of the Clones - The Illustrated Companion\|Star Wars: Attack of the Clones: The Illustrated Companion]]* - [A Traveler's Journals of Ralltiir](https://web.archive.org/web/20100221205115/http://www.wizards.com/default.asp?x=starwars/article/sw20030102ralltiirintro) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030102ralltiirintro) is defunct) - *[[Coruscant and the Core Worlds]]* - [[Tinker, Tailor, Soldier, Praji]] on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] ([backup link](https://web.archive.org/web/20110130211518/http://www.starwars.com/hyperspace/source/praji/20090205.html)) ([original site](http://www.starwars.com/hyperspace/source/praji/20090205.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Dornean gunship](https://web.archive.org/web/20110821193752/http://starwars.com/databank/starship/dorneangunship/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/starship/dorneangunship/index.html) is defunct) - *[[The Essential Guide to Warfare]]* - *[[Suns of Fortune]]* - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - *[[Strongholds of Resistance]]* |
 | --- |
 
 ## Notes and references
@@ -43,4 +43,4 @@ The [[Korsin Museum]] on [[Kesh - Legends|Kesh]] contained objects from the [[Lo
 [^medstar-6]: *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*
 
 - Related categories:
-- Museums
+- [[Category - Museums|Museums]]

@@ -1,8 +1,8 @@
 ---
 title: "TIE Experimental Project"
 source: "https://starwars.fandom.com/wiki/TIE_Experimental_Project"
-revision: 15733997
-archived: 2026-12-03
+revision: 15909089
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Empire projects and operations]]"
   - "[[Category - Legends articles]]"

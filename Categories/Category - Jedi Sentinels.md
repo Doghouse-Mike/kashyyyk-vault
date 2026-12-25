@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (30)
 
 - [[Allynic E'Kles]]
 - [[Ambaln]]
@@ -38,8 +38,6 @@ In other languages
 - [[Jedi investigator]]
 - [[Jedi investigator - Legends|Jedi investigator/Legends]]
 - [[Jedi recruiter]]
-- [[Jedi Shadow]]
-- [[Jedi Temple Guard - Legends|Jedi Temple Guard/Legends]]
 - [[Jonas Fel'Kona]]
 - [[Keelyvine Reus]]
 - [[Micah Giiett - Legends|Micah Giiett/Legends]]

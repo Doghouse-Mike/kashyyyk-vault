@@ -1,8 +1,8 @@
 ---
 title: "Erick Arciniega"
 source: "https://starwars.fandom.com/wiki/Erick_Arciniega"
-revision: 15833489
-archived: 2026-12-02
+revision: 15908551
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -30,3 +30,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Erick_Arciniega)
+- [français](https://starwars.fandom.com/fr/wiki/Erick_Arciniega)

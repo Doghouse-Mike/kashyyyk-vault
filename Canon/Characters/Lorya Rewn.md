@@ -1,8 +1,8 @@
 ---
 title: "Lorya Rewn"
 source: "https://starwars.fandom.com/wiki/Lorya_Rewn"
-revision: 15901822
-archived: 2026-12-21
+revision: 15907222
+archived: 2026-12-25
 categories:
   - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Canon articles]]"
@@ -41,9 +41,9 @@ tags:
 
 Wedge Antilles (pictured) included an interview with Rewn in *Star Pilots: A History of Space Combat*.
 
-Lorya Rewn was a [[Rebel pilot|pilot]] in the [[Alliance to Restore the Republic|Rebel Alliance's]] [[Amber Squadron]]. After joining the Alliance, Rewn was disowned by their family and became friends with fellow [[Pilot|pilot]] [[Tervus Vold]]. Vold was kind to Rewn and often spoke to them about his home on the [[Planet|planet]] [[Coruscant]] and his [[Gender|sister]] [[Fiony Vold]], who was about Rewn's age. Prior to the [[Battle of Yavin]], Tervus was [[Death|killed]] on a mission. Following his death, Rewn decided to write to Fiony and tell her how Tervus had looked after them in the same way he had tried to look after Fiony. Although she was upset, Fiony sent a reply, and she and Rewn stayed in contact throughout the [[Galactic Civil War]]. Rewn had no one else to contact her being disowned and so wrote to Fiony whenever they could. They were both grieving Tervus, and Rewn felt good about being able to share that with Fiony.[^Pilots-1]
+Lorya Rewn was a [[Rebel pilot|pilot]] in the [[Alliance to Restore the Republic|Rebel Alliance's]] [[Amber Squadron]]. After joining the Alliance, Rewn was disowned by their family and became friends with fellow [[Pilot|pilot]] [[Tervus Vold]]. Vold was kind to Rewn and often spoke to them about his home on the [[Planet|planet]] [[Coruscant]] and his [[Gender|sister]] [[Fiony Vold]], who was about Rewn's age. Prior to the [[Battle of Yavin]], Tervus was [[Death|killed]] on a mission. Following his death, Rewn decided to write to Fiony and tell her how Tervus had looked after them in the same way he had tried to look after Fiony. Although she was upset, Fiony sent a reply, and she and Rewn stayed in contact throughout the [[Galactic Civil War]]. Rewn had no one else to talk about being disowned and so wrote to Fiony whenever they could. They were both grieving Tervus, and Rewn felt good about being able to share that with Fiony.[^Pilots-1]
 
-After the [[Galactic Concordance|end]] of the war[^Pilots-1] in [[5 ABY]],[^Timelines-2] Rewn was interviewed by the [[Holojournalist|holojournalist]] [[Corwi Selgrothe]] and answered questions about their messages with Fiony. Rewn revealed during the interview that they and Fiony planned to meet for the first time on a date after the interview, leading Selgrothe to comment that they had seemed overdressed for the interview. Rewn then asked about their appearance, and Selgrothe assured them they looked "great" and offered to lend Rewn her mirror to touch up their makeup.[^Pilots-1]
+After the [[Galactic Concordance|end]] of the war[^Pilots-1] in [[5 ABY]],[^Timelines-2] Rewn was interviewed by the [[Holojournalist|holojournalist]] [[Corwi Selgrothe]] and answered questions about their messages with Fiony. Rewn revealed during the interview that they and Fiony planned to meet for the first time on a date after the interview, leading Selgrothe to comment that they had seemed overdressed for the interview. Rewn then asked about their appearance, and Selgrothe assured them they looked great and offered to lend Rewn her mirror to touch up their makeup.[^Pilots-1]
 
 Rewn's interview was intended to be used at the exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict|Museum of Galactic Conflict]] on Coruscant. However, the exhibition's funding was pulled, resulting in the interview going unpublished until after the [[Battle of Exegol]][^Pilots-1] in [[35 ABY]],[^Timelines-2] when former Alliance pilot [[Wedge Antilles]] included it in his [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], written with the help of the [[Protocol droid|protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^Pilots-1]
 

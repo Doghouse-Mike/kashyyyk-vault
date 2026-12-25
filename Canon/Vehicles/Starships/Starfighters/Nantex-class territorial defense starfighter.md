@@ -4,8 +4,8 @@ aliases:
   - "Geonosian starfighter"
   - "Nantex-class starfighter"
 source: "https://starwars.fandom.com/wiki/Nantex-class_territorial_defense_starfighter"
-revision: 15836336
-archived: 2026-12-02
+revision: 15908262
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Huppla Pasa Tisc Shipwrights Collective products]]"
@@ -43,7 +43,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Huppla Pasa Tisc Shipwrights Collective]][^Ultimate-Star-Wars-1][^SW-EOSAOV-SE--2] |
-> | Model | ''Nantex''-class[^SW-EOSAOV-SE--2] territorial defense starfighter[^Ultimate-Star-Wars-1] |
+> | Model | *Nantex*-class[^SW-EOSAOV-SE--2] territorial defense starfighter[^Ultimate-Star-Wars-1] |
 > | Type | [[Starfighter]][^Ultimate-Star-Wars-1] |
 > | **Technical specifications** | |
 > | Length | 9.8 [[Meter\|meters]][^Databank-3] (32 [[Foot\|ft]], 2 in)[^Complete-Vehicles-4][^SW-EOSAOV-SE--2] |
@@ -149,4 +149,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/My%C5%9Bliwiec_typu_Nantex)
 
 - Related categories:
-- Nantex-class territorial defense starfighters
+- [[Category - Nantex-class territorial defense starfighters|Nantex-class territorial defense starfighters]]

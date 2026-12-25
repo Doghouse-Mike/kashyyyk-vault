@@ -3,8 +3,8 @@ title: "Desilijic"
 aliases:
   - "Tiure family"
 source: "https://starwars.fandom.com/wiki/Desilijic"
-revision: 15906382
-archived: 2026-12-21
+revision: 15907559
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kajidics]]"

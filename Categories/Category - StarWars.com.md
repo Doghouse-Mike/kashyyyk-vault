@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (23)
 
 - [[Category - Hyperspace - The Official Star Wars Fan Club|Category:Hyperspace: The Official Star Wars Fan Club]]
 - [[Category - Star Wars Blog|Category:Star Wars Blog]]
@@ -32,7 +32,6 @@ In other languages
 - [[Databank (original)]]
 - [[Encyclopedia (StarWars.com)]]
 - [[Episode IV Classic Moments]]
-- [[HoloNet News (podcast)]]
 - [[Homing Beacon (newsletter)]]
 - [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official Star Wars Fan Club]]
 - [[Image Attack]]

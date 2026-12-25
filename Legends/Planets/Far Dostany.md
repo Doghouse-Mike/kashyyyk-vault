@@ -1,8 +1,8 @@
 ---
 title: "Far Dostany"
 source: "https://starwars.fandom.com/wiki/Far_Dostany"
-revision: 15899770
-archived: 2026-12-21
+revision: 15908795
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-7]]"

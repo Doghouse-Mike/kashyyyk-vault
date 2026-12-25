@@ -1,10 +1,10 @@
 ---
 title: "Tarkin's Top Shelf"
 source: "https://starwars.fandom.com/wiki/Tarkin's_Top_Shelf"
-revision: 15866744
-archived: 2026-12-03
+revision: 15908035
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 tags:
   - fandom/starwars
 ---

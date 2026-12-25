@@ -4,8 +4,8 @@ aliases:
   - "Assault on Kuat"
   - "Battle for Kuat Drive Yards"
 source: "https://starwars.fandom.com/wiki/Defense_of_Kuat"
-revision: 15060404
-archived: 2026-12-02
+revision: 15909354
+archived: 2026-12-25
 categories:
   - "[[Category - Battles in 5 ABY]]"
   - "[[Category - Battles of Kuat]]"
@@ -59,7 +59,7 @@ Elements of the [[New Republic Defense Fleet]] under [[Admiral]] [[Gial Ackbar]]
 
 After several days of fighting, neither side was able to gain an advantage. Both sides sustained significant casualties. Commodore Agate recalled New Republic starfighters to their ships. After Captain Tane was reassigned to [[Combat Operations Planning]], Lieutenant Gina was made the acting commander of Blade Squadron. Since the New Republic fleet lacked the firepower to overwhelm the Imperial fleet with a single strike, [[Commander]] [[Braylen Stramm]] launched a series of surgical strikes on key parts of the shipyard's infrastructure including fuel dumps, supply monorails and sensor arrays.[^BS-Kuat-4]
 
-While elements of the New Republic fleet engaged the Imperial [[Star Destroyer|Star Destroyers]], B-wing bombers and their [[X-wing starfighter]] escorts attacked the shipyard. Blade Squadron was assigned with taking out a monorail ferrying supplies and ammunition through Kuat Drive Yards. However, the monorail was defended by several Imperial [[Walker|walkers]] including [[All Terrain Armored Transport|AT-ATs]], [[All Terrain Armored Cargo Transport|AT-ACTs]], and vintage [[All Terrain Tactical Enforcer|AT-TE]] walkers. Despite Lieutenant Moonsong's orders for her squadron's X-wings escorts not to engage the walkers, [[Lieutenant]] [[Sandara Li]] attacked the walkers but were unable to pierce through their heavy armor.[^BS-Kuat-4]
+While elements of the New Republic fleet engaged the Imperial [[Star Destroyer|Star Destroyers]], B-wing bombers and their [[X-wing starfighter]] escorts attacked the shipyard. Blade Squadron was assigned with taking out a monorail ferrying supplies and ammunition through Kuat Drive Yards. However, the monorail was defended by several Imperial [[Walker|walkers]] including [[All Terrain Armored Transport|AT-ATs]](one of which was missing it's entire primary hull and had clearly been rushed out of storage), [[All Terrain Armored Cargo Transport|AT-ACTs]], and vintage [[All Terrain Tactical Enforcer|AT-TE]] walkers. Despite Lieutenant Moonsong's orders for her squadron's X-wings escorts not to engage the walkers, [[Lieutenant]] [[Sandara Li]] attacked the walkers but were unable to pierce through their heavy armor.[^BS-Kuat-4]
 
 Blade Squadron was forced to rescue their X-wing escorts by bombing the gun emplacements and walkers with [[Proton torpedo|proton torpedoes]]. However, one of Blade Squadron's pilots was killed by an attacking TIE fighter, causing him to crash into one of the walkers. After knocking out the monorail, Blade Squadron returned to the [[MC80 Star Cruiser]] *[[Amalthea]]*. There, Moonsong chastised Lieutenant Li for disobeying her orders. Following a brief argument in which Li alleged that Commander Stramm had favored Moonsong, the two reconciled and decided to work together to take out TIE fighters.[^BS-Kuat-4]
 

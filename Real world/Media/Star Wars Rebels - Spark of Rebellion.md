@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Rebels: Spark of Rebellion"
   - "Spark of Rebellion"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Spark_of_Rebellion"
-revision: 15896051
-archived: 2026-12-21
+revision: 15908233
+archived: 2026-12-25
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Canon media]]"

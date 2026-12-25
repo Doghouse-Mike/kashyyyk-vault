@@ -1,8 +1,8 @@
 ---
 title: "Ta'Shal"
 source: "https://starwars.fandom.com/wiki/Ta'Shal"
-revision: 14255007
-archived: 2026-12-03
+revision: 15906659
+archived: 2026-12-25
 categories:
   - "[[Category - Baron Administrators]]"
   - "[[Category - Cularin residents]]"
@@ -20,12 +20,16 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Cularin - Legends\|Cularin]] |
+> | Homeworld | [[Cularin - Legends\|Cularin]][^LFCG-1] |
 > | **Descriptive information** | |
-> | Species | [[Tarasin]] |
+> | Species | [[Tarasin]][^LFCG-1] |
 
-**Ta'Shal** was the [[Baron Administrator - Legends|baron administrator]] of [[Bollin]] as of [[31 BBY - Legends|31 BBY]].
+**Ta'Shal** was the [[Baron Administrator - Legends|baron administrator]] of [[Bollin]] as of [[31 BBY - Legends|31 BBY]].[^LFCG-1]
 
 ## Sources
 
 - *[[Living Force Campaign Guide]]* (First mentioned)
+
+## Notes and references
+
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

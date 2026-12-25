@@ -4,8 +4,8 @@ aliases:
   - "Oovo Four"
   - "Oovo IV"
 source: "https://starwars.fandom.com/wiki/Oovo_4"
-revision: 15799138
-archived: 2026-12-02
+revision: 15908022
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire moons]]"
@@ -73,12 +73,12 @@ Located near [[Asteroid|asteroid]]-strewn [[Realspace|space]],[^BXW-11-7] Oovo 4
 
 > "*My mission is confidential. All I can tell you is that I'm escorting a prisoner to Oovo 4.*"
 >
-> ―K-2SO
+> ―K-2SO's cover story when confronted by stormtroopers on Kafrene
 >
 
 At some point by [[32 BBY]],[^Chronology-note-11] the [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Jango Fett]] stole a Firespray-31 from Oovo 4 and named it *[[Slave I]]*.[^Star-Pilot-12] Later, during the [[Imperial Era|reign]] of the Galactic Empire, the moon became home to the [[Oovo Four detention center]], and after [[Bodyguard|bodyguard]] [[Instructor|instructor]] [[Juahir Madras]] was [[Imperial espionage operation|arrested]] for convincing her trainees to both assault and [[Death|murder]] [[Imperial Senate|Imperial Senators]] they were tasked with protecting, she was [[Prisoner|imprisoned]] at the detention center. While imprisoned, Madras sent at least twenty messages to her friend [[Governor]] [[Arihnda Pryce]] of the [[Planet|planet]] [[Lothal]].[^Thrawn-4]
 
-During their [[Mission to the Ring of Kafrene|mission to the Ring of Kafrene]], the [[Alliance to Restore the Republic]] [[Spy|spy]] and his reprogrammed Imperial [[KX-series security droid]] ran into a patrol of [[Stormtrooper|Stormtroopers]] outside of the [[Fry-market|fry-market]]. When questioned by the Imperials, K-2SO made up the story that he was barred from revealing details, but that he was taking a prisoner to **Oovo 4**.[^Cassian1-10]
+During their [[Mission to the Ring of Kafrene|mission to the Ring of Kafrene]], the [[Alliance to Restore the Republic|Rebel Alliance]] [[Spy|spy]] [[Cassian Jeron Andor|Cassian Andor]] and his reprogrammed Imperial [[KX-series security droid]] [[K-2SO]] ran into a patrol of [[Stormtrooper|stormtroopers]] outside of the [[Fry-market|fry-market]]. When questioned by the Imperials, K-2SO made up the story that he was barred from revealing details, but that he was taking a prisoner to Oovo 4.[^Cassian1-10]
 
 In [[9 ABY]],[^Date-13] the [[New Republic]] controlled Oovo 4. The [[Zabrak]] [[Thene Kross]] was listed as being sentenced to thirty [[Standard year|years]] on the moon for theft of [[Starship|starships]] and resisting arrest.[^Chapter14-5]
 

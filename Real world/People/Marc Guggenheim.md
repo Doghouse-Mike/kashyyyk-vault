@@ -1,8 +1,8 @@
 ---
 title: "Marc Guggenheim"
 source: "https://starwars.fandom.com/wiki/Marc_Guggenheim"
-revision: 15762798
-archived: 2026-12-02
+revision: 15908501
+archived: 2026-12-25
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -83,7 +83,7 @@ tags:
 
 ## External links
 
-- Marc Guggenheim ([@marcguggenheim.bsky.social](https://bsky.app/profile/marcguggenheim.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://ghostarchive.org/archive/d5d6G))
+- Marc Guggenheim ([@marcguggenheim.bsky.social](https://bsky.app/profile/marcguggenheim.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://ghostarchive.org/archive/d5d6G))
 - Marc Guggenheim ([@mguggenheim](https://twitter.com/mguggenheim)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://ghostarchive.org/archive/if432))
 - [Marc Guggenheim](https://en.wikipedia.org/wiki/Marc_Guggenheim) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Marc Guggenheim](https://www.imdb.com/name/nm0973233) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
@@ -93,3 +93,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Marc_Guggenheim)
+- [français](https://starwars.fandom.com/fr/wiki/Marc_Guggenheim)

@@ -1,8 +1,8 @@
 ---
 title: "Kilassin"
 source: "https://starwars.fandom.com/wiki/Kilassin"
-revision: 15004199
-archived: 2026-12-02
+revision: 15906799
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of Cularin]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -41,7 +41,7 @@ They are related to the sentient species of Cularin, the [[Tarasin]], as both sp
 
 This creature was protected by the [[Cularin Compact]] of [[154 BBY]]. Some Kilassin had been captured and domesticated by sentients; corporations such as the [[Metatheran Cartel]] used them as beasts of burdens in the deep jungles of Cularin where they could not use their repulsorsleds.[^LFC-1]
 
-There were rumors about variant Kilassin hiding in the little-explored [[Ishkik caverns]], that were kept in secret after the [[Tarasin Revolt]].[^LFC-1]
+There were rumors about variant Kilassin hiding in the little-explored [[Ishkik Caverns]], that were kept in secret after the [[Tarasin Revolt]].[^LFC-1]
 
 In about [[19 BBY - Legends|19 BBY]], the criminal [[Len Markus]] traveled to the [[Heart Tree]] on Cularin, in search of the [[Eye of the Sun]], an ancient [[The Force - Legends|Force]]-imbued object. To defend himself from potential attackers, Markus used the [[Darkstaff]], a [[Sith artifact - Legends|Sith artifact]] that he wielded, to twist 12 Kilassin into becoming servants of the staff. A group of [[Heroes of Cularin|freelance agents]] came to the Heart Tree to stop Markus and he sent his Kilassin servants to attack them. However, the Heart Tree responded by summoning a large, powerful Kilassin, which engaged the twisted Kilassin in combat.[^The-Eye-3]
 

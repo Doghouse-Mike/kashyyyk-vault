@@ -3,12 +3,12 @@ title: "Star Wars: The Mandalorian and Grogu Official Podcast"
 aliases:
   - "Star Wars: The Mandalorian and Grogu Official Podcast"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu_Official_Podcast"
-revision: 15900283
-archived: 2026-12-21
+revision: 15907003
+archived: 2026-12-25
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Disney+ Originals]]"
-  - "[[Category - Podcasts]]"
+  - "[[Category - Official podcasts]]"
 kind: "Media"
 tags:
   - fandom/starwars

@@ -3,8 +3,8 @@ title: "Quarterstaff/Legends"
 aliases:
   - "Quarterstaff/Legends"
 source: "https://starwars.fandom.com/wiki/Quarterstaff/Legends"
-revision: 15891136
-archived: 2026-12-21
+revision: 15907518
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Staffs]]"
@@ -77,6 +77,7 @@ The quarterstaff was possibly used by an amnesiac [[Revan - Legends|Revan]] on [
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- *[[Living Force Campaign Guide]]*
 - [Meet Valara Saar: Force Adept](https://web.archive.org/web/20011121182334/http://www.wizards.com/starwars/article.asp?x=sw20010517b_valara&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010517b_valara&c=rpg) is defunct) (Mentioned only)
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]

@@ -3,8 +3,8 @@ title: "Combat jumpsuit"
 aliases:
   - "Combat Jumpsuit"
 source: "https://starwars.fandom.com/wiki/Combat_jumpsuit"
-revision: 15905140
-archived: 2026-12-21
+revision: 15907588
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Light armor]]"
@@ -31,6 +31,7 @@ The **combat jumpsuit** was a heavily padded [[Jumpsuit - Legends|jumpsuit]] tha
 
 - *[[Galladinium's Fantastic Technology]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - [Kyle Katarn, Jedi Outcast](https://web.archive.org/web/20090602013027/http://www.wizards.com/starwars/article.asp?x=sw20020718bkylekatarn&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20020718bkylekatarn&c=rpg) is defunct)
 - [*Arms & Equipment Guide* Extras!](https://web.archive.org/web/20091016004403/http://www.wizards.com/default.asp?x=starwars/article/sw20021017web) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20021017web) is defunct)

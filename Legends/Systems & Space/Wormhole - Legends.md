@@ -4,8 +4,8 @@ aliases:
   - "Wormhole/Legends"
   - "Hyperspace wormhole"
 source: "https://starwars.fandom.com/wiki/Wormhole/Legends"
-revision: 15885038
-archived: 2026-12-03
+revision: 15909020
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -50,9 +50,11 @@ The explosion of the [[Death Star II - Legends|Death Star II]] at the end of the
 - *[[Star Wars Encyclopedia]]*
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]]
 - *[[The Essential Guide to Planets and Moons]]*
+- [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - [[Star Wars Handbook 3 - Dark Empire|*Star Wars Handbook* 3: *Dark Empire*]]
 - *[[The Dark Side Sourcebook]]*
 - *[[The New Essential Guide to Characters]]*
+- *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

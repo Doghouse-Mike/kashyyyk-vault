@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (27)
 
 - [[Category - Audio dramas|Category:Audio dramas]]
 - [[Category - Broadcasts|Category:Broadcasts]]
@@ -35,6 +35,7 @@ In other languages
 - [[Category - Magazines|Category:Magazines]]
 - [[Category - Media collections|Category:Media collections]]
 - [[Category - Official newsletters|Category:Official newsletters]]
+- [[Category - Official podcasts|Category:Official podcasts]]
 - [[Category - Parodies|Category:Parodies]]
 - [[Category - Real-world book series and brands|Category:Real-world book series and brands]]
 - [[Category - Real-world books|Category:Real-world books]]

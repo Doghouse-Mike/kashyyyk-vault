@@ -3,8 +3,8 @@ title: "Vibrorapier/Legends"
 aliases:
   - "Vibrorapier/Legends"
 source: "https://starwars.fandom.com/wiki/Vibrorapier/Legends"
-revision: 15009889
-archived: 2026-12-03
+revision: 15909056
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Vibroswords]]"
@@ -39,7 +39,7 @@ The vibrorapier possessed a longer and thinner blade than the standard vibroblad
 
 ## History
 
-The vibrorapier had a reputation for rakishness and roguishness given its use by professional swordsmen, [[Pirate - Legends|pirates]], and [[Privateer - Legends|privateers]]. Besides its aesthetics and reputation, however, the weapon fulfilled an important niche purpose in modern combat; due to its slim construction it was preferred over bulkier weapons during boarding operations, especially when [[Blaster - Legends|blasters]] couldn't be used for fear of damaging fragile [[Docking tube|cofferdams]] and airlocks.[^P-P-3]
+The vibrorapier had a reputation for rakishness and roguishness given its use by professional swordsmen, [[Pirate - Legends|pirates]], and [[Privateer - Legends|privateers]]. Besides its aesthetics and reputation, however, the weapon fulfilled an important niche purpose in modern combat; due to its slim construction it was preferred over bulkier weapons during boarding operations, especially when [[Blaster - Legends|blasters]] couldn't be used for fear of damaging fragile [[Docking tube - Legends|cofferdams]] and airlocks.[^P-P-3]
 
 Because of their value, it wasn't uncommon for a Captain to give vibrorapiers to members of their crew in order to win loyalty; often the weapons were so highly prized that gifting one was often enough ensure that there would be no challenges to command.[^P-P-3]
 

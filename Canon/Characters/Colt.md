@@ -1,8 +1,8 @@
 ---
 title: "Colt"
 source: "https://starwars.fandom.com/wiki/Colt"
-revision: 15706289
-archived: 2026-12-02
+revision: 15909289
+archived: 2026-12-25
 categories:
   - "[[Category - Advanced Recon Commandos]]"
   - "[[Category - Canon articles]]"
@@ -29,7 +29,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Kamino]][^Clone-troopers-1] |
-> | Died | [[21 BBY]],[^302Date-2] [[Kamino]][^ARC-Troopers-3] |
+> | Died | [[21 BBY]], [[Kamino]][^302Date-2] |
 > | **Descriptive information** | |
 > | Species | [[Human]] ([[Cloning\|clone]])[^Clone-troopers-1] |
 > | Gender | [[Gender\|Male]][^ARC-Troopers-3] |
@@ -126,8 +126,7 @@ Despite Colt's demise,[^ARC-Troopers-3] his animation model was erroneously used
 - ["Clone Cadets" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111018045119/https://www.starwars.com/explore/the-clone-wars/ep301) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep301) is obsolete)
 - ["ARC Troopers" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110923095425/https://www.starwars.com/explore/the-clone-wars/ep302) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep302) is obsolete) (Indirect mention only)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
-
-   [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+- [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
 
    [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Across the Galaxy]]* Card: [Bloodlust](https://swdestinydb.com/card/08014)  ([backup link](https://web.archive.org/web/20220827122443/https://swdestinydb.com/card/08014)) (Picture only) (Appears as a corpse)
@@ -138,7 +137,7 @@ Despite Colt's demise,[^ARC-Troopers-3] his animation model was erroneously used
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - [Legion Rules and organized play: 2024 Updated Player Cards](https://www.atomicmassgames.com/swlegiondocs) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20240830024534/https://www.atomicmassgames.com/swlegiondocs)) (Picture only)
 - *[[Star Wars - The Vintage Collection|Star Wars: The Vintage Collection]]* (Pack: [#282: ARC Commander Blitz](https://galacticfigures.com/figureDetails.aspx?id=30519))  ([backup link](https://web.archive.org/web/20230623043715/https://galacticfigures.com/figureDetails.aspx?id=30519))
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Advanced Recon Commando](https://starwarsunlimited.com/cards?cid=8640210306)  ([backup link](https://megalodon.jp/2026-1120-1515-58/https://starwarsunlimited.com:443/cards?cid=8640210306))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Advanced Recon Commando](https://starwarsunlimited.com/cards?cid=8640210306)  (content now obsolete; [backup link](https://megalodon.jp/2026-1120-1515-58/https://starwarsunlimited.com:443/cards?cid=8640210306))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers))
 
@@ -151,7 +150,7 @@ Despite Colt's demise,[^ARC-Troopers-3] his animation model was erroneously used
 [^Weight-5]: [[2015 Topps Star Wars Chrome Perspectives|2015 Topps *Star Wars* Chrome Perspectives]] – Jedi Temple Archives Card: [Clone Troopers](https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)  ([backup link](https://web.archive.org/web/20230305210222/https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)) — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]
 [^Clone-Cadets-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Clone Cadets]]"
 [^BattleCards-7]: [*Star Wars: Legion* 2025 Updated Battle Cards (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2025/04/DOC13_BattleCards-1.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20250510214924/https://cdn.svc.asmodee.net/production-amgcom/uploads/2025/04/DOC13_BattleCards-1.pdf))
-[^ARCTwilight-8]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Advanced Recon Commando](https://starwarsunlimited.com/cards?cid=8640210306)  ([backup link](https://megalodon.jp/2026-1120-1515-58/https://starwarsunlimited.com:443/cards?cid=8640210306))
+[^ARCTwilight-8]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Advanced Recon Commando](https://starwarsunlimited.com/cards?cid=8640210306)  (content now obsolete; [backup link](https://megalodon.jp/2026-1120-1515-58/https://starwarsunlimited.com:443/cards?cid=8640210306))
 [^Join-the-Battle-9]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*— Based on corresponding data for [[Advanced Recon Commando|Advanced Recon Commandos]]
 [^Clone-Cadets-Ep-Guide-10]: [*The Clone Wars* Episode Guide: Clone Cadets](https://web.archive.org/web/20110630094215/https://www.starwars.com/theclonewars/guide/episode301.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode301.html) is defunct)
 [^SWCT-11]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Star Wars: The Clone Wars - Classic Card Art](https://starwarscardtrader.fandom.com/wiki/Star_Wars:_The_Clone_Wars_-_Classic_Card_Art), Card: [Clone Arc Commander Hammer](https://starwarscardtrader.fandom.com/wiki/Clone_Arc_Commander_Hammer_-_Star_Wars:_The_Clone_Wars_-_Classic_Card_Art)

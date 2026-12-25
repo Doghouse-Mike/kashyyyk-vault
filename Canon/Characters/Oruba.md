@@ -1,8 +1,8 @@
 ---
 title: "Oruba"
 source: "https://starwars.fandom.com/wiki/Oruba"
-revision: 15581238
-archived: 2026-12-02
+revision: 15909393
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -97,8 +97,7 @@ As one of the most respected members of the Hutt Council, Oruba was known for pe
 - ["Hunt for Ziro" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104153938/https://www.starwars.com/explore/the-clone-wars/ep309) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep309) is obsolete) (Picture only)
 - [[Star Wars - The Clone Wars The Complete Season Three|*Star Wars: The Clone Wars* The Complete Season Three]]
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide))
-
-   [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
+- [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
 - [[Star Wars Helmet Collection 36|*Star Wars Helmet Collection*: Boushh]] Highlights of the Saga: Attack on Jabba's Palace (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -115,7 +114,7 @@ As one of the most respected members of the Hutt Council, Oruba was known for pe
 
 ## Notes and references
 
-[^SWE-1]:  [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
+[^SWE-1]: [Oruba the Hutt](https://web.archive.org/web/20140222213607/http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/oruba-the-hutt) is defunct)
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Eminence (episode)|Eminence]]," including Oruba's [[Death|death]] on Nal Hutta to [[19 BBY]].
 [^Evil-Plans-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Evil Plans]]"
 [^Databank-4]: [Oruba the Hutt](https://www.starwars.com/databank/oruba-the-hutt) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910124749/https://www.starwars.com/databank/oruba-the-hutt))

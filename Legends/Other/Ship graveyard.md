@@ -1,8 +1,8 @@
 ---
 title: "Ship graveyard"
 source: "https://starwars.fandom.com/wiki/Ship_graveyard"
-revision: 15325076
-archived: 2026-12-03
+revision: 15908097
+archived: 2026-12-25
 categories:
   - "[[Category - Debris fields]]"
   - "[[Category - Legends articles]]"
@@ -23,3 +23,12 @@ At some point, the damaged [[Luxury liner - Legends|luxury liner]] *[[Reverie]]*
 ## Appearances
 
 - *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]* (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 119|*Star Wars Insider* 119]] (First mentioned)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (Picture only)

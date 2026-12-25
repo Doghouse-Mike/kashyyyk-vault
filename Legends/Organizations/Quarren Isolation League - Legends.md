@@ -4,8 +4,8 @@ aliases:
   - "Quarren Isolation League/Legends"
   - "QIL"
 source: "https://starwars.fandom.com/wiki/Quarren_Isolation_League/Legends"
-revision: 15788541
-archived: 2026-12-02
+revision: 15909039
+archived: 2026-12-25
 categories:
   - "[[Category - Confederacy of Independent Systems organizations]]"
   - "[[Category - Galactic Empire organizations]]"
@@ -115,6 +115,7 @@ During the Clone Wars the league stole from the Mon Calamari the technical schem
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Blood-Feud - Warriors of the Deep!|Blood-Feud: Warriors of the Deep!]]" — [[Star Wars Insider 129|*Star Wars Insider* 129]] (reprinted in [[Star Wars - Aliens, Creatures, and Droids|Aliens, Creatures, and Droids]])
+- ["Water War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/water-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232305/https://www.starwars.com/series/clone-wars/water-war-episode-guide))
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references

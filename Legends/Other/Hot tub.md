@@ -1,8 +1,8 @@
 ---
 title: "Hot tub"
 source: "https://starwars.fandom.com/wiki/Hot_tub"
-revision: 14005671
-archived: 2026-12-02
+revision: 15907504
+archived: 2026-12-25
 categories:
   - "[[Category - Hygiene]]"
   - "[[Category - Legends articles]]"
@@ -21,6 +21,10 @@ A **hot tub** was a heated [[Bath - Legends|bath]] used for relaxation. Some [[S
 
 - "[[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - [[Star Wars (1977) 77|*Star Wars* (1977) 77]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]*) (First mentioned)
+
+## Sources
+
+- *[[Living Force Campaign Guide]]*
 
 ## Notes and references
 

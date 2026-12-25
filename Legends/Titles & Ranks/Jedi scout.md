@@ -3,10 +3,10 @@ title: "Jedi scout"
 aliases:
   - "Jedi Scout"
 source: "https://starwars.fandom.com/wiki/Jedi_scout"
-revision: 15772829
-archived: 2026-12-02
+revision: 15907236
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Legends articles]]"
 government:
   - "Jedi High Council"
@@ -61,4 +61,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Explorador_Jedi)
 
 - Related categories:
-- Jedi scouts
+- [[Category - Jedi scouts|Jedi scouts]]

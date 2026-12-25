@@ -2,9 +2,10 @@
 title: "Ahsoka Tano's white lightsabers"
 aliases:
   - "Ahsoka Tano's curved lightsaber"
+  - "Anita's Lite-Brite"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Tano's_white_lightsabers"
-revision: 15698540
-archived: 2026-12-02
+revision: 15908585
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - White lightsabers]]"

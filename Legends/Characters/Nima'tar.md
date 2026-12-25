@@ -1,8 +1,8 @@
 ---
 title: "Nima'tar"
 source: "https://starwars.fandom.com/wiki/Nima'tar"
-revision: 15698801
-archived: 2026-12-02
+revision: 15907757
+archived: 2026-12-25
 categories:
   - "[[Category - Dancers]]"
   - "[[Category - Enslaved individuals]]"
@@ -54,9 +54,9 @@ tags:
 
 During her early life, Mina applied to and was accepted by a university where she specialized in [[Hutt - Legends|Hutt]] Anthropology and Culture. Lacking sufficient funds to complete her required years of study, she toured [[The galaxy - Legends|the galaxy]] as the lead singer with an unnamed band to pay for her tuition as well as to work on her thesis.
 
-Eventually, her band was offered a chance to play for the intergalactic crimelord [[Jabba Desilijic Tiure - Legends|Jabba]] the [[Hutt - Legends|Hutt]] in his palace on [[Tatooine]]. Despite being wary of Jabba's reputation, the band accepted, believing they could be cautious enough to avoid any unpleasant business.
+Eventually, her band was offered a chance to play for the intergalactic crime lord [[Jabba Desilijic Tiure - Legends|Jabba]] the [[Hutt - Legends|Hutt]] in his palace on [[Tatooine]]. Despite being wary of Jabba's reputation, the band accepted, believing they could be cautious enough to avoid any unpleasant business.
 
-The band eventually arrived on Tatooine and began their contract. During one of their performances, Mina witnessed [[Unidentified Twi'lek girl|another Twi'lek girl]] defy Jabba which lead to her being fed to [[Jabba's rancor - Legends|his pet rancor]], an experience that greatly disturbed her.
+The band eventually arrived on Tatooine and began their contract. During one of their performances, Mina witnessed [[Unidentified Twi'lek girl|another Twi'lek girl]] defy Jabba which led to her being fed to [[Jabba's rancor - Legends|his pet rancor]], an experience that greatly disturbed her.
 
 After their contract was completed Jabba refused to pay the band for their services, leaving them broke and with no means of travel. The band resorted to selling Mina to Jabba as a [[Slavery - Legends|slave]] for funds to book transport off-world and Mina remained in Jabba's service. Her primary duties consisted of attending to Jabba and entertaining him, as she was forced to dance for Jabba as well as clean him. During her captivity, Mina continued working on her thesis, using her experiences in the palace as inspiration in the hope that she would someday be able to escape and publish it.
 

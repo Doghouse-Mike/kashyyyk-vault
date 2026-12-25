@@ -4,8 +4,8 @@ aliases:
   - "Terr Taneel/Legends"
   - "Terr Teneel"
 source: "https://starwars.fandom.com/wiki/Terr_Taneel/Legends"
-revision: 15898900
-archived: 2026-12-21
+revision: 15908014
+archived: 2026-12-25
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -160,6 +160,7 @@ Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 - [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured)
 - *[[The Making of Star Wars Revenge of the Sith]]*
+- *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]*
 - [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
@@ -174,8 +175,10 @@ Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 - [[2006 Topps Star Wars Evolution - Update Edition|2006 Topps *Star Wars* Evolution: Update Edition]] Card: [#68 - Terr Taneel](https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel)  ([backup link](https://web.archive.org/web/20261011001135/https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel))
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Obsessed With Star Wars]]*
+- *[[Star Wars Annual 2009]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
+- *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
 - [*The Clone Wars* Episode Guide: Sphere of Influence](https://web.archive.org/web/20110629044401/https://www.starwars.com/theclonewars/guide/episode304.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode304.html) is defunct)
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
@@ -185,8 +188,23 @@ Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 - ["Sphere of Influence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104232905/https://www.starwars.com/explore/the-clone-wars/ep304) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep304) is obsolete)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
+   [Amidala, Padmé](https://web.archive.org/web/20110501123741/http://starwars.com/databank/character/amidala/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/amidala/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Mothma, Mon](https://web.archive.org/web/20101020235958/http://starwars.com/databank/character/monmothma/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/monmothma/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Organa, Bail](https://web.archive.org/web/20110209094446/http://starwars.com/databank/character/bailorgana/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/bailorgana/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
    [Taneel, Terr](https://web.archive.org/web/20100209234242/http://starwars.com/databank/character/terrtaneel/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/terrtaneel/index.html) is defunct)
+- [[Star Wars Year by Year - A Visual Chronicle (updated edition)|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]]
+- [[The Official Star Wars Fact File Part 40|*The Official Star Wars Fact File Part* 40]] 19 BBY 15-20: Coruscant politics
 - [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
+- *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
+- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]*
+- *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
+- *[[The Star Wars Archives - Episodes I–VI, 1977–2005|The Star Wars Archives: Episodes I–VI, 1977–2005]]*
 
 ## Notes and references
 

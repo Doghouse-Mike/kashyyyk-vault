@@ -3,13 +3,13 @@ title: "Star Wars: Ahsoka Official Podcast"
 aliases:
   - "Star Wars: Ahsoka Official Podcast"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka_Official_Podcast"
-revision: 15901867
-archived: 2026-12-21
+revision: 15906997
+archived: 2026-12-25
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Disney+ Originals]]"
   - "[[Category - Future television episodes]]"
-  - "[[Category - Podcasts]]"
+  - "[[Category - Official podcasts]]"
 kind: "Media"
 tags:
   - fandom/starwars

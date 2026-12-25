@@ -6,8 +6,8 @@ aliases:
   - "YT Series"
   - "YT-class freighter"
 source: "https://starwars.fandom.com/wiki/YT-series/Legends"
-revision: 15882728
-archived: 2026-12-03
+revision: 15907346
+archived: 2026-12-25
 categories:
   - "[[Category - Corellian Engineering Corporation products]]"
   - "[[Category - Legends articles]]"
@@ -64,7 +64,7 @@ Ships in the YT series featured a saucer-shaped hull, and were popular among [[S
 
 ## Sources
 
-| - *[[Star Wars Blueprints]]* (Picture only) - *[[The Essential Guide to Vehicles and Vessels]]* - *[[The Secrets of Star Wars - Shadows of the Empire\|The Secrets of Star Wars: Shadows of the Empire]]* - *[[Shadows of the Empire Sourcebook]]* - [[Star Wars - Shadows of the Empire Limited Collector's Edition\|*Star Wars: Shadows of the Empire* Limited Collector's Edition]] - *[[Gamemaster Toolkit - Live-Action Adventures\|Gamemaster Toolkit: Live-Action Adventures]]* - *[[Pirates & Privateers]]* - *[[Stock Ships]]* - *[[The Far Orbit Project]]* - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     "[[Shipbuilding Secrets]]" — [[Star Wars Gamer 1\|*Star Wars Gamer* 1]] - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     "[[A Legacy of Starships]]" — [[Star Wars Gamer 2\|*Star Wars Gamer* 2]] - *[[Starships of the Galaxy]]* - [[The Official Star Wars Fact File 67\|*The Official Star Wars Fact File* 67]] MAN 1-2: Manufacturers - [[Starships of the Galaxy (Saga Edition)\|*Starships of the Galaxy*, Saga Edition]] - *[[The Force Unleashed Campaign Guide]]* - *[[Millennium Falcon Owner's Workshop Manual]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[Enter the Unknown]]* - *[[Suns of Fortune]]* - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - *[[Far Horizons]]* - [[Stay on Target (sourcebook)\|*Stay on Target*]] - *[[Lords of Nal Hutta]]* - *[[Fly Casual]]* - [[Star Wars - The Card Game\|*Star Wars*: The Card Game]] — *[[Chain of Command (Star Wars - The Card Game)\|Chain of Command]]* Card: [Smuggling Freighter](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/rogue-squadron/chain-of-command/smuggling-freighter-r1348)  ([backup link](https://web.archive.org/web/20200926122315/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/rogue-squadron/chain-of-command/smuggling-freighter-r1348)) - *[[Keeping the Peace]]* |
+| - *[[Star Wars Blueprints]]* (Picture only) - *[[The Essential Guide to Vehicles and Vessels]]* - *[[The Secrets of Star Wars - Shadows of the Empire\|The Secrets of Star Wars: Shadows of the Empire]]* - *[[Shadows of the Empire Sourcebook]]* - [[Star Wars - Shadows of the Empire Limited Collector's Edition\|*Star Wars: Shadows of the Empire* Limited Collector's Edition]] - *[[Gamemaster Toolkit - Live-Action Adventures\|Gamemaster Toolkit: Live-Action Adventures]]* - *[[Pirates & Privateers]]* - *[[Stock Ships]]* - *[[The Far Orbit Project]]* - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     "[[Shipbuilding Secrets]]" — [[Star Wars Gamer 1\|*Star Wars Gamer* 1]] - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     "[[A Legacy of Starships]]" — [[Star Wars Gamer 2\|*Star Wars Gamer* 2]] - *[[Living Force Campaign Guide]]* - *[[Starships of the Galaxy]]* - [[The Official Star Wars Fact File 67\|*The Official Star Wars Fact File* 67]] MAN 1-2: Manufacturers - [[Starships of the Galaxy (Saga Edition)\|*Starships of the Galaxy*, Saga Edition]] - *[[The Force Unleashed Campaign Guide]]* - *[[Millennium Falcon Owner's Workshop Manual]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[Enter the Unknown]]* - *[[Suns of Fortune]]* - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - *[[Far Horizons]]* - [[Stay on Target (sourcebook)\|*Stay on Target*]] - *[[Lords of Nal Hutta]]* - *[[Fly Casual]]* - [[Star Wars - The Card Game\|*Star Wars*: The Card Game]] — *[[Chain of Command (Star Wars - The Card Game)\|Chain of Command]]* Card: [Smuggling Freighter](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/rogue-squadron/chain-of-command/smuggling-freighter-r1348)  ([backup link](https://web.archive.org/web/20200926122315/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/rogue-squadron/chain-of-command/smuggling-freighter-r1348)) - *[[Keeping the Peace]]* |
 | --- |
 
 In other languages
@@ -74,5 +74,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/YT-serisi/Legends)
 
 - Related categories:
-- YT-series freighter classes
-- YT-series freighters
+- [[Category - YT-series freighter classes|YT-series freighter classes]]
+- [[Category - YT-series freighters|YT-series freighters]]

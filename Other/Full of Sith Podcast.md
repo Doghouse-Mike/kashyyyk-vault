@@ -1,10 +1,10 @@
 ---
 title: "Full of Sith Podcast"
 source: "https://starwars.fandom.com/wiki/Full_of_Sith_Podcast"
-revision: 15891671
-archived: 2026-12-21
+revision: 15907010
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 tags:
   - fandom/starwars
 ---

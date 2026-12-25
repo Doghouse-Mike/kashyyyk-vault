@@ -5,8 +5,8 @@ aliases:
   - "Florn (planet)"
   - "Tinatorn"
 source: "https://starwars.fandom.com/wiki/Florn/Legends"
-revision: 15767157
-archived: 2026-12-02
+revision: 15909522
+archived: 2026-12-25
 categories:
   - "[[Category - Darth Revan's Sith Empire planets]]"
   - "[[Category - Jungle planets]]"
@@ -84,6 +84,7 @@ The planet was located in the [[Outer Rim Territories - Legends|Outer Rim]]. The
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Dice Ibegon](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/diceibegon.gif) ([backup link](https://web.archive.org/web/20220802101824/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/diceibegon.gif))
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Jabba's Palace Limited]]* Card: [Florn Lamproid](https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/flornlamproid.gif) ([backup link](https://web.archive.org/web/20220801202351/https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/flornlamproid.gif))
 - *[[Star Wars Encyclopedia]]*
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
 - *[[The New Essential Guide to Alien Species]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*

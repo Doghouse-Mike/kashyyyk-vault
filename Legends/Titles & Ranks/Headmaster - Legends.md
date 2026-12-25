@@ -3,8 +3,8 @@ title: "Headmaster/Legends"
 aliases:
   - "Headmaster/Legends"
 source: "https://starwars.fandom.com/wiki/Headmaster/Legends"
-revision: 15402721
-archived: 2026-12-02
+revision: 15907184
+archived: 2026-12-25
 categories:
   - "[[Category - Educational titles]]"
   - "[[Category - Legends articles]]"
@@ -27,3 +27,7 @@ A **Headmaster** was the head of a school or academy. In [[19 BBY - Legends|19 B
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The Princess Leia Diaries]]" — [[Star Wars Tales 11|*Star Wars Tales* 11]] (First mentioned)
+
+## Sources
+
+- *[[Living Force Campaign Guide]]*

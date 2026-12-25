@@ -3,8 +3,8 @@ title: "Cloud/Legends"
 aliases:
   - "Cloud/Legends"
 source: "https://starwars.fandom.com/wiki/Cloud/Legends"
-revision: 15900195
-archived: 2026-12-21
+revision: 15907590
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Weather]]"
@@ -81,6 +81,7 @@ In the [[2001]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars 
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- *[[Living Force Campaign Guide]]*
 - [Raxus Prime](https://web.archive.org/web/20091015123730/http://www.wizards.com/default.asp?x=starwars/article/sw20021024raxus) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20021024raxus) is defunct)
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - *[[Enter the Unknown]]*

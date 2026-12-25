@@ -20,11 +20,12 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (65)
+## Pages in this category (66)
 
 - [[A Long Time Ago (2)|A Long Time Ago....]]
 - [[A Message from the Editor]]
 - [[Action Figure Archive]]
+- [[Afterword]]
 - [[Anchorhead Arcade]]
 - [[Ask Lobot]]
 - [[Bantha Tracks (department)]]

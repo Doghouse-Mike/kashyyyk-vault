@@ -4,8 +4,8 @@ aliases:
   - "Blinking Eyes: Holes"
   - "Holes"
 source: "https://starwars.fandom.com/wiki/Blinking_Eyes:_Holes"
-revision: 15360563
-archived: 2026-12-02
+revision: 15906807
+archived: 2026-12-25
 categories:
   - "[[Category - 2002 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -60,7 +60,7 @@ Events
 
 Locations
 
-| - [[Cularin system - Legends\|Cularin system]]   - [[Cularin - Legends\|Cularin]]     - [[Coraqii valley]]       - [[Ishkik caverns]]     - [[Gadrin]] (Mentioned only)     - [[Hedrett]] (Mentioned only)     - [[Mikish]] (Mentioned only)     - [[Mivaast mountain range]] (Mentioned only)     - [[Soboll]] (Mentioned only)   - [[Termadus]]   - [[Varna Biqua]] (Mentioned only) |
+| - [[Cularin system - Legends\|Cularin system]]   - [[Cularin - Legends\|Cularin]]     - [[Coraqii valley]]       - [[Ishkik Caverns]]     - [[Gadrin]] (Mentioned only)     - [[Hedrett]] (Mentioned only)     - [[Mikish]] (Mentioned only)     - [[Mivaast mountain range]] (Mentioned only)     - [[Soboll]] (Mentioned only)   - [[Termadus]]   - [[Varna Biqua]] (Mentioned only) |
 | --- |
 
 Organizations and titles

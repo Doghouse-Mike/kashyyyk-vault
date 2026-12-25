@@ -3,8 +3,8 @@ title: "Neb Creip/Legends"
 aliases:
   - "Neb Creip/Legends"
 source: "https://starwars.fandom.com/wiki/Neb_Creip/Legends"
-revision: 15814672
-archived: 2026-12-02
+revision: 15908669
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"
@@ -48,6 +48,7 @@ Neb Creip first appeared in the final film of the *[[Star Wars]]* [[Prequel tril
 
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Neb Creip)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 
 ## Notes and references
 

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (151)
+## Pages in this category (152)
 
 - [[Abandoned Kessel temple]]
 - [[Alderbathe Monastery]]
@@ -121,6 +121,7 @@ In other languages
 - [[Temple (Binaros)]]
 - [[Temple (Munto Codru)]]
 - [[Temple Maudit]]
+- [[Temple of Breen]]
 - [[Temple of Central Isopter]]
 - [[Temple of Elujoji]]
 - [[Temple of Illumination]]

@@ -5,12 +5,11 @@ aliases:
   - "Shadow Jedi"
   - "Shadow jedi"
 source: "https://starwars.fandom.com/wiki/Jedi_Shadow"
-revision: 15772835
-archived: 2026-12-02
+revision: 15907185
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi Consulars]]"
-  - "[[Category - Jedi Sentinels]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
+  - "[[Category - Jedi Sentinel specializations]]"
   - "[[Category - Law enforcement ranks]]"
   - "[[Category - Legends articles]]"
 government:
@@ -101,7 +100,7 @@ The Jedi Shadow is also the name of an advanced class for the Jedi Consular clas
 [^TJC-4]: *[[Tales of the Jedi Companion]]*
 [^KotORCG-5]: *[[Knights of the Old Republic Campaign Guide]]*
 [^FanFriday-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [STAR WARS: The Old Republic Fan Friday (August 20, 2010)](https://web.archive.org/web/20101130221303/https://www.swtor.com/news/news-article/20100820-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/news/news-article/20100820-0) is obsolete)
-[^Holonet-7]: [Jedi Consular](https://www.swtor.com/holonet/classes/jedi-consular) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190822222550/https://www.swtor.com/holonet/classes/jedi-consular))
+[^Holonet-7]: [Jedi Consular](https://web.archive.org/web/20190822222550/https://www.swtor.com/holonet/classes/jedi-consular) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/classes/jedi-consular) is defunct)
 
 In other languages
 
@@ -111,4 +110,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Jediskugga)
 
 - Related categories:
-- Jedi Shadows
+- [[Category - Jedi Shadows|Jedi Shadows]]

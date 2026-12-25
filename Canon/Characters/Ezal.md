@@ -1,8 +1,8 @@
 ---
 title: "Ezal"
 source: "https://starwars.fandom.com/wiki/Ezal"
-revision: 15769727
-archived: 2026-12-02
+revision: 15908303
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -17,12 +17,14 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Ezal
+> ![Ezal-THRAPathfinders2|250](https://static.wikia.nocookie.net/starwars/images/7/71/Ezal-THRAPathfinders2.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |
 > | Gender | [[Gender\|Male]][^Pathfinders-4-1] |
 > | Pronouns | She/her[^Pathfinders-1-2] |
-> | Eye color | [[Color\|Black]][^Pathfinders-1-2] |
+> | Eye color | [[Color\|Yellow]][^Pathfinders-1-2] |
 > | Skin color | Green and yellow[^Pathfinders-1-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic]][^Pathfinders-1-2]<br>• A Pathfinder team[^Pathfinders-1-2] |

@@ -3,8 +3,8 @@ title: "Radiation storm"
 aliases:
   - "Radiation belt"
 source: "https://starwars.fandom.com/wiki/Radiation_storm"
-revision: 15793912
-archived: 2026-12-02
+revision: 15907904
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Radiation]]"
@@ -30,6 +30,7 @@ tags:
 - *[[The Essential Guide to Weapons and Technology]]* (as radiation belt)
 - *[[The Essential Guide to Droids]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[Living Force Campaign Guide]]*
 - *[[Starships of the Galaxy]]* (as radiation field)
 
 ## Notes and references

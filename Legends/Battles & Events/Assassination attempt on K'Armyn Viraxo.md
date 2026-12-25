@@ -1,8 +1,8 @@
 ---
 title: "Assassination attempt on K'Armyn Viraxo"
 source: "https://starwars.fandom.com/wiki/Assassination_attempt_on_K'Armyn_Viraxo"
-revision: 15901596
-archived: 2026-12-21
+revision: 15908272
+archived: 2026-12-25
 categories:
   - "[[Category - Assassination attempts]]"
   - "[[Category - Battles in 3 ABY]]"

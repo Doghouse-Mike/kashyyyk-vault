@@ -3,8 +3,8 @@ title: "Dolva Prime system/Legends"
 aliases:
   - "Dolva Prime system/Legends"
 source: "https://starwars.fandom.com/wiki/Dolva_Prime_system/Legends"
-revision: 15075568
-archived: 2026-12-02
+revision: 15908239
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-16]]"
@@ -36,9 +36,16 @@ tags:
 
 The **Dolva Prime system** was a [[Star system - Legends|star system]] located within the [[Mid Rim - Legends|Mid Rim]] region of [[The galaxy - Legends|the galaxy]].[^EAOC-1]
 
+## Appearances
+
+- *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]* (First appearance)
+
 ## Sources
 
-- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First pictured)
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First identified as Dolva Prime system)
 
 ## Notes and references
 

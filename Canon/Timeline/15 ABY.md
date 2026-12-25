@@ -1,8 +1,8 @@
 ---
 title: "15 ABY"
 source: "https://starwars.fandom.com/wiki/15_ABY"
-revision: 15796690
-archived: 2026-12-02
+revision: 15909073
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Years in the New Republic Era]]"
@@ -28,7 +28,7 @@ tags:
 
 - [[Luke Skywalker]] begins [[Jedi training (2)|training]] his nephew [[Ben Solo]] in the ways of the [[Jedi]].[^Timelines-1]
 - The [[Jedi Order]] is restored.[^Timelines-1]
-- [[Kadara Calrissian]] is abducted by the [[First Order]].[^Timelines-1]
+- [[Kadara Calrissian]] is abducted by the Imperial Remnant that will become the [[First Order]].[^Timelines-1]
 
 ## Births
 

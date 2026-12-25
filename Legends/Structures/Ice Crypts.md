@@ -1,8 +1,8 @@
 ---
 title: "Ice Crypts"
 source: "https://starwars.fandom.com/wiki/Ice_Crypts"
-revision: 15559204
-archived: 2026-12-02
+revision: 15908961
+archived: 2026-12-25
 categories:
   - "[[Category - Coruscant monuments]]"
   - "[[Category - Legends articles]]"
@@ -32,7 +32,7 @@ In [[10,000 BBY]], the historian [[Vicendi]] included the Ice Crypts in his list
 
 While the crypts were open to the public in the time of the [[Galactic Republic - Legends|Galactic Republic]], the [[Galactic Empire - Legends|Galactic Empire]] restricted them in an effort to suppress information on pre-Republic civilizations. The temperature was maintained to keep the tunnels from melting, and tourists were prevented from entering the chambers themselves. Some curators claimed to have heard ghostly voices at night reciting the chant "[[Duel of the Fates|*korah mahtah*]]."[^core-1]
 
-Eventually the Crypts were reopened for the public by [[43 ABY]].[^Date-3]
+The Crypts were reopened for the public by [[43 ABY]].[^Date-3]
 
 ## Appearances
 

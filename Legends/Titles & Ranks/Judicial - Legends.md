@@ -4,10 +4,10 @@ aliases:
   - "Judicial/Legends"
   - "Republic Judiciaries"
 source: "https://starwars.fandom.com/wiki/Judicial/Legends"
-revision: 15773418
-archived: 2026-12-02
+revision: 15907105
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Law enforcement ranks]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Judicial]]"
@@ -81,4 +81,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Judicial)
 
 - Related categories:
-- Judicial Department personnel
+- [[Category - Judicial Department personnel|Judicial Department personnel]]

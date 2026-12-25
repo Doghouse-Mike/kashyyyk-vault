@@ -4,8 +4,8 @@ aliases:
   - "Vine/Legends"
   - "Dendroid vine"
 source: "https://starwars.fandom.com/wiki/Vine/Legends"
-revision: 15904694
-archived: 2026-12-21
+revision: 15906694
+archived: 2026-12-25
 categories:
   - "[[Category - Botanical classifications]]"
   - "[[Category - Legends articles]]"
@@ -35,6 +35,7 @@ tags:
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

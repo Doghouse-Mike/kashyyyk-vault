@@ -1,8 +1,8 @@
 ---
 title: "Chris Bunn"
 source: "https://starwars.fandom.com/wiki/Chris_Bunn"
-revision: 15861604
-archived: 2026-12-02
+revision: 15907056
+archived: 2026-12-25
 categories:
   - "[[Category - Star Wars - Episode IV A New Hope actors]]"
 kind: "People"

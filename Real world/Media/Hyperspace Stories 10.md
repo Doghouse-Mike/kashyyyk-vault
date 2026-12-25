@@ -1,8 +1,8 @@
 ---
 title: "Hyperspace Stories 10"
 source: "https://starwars.fandom.com/wiki/Hyperspace_Stories_10"
-revision: 15870251
-archived: 2026-12-02
+revision: 15906892
+archived: 2026-12-25
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -19,6 +19,7 @@ tags:
 > | **Attribution information** | |
 > | Writer | [[Michael Moreci]][^Dark-Horse-1] |
 > | Penciller | [[Riccardo Facinni]][^Dark-Horse-1] |
+> | Letterer | • [[Tyler Smith]]<br>• [[Jimmy Betancourt]] |
 > | Colorist | [[Nicola Righi]] |
 > | Cover artist | [[Tom Fowler]][^Dark-Horse-1] |
 > | **Publication information** | |

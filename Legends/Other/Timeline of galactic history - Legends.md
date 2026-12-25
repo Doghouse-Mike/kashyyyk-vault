@@ -9,8 +9,8 @@ aliases:
   - "History of The Galaxy"
   - "History of the galaxy"
 source: "https://starwars.fandom.com/wiki/Timeline_of_galactic_history/Legends"
-revision: 15905277
-archived: 2026-12-21
+revision: 15907453
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Timelines]]"
@@ -1198,12 +1198,14 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - Following a HK-01 coded signal, the droids turned on their owners, starting to behave in a violent and unpredictable fashion in what will be known as the [[Great Droid Revolution]]. Legions of Juggernaut war droids indiscriminately killed organics, giving rise to fear in sentients across the galaxy. Battle droids invade and subjugate entire planets of the Republic, allowing the assassin droid to seize power on Coruscant and thousands of other worlds.
   - After the initial onslaught, armament designers develop ion weapons that allowed the Republic forces to push back HK-01's droid armies. Eventually, the Republic and members of the Jedi Order trace the signal that HK-01 is using to orchestrate the droid uprising. Three months after the beginning of the Great Droid Revolution, a Jedi team follow the signal to HK-01's location and destroys him, thereby returning the affected droids to their original programming.[^Warfare-48]
 - [[4009 BBY]]
-  - The [[Systino]] crime syndicate discovers the planet [[244Core|Sraato]], a world rich in valuable natural resources. The Systino syndicate dominates most of the criminal activity in the sector for the next two hundred years.[^Unknown-Regions-28]
-- [[4008 BBY]]
-  - The Jedi [[Jev Sunrider]] dies on [[Krayiss II]].[^116]
+  - The [[Systino]] Crime Syndicate stumbles across the uncharted world of [[244Core]], rich in valuable natural resources. Recognizing the wealth and advantages the planet can bring them, the Systino ship hundreds of slaves to the planet to open mines on the southern continent, where a large deposit of precious metals, crystals and gems are located. Backed by this secret treasury world, they named it Sraato or "center of wealth", and expand their syndicate's reach dramatically through bribery, corruption, and the purchase of better ships and weapons. They will dominate most of the criminal activity in the sector for the next two hundred years.[^Unknown-Regions-28]
+- Prior to [[4008 BBY]]
+  - The Jedi Master [[Jev Sunrider]] is appointed as the [[Jedi Watchman - Legends|Watchman]] of the [[Darada system - Legends|Darada system]], and establishes his [[Sunrider family|family's]] home within the system, on the planet [[Darada]]. There, Jev is present for much of the childhood of his grandson, [[Andur Sunrider]]. Throughout Andur's early life, Jev teaches his grandson about the history and lore of the Jedi Order. Due to his grandfather's teachings, Andur makes the decision early on to walk the path of a Jedi.[^Tales-Companion-105]
+- 4008 BBY
+  - Jev and three other Jedi Masters depart from Darada and set course for the nearby star system of [[Krayiss II|Krayiss Two]]. There, they discover a growing dark side force, and the mission ultimately results in the deaths of all four Jedi.[^116]
 - [[4007 BBY]]
-  - The [[Quesaya Border Conflict]] erupts, and the Republic rocket-jumpers play a role in ending the conflict.[^Galaxy-at-War-62]
   - Jev Sunrider's Force ghost appears to his grandson [[Andur Sunrider]] on [[Darada]] and warns him that he will play an important part in the coming war.[^Tales-Companion-105]
+  - The [[Quesaya Border Conflict]] takes place in the vicinity of the [[Quesaya system - Legends|Quesaya system]], situated near the edge of the territory that is well-explored by the Republic. The conflict sees the participation of the Republic's [[Rocket-Jumper Elite Advance Unit]].[^Galaxy-at-War-62]
 - [[4004 BBY]]
   - The Jedi Master [[Thon]] takes on [[Oss Wilum]] as his Padawan on [[Ambria - Legends|Ambria]].[^Tales-4-117]
 - [[4003 BBY]]

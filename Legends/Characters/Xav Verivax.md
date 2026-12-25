@@ -3,8 +3,8 @@ title: "Xav Verivax"
 aliases:
   - "Xav"
 source: "https://starwars.fandom.com/wiki/Xav_Verivax"
-revision: 15809378
-archived: 2026-12-03
+revision: 15906672
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin asteroid belt residents]]"
   - "[[Category - Humans]]"
@@ -12,8 +12,6 @@ categories:
   - "[[Category - Males]]"
   - "[[Category - Military personnel]]"
   - "[[Category - Pilots]]"
-homeworld:
-  - "[[Cularin system - Legends]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -22,11 +20,10 @@ tags:
 > [!infobox|character] Xav Verivax
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Homeworld | [[Cularin system - Legends\|Cularin system]] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Human - Legends\|Human]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Organization]] |
 
@@ -34,7 +31,7 @@ tags:
 
 ## Biography
 
-As of [[33 BBY - Legends|33 BBY]], Xav Verivax lived in the [[Cularin asteroid belt]]. He claimed that he lived there because he liked his privacy. Retired from military service, Verivax would make runs within the system when he felt like it, but did not seem to need credits.[^LFC-1]
+As of [[33 BBY - Legends|33 BBY]], Xav Verivax lived in the [[Cularin asteroid belt]]. He claimed that he lived there because he liked his privacy. Retired from military service, Verivax would make runs within the system when he felt like it, but did not seem to need credits.[^LFCG-1]
 
 Verivax was the captain and sole crewmember of a modified freighter, *[[Triple Trouble]]*, which he piloted like a hotshot. As his passengers were prone to suffer [[Motion sickness|shipsickness]], the safety harnesses in their seats had been extra-reinforced. Although the *Trouble* was very suitable for smuggling, with difficult-to-find panels, Verivax only smuggled sporadically.[^MW-2]
 
@@ -48,11 +45,11 @@ Verivax attended to the [[SoroSuub Anniversary celebration, 31 BBY]] in [[Tolea 
 
 ## Personality and traits
 
-Verivax was a handsome man with fair hair and well-tanned skin. He carried himself with a jaunty attitude, and had very expressive eyes. He also had an annoying air of playful superiority about him, but people put up with it. He had been challenged to duels a few times, and had never lost. He was ruthlessly efficient in combat, but quickly reclaimed his normal manner afterward.[^LFC-1]
+Verivax was a handsome man with fair hair and well-tanned skin. He carried himself with a jaunty attitude, and had very expressive eyes. He also had an annoying air of playful superiority about him, but people put up with it. He had been challenged to duels a few times, and had never lost. He was ruthlessly efficient in combat, but quickly reclaimed his normal manner afterward.[^LFCG-1]
 
 Verivax was considered vain and brash, although his piloting skills were on par with his claims. He was also a ladies' man who claimed to have lived more than one interesting anecdote in a [[Coruscant - Legends|Coruscant]] bar with three girls and the same time.[^MW-2]
 
-Xav Verivax was known to mix with the cream of society in [[Tolea Biqua]] or the [[Platform city|platform cities]] of [[Cularin - Legends|Cularin]]. He often did outrageous things, and even his friends did not understand him, but no one dared defy him.[^LFC-1]
+Xav Verivax was known to mix with the cream of society in [[Tolea Biqua]] or the [[Platform city|platform cities]] of [[Cularin - Legends|Cularin]]. He often did outrageous things, and even his friends did not understand him, but no one dared defy him.[^LFCG-1]
 
 ## Behind the scenes
 
@@ -78,6 +75,6 @@ In the adventure "[[Between the Worlds - MidWorld|Between the Worlds: MidWorld]]
 
 ## Notes and references
 
-[^LFC-1]: *[[Living Force Campaign Guide]]*
+[^LFCG-1]: *[[Living Force Campaign Guide]]*
 [^MW-2]: "[[Between the Worlds - MidWorld|Between the Worlds: MidWorld]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^BW-3]: "[[Blown Away]]" (as described in [Transmissions From the Living Force Campaign](https://web.archive.org/web/20021218152817/www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010927b_transmissions&c=swlfc) on the [Way back machine](https://en.wikipedia.org/wiki/Internet_Archive#Wayback_machine))

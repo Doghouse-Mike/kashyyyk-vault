@@ -4,8 +4,8 @@ aliases:
   - "Galaxy of Fear: City of the Dead"
   - "City of the Dead"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_City_of_the_Dead"
-revision: 15786486
-archived: 2026-12-02
+revision: 15909154
+archived: 2026-12-25
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -155,7 +155,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Galactic Basic Standard - Legends\|Basic]] - [[Burial - Legends\|Burial]] - [[Capabara plant]] (First mentioned) - [[Cryptberry]] (First appearance) - [[Curse of Sycorax]] (First mentioned) - [[Death - Legends\|Death]] - [[Dream - Legends\|Dream]] - [[Egoa tree]] (First mentioned) - [[Fire - Legends\|Fire]] - [[Funeral - Legends\|Funeral]] - [[Hologym]] (First mentioned) - [[May the Force be with you - Legends\|May the Force be with you]] - [[Necropolitan language]] - [[Oxygen - Legends\|Oxygen]] - [[Plasma - Legends\|Plasma]] - [[Reanimation serum]] - [[The Force - Legends\|The Force]] (Mentioned only) - [[Torture - Legends\|Torture]] (Mentioned only) - [[Touchball]] (First mentioned) - [[Viewscreen - Legends\|Viewscreen]] |
+| - [[Galactic Basic Standard - Legends\|Basic]] - [[Burial - Legends\|Burial]] - [[Capabara plant]] (First mentioned) - [[Cryptberry]] (First appearance) - [[Curse of Sycorax]] (First mentioned) - [[Death - Legends\|Death]] - [[Dream - Legends\|Dream]] - [[Egoa tree]] (First mentioned) - [[Fire - Legends\|Fire]] - [[Funeral - Legends\|Funeral]] - [[Hologym]] (First mentioned) - [[May the Force be with you - Legends\|May the Force be with you]] - [[Necropolitan language]] - [[Oxygen - Legends\|Oxygen]] - [[Plasma - Legends\|Plasma]] - [[Reanimation serum]] - [[Skeleton - Legends\|Skeleton]]   - [[Bone - Legends\|Bone]] - [[The Force - Legends\|The Force]] (Mentioned only) - [[Torture - Legends\|Torture]] (Mentioned only) - [[Touchball]] (First mentioned) - [[Viewscreen - Legends\|Viewscreen]] |
 | --- |
 
 ## Notes and references

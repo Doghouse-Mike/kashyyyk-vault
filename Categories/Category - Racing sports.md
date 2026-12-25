@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (45)
 
 - [[All Aces Battle Royale]]
 - [[Asteroid slalom]]
@@ -34,6 +34,7 @@ In other languages
 - [[Crestracing]]
 - [[Dragon Void Run]]
 - [[Drainsweeper - Legends|Drainsweeper/Legends]]
+- [[Eskaron Games]]
 - [[Fathier racing]]
 - [[Gauntlet (challenge)]]
 - [[Gunfa race]]

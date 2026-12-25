@@ -1,8 +1,8 @@
 ---
 title: "Odona"
 source: "https://starwars.fandom.com/wiki/Odona"
-revision: 15715034
-archived: 2026-12-02
+revision: 15908665
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square Q-17]]"
@@ -59,7 +59,7 @@ tags:
 > | **Societal information** | |
 > | Major exports | [[Cordaxian ore]][^Annual-3-3] |
 
-**Odona** was a remote, harsh, rocky [[Planet|planet]] located in the[^Annual-3-3] [[Outer Rim Territories]].[^Galaxy-Map-1] Much of the planet was also covered by [[Ocean|seas]]. Underneath ruins depicting four-armed warriors, Odona had networks of tunnels and secret alcoves that [[Pirate|pirates]] and [[Smuggler|smugglers]] used to avoid the [[Galactic Empire]].
+**Odona** was a remote, harsh, rocky [[Planet|planet]] located in the[^Annual-3-3] [[Outer Rim Territories]].[^Galaxy-Map-1] Much of the planet was also covered by [[Ocean|seas]]. Underneath ruins depicting four-armed warriors, Odona had networks of tunnels and secret alcoves that [[Pirate|pirates]] and [[Smuggler|smugglers]] used to avoid the [[Galactic Empire]].[^Annual-3-3]
 
 While looking for a new base for the [[Alliance to Restore the Republic|Rebel Alliance]] after the [[Battle of Yavin]], [[Han Solo]] and [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] [[Mission to Odona|traveled to Odona]]. They nearly froze to death during a severe snowstorm; the vengeful [[Nikto]] named [[Frax]] froze solid while attempting to shoot Organa.[^Annual-3-3]
 

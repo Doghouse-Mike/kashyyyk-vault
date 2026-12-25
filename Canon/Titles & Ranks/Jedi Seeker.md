@@ -3,11 +3,11 @@ title: "Jedi Seeker"
 aliases:
   - "Seeker (Exploration Corps)"
 source: "https://starwars.fandom.com/wiki/Jedi_Seeker"
-revision: 15492589
-archived: 2026-12-02
+revision: 15907202
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi culture]]"
+  - "[[Category - Jedi specializations]]"
 counterpart: "[[Jedi Seeker - Legends]]"
 continuity: "Canon"
 kind: "Titles & Ranks"

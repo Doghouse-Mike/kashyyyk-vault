@@ -6,10 +6,10 @@ aliases:
   - "Never Tell Me The Odds"
   - "Ryan McGee"
 source: "https://starwars.fandom.com/wiki/ESPN_Presents:_Never_Tell_Me_The_Odds"
-revision: 15761589
-archived: 2026-12-02
+revision: 15907004
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 kind: "Media"
 tags:
   - fandom/starwars

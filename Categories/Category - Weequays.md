@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (221)
+## Pages in this category (222)
 
 - [[Adazian Liebke]]
 - [[Ak-Buz]]
@@ -111,6 +111,7 @@ In other languages
 - [[Kiera Swan]]
 - [[Kiera Swan - Legends|Kiera Swan/Legends]]
 - [[Korana]]
+- [[Korta Bruk]]
 - [[Kos Niemz]]
 - [[Kossex]]
 - [[Krel Thak]]

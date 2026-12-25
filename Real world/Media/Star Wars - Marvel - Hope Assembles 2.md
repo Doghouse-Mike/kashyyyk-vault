@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 2"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_2"
-revision: 15873363
-archived: 2026-12-03
+revision: 15908418
+archived: 2026-12-25
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -77,7 +77,7 @@ Solicit Black History Month variant cover by [[Chris Allen]]
 
 Characters
 
-| - [[Landonis Balthazar Calrissian]] (Variant cover only)[^Solicit-2] - [[Chewbacca]][^Solicit-2] - Doctor Doom[^Solicit-2] - [[Finn]] (Variant cover only)[^Solicit-2] - Ms. Marvel[^Solicit-2] - Peter Parker "Spider-Man"[^Solicit-2] - Reed Richards[^Solicit-2] - Steve Rogers "Captain America" (Variant cover only)[^Solicit-2] - [[Luke Skywalker]][^Solicit-2] - [[Han Solo]][^Solicit-2] - [[Keeve Trennis]] (Variant cover only)[^Solicit-2] - [[Mace Windu]] (Variant cover only)[^Solicit-2] - [[Anakin Skywalker\|Darth Vader]][^Solicit-2] |
+| - [[Landonis Balthazar Calrissian]] (Variant cover only)[^Solicit-2] - [[Chewbacca]][^Solicit-2] - Doctor Doom[^Solicit-2] - [[Finn]] (Variant cover only)[^Solicit-2] - Ms. Marvel[^Solicit-2] - [[Peter Parker]] "Spider-Man"[^Solicit-2] - Professor X[^Solicit-2] - Reed Richards[^Solicit-2] - [[Rocket (disambiguation)\|Rocket]][^Solicit-2] - Steve Rogers "Captain America" (Variant cover only)[^Solicit-2] - [[Luke Skywalker]][^Solicit-2] - [[Han Solo]][^Solicit-2] - [[Keeve Trennis]] (Variant cover only)[^Solicit-2] - [[Mace Windu]] (Variant cover only)[^Solicit-2] - [[Anakin Skywalker\|Darth Vader]][^Solicit-2] |
 | --- |
 
 Events
@@ -92,7 +92,7 @@ Locations
 
 Organizations and titles
 
-| - Avengers[^Solicit-2] - [[Chewbacca's family]][^Solicit-2] - Fantastic Four[^Solicit-2] - [[Galactic Empire]][^Solicit-2]   - [[Imperial Military]][^Solicit-2]     - [[Imperial Army]][^Solicit-2]       - [[Stormtrooper Corps]][^Solicit-2]         - [[Stormtrooper]][^Solicit-2] - [[Pilot]][^Solicit-2] - [[Sith]][^Solicit-2]   - [[Dark Lord of the Sith]][^Solicit-2]   - [[Darth]][^Solicit-2]   - [[Sith apprentice]][^Solicit-2]   - [[Sith Lord]][^Solicit-2] - [[Skywalker family]][^Solicit-2] - [[Smuggler]][^Solicit-2] - [[Solo family]][^Solicit-2] |
+| - Avengers[^Solicit-2] - [[Chewbacca's family]][^Solicit-2] - Fantastic Four[^Solicit-2] - [[Galactic Empire]][^Solicit-2]   - [[Imperial Military]][^Solicit-2]     - [[Imperial Army]][^Solicit-2]       - [[Stormtrooper Corps]][^Solicit-2]         - [[Stormtrooper]][^Solicit-2] - [[Pilot]][^Solicit-2] - [[Professor]][^Solicit-2] - [[Sith]][^Solicit-2]   - [[Dark Lord of the Sith]][^Solicit-2]   - [[Darth]][^Solicit-2]   - [[Sith apprentice]][^Solicit-2]   - [[Sith Lord]][^Solicit-2] - [[Skywalker family]][^Solicit-2] - [[Smuggler]][^Solicit-2] - [[Solo family]][^Solicit-2] |
 | --- |
 
 Sentient species

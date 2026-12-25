@@ -3,8 +3,8 @@ title: "Jeremoch Colton/Legends"
 aliases:
   - "Jeremoch Colton/Legends"
 source: "https://starwars.fandom.com/wiki/Jeremoch_Colton/Legends"
-revision: 15901343
-archived: 2026-12-21
+revision: 15908715
+archived: 2026-12-25
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Educators]]"
@@ -78,6 +78,7 @@ The name Colton Antilles is given for Raymus Antilles in some sources, leading s
    "[[Prequel Update]]" — [[Star Wars Insider 79|*Star Wars Insider* 79]]
 - [*Sith* Snapshots: Colton's Orders](https://web.archive.org/web/20050923233606/https://www.starwars.com/episode-iii/explore/sithsnap/2005/08/sithsnap20050825.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/08/sithsnap20050825.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

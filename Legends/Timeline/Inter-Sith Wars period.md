@@ -3,18 +3,18 @@ title: "Inter-Sith Wars period"
 aliases:
   - "Inter-Sith Wars Period"
 source: "https://starwars.fandom.com/wiki/Inter-Sith_Wars_period"
-revision: 15771503
-archived: 2026-12-02
+revision: 15908260
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Time periods]]"
-counterpart: "[[Old Republic-era]]"
+counterpart: "[[Age of the Old Republic]]"
 continuity: "Legends"
 kind: "Timeline"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Old Republic-era|Canon]]
+**Other version:** [[Age of the Old Republic|Canon]]
 
 > [!infobox|year] Inter-Sith Wars period
 > ![TreatyofCoruscantborders|250](https://static.wikia.nocookie.net/starwars/images/2/21/TreatyofCoruscantborders.jpg/revision/latest/scale-to-width-down/800)
@@ -217,7 +217,7 @@ This **historical period** occurred between the events of the [[Old Sith Wars]] 
 [^torfaq-11]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [How does Star Wars: The Old Republic relate to Star Wars: Knights of the Old Republic?](https://www.swtor.com/info/faq#356) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20230701093813/https://www.swtor.com/info/faq#356))
 [^GB-12]: *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 
-| Inter–Sith Wars period · ( · 3950 BBY · – · 2000 BBY · ) · Galactic timeline · Previous: · Old Sith Wars · ( · 4000 · – · 3950 BBY · ) · Next: · Draggulch Period · ( · 2000 · – · 1000 BBY · ) · Years of the Inter–Sith Wars period · 3950 BBY · · · 3946 BBY · · · 3900 BBY · · · 3840 BBY · · · 3838 BBY · · · 3809 BBY · 3758 BBY · · · 3756 BBY · · · 3749 BBY · · · 3743 BBY · · · 3732 BBY · 3716 BBY · · · 3712 BBY · · · 3708 BBY · · · 3707 BBY · · · 3705 BBY · · · 3704 BBY · 3703 BBY · · · 3702 BBY · · · 3701 BBY · · · 3700 BBY · · · 3699 BBY · · · 3697 BBY · 3696 BBY · · · 3695 BBY · · · 3694 BBY · · · 3693 BBY · · · 3692 BBY · · · 3691 BBY · 3688 BBY · · · 3685 BBY · · · 3683 BBY · · · 3682 BBY · · · 3681 BBY · Great Galactic War · 3681 BBY · · · 3680 BBY · · · 3678 BBY · · · 3677 BBY · · · 3676 BBY · · · 3675 BBY · 3674 BBY · · · 3673 BBY · · · 3672 BBY · · · 3671 BBY · · · 3670 BBY · · · 3669 BBY · 3668 BBY · · · 3667 BBY · 3666 BBY · · · 3665 BBY · · · 3664 BBY · · · 3663 BBY · 3662 BBY · · · 3661 BBY · · · 3660 BBY · · · 3659 BBY · · · 3658 BBY · · · 3657 BBY · 3655 BBY · · · 3654 BBY · · · 3653 BBY · Cold War · 3653 BBY · · · 3651 BBY · · · 3650 BBY · · · 3649 BBY · · · 3648 BBY · · · 3647 BBY · 3646 BBY · · · 3645 BBY · · · 3644 BBY · · · 3643 BBY · · · 3642 BBY · · · 3641 BBY · Galactic War · 3641 BBY · · · 3640 BBY · · · 3639 BBY · · · 3638 BBY · · · 3637 BBY · · · 3636 BBY · Eternal Empire conquest · 3636 BBY · · · 3634 BBY · · · 3633 BBY · · · 3632 BBY · War against Zakuul · 3631 BBY · · · 3630 BBY · War on Iokath · 3629 BBY · Third Galactic War · 3628 BBY · · · 3627 BBY · · · 3626 BBY · · · 3625 BBY · · · 3624 BBY · · · 3623 BBY · 3622 BBY · · · 3621 BBY · 3522 BBY · · · 3500 BBY · · · 3400 BBY · · · 3350 BBY · · · 3300 BBY · · · 3200 BBY · 3100 BBY · · · 3060 BBY · · · 3053 BBY · · · 3025 BBY · · · 3024 BBY · · · 3019 BBY · 3017 BBY · · · 3000 BBY · · · 2996 BBY · · · 2992 BBY · · · 2989 BBY · · · 2985 BBY · 2980 BBY · · · 2978 BBY · · · 2975 BBY · · · 2974 BBY · · · 2900 BBY · · · 2700 BBY · 2510 BBY · · · 2500 BBY · · · 2367 BBY · · · 2320 BBY · · · 2219 BBY · · · 2203 BBY · 2200 BBY · · · 2132 BBY · · · 2032 BBY · · · 2000 BBY | |
+| Inter–Sith Wars period · ( · 3950 BBY · – · 2000 BBY · ) · Galactic timeline · Previous: · Old Sith Wars · ( · 4000 · – · 3950 BBY · ) · Next: · Draggulch Period · ( · 2000 · – · 1000 BBY · ) · Years of the Inter–Sith Wars period · 3950 BBY · · · 3946 BBY · · · 3900 BBY · · · 3840 BBY · · · 3838 BBY · · · 3809 BBY · 3758 BBY · · · 3756 BBY · · · 3749 BBY · · · 3743 BBY · · · 3732 BBY · 3716 BBY · · · 3712 BBY · · · 3708 BBY · · · 3707 BBY · · · 3705 BBY · · · 3704 BBY · 3703 BBY · · · 3702 BBY · · · 3701 BBY · · · 3700 BBY · · · 3699 BBY · · · 3697 BBY · 3696 BBY · · · 3695 BBY · · · 3694 BBY · · · 3693 BBY · · · 3692 BBY · · · 3691 BBY · 3688 BBY · · · 3685 BBY · · · 3683 BBY · · · 3682 BBY · · · 3681 BBY · Great Galactic War · 3681 BBY · · · 3680 BBY · · · 3678 BBY · · · 3677 BBY · · · 3676 BBY · · · 3675 BBY · 3674 BBY · · · 3673 BBY · · · 3672 BBY · · · 3671 BBY · · · 3670 BBY · · · 3669 BBY · 3668 BBY · · · 3667 BBY · 3666 BBY · · · 3665 BBY · · · 3664 BBY · · · 3663 BBY · 3662 BBY · · · 3661 BBY · · · 3660 BBY · · · 3659 BBY · · · 3658 BBY · · · 3657 BBY · 3655 BBY · · · 3654 BBY · · · 3653 BBY · Cold War · 3653 BBY · · · 3651 BBY · · · 3650 BBY · · · 3649 BBY · · · 3648 BBY · · · 3647 BBY · 3646 BBY · · · 3645 BBY · · · 3644 BBY · · · 3643 BBY · · · 3642 BBY · · · 3641 BBY · Galactic War · 3641 BBY · · · 3640 BBY · · · 3639 BBY · · · 3638 BBY · · · 3637 BBY · · · 3636 BBY · Eternal Empire conquest · 3636 BBY · · · 3634 BBY · · · 3633 BBY · · · 3632 BBY · War against Zakuul · 3631 BBY · · · 3630 BBY · War on Iokath · 3629 BBY · Third Galactic War · 3628 BBY · · · 3627 BBY · · · 3626 BBY · · · 3625 BBY · · · 3624 BBY · · · 3623 BBY · 3622 BBY · 3522 BBY · · · 3500 BBY · · · 3400 BBY · · · 3350 BBY · · · 3300 BBY · · · 3200 BBY · 3100 BBY · · · 3060 BBY · · · 3053 BBY · · · 3025 BBY · · · 3024 BBY · · · 3019 BBY · 3017 BBY · · · 3000 BBY · · · 2996 BBY · · · 2992 BBY · · · 2989 BBY · · · 2985 BBY · 2980 BBY · · · 2978 BBY · · · 2975 BBY · · · 2974 BBY · · · 2900 BBY · · · 2700 BBY · 2510 BBY · · · 2500 BBY · · · 2367 BBY · · · 2320 BBY · · · 2219 BBY · · · 2203 BBY · 2200 BBY · · · 2132 BBY · · · 2032 BBY · · · 2000 BBY | |
 | --- | --- |
 |  | \[Source\] |
 
@@ -228,5 +228,5 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Per%C3%ADodo_Inter-Guerras_Sith)
 
 - Related categories:
-- Events during the inter-Sith Wars period
-- Years in the inter-Sith Wars period
+- [[Category - Events during the inter-Sith Wars period|Events during the inter-Sith Wars period]]
+- [[Category - Years in the inter-Sith Wars period|Years in the inter-Sith Wars period]]

@@ -1,8 +1,8 @@
 ---
 title: "Kodom"
 source: "https://starwars.fandom.com/wiki/Kodom"
-revision: 13932960
-archived: 2026-12-02
+revision: 15907953
+archived: 2026-12-25
 categories:
   - "[[Category - Gormak]]"
   - "[[Category - Legends articles]]"
@@ -36,3 +36,7 @@ tags:
 ## Notes and references
 
 [^TOR-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Old Wounds" on [[Voss]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Kodom)

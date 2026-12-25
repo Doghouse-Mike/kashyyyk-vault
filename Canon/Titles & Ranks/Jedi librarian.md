@@ -1,11 +1,11 @@
 ---
 title: "Jedi librarian"
 source: "https://starwars.fandom.com/wiki/Jedi_librarian"
-revision: 15711810
-archived: 2026-12-02
+revision: 15907156
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Stubs]]"
 counterpart: "[[Jedi librarian - Legends]]"
 continuity: "Canon"

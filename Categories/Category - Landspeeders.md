@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [[Betty (landspeeder)]]
 - [[Deak's landspeeder]]
@@ -33,6 +33,7 @@ In other languages
 - [[Indigo One]]
 - [[Indigo Three]]
 - [[Indigo Two]]
+- [[Janu Coin's landspeeder]]
 - [[Jost Ellon's landspeeder]]
 - [[Kestar Bool's landspeeder]]
 - [[Luke Skywalker's X-34 landspeeder]]

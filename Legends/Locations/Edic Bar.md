@@ -1,8 +1,8 @@
 ---
 title: "Edic Bar"
 source: "https://starwars.fandom.com/wiki/Edic_Bar"
-revision: 15676561
-archived: 2026-12-02
+revision: 15908938
+archived: 2026-12-25
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Genarius locations]]"
@@ -17,7 +17,7 @@ tags:
 > ―[[Miim Te'Suub]] in a speech to his workers on the first day of production of the G-59
 >
 
-**Edic Bar** was a floating [[City - Legends|city]] on the [[Gas giant - Legends|gas giant]] of [[Genarius]] constructed and run by [[SoroSuub Corporation - Legends|SoroSuub Corporation]]. SoroSuub was one of the companies that the [[Metatheran Cartel]] invited into the [[Cularin system - Legends|Cularin system]] in [[32 BBY - Legends|32 BBY]] in a move to help end the [[Trade Federation - Legends|Trade Federation's]] control of Cularin's trade. SoroSuub financed Edic Bar's construction soon thereafter and became the leading corporate interest in the city, and arguably in the system.[^LFC-1]
+**Edic Bar** was a [[Floating city (2)|floating city]] on the [[Gas giant - Legends|gas giant]] of [[Genarius]] constructed and run by [[SoroSuub Corporation - Legends|SoroSuub Corporation]]. SoroSuub was one of the companies that the [[Metatheran Cartel]] invited into the [[Cularin system - Legends|Cularin system]] in [[32 BBY - Legends|32 BBY]] in a move to help end the [[Trade Federation - Legends|Trade Federation's]] control of Cularin's trade. SoroSuub financed Edic Bar's construction soon thereafter and became the leading corporate interest in the [[City - Legends|city]], and arguably in the system.[^LFC-1]
 
 Edic Bar was a beautiful city of soaring towers and sharp angles, with the towers arranged to allow the best possible view of traffic within and around the city. The city was also a model of efficiency, with thoroughfares which expedited the movement of product within the city. The docking ports were laid out so that SoroSuub could deal with companies without other competitors learning about the business transactions.[^LFC-1]
 

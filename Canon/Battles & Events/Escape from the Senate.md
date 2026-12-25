@@ -1,8 +1,8 @@
 ---
 title: "Escape from the Senate"
 source: "https://starwars.fandom.com/wiki/Escape_from_the_Senate"
-revision: 15812188
-archived: 2026-12-02
+revision: 15909143
+archived: 2026-12-25
 categories:
   - "[[Category - Battles in 2 BBY]]"
   - "[[Category - Battles of the Senate]]"
@@ -179,11 +179,28 @@ Before the release of *Andor*,[^ChangedSpeech-23] the reference book *[[Star War
 ## Sources
 
 - *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* (First mentioned)
+- ![Recon|45](https://static.wikia.nocookie.net/starwars/images/4/45/Recon.png/revision/latest/scale-to-width-down/800)
+
+   [[Rebels Recon]] [#3.18: Inside "Secret Cargo" | Star Wars Rebels](https://www.youtube.com/watch?v=6Ez3y6BZGrk) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200303020036/https://www.youtube.com/watch?v=6Ez3y6BZGrk)) ([Posted on StarWars.com](https://web.archive.org/web/20200221144805/https://www.starwars.com/video/rebels-recon-inside-secret-cargo)) (Indirect mention only)
 - *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 - *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*
 - *[[Star Wars - Timelines|Star Wars: Timelines]]*
+- ["Welcome to the Rebellion" Episode Guide | Andor A Star Wars Story](https://www.starwars.com/series/andor/season-2-episode-9-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250507153705/https://www.starwars.com/series/andor/season-2-episode-9-episode-guide))
+- *[[Andor Declassified]]*: [Star Wars](https://www.youtube.com/watch?v=mMpuXaJgD7Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250507011215/https://www.youtube.com/watch?v=mMpuXaJgD7Y)) ([Posted on StarWars.com](https://web.archive.org/web/20250516184835/https://www.starwars.com/video/star-wars-andor-season-2-declassified))
+- [*Andor* Explained: Episodes 7-9 - "Messenger", "Who Are You?", and "Welcome to the Rebellion"](https://www.starwars.com/news/andor-season-2-episodes-7-8-9) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250507143159/https://www.starwars.com/news/andor-season-2-episodes-7-8-9))
+- [Secrets from the Set of *Andor* Season 2: Week 3 Trivia](https://www.starwars.com/news/andor-trivia-guide-week-3) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250507143156/https://www.starwars.com/news/andor-trivia-guide-week-3)) (Indirect mention only)
+- [Genevieve O'Reilly on That Speech and Mon Mothma's Other Biggest Moments from *Andor* Season 2](https://www.starwars.com/news/andor-season-2-interview-genevieve-oreilly-mon-mothma) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250509021419/https://www.starwars.com/news/andor-season-2-interview-genevieve-oreilly-mon-mothma))
+- [Andor Season 2 with Diego Luna and Tony Gilroy LIVE | Now Streaming on Disney+](https://www.youtube.com/watch?v=uvkpcedAtXs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250512211351/https://www.youtube.com/watch?v=uvkpcedAtXs))
 - [Making a Revolutionary: Inside *Andor* Season 2 with Tony Gilroy](https://www.starwars.com/news/andor-season-2-interview-tony-gilroy) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250521185443/https://www.starwars.com/news/andor-season-2-interview-tony-gilroy))
+- [Diego Luna on the Legacy of *Andor* and *Rogue One*](https://www.starwars.com/news/andor-season-2-diego-luna-finale-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250624012716/https://www.starwars.com/news/andor-season-2-diego-luna-finale-interview))
+- *[[REBELIÓN - An Andor Zine|REBELIÓN: An Andor Zine]]*
 - [[Star Wars - Darth Vader 54|*Star Wars: Darth Vader* 54]] [[The Dark Side (department)|The Dark Side: Darth Sidious — Galactic Domination]] (Indirect mention only)
+- [Bail Organa](https://www.starwars.com/databank/bail-organa) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230208150218/https://www.starwars.com/databank/bail-organa))
+- [Cassian Andor](https://www.starwars.com/databank/cassian-andor) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221129151715/https://www.starwars.com/databank/cassian-andor))
+- [Kleya Marki](https://www.starwars.com/databank/kleya-marki) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220930062754/https://www.starwars.com/databank/kleya-marki))
+- [Luthen Rael](https://www.starwars.com/databank/luthen-rael) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220927201206/https://www.starwars.com/databank/luthen-rael))
+- [Mon Mothma](https://www.starwars.com/databank/mon-mothma) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220921173722/https://www.starwars.com/databank/mon-mothma))
+- [Supervisor Lagret](https://www.starwars.com/databank/supervisor-lagret) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20250507162852/https://www.starwars.com/databank/supervisor-lagret)) (Indirect mention only)
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "Gravity generator/Legends"
 aliases:
   - "Gravity generator/Legends"
 source: "https://starwars.fandom.com/wiki/Gravity_generator/Legends"
-revision: 14003318
-archived: 2026-12-02
+revision: 15907499
+archived: 2026-12-25
 categories:
   - "[[Category - Droid weaponry]]"
   - "[[Category - Gravitational weaponry]]"
@@ -34,6 +34,7 @@ A droid must be at upgrade class 2 to be able to equip this item.
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[The Far Orbit Project]]*
 - *[[Hideouts & Strongholds]]*
+- *[[Living Force Campaign Guide]]*
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 
 In other languages

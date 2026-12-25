@@ -3,8 +3,8 @@ title: "Force-Sensitive Outcast"
 aliases:
   - "Force-sensitive Outcast"
 source: "https://starwars.fandom.com/wiki/Force-Sensitive_Outcast"
-revision: 15812522
-archived: 2026-12-02
+revision: 15907434
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phrases]]"
@@ -18,19 +18,27 @@ tags:
 > ―Ahsoka Tano, to Darth Vader
 >
 
-![A|250](https://static.wikia.nocookie.net/starwars/images/8/8a/ForceSensitiveOutcast-RotS.png/revision/latest/scale-to-width-down/800)
+![A Zabrak Force-sensitive Outcast|250](https://static.wikia.nocookie.net/starwars/images/8/8a/ForceSensitiveOutcast-RotS.png/revision/latest/scale-to-width-down/800)
 
-A [[Unidentified Zabrak Outcast|Zabrak Force-sensitive Outcast]]
+A Zabrak Force-sensitive Outcast
 
-"**Force-Sensitive Outcast**" was a term during the [[Republic Era]] for [[Force-sensitive]] individuals who went after their own agendas in rejection of [[Jedi]] and [[Sith]] way. Those outcasts remained in [[The galaxy|the galaxy]]'s outskirts, and with the possession of a [[Lightsaber|lightsaber]] and the [[Force power|use]] of [[The Force|the Force]], they had the choice to pursue their own destinies. While some outcasts had evaded discovery or recruitment by either order, some had been trained in either organization's ways but left—sometimes by choice and sometimes by expulsion. Some Force-Sensitive Outcasts were self-taught, and used their skills to gain wealth or influence outside of the law.[^Rise-2] With the [[Proclamation of the New Order|advent]] of the [[Imperial Era]] and [[Great Jedi Purge|near-total destruction]] of the Jedi, there were a greater number of Force-sensitives who, wanting to survive, remained in hiding[^KenobiI-3][^Family-Farewell-4] or rejected taking on a Jedi or Sith way.[^Star-Wars-6-5][^Crimson-Reign-1-6]
+"**Force-Sensitive Outcast**" was a term during the [[Republic Era]] for [[Force-sensitive]] individuals who went after their own agendas in rejection of [[Jedi]] and [[Sith]] way.
 
 During the [[Clone Wars]], [[Padawan]] [[Ahsoka Tano]] left the [[Jedi Order]] but continued her work to help those in need throughout the Imperial Era. Around that [[Time|time]], [[Maul]] was expelled from the Sith Order and the lineage of the [[Rule of Two]] by his [[Sith Master|master]], [[Darth Sidious]], and so worked in the criminal underworld to gather influence and power in the form of illicit syndicates such as the [[Shadow Collective]] and [[Crimson Dawn]]. The [[Nightsisters|Nightsister]] [[Asajj Ventress]] rejected the doctrines of both the Jedi and the Sith and sought nothing but to live with her lover, [[Quinlan Vos]], amidst the height of the war before [[Second battle of Christophsis|embracing]] the act of [[Light side of the Force|self-sacrifice]] to save Vos's life on [[Christophsis]], only for her to survive the ordeal.
+
+## Description
+
+"Force-Sensitive Outcast" was a [[Republic Era]] term to identify a [[Force-sensitive]] who decided to go off on their own, following their own agenda: in the process, a Force-Sensitive Outcast would reject the dogmas of both the [[Jedi Order]] and [[Sith|Sith Order]]. Those outcasts remained in [[The galaxy|the galaxy]]'s outskirts. With possession of a [[Lightsaber|lightsaber]] and the [[Force power|use]] of [[The Force|the Force]], they had the choice to pursue their own destinies. While some outcasts had evaded discovery or recruitment by either order, some had been trained in either organization's ways but left—sometimes by choice and sometimes by expulsion. Some Force-Sensitive Outcasts were self-taught, and used their skills to gain wealth or influence outside of the law.[^Rise-2] With the [[Proclamation of the New Order|advent]] of the [[Imperial Era]] and [[Great Jedi Purge|near-total destruction]] of the Jedi, there were a greater number of Force-sensitives who, wanting to survive, remained in hiding[^KenobiI-3][^Family-Farewell-4] or rejected taking on a Jedi or Sith way.[^Star-Wars-6-5][^Crimson-Reign-1-6]
 
 ## Outcasts
 
 ### Ty Yorrick
 
 During the [[High Republic Era]], [[Tholothian]] [[Ty Yorrick]] trained as a [[Padawan]] in the [[Jedi Order]]. Eventually, however, events transpired to cause her to leave the Order, becoming a "[[Mercenary|saber-for-hire]]" and independent [[Monster hunter|monster hunter]].[^Temple-Peak-First-Look-7] Yorrick would later work with [[Jedi Master]] [[Stellan Gios]] and Padawan [[Bell Zettifar]] against the [[Nihil]] [[Pirate|pirates]].[^Rising-Storm-8]
+
+### Zabrak outcast
+
+One [[Unidentified Zabrak Outcast|Zabrak]] active in the galaxy took up the life of a Force-Sensitive Outcast. They made use of a [[Color|red]] lightsaber.[^Rise-2]
 
 ### Asajj Ventress
 
@@ -208,4 +216,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1%E1%83%90%E1%83%93%E1%83%9B%E1%83%98_%E1%83%9B%E1%83%92%E1%83%A0%E1%83%AB%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98%E1%83%90%E1%83%A0%E1%83%94_%E1%83%92%E1%83%90%E1%83%9C%E1%83%93%E1%83%94%E1%83%95%E1%83%9C%E1%83%98%E1%83%9A%E1%83%98)
 
 - Related categories:
-- Force-Sensitive Outcasts
+- [[Category - Force-Sensitive Outcasts|Force-Sensitive Outcasts]]

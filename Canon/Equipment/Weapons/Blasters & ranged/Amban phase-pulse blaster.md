@@ -4,8 +4,8 @@ aliases:
   - "Amban sniper rifle"
   - "Din Djarin's rifle"
 source: "https://starwars.fandom.com/wiki/Amban_phase-pulse_blaster"
-revision: 15905237
-archived: 2026-12-21
+revision: 15907896
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Disruptor sniper rifles]]"
@@ -83,7 +83,7 @@ Djarin aims his Amban phase-pulse rifle
 
 After being [[Mission to Arvala-7|commissioned]] by [[The Client|the Client]] to acquire an asset known as [[Din Grogu|Grogu]] on the planet [[Arvala-7]],[^Chapter-1-2] Djarin used it as a scouting scope upon his arrival and wielded the rifle later to combat several [[Trandoshan]] bounty hunters who were seeking to claim his bounty. When Djarin discovered that [[Jawa|Jawas]] had stripped his [[Starship|ship]] for parts, he fired on them from a distance, disintegrating several members of their group. When Djarin was forced to retrieve a [[Mudhorn|mudhorn]] [[Mudhorn egg|egg]] in return for parts to repair his ship, his [[Disruptor|disruptor]] rifle became inundated with mud which rendered it useless against the large creature.[^Chapter-2-9]
 
-Before rescuing Grogu, Djarin used his pulse rifle to listen in on a conversation between the Client and Dr. Pershing. Djarin later used the weapon's taser function on an [[Gideon's Imperial remnant|Imperial remnant]] [[Stormtrooper|stormtrooper]] while [[Incident on Nevarro|rescuing]] Grogu from their [[Imperial Remnant safe house|compound]]. However, after crossing the Client, [[Greef Karga]] and members of the [[Bounty Hunters' Guild]] came after him, ambushing him in the middle to the street. When Djarin was pinned down, several hunters advanced on him, but Djarin used the weapon to disintegrate three of them; including [[Chussido]], causing the survivors to take cover. Djarin continued to fire before escaping with the help of [[The Tribe|the Tribe]].[^Chapter-3-4]
+Before rescuing Grogu, Djarin used his pulse rifle to listen in on a conversation between the Client and Dr. Pershing. Djarin later used the weapon's taser function on an [[Gideon's Imperial remnant|Imperial remnant]] [[Stormtrooper|stormtrooper]] while [[Incident on Nevarro|rescuing]] Grogu from their [[Imperial Remnant safe house|compound]]. However, after crossing the Client, [[Greef Karga]] and members of the [[Bounty Hunters' Guild]] came after him, ambushing him in the middle to the street. When Djarin was pinned down, several hunters advanced on him, but Djarin used the weapon to disintegrate several of them, causing the survivors to take cover. Djarin continued to fire before escaping with the help of [[The Tribe|the Tribe]].[^Chapter-3-4]
 
 ### Djarin's continued adventures
 

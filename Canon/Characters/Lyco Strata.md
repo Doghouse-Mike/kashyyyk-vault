@@ -3,8 +3,8 @@ title: "Lyco Strata"
 aliases:
   - "Lyco"
 source: "https://starwars.fandom.com/wiki/Lyco_Strata"
-revision: 15834791
-archived: 2026-12-02
+revision: 15909370
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -56,7 +56,7 @@ When Lyco arrived at the spaceport Asajj Ventress was working in, he exhibited a
 
 Lyco always carried his [[Lyco Strata's lightsaber|lightsaber]] with him, even into the Jedi Purge.
 
-## Behind the Scenes
+## Behind the scenes
 
 Lyco Strata is voiced by [[Lane Factor]].[^A-Way-Forward-1]
 

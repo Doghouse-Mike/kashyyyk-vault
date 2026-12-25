@@ -2,11 +2,12 @@
 title: "Turtle/Legends"
 aliases:
   - "Turtle/Legends"
+  - "Sea turtle"
   - "Yavin turtle"
   - "Yavin turtles"
 source: "https://starwars.fandom.com/wiki/Turtle/Legends"
-revision: 15774879
-archived: 2026-12-03
+revision: 15908235
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of Yinchorr]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -46,6 +47,7 @@ Known turtles included the [[Gorskin|giant sea turtle]] of [[Dorumaa]],[^Dorumaa
 
 - *[[Alien Encounters]]*
 - *[[Living Force Campaign Guide]]*
+- *[[Star Wars Character Encyclopedia]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [#SWTOR Cartel Market Specials: Week of June 4](https://www.swtor.com/info/news/news-article/20180605) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200130233820/https://www.swtor.com/info/news/news-article/20180605))
@@ -59,4 +61,4 @@ Known turtles included the [[Gorskin|giant sea turtle]] of [[Dorumaa]],[^Dorumaa
 [^Invasion-Rescues-2-5]: [[Invasion - Rescues 2|*Invasion: Rescues* 2]]
 
 - Related categories:
-- Turtles
+- [[Category - Turtles|Turtles]]

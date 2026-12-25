@@ -3,8 +3,8 @@ title: "Religion"
 aliases:
   - "Cult"
 source: "https://starwars.fandom.com/wiki/Religion"
-revision: 15881030
-archived: 2026-12-02
+revision: 15909142
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Society and culture]]"
@@ -34,7 +34,7 @@ A **religion**, sometimes referred to as a **cult**, was an organized belief sys
 
 Jedha City was a pilgrimage place for many religious traditions.
 
-Religion usually referred to a being's spiritual beliefs and might include some belief in an [[Netherworld of the Force|afterlife]].[^Episode-III-3] They also might include the belief in a [[God|god]] or [[The Force|the Force]], though this was not always the case.[^R1Novel-4] For instance, [[Mandalorian]] adherents to the [[Way of the Mandalore]] appeared not to show any reverence towards a god or the Force, and instead cherished weaponry, honor, and their armor.[^Chapter-2-1] The people of [[Serenno]] worshiped seven gods.[^Jedi-Lost-5] The [[Central Isopter]], on the other hand, worshiped [[Death|death]].[^Star-Wars-41-6] Many religions followed some form of creed or code.[^Chapter-8-7] The [[Jedi Order]] adhered to its [[Jedi Code]],[^Episode-I-8] while their enemies, the [[Sith]], followed the [[Code of the Sith]].[^Altar-of-Mortis-9] Likewise, many religions followed a foundational set of scriptures,[^TROSVD-10] such as the [[Sacred Jedi texts|sacred Jedi texts]] observed by members of the Jedi Order.[^Episode-VIII-11] The [[Order of the Esoteric Pulsar]] followed the *[[Book of Stars]]*.[^R1Novel-4]
+Religion usually referred to a being's spiritual beliefs and might include some belief in an [[Netherworld of the Force|afterlife]].[^Episode-III-3] They also might include the belief in [[Deity|gods]] or [[The Force|the Force]], though this was not always the case.[^R1Novel-4] For instance, [[Mandalorian]] adherents to the [[Way of the Mandalore]] appeared not to show any reverence towards a god or the Force, and instead cherished weaponry, honor, and their armor.[^Chapter-2-1] The people of [[Serenno]] worshiped seven gods.[^Jedi-Lost-5] The [[Central Isopter]], on the other hand, worshiped [[Death|death]].[^Star-Wars-41-6] Many religions followed some form of creed or code.[^Chapter-8-7] The [[Jedi Order]] adhered to its [[Jedi Code]],[^Episode-I-8] while their enemies, the [[Sith]], followed the [[Code of the Sith]].[^Altar-of-Mortis-9] Likewise, many religions followed a foundational set of scriptures,[^TROSVD-10] such as the [[Sacred Jedi texts|sacred Jedi texts]] observed by members of the Jedi Order.[^Episode-VIII-11] The [[Order of the Esoteric Pulsar]] followed the *[[Book of Stars]]*.[^R1Novel-4]
 
 ![Central Isopter cultists|180](https://static.wikia.nocookie.net/starwars/images/4/4c/Central_Isopter_cultists_-_Topps.png/revision/latest/scale-to-width-down/800)
 
@@ -229,7 +229,7 @@ Had she killed him in anger, the act that would turn her to the dark side and re
 [^SW9-18]: [[Star Wars (2015) 9|*Star Wars* (2015) 9]]
 [^TLJVD-19]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
 [^TLJNovel-20]: *[[Star Wars - The Last Jedi - Expanded Edition|Star Wars: The Last Jedi: Expanded Edition]]*
-[^Sith-21]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-21]: [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Propaganda-22]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
 [^Episode-IX-23]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
 [^Aliens-of-the-Galaxy-24]: *[[Star Wars - Aliens of the Galaxy|Star Wars: Aliens of the Galaxy]]*
@@ -240,7 +240,7 @@ Had she killed him in anger, the act that would turn her to the dark side and re
 [^Shades-of-Reason-Trivia-Gallery-29]: ["Shades of Reason" Trivia Gallery](https://www.starwars.com/series/clone-wars/shades-of-reason-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418132318/https://www.starwars.com/series/clone-wars/shades-of-reason-trivia-gallery)) (Slides 3 and 4)
 [^Creating-Mandalore-30]: [[Star Wars - The Clone Wars The Complete Season Two|*Star Wars: The Clone Wars* The Complete Season Two]] Featurette: "Creating Mandalore"
 [^Absolutely-Everything-You-Need-to-Know-31]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
-[^Mandalorian-super-commando-32]:  [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
+[^Mandalorian-super-commando-32]: [Mandalorian super commando](https://web.archive.org/web/20130210110425/http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/mandalorian-super-commando) is defunct)
 [^Mandalorian-date-note-33]: According to  [Gauntlet fighter](https://web.archive.org/web/20140108200407/http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/gauntlet-fighter) is defunct), the [[Mandalorian|Mandalorians]] declared war on the Old Republic, which was replaced by the [[Galactic Republic]]. This is as *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]* states that the Galactic Republic was founded at the end of the [[Jedi-Sith War]], and that the Republic never reached a thousand [[Standard year|years]] of existence before it was [[Proclamation of the New Order|dissolved]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[19 BBY]]. Hence, the Mandalorian-[[Jedi]] War must have taken place before the fall of the Old Republic, before the end of the Jedi-[[Sith]] War.
 [^Aphra2-34]: [[Doctor Aphra (2016) 2|*Doctor Aphra* (2016) 2]]
 [^Atlas-35]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
@@ -293,5 +293,5 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98%E1%83%92%E1%83%98%E1%83%90)
 
 - Related categories:
-- Religious organizations
-- Religions
+- [[Category - Religious organizations|Religious organizations]]
+- [[Category - Religions|Religions]]

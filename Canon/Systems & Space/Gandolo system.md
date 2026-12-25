@@ -1,8 +1,8 @@
 ---
 title: "Gandolo system"
 source: "https://starwars.fandom.com/wiki/Gandolo_system"
-revision: 15690073
-archived: 2026-12-02
+revision: 15907986
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lahara sector locations]]"
@@ -55,3 +55,7 @@ The [[Gandolo system - Legends|system]] was first mentioned in "[[Twinkle, Twink
 [^Unlicensed-7]: Email from [[Jason Fry]] on [[July 9]], [[2012]] — Used with permission. [[Lucasfilm]] treats material from the various [[List of unlicensed sources|unlicensed roleplaying game magazines]] as [[Canon|non-canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity, with the only exceptions being the existence of those [[Planet - Legends|worlds]] and [[Star system - Legends|star systems]] that are referenced in *[[The Essential Atlas]]* and its [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]], and any other details that were referenced in, and thus canonized by, an official source.
 [^Rebellion-8]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
 [^TEA-9]: *[[The Essential Atlas]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Syst%C3%A8me_Gandolo)

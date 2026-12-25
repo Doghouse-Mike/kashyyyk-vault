@@ -4,8 +4,8 @@ aliases:
   - "Dunari's Casino"
   - "Dunari's Rest system/Legends"
 source: "https://starwars.fandom.com/wiki/Dunari's_Rest"
-revision: 15733737
-archived: 2026-12-02
+revision: 15907357
+archived: 2026-12-25
 categories:
   - "[[Category - Casinos]]"
   - "[[Category - Legends articles]]"

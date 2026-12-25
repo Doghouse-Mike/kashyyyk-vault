@@ -38,7 +38,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (48)
 
 - [[Category - Acme usages with the same archivedate value|Category:Acme usages with the same archivedate value]]
 - [[Category - Amazon usages with the same archivedate value|Category:Amazon usages with the same archivedate value]]
@@ -71,18 +71,17 @@ In other languages
 - [[Category - PenguinRandomHouse usages with the same archivedate value|Category:PenguinRandomHouse usages with the same archivedate value]]
 - [[Category - PlayStationWeb usages with the same archivedate value|Category:PlayStationWeb usages with the same archivedate value]]
 - [[Category - Steam usages with archived URLs not in Archive|Category:Steam usages with archived URLs not in Archive]]
+- [[Category - Substack usages with the same archivedate value|Category:Substack usages with the same archivedate value]]
 - [[Category - SW usages with the same archivedate value|Category:SW usages with the same archivedate value]]
 - [[Category - SWArchive usages with archived URLs not in Archive|Category:SWArchive usages with archived URLs not in Archive]]
 - [[Category - SWArchive usages with the same archivedate value|Category:SWArchive usages with the same archivedate value]]
 - [[Category - SWMusicWeb usages with the same archivedate value|Category:SWMusicWeb usages with the same archivedate value]]
-- [[Category - SWU usages with archived URLs not in Archive|Category:SWU usages with archived URLs not in Archive]]
 - [[Category - SWU usages with the same archivedate value|Category:SWU usages with the same archivedate value]]
 - [[Category - Topps usages with the same archivedate value|Category:Topps usages with the same archivedate value]]
 - [[Category - TORweb usages with the same archivedate value|Category:TORweb usages with the same archivedate value]]
 - [[Category - Twitter usages with archived URLs not in Archive|Category:Twitter usages with archived URLs not in Archive]]
 - [[Category - Twitter usages with custom archivedate|Category:Twitter usages with custom archivedate]]
 - [[Category - Twitter usages with the same archivedate value|Category:Twitter usages with the same archivedate value]]
-- [[Category - UnlimitedWeb usages with archived URLs not in Archive|Category:UnlimitedWeb usages with archived URLs not in Archive]]
 - [[Category - UnlimitedWeb usages with the same archivedate value|Category:UnlimitedWeb usages with the same archivedate value]]
 - [[Category - XboxWeb usages with archived URLs not in Archive|Category:XboxWeb usages with archived URLs not in Archive]]
 - [[Category - XboxWeb usages with the same archivedate value|Category:XboxWeb usages with the same archivedate value]]

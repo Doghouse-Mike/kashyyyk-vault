@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (934)
+## Pages in this category (933)
 
 - [[93D]]
 - [[Aarrba]]
@@ -275,7 +275,6 @@ In other languages
 - [[Gandin T'Noull]]
 - [[Gannory]]
 - [[Gantlo]]
-- [[Gar Jan Rue]]
 - [[Gara Petothel]]
 - [[Garnak Fey]]
 - [[Garrac]]

@@ -1,8 +1,8 @@
 ---
 title: "Teeno"
 source: "https://starwars.fandom.com/wiki/Teeno"
-revision: 15905223
-archived: 2026-12-21
+revision: 15907885
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dathomir residents]]"
@@ -36,10 +36,6 @@ tags:
 In 20 [['ABY-BBY' dating system|BBY]],[^Dathomir-date-3] Merrin's [[Mother Talzin's clan|fellow Nightsisters]] were [[Battle of Dathomir|wiped out]] by [[Confederacy of Independent Systems|Separatist]] [[General]] [[Grievous]], and she did not see Teeno again.[^Battle-Scars-1] Between [[12 BBY]] and [[11 BBY]],[^Date-4] Merrin mentioned Teeno when she was asked by the [[Keshiri]] [[Gender|female]] [[Chellwinark Frethylrin]] to tell her something about herself, mentally noting it was still hard to talk about.[^Battle-Scars-1]
 
 ## Behind the scenes
-
-![Teeno's owner Merrin (pictured)|200](https://static.wikia.nocookie.net/starwars/images/3/3e/Merrin.png/revision/latest/scale-to-width-down/800)
-
-Teeno's owner Merrin (pictured)
 
 Teeno was mentioned in the [[2023]] novel *[[Star Wars Jedi - Battle Scars|Star Wars Jedi: Battle Scars]]*, which was written by [[Sam Maggs]].[^Battle-Scars-1]
 

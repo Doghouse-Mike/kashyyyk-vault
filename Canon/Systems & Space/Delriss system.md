@@ -1,8 +1,8 @@
 ---
 title: "Delriss system"
 source: "https://starwars.fandom.com/wiki/Delriss_system"
-revision: 15236511
-archived: 2026-12-02
+revision: 15909097
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dentari sector locations]]"
@@ -33,7 +33,7 @@ The **Delriss system** was located in the [[Dentari sector]] of the [[Expansion 
 
 ## Behind the scenes
 
-The Delriss [[Star system|system]] was mentioned in the current *[[Star Wars]]* [[Canon|canon]] in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both works were authored by [[Jason Fry]].[^Substack-2] The [[Delriss system - Legends|star system]] containing the [[Planet - Legends|planet]] [[Delriss]] was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it made its first appearance in *[[Chronicles of the Gatekeeper]]*, a [[2015]] adventure published by [[Fantasy Flight Games]] for use with the *[[Star Wars - Force and Destiny|Star Wars: Force and Destiny]]* [[Star Wars Roleplaying|roleplaying game]] system.[^Chronicles-3] Prior to the adventure's publication on [[November 5]],[^Take-Hold-of-the-Future-4] the [[Aquatic moon of Delriss|ocean moon]] of Delriss[^Chronicles-3] was depicted in an article previewing the product that was published on [[April 10]] of the same year on Fantasy Flight Games' [official website](https://www.fantasyflightgames.com/).[^Preview-5]
+The Delriss [[Star system|system]] was mentioned in the current *[[Star Wars]]* [[Canon|canon]] in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both works were authored by [[Jason Fry]].[^Substack-2] The [[Delriss system - Legends|star system]] containing the [[Planet - Legends|planet]] [[Delriss]] was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it made its first appearance in *[[Chronicles of the Gatekeeper]]*, a [[2015]] adventure published by [[Fantasy Flight Games]] for use with the *[[Star Wars - Force and Destiny|Star Wars: Force and Destiny]]* [[Star Wars Roleplaying|roleplaying game]] system.[^Chronicles-3] Prior to the adventure's publication on [[November 5]],[^Take-Hold-of-the-Future-4] the [[Aquatic moon of Delriss|ocean moon]] of Delriss[^Chronicles-3] was depicted in an article previewing the product that was published on [[April 10]] of the same year on Fantasy Flight Games' official website.[^Preview-5]
 
 ## Sources
 

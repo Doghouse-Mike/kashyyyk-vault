@@ -1,8 +1,8 @@
 ---
 title: "Ren-Quarr"
 source: "https://starwars.fandom.com/wiki/Ren-Quarr"
-revision: 15872654
-archived: 2026-12-02
+revision: 15908677
+archived: 2026-12-25
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -80,6 +80,7 @@ The character's name first appeared in the [[StarWars.com]] web article "[[Canti
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (First identified as Ren-Quarr)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[2013 Topps Star Wars Galactic Files Series 2|2013 Topps *Star Wars* Galactic Files Series 2]] Card: [Outlander Club](https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569670/2013-Topps-Star-Wars:-Galactic-Files-Series-2-644-Outlander-Club)  ([backup link](https://web.archive.org/web/20231120142920/https://www.tcdb.com/ViewCard.cfm/sid/93283/cid/6569670/2013-Topps-Star-Wars:-Galactic-Files-Series-2-644-Outlander-Club)) (Picture only)
 - *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]* (Picture only)

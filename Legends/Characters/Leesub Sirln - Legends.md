@@ -3,8 +3,8 @@ title: "Leesub Sirln/Legends"
 aliases:
   - "Leesub Sirln/Legends"
 source: "https://starwars.fandom.com/wiki/Leesub_Sirln/Legends"
-revision: 15803004
-archived: 2026-12-02
+revision: 15906823
+archived: 2026-12-25
 categories:
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Females]]"
@@ -42,6 +42,7 @@ Leesub Sirln was played by actress [[Pam Rose]].[^Insider-154-4] The character w
 ## Appearances
 
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (First appearance)
+- [[Star Wars - Episode IV A New Hope (junior novelization)|*Star Wars*: Episode IV *A New Hope* junior novelization]] (Appears in illustration)
 - [[Star Wars (book-and-record)|*Star Wars* book-and-record]] (Appears in illustration)
 
 ## Sources

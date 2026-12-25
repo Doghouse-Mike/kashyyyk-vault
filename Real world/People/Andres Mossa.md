@@ -1,8 +1,8 @@
 ---
 title: "Andres Mossa"
 source: "https://starwars.fandom.com/wiki/Andres_Mossa"
-revision: 14225328
-archived: 2026-12-02
+revision: 15908349
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -37,3 +37,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Andres_Mossa)
+- [français](https://starwars.fandom.com/fr/wiki/Andres_Mossa)

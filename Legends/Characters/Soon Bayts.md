@@ -9,8 +9,8 @@ aliases:
   - "Soon"
   - "Soon Baytes"
 source: "https://starwars.fandom.com/wiki/Soon_Bayts"
-revision: 15806521
-archived: 2026-12-03
+revision: 15908853
+archived: 2026-12-25
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -101,7 +101,7 @@ Soon Bayts was created by [[Randy Stradley]], and first appeared in the comic mi
 
 Following Blackman's use of the character, Comic Editor at Lucas Licensing [[Sue Rostoni]] would publicly lament that she was not in charge of editing at the time of Bayts' creation.[^swf-5] In *Star Wars: Obsession*, Bayts is once again used as a minor supporting character. Perhaps due to the nature of Soon Bayts' name, references to him outside *Jedi Council: Acts of War* and *Star Wars: Obsession* have been virtually non-existent, save for the mention of him in [[Abel G. Peña]]'s *[[Star Wars Insider]]* article, *[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]*, and an entry in *[[The Complete Star Wars Encyclopedia]]*.
 
-Bayts name was spelled in two different ways in the [[Star Wars Legends|Expanded Universe]], both "Bayts" and "Baytes." In *Jedi Council: Acts of War*, his name is only mentioned once, and it is spelled "Bayts." In *Star Wars: Obsession*, it is also spelled in this manner, save for one panel. But on the same page, the original spelling is used as well.[^obb-2][^aow-3] Abel G. Peña, the most recent author to reference the character, uses the spelling "Bayts", but alludes to a pronunciation closer to "bey-tiz", to avoid the former implications[^us-7].
+Bayts name was spelled in two different ways in the [[Star Wars Legends|Expanded Universe]], both "Bayts" and "Baytes." In *Jedi Council: Acts of War*, his name is only mentioned once, and it is spelled "Bayts." In *Star Wars: Obsession*, it is also spelled in this manner, save for one panel. But on the same page, the original spelling is used as well.[^obb-2][^aow-3] Abel G. Peña, the most recent author to reference the character, uses the spelling "Bayts", but alludes to a pronunciation closer to "bey-tiz", to avoid the former implications.[^us-7]
 
 ## Appearances
 

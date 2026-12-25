@@ -3,8 +3,8 @@ title: "Instructor/Legends"
 aliases:
   - "Instructor/Legends"
 source: "https://starwars.fandom.com/wiki/Instructor/Legends"
-revision: 15879148
-archived: 2026-12-02
+revision: 15907187
+archived: 2026-12-25
 categories:
   - "[[Category - Education and training occupations]]"
   - "[[Category - Legends articles]]"
@@ -41,6 +41,7 @@ An **instructor** was an individual responsible for conducting the training of a
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]]
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - *[[Secrets of Naboo]]*
+- *[[Living Force Campaign Guide]]*
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - [[Stay on Target (sourcebook)|*Stay on Target*]]
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Ready for Takeoff]]* Card: [Baron Fel](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/rogue-squadron/ready-for-takeoff/baron-fel-r1242)  ([backup link](https://web.archive.org/web/20211203032449/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/rogue-squadron/ready-for-takeoff/baron-fel-r1242))

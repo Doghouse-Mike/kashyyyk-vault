@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (67)
 
 - [[Bakuush's palace]]
 - [[Baratatta]]
@@ -51,6 +51,7 @@ In other languages
 - [[Gebroila]]
 - [[Gorga's palace]]
 - [[Grand Council Hall]]
+- [[Grogu's Hut]]
 - [[Guarja Shipyards]]
 - [[Hangar 01]]
 - [[Hutt Council Chamber]]

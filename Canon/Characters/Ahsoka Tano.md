@@ -10,11 +10,12 @@ aliases:
   - "Fulcrum (individual)"
   - "Little Soka"
   - "Padawan Tano"
+  - "Pretender Anita"
   - "Snips"
   - "Sudoku"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Tano"
-revision: 15894538
-archived: 2026-12-21
+revision: 15908584
+archived: 2026-12-25
 categories:
   - "[[Category - Blue Squadron (Galactic Republic) personnel]]"
   - "[[Category - Canon articles]]"

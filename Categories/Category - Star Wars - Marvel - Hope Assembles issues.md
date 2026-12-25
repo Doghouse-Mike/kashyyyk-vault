@@ -19,10 +19,11 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5)
+## Pages in this category (6)
 
 - [[Star Wars - Marvel - Hope Assembles 1|Star Wars/Marvel: Hope Assembles 1]]
 - [[Star Wars - Marvel - Hope Assembles 2|Star Wars/Marvel: Hope Assembles 2]]
 - [[Star Wars - Marvel - Hope Assembles 3|Star Wars/Marvel: Hope Assembles 3]]
 - [[Star Wars - Marvel - Hope Assembles 4|Star Wars/Marvel: Hope Assembles 4]]
 - [[Star Wars - Marvel - Hope Assembles 5|Star Wars/Marvel: Hope Assembles 5]]
+- [[Star Wars - Marvel - Hope Assembles 6|Star Wars/Marvel: Hope Assembles 6]]

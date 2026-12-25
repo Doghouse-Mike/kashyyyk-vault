@@ -4,10 +4,10 @@ aliases:
   - "Jedi archivist/Legends"
   - "Archives Director"
 source: "https://starwars.fandom.com/wiki/Jedi_archivist/Legends"
-revision: 15772721
-archived: 2026-12-02
+revision: 15907162
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi archivist]]"
 government:
@@ -63,4 +63,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Archivista_Jedi/Leyendas)
 
 - Related categories:
-- Jedi archivists
+- [[Category - Jedi archivists|Jedi archivists]]

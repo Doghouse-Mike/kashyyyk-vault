@@ -10,8 +10,8 @@ aliases:
   - "MSE-6-Series"
   - "MSE-6-series repair droid"
 source: "https://starwars.fandom.com/wiki/MSE-6_series_repair_droid/Legends"
-revision: 15780845
-archived: 2026-12-02
+revision: 15908344
+archived: 2026-12-25
 categories:
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
   - "[[Category - Droid models of the Galactic Alliance]]"
@@ -47,6 +47,7 @@ equipment:
   - "Auditory sensor"
   - "Electro photo receptor"
   - "Holocam"
+  - "Holorecorder"
   - "Retractable fine manipulator"
   - "Retractable heavy manipulator"
   - "Skill matrix"
@@ -66,21 +67,22 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Rebaxan Columni - Legends\|Rebaxan Columni]][^CFTD-1] |
 > | Product line | [[MSE-series]] |
+> | Model | MSE-6 General Purpose Droid[^Starfall-2] |
 > | Class | [[Cleaning droid - Legends\|Utility droid]][^CFTD-1] |
-> | Degree | [[Class five droid - Legends\|Class five droid]][^The-New-Essential-Guide-to-Droids-2] |
+> | Degree | [[Class five droid - Legends\|Class five droid]][^The-New-Essential-Guide-to-Droids-3] |
 > | Cost | 350 [[Galactic Credit Standard - Legends\|credits]][^CFTD-1] |
 > | **Technical specifications** | |
-> | Height | 0.3 [[Meter - Legends\|meters]][^CFTD-1][^The-New-Essential-Guide-to-Droids-2] |
-> | Equipment | • [[Audio sensor - Legends\|Auditory sensor]][^CFTD-1]<br>• [[Electro photo receptor]][^CFTD-1]<br>• [[Holocamera - Legends\|Holocam]][^CFTD-1]<br>• Retractable [[Manipulator arm - Legends\|fine manipulator]][^CFTD-1]<br>• Retractable [[Manipulator arm - Legends\|heavy manipulator]][^CFTD-1]<br>• [[Modular circuit matrix\|Skill matrix]][^CFTD-1]<br>• Treads[^CFTD-1] |
+> | Height | 0.3 [[Meter - Legends\|meters]][^CFTD-1][^The-New-Essential-Guide-to-Droids-3] |
+> | Equipment | • [[Audio sensor - Legends\|Auditory sensor]][^Starfall-2]<br>• [[Electro photo receptor]][^Starfall-2]<br>• [[Holocamera - Legends\|Holocam]][^CFTD-1]<br>• [[Holorecorder - Legends\|Holorecorder]][^Starfall-2]<br>• Retractable [[Manipulator arm - Legends\|fine manipulator]][^Starfall-2]<br>• Retractable [[Manipulator arm - Legends\|heavy manipulator]][^Starfall-2]<br>• [[Modular circuit matrix\|Skill matrix]][^CFTD-1]<br>• Treads[^CFTD-1] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^RC-3]<br>• [[Republic Navy - Legends\|Republic Navy]][^RC-3]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^Counterattack-4]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^Episode-IV-5]<br>• [[Imperial Navy - Legends\|Imperial Navy]][^Episode-IV-5]<br>• [[Hutt Cartel - Legends\|Hutt Cartel]][^FoC-6]<br>• [[Jabba's criminal empire - Legends\|Jabba's criminal empire]][^FoC-6]<br>• [[IG-88's Droid Army]][^SWG-7]<br>• [[New Republic - Legends\|New Republic]][^SC-8]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]][^JK-DF2-9]<br>• [[Zsinj's Empire]][^SC-8]<br>• [[Galactic Federation of Free Alliances]][^NJO-AoC1-10]<br>• [[Fel Empire]][^Legacy-7-11] |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^RC-4]<br>• [[Republic Navy - Legends\|Republic Navy]][^RC-4]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^Counterattack-5]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^Episode-IV-6]<br>• [[Imperial Navy - Legends\|Imperial Navy]][^Episode-IV-6]<br>• [[Hutt Cartel - Legends\|Hutt Cartel]][^FoC-7]<br>• [[Jabba's criminal empire - Legends\|Jabba's criminal empire]][^FoC-7]<br>• [[IG-88's Droid Army]][^SWG-8]<br>• [[New Republic - Legends\|New Republic]][^SC-9]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]][^JK-DF2-10]<br>• [[Zsinj's Empire]][^SC-9]<br>• [[Galactic Federation of Free Alliances]][^NJO-AoC1-11]<br>• [[Fel Empire]][^Legacy-7-12] |
 
 > "*Nicknamed the mouse droid, the MSE is a nimble courier that delivers secure point-to-point communiqués. MSEs are also used for simple maintenance tasks including floor polishing and spot welding. If you see these droids zip by, give them a wide berth. It is best not to interfere with its high-priority delivery.*"
 >
 > ―[[Admiral - Legends|Admiral]] [[Conan Antonio Motti - Legends|Conan Antonio Motti]], *[[Imperial Handbook - A Commander's Guide|Imperial Handbook: A Commander's Guide]]*
 >
 
-The **MSE-6 series repair droid**, sometimes referred to as the **mouse droid**, was a small, box-shaped, wheeled general purpose [[MSE-series]] [[Droid - Legends|droid]] often used for delivery and maintenance purposes.[^Handbook-12] MSE-6 units were most notably on [[Star Destroyer - Legends|Star Destroyers]] and both [[Death Star - Legends|Death Stars]] during the time of the [[Galactic Empire - Legends|Galactic Empire]].
+The **MSE-6 series repair droid**, or **MSE-6 General Purpose Droid**[^Starfall-2] and sometimes referred to as the **mouse droid**, was a small, box-shaped, wheeled general purpose [[MSE-series]] [[Droid - Legends|droid]] often used for delivery and maintenance purposes.[^Handbook-13] MSE-6 units were most notably on [[Star Destroyer - Legends|Star Destroyers]] and both [[Death Star - Legends|Death Stars]] during the time of the [[Galactic Empire - Legends|Galactic Empire]].
 
 ## Specifications
 
@@ -119,11 +121,11 @@ The MSE-6 droids in [[137 ABY]] were stationed on the planet [[Bastion - Legends
 
 ## Behind the scenes
 
-The MSE-6-series repair droid first appeared in the film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]][^ANH-13]. The droid was tested by production designers on [[March 15]], [[1976]], where it was dubbed "baby box." The test run of the droid was filmed by cameraman [[Gilbert Taylor]] and directed by [[George Lucas]].[^Empire-of-Dreams-14]
+The MSE-6-series repair droid first appeared in the film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]][^ANH-14]. The droid was tested by production designers on [[March 15]], [[1976]], where it was dubbed "baby box." The test run of the droid was filmed by cameraman [[Gilbert Taylor]] and directed by [[George Lucas]].[^Empire-of-Dreams-15]
 
 ## Appearances
 
-| - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [[Trading Scars\|"Trading Scars"]] on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/news-article/20170817)) ([backup link](https://web.archive.org/web/20191002084432/https://www.swtor.com/info/news/news-article/20170817)) (Mentioned only) - *[[Star Wars - Republic Commando\|Star Wars: Republic Commando]]* - [[Star Wars - The Clone Wars (video game)\|*Star Wars: The Clone Wars* video game]] - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Counterattack]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)\|Point of No Return]]" - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] - [[Purge – The Tyrant's Fist 1\|*Purge – The Tyrant's Fist* 1]] (Mentioned only) - *[[Coruscant Nights I - Jedi Twilight\|Coruscant Nights I: Jedi Twilight]]* - *[[Star Wars - The Force Unleashed\|Star Wars: The Force Unleashed]]* - "[[The Evacuation of Jatee]]" — *[[Supernova (sourcebook)\|Supernova]]* - *[[Star Tours - The Adventures Continue\|Star Tours: The Adventures Continue]]* - *[[Star Wars - Empire at War - Forces of Corruption\|Star Wars: Empire at War: Forces of Corruption]]* - *[[Star Wars - Dark Forces\|Star Wars: Dark Forces]]* - *[[Star Wars - Dark Forces Remaster\|Star Wars: Dark Forces Remaster]]* - *[[Shadow Games]]* - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] (First appearance) - [[Empire 18\|*Empire* 18]] - [[Empire 31\|*Empire* 31]] - [[Scavenger Hunt (adventure)\|*Scavenger Hunt*]] (as MSE-6 General Purpose Droid) - [[Operation - Elrood (book)\|*Operation: Elrood*]] - [[Starfall (adventure)\|*Starfall*]] (reprinted in *[[Classic Adventures - Volume Five\|Classic Adventures: Volume Five]]*) (as MSE-6 general purpose Droid and MSE-6 General Purpose Droid) - *[[Star Wars Galaxies - The Ruins of Dantooine\|Star Wars Galaxies: The Ruins of Dantooine]]* - *[[Star Wars Galaxies\|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided\|*An Empire Divided*]] (Mentioned only) - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements\|NGE]]) - [[Star Wars - Episode V The Empire Strikes Back\|*Star Wars*: Episode V *The Empire Strikes Back*]] - *[[Star Wars - Rebel Assault II - The Hidden Empire\|Star Wars: Rebel Assault II: The Hidden Empire]]* - "[[A Case of Mistaken Identities]]" — *[[Shadows of the Empire Planets Guide]]* - "[[There's Many a Slip Betwixt Cup and Lip]]" — *[[Mos Eisley Adventure Set]]* (Picture only) - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - *[[Star Wars - Jedi Knight - Dark Forces II\|Star Wars: Jedi Knight: Dark Forces II]]* - *[[X-Wing - Solo Command\|X-Wing: Solo Command]]* (and [[X-Wing - Solo Command (unabridged audiobook)\|unabridged audiobook]]) - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)     "[[Plant Food]]" — *[[The Kathol Outback]]* (Reprinted and collected in *[[The DarkStryder Campaign, Deluxe]]*) - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)     "[[Harm's Way]]" — *[[The Kathol Rift]]* (Reprinted and collected in *[[The DarkStryder Campaign, Deluxe]]*) - *[[Dark Force Rising]]* (and [[Dark Force Rising (unabridged audiobook)\|unabridged audiobook]]) - *[[The Last Command]]* (and [[The Last Command (unabridged audiobook)\|unabridged audiobook]]) - *[[Star Wars - Jedi Knight - Mysteries of the Sith\|Star Wars: Jedi Knight: Mysteries of the Sith]]* - [[Children of the Jedi (novel)\|*Children of the Jedi*]] - *[[Star Wars - Jedi Knight II - Jedi Outcast\|Star Wars: Jedi Knight II: Jedi Outcast]]* - *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* - *[[The New Jedi Order - Dark Tide II - Ruin\|The New Jedi Order: Dark Tide II: Ruin]]* - *[[The New Jedi Order - Agents of Chaos I - Hero's Trial\|The New Jedi Order: Agents of Chaos I: Hero's Trial]]* - *[[Fate of the Jedi - Vortex\|Fate of the Jedi: Vortex]]* (and [[Fate of the Jedi - Vortex (audiobook)\|audiobook]]) - [[Legacy (2006) 7\|*Legacy* (2006) 7]] |
+| - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)     [[Trading Scars\|"Trading Scars"]] on *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/news-article/20170817)) ([backup link](https://web.archive.org/web/20191002084432/https://www.swtor.com/info/news/news-article/20170817)) (Mentioned only) - *[[Star Wars - Republic Commando\|Star Wars: Republic Commando]]* - [[Star Wars - The Clone Wars (video game)\|*Star Wars: The Clone Wars* video game]] - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Counterattack]]" - *[[Star Wars - The Clone Wars\|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)\|Point of No Return]]" - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] - [[Purge – The Tyrant's Fist 1\|*Purge – The Tyrant's Fist* 1]] (Mentioned only) - *[[Coruscant Nights I - Jedi Twilight\|Coruscant Nights I: Jedi Twilight]]* - *[[Star Wars - The Force Unleashed\|Star Wars: The Force Unleashed]]* - "[[The Evacuation of Jatee]]" — *[[Supernova (sourcebook)\|Supernova]]* - *[[Star Tours - The Adventures Continue\|Star Tours: The Adventures Continue]]* - *[[Star Wars - Empire at War - Forces of Corruption\|Star Wars: Empire at War: Forces of Corruption]]* - *[[Star Wars - Dark Forces\|Star Wars: Dark Forces]]* - *[[Star Wars - Dark Forces Remaster\|Star Wars: Dark Forces Remaster]]* - *[[Shadow Games]]* - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] (First appearance) - [[Empire 18\|*Empire* 18]] - [[Empire 31\|*Empire* 31]] - [[Scavenger Hunt (adventure)\|*Scavenger Hunt*]] (as MSE-6 General Purpose Droid) - [[Operation - Elrood (book)\|*Operation: Elrood*]] - [[Starfall (adventure)\|*Starfall*]] (reprinted in *[[Classic Adventures - Volume Five\|Classic Adventures: Volume Five]]*) (First identified as MSE-6 general purpose Droid and MSE-6 General Purpose Droid) - *[[Star Wars Galaxies - The Ruins of Dantooine\|Star Wars Galaxies: The Ruins of Dantooine]]* - *[[Star Wars Galaxies\|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided\|*An Empire Divided*]] (Mentioned only) - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements\|NGE]]) - [[Star Wars - Episode V The Empire Strikes Back\|*Star Wars*: Episode V *The Empire Strikes Back*]] - *[[Star Wars - Rebel Assault II - The Hidden Empire\|Star Wars: Rebel Assault II: The Hidden Empire]]* - "[[A Case of Mistaken Identities]]" — *[[Shadows of the Empire Planets Guide]]* - "[[There's Many a Slip Betwixt Cup and Lip]]" — *[[Mos Eisley Adventure Set]]* (Picture only) - [[Star Wars - Episode VI Return of the Jedi\|*Star Wars*: Episode VI *Return of the Jedi*]] - *[[Star Wars - Jedi Knight - Dark Forces II\|Star Wars: Jedi Knight: Dark Forces II]]* - *[[X-Wing - Solo Command\|X-Wing: Solo Command]]* (and [[X-Wing - Solo Command (unabridged audiobook)\|unabridged audiobook]]) - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)     "[[Plant Food]]" — *[[The Kathol Outback]]* (Reprinted and collected in *[[The DarkStryder Campaign, Deluxe]]*) - ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800)     "[[Harm's Way]]" — *[[The Kathol Rift]]* (Reprinted and collected in *[[The DarkStryder Campaign, Deluxe]]*) - *[[Dark Force Rising]]* (and [[Dark Force Rising (unabridged audiobook)\|unabridged audiobook]]) - *[[The Last Command]]* (and [[The Last Command (unabridged audiobook)\|unabridged audiobook]]) - *[[Star Wars - Jedi Knight - Mysteries of the Sith\|Star Wars: Jedi Knight: Mysteries of the Sith]]* - [[Children of the Jedi (novel)\|*Children of the Jedi*]] - *[[Star Wars - Jedi Knight II - Jedi Outcast\|Star Wars: Jedi Knight II: Jedi Outcast]]* - *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* - *[[The New Jedi Order - Dark Tide II - Ruin\|The New Jedi Order: Dark Tide II: Ruin]]* - *[[The New Jedi Order - Agents of Chaos I - Hero's Trial\|The New Jedi Order: Agents of Chaos I: Hero's Trial]]* - *[[Fate of the Jedi - Vortex\|Fate of the Jedi: Vortex]]* (and [[Fate of the Jedi - Vortex (audiobook)\|audiobook]]) - [[Legacy (2006) 7\|*Legacy* (2006) 7]] |
 | --- |
 
 ### Non-canon appearances
@@ -140,19 +142,20 @@ The MSE-6-series repair droid first appeared in the film [[Star Wars - Episode I
 ## Notes and references
 
 [^CFTD-1]: *[[Cynabar's Fantastic Technology - Droids|Cynabar's Fantastic Technology: Droids]]*
-[^The-New-Essential-Guide-to-Droids-2]: *[[The New Essential Guide to Droids]]*
-[^RC-3]: *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
-[^Counterattack-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Counterattack]]"
-[^Episode-IV-5]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^FoC-6]: *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
-[^SWG-7]: *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]])
-[^SC-8]: *[[X-Wing - Solo Command|X-Wing: Solo Command]]*
-[^JK-DF2-9]: *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*
-[^NJO-AoC1-10]: *[[The New Jedi Order - Agents of Chaos I - Hero's Trial|The New Jedi Order: Agents of Chaos I: Hero's Trial]]*
-[^Legacy-7-11]: [[Legacy (2006) 7|*Legacy* (2006) 7]]
-[^Handbook-12]: *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
-[^ANH-13]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^Empire-of-Dreams-14]: *[[Empire of Dreams - The Story of the Star Wars Trilogy|Empire of Dreams: The Story of the Star Wars Trilogy]]*
+[^Starfall-2]: [[Starfall (adventure)|*Starfall*]]
+[^The-New-Essential-Guide-to-Droids-3]: *[[The New Essential Guide to Droids]]*
+[^RC-4]: *[[Star Wars - Republic Commando|Star Wars: Republic Commando]]*
+[^Counterattack-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Counterattack]]"
+[^Episode-IV-6]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^FoC-7]: *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
+[^SWG-8]: *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]])
+[^SC-9]: *[[X-Wing - Solo Command|X-Wing: Solo Command]]*
+[^JK-DF2-10]: *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*
+[^NJO-AoC1-11]: *[[The New Jedi Order - Agents of Chaos I - Hero's Trial|The New Jedi Order: Agents of Chaos I: Hero's Trial]]*
+[^Legacy-7-12]: [[Legacy (2006) 7|*Legacy* (2006) 7]]
+[^Handbook-13]: *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
+[^ANH-14]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^Empire-of-Dreams-15]: *[[Empire of Dreams - The Story of the Star Wars Trilogy|Empire of Dreams: The Story of the Star Wars Trilogy]]*
 
 In other languages
 
@@ -164,4 +167,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Dr%C3%B3ide_MSE-6)
 
 - Related categories:
-- MSE-6 series repair droids
+- [[Category - MSE-6 series repair droids|MSE-6 series repair droids]]

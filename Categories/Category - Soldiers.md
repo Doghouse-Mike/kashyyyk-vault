@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (223)
+## Pages in this category (222)
 
 - [[Admiral (soldier)]]
 - [[Akk Guard]]
@@ -52,7 +52,6 @@ In other languages
 - [[Category - Enforcers|Category:Enforcers]]
 - [[Category - First Order military specializations|Category:First Order military specializations]]
 - [[Category - Galactic Alliance soldiers|Category:Galactic Alliance soldiers]]
-- [[Category - Galactic Republic soldiers|Category:Galactic Republic soldiers]]
 - [[Category - Imperial military specializations|Category:Imperial military specializations]]
 - [[Category - Kaleesh warriors|Category:Kaleesh warriors]]
 - [[Category - Mandalorian warrior variants|Category:Mandalorian warrior variants]]

@@ -64,7 +64,7 @@ In other languages
 - [[Maintenance Droid M2-T2]]
 - [[Mark II reactor drone]]
 - [[Mark II reactor drone - Legends|Mark II reactor drone/Legends]]
-- [[Mark One Pistoeka sabotage droid]]
+- [[Mark One buzz droid]]
 - [[Metalwork droid]]
 - [[Mobile]]
 - [[MSE series]]

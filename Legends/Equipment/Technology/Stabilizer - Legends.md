@@ -5,8 +5,8 @@ aliases:
   - "Stabilizer fin"
   - "Stabilizing-fin"
 source: "https://starwars.fandom.com/wiki/Stabilizer/Legends"
-revision: 15823437
-archived: 2026-12-03
+revision: 15907541
+archived: 2026-12-25
 categories:
   - "[[Category - Air vehicle components]]"
   - "[[Category - Ground vehicle components]]"
@@ -68,6 +68,7 @@ On [[Swoop - Legends|swoopbikes]], the stabilizer extended out from the front of
 - *[[Lords of the Expanse]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[The Essential Guide to Droids]]*
+- *[[Living Force Campaign Guide]]*
 - [Message to Spacers 7](https://web.archive.org/web/20100415034008/http://www.wizards.com/default.asp?x=starwars/article/Mesop7) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/Mesop7) is defunct)
 - *[[Millennium Falcon Owner's Workshop Manual]]*
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

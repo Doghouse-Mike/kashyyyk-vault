@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,014)
+## Pages in this category (6,015)
 
 - [['AT-AT' SpecPlate|"AT-AT" SpecPlate]]
 - [['I'd Just As Soon Kiss a Wookiee!' - The Quotable Star Wars|"I'd Just As Soon Kiss a Wookiee!": The Quotable Star Wars]]
@@ -1024,4 +1024,4 @@ In other languages
 - [[Empire 26]]
 - [[Empire 27]]
 
-*…and 5,014 more — see this note's backlinks.*
+*…and 5,015 more — see this note's backlinks.*

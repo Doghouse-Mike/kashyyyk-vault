@@ -1,10 +1,10 @@
 ---
 title: "Mantellian Trooper"
 source: "https://starwars.fandom.com/wiki/Mantellian_Trooper"
-revision: 15533250
-archived: 2026-12-02
+revision: 15907104
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Mantellian Army personnel]]"
 affiliation:

@@ -5,8 +5,8 @@ aliases:
   - "Czerka Outland rifle"
   - "Outland Rifle"
 source: "https://starwars.fandom.com/wiki/Outland_rifle/Legends"
-revision: 15785639
-archived: 2026-12-02
+revision: 15909071
+archived: 2026-12-25
 categories:
   - "[[Category - Czerka Arms products]]"
   - "[[Category - Legends articles]]"
@@ -50,7 +50,7 @@ The **Outland rifle** was a bolt-action [[Slugthrower - Legends|slugthrower]] pr
 
 An exceptionally sturdy rifle popular on backwater planets and the extreme edges of the galaxy, the Outland was reliable and easy to disassemble for storage and cleaning. Like many slugthrowers the Outland propelled a metal slug at supersonic speeds through chemical explosion, and was noted for having an exceptionally long range of a kilometer and a half.[^LOW-1] These slugs were heavier than most rifles, owing to their power and range, and as a result had to be manually advanced into the chamber through bolt-action, making rapid fire difficult.[^G4-2] Its range, combined with a retractable stock, bipod, and optional [[NightMight 4NS scope]] made it ideally suited for long range hunting and killing.[^LOW-1]
 
-Because of its sturdy construction, many used the rifle as a melee weapon - pairing the rifle with a [[Bayonet|bayonet]], using the rifle as a spear when hunting.[^G4-2] Despite primarily being a sniping weapon, at least some of these rifles were modified for quick bursts of close-range fire.[^GAW-3]
+Because of its sturdy construction, many used the rifle as a melee weapon - pairing the rifle with a [[Bayonet - Legends|bayonet]], using the rifle as a spear when hunting.[^G4-2] Despite primarily being a sniping weapon, at least some of these rifles were modified for quick bursts of close-range fire.[^GAW-3]
 
 ## Notable users
 

@@ -4,8 +4,8 @@ aliases:
   - "Geologist/Legends"
   - "Exogeologist"
 source: "https://starwars.fandom.com/wiki/Geologist/Legends"
-revision: 15768208
-archived: 2026-12-02
+revision: 15907175
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scientific occupations]]"
@@ -56,6 +56,7 @@ In [[40 ABY - Legends|40 ABY]], a geologist and a [[Minerals engineer|minerals e
 - *[[Tales of the Jedi Companion]]*
 - *[[The Black Sands of Socorro]]*
 - *[[The Essential Guide to Planets and Moons]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[The Official Star Wars Fact File 7|*The Official Star Wars Fact File* 7]] PLA 1-6: Planets of the Core Worlds
 - *[[Geonosis and the Outer Rim Worlds]]*
@@ -67,4 +68,4 @@ In [[40 ABY - Legends|40 ABY]], a geologist and a [[Minerals engineer|minerals e
 [^GORW-1]: *[[Geonosis and the Outer Rim Worlds]]*
 
 - Related categories:
-- Geologists
+- [[Category - Geologists|Geologists]]

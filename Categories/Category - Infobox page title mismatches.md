@@ -3,8 +3,8 @@ title: "Category:Infobox page title mismatches"
 aliases:
   - "Category:Infobox page title mismatches"
 source: "https://starwars.fandom.com/wiki/Category:Infobox_page_title_mismatches"
-revision: 15903652
-archived: 2026-12-22
+revision: 15909411
+archived: 2026-12-25
 categories:
   - "[[Category - Hidden categories]]"
   - "[[Category - High-priority template and page issues - Empty]]"

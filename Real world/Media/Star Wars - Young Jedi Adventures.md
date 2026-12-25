@@ -6,8 +6,8 @@ aliases:
   - "YJA"
   - "Young Jedi Adventures"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures"
-revision: 15876085
-archived: 2026-12-03
+revision: 15908478
+archived: 2026-12-25
 categories:
   - "[[Category - Canon animated television series]]"
   - "[[Category - Canon media]]"
@@ -108,13 +108,15 @@ On [[November 18]], [[2025]], the series was nominated for four Emmy Awards: "Ou
 
 A [[Young Jedi Adventures Season Three|third season]] was announced at [[Celebration Japan (2025)|Celebration Japan]],[^Season-3-Coming-29] which released on December 8, 2025.[^S3-Release-6] The droids [[Beepers]], [[Dozer]], [[Gigi]], [[Dotti]] and the droid builder and tinkerer [[Rek Minuu]] were introduced as new characters.[^Season-3-Coming-29] Nubs also appeared at the Kids Corner during Celebration Japan.[^Season-3-Coming-29] Season Three consists of seven episodes.[^S3-Release-6]
 
+On [[December 11]], 2026, the final episode "[[Making Friends]]" was nominated for three Children's and Family Emmy Awards at the 5th Annual Children & Family Emmy Awards, which is scheduled to take place on [[March 23]], [[2027]]. These nominations are Outstanding Voice Directing for an Animated Series, Outstanding Editing for a Preschool Animated Program, and Outstanding Sound Mixing and Sound Editing for a Preschool Animated Program.[^Burns-Dec-11-2026-30]
+
 ## Media
 
 ### Seasons
 
 | Season | Logo | Episodes | First airdate | Last airdate |
 | --- | --- | --- | --- | --- |
-| [[Young Jedi Adventures Season One\|1]] | ![Young Jedi Adventures logo|50](https://static.wikia.nocookie.net/starwars/images/d/de/Young_Jedi_Adventures_logo.png/revision/latest/scale-to-width-down/800) | - 6 shorts - 25 episodes | - [[March 27]], [[2023]] (Shorts)[^Meet-3] - [[April 8]], 2023 ([[Celebration Europe (2023)\|Celebration Europe]])[^Panels-4] - [[May 4]], 2023 (Disney+)[^D23-May-24] | [[March 15]], [[2024]][^Disney-March-30] |
+| [[Young Jedi Adventures Season One\|1]] | ![Young Jedi Adventures logo|50](https://static.wikia.nocookie.net/starwars/images/d/de/Young_Jedi_Adventures_logo.png/revision/latest/scale-to-width-down/800) | - 6 shorts - 25 episodes | - [[March 27]], [[2023]] (Shorts)[^Meet-3] - [[April 8]], 2023 ([[Celebration Europe (2023)\|Celebration Europe]])[^Panels-4] - [[May 4]], 2023 (Disney+)[^D23-May-24] | [[March 15]], [[2024]][^Disney-March-31] |
 | [[Young Jedi Adventures Season Two\|2]] | ![YJAS2-Logo|50](https://static.wikia.nocookie.net/starwars/images/f/fe/YJAS2-Logo.png/revision/latest/scale-to-width-down/800) | - 6 shorts - 23 episodes | - [[August 2]], [[2024]] (Shorts)[^Season-2-Announcement-14] - [[August 14]], 2024 (Series)[^Season-2-Announcement-14] | [[March 19]], [[2025]][^Season-2-Resume-15] |
 | [[Young Jedi Adventures Season Three\|3]] | ![YJAS2-Logo|50](https://static.wikia.nocookie.net/starwars/images/f/fe/YJAS2-Logo.png/revision/latest/scale-to-width-down/800) | 7 episodes | [[December 8]], [[2025]][^S3-Release-6] | December 8, 2025[^S3-Release-6] |
 
@@ -154,7 +156,8 @@ A [[Young Jedi Adventures Season Three|third season]] was announced at [[Celebra
 [^Emmy-Awards-Nov-2025-27]: [The Walt Disney Company Dominates Across All Studios and Companies with Record-Breaking 103 Children’s & Family Emmy® Award Nominations](https://thewaltdisneycompany.com/children-family-emmy-award-nominations) on [[The Walt Disney Company|the Walt Disney Company]]'s [official website](https://thewaltdisneycompany.com) ([backup link](https://web.archive.org/web/20251124024203/https://thewaltdisneycompany.com/children-family-emmy-award-nominations))
 [^SWNN-Nov-2025-28]: [‘Star Wars: Skeleton Crew,’ ‘Young Jedi Adventures,’ and ‘Rebuild the Galaxy’ All Recognized in the ‘Children & Family Emmy’ Nominations](https://www.starwarsnewsnet.com/2025/11/star-wars-skeleton-crew-young-jedi-adventures-and-rebuild-the-galaxy-all-recognized-in-the-children-family-emmy-nominations.html) by Jay Goodearl on Star Wars News Net ([[November 19]], [[2025]]) ([backup link](https://web.archive.org/web/20251124024633/https://www.starwarsnewsnet.com/2025/11/star-wars-skeleton-crew-young-jedi-adventures-and-rebuild-the-galaxy-all-recognized-in-the-children-family-emmy-nominations.html))
 [^Season-3-Coming-29]: [*Star Wars: Young Jedi Adventures* Season 3 Coming This Fall!](https://www.starwars.com/news/star-wars-celebration-2025-young-jedi-adventures-season-3) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260212011047/https://www.starwars.com/news/star-wars-celebration-2025-young-jedi-adventures-season-3))
-[^Disney-March-30]: [Disney Channel March Premieres — Updated 2/26](https://cabletvt.powerrangermail.net/index.php/topic,7067.0.html) on [cabletvt.powerrangermail.net](https://cabletvt.powerrangermail.net) ([[February 2]], [[2024]]) ([backup link](https://web.archive.org/web/20240204223853/https://cabletvt.powerrangermail.net/index.php/topic,7067.0.html)) |
+[^Burns-Dec-11-2026-30]: [Nominations for LEGO Star Wars: Rebuild the Galaxy and Young Jedi Adventures at Children's and Family Emmy Awards](https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards/) by James Burns on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20261223124246/https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards/))
+[^Disney-March-31]: [Disney Channel March Premieres — Updated 2/26](https://cabletvt.powerrangermail.net/index.php/topic,7067.0.html) on [cabletvt.powerrangermail.net](https://cabletvt.powerrangermail.net) ([[February 2]], [[2024]]) ([backup link](https://web.archive.org/web/20240204223853/https://cabletvt.powerrangermail.net/index.php/topic,7067.0.html)) |
 | --- |
 
 ## External links
@@ -176,4 +179,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars:_Young_Jedi_Adventures)
 
 - Related categories:
-- Star Wars: Young Jedi Adventures
+- [[Category - Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]

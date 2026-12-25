@@ -1,8 +1,8 @@
 ---
 title: "The Syndicate"
 source: "https://starwars.fandom.com/wiki/The_Syndicate"
-revision: 15679568
-archived: 2026-12-03
+revision: 15906800
+archived: 2026-12-25
 categories:
   - "[[Category - Criminal syndicates and cartels]]"
   - "[[Category - Legends articles]]"
@@ -19,9 +19,9 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Leader(s) | [[Alina Impeveri]][^Holes-1] |
-> | Headquarters | [[Ishkik caverns]], [[Cularin - Legends\|Cularin]][^Holes-1] |
+> | Headquarters | [[Ishkik Caverns]], [[Cularin - Legends\|Cularin]][^Holes-1] |
 
-**The Syndicate**[^Quarters-2] was a criminal organization that was ran on [[Cularin - Legends|Cularin]] by [[Alina Impeveri]], during the waning [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]]. It was based in the [[Ishkik caverns]].[^Holes-1]
+**The Syndicate**[^Quarters-2] was a criminal organization that was ran on [[Cularin - Legends|Cularin]] by [[Alina Impeveri]], during the waning [[Standard year - Legends|years]] of the [[Galactic Republic - Legends|Galactic Republic]]. It was based in the [[Ishkik Caverns]].[^Holes-1]
 
 ## Appearances
 

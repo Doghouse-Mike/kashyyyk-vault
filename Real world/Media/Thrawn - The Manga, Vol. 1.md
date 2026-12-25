@@ -4,8 +4,8 @@ aliases:
   - "Thrawn: The Manga, Vol. 1"
   - "Thrawn, Vol. 1"
 source: "https://starwars.fandom.com/wiki/Thrawn:_The_Manga,_Vol._1"
-revision: 15832729
-archived: 2026-12-03
+revision: 15908139
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon manga volumes]]"
@@ -69,6 +69,11 @@ US cover
 Characters
 
 | - [[Angel (pirate)\|Angel]] - [[Merri Barlin]] - [[Mosh Barris]] - [[Nevil Cygni]] - [[Nels Deyland]] (Mentioned only) - [[Deenlark]] - [[Fitz]] - [[Foss]] (Mentioned only) - [[Jakeeb]] - [[Layneo]] - [[Spenc Orbar]] - [[Darth Sidious\|Sheev Palpatine]] - [[Voss Parck]] - [[Arihnda Pryce]] - [[Filia Rossi]] - [[Anakin Skywalker]] (Vision) - [[Mitth'raw'nuruodo]] "Thrawn" - [[Rosita Turuy]] - [[Eli N. Vanto]] - [[Vanto (Mr.)]] - [[Vanto (Ms.)]] - [[Rik Virgilio]] - [[Plor Wiskovis]] - [[Wyan]] |
+| --- |
+
+Droid models
+
+| - [[Sabotage droid]]   - [[Pistoeka sabotage droid]]     - [[Mark One buzz droid]] |
 | --- |
 
 Locations

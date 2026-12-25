@@ -4,9 +4,10 @@ aliases:
   - "Governor Roshti"
   - "Roshti"
 source: "https://starwars.fandom.com/wiki/Gupat_Roshti"
-revision: 15905408
-archived: 2026-12-21
+revision: 15908460
+archived: 2026-12-25
 categories:
+  - "[[Category - Artisans]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Enslaved individuals]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -69,7 +70,7 @@ Eventually, [[Jedi Knight]] [[Anakin Skywalker]], his [[Padawan]] [[Ahsoka Tano]
 
 Roshti governed the peaceful Togruta artisan colony of Kiros.
 
-Gupat Roshti was the [[Governor|governor]] of the idyllic [[Togruta]] [[Artisan colony|artisan colony]] on the [[Planet|planet]] [[Kiros]] during the [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]].[^Kiros-DB-6] In [[20 BBY]],[^Date-7] Roshti spoke with[^Kidnapped-2] [[Grand Master]][^Yoda-DB-8] [[Yoda]] on a [[Hologram|hologram]], explaining there was not a [[Soldier|warrior]] among the people of his Togrutan artisan colony and an armed conflict would destroy their civilization. Yoda warned Roshti that he could not trust [[Count of Serenno|Count]] [[Dooku]]. However, it was already too late, and the Separatists arrived on the planet as the two spoke.[^Kidnapped-2]
+Gupat Roshti was the [[Governor|governor]] of the idyllic [[Togruta]] [[Artisan colony|artisan colony]] on the [[Planet|planet]] [[Kiros]] during the [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]].[^Kiros-DB-6] In [[20 BBY]],[^Date-7] Roshti spoke with[^Kidnapped-2] [[Grand Master]][^Yoda-DB-8] [[Yoda]] on a [[Hologram|hologram]], explaining there was not a [[Soldier|warrior]] among the people of his Togrutan [[Artisan|artisan]] colony and an armed conflict would destroy their civilization. Yoda warned Roshti that he could not trust [[Count of Serenno|Count]] [[Dooku]]. However, it was already too late, and the Separatists arrived on the planet as the two spoke.[^Kidnapped-2]
 
 When Roshti and two Togrutan colonists met [[Count]] Dooku, the [[Zygerrian]] [[Commander|commander]] [[Darts D'Nar]], and Dooku's [[Battle droid|battle droids]], the governor reminded Dooku that his people had chosen to remain neutral in the Clone Wars. Roshti then asked the Count why he had [[Conquest of Kiros|launched an invasion]]. Dooku insisted the occupation was peaceful for the protection of Roshti and the colonists until the conflict was resolved.[^Kidnapped-2]
 
@@ -153,7 +154,7 @@ Later, Roshti and several other Togrutan colonists were barricaded in a room at 
 
 The Wolfpack assisted in the rescue of Roshti and his people.
 
-Once the Wolfpack was in position, Tano instructed the Togrutas to climb down the cables in groups. Roshti was the first to climb down, with his surviving people following the governor's lead. After they were all safely on the deck of the *Hand of Justice*, Wolffe warned Tano the facility was breaking up. They all ran to the interior of the cruiser, which flew away from the processing facility. Once the cruiser was clear of the facility, Koon ordered the remaining [[Low Altitude Assault Transport - infantry|gunships]] to open fire and destroy the facility.[^Escape-from-Kadavo-5]
+Once the Wolfpack was in position, Tano instructed the Togrutas to climb down the cables in groups. Roshti was the first to climb down, with his surviving people following the governor's lead. After they were all safely on the deck of the *Hand of Justice*, Wolffe warned Tano the facility was breaking up. They all ran to the interior of the cruiser, which flew away from the processing facility. Once the cruiser was clear of the facility, Master Plo ordered the remaining [[Low Altitude Assault Transport - infantry|gunships]] to open fire and destroy the facility.[^Escape-from-Kadavo-5]
 
 ### Aftermath
 
@@ -171,7 +172,7 @@ Once the Wolfpack was in position, Tano instructed the Togrutas to climb down th
 
 Ahsoka Tano spoke with Governor Roshti after the Battle of Kadavo.
 
-After the Republic left Kadavo, Roshti talked with Tano, Skywalker, Kenobi and Koon onboard Coburn's [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]]. The governor thanked the Jedi and the Republic for saving his life and that of his people. Skywalker replied Tano was the real hero and without her creativity, he did not believe Roshti's people would have been brought to safety.[^Escape-from-Kadavo-5]
+After the Republic left Kadavo, Roshti talked with Tano, Skywalker, Kenobi and Plo Koon onboard Coburn's [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]]. The governor thanked the Jedi and the Republic for saving his life and that of his people. Skywalker replied Tano was the real hero and without her creativity, he did not believe Roshti's people would have been brought to safety.[^Escape-from-Kadavo-5]
 
 In private, Roshti told Tano she had done a great deed to her people. Tano questioned why Roshti was sad. Roshti informed her that he was relieved she and the Jedi did their best. However, he did not believe his people would recover from the horrors they just experienced for a substantial period of time. Tano reminded the governor that surviving the endeavor only strengthened his people. Roshti smiled in agreement and announced to Tano that the people of Kiros would consider joining the Republic, an idea Tano agreed was a wise choice.[^Escape-from-Kadavo-5]
 
@@ -220,11 +221,12 @@ As the governor of the peaceful colony of Kiros, Roshti did not use any [[Weapon
 
 Roshti in the Star Wars Legends comic book version of the story
 
-In the current *[[Star Wars]]* [[Canon|canon]], Gupat Roshti first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[Kidnapped]]," the eleventh episode of the show's [[The Clone Wars - Season Four|fourth season]][^Kidnapped-2] which first aired on [[November 25]], [[2011]].[^Explore-Kidnapped-14] He was first identified as "Gupat" in the [[2021]] reference book *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*, written by [[Jason Fry]].[^TCWE-4] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Roshti - Legends|Roshti's]] first appearance was in the comic [[The Clone Wars 1|first issue]] of the [[Star Wars - The Clone Wars (comic series)|*Star Wars: The Clone Wars* comic series]],[^The-Clone-Wars-1-15] which was released on [[September 10]], [[2008]].[^Dark-Horse-16] The comics were written by [[Henry Gilroy]] and illustrated by [[Scott Hepburn]],[^The-Clone-Wars-1-15] with Gilroy later writing the TV series adaption of the storyline, alongside [[Steven Melching]].[^Kidnapped-2]
+In the current *[[Star Wars]]* [[Canon|canon]], Gupat Roshti first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[Kidnapped]],"[^Kidnapped-2] the eleventh episode of the animated series' [[The Clone Wars - Season Four|fourth season]], which first aired on [[November 25]], [[2011]].[^Explore-Kidnapped-14] He was first identified as "Gupat" in the [[2021]] reference book *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*, written by [[Jason Fry]].[^TCWE-4] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Roshti - Legends|Roshti's]] first appearance was in the comic [[The Clone Wars 1|first issue]] of the [[Star Wars - The Clone Wars (comic series)|*Star Wars: The Clone Wars* comic series]],[^The-Clone-Wars-1-15] which was released on [[September 10]], [[2008]].[^Dark-Horse-16] The comics were written by [[Henry Gilroy]] and illustrated by [[Scott Hepburn]],[^The-Clone-Wars-1-15] with Gilroy later writing the TV series adaption of the storyline, alongside [[Steven Melching]].[^Kidnapped-2]
 
 According to Supervising Director [[Dave Filoni]], the script originally had Roshti knowing or having known Ahsoka Tano's [[Tano family|parents]] as a means to imply that Tano's instinct to save people was motivated by that. However, the idea was dropped as the crew did not want to flesh out the scene and Filoni personally felt Roshti saying that to Tano would sound like something "mean."[^TFN-13]
 
-In an alternate ending to "[[Escape from Kadavo]]," the third and final episode of the *The Clone Wars* season four Kiros and Zygerria arc,[^Escape-from-Kadavo-5] which released on [[January 6]], [[2012]],[^Insider-130-Launch-Pad-17] Roshti and his people were returned to the artisan colony by [[Low Altitude Assault Transport|Republic gunships]]. In the Governor's tower, Roshti watched from the broken window, as the Wolfpack helped the surviving Togrutas return to their homes. Kenobi and Skywalker walked up behind the governor and asked if it should be a day to celebrate. Roshti informed them he wished he could celebrate, but his people had changed as a result of their endeavor. As a result, something had awakened in the Togrutas that made them angry. After Roshti left the scene, Skywalker said that the Jedi could not allow the Togrutas' experience to happen again. Skywalker questioned Kenobi if they were doing all they could to protect the people of the Republic. He reminded Kenobi that there was a difference between imprisoning slaves and enforcing justice.[^Bluray-18]
+In an alternate ending to "[[Escape from Kadavo]]," the thirteenth episode of *The Clone Wars* season four,[^Escape-Kadavo-ep-guide-17]
+which released on [[January 6]], [[2012]],[^Insider-130-Launch-Pad-18] Roshti and his people were returned to the artisan colony by [[Low Altitude Assault Transport|Republic gunships]]. In the Governor's tower, Roshti watched from the broken window, as the Wolfpack helped the surviving Togrutas return to their homes. Kenobi and Skywalker walked up behind the governor and asked if it should be a day to celebrate. Roshti informed them he wished he could celebrate, but his people had changed as a result of their endeavor. As a result, something had awakened in the Togrutas that made them angry. After Roshti left the scene, Skywalker said that the Jedi could not allow the Togrutas' experience to happen again. Skywalker questioned Kenobi if they were doing all they could to protect the people of the Republic. He reminded Kenobi that there was a difference between imprisoning slaves and enforcing justice.[^Bluray-19]
 
 ## Appearances
 
@@ -239,13 +241,16 @@ In an alternate ending to "[[Escape from Kadavo]]," the third and final episode 
 - ["Kidnapped" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/kidnapped-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200126020703/https://www.starwars.com/series/clone-wars/kidnapped-episode-guide))
 - ["Slaves of the Republic" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200308163417/https://www.starwars.com/series/clone-wars/slaves-of-the-republic-episode-guide))
 - ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
+- [brezak](https://web.archive.org/web/20131031223712/http://starwars.com/explore/encyclopedia/characters/brezak) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/brezak) is defunct) (Indirect mention only)
 - [Darts D'Nar](https://web.archive.org/web/20140106171104/http://starwars.com/explore/encyclopedia/characters/dartsdnar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/dartsdnar) is defunct) (Indirect mention only)
 - [Governor Roshti](https://web.archive.org/web/20131112043457/http://starwars.com/explore/encyclopedia/characters/governorroshti) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/governorroshti) is defunct)
+- [Queen Miraj Scintel](https://web.archive.org/web/20131009030955/http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/queenmirajscintel) is defunct) (Indirect mention only)
 - [Kiros](https://web.archive.org/web/20131027041558/http://starwars.com/explore/encyclopedia/locations/kiros) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/kiros) is defunct)
 - [[Star Wars Helmet Collection 37|*Star Wars Helmet Collection*: AT-RT Driver]] Helmets: AT-RT Drivers (Indirect mention only)
 - [*The Clone Wars* Rewatch: "Kidnapped" And Enslaved](https://www.starwars.com/news/the-clone-wars-rewatch-kidnapped) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200110181736/https://www.starwars.com/news/the-clone-wars-rewatch-kidnapped))
 - [*The Clone Wars* Rewatch: Who are the Real "Slaves of the Republic"?](https://www.starwars.com/news/the-clone-wars-rewatch-slaves-of-the-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200117173710/https://www.starwars.com/news/the-clone-wars-rewatch-slaves-of-the-republic)) (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* (First identified as Gupat)
+- [Brezak](https://www.starwars.com/databank/brezak) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210628002430/https://www.starwars.com/databank/brezak)) (Indirect mention only)
 - [Clone Captain Rex](https://www.starwars.com/databank/clone-captain-rex) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230204184649/https://www.starwars.com/databank/clone-captain-rex)) (Indirect mention only)
 - [Clone Commander Cody](https://www.starwars.com/databank/clone-commander-cody) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032621/https://www.starwars.com/databank/clone-commander-cody)) (Indirect mention only)
 - [Darts D'Nar](https://www.starwars.com/databank/darts-dnar) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170714124032/https://www.starwars.com/databank/darts-dnar)) (Indirect mention only)
@@ -273,8 +278,9 @@ In an alternate ending to "[[Escape from Kadavo]]," the third and final episode 
 [^Explore-Kidnapped-14]: ["Kidnapped" - *The Clone Wars* Episode Guide"](https://web.archive.org/web/20111121204419/https://www.starwars.com/explore/the-clone-wars/ep411) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep411) is obsolete)
 [^The-Clone-Wars-1-15]: [[The Clone Wars 1|*The Clone Wars* 1]]
 [^Dark-Horse-16]: [Star Wars: The Clone Wars #1](https://www.darkhorse.com/Comics/15-679/Star-Wars-The-Clone-Wars-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200218122227/https://www.darkhorse.com/Comics/15-679/Star-Wars-The-Clone-Wars-1))
-[^Insider-130-Launch-Pad-17]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
-[^Bluray-18]: [[Star Wars - The Clone Wars The Complete Season Four|*Star Wars: The Clone Wars* The Complete Season Four]], "Jedi Temple Archives" Blu-ray feature for "Escape from Kadavo"
+[^Escape-Kadavo-ep-guide-17]: ["Escape from Kadavo" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221151821/https://www.starwars.com/series/clone-wars/escape-from-kadavo-episode-guide))
+[^Insider-130-Launch-Pad-18]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
+[^Bluray-19]: [[Star Wars - The Clone Wars The Complete Season Four|*Star Wars: The Clone Wars* The Complete Season Four]], "Jedi Temple Archives" Blu-ray feature for "Escape from Kadavo"
 
 In other languages
 

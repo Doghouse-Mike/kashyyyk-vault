@@ -1,8 +1,8 @@
 ---
 title: "Wilton Santos"
 source: "https://starwars.fandom.com/wiki/Wilton_Santos"
-revision: 14239211
-archived: 2026-12-03
+revision: 15908509
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book pencillers]]"
 kind: "People"
@@ -29,4 +29,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Wilton_Santos)
+- [français](https://starwars.fandom.com/fr/wiki/Wilton_Santos)
 - [polski](https://www.ossus.pl/biblioteka/Wilton_Santos)

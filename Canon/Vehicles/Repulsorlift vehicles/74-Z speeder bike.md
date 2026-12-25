@@ -6,8 +6,8 @@ aliases:
   - "74-z Speeder bike"
   - "74-z speeder bike"
 source: "https://starwars.fandom.com/wiki/74-Z_speeder_bike"
-revision: 15898772
-archived: 2026-12-21
+revision: 15909119
+archived: 2026-12-25
 categories:
   - "[[Category - Aratech Repulsor Company products]]"
   - "[[Category - Canon articles]]"
@@ -27,6 +27,7 @@ affiliation:
   - "[[Heroes of Yavin]]"
   - "[[Imperial Remnant]]"
   - "[[Gideon's Imperial remnant]]"
+  - "[[Galactic Society of Creature Enthusiasts]]"
 type: "Speeder bike"
 manufacturer:
   - "[[Aratech Repulsor Company]]"
@@ -60,18 +61,19 @@ tags:
 > | Power plant | [[Power generator]] with self-charging [[Fuel cell\|fuel cells]][^Complete-New-4] |
 > | Sensor systems | • Forward multi-[[Scanner (disambiguation)\|scanner]] array[^Complete-New-4] |
 > | Targeting systems | [[Tracking sensor]][^Complete-New-4] |
-> | Armament | [[Ax-20 blaster cannon]][^Geektionary-5] (1)[^RotJ-6] |
+> | Countermeasures | [[Jammer\|Signal jammer]][^RotJ-5] |
+> | Armament | [[Ax-20 blaster cannon]][^Geektionary-6] (1)[^RotJ-5] |
 > | Crew | [[Pilot]] (1)[^Starships-and-Speeders-2] |
-> | Other systems | • Terrain sensor[^HC-7-7]<br>• [[Jammer\|Signal jammer]][^RotJ-6] |
+> | Other systems | Terrain sensor[^HC-7-7] |
 > | **Usage** | |
-> | Affiliation | • [[Galactic Republic]][^Ultimate-Star-Wars-8]<br>• [[Galactic Empire]][^RotJ-6]<br>• [[Imperial Army]][^RotJ-6]<br>• [[Alliance to Restore the Republic]][^Galactic-Defense-9]<br>• [[Alliance Army]][^SWC-10]<br>• [[Tatooine rebel cell]][^SWC-10]<br>• [[Heroes of Yavin]][^Skywalker-Strikes-Part-I-11][^RotJ-6]<br>• [[Imperial Remnant]][^Chapter-7-12]<br>• [[Gideon's Imperial remnant]][^Chapter-7-12] |
+> | Affiliation | • [[Galactic Republic]][^Ultimate-Star-Wars-8]<br>• [[Galactic Empire]][^RotJ-5]<br>• [[Imperial Army]][^RotJ-5]<br>• [[Alliance to Restore the Republic]][^Galactic-Defense-9]<br>• [[Alliance Army]][^SWC-10]<br>• [[Tatooine rebel cell]][^SWC-10]<br>• [[Heroes of Yavin]][^Skywalker-Strikes-Part-I-11][^RotJ-5]<br>• [[Imperial Remnant]][^Chapter-7-12]<br>• [[Gideon's Imperial remnant]][^Chapter-7-12]<br>• [[Galactic Society of Creature Enthusiasts]][^Blurrg-13] |
 
 > "*Aratech's 74-Z line was introduced during the Clone Wars, and its rugged, reliable design was largely unchanged during its decades of use by the Imperial military. On Endor, scout troopers used these bikes for recon and patrol missions, though the densely packed trees of the Sanctuary Moon's forests made for hazardous conditions at high speeds.*"
 >
 > ―The *[[Galactic Explorer's Guide]]*
 >
 
-The **74-Z speeder bike**[^Ultimate-Star-Wars-8] was a model of [[Speeder bike|speeder bike]] used by the [[Galactic Republic]] during the [[Clone Wars]][^Databank-1] and later used by the [[Galactic Empire]] for combat reconnaissance purposes during the [[Galactic Civil War]]. They were commonly piloted by [[Scout trooper|scout troopers]][^RotJ-6] or regular [[Stormtrooper|stormtroopers]].[^Skywalker-Strikes-Part-III-14] They were able to jam [[Comlink|comlinks]].[^RotJ-6]
+The **74-Z speeder bike**[^Ultimate-Star-Wars-8] was a model of [[Speeder bike|speeder bike]] used by the [[Galactic Republic]] during the [[Clone Wars]][^Databank-1] and later used by the [[Galactic Empire]] for combat reconnaissance purposes during the [[Galactic Civil War]]. They were commonly piloted by [[Scout trooper|scout troopers]][^RotJ-5] or regular [[Stormtrooper|stormtroopers]].[^Skywalker-Strikes-Part-III-15] They were able to jam [[Comlink|comlinks]].[^RotJ-5]
 
 ## Description
 
@@ -82,7 +84,7 @@ The **74-Z speeder bike**[^Ultimate-Star-Wars-8] was a model of [[Speeder bike|s
 
 A scout trooper, a typical pilot for the 74-Z, pilots one of the speeder bikes.
 
-The 74-Z speeder bike was one of the longest produced [[Speeder bike|speeder bike]] models built by the [[Aratech Repulsor Company]]. A militarized variant of Aratech's popular [[74-Y]] speeder bike, the 74-Z was first fielded by the [[Grand Army of the Republic]] during the [[Clone Wars]].[^Starships-and-Speeders-2] It was the successor to Aratech's [[BARC speeder]], which was also created for the Grand Army and used in the [[Clone Wars]]. Despite that,[^HC-5-15] the 74-Z saw its first test under fire at the [[First Battle of Geonosis]],[^Starships-and-Speeders-2] the first battle of the Clone Wars.[^Ultimate-Star-Wars-8] Since that battle, the speeder bike served with countless military and paramilitary groups, [[Mercenary|mercenary]] crews, and criminal organizations. It was, perhaps, most famous for being the [[Imperial Army]]'s ride of choice for reconnaissance and [[Scout trooper|scout troopers]], who made good use of its speed and maneuverability.[^Starships-and-Speeders-2]
+The 74-Z speeder bike was one of the longest produced [[Speeder bike|speeder bike]] models built by the [[Aratech Repulsor Company]]. A militarized variant of Aratech's popular [[74-Y]] speeder bike, the 74-Z was first fielded by the [[Grand Army of the Republic]] during the [[Clone Wars]].[^Starships-and-Speeders-2] It was the successor to Aratech's [[BARC speeder]], which was also created for the Grand Army and used in the [[Clone Wars]]. Despite that,[^HC-5-16] the 74-Z saw its first test under fire at the [[First Battle of Geonosis]],[^Starships-and-Speeders-2] the first battle of the Clone Wars.[^Ultimate-Star-Wars-8] Since that battle, the speeder bike served with countless military and paramilitary groups, [[Mercenary|mercenary]] crews, and criminal organizations. It was, perhaps, most famous for being the [[Imperial Army]]'s ride of choice for reconnaissance and [[Scout trooper|scout troopers]], who made good use of its speed and maneuverability.[^Starships-and-Speeders-2]
 
 Like its discontinued civilian ancestor, the 74-Z was built for speed rather than livability. It had a relatively fragile twin-spar frame that mounted the powerful Aratech [[VV318 Scoris repulsorlift engine]]. A pair of tiny ion turbines supplied thrust, and a remarkably intelligent fly-by-wire system controlled the forward-mounted steering vanes. A mid-mounted maneuver control unit kept the bike upright and level. The pilot sat in the rear of the speeder over the [[Repulsorlift|repulsorlift]] engine. The bike had a set of handlebars and rear-set foot pegs with foot-controlled yaw and pitch controls for the pilot to operate. The instrument panel was rudimentary at best, with indicators for heat, boost, [[Coolant|coolant]], and turbine pressure. Under [[Galactic Empire|Imperial]] service, the 74-Z was equipped with a forward-mounted [[Ax-20 blaster cannon]], on-board [[Comlink|com-links]], simple [[Photoreceptor|optical sensors]], and a close-range com link [[Jammer|jammer]].[^Starships-and-Speeders-2]
 
@@ -95,11 +97,11 @@ Like its discontinued civilian ancestor, the 74-Z was built for speed rather tha
 
 On a stolen 74-Z during the [[Assault on Cymoon]], [[Luke Skywalker]] is chased by stormtroopers on 74-Zs
 
-The 74-Z was used by the [[Galactic Republic]] during the [[Clone Wars]][^Databank-1], following the [[Siege of Saleucami]], one was ridden by [[Jedi Master]] [[Stass Allie]] before she was [[Death|killed]] [[Order 66|by]] her [[Neyo|own]] [[CT-3423 (2)|men]],[^ROTS-16] and later by the [[Imperial Army]], notably at the [[Battle of Endor]].[^RotJ-6]
+The 74-Z was used by the [[Galactic Republic]] during the [[Clone Wars]][^Databank-1], following the [[Siege of Saleucami]], one was ridden by [[Jedi Master]] [[Stass Allie]] before she was [[Death|killed]] [[Order 66|by]] her [[Neyo|own]] [[CT-3423 (2)|men]],[^ROTS-17] and later by the [[Imperial Army]], notably at the [[Battle of Endor]].[^RotJ-5]
 
 Around [[9 ABY]], scout troopers [[AP-1982]] and [[JS-1975]] of [[Moff]] [[Gideon's Imperial remnant|Gideon's Imperial Remnant]] used two white 74-Z speeder bikes on the [[Planet|planet]] [[Nevarro]] in order to acquire [[Din Grogu|Grogu]]. One of these bikes would later be used shortly after by the [[Assassin droid|assassin droid]] [[IG-11]] to protect Grogu and [[Clash on Nevarro|attack]] [[Gideon]] and his forces.[^Chapter-7-12]
 
-Three [[Standard decade|decades]] after the [[Battle of Endor]], 74-Z speeder bikes could be found on the [[Black market|black market]].[^Cross-17]
+Three [[Standard decade|decades]] after the [[Battle of Endor]], 74-Z speeder bikes could be found on the [[Black market|black market]].[^Cross-18]
 
 ## Appearances
 
@@ -146,19 +148,20 @@ Three [[Standard decade|decades]] after the [[Battle of Endor]], 74-Z speeder bi
 [^Starships-and-Speeders-2]: *[[Starships and Speeders]]*
 [^ESOV-3]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Complete-New-4]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
-[^Geektionary-5]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
-[^RotJ-6]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^RotJ-5]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Geektionary-6]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 [^HC-7-7]: [[Star Wars Helmet Collection 7|*Star Wars Helmet Collection*: Scout Trooper]] Helmets: Scout Trooper
 [^Ultimate-Star-Wars-8]: *[[Ultimate Star Wars]]*
 [^Galactic-Defense-9]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
 [^SWC-10]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^Skywalker-Strikes-Part-I-11]: [[Star Wars (2015) 1|*Star Wars* (2015) 1]]
 [^Chapter-7-12]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]"
-[^Galactic-Explorer-s-Guide-13]: *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]*
-[^Skywalker-Strikes-Part-III-14]: [[Star Wars (2015) 3|*Star Wars* (2015) 3]]
-[^HC-5-15]: [[Star Wars Helmet Collection 5|*Star Wars Helmet Collection*: Stormtrooper]] Databank A-Z: Barada–Depa Billaba
-[^ROTS-16]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Cross-17]: *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*
+[^Blurrg-13]: *[[Star Wars Galaxy of Creatures]]* — "[[Blurrg (episode)|Blurrg]]"
+[^Galactic-Explorer-s-Guide-14]: *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]*
+[^Skywalker-Strikes-Part-III-15]: [[Star Wars (2015) 3|*Star Wars* (2015) 3]]
+[^HC-5-16]: [[Star Wars Helmet Collection 5|*Star Wars Helmet Collection*: Stormtrooper]] Databank A-Z: Barada–Depa Billaba
+[^ROTS-17]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Cross-18]: *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*
 
 In other languages
 

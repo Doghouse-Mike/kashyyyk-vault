@@ -1,8 +1,8 @@
 ---
 title: "Cerean cuff"
 source: "https://starwars.fandom.com/wiki/Cerean_cuff"
-revision: 15831567
-archived: 2026-12-02
+revision: 15908930
+archived: 2026-12-25
 categories:
   - "[[Category - Apparel and fashion]]"
   - "[[Category - Canon articles]]"
@@ -24,7 +24,7 @@ tags:
 > | Culture | [[Cerean]][^TCVDNE-2] |
 > | Owners | [[Ki-Adi-Mundi]][^TPM-1] |
 
-**Cerean cuffs** were cuffs that was a part of the [[Cerean]] culture and worn by the [[Jedi]] [[Jedi Master|Master]] as part of his [[Robe|robes]].[^TPM-1]
+**Cerean cuffs** were cuffs that was a part of the [[Cerean]] culture and worn by the [[Jedi]] [[Jedi Master|Master]] [[Ki-Adi-Mundi]] as part of his [[Robe|robes]].[^TPM-1]
 
 ## Appearances
 

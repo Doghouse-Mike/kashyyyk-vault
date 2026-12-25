@@ -3,8 +3,8 @@ title: "The Ones"
 aliases:
   - "Mortis gods"
 source: "https://starwars.fandom.com/wiki/The_Ones"
-revision: 15820631
-archived: 2026-12-03
+revision: 15907998
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force-sensitive bloodlines]]"
@@ -33,7 +33,7 @@ tags:
 > ―The Daughter
 >
 
-**The Ones**,[^USWNE-2] also known as the **Mortis gods**,[^Wolves-and-a-Door-3][^TSWB-4] were a powerful family of [[Force wielder|Force wielders]] that resided on the [[Planet|planet]] [[Mortis]].[^USWNE-2] They consisted of the [[Son]], who aligned with the [[Dark side of the Force|dark side of the Force]], the [[Daughter]], who was aligned with the [[Light side of the Force|light side of the Force]], and the [[Father (Mortis)|Father]], who represented the balance of [[The Force|the Force]].[^Overlords-7] Both the Son and the Daughter were [[Immortality|immortal]][^UltimateSW-8] so long as the Father remained alive.[^Ghosts-9] They could only be killed by the [[Dagger of Mortis]].
+**The Ones**,[^USWNE-2] also known as the **Mortis gods**,[^Wolves-and-a-Door-3][^TSWB-4] were a powerful family of [[Force wielder|Force wielders]] that resided on the [[Planet|planet]] [[Mortis]].[^USWNE-2] They consisted of the [[Son]], who represented the [[Dark side of the Force|dark side of the Force]], the [[Daughter]], who represented the [[Light side of the Force|light side of the Force]], and the [[Father (Mortis)|Father]], who represented the balance of [[The Force|the Force]].[^Overlords-7] Both the Son and the Daughter were [[Immortality|immortal]][^UltimateSW-8] so long as the Father remained alive.[^Ghosts-9] They could only be killed by the [[Dagger of Mortis]].
 
 In [[20 BBY]], the family encountered the [[Jedi Knight]] [[Anakin Skywalker]], [[Jedi Master]] [[Obi-Wan Kenobi]] and [[Padawan]] [[Ahsoka Tano]]. During that [[Mission to Mortis|encounter]], the Father attempted to convince Skywalker to assume his role as the balance between the Son and Daughter.[^Overlords-7] However, the Son attempted to prevent Skywalker from assuming that role, leading to a conflict that ended with the deaths of the Daughter[^Altar-10] and the Father, who killed himself to allow Skywalker to defeat the Son.[^Ghosts-9]
 
@@ -55,7 +55,7 @@ The family was depicted in a [[Painting of the Mortis gods|painting]] on the [[L
 
 The legend of the Ones, as depicted on Lothal
 
-The Ones resided in the ethereal realm of [[Mortis]], which existed on the spiritual plane in the remote [[Chrelythiumn system]] of [[Wild Space]]. The family was [[Force-sensitive]] and was deeply connected to the different ways of tapping into the Force. Both the [[Son]], who was aligned with the [[Dark side of the Force|dark side of the Force]], and the [[Daughter]], who was aligned with the [[Light side of the Force|light side of the Force]],[^Overlords-7] were [[Immortality|immortal]][^UltimateSW-8] so long as the [[Father (Mortis)|Father]] lived and kept the Force from tipping out of balance.[^Ghosts-9] The Son and the Daughter were capable of shapeshifting into a [[Gargoyle|gargoyle]] and a [[Griffin|griffin]], respectively.[^Overlords-7]
+The Ones resided in the ethereal realm of [[Mortis]], which existed on the spiritual plane in the remote [[Chrelythiumn system]] of [[Wild Space]]. The family was [[Force-sensitive]] and embodied the different ways of tapping into the Force. Both the [[Son]], who was aligned with the [[Dark side of the Force|dark side of the Force]], and the [[Daughter]], who was aligned with the [[Light side of the Force|light side of the Force]],[^Overlords-7] were [[Immortality|immortal]][^UltimateSW-8] so long as the [[Father (Mortis)|Father]] lived and kept the Force from tipping out of balance.[^Ghosts-9] The Son and the Daughter were capable of shapeshifting into a [[Gargoyle|gargoyle]] and a [[Griffin|griffin]], respectively.[^Overlords-7]
 
 While Mortis served as both a sanctuary and prison for the family,[^Overlords-7] there was a belief that it was the origin point of the Force[^UltimateSW-8] and acted as a conduit for all things connected to it, which allowed the Father to keep watch over the balance of the Force throughout the entire [[Galaxy|galaxy]].[^Overlords-7] However, [[Midi-chlorian|midi-chlorians]], which bound all living things to the energy field and its [[Cosmic Force|will]], originated at the [[Wellspring of Life]] near the center of the galaxy. Although the Daughter remained loyal to the Father, the Son succumbed to the dark side's corruption and sought to supplant his Father, threatening to upend the balance.[^Altar-10]
 
@@ -192,4 +192,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B6%E3%83%BB%E3%83%AF%E3%83%B3%E3%82%BA)
 
 - Related categories:
-- The Ones
+- [[Category - The Ones|The Ones]]

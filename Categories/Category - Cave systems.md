@@ -47,7 +47,7 @@ Cave systems, as opposed to singular caves.
 - [[Hatching caves]]
 - [[High Rites cave system]]
 - [[Ice Caves]]
-- [[Ishkik caverns]]
+- [[Ishkik Caverns]]
 - [[Jonex Mine Eight Eleven B]]
 - [[Laguna Caves]]
 - [[Laguna Caves - Legends|Laguna Caves/Legends]]

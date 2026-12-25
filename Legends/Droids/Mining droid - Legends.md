@@ -3,8 +3,8 @@ title: "Mining droid/Legends"
 aliases:
   - "Mining droid/Legends"
 source: "https://starwars.fandom.com/wiki/Mining_droid/Legends"
-revision: 15779633
-archived: 2026-12-02
+revision: 15906710
+archived: 2026-12-25
 categories:
   - "[[Category - Droid classifications]]"
   - "[[Category - Legends articles]]"
@@ -75,6 +75,7 @@ Around five hundred years before the [[Battle of Naboo - Legends|Battle of Naboo
    "[[Cynabar's Droid Datalog (article series)|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
 - *[[The Far Orbit Project]]*
 - *[[The Essential Guide to Droids]]*
+- *[[Living Force Campaign Guide]]* (as miner droid)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Bartyn's Landing (article)|Bartyn's Landing]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
@@ -90,5 +91,5 @@ Around five hundred years before the [[Battle of Naboo - Legends|Battle of Naboo
 [^R-2]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "[[Reckonings]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]
 
 - Related categories:
-- Mining droid models
-- Mining droids
+- [[Category - Mining droid models|Mining droid models]]
+- [[Category - Mining droids|Mining droids]]

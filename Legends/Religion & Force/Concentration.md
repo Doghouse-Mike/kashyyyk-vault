@@ -5,8 +5,8 @@ aliases:
   - "Force Mastery"
   - "High Force Mastery"
 source: "https://starwars.fandom.com/wiki/Concentration"
-revision: 15761282
-archived: 2026-12-02
+revision: 15907941
+archived: 2026-12-25
 categories:
   - "[[Category - Control powers]]"
   - "[[Category - Legends articles]]"
@@ -70,6 +70,7 @@ tags:
 - *[[Cracken's Threat Dossier]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]* (as High Force Mastery)
+- *[[Living Force Campaign Guide]]* (as Force Mastery and High Force Mastery)
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Counselor to the Empire"
 source: "https://starwars.fandom.com/wiki/Counselor_to_the_Empire"
-revision: 15899720
-archived: 2026-12-21
+revision: 15907448
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire ranks]]"

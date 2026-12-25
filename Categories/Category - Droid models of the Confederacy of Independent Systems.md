@@ -136,7 +136,7 @@ In other languages
 - [[LR-57 combat - retail droid|LR-57 combat/retail droid]]
 - [[Manta droid subfighter]]
 - [[Mark IV recon droid]]
-- [[Mark One Pistoeka sabotage droid]]
+- [[Mark One buzz droid]]
 - [[Megadroid]]
 - [[Millicreep - Legends|Millicreep/Legends]]
 - [[Miner droid (Christophsis)]]

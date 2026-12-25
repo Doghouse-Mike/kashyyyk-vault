@@ -1,8 +1,8 @@
 ---
 title: "Paolo Rivera"
 source: "https://starwars.fandom.com/wiki/Paolo_Rivera"
-revision: 14236649
-archived: 2026-12-02
+revision: 15908553
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -23,4 +23,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Paolo_Rivera)
+- [français](https://starwars.fandom.com/fr/wiki/Paolo_Rivera)
 - [polski](https://www.ossus.pl/biblioteka/Paolo_Rivera)

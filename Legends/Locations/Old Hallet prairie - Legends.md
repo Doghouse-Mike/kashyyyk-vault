@@ -3,8 +3,8 @@ title: "Old Hallet prairie/Legends"
 aliases:
   - "Old Hallet prairie/Legends"
 source: "https://starwars.fandom.com/wiki/Old_Hallet_prairie/Legends"
-revision: 15784016
-archived: 2026-12-02
+revision: 15908241
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Semagi sector locations]]"
@@ -33,6 +33,12 @@ The Old Hallet prairie first appeared in *[[Star Wars Adventures - Boba Fett and
 ## Appearances
 
 - *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]* (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First pictured)
 
 ## Notes and references
 

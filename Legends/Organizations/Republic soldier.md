@@ -4,12 +4,11 @@ aliases:
   - "Old Republic Guard"
   - "Republic Guardsman"
 source: "https://starwars.fandom.com/wiki/Republic_soldier"
-revision: 15894090
-archived: 2026-12-21
+revision: 15907084
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military specializations]]"
 affiliation:
   - "[[Galactic Republic - Legends]]"
   - "[[Republic Military - Legends]]"

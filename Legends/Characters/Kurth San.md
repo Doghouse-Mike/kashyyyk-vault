@@ -1,8 +1,8 @@
 ---
 title: "Kurth San"
 source: "https://starwars.fandom.com/wiki/Kurth_San"
-revision: 15802708
-archived: 2026-12-02
+revision: 15906649
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin residents]]"
   - "[[Category - Humans]]"
@@ -23,7 +23,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^LFCG-1] |
 > | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
-> | Pronouns | He/him |
+> | Pronouns | He/him[^LFCG-1] |
 > | Height | Nearly 2 [[Meter - Legends\|meters]][^LFCG-1] |
 > | Hair color | [[Color - Legends\|Brown]][^LFCG-1] |
 > | Skin color | Dark[^LFCG-1] |

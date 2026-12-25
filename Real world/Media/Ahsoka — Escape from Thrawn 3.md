@@ -3,9 +3,10 @@ title: "Ahsoka — Escape from Thrawn 3"
 aliases:
   - "Ahsoka - Escape from Thrawn 3"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_3"
-revision: 15731674
-archived: 2026-12-02
+revision: 15909135
+archived: 2026-12-25
 categories:
+  - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
   - "[[Category - Future comics]]"
   - "[[Category - Star Wars - Ahsoka — Escape from Thrawn issues]]"
@@ -22,14 +23,62 @@ tags:
 > | Cover artist | [[Phil Noto]][^SW-com-1] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^SW-com-1] |
+> | Publication date | [[March]] [[2027]][^Solicit-2] |
 > | **Chronological information** | |
-> | Timeline | [[9 ABY]][^Date-2] |
-> | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]* |
-> | Issue number | 3 |
+> | Timeline | [[9 ABY]][^Date-3] |
+> | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]*[^SW-com-1] |
+> | Issue number | 3[^SW-com-1] |
 > | Preceded by | [[Ahsoka — Escape from Thrawn 2\|*Ahsoka — Escape from Thrawn* 2]] |
 > | Followed by | [[Ahsoka — Escape from Thrawn 4\|*Ahsoka — Escape from Thrawn* 4]] |
 
-***Ahsoka — Escape from Thrawn* 3** is the third issue of the five-issue miniseries *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*, which will tell the story of [[Ezra Bridger]]'s escape from the *[[Chimaera]]* during the events of the [[Part Eight - The Jedi, the Witch, and the Warlord|finale]] of the [[Ahsoka Season 1|first season]] of the television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. It will be written by [[Rodney Barnes]] using a story by [[Dave Filoni]], drawn by [[Andrea Di Vito]], and will be published by [[Marvel Comics]].[^SW-com-1]
+***Ahsoka — Escape from Thrawn* 3** is the upcoming third issue of the [[2027]] [[Star Wars comic books|comic]] miniseries *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*. It will tell the story of [[Ezra Bridger]]'s escape from the *[[Chimaera]]* during the events of the [[Part Eight - The Jedi, the Witch, and the Warlord|finale]] of the [[Ahsoka Season 1|first season]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. The issue will be written by [[Rodney Barnes]] using a story by [[Dave Filoni]], illustrated by [[Andrea Di Vito]], and published by [[Marvel Comics]] in [[March]] 2027.
+
+## Publisher's summary
+
+*DAVE FILONI'S UNTOLD TALE FROM AHSOKA SEASON 1 CONTINUES! The chase reaches its breaking point! As THRAWN closes in on his triumphant return, EZRA BRIDGER risks everything to stop the CHIMAERA from completing its mission. Dodging deadly foes, impossible odds and a raging battle among the stars, Ezra's bid for freedom may instead place him directly in the path of destruction.*
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Ezra Bridger]][^Solicit-2] - [[Enoch]][^Solicit-2] - [[Mitth'raw'nuruodo]][^Solicit-2] |
+| --- |
+
+Events
+
+| - [[New Republic Era]][^Solicit-2] |
+| --- |
+
+Organizations and titles
+
+| - [[Bridger family]][^Solicit-2] - [[Imperial Remnant]][^Solicit-2]   - [[Thrawn's forces]][^Solicit-2]     - [[Stormtrooper]][^Solicit-2]       - [[Night Trooper]][^Solicit-2]         - [[Thrawn's Night Trooper legion]][^Solicit-2]           - [[Captain of the Guard]][^Solicit-2] - [[Jedi]][^Solicit-2]   - [[Bokken Jedi]][^Solicit-2] - [[Mitth family]][^Solicit-2] - [[Officer]][^Solicit-2]   - [[Captain]][^Solicit-2] |
+| --- |
+
+Sentient species
+
+| - [[Human]][^Solicit-2]   - [[Lothalite]][^Solicit-2] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Starship]][^Solicit-2]   - [[Capital ship]][^Solicit-2]     - [[Star Destroyer]][^Solicit-2]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]][^Solicit-2]         - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Solicit-2]           - *[[Chimaera]]*[^Solicit-2] |
+| --- |
+
+Weapons and technology
+
+| - [[Armor]][^Solicit-2]   - [[Helmet]][^Solicit-2]   - [[Kama]][^Solicit-2]   - [[Stormtrooper armor]][^Solicit-2] - [[Lightsaber]][^Solicit-2]   - [[Ezra's third lightsaber]][^Solicit-2] |
+| --- |
+
+Miscellanea
+
+| - [[Flagship]][^Solicit-2] - [[The Force]][^Solicit-2]   - [[Dark side of the Force]][^Solicit-2]     - [[Magick]][^Solicit-2]   - [[Force-sensitive]][^Solicit-2] - [[Imperial crest]][^Solicit-2] - [[Legion]][^Solicit-2] - [[Star]][^Solicit-2] |
+| --- |
 
 ## Sources
 
@@ -38,7 +87,8 @@ tags:
 ## Notes and references
 
 [^SW-com-1]: [NYCC 2026: Thrawn Returns in an Untold Story from Dave Filoni - Exclusive Reveal](https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261007131944/https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals))
-[^Date-2]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] places the events of "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[9 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. Since "[[Part Eight - The Jedi, the Witch, and the Warlord|Part Eight: The Jedi, the Witch, and the Warlord]]" takes place shortly after "Part Seven: Dreams and Madness," the events of the "Part Eight: The Jedi, the Witch, and the Warlord" must take place in 9 [['ABY-BBY' dating system|ABY]]. Since the events of *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]* take place between "Part Seven" and "Part Eight," the events of ***Ahsoka — Escape from Thrawn* 3** must take place in 9 ABY as well.
+[^Solicit-2]: [SCOOP: Official Full Marvel Comics March 2027 Solicits & Solicitations](https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/) on [*Bleeding Cool*](https://en.wikipedia.org/wiki/Bleeding_Cool) ([backup link](https://web.archive.org/web/20261221223832/https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/))
+[^Date-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] places the events of "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[9 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. Since "[[Part Eight - The Jedi, the Witch, and the Warlord|Part Eight: The Jedi, the Witch, and the Warlord]]" takes place shortly after "Part Seven: Dreams and Madness," the events of the "Part Eight: The Jedi, the Witch, and the Warlord" must take place in 9 [['ABY-BBY' dating system|ABY]]. Since the events of *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]* take place between "Part Seven" and "Part Eight," the events of ***Ahsoka — Escape from Thrawn* 3** must take place in 9 ABY as well.
 
 \
 

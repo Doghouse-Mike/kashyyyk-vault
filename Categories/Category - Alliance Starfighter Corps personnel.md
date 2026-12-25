@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (267)
+## Pages in this category (268)
 
 - [['Ndranth Poussan]]
 - [[Ace Merrick]]
@@ -222,6 +222,7 @@ In other languages
 - [[Shol Mordeaux]]
 - [[Sian Tesar]]
 - [[Smithy]]
+- [[Snar]]
 - [[Specter Squadron (Rebel Alliance)]]
 - [[Speedy]]
 - [[Spenter]]

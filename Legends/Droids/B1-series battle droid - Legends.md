@@ -20,8 +20,8 @@ aliases:
   - "Missile battle droid"
   - "Neimoidian Series"
 source: "https://starwars.fandom.com/wiki/B1-series_battle_droid/Legends"
-revision: 15905959
-archived: 2026-12-21
+revision: 15906944
+archived: 2026-12-25
 categories:
   - "[[Category - B-series battle droid models]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -96,7 +96,7 @@ tags:
 > ―Typical response of a B1 [[Battle droid - Legends|battle droid]]
 >
 
-**B1-series battle droids**, also referred to as **B1 battle droids**, **standard battle droids** or **Neimoidian Series**,[^RPG-Core-21] were [[Battle droid - Legends|battle droids]] that made up the backbone of the [[Trade Federation Droid Army - Legends|Trade Federation Droid Army]] and the [[Separatist Droid Army - Legends|Separatist Droid Army]]. Often called **"Clankers"** by [[Galactic Republic - Legends|Galactic Republic]] [[Clone trooper - Legends|clone troopers]], they were the basis of the more advanced [[OOM-series battle droid - Legends|OOM-series battle droid]], which was considered a model of the B1 line.
+**B1-series battle droids**, also referred to as **B1 battle droids**, **standard battle droids** or **Neimoidian Series**,[^RPG-Core-21] were [[Battle droid - Legends|battle droids]] that made up the backbone of the [[Trade Federation Droid Army - Legends|Trade Federation Droid Army]] and the [[Separatist Droid Army - Legends|Separatist Droid Army]]. Often called **"Clankers"** by [[Galactic Republic - Legends|Galactic Republic]] [[Clone trooper - Legends|clone troopers]], the B1 line was home to various models and variants, including the [[OOM-series battle droid - Legends|OOM-series battle droid]].
 
 B1s were perhaps the most numerous—and expendable—soldiers in [[Timeline of galactic history - Legends|galactic history]], and unlike most organic soldiers, they were capable of action in hostile environments such as underwater or in space. They were designed, for the most part, to defeat their enemies through sheer numbers, not through their ability to think (they were very vulnerable to tricks) and utilize combat skills (unlike clone troopers).
 

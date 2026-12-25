@@ -1,8 +1,8 @@
 ---
 title: "Konos"
 source: "https://starwars.fandom.com/wiki/Konos"
-revision: 15905344
-archived: 2026-12-21
+revision: 15908864
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Colonies locations]]"
@@ -32,7 +32,7 @@ tags:
 
 ## Behind the scenes
 
-Konos was mentioned in the [[Han Solo 1|first issue]] of the [[Star Wars comic books|comic book]] series *[[Star Wars - Han Solo|Star Wars: Han Solo]]*,[^HS1-3] which was written by [[Marjorie Liu]] and published by [[Marvel Comics]] on [[June 15]], [[2016]].[^Marvel-6]
+Konos was mentioned in the [[Han Solo 1|first issue]] of the [[2016]] [[Star Wars comic books|comic book]] miniseries *[[Star Wars - Han Solo|Star Wars: Han Solo]]*. The issue was written by [[Marjorie Liu]] and published by [[Marvel Comics]][^HS1-3] on [[June 15]], 2016.[^Marvel-6]
 
 ## Appearances
 

@@ -6,8 +6,8 @@ aliases:
   - "Saw Gerrara"
   - "Stoneface"
 source: "https://starwars.fandom.com/wiki/Saw_Gerrera"
-revision: 15903027
-archived: 2026-12-21
+revision: 15908036
+archived: 2026-12-25
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"
@@ -914,9 +914,9 @@ His abilities diminished overtime due to his failing health from a variety of fa
 
 Gerrera in his suit at the end of his life
 
-Gerrera wielded multiple weapons. During the Clone Wars, his arsenal included a [[A140 blaster pistol]], a [[Sniper rifle|sniper rifle]],[^Front-Runners-4] and a [[DC-15A blaster carbine]].[^The-Soft-War-38] At the end of the Onderonian Civil War, Gerrera also made use of a RPS-6 rocket launcher, which, initially, delighted him, only for a shot from his rocket launcher to down the droid gunship that killed his sister,[^Tipping-Points-16] much to his horror.[^Edge-of-the-Abyss-55] Gerrera wore several different suits that acted as armor; he bore a [[Saw Gerrera's suit|pressurized suit]] sometime prior to his mission on Kashyyyk consisting of a [[Plastoid|plastoid]] ailette blackblast armor and a atmospheric sensor sampler and a Onderon banner he wore as a cape.[^Rogue-One-Visual-Guide-7][^Jedi-Fallen-Order-50] At other points, he alternated with a lighter, green-colored [[Environment suit|vac-suit]] with a hermetic coupler, sealing wrist cuff, and corrugated articulation in the legs and arms.[^Dawn-VG-24]
+Gerrera wielded multiple weapons. During the Clone Wars, his arsenal included a [[A140 blaster pistol]], a [[Sniper rifle|sniper rifle]],[^Front-Runners-4] and a [[DC-15A blaster carbine]].[^The-Soft-War-38] By the end of the Clone Wars and first year into the Empire, Gerrera modified his equipment to have four times the ion input to better damage machinery and cybernetic implants.[^MOF-29] Gerrera also made use of a [[RPS-6 rocket launcher]],[^GoH-52] in which he first obtained in the Onderonian Civil War.[^Tipping-Points-16] Later into his lifetime, he often carried a [[DH-16 Blaster Pistol]] with a perforated cooling sleeve and contained a grappling hook attachment.[^Dawn-VG-24][^Jedi-Fallen-Order-50]
 
-He often carried a [[DH-16 Blaster Pistol]] with a perforated cooling sleeve. His blaster also contained a grappling hook attachment within the weapon.[^Dawn-VG-24][^Jedi-Fallen-Order-50] By the end of his life, Gerrera made use of a prosthetic leg and his heavy pressurized suit, which included a ventilator breaking tube[^Rogue-One-Visual-Guide-7][^Rogue-One-10] that he used to inhale ryhdonium.[^TonyGilroy-13] Gerrera wore the suit to prolong his life[^CompEncyc-90] and made use of a staff as a walking stick. Taking stock of his situation, he bluntly told Jyn Erso that there was "not much of me left."[^Rogue-One-10]
+Gerrera wore several different suits that acted as armor; he bore a [[Saw Gerrera's suit|pressurized suit]] sometime prior to his mission on Kashyyyk consisting of a [[Plastoid|plastoid]] ailette blackblast armor and a atmospheric sensor sampler and a Onderon banner he wore as a cape.[^Rogue-One-Visual-Guide-7][^Jedi-Fallen-Order-50] At other points, he alternated with a lighter, green-colored [[Environment suit|vac-suit]] with a hermetic coupler, sealing wrist cuff, and corrugated articulation in the legs and arms.[^Dawn-VG-24] By the end of his life, Gerrera made use of a prosthetic leg and his heavy pressurized suit, which included a ventilator breaking tube[^Rogue-One-Visual-Guide-7][^Rogue-One-10] that he used to inhale ryhdonium.[^TonyGilroy-13] Gerrera wore the suit to prolong his life[^CompEncyc-90] and made use of a staff made of [[Dxunwood|dxunwood]] as a walking stick.[^Rogue-One-10][^Rogue-One-Visual-Guide-7]
 
 ## Behind the scenes
 

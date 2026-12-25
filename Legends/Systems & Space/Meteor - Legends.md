@@ -3,8 +3,8 @@ title: "Meteor/Legends"
 aliases:
   - "Meteor/Legends"
 source: "https://starwars.fandom.com/wiki/Meteor/Legends"
-revision: 15886164
-archived: 2026-12-21
+revision: 15907870
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Types of astronomical objects]]"
@@ -86,6 +86,7 @@ This linguistic confusion has also spilled into *Star Wars* titles: For example,
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Duros|The University of Sanbra Guide to Intelligent Life: The Duros]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- *[[Living Force Campaign Guide]]*
 - [[Galactic Phrase Book & Travel Guide (real-life book)|*Galactic Phrase Book & Travel Guide*]]
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 - *[[Star Wars - Attack of the Clones Incredible Cross-Sections|Star Wars: Attack of the Clones Incredible Cross-Sections]]*

@@ -2,11 +2,12 @@
 title: "Air taxi/Legends"
 aliases:
   - "Air taxi/Legends"
+  - "Airspeeder taxi"
   - "Airtaxi"
   - "Taxi/Legends"
 source: "https://starwars.fandom.com/wiki/Air_taxi/Legends"
-revision: 15827653
-archived: 2026-12-02
+revision: 15908785
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -52,6 +53,7 @@ One of the most common types of air taxi was the [[EasyRide passenger airspeeder
 - *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - *[[Secrets of Naboo]]*
+- *[[Living Force Campaign Guide]]* (as airspeeder taxi)
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Theed Palace Limited]]* Card: [Rayno Vaca](https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Dark/large/raynovaca.gif) ([backup link](https://web.archive.org/web/20220802140739/https://res.starwarsccg.org/cardlists/images/starwars/TheedPalace-Dark/large/raynovaca.gif))
 - [[Coruscant - Center of the Empire|Coruscant: Center of the Empire]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100129173348/http://www.wizards.com/default.asp?x=starwars/article/sw20030403coruscant)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20030403coruscant) is defunct)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
@@ -77,4 +79,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Ilmataksi/Legends)
 
 - Related categories:
-- Speeder taxi models
+- [[Category - Speeder taxi models|Speeder taxi models]]

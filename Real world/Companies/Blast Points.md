@@ -1,10 +1,10 @@
 ---
 title: "Blast Points"
 source: "https://starwars.fandom.com/wiki/Blast_Points"
-revision: 15889273
-archived: 2026-12-21
+revision: 15907007
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 kind: "Companies"
 tags:
   - fandom/starwars

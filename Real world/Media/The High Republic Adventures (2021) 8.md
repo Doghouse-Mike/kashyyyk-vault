@@ -4,8 +4,8 @@ aliases:
   - "Back Together and Away Again"
   - "The High Republic Adventures 8: Back Together and Away Again"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_8"
-revision: 15290052
-archived: 2026-12-03
+revision: 15908039
+archived: 2026-12-25
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -56,7 +56,7 @@ tags:
 
 ### Jedi reunion
 
-On [[Starlight Beacon]], [[Zeen Mrala-Talisola|Zeen Mrala]], accompanied by [[Lula Mrala-Talisola|Lula Talisola]], [[Ram Jomaram]], and [[V-18]], is thrilled to be reunited with her friends. She hasn't seen [[Qort]] and [[Farzala Tarabal]] for [[Standard month|months]], but it feels more like [[Standard year|years]]. It feels like they've been friends her whole life, although she hasn't known them that long, and they've saved each others' lives more times than she can count. As they hug, Farzala says they heard about the [[Valo Atrocity|attack on Valo]] and were quite worried, but Lula says that he was the one fighting [[Drengir]] with the [[Hutt|Hutts]]. Zeen notices that Farzala and Qort have a new friend, while he and Lula trade questions about whose new friend is being introduced first.
+On [[Starlight Beacon]], [[Zeen Mrala-Talisola|Zeen Mrala]], accompanied by [[Lula Mrala-Talisola|Lula Talisola]], [[Ram Jomaram]], and [[V-18]], is thrilled to be reunited with her friends [[Qort]] and [[Farzala Tarabal]]. She has known them only for a few [[Standard month|months]], but it feels like they've been friends her whole life, and they've already saved each others' lives more times than she can count. As they hug, Farzala says they heard about the [[Valo Atrocity|attack on Valo]] and were quite worried, but Lula says that he was the one fighting [[Drengir]] with the [[Hutt|Hutts]]. Zeen notices that Farzala and Qort have a new friend, while he and Lula trade questions about whose new friend is being introduced first.
 
 Lula introduces Ram, explaining he's a [[Padawan]] from [[Valo]], amazing with tech, and he saved many lives during the attack, including theirs. After Ram says hello, Farzala gives him a hug, saying that he's family. Farzala then introduces [[Ishnar Ti-Kharatal]] as a legendary [[Soldier|warrior]] of the Hutts and excellent [[Chef|chef]], saying she also saved their lives, although it took some prodding. As Ishnar awkwardly says hello, Farzala continues that they invited her to come along as they thought she would fit right in, as she's great at covering your back in a fight. Lula gives Ishnar a hug, and Zeen is happy to see everyone like that. But dread still lingers, as Zeen knows there's still something she has to take care of, or rather *someone*: her former best friend [[Krix Kamerat]], who felt so betrayed about Zeen secretly being [[Force-sensitive]] that he joined the [[Nihil]].
 

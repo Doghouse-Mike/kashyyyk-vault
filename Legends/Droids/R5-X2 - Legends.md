@@ -4,8 +4,8 @@ aliases:
   - "R5-X2/Legends"
   - "R5-H6"
 source: "https://starwars.fandom.com/wiki/R5-X2/Legends"
-revision: 15805879
-archived: 2026-12-02
+revision: 15908690
+archived: 2026-12-25
 categories:
   - "[[Category - Droids with it - its pronouns]]"
   - "[[Category - Droids with unspecified gender programming]]"
@@ -127,6 +127,7 @@ In 2009, via *[[Star Wars Insider 107]]*, [[Hasbro]] announced that as part of t
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[Star Wars - 30th Anniversary Collection|Star Wars: 30th Anniversary Collection]]* (Pack: [Remote Control R5-X2](https://www.rebelscum.com/TACremoteR5X2.asp))  ([backup link](https://web.archive.org/web/20170302193911/https://www.rebelscum.com/TACremoteR5X2.asp))
+- *[[Star Wars - R2-D2 and Friends|Star Wars: R2-D2 and Friends]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

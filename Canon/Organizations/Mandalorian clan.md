@@ -1,8 +1,8 @@
 ---
 title: "Mandalorian clan"
 source: "https://starwars.fandom.com/wiki/Mandalorian_clan"
-revision: 15816291
-archived: 2026-12-02
+revision: 15909085
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clans]]"
@@ -26,7 +26,7 @@ Lead members of the various Mandalorian clans
 > ―A [[Journeyman Protector|Mandalorian Protector]] and [[Sabine Wren]]
 >
 
-In the [[Mandalorian]] culture, families were referred to as **clans**. Clans often presided over their own fiefdoms and were usually vassals of a "[[Mandalorian house|house]]," or [[Politics|political]] faction.[^Protector-Recon-2] For example, members of [[Clan Wren]], who ruled the [[Planet|planet]] [[Krownest]], were allied with [[House Vizsla]].[^Protector-of-Concord-Dawn-1] Other clans included [[Clan Awaud]],[^Friends-Like-These-3] [[Clan Bralor]],[^Mandalorian-VisualGuide-4] [[Clan Eldar]], [[Clan Kryze]], [[Clan Rook]],[^Heroes-of-Mandalore-5] [[Clan Saxon]],[^DB-Clan-Saxon-6] [[Clan Tenau]],[^Mandalorian-VisualGuide-4] [[Clan Verminoth]],[^Cly-Kullervo-7] [[Clan Vizsla]],[^Shades-8] and [[Clan Wander]].[^Mandalorian-VisualGuide-4] [[The Tribe]] was a clan,[^Armored-and-Ready-Armorer-9] with [[Clan Mudhorn]] growing out of it.[^Chapter-8-10] Members of the [[Mandalorian Guard]] were recruited from every clan.[^Starfighters-11]
+In the [[Mandalorian]] culture, families were referred to as **clans**. Clans often presided over their own fiefdoms and were usually vassals of a "[[Mandalorian house|house]]," or [[Politics|political]] faction.[^Protector-Recon-2] For example, members of [[Clan Wren]], who ruled the [[Planet|planet]] [[Krownest]], were allied with [[House Vizsla]].[^Protector-of-Concord-Dawn-1] Other clans included [[Clan Awaud]],[^Friends-Like-These-3] [[Clan Bralor]],[^Mandalorian-VisualGuide-4] [[Clan Eldar]], [[Clan Kryze]], [[Clan Rook]],[^Heroes-of-Mandalore-5] [[Clan Saxon]],[^DB-Clan-Saxon-6] [[Clan Verminoth]],[^Cly-Kullervo-7] [[Clan Vizsla]],[^Shades-8] and [[Clan Wander]].[^Mandalorian-VisualGuide-4] [[The Tribe]] was a clan,[^Armored-and-Ready-Armorer-9] with [[Clan Mudhorn]] growing out of it.[^Chapter-8-10] Members of the [[Mandalorian Guard]] were recruited from every clan.[^Starfighters-11]
 
 ## Behind the scenes
 
@@ -76,4 +76,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9C%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB%D0%BE%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BA%D0%BB%D0%B0%D0%BD)
 
 - Related categories:
-- Mandalorian clans
+- [[Category - Mandalorian clans|Mandalorian clans]]

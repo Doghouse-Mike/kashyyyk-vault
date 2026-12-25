@@ -3,8 +3,8 @@ title: "Battle of Eriadu (disambiguation)"
 aliases:
   - "Skirmish on Eriadu"
 source: "https://starwars.fandom.com/wiki/Battle_of_Eriadu_(disambiguation)"
-revision: 14086286
-archived: 2026-12-02
+revision: 15908483
+archived: 2026-12-25
 categories:
   - "[[Category - Battles of Eriadu]]"
   - "[[Category - Disambiguation pages]]"
@@ -30,7 +30,7 @@ There have been several battles taking place on [[Eriadu]] in galactic history:
 
 ## Real world
 
-- '**[[The High Republic Adventures Phase III - The Battle of Eriadu]]***, an upcoming one-shot comic*
+- ***[[The High Republic Adventures Phase III - The Battle of Eriadu]]***, a one-shot comic
 
 ---
 

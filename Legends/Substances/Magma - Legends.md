@@ -3,8 +3,8 @@ title: "Magma/Legends"
 aliases:
   - "Magma/Legends"
 source: "https://starwars.fandom.com/wiki/Magma/Legends"
-revision: 15897434
-archived: 2026-12-21
+revision: 15907859
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -36,7 +36,7 @@ It was occasionally [[Mining - Legends|mined]] on such planets as [[Mustafar - L
 
 ## Sources
 
-| - *[[The Star Wars Sourcebook]]* (as lava) - *[[Planets of the Galaxy, Volume Three]]* - *[[The Star Wars Planets Collection]]* - [[Galaxy Guide 2 - Yavin and Bespin (Second Edition)\|*Galaxy Guide 2: Yavin and Bespin*, Second Edition]] (as lava) - *[[Endgame]]* (as lava) - *[[The Black Sands of Socorro]]* (as lava) - *[[Alien Encounters]]* (as lava) - *[[The Essential Guide to Planets and Moons]]* (as lava) - *[[Hideouts & Strongholds]]* (as lava) - [[The Official Star Wars Fact File 128\|*The Official Star Wars Fact File* 128]] FAY 1-2: Master Fay - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide\|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]] - [[Star Wars - Complete Locations (2005)\|*Star Wars: Complete Locations*]] - *[[The New Essential Chronology]]* - [[Star Wars - Empire at War - Prima Official Game Guide\|*Star Wars: Empire at War*: Prima Official Game Guide]] - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide\|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]] - *[[The Unknown Regions]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[Suns of Fortune]]* - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - *[[Lords of Nal Hutta]]* - *[[Strongholds of Resistance]]* |
+| - *[[The Star Wars Sourcebook]]* (as lava) - *[[Planets of the Galaxy, Volume Three]]* - *[[The Star Wars Planets Collection]]* - [[Galaxy Guide 2 - Yavin and Bespin (Second Edition)\|*Galaxy Guide 2: Yavin and Bespin*, Second Edition]] (as lava) - *[[Endgame]]* (as lava) - *[[The Black Sands of Socorro]]* (as lava) - *[[Alien Encounters]]* (as lava) - *[[The Essential Guide to Planets and Moons]]* (as lava) - *[[Hideouts & Strongholds]]* (as lava) - *[[Living Force Campaign Guide]]* - [[The Official Star Wars Fact File 128\|*The Official Star Wars Fact File* 128]] FAY 1-2: Master Fay - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide\|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]] - [[Star Wars - Complete Locations (2005)\|*Star Wars: Complete Locations*]] - *[[The New Essential Chronology]]* - [[Star Wars - Empire at War - Prima Official Game Guide\|*Star Wars: Empire at War*: Prima Official Game Guide]] - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide\|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]] - *[[The Unknown Regions]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[Suns of Fortune]]* - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - *[[Lords of Nal Hutta]]* - *[[Strongholds of Resistance]]* |
 | --- |
 
 ## External links

@@ -1,8 +1,8 @@
 ---
 title: "Russok"
 source: "https://starwars.fandom.com/wiki/Russok"
-revision: 14893886
-archived: 2026-12-03
+revision: 15906639
+archived: 2026-12-25
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Genarius residents]]"
@@ -20,10 +20,11 @@ tags:
 > | **Biographical information** | |
 > | Died | c. [[21 BBY - Legends\|21 BBY]], [[Genarius]] |
 > | **Descriptive information** | |
-> | Species | [[Trandoshan - Legends\|Trandoshan]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Trandoshan - Legends\|Trandoshan]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Nub Saar]] |
+> | Affiliation(s) | [[Nub Saar]][^LFCG-1] |
 
 **Russok** was a [[Trandoshan - Legends|Trandoshan]] [[Gender - Legends|male]] and the founder and [[Administrator - Legends|administrator]] of [[Nub Saar]], the first [[City - Legends|city]] built in [[Genarius]].
 

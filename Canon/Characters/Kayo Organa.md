@@ -1,8 +1,8 @@
 ---
 title: "Kayo Organa"
 source: "https://starwars.fandom.com/wiki/Kayo_Organa"
-revision: 15878202
-archived: 2026-12-02
+revision: 15907536
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dukes]]"

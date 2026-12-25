@@ -3,8 +3,8 @@ title: "Sheeka Tull"
 aliases:
   - "Sheeka"
 source: "https://starwars.fandom.com/wiki/Sheeka_Tull"
-revision: 15878686
-archived: 2026-12-03
+revision: 15907571
+archived: 2026-12-25
 categories:
   - "[[Category - Cestians]]"
   - "[[Category - Females]]"

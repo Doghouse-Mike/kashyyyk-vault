@@ -1,8 +1,8 @@
 ---
 title: "Yanip Zole"
 source: "https://starwars.fandom.com/wiki/Yanip_Zole"
-revision: 15906082
-archived: 2026-12-21
+revision: 15909290
+archived: 2026-12-25
 categories:
   - "[[Category - Arkudans]]"
   - "[[Category - Bounty hunters]]"
@@ -59,3 +59,7 @@ Yanip Zole appeared in *[[Smugglers and Scoundrels - The Race for Jabba's Bounty
 ## External links
 
 - [See Christian Colbert's original sketches for Star Wars: Smugglers & Scoundrels – The Race for Jabba's Bounty](https://www.cavletter.com/see-christian-colberts-original-sketches-for-star-wars-smugglers-scoundrels-the-race-for-jabbas-bounty) by [[Cavan Scott]] on Cavan Scott's [official website](https://www.cavletter.com) ([backup link](https://web.archive.org/web/20261119075546/https://www.cavletter.com/see-christian-colberts-original-sketches-for-star-wars-smugglers-scoundrels-the-race-for-jabbas-bounty))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%90%E1%83%9C%E1%83%98%E1%83%9E_%E1%83%96%E1%83%9D%E1%83%9A%E1%83%98)

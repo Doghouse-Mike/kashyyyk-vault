@@ -1,8 +1,8 @@
 ---
 title: "Occupation of Utapau"
 source: "https://starwars.fandom.com/wiki/Occupation_of_Utapau"
-revision: 15905107
-archived: 2026-12-21
+revision: 15908236
+archived: 2026-12-25
 categories:
   - "[[Category - Battles of Utapau]]"
   - "[[Category - Campaigns during the Imperial Era]]"
@@ -35,7 +35,7 @@ At the end of the [[Clone Wars]], the [[Galactic Empire]] claimed and **occupied
 
 ## Prelude
 
-Towards the end of the [[Clone Wars]], the [[Confederacy of Independent Systems]] made use of[^ROTS-5] the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]][^Harmony-4] [[Utapau]] as a hidden base, [[Invasion of Utapau|oppressing]] the native [[Utapaun (disambiguation)|Utapauns]]—[[Utai]] and [[Pau'an|Pau'ans]]—under a military occupation.[^ROTS-5] An underground[^CVD-8] [[Utapaun resistance]] emerged in that [[Time|time]][^SWE-Tion-Medon-1] and waited for a chance to strike. As [[Jedi General]] [[Obi-Wan Kenobi]] arrived on Utapau in search of [[General]] [[Grievous]], he urged [[Port Administrator]] [[Tion Medon]] to deploy the resistance. In the ensuing [[Battle of Utapau]],[^ROTS-5] the resistance joined[^SWE-Tion-Medon-1] the [[7th Sky Corps]][^ROTS-5] in fighting off the Separatist occupation.[^SWE-Tion-Medon-1]
+Towards the end of the [[Clone Wars]], the [[Confederacy of Independent Systems]] made use of[^ROTS-5] the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]][^Harmony-4] [[Utapau]] as a hidden base, [[Invasion of Utapau|oppressing]] the native [[Utapaun (disambiguation)|Utapauns]]—[[Utai]] and [[Pau'an|Pau'ans]]—under a military occupation.[^ROTS-5] An underground[^CVD-8] Utapaun resistance emerged in that [[Time|time]][^SWE-Tion-Medon-1] and waited for a chance to strike. As [[Jedi General]] [[Obi-Wan Kenobi]] arrived on Utapau in search of [[General]] [[Grievous]], he urged [[Port Administrator]] [[Tion Medon]] to deploy the resistance. In the ensuing [[Battle of Utapau]],[^ROTS-5] the resistance joined[^SWE-Tion-Medon-1] the [[7th Sky Corps]][^ROTS-5] in fighting off the Separatist occupation.[^SWE-Tion-Medon-1]
 
 ## The occupation
 
@@ -53,7 +53,7 @@ Towards the end of the [[Clone Wars]], the [[Confederacy of Independent Systems]
 
 Clone troopers assumed control over Utapau immediately after working to liberate it from the Separatists.
 
-With the war's end, however, the [[Clone trooper|clone troopers]] of the [[Republic Military]] were turned against the [[Jedi Order]] by [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]], who longed to turn the Republic into the [[Galactic Empire]] and issued [[Order 66]] as the Battle of Utapau still raged. After firing on Kenobi[^ROTS-5] and shortly after the world's liberation from the Confederacy, the [[Cloning|clones]] turned on the native Utapauns in what was considered one of the most bitter twists of the entire Clone Wars. Beginning an occupation of their own[^SWE-Tion-Medon-1] even as the Republic still existed in a legal sense,[^ROTS-5] the clones shut down and arrested members of the [[Utapaun resistance]], including Medon.[^SWE-Tion-Medon-1] With the [[Proclamation of the New Order|final transformation of the Republic into the Empire]] on Palpatine's order,[^ROTS-5] the Empire claimed Utapau as its territory and[^SWE-Tion-Medon-1] continued the[^ROTS-5] occupation effort[^SWE-Tion-Medon-1] started by the clones.[^ROTS-5]
+With the war's end, however, the [[Clone trooper|clone troopers]] of the [[Republic Military]] were turned against the [[Jedi Order]] by [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]], who longed to turn the Republic into the [[Galactic Empire]] and issued [[Order 66]] as the Battle of Utapau still raged. After firing on Kenobi[^ROTS-5] and shortly after the world's liberation from the Confederacy, the [[Cloning|clones]] turned on the native Utapauns in what was considered one of the most bitter twists of the entire Clone Wars. Beginning an occupation of their own[^SWE-Tion-Medon-1] even as the Republic still existed in a legal sense,[^ROTS-5] the clones shut down and arrested members of the Utapaun resistance, including Medon.[^SWE-Tion-Medon-1] With the [[Proclamation of the New Order|final transformation of the Republic into the Empire]] on Palpatine's order,[^ROTS-5] the Empire claimed Utapau as its territory and[^SWE-Tion-Medon-1] continued the[^ROTS-5] occupation effort[^SWE-Tion-Medon-1] started by the clones.[^ROTS-5]
 
 The decision on whether or not to formally join the Empire came down to Utapau's [[Senator|sentorial representative]], [[Daho Sejan]], who believed the regime could not be defeated and thus signed over the world to the Empire.[^Jedi-Survivor-7] After the Empire took over, much of the [[Pau'an]] population left the planet and settled in other areas of [[The galaxy|the galaxy]]. The Empire set up fortifications across Utapau that guarded the [[Sinkhole|sinkholes]] where many of the residents of the planet lived.[^Harmony-4] While much of the Utapaun population who remained on world hated Sejan for his role in surrendering the planet, he believed he had given them a future and kept them alive.[^Jedi-Survivor-7]
 

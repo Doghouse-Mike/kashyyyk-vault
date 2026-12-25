@@ -3,8 +3,8 @@ title: "Grogu gets a surprise in his soup"
 aliases:
   - "Episode 5 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_gets_a_surprise_in_his_soup"
-revision: 15760230
-archived: 2026-12-02
+revision: 15908084
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -26,7 +26,7 @@ tags:
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
 > | Prior episode | "[[Grogu wants The Mandalorian to go faster]]" |
-> | Next episode | "[[Grogu uses the Force for fun\|Episode 6]]" |
+> | Next episode | "[[Grogu uses the Force for fun]]" |
 
 "**Grogu gets a surprise in his soup**"[^YouTube-3] is the fifth episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[January 21]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and later on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
 

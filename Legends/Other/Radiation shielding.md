@@ -1,8 +1,10 @@
 ---
 title: "Radiation shielding"
+aliases:
+  - "Radiation shield"
 source: "https://starwars.fandom.com/wiki/Radiation_shielding"
-revision: 14982419
-archived: 2026-12-02
+revision: 15908706
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Shields]]"
@@ -22,6 +24,7 @@ tags:
 
    "[[The History of R-Series Astromech Droids]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]]
 - *[[Hideouts & Strongholds]]*
+- *[[Living Force Campaign Guide]]*
 
 ## Notes and references
 

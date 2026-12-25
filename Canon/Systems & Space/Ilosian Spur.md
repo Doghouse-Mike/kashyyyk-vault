@@ -1,8 +1,8 @@
 ---
 title: "Ilosian Spur"
 source: "https://starwars.fandom.com/wiki/Ilosian_Spur"
-revision: 15906214
-archived: 2026-12-21
+revision: 15908907
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hutt Space hyperlanes]]"

@@ -8,8 +8,8 @@ aliases:
   - "Heat shielding Mark III"
   - "Heat shielding Mark IV"
 source: "https://starwars.fandom.com/wiki/Heat_shield/Legends"
-revision: 15801458
-archived: 2026-12-02
+revision: 15907500
+archived: 2026-12-25
 categories:
   - "[[Category - Armor enhancements]]"
   - "[[Category - Legends articles]]"
@@ -40,7 +40,8 @@ In [[Star Wars - Knights of the Old Republic II - The Sith Lords|*KotOR II*]], t
 
 - *[[The Essential Guide to Vehicles and Vessels]]*
 - *[[Shadows of the Empire Sourcebook]]*
-- *[[Wretched Hives of Scum & Villainy]]* (as heat shield)
+- *[[Wretched Hives of Scum & Villainy]]*
+- *[[Living Force Campaign Guide]]*
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]

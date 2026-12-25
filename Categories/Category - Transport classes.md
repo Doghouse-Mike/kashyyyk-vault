@@ -32,7 +32,7 @@ In other languages
 - [[922 Transport]]
 - [[AEG-77 Vigo]]
 - [[Alpha-class heavy transport]]
-- [[AR-25 Bubbleship transport]]
+- [[AR-25 transport]]
 - [[Arkon II level transport]]
 - [[Armos modular transport]]
 - [[Assault transport]]

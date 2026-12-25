@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Attack on Ryloth]]
 - [[Battle of Ryloth]]
@@ -36,6 +36,7 @@ In other languages
 - [[Fighting on Ryloth]]
 - [[Imperial hovertrain attack]]
 - [[Incident on Ryloth]]
+- [[Mission to Ryloth (Alliance Commander)]]
 - [[Raid in Lessu]]
 - [[Raid on the Fungus Pit]]
 - [[Ryloth summer riots]]

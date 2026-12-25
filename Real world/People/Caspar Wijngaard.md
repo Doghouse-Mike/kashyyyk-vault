@@ -1,8 +1,8 @@
 ---
 title: "Caspar Wijngaard"
 source: "https://starwars.fandom.com/wiki/Caspar_Wijngaard"
-revision: 14230946
-archived: 2026-12-02
+revision: 15908515
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -35,4 +35,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Caspar_Wijngaard)
+- [français](https://starwars.fandom.com/fr/wiki/Caspar_Wijngaard)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%90%E1%83%A1%E1%83%9E%E1%83%90%E1%83%A0_%E1%83%95%E1%83%90%E1%83%98%E1%83%9C%E1%83%92%E1%83%90%E1%83%90%E1%83%A0%E1%83%93%E1%83%98)

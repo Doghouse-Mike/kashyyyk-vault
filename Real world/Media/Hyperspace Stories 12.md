@@ -1,8 +1,8 @@
 ---
 title: "Hyperspace Stories 12"
 source: "https://starwars.fandom.com/wiki/Hyperspace_Stories_12"
-revision: 15383145
-archived: 2026-12-02
+revision: 15906893
+archived: 2026-12-25
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -21,8 +21,9 @@ tags:
 > | Writer | [[Cecil Castellucci]][^Solicit-1] |
 > | Penciller | [[Lucas Marangon]][^Solicit-1] |
 > | Inker | Lucas Marangon |
+> | Letterer | • [[Tyler Smith]]<br>• [[Jimmy Betancourt]] |
 > | Colorist | [[Michael Atiyeh]] |
-> | Cover artist | Lucas Marangon[^Solicit-1] |
+> | Cover artist | [[Lucas Marangon]][^Solicit-1] |
 > | **Publication information** | |
 > | Publisher | [[Dark Horse Comics]][^Solicit-1] |
 > | Publication date | [[December 13]], [[2023]][^Solicit-1] |

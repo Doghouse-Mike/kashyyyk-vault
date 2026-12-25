@@ -11,8 +11,8 @@ aliases:
   - "Trade Federation fortress"
   - "Wookiee fortress"
 source: "https://starwars.fandom.com/wiki/Fortress/Legends"
-revision: 15793759
-archived: 2026-12-02
+revision: 15907653
+archived: 2026-12-25
 categories:
   - "[[Category - Building types]]"
   - "[[Category - Legends articles]]"
@@ -102,6 +102,7 @@ In the [[2001]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars 
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Marvel Series|The University of Sanbra Guide to Intelligent Life: The Marvel Series]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[Star Wars - Galactic Battlegrounds - Prima's Official Strategy Guide|*Star Wars: Galactic Battlegrounds*: Prima's Official Strategy Guide]]
 - [Furry and Fury](https://web.archive.org/web/20090603071648/http://www.wizards.com/default.asp?x=starwars/article/sw20041216b) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20041216b) is defunct)
@@ -117,4 +118,4 @@ In the [[2001]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars 
 [^CC-5]: *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 
 - Related categories:
-- Fortresses
+- [[Category - Fortresses|Fortresses]]

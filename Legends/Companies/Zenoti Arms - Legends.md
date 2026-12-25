@@ -3,8 +3,8 @@ title: "Zenoti Arms/Legends"
 aliases:
   - "Zenoti Arms/Legends"
 source: "https://starwars.fandom.com/wiki/Zenoti_Arms/Legends"
-revision: 15865454
-archived: 2026-12-03
+revision: 15908217
+archived: 2026-12-25
 categories:
   - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Legends articles]]"
@@ -32,7 +32,12 @@ Zenoti Arms specialized in the manufacture of ornate [[Blaster rifle - Legends|b
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+- *[[Obsessed With Star Wars]]*
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("HB-9")
+- [[The Official Star Wars Fact File Part 17|*The Official Star Wars Fact File Part* 17]] UTA 1-2: Utapaun Warrior Equipment
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 In other languages
 
@@ -40,4 +45,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Zenoti_Silahlar%C4%B1/Legends)
 
 - Related categories:
-- Zenoti Arms products
+- [[Category - Zenoti Arms products|Zenoti Arms products]]

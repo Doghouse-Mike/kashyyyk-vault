@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,279)
+## Pages in this category (1,282)
 
 - [[A'Lenba]]
 - [[A'ranni]]
@@ -338,6 +338,7 @@ In other languages
 - [[Fiyarro]]
 - [[Flerauw]]
 - [[Flesh Mongers city]]
+- [[Floating city (2)|Floating city]]
 - [[Foamwander City]]
 - [[Fort Departure]]
 - [[Fort Maximus]]
@@ -474,6 +475,7 @@ In other languages
 - [[Jar'Kai (city)]]
 - [[Jawa mountain fortress - Legends|Jawa mountain fortress/Legends]]
 - [[Jawa refuge]]
+- [[Jeareh Central]]
 - [[Jedar]]
 - [[Jenith]]
 - [[Jerne City H.Q|Jerne City H.Q.]]
@@ -861,6 +863,7 @@ In other languages
 - [[Port Lennax - Legends|Port Lennax/Legends]]
 - [[Port Melephos]]
 - [[Port of Lafete]]
+- [[Port of Marshellon]]
 - [[Portharton]]
 - [[Porthor]]
 - [[Prall (city)]]
@@ -1023,8 +1026,5 @@ In other languages
 - [[Stassia City]]
 - [[Stomorr]]
 - [[Stone Cities of Bogan]]
-- [[Storrd Township]]
-- [[Strutters' Village]]
-- [[Sunfire Outpost]]
 
-*…and 279 more — see this note's backlinks.*
+*…and 282 more — see this note's backlinks.*

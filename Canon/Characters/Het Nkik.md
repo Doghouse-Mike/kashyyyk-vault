@@ -1,8 +1,8 @@
 ---
 title: "Het Nkik"
 source: "https://starwars.fandom.com/wiki/Het_Nkik"
-revision: 15813170
-archived: 2026-12-02
+revision: 15907071
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jawas]]"

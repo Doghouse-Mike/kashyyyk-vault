@@ -11,8 +11,8 @@ aliases:
   - "The Galactic Republic"
   - "The Republic"
 source: "https://starwars.fandom.com/wiki/Galactic_Republic"
-revision: 15897559
-archived: 2026-12-21
+revision: 15906897
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic governments]]"
@@ -1070,7 +1070,7 @@ The Galactic Republic was first mentioned in the new *[[Star Wars]]* [[Canon|can
 [^Episode-II-9]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Episode-I-10]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
 [^Blade-Squadron-11]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron (short story)|Blade Squadron]]" — [[Star Wars Insider 149|*Star Wars Insider* 149]]–[[Star Wars Insider 150|150]]
-[^Altdate-and-Restoration-date-12]: *[[The Star Wars Book]]* places the founding of the Old Republic to around 25,000 [[Standard year|years]] before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], and restore of the Old Republic to 1032 years before the film, which corresponds to [[25,000 BBY]] and [[1032 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. Therefore, they must have been founded around 25,000 [['ABY-BBY' dating system|BBY]] and restored in 1032 BBY.
+[^Altdate-and-Restoration-date-12]: *[[The Star Wars Book]]* places the founding of the Old Republic to around 25,000 [[Standard year|years]] before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], and restore of the Old Republic to 1032 years before the film, which corresponds to [[25,000 BBY]] and [[1032 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*, respectively. Therefore, the Old Republic must have been founded around 25,000 [['ABY-BBY' dating system|BBY]] and restored in 1032 BBY.
 [^Timelines-13]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Galactic-Atlas-14]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
 [^SWP-15]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*

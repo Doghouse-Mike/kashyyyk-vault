@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
 - [[Category - ECG-series power droids|Category:ECG-series power droids]]
 - [[Category - EG-series power droids|Category:EG-series power droids]]
@@ -33,6 +33,7 @@ In other languages
 - [[Category - PLNK-series power droids|Category:PLNK-series power droids]]
 - [[D4-N7]]
 - [[DV]]
+- [[EG-7 (droid)]]
 - [[Gigagonk]]
 - [[Gonko]]
 - [[Gonkstar]]

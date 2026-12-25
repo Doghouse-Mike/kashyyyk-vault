@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 8: Outlander, Part 2"
   - "Star Wars: Republic 8: Outlander, Part 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_8"
-revision: 14741287
-archived: 2026-12-03
+revision: 15909436
+archived: 2026-12-25
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"
@@ -79,6 +79,7 @@ Unlettered artwork
 - [[Star Wars - Outlander (trade paperback)|*Star Wars: Outlander* trade paperback]]
 - *[[Star Wars Omnibus - Emissaries and Assassins|Star Wars Omnibus: Emissaries and Assassins]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

@@ -6,8 +6,8 @@ aliases:
   - "Sith battlecruiser"
   - "Sith transport"
 source: "https://starwars.fandom.com/wiki/Harrower-class_dreadnought"
-revision: 15801428
-archived: 2026-12-02
+revision: 15907065
+archived: 2026-12-25
 categories:
   - "[[Category - Dreadnought classes]]"
   - "[[Category - Legends articles]]"
@@ -17,7 +17,7 @@ affiliation:
   - "[[Sith Empire (Post–Great Hyperspace War)]]"
   - "[[Imperial Navy (Sith Empire)]]"
   - "[[Order of Revan]]"
-  - "[[Darth Jadus]]"
+  - "[[Darth Jadus's power base]]"
 type: "Battle cruiser; Dreadnought"
 manufacturer:
   - "[[Taerab Starship Manufacturing]]"
@@ -74,7 +74,7 @@ tags:
 > | **Usage** | |
 > | Availability | Military[^Encyclopedia-3] |
 > | Role(s) | • [[Capital ship - Legends\|Capital ship]][^Encyclopedia-3]<br>• Warship[^Encyclopedia-3] |
-> | Affiliation | • [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^Timeline-5-10]<br>• [[Imperial Navy (Sith Empire)\|Imperial Navy]][^Encyclopedia-3]<br>• [[Order of Revan]][^Hutt-Cartel-11]<br>• [[Darth Jadus]][^The-Master-S-Engima-12] |
+> | Affiliation | • [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^Timeline-5-10]<br>• [[Imperial Navy (Sith Empire)\|Imperial Navy]][^Encyclopedia-3]<br>• [[Order of Revan]][^Hutt-Cartel-11]<br>• [[Darth Jadus's power base]][^The-Master-S-Engima-12] |
 
 > "*Angral's dreadnaught has a slight turbolaser advantage over your gunship.*"
 >
@@ -195,7 +195,7 @@ The [[Hope (cinematic trailer)|*Hope*]] cinematic trailer, which premiered on [[
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
 
    [Concept Art – Space Combat (2)](https://web.archive.org/web/20100905001953/https://www.swtor.com/media/concepts/space-combat-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/media/concepts/space-combat-0) is obsolete)
-- [Space Combat](https://www.swtor.com/holonet/space-combat) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20191215024802/https://www.swtor.com/holonet/space-combat))
+- [Space Combat](https://web.archive.org/web/20191215024802/https://www.swtor.com/holonet/space-combat) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/space-combat) is defunct)
 - *[[The Art and Making of Star Wars - The Old Republic|The Art and Making of Star Wars: The Old Republic]]*
 - [[The Journal of Master Gnost-Dural (real-life book)|*The Journal of Master Gnost-Dural*]]
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
@@ -265,4 +265,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Harrower-class_Dreadnaught)
 
 - Related categories:
-- Harrower-class dreadnoughts
+- [[Category - Harrower-class dreadnoughts|Harrower-class dreadnoughts]]

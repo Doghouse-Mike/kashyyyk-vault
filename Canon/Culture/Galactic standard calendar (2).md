@@ -6,8 +6,8 @@ aliases:
   - "Calendar"
   - "Galactic calendar"
 source: "https://starwars.fandom.com/wiki/Galactic_standard_calendar"
-revision: 15709205
-archived: 2026-12-02
+revision: 15906995
+archived: 2026-12-25
 categories:
   - "[[Category - Calendars]]"
   - "[[Category - Canon articles]]"
@@ -19,7 +19,7 @@ tags:
 ---
 **Other version:** [[Galactic Standard Calendar|Legends]]
 
-The **galactic standard calendar**,[^Falcon61-1] also known as **galactic standard time**,[^Propaganda-2] was a common standard for measuring [[Time|time]] across [[The galaxy|the galaxy]], regardless of the local differences. It was based on the [[Orbit|orbital]] motion of the [[Planet|planet]] [[Coruscant]].[^Falcon61-1]
+The **galactic standard calendar** was a common standard for measuring [[Time|time]] across [[The galaxy|the galaxy]], regardless of the local differences,[^Falcon61-1] built out of [[Galactic Standard Time]].[^InsideFuture-2] It was based on the [[Orbit|orbital]] motion of the [[Planet|planet]] [[Coruscant]].[^Falcon61-1]
 
 ## Description
 
@@ -30,7 +30,7 @@ The **galactic standard calendar**,[^Falcon61-1] also known as **galactic standa
 
 The standard units of time were based on the orbital motion of Coruscant, and one of its moons.
 
-The galactic standard calendar was a lunisolar system based on natural periods derived from observing the [[Orbit|orbital]] cycles of the galactic [[Capital|capital]], the [[Planet|planet]] [[Coruscant]].[^Falcon61-1]
+The galactic standard calendar was a lunisolar system based on natural periods derived from observing the [[Orbit|orbital]] cycles of the galactic [[Capital|capital]], the [[Planet|planet]] [[Coruscant]].[^Falcon61-1] It was built with [[Galactic Standard Time]].[^InsideFuture-2]
 
 Its fundamental unit, the [[Standard day|standard day]], was based on one complete revolution of Coruscant.[^Falcon61-1] There were twenty-four [[Standard hour|hours]] in a day[^Absolutely-Everything-3] and five days in a [[Standard week|standard week]].[^Falcon61-1] It took 365 days for[^Absolutely-Everything-3][^Absolutely-Everything-Updated-4] Coruscant to make a complete orbit of its [[Star|star]], [[Coruscant Prime]], a time period that became the [[Standard year|standard year]]. The year was divided into [[Standard month|standard months]] and standard weeks.[^Falcon61-1] There were twelve months in a galactic year.[^Emotionally-prepared-5] No leap years existed in the calendar.[^SWCE-2016-DK-Books-Liveblog-6]
 
@@ -48,7 +48,7 @@ The five days in a standard week were, in order:
 
 The galactic standard calendar was introduced under the [[Galactic Republic|Old Republic]]. Although some cultures kept measuring time in units other than those used by the standard, the system came to be understood in most places.[^Falcon61-1]
 
-*[[Millennial Celebration Invitation]]*, a [[Painting|poster]] designed by the [[Artist|artists]] [[Naveela Betuine]] and [[Dashira Dobeq]] at the request of [[Supreme Chancellor]] [[Finis Valorum]] of the [[Galactic Republic]], contained a line written in [[Aurebesh]], which read "galactic standard time to be announced."[^Propaganda-2]
+*[[Millennial Celebration Invitation]]*, a [[Painting|poster]] designed by the [[Artist|artists]] [[Naveela Betuine]] and [[Dashira Dobeq]] at the request of [[Supreme Chancellor]] [[Finis Valorum]] of the [[Galactic Republic]], contained a line written in [[Aurebesh]], which read "galactic standard time to be announced."[^Propaganda-7]
 
 ## Behind the scenes
 
@@ -70,11 +70,12 @@ Further according to *Build the Millennium Falcon*, there were 10 standard month
 ## Notes and references
 
 [^Falcon61-1]: [[Star Wars - Build the Millennium Falcon 61|*Star Wars: Build the Millennium Falcon* 61]] [[Guide to the Galaxy|Guide to the Galaxy: Galactic Time and Dates]]
-[^Propaganda-2]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
+[^InsideFuture-2]: ![Recon|45](https://static.wikia.nocookie.net/starwars/images/4/45/Recon.png/revision/latest/scale-to-width-down/800) [[Rebels Recon]] [#2.09: Inside "The Future of the Force" | Star Wars Rebels](https://www.youtube.com/watch?v=sM_ZpTwSwuw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200303070124/https://www.youtube.com/watch?v=sM_ZpTwSwuw)) ([Posted on StarWars.com](https://web.archive.org/web/20190719011219/https://www.starwars.com/video/disneyxd-rebels-recon-inside-the-future-of-the-force))
 [^Absolutely-Everything-3]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^Absolutely-Everything-Updated-4]: *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
 [^Emotionally-prepared-5]: *[[Star Wars]]* ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1684276079555665920) on [[July 26]], [[2023]]): "Getting emotionally prepared for Phase III of #StarWarsTheHighRepublic." ([backup link](https://web.archive.org/web/20230807143243/https://twitter.com/starwars/status/1684276079555665920))
 [^SWCE-2016-DK-Books-Liveblog-6]: [SWCE 2016: Absolutely Everything You Need to Know About DK *Star Wars* Books Panel Liveblog](https://www.starwars.com/news/swce-2016-absolutely-everything-you-need-to-know-about-dk-star-wars-books-panel-liveblog) on [[StarWars.com]] ([[July 17]], [[2017]]) ([backup link](https://web.archive.org/web/20190910004137/https://www.starwars.com/news/swce-2016-absolutely-everything-you-need-to-know-about-dk-star-wars-books-panel-liveblog))
+[^Propaganda-7]: *[[Star Wars Propaganda - A History of Persuasive Art in the Galaxy|Star Wars Propaganda: A History of Persuasive Art in the Galaxy]]*
 
 In other languages
 

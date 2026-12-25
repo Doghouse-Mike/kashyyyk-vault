@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,588)
+## Pages in this category (1,591)
 
 - [[Aaghra]]
 - [[Aaloth]]
@@ -667,6 +667,7 @@ In other languages
 - [[Jastro III]]
 - [[Jatee]]
 - [[Jazbina - Legends|Jazbina/Legends]]
+- [[Jeareh]]
 - [[Jendorn]]
 - [[Jerijador]]
 - [[Jerrilek]]
@@ -774,6 +775,7 @@ In other languages
 - [[Koru Neimoidia - Legends|Koru Neimoidia/Legends]]
 - [[Korvaii]]
 - [[Koshaga]]
+- [[Kotchi]]
 - [[Kothlis - Legends|Kothlis/Legends]]
 - [[Krake's Planet]]
 - [[Krann]]
@@ -857,6 +859,7 @@ In other languages
 - [[Marasai]]
 - [[Maridun]]
 - [[Marrovia]]
+- [[Marshellon]]
 - [[Masalou]]
 - [[Massoss]]
 - [[Mastor]]
@@ -1021,8 +1024,5 @@ In other languages
 - [[Orin]]
 - [[Orinda]]
 - [[Oriolanis]]
-- [[Orleon]]
-- [[Orn Kios - Legends|Orn Kios/Legends]]
-- [[Ornfra]]
 
-*…and 588 more — see this note's backlinks.*
+*…and 591 more — see this note's backlinks.*

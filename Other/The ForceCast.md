@@ -6,10 +6,10 @@ aliases:
   - "ForceCast"
   - "The Force-Cast"
 source: "https://starwars.fandom.com/wiki/The_ForceCast"
-revision: 15762345
-archived: 2026-12-03
+revision: 15907012
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 tags:
   - fandom/starwars
 ---

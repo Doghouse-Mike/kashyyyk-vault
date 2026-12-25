@@ -3,8 +3,8 @@ title: "Force staff"
 aliases:
   - "Force staffs"
 source: "https://starwars.fandom.com/wiki/Force_staff"
-revision: 15834091
-archived: 2026-12-02
+revision: 15907498
+archived: 2026-12-25
 categories:
   - "[[Category - Force pikes]]"
   - "[[Category - Legends articles]]"
@@ -37,6 +37,7 @@ Force staves were also used by the [[Coruscant Honor Guard]]. The [[Electropole 
 ## Sources
 
 - *[[Secrets of Naboo]]*
+- *[[Living Force Campaign Guide]]*
 
 ## Notes and references
 

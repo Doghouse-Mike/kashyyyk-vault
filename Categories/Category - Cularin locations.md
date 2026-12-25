@@ -73,7 +73,7 @@ In other languages
 - [[Hedrett Public Transport Facility]]
 - [[Hedrett warehouse district]]
 - [[Hiironi irstat]]
-- [[Ishkik caverns]]
+- [[Ishkik Caverns]]
 - [[Jax Warehouse]]
 - [[Jedi enclave (Cularin)]]
 - [[Kiallquis Mountain Range]]

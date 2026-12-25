@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (31)
 
 - [[Ahsoka — Escape from Thrawn 1]]
 - [[Ahsoka — Escape from Thrawn 2]]
@@ -42,6 +42,7 @@ In other languages
 - [[Star Wars - Marvel - Hope Assembles 3|Star Wars/Marvel: Hope Assembles 3]]
 - [[Star Wars - Marvel - Hope Assembles 4|Star Wars/Marvel: Hope Assembles 4]]
 - [[Star Wars - Marvel - Hope Assembles 5|Star Wars/Marvel: Hope Assembles 5]]
+- [[Star Wars - Marvel - Hope Assembles 6|Star Wars/Marvel: Hope Assembles 6]]
 - [[Star Wars - A New Hope - Triple Take|Star Wars: A New Hope: Triple Take]]
 - [[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]
 - [[Star Wars - Starfighter - The Rock Pirate of Kaneen|Star Wars: Starfighter: The Rock Pirate of Kaneen]]
@@ -49,6 +50,10 @@ In other languages
 - [[Star Wars - Valentine's Day Special|Star Wars: Valentine's Day Special]]
 - [[Star Wars - X-Wing Academy|Star Wars: X-Wing Academy]]
 - [[Starfighter - The Rock Pirate of Kaneen 1|Starfighter: The Rock Pirate of Kaneen 1]]
+- [[Starfighter - The Rock Pirate of Kaneen 2|Starfighter: The Rock Pirate of Kaneen 2]]
+- [[Starfighter - The Rock Pirate of Kaneen 3|Starfighter: The Rock Pirate of Kaneen 3]]
+- [[Starfighter - The Rock Pirate of Kaneen 4|Starfighter: The Rock Pirate of Kaneen 4]]
 - [[Tales from the Outer Rim - The Legend of Beggar's Canyon|Tales from the Outer Rim: The Legend of Beggar's Canyon]]
 - [[Thrawn - The Manga, Vol. 2|Thrawn: The Manga, Vol. 2]]
 - [[Timeline of canon comics]]
+- [[Untitled backup story]]

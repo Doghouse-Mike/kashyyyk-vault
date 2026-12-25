@@ -3,8 +3,8 @@ title: "Galactic Standard Time/Legends"
 aliases:
   - "Galactic Standard Time/Legends"
 source: "https://starwars.fandom.com/wiki/Galactic_Standard_Time/Legends"
-revision: 15767726
-archived: 2026-12-02
+revision: 15906993
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Units of time measurement]]"
@@ -27,7 +27,7 @@ Galactic Standard Time could be observed via a [[Chronometer - Legends|chronomet
 
 ## Time measurement
 
-> "*That would be fifty-seven hours, six minutes ago, Mistress," C-3PO supplied. "Standard time, of course. If you'd prefer, I could express the duration by other time parts*"
+> "*That would be fifty-seven hours, six minutes ago, Mistress. Standard time, of course. If you'd prefer, I could express the duration by other time parts.*"
 >
 > ―[[C-3PO - Legends|C-3PO]]
 >

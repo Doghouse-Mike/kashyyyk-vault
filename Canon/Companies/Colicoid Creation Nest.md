@@ -3,8 +3,8 @@ title: "Colicoid Creation Nest"
 aliases:
   - "Colicoid Creation Nest/Canon"
 source: "https://starwars.fandom.com/wiki/Colicoid_Creation_Nest"
-revision: 15900442
-archived: 2026-12-21
+revision: 15908159
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems corporations]]"
@@ -26,7 +26,7 @@ tags:
 > |---|---|
 > | **Organizational information** | |
 > | Primary role(s) | Manufacturing company[^Ultimate-Star-Wars-1] |
-> | Major product(s) | • [[Droch-class boarding ship\|*Droch*-class boarding ship]][^SW-EOSAOV-SE--2]<br>• [[Droid tri-fighter]][^X-Wing-2-Tri-3]<br>• [[Droideka]][^Build-R2-32-4]<br>• [[Droideka Sharpshooter]][^Join-the-Battle-5]<br>• [[Q-series droideka]][^War-Droids-6]<br>• [[P-series droideka]][^War-Droids-6]<br>• [[W-series droideka]][^War-Droids-6]<br>• [[Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Mark One Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Scorpenek annihilator droid]][^OSWM-124-7]<br>• [[Trident-class assault ship\|*Trident*-class assault ship]][^Ultimate-Star-Wars-1] |
+> | Major product(s) | • [[Droch-class boarding ship\|*Droch*-class boarding ship]][^SW-EOSAOV-SE--2]<br>• [[Droid tri-fighter]][^X-Wing-2-Tri-3]<br>• [[Droideka]][^Build-R2-32-4]<br>• [[Droideka Sharpshooter]][^Join-the-Battle-5]<br>• [[Q-series droideka]][^War-Droids-6]<br>• [[P-series droideka]][^War-Droids-6]<br>• [[W-series droideka]][^War-Droids-6]<br>• [[Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Mark One buzz droid]][^OSWM-124-7]<br>• [[Scorpenek annihilator droid]][^OSWM-124-7]<br>• [[Trident-class assault ship\|*Trident*-class assault ship]][^Ultimate-Star-Wars-1] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Confederacy of Independent Systems]][^Ultimate-Star-Wars-1] |
 

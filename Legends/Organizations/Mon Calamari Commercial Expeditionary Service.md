@@ -1,8 +1,8 @@
 ---
 title: "Mon Calamari Commercial Expeditionary Service"
 source: "https://starwars.fandom.com/wiki/Mon_Calamari_Commercial_Expeditionary_Service"
-revision: 15901844
-archived: 2026-12-21
+revision: 15908810
+archived: 2026-12-25
 categories:
   - "[[Category - Companies]]"
   - "[[Category - Legends articles]]"
@@ -25,7 +25,7 @@ tags:
 > | **Other information** | |
 > | Affiliation | [[Mon Calamari - Legends\|Mon Calamari]][^Stock-Ships-1] |
 
-The **Mon Calamari Commercial Expeditionary Service** was a [[Planet - Legends|planetary]] trading service associated with the [[Mon Calamari - Legends|Mon Calamari]] [[Species - Legends|species]][^Stock-Ships-1] and their [[Homeworld - Legends|homeworld]] known by the [[Dac - Legends|same name]].[^Strongholds-of-Resistance-3] Mon Calamari [[Starshipwright|shipwrights]] developed the [[DeepWater-class light freighter|*DeepWater*-class light freighter]] as the proposed backbone for the Service's [[Fleet - Legends|fleet]].[^Stock-Ships-1] At some point between [[19 BBY - Legends|19 BBY]] and [[4 ABY - Legends|4 ABY]],[^Stock-Ships-Date-2] the [[Galactic Empire - Legends|Galactic Empire]] abruptly ordered the Mon Calamari Commercial Expeditionary Service be dissolved and its fleet of roughly 10,000 *DeepWater* [[Light freighter - Legends|light freighters]] were auctioned off to private citizens.[^Stock-Ships-1]
+The **Mon Calamari Commercial Expeditionary Service** was a [[Planet - Legends|planetary]] trading service associated with the [[Mon Calamari - Legends|Mon Calamari]] [[Species - Legends|species]][^Stock-Ships-1] and their [[Homeworld - Legends|homeworld]] of the [[Dac - Legends|same name]].[^Strongholds-of-Resistance-3] Mon Calamari [[Starshipwright|shipwrights]] developed the [[DeepWater-class light freighter|*DeepWater*-class light freighter]] as the proposed backbone for the Service's [[Fleet - Legends|fleet]].[^Stock-Ships-1] At some point between [[19 BBY - Legends|19 BBY]] and [[4 ABY - Legends|4 ABY]],[^Stock-Ships-Date-2] the [[Galactic Empire - Legends|Galactic Empire]] abruptly ordered the Mon Calamari Commercial Expeditionary Service be dissolved and its fleet of roughly 10,000 *DeepWater* [[Light freighter - Legends|light freighters]] were auctioned off to private citizens.[^Stock-Ships-1]
 
 ## Behind the scenes
 
@@ -38,7 +38,7 @@ Mon Calamari Commercial Expeditionary Service was mentioned in *[[Stock Ships]]*
 ## Notes and references
 
 [^Stock-Ships-1]: *[[Stock Ships]]*
-[^Stock-Ships-Date-2]: *[[Stock Ships]]* states that the [[Galactic Empire - Legends|Galactic Empire]] ordered the Mon Calamari Commercial Expeditionary Service be dissolved. The sourcebook also mention the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], which was [[Declaration of the Alliance of Free Planets|reformed]] into the [[Alliance of Free Planets]]. Since *[[The New Essential Chronology]]* dates the [[Declaration of a New Order|formation]] of the Empire to [[19 BBY - Legends|19 BBY]] and the formation of the Alliance of Free Planets to [[4 ABY - Legends|4 ABY]], the service must have been dissolved at some point between those [[Standard year - Legends|years]].
+[^Stock-Ships-Date-2]: *[[Stock Ships]]* states that the [[Galactic Empire - Legends|Galactic Empire]] ordered the Mon Calamari Commercial Expeditionary Service be dissolved. The sourcebook also mentions the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], which was [[Declaration of the Alliance of Free Planets|reformed]] into the [[Alliance of Free Planets]]. As *[[The New Essential Chronology]]* dates the [[Declaration of a New Order|formation]] of the Empire to [[19 BBY - Legends|19 BBY]] and the formation of the Alliance of Free Planets to [[4 ABY - Legends|4 ABY]], the service must have been dissolved between those two [[Standard year - Legends|years]].
 [^Strongholds-of-Resistance-3]: *[[Strongholds of Resistance]]*
 
 In other languages

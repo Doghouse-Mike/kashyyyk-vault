@@ -3,8 +3,8 @@ title: "Barro"
 aliases:
   - "Unidentified Imperial warlord 2"
 source: "https://starwars.fandom.com/wiki/Barro"
-revision: 15897472
-archived: 2026-12-21
+revision: 15907428
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -84,7 +84,7 @@ Barro summons the local leaders to raise their tributes
 
 Around [[14 ABY]],[^FilmDate-1] he met in person with a group of prefects at his conference room guarded by his [[Cold weather assault trooper|cold weather assault troopers]] inside his base, during which he expressed his opinion that things were better under the Empire and reminded them how lucky they were to have his protection, informing them how protection was now expensive and he no longer had the Empire's funds at his disposal. Barro compelled them to praise imperial rule by chanting the phrase "Long live the Empire." before informing them of his decision to raise the tribute they owed him, which caused [[Alien|alien]] [[Prefect]] [[Nobah]] to object since they were already operating at a loss and were plagued by [[Pirate|pirates]] and thieves. Barro took this as a criticism of his protection and shot Nobah [[Death|dead]] with his [[Blaster|blaster]], before telling the other prefects to return to their townships and focus on solutions rather than excuses.[^MandalorianandGrogu-2]
 
-Just then, the base alarms sounded and a snowtrooper was informed over radio by another trooper that the latter would confirm the perimeter alert, before losing contact. Barro ordered a few snowtroopers to investigate and reassured the prefects that there was nothing to worry about and sent a polar mouse droid to call in reinforcements before resuming the meeting, informing them that he would require a venue projection from them. The [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] was attacking Barro's base in an attempt to capture the warlord on behalf of the New Republic. As several snowtroopers were taken out, a [[Unidentified Imperial Remnant snowtrooper 3|snowtrooper]] overheard a request for backup over comms and informed Barro of the the [[Code Red]] security breach and signaled the warlord to the escape. Barro quickly gave the other five [[Blaster pistol|blaster pistols]], asking them to lay down cover fire before leaving in a [[Turbolift|turbolift]], proclaiming "Long live the Empire". As Djarin took out the remaining sentries, the prefects directed the Mandalorian to the turbolift where at least two snowtroopers opened fire from the bottom of the shaft and Djarin killed them with a [[Grav charge|grav charge]].[^MandalorianandGrogu-2]
+Just then, the base alarms sounded and a snowtrooper was informed over radio by another trooper that the latter would confirm the perimeter alert, before losing contact. Barro ordered a few snowtroopers to investigate and reassured the prefects that there was nothing to worry about and sent a [[Polar Mouse Droid|polar mouse droid]] to call in reinforcements before resuming the meeting, informing them that he would require a venue projection from them. The [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Din Djarin]] was attacking Barro's base in an attempt to capture the warlord on behalf of the New Republic. As several snowtroopers were taken out, a [[Unidentified Imperial Remnant snowtrooper 3|snowtrooper]] overheard a request for backup over comms and informed Barro of the the [[Code Red]] security breach and signaled the warlord to the escape. Barro quickly gave the other five [[Blaster pistol|blaster pistols]], asking them to lay down cover fire before leaving in a [[Turbolift|turbolift]], proclaiming "Long live the Empire". As Djarin took out the remaining sentries, the prefects directed the Mandalorian to the turbolift where at least two snowtroopers opened fire from the bottom of the shaft and Djarin killed them with a [[Grav charge|grav charge]].[^MandalorianandGrogu-2]
 
 ### Death for a warlord
 
@@ -155,6 +155,7 @@ Barro first appeared, albeit unidentified and in a [[Hologram|hologram]], in "[[
 - [The Mandalorian and Grogu | Official Trailer | In Theaters May 22](https://www.youtube.com/watch?v=IHWlvwu8t1w) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260217140303/https://www.youtube.com/watch?v=IHWlvwu8t1w))
 - *[[Star Wars - The Mandalorian and Grogu - A Special Look|Star Wars: The Mandalorian and Grogu: A Special Look]]* — "[[A Special Look]]"
 - [*Star Wars: The Mandalorian and Grogu* Behind-the-Scenes Facts and Trivia](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260522201047/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia))
+- *[[Star Wars - The Black Series|Star Wars: The Black Series]]* (*Star Wars: The Mandalorian and Grogu* Figure: [#11: Imperial Remnant Warlord & Polar Mouse Droid](https://hasbropulse.com/uk/product/star-wars-the-black-series-imperial-remnant-warlord-polar-mouse-droid/G31985L00))  ([backup link](https://megalodon.jp/2026-1222-2344-21/https://www.hasbropulse.com:443/uk/product/star-wars-the-black-series-imperial-remnant-warlord-polar-mouse-droid/G31985L00))
 
 ## Notes and references
 

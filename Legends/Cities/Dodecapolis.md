@@ -1,8 +1,8 @@
 ---
 title: "Dodecapolis"
 source: "https://starwars.fandom.com/wiki/Dodecapolis"
-revision: 15765092
-archived: 2026-12-02
+revision: 15909115
+archived: 2026-12-25
 categories:
   - "[[Category - Capital cities]]"
   - "[[Category - Givin culture]]"
@@ -26,9 +26,9 @@ tags:
 
 **Dodecapolis** was the [[Capital - Legends|capital]] [[City - Legends|city]] of the [[Givin - Legends|Givin]] homeworld of [[Yag'Dhul - Legends|Yag'Dhul]][^CE-3] at least during the [[Separatist Crisis - Legends|Separatist Crisis]][^NEW54-2] and the [[Clone Wars - Legends|Clone Wars]].[^IC73-4] Givin society had developed extremely advanced technology that supported the construction of [[City - Legends|cities]]-shelters made up of hermetically sealed buildings capable of withstanding even the most severe ravages of the planet’s incredible [[Gravity - Legends|gravitational]] tidal forces.[^GG4-5][^UAA-6][^NEGAS-7] All Givin cities were located on high [[Mountain - Legends|mountain]] peaks, where the danger posed by the rampaging [[Ocean - Legends|oceans]] was minimal.[^LoE-8]
 
-## Behind the scene
+## Behind the scenes
 
-The word Dodecapolis comes from the combination of two [Greek](https://en.wikipedia.org/wiki/en:Greek_language) words, δώδεκα (twelve) and πόλις (city).
+Dodecapolis was introduced in *[[HoloNet News Vol. 531 54]]*, an issue published on the [[In-universe|in-universe]] [[HoloNet News (original website)|Holonet News website]].[^NEW54-2] The word Dodecapolis comes from the combination of two [Greek](https://en.wikipedia.org/wiki/en:Greek_language) words, δώδεκα (twelve) and πόλις (city).
 
 ## Appearances
 

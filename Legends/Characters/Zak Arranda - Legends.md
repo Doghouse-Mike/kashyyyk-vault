@@ -3,8 +3,8 @@ title: "Zak Arranda/Legends"
 aliases:
   - "Zak Arranda/Legends"
 source: "https://starwars.fandom.com/wiki/Zak_Arranda/Legends"
-revision: 15886655
-archived: 2026-12-21
+revision: 15908618
+archived: 2026-12-25
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Force-sensitive clones]]"
@@ -95,6 +95,8 @@ During a visit to the [[Tafanda Bay]] above [[Ithor - Legends|Ithor]], Tash talk
 
 Zak did not take too kindly at the idea of taking a cruise on the *[[Star of Empire]]* after meeting too many untrustworthy people. He was soon pacified when [[Captain - Legends|Captain]] [[Hajj]] allowed him access to the ship's new computer, [[Systems Infiltration Manager|SIM]]. Then both Arrandas were placed into a storage closet and left behind when someone sabotaged the *Star of Empire*, causing almost everyone to abandon ship and droids to turn on the stranded. Zak first suspected [[Dash Rendar - Legends|Dash Rendar]], having never liked him upon their meeting, but after the [[Mercenary - Legends|mercenary]] saved the siblings, [[Technician - Legends|technician]] [[Malik (Human)|Malik]] became the likelier suspect. That turned out to be only partly true, for when Zak "repaired" SIM, he had unwittingly unleashed the full power of an Imperial artificial intelligence, a monster that Malik tried to control. Borrowing [[Dejarik - Legends|dejarik]] wisdom from Hoole and a Jedi lesson Tash had found—"action through inaction"—Zak and the others decided to do nothing. This provoked SIM into opening the doors to the docking bay, thus giving Hoole a chance to reach the *Shroud* and cut a hole in the doors. Rendar crippled the *Star of Empire* with [[Proton torpedo - Legends|proton torpedoes]], and the *[[Outlander]]* and the *Shroud* parted ways.[^The-Doomsday-Ship-11]
 
+While hiding on [[Dantooine - Legends|Dantooine]], the Arrandas and Hoole travelled with a tribe of [[Dantari]]. Zak took a great dislike to the arrogant [[Garoo|garoo]] [[Maga]], who became so jealous of Tash's [[Force power - Legends|Force powers]] that he tricked her into exploring the supposed cursed remains of the [[Jedi Enclave]]. He rushed to inform Hoole, and all three stumbled upon what appeared to be the Rebel Alliance. But they all turned to be [[Cloning - Legends|clones]], and it wasn't long before Hoole and the children had been copied. Both Zak and Hoole were captured, interrogated and briefly [[Torture - Legends|tortured]] by a [[Darth Vader (clone)|clone]] of Darth Vader, who wanted the code for the *Shroud*'s [[Slave circuit|slave circuit]] so that he could leave Dantooine. Then the real Vader arrived with a pair of stormtroopers to round up the clones, and the Arrandas and Hoole fled.[^Clones-12]
+
 Both children turned out to be Force-sensitive and briefly encountered [[Jedi Master - Legends|Jedi Master]] [[Yoda - Legends|Yoda]] shortly before the [[Battle of Hoth - Legends|Battle of Hoth]].
 
 ### Later life
@@ -142,6 +144,7 @@ Both of the Arrandas received university training after the threat of the Empire
 [^The-Brain-Spiders-9]: *[[Galaxy of Fear - The Brain Spiders|Galaxy of Fear: The Brain Spiders]]*
 [^Spore-10]: *[[Galaxy of Fear - Spore|Galaxy of Fear: Spore]]*
 [^The-Doomsday-Ship-11]: *[[Galaxy of Fear - The Doomsday Ship|Galaxy of Fear: The Doomsday Ship]]*
+[^Clones-12]: *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]*
 
 In other languages
 

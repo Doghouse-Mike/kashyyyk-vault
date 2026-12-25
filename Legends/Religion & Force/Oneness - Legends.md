@@ -3,8 +3,8 @@ title: "Oneness/Legends"
 aliases:
   - "Oneness/Legends"
 source: "https://starwars.fandom.com/wiki/Oneness/Legends"
-revision: 15905677
-archived: 2026-12-21
+revision: 15906731
+archived: 2026-12-25
 categories:
   - "[[Category - Control powers]]"
   - "[[Category - Force phenomena]]"
@@ -73,6 +73,7 @@ Some of the Force-sensitives who achieved this included:
 - [[The Dark Forces Saga]]: [Part 6: Outcasts and Megalomaniacs Welcome](https://web.archive.org/web/20100203124431/http://www.wizards.com/default.asp?x=starwars/article/sw20050616a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050616a) is defunct)
 - *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
+- *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references
 

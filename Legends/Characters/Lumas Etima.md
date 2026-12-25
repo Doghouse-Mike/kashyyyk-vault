@@ -3,8 +3,8 @@ title: "Lumas Etima"
 aliases:
   - "Etima"
 source: "https://starwars.fandom.com/wiki/Lumas_Etima"
-revision: 15890114
-archived: 2026-12-21
+revision: 15909494
+archived: 2026-12-25
 categories:
   - "[[Category - Boma Clan]]"
   - "[[Category - Humans]]"
@@ -66,9 +66,9 @@ An action figure of Lumas Etima was included in the [[Jedi Knight - Legends|Jedi
 
 ## Sources
 
-- *[[Star Wars Saga Daily Calendar 2003]]*
 - [More in Store from Hasbro 2003](https://web.archive.org/web/20050408202934/https://www.starwars.com/collecting/news/hasbro/news20030313.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/collecting/news/hasbro/news20030313.html) is defunct)
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] (Pack: [Jedi Knight Army](https://www.rebelscum.com/cwarmyjedi.asp))  ([backup link](https://web.archive.org/web/20190906172101/https://www.rebelscum.com/cwarmyjedi.asp))
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (First identified as Lumas Etima)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
 
    [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)

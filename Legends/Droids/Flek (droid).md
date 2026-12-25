@@ -1,10 +1,10 @@
 ---
 title: "Flek (droid)"
 source: "https://starwars.fandom.com/wiki/Flek_(droid)"
-revision: 15593155
-archived: 2026-12-02
+revision: 15907328
+archived: 2026-12-25
 categories:
-  - "[[Category - Individual droids]]"
+  - "[[Category - Droids with masculine programming]]"
   - "[[Category - Legends articles]]"
 affiliation:
   - "[[Lando Calrissian - Legends]]"
@@ -19,7 +19,7 @@ tags:
 > | | |
 > |---|---|
 > | **Technical specifications** | |
-> | Gender | [[Gender - Legends\|Male programming]] |
+> | Gender | [[Gender - Legends\|Masculine programming]] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Lando Calrissian - Legends\|Lando Calrissian]] |
 

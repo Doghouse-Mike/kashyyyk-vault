@@ -1,8 +1,8 @@
 ---
 title: "Imperial Gozanti-class cruiser"
 source: "https://starwars.fandom.com/wiki/Imperial_Gozanti-class_cruiser"
-revision: 15711216
-archived: 2026-12-02
+revision: 15908698
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gozanti-class cruiser models]]"
@@ -91,8 +91,6 @@ The **Imperial *Gozanti*-class Cruiser**, also referred to as the **Imperial *Go
 
 ## Characteristics
 
-The Imperial *Gozanti*-class Cruiser was a nearly 64-[[Meter|meter]]-long [[Starship|starship]] that[^Rebels-Guide-1] served as a [[Light cruiser|light cruiser]].[^HC-20-11] It was a modification of the civilian [[Gozanti-class cruiser|*Gozanti*-class cruiser]] that was utilised by many factions.[^TIE-Manual-6]
-
 ![The engines of an Imperial Gozanti-class cruiser|200](https://static.wikia.nocookie.net/starwars/images/e/ec/GozantiEngines-Kanan5.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -100,9 +98,18 @@ The Imperial *Gozanti*-class Cruiser was a nearly 64-[[Meter|meter]]-long [[Star
 
 The engines of an Imperial *Gozanti*-class cruiser
 
+The Imperial *Gozanti*-class Cruiser was a nearly 64-[[Meter|meter]]-long [[Starship|starship]] that[^Rebels-Guide-1] served as a [[Light cruiser|light cruiser]].[^HC-20-11] It was a modification of the civilian [[Gozanti-class cruiser|*Gozanti*-class cruiser]] that was utilised by many factions.[^TIE-Manual-6]
+
 It sported a twin [[Laser turret|laser turret]] in a dorsal mount and a heavy [[Laser cannon|laser cannon]] on its ventral side. The *Gozanti* also had a loading elevator on the bottom near the nose and docking ports to the side near the cockpit section. The ships had a [[Hyperdrive|hyperdrive]] and three engines.[^Fire-Across-the-Galaxy-14]
 
 The standard-conversion[^TIE-Manual-6] [[Galactic Empire|Imperial]] model could carry either, four [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighters]],[^Rebels-Guide-1] (or have one starfighter swapped for a [[TIE - sa tactical bomber|TIE/sa bomber]]),[^Iron-Squadron-16] two [[All Terrain Defense Pod|All Terrain Defense Pods]][^Droids-17] on underside-mounted docking clamps which were connected to corridors inside the vessel.[^Fire-Across-the-Galaxy-14][^Droids-17] The Imperial ships were wider than standard ones, with new side extensions stretching over the engines, and the dorsal radar dish moved to the center. The large, ventral, double dish radar of the civilian version was abandoned in favor of docking struts to ferry the starship's complement.[^Rebels-Guide-1]
+
+![The Vector was a unique Imperial Gozanti-class with red livery|200](https://static.wikia.nocookie.net/starwars/images/8/8b/Vector-FFG.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Vector was a unique Imperial Gozanti-class with red livery
+
+The *Vector* was a unique Imperial *Gozanti*-class with red livery
 
 Some particular Imperial *Gozanti*-class cruisers, such as the *[[Vector]]*, featured red livery.[^FFGXW-18] The [[Gozanti-class Assault Carrier|*Gozanti*-class Assault Carrier]][^Gozanti-Armada-7] was an alternate configuration and variant of the standard Imperial *Gozanti*-class cruiser.[^TIE-Manual-6] Another variant was the [[Imperial scan cruiser]], utilised for scanning operations and equipped with extra [[Radar|radar]] dishes to do so.[^One-Year-Later-19]
 
@@ -119,8 +126,6 @@ The *Blood Crow* was a *Gozanti*-class cruiser in the early days of the Empire.
 
 [[18 BBY|1 year]] after the [[Proclamation of the New Order|rise of the Empire]], an [[Unidentified Imperial Gozanti-class cruiser (Balmorra)|Imperial *Gozanti*-class cruiser]] under the command of [[Captain]] [[Pearce]] transported [[Howzer]] and 2 of his men from [[Balmorra]] to [[Tantiss Base]] on [[Wayland]], but was intercepted by the [[Clone Underground]], who defeated its crew of 12 [[TK stormtrooper|TK stormtroopers]] and an [[Imperial royal guard]] to free them. When under interrogation, however, Pearce used a [[Electro capsule|electro capsule]] to kill himself, while a [[Venator-class Star Destroyer]] sent several [[Alpha-3 Nimbus-class V-wing starfighter|V-wing starfighters]] to destroy any trace of it, though the group was able to flee. Several years later, the freighters were converted into [[TIE series|TIE]] carriers[^Dawn-20] using the quartet of ventral-mounted heavy docking clamps. The clamps also doubled as boarding chutes between the transport and any vehicle they carried.[^Starships-and-Speeders-5] Imperial efficiency expert [[Count]] [[Denetrius Vidian]] was instrumental in the development program, getting it ready ahead of schedule.[^Bottleneck-21] Several *Gozanti*-class cruisers were present at Count Vidian's [[Calcoraan Depot]], and were ordered to protect a [[Baradium-357]] convoy at [[Gorse]].[^Dawn-20]
 
-During the reign of the Empire, the cruisers were also known as the Imperial freighters and were more common in the Outer Rim despite its use by the Empire.[^Starships-and-Speeders-5] After graduating from the [[Royal Imperial Academy]], [[Lieutenant]] [[Mitth'raw'nuruodo|Thrawn]] and [[Ensign]] [[Eli N. Vanto|Eli Vanto]] were stationed aboard the *[[Blood Crow]]*, an Imperial *Gozanti*-class cruiser under the command of [[Rik Virgilio]].[^Thrawn-22] In [[5 BBY]],[^Galactic-Atlas-23] a group of rebels known as the [[Spectres]] raided [[Transport 651]] in order to [[Mission to free Wookiee prisoners|rescue]] a group of [[Wookiee]] [[Slavery|slaves]], but it was a trap set by [[Imperial Security Bureau|ISB]] [[Agent]] [[Alexsandr Kallus|Kallus]]. The rebels detonated explosives, destroying the freighter after it was secured in the hangar of the *[[Lawbringer]]*.[^Spark-24] Soon after, Kallus and a squad of [[Stormtrooper|stormtroopers]] took a freighter to attack the same rebel cell after they stole a shipment of [[T-7 ion disruptor rifle|T-7 ion disruptor rifles]]. The ship dropped two [[All Terrain Defense Pod|AT-DPs]], which were destroyed by the rebels.[^Droids-17]
-
 ![A Gozanti-class Assault Carrier carrying two AT-DPs|250](https://static.wikia.nocookie.net/starwars/images/4/49/GozantiATDP-SWRHoM.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -128,9 +133,25 @@ During the reign of the Empire, the cruisers were also known as the Imperial fre
 
 A *Gozanti*-class Assault Carrier carrying two AT-DPs
 
+During the reign of the Empire, the cruisers were also known as the Imperial freighters and were more common in the Outer Rim despite its use by the Empire.[^Starships-and-Speeders-5] After graduating from the [[Royal Imperial Academy]], [[Lieutenant]] [[Mitth'raw'nuruodo|Thrawn]] and [[Ensign]] [[Eli N. Vanto|Eli Vanto]] were stationed aboard the *[[Blood Crow]]*, an Imperial *Gozanti*-class cruiser under the command of [[Rik Virgilio]].[^Thrawn-22] In [[5 BBY]],[^Galactic-Atlas-23] a group of rebels known as the [[Spectres]] raided [[Transport 651]] in order to [[Mission to free Wookiee prisoners|rescue]] a group of [[Wookiee]] [[Slavery|slaves]], but it was a trap set by [[Imperial Security Bureau|ISB]] [[Agent]] [[Alexsandr Kallus|Kallus]]. The rebels detonated explosives, destroying the freighter after it was secured in the hangar of the *[[Lawbringer]]*.[^Spark-24] Soon after, Kallus and a squad of [[Stormtrooper|stormtroopers]] took a freighter to attack the same rebel cell after they stole a shipment of [[T-7 ion disruptor rifle|T-7 ion disruptor rifles]]. The ship dropped two [[All Terrain Defense Pod|AT-DPs]], which were destroyed by the rebels.[^Droids-17]
+
 [[Standard week|Weeks]] later, a convoy of three cruisers was tasked with transporting a large [[Kyber crystal|kyber crystal]]. The same Lothal rebel cell captured an Imperial [[Decoder|decoder]] and [[Mission to destroy a kyber crystal|discovered]] the convoy's location. The starship *[[Ghost]]* arrived and launched its shuttle, piloted by former Jedi [[Kanan Jarrus]], to distract the convoy's TIE escorts. The lead freighter attempted to flee back into hyperspace, but was destroyed by the *Ghost*. The kyber crystal amplified the explosion and destroyed the rest of the Imperial ships.[^Breaking-Ranks-13]
 
+![Evac One, an Imperial Gozanti-class stolen by the growing rebellion on Lothal|250](https://static.wikia.nocookie.net/starwars/images/f/fd/Evac_one.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Evac One, an Imperial Gozanti-class stolen by the growing rebellion on Lothal
+
+*Evac One*, an Imperial *Gozanti*-class stolen by the growing rebellion on Lothal
+
 In [[4 BBY]],[^Galactic-Atlas-23] [[Evac One|Transport Ship 63378]] was stolen by the same rebel cell on Lothal. The cruiser was used in the [[Action at Mustafar|action at Mustafar]], a rescue attempt by the Spectres to save Kanan, who had been captured by [[Grand Moff]] [[Wilhuff Tarkin]], and was being interrogated on his [[Star Destroyer]], the *[[Sovereign]]*, in orbit above [[Mustafar]].[^Fire-Across-the-Galaxy-14] The same year, several *Gozanti* freighters took part in the [[Blockade of Ibaar|Imperial blockade]] of [[Ibaar]]. They deployed starfighters against [[Phoenix Cell]] ships attempting to break the blockade.[^Wings-of-the-Master-25] At some point in that year, an Imperial scan cruiser was present on the planet [[Mina-Rau]] to assist with an [[Imperial Supply Census]] on the planet.[^One-Year-Later-19]
+
+![A Gozanti-class Assault Carrier in orbit over Coruscant|200](https://static.wikia.nocookie.net/starwars/images/b/b7/Gozanti-class_Cruiser_XWM.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A Gozanti-class Assault Carrier in orbit over Coruscant
+
+A *Gozanti*-class Assault Carrier in orbit over Coruscant
 
 In [[3 BBY]],[^A-Princess-on-Lothal-date-26] a cruiser was used to deploy two [[All Terrain Armored Transport|AT-AT]] walkers to the [[Lothal Depot|Imperial depot]] on [[Lothal]].[^APOL-27] In [[2 BBY]],[^2-BBY-date-note-28] two *Gozanti* cruisers were used to deploy pairs of AT-AT and AT-DP walkers against a [[Separatist holdouts|Separatist holdout]] on [[Agamar]].[^The-Last-Battle-29] Imperial forces also lost two cruisers during a [[Skirmish over Mykapo|skirmish]] with the [[Iron Squadron]] and Phoenix Group above [[Mykapo]].[^Iron-Squadron-16] A *Gozanti* cruiser later accompanied an Imperial light cruiser during a failed attempt to capture the rogue [[Senator]] [[Mon Mothma]].[^Secret-Cargo-30]
 
@@ -138,12 +159,12 @@ In [[1 BBY]],[^1-BBY-Note-31] at least two *Gozanti* cruisers were among a detac
 
 ### Post-Scarif Galactic Civil War
 
-![A Gozanti-class Assault Carrier in orbit over Coruscant|250](https://static.wikia.nocookie.net/starwars/images/b/b7/Gozanti-class_Cruiser_XWM.png/revision/latest/scale-to-width-down/800)
+![An Imperial Gozanti-class being rammed by a rebel Hammerhead corvette, Garel's Honor|250](https://static.wikia.nocookie.net/starwars/images/8/8d/FantasyFlight_Garels_Honor.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> A Gozanti-class Assault Carrier in orbit over Coruscant
+> An Imperial Gozanti-class being rammed by a rebel Hammerhead corvette, Garel's Honor
 
-A *Gozanti*-class Assault Carrier in orbit over Coruscant
+An Imperial *Gozanti*-class being rammed by a rebel *Hammerhead* corvette, *Garel's Honor*
 
 During the [[Galactic Civil War]], [[Smuggler|smugglers]] also used the cruisers.[^Commander-33] Following the [[Battle of Yavin]], [[Imperial officer|Imperial officers]] [[Ciena Ree]] and [[Berisse Sai]] were ordered to take a *Gozanti* to recover [[Sith Lord|Lord]] Vader. Once they arrived at Yavin, they surveyed the destruction of the [[DS-1 Orbital Battle Station|Death Star]], and then [[Darth Vader's TIE Advanced|Vader's]] [[TIE Advanced x1|starfighter]] docked with them. Vader ordered the two officers into the cargo bay, and piloted the ship himself back to the Imperial fleet.[^Lost-Stars-34]
 
@@ -153,14 +174,14 @@ Captain [[Kosh]] of the Empire stockpiled several cruisers which had been listed
 
 One of the freighters showed up during [[61st Mobile Infantry|Twilight Company's]] [[Raid on an Imperial heavy freighter|raid on an Imperial heavy freighter]], threatening the *[[Thunderstrike]]*. The freighters were present alongside [[Death Squadron]] during the [[Battle of Hoth]], where they deployed [[Walker|walkers]] during the battle.[^Twilight-Company-37]
 
-### After the Empire
-
 ![The First Order utilized older Imperial-era ships for patrol and surveillance duties.|250](https://static.wikia.nocookie.net/starwars/images/0/06/FirstOrderSympathizer-HSCK.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The First Order utilized older Imperial-era ships for patrol and surveillance duties.
 
 The First Order utilized older Imperial-era ships for patrol and surveillance duties.
+
+### After the Empire
 
 Imperial *Gozanti*-class cruisers remained in use during the [[Cold War]] on into the [[First Order-Resistance War]]. The [[First Order]] employed sympathizers that piloted these older Imperial-era ships in patrol and surveillance operations.[^SWZ-15]
 
@@ -255,4 +276,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%9D%E1%83%96%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%99%E1%83%A0%E1%83%94%E1%83%98%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98)
 
 - Related categories:
-- Imperial-model Gozanti-class cruisers
+- [[Category - Imperial-model Gozanti-class cruisers|Imperial-model Gozanti-class cruisers]]

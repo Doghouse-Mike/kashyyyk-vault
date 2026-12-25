@@ -1,8 +1,8 @@
 ---
 title: "Bravo Squad (Galactic Republic)"
 source: "https://starwars.fandom.com/wiki/Bravo_Squad_(Galactic_Republic)"
-revision: 15815406
-archived: 2026-12-02
+revision: 15908031
+archived: 2026-12-25
 categories:
   - "[[Category - Grand Army of the Republic squads]]"
   - "[[Category - Legends articles]]"
@@ -38,6 +38,10 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Clone Wars - Republic Heroes|Star Wars: The Clone Wars: Republic Heroes]]* (First appearance) (DS version)
+
+## Sources
+
+- [[The Official Star Wars Fact File Part 26|*The Official Star Wars Fact File Part* 26]] LOA 1-4: Whorm Loathsom
 
 ## Notes and references
 

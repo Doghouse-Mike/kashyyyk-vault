@@ -3,10 +3,10 @@ title: "Jedi Consular"
 aliases:
   - "Jedi consular"
 source: "https://starwars.fandom.com/wiki/Jedi_Consular"
-revision: 15892677
-archived: 2026-12-21
+revision: 15907197
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Consular Jedi]]"
 government:

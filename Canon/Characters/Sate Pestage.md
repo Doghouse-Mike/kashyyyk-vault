@@ -4,8 +4,8 @@ aliases:
   - "Sate"
   - "Sate Molock"
 source: "https://starwars.fandom.com/wiki/Sate_Pestage"
-revision: 15818663
-archived: 2026-12-03
+revision: 15909388
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic individuals]]"

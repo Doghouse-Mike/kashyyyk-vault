@@ -4,8 +4,8 @@ aliases:
   - "Nar Hida/Legends"
   - "Hida"
 source: "https://starwars.fandom.com/wiki/Nar_Hida/Legends"
-revision: 15872359
-archived: 2026-12-02
+revision: 15909459
+archived: 2026-12-25
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -116,6 +116,7 @@ Walker was able to introduce other new elements to [[Canon|canon]] in writing ab
    "[[Inside Attack of the Clones|Inside *Attack of the Clones*]]" — [[Star Wars Insider 61|*Star Wars Insider* 61]] (Picture only)
 - [[The Official Star Wars Fact File 36|*The Official Star Wars Fact File* 36]] FRE 1-4: Freighter Trampers (Picture only)
 - *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]* (Picture only)
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (First identified as Nar Hida)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 - [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
@@ -124,7 +125,7 @@ Walker was able to introduce other new elements to [[Canon|canon]] in writing ab
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
-   [Hida, Nar](https://web.archive.org/web/20100209162700/http://starwars.com/databank/character/narhida/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/narhida/index.html) is defunct) (First identified as Nar Hida)
+   [Hida, Nar](https://web.archive.org/web/20100209162700/http://starwars.com/databank/character/narhida/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/narhida/index.html) is defunct)
 
 ## Notes and references
 

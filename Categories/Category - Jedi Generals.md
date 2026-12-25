@@ -26,7 +26,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (226)
+## Pages in this category (225)
 
 - [[Aayla Secura]]
 - [[Aayla Secura - Legends|Aayla Secura/Legends]]
@@ -103,7 +103,6 @@ In other languages
 - [[Jang Li-Li]]
 - [[Jaro Tapal]]
 - [[Jastus Farr]]
-- [[Jmmaar - Legends|Jmmaar/Legends]]
 - [[Jodoo Kreen]]
 - [[Jor Drakas]]
 - [[Jyl Somtay]]

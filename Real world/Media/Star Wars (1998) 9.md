@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 9: Outlander, Part 3"
   - "Star Wars: Republic 9: Outlander, Part 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_9"
-revision: 14741288
-archived: 2026-12-03
+revision: 15909438
+archived: 2026-12-25
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"
@@ -67,6 +67,7 @@ Full cover art
 - [[Star Wars - Outlander (trade paperback)|*Star Wars: Outlander* trade paperback]]
 - *[[Star Wars Omnibus - Emissaries and Assassins|Star Wars Omnibus: Emissaries and Assassins]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

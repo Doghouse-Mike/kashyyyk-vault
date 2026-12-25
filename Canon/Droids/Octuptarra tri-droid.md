@@ -7,8 +7,8 @@ aliases:
   - "Tri-droid"
   - "Virus droid"
 source: "https://starwars.fandom.com/wiki/Octuptarra_tri-droid"
-revision: 15901883
-archived: 2026-12-21
+revision: 15908082
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -43,7 +43,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Techno Union]][^On-the-Front-Lines-1] |
 > | Designer | [[Combat engineer (Techno Union)\|Skakoan combat engineers]][^OSWM-124-2] |
-> | Place of manufacture | [[Techno Union Droid Army]], [[Mustafar]][^Vader-38-3] |
+> | Place of manufacture | [[Techno Union droid factory]], [[Mustafar]][^Vader-38-3] |
 > | Class | [[Battle droid]][^Updated-and-Expanded-4] [[Walker\|walker]][^On-the-Wings-of-Keeradaks-5] |
 > | Degree | [[Class four droid]][^Visual-Encyclopedia-6] |
 > | **Technical specifications** | |
@@ -85,11 +85,7 @@ The octuptarra tri-droid was named for the [[Octuptarra]], an eight-[[Eye|eyed]]
 
 ## History
 
-> "*Still showing off, eh, General?*"\
-> "*You know me, Echo.*"
->
-> ―[[Echo]] and Anakin Skywalker, as the latter prepares to take on an octuptarra magna tri-droid single-handedly
->
+### Development
 
 ![Tri-droids were used by the Separatists during the Clone Wars.|250](https://static.wikia.nocookie.net/starwars/images/f/fa/Tri-droid-TCW.png/revision/latest/scale-to-width-down/800)
 
@@ -98,11 +94,29 @@ The octuptarra tri-droid was named for the [[Octuptarra]], an eight-[[Eye|eyed]]
 
 Tri-droids were used by the Separatists during the Clone Wars.
 
-The octuptarra tri-droid was designed by [[Combat engineer (Techno Union)|Skakoan combat engineers]][^OSWM-124-2] and primarily manufactured by the [[Techno Union]] division of the [[Separatist Droid Army]].[^On-the-Front-Lines-1] Their design was based on the Octuptarra, a [[Species|creature]] from Skako.ref name="OSWM 124" /> Prototypes of the magna tri-droid were deployed to Techno Union development labs and production facilities, on [[Factory world|factory worlds]] such as [[Metalorn]], Skako Minor, and Skako. They were ideal for [[Guard droid|guarding]] due to the optical sensors around its head. Because Separatist leadership liked its design, large amounts were commissioned after the Clone Wars broke out, to improve their mobile artillery which were not very efficient during the [[First Battle of Geonosis]], as they wanted a droid that could survey an entire battlefield and deliver significant firepower.[^OSWM-124-2] The Techno Union often fielded them in battle during the Clone Wars.[^Ultimate-Star-Wars-12]
+The octuptarra tri-droid was designed by [[Combat engineer (Techno Union)|Skakoan combat engineers]][^OSWM-124-2] and primarily manufactured by the [[Techno Union]] division of the [[Separatist Droid Army]].[^On-the-Front-Lines-1] Their design was based on the Octuptarra, a [[Species|creature]] from Skako.[^OSWM-124-2]
 
-In the [[Standard year|year]] [[22 BBY]],[^Galactic-Atlas-19] octuptarra magna tri-droids were deployed during the [[Battle of Christophsis]],[^The-Hidden-Enemy-16] with several being destroyed due to the intervention of [[Jedi General]] [[Anakin Skywalker]] and [[Torrent Company]] [[Clone trooper|clone troopers]] with him. Later in the battle, several were stationed outside of the [[Confederacy of Independent Systems|Separatist]] [[Deflector shield|deflector shield]].[^The-Clone-Wars-20] This battle revealed to the Separatists several design flaws of the droid, such as how it could fall over as soon as a joint in one of its legs got damaged, leading it to be rendered useless or destroyed. This loss in firepower weakens the Separatist troops, and could be especially disadvantageous if an octuptarra were to fall on and crush battle droid forces. As future battlefields were not as open as [[Geonosis]], forces as large as the magna tri-droid were not needed, since they were not very effective in mountainous or urban areas. [[Emir]] [[Wat Tambor]] had the design repurposed for a cheaper, smaller alternative. As such, the combat engineers created the octuptarra combat tri-droid, which had weaker armament than the magna tri-droid. The smaller octuptarras were mass-produced, though the larger models continued to be used to guard Techno Union and [[InterGalactic Banking Clan]] facilities on worlds like Skako Minor and [[Mygeeto]]. The combat tri-droid retained the weakness where losing one leg would render the entire droid useless.[^OSWM-124-2]
+Prototypes of the magna tri-droid were deployed to Techno Union development labs and production facilities, on [[Factory world|factory worlds]] such as [[Metalorn]], Skako Minor, and Skako. They were ideal for [[Guard droid|guarding]] due to the optical sensors around its head. Because Separatist leadership liked its design, large amounts were commissioned after the Clone Wars broke out to improve the Confederacy's mobile artillery, which had not been very efficient during the [[First Battle of Geonosis]]. The Separatists were looking for a droid that could survey an entire battlefield and deliver significant firepower.[^OSWM-124-2] The Techno Union often fielded them in battle during the Clone Wars.[^Ultimate-Star-Wars-12]
 
-In [[19 BBY]],[^Galactic-Atlas-19] octuptarra magna tri-droids were used to guard the [[City|city]] of [[Purkoll]], headquarters of the Techno Union, on Skako Minor.[^A-Distant-Echo-17] Towards the end of the Clone Wars,[^Revenge-of-the-Sith-9] octuptarra combat tri-droids were used to protect [[General]] [[Grievous]]' [[Pau City]] headquarters during the [[Battle of Utapau]].[^Updated-and-Expanded-4] Concurrently, both variants were used by the Separatist in a [[Mygeeto Campaign|battle]] on Mygeeto.[^Revenge-of-the-Sith-9][^Octuptarra-Droid-11] In the final [[Standard day|days]] of the Clone Wars, an entry on the octuptarra tri-droid was written by [[Clone commando|clone commando]] [[Tech]] and included in "[[Clankers from A to Z and where to find them]]," a survival compendium sent out by [[Clone Commander|Commander]] [[Neyo]] that listed notable battle droids. Tech recommended clones facing octuptarras in combat to aim for the legs and use their [[Helmet|helmet]]'s [[Oxygen|oxygen]] supply.[^OSWM-124-2]
+### Battle of Christophsis and aftermath
+
+In the [[Standard year|year]] [[22 BBY]],[^Galactic-Atlas-19] octuptarra magna tri-droids were deployed during the [[Battle of Christophsis]],[^The-Hidden-Enemy-16] with several being destroyed due to the intervention of [[Jedi General]] [[Anakin Skywalker]] and [[Torrent Company]] [[Clone trooper|clone troopers]] with him. Later in the battle, several were stationed outside of the [[Confederacy of Independent Systems|Separatist]] [[Deflector shield|deflector shield]].[^The-Clone-Wars-20] This battle revealed to the Separatists several design flaws of the droid, such as how it could fall over as soon as a joint in one of its legs got damaged, leading it to be rendered useless or destroyed. This loss in firepower weakened the Separatist troops and could be especially disadvantageous if an octuptarra were to fall on and crush battle droid forces.[^OSWM-124-2]
+
+As future battlefields were not as open as [[Geonosis]], forces as large as the magna tri-droid were not needed, since they were not very effective in mountainous or urban areas. [[Emir]] [[Wat Tambor]] had the design repurposed for a cheaper, smaller alternative. As such, the combat engineers created the octuptarra combat tri-droid, which had weaker armament than the magna tri-droid. The smaller octuptarras were mass-produced, though the larger models continued to be used to guard Techno Union and [[InterGalactic Banking Clan]] facilities on worlds like Skako Minor and [[Mygeeto]]. The combat tri-droid retained the weakness where losing one leg would render the entire droid useless.[^OSWM-124-2]
+
+### Outer Rim Sieges
+
+> "*Still showing off, eh, General?*"\
+> "*You know me, Echo.*"
+>
+> ―[[Echo]] and Anakin Skywalker, as the latter prepares to take on an octuptarra magna tri-droid single-handedly
+>
+
+In [[19 BBY]],[^Galactic-Atlas-19] octuptarra magna tri-droids were used to guard the [[City|city]] of [[Purkoll]], headquarters of the Techno Union, on Skako Minor.[^A-Distant-Echo-17] Towards the end of the Clone Wars,[^Revenge-of-the-Sith-9] octuptarra combat tri-droids were used to protect [[General]] [[Grievous]]' [[Pau City]] headquarters during the [[Battle of Utapau]].[^Updated-and-Expanded-4]
+
+Concurrently, both variants were used by the Separatist in a [[Mygeeto Campaign|battle]] on Mygeeto.[^Revenge-of-the-Sith-9][^Octuptarra-Droid-11] In the final [[Standard day|days]] of the Clone Wars, an entry on the octuptarra tri-droid was written by [[Clone commando|clone commando]] [[Tech]] and included in "[[Clankers from A to Z and where to find them]]," a survival compendium sent out by [[Clone Commander|Commander]] [[Neyo]] that listed notable battle droids. Tech recommended clones facing octuptarras in combat to aim for the legs and use their [[Helmet|helmet]]'s [[Oxygen|oxygen]] supply.[^OSWM-124-2]
+
+### Imperial Era
 
 ![The Scourge finds and corrupts an octuptarra tri-droid in the abandoned Techno Union factory.|250](https://static.wikia.nocookie.net/starwars/images/e/e2/TriDroidReveal-2020DarthVader38.png/revision/latest/scale-to-width-down/800)
 

@@ -1,15 +1,13 @@
 ---
 title: "Abron Mar's species"
 source: "https://starwars.fandom.com/wiki/Abron_Mar's_species"
-revision: 15904660
-archived: 2026-12-21
+revision: 15908367
+archived: 2026-12-25
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species]]"
 designation: "Sentient"
-diet:
-  - "Included drinks"
 languages:
   - "[[Galactic Basic Standard - Legends]]"
 skin_color:
@@ -30,7 +28,6 @@ tags:
 > | Skin color | [[Color - Legends\|Green]][^Sith-1] |
 > | Distinctions | • Three fingers[^Sith-1]<br>• Tiered nose[^Sith-1] |
 > | **Sociocultural characteristics** | |
-> | Diet | Included drinks[^Sith-1] |
 > | Language | [[Galactic Basic Standard - Legends\|Basic]][^Sith-1] |
 
 > "*Is this the best that Ka'Pa has to offer? Let's find our rat some suitable accommodations. I'm sure Takara will have some questions he'll want to ask her.*"
@@ -38,13 +35,13 @@ tags:
 > ―Abron Mar, a member of the species, to an unconscious Mara Jade
 >
 
-This **species** was a [[Sentience - Legends|sentient]] and existed in [[The galaxy - Legends|the galaxy]]. The [[Humanoid - Legends|humanoids]] weer distinguished by their [[Color - Legends|dark green]] skin, tiered [[Nose - Legends|nose]], and three fingers. Some members of the [[Species - Legends|species]] spoke [[Galactic Basic Standard - Legends|Basic]].[^Sith-1]
+The **species** was a [[Sentience - Legends|sentient]] and existed in [[The galaxy - Legends|the galaxy]]. Their [[Color - Legends|dark green]] skin, tiered [[Nose - Legends|nose]], and three fingers distinguished them from other [[Humanoid - Legends|humanoids]]. To communicate, the [[Species - Legends|species]] was capable of speaking [[Galactic Basic Standard - Legends|Basic]].[^Sith-1]
 
-One member of this species, [[Abron Mar]], served as a [[Lieutenant - Legends|lieutenant]] to the [[Crime lord - Legends|crime boss]] [[Takara]] in his [[Takara's organization|criminal empire]].[^Sith-1] In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] Mar encountered the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] while drinking in a [[Unidentified Katraasii cantina|cantina]] at the [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. Mar's boss had stolen a [[Global Communications Transponder|listening device]] from [[Ka'Pa]] the [[Hutt - Legends|Hutt]], who sent Jade to retrieve it in [[Mission to negotiate supplies from Ka'Pa the Hutt|exchange]] for supplies needed by the [[New Republic - Legends|New Republic]]. The [[Gangster - Legends|gangster]] led Jade on a chase across the [[Spaceport - Legends|spaceport]], and when she believed she had cornered Mar, his men [[Stun baton - Legends|stunned]] her from behind. Then, he sent the unconscious Jade to [[Takara's stronghold]] for his boss to interrogate.[^Sith-1]
+One member of this species, [[Abron Mar]], served as a [[Lieutenant - Legends|lieutenant]] to the [[Crime lord - Legends|crime boss]] [[Takara]] in his [[Takara's organization|criminal empire]].[^Sith-1] In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] Mar encountered the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] while drinking in a [[Unidentified Katraasii cantina|cantina]] at the [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. Mar's boss had stolen a [[Global Communications Transponder|listening device]] from [[Ka'Pa]] the [[Hutt - Legends|Hutt]], who sent Jade to retrieve it in [[Mission to negotiate supplies from Ka'Pa the Hutt|exchange]] for supplies needed by the [[New Republic - Legends|New Republic]], and Jade intended to capture Mar to gain entrance to [[Takara's stronghold]]. The [[Gangster - Legends|gangster]] led Jade on a chase across the [[Spaceport - Legends|spaceport]] before capturing her instead.[^Sith-1]
 
 ## Behind the scenes
 
-The species first appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*.[^Sith-1] Game developer [[Ryan Kaufman (real person)|Ryan Kaufman]] created the two levels in which the species appeared in the game.[^Blog-3] Mar's model also featured in the game's multiplayer mode as a "scout" class.[^Sith-1]
+The species first appeared in the [[1998]] [[LucasArts]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*.[^Sith-1] Game developer [[Ryan Kaufman (real person)|Ryan Kaufman]] created the two levels in which the species appeared in the game.[^Blog-3]
 
 ## Appearances
 

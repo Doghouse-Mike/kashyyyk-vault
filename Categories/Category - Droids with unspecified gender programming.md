@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (859)
+## Pages in this category (861)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[0-1B]]
@@ -244,6 +244,8 @@ In other languages
 - [[Dek-Nil]]
 - [[Deren's astromech droid]]
 - [[DN-20]]
+- [[Droid Eye]]
+- [[Droid Eye 2]]
 - [[DU-3]]
 - [[DUM-22]]
 - [[DUM-4]]

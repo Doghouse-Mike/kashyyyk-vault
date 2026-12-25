@@ -6,8 +6,8 @@ aliases:
   - "Overseer (CIS)"
   - "Overseer (Galactic Empire)"
 source: "https://starwars.fandom.com/wiki/Overseer/Legends"
-revision: 15402780
-archived: 2026-12-02
+revision: 15907258
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"
@@ -36,5 +36,6 @@ The [[Muun - Legends|Muun]] [[Juhm]] was the overseer of the [[Gwori shipyards]]
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]*
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 2](https://web.archive.org/web/20170614173909/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) is obsolete)
 - *[[Desperate Allies]]*

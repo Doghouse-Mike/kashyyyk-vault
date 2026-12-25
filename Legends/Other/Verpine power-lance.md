@@ -1,8 +1,8 @@
 ---
 title: "Verpine power-lance"
 source: "https://starwars.fandom.com/wiki/Verpine_power-lance"
-revision: 14016055
-archived: 2026-12-03
+revision: 15909021
+archived: 2026-12-25
 categories:
   - "[[Category - Electrical weaponry]]"
   - "[[Category - Legends articles]]"
@@ -31,6 +31,8 @@ The **Verpine power lance** was the primary weapon of the [[Clone lancer trooper
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Guide to the Grand Army of the Republic]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]] (First identified as Verpine power-lance)
+- *[[The Complete Star Wars Encyclopedia]]* (Picture only)
+- *[[Star Wars - The Ultimate Action Figure Collection|Star Wars: The Ultimate Action Figure Collection]]*
 
 In other languages
 

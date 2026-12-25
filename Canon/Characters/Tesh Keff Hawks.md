@@ -4,8 +4,8 @@ aliases:
   - "Hawks"
   - "Tesh Hawks"
 source: "https://starwars.fandom.com/wiki/Tesh_Keff_Hawks"
-revision: 15891254
-archived: 2026-12-21
+revision: 15908392
+archived: 2026-12-25
 categories:
   - "[[Category - 100th Clone Company personnel]]"
   - "[[Category - Canon articles]]"
@@ -38,12 +38,12 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic]][^DB-1]<br>• [[100th Clone Company]][^ZC-3]<br>• [[Zero Company]][^swcom-Update-4] |
 
-> "*After Antine, I swore I would never ask anybody to put their life on the line for a cause again. But things change. And that's exactly what I'm doing. I'm asking you to join me in going after Fathom with everything we've got. I'm asking for your help. I'm rustling up every contact, every scrap of intel, every credit we got — and devoting it all to putting the Coil away for good! I'm asking you to believe that we got a chance. Because I do.*"
+> "*After Antine, I swore I would never ask anybody to put their life on the line for a cause again. But things change. And that's exactly what I'm doing. I'm asking you to join me in going after Fathom with everything we've got. I'm asking for your help. I'm rustling up every contact, every scrap of intel, every credit we got - and devoting it all to putting the Coil away for good! I'm asking you to believe that we got a chance. Because I do.*"
 >
 > ―Tesh Keff Hawks rallies Zero Company
 >
 
-**Tesh Keff Hawks**,[^ZC-3] also simply known by **Hawks**,[^DB-1] and also nicknamed "**Hawksey**" by [[Kabbney Uppercut]] and [[Gorga Desilijic Aarrpo]], was a [[Human|human]] [[Gender|male]] [[Captain|captain]] in the [[Grand Army of the Republic]] who led the [[Mercenary|mercenary]] and independent covert intelligence group [[Zero Company]] following their dismissal from [[Galactic Republic|Republic]] service due to taking the fall for a [[Battle of Antine|disastrous defeat]] on [[Antine]]. From [[19 BBY]] onwards, Hawks and Zero Company were contracted by [[Republic Intelligence]] to oppose the Separatist-aligned [[Infinite Coil]], led by [[Kundri Fathom]], which sought to spread a deadly plague across [[The galaxy|the galaxy]]. Hawks was a middle-aged man and wore a [[Leather|leather]] jacket over a high-collared [[Color|green]] shirt.
+**Tesh Keff Hawks**,[^ZC-3] also simply known by **Hawks**,[^DB-1] and also nicknamed "**Hawksey**" by some, was a [[Human|human]] [[Gender|male]] [[Captain|captain]] in the [[Grand Army of the Republic]] who led the [[Mercenary|mercenary]] and independent covert intelligence group [[Zero Company]] following their dismissal from [[Galactic Republic|Republic]] service due to taking the fall for a [[Battle of Antine|disastrous defeat]] on [[Antine]]. From [[19 BBY]] onwards, Hawks and Zero Company were contracted by [[Republic Intelligence]] to oppose the Separatist-aligned [[Infinite Coil]], led by [[Kundri Fathom]], which sought to spread a deadly plague across [[The galaxy|the galaxy]]. Hawks was a middle-aged man and wore a [[Leather|leather]] jacket over a high-collared [[Color|green]] shirt.
 
 ## History
 

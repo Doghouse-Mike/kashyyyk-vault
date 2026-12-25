@@ -1,8 +1,8 @@
 ---
 title: "Poborandurannum"
 source: "https://starwars.fandom.com/wiki/Poborandurannum"
-revision: 15905303
-archived: 2026-12-21
+revision: 15908818
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Temples]]"
@@ -23,14 +23,14 @@ tags:
 
 > "*I've seen the Forbidden Gardens of the Nuswatta. I've seen—and sacked—the innermost chamber of the Poborandurannum of Natinati.* \[…\] *Who else can say all that?*"
 >
-> ―Jabba to Bib Fortuna
+> ―Jabba, to Bib Fortuna
 >
 
 **Poborandurannum** was a temple located on[^Betrayal-1] the [[Wild Space - Legends|Wild Space]][^TEA-2] [[Planet - Legends|planet]] [[Natinati]]. It was considered sacred[^CSWENatinati-3] and had an innermost chamber inside of it.[^Betrayal-1] At some point by [[5 BBY - Legends|5 BBY]],[^Date-4] the [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]][^Jabba-5] [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]] visited Natinati to explore Poborandurannum[^CSWENatinati-3] and sacked the temple's innermost chamber during his visit.[^Betrayal-1] That [[Standard year - Legends|year]],[^Date-4] the Hutt mentioned Poborandurannum and its sacking to his [[Twi'leki - Legends|Twi'lek]] [[Majordomo - Legends|majordomo]] [[Bib Fortuna - Legends|Bib Fortuna]] aboard his[^Betrayal-1] [[Star Jewel - Legends|space yacht]][^StarJewel-6] while he returned to his [[Jabba's Palace - Legends|palace]] on the planet [[Tatooine - Legends|Tatooine]].[^Betrayal-1]
 
 ## Behind the scenes
 
-Poborandurannum was first mentioned in *[[Jabba the Hutt - Betrayal|Jabba the Hutt: Betrayal]]*, the fourth and final issue in the *[[Star Wars - Jabba the Hutt|Star Wars: Jabba the Hutt]]* series of one-shot [[Star Wars comic books|comics]] written by [[Jim Woodring]].[^Betrayal-1] The comic was published by [[Dark Horse Comics]] on [[February 20]], [[1996]].[^Marvel-7]
+Poborandurannum was first mentioned in *[[Jabba the Hutt - Betrayal|Jabba the Hutt: Betrayal]]*, the fourth and final issue in the *[[Star Wars - Jabba the Hutt|Star Wars: Jabba the Hutt]]* series of one-shot [[Star Wars comic books|comics]] written by [[Jim Woodring]].[^Betrayal-1] The issue was published by [[Dark Horse Comics]] on [[February 20]], [[1996]].[^Marvel-7]
 
 ## Appearances
 

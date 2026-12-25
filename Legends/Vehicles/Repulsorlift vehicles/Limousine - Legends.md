@@ -9,8 +9,8 @@ aliases:
   - "Repulsor-limo"
   - "Repulsorlimo"
 source: "https://starwars.fandom.com/wiki/Limousine/Legends"
-revision: 15776543
-archived: 2026-12-02
+revision: 15908765
+archived: 2026-12-25
 categories:
   - "[[Category - Landspeeder models]]"
   - "[[Category - Legends articles]]"
@@ -50,6 +50,7 @@ A **limousine**, often shortened to **limo** and alternatively called a **repuls
 - *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]])
 - [[Star Wars - Episode I Jedi Power Battles|*Star Wars*: Episode I *Jedi Power Battles*]]
 - "[[Polarization - Revelations|Polarization: Revelations]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 - *[[The Abduction]]* (reprinted in *[[Classic Adventures]]*)
 - "[[Family Problems]]" — *[[Instant Adventures]]* (as repulsor-limo)
 - "[[A Case of Mistaken Identities]]" — *[[Shadows of the Empire Planets Guide]]*
@@ -81,4 +82,4 @@ A **limousine**, often shortened to **limo** and alternatively called a **repuls
 [^DIRP-2]: ![DSCheader|56](https://static.wikia.nocookie.net/starwars/images/0/03/DSCheader.png/revision/latest/scale-to-width-down/800) "[[Death Is Remotely Possible]]" — *[[The DarkStryder Campaign]]*
 
 - Related categories:
-- Luxury landspeeder models
+- [[Category - Luxury landspeeder models|Luxury landspeeder models]]

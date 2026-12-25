@@ -3,8 +3,8 @@ title: "Grogu wants to play with the ball"
 aliases:
   - "Episode 8 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_wants_to_play_with_the_ball"
-revision: 15864480
-archived: 2026-12-02
+revision: 15908085
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -26,7 +26,7 @@ tags:
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
 > | Prior episode | "[[Grogu uses his new suit for snacks]]" |
-> | Next episode | "[[Grogu's Jedi training gets interrupted\|Episode 9]]" |
+> | Next episode | "[[Grogu's Jedi training gets interrupted]]" |
 
 "**Grogu wants to play with the ball**"[^YouTube-3] is the eighth episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[April 15]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and later on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
 

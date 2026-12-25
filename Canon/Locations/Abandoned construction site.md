@@ -1,8 +1,8 @@
 ---
 title: "Abandoned construction site"
 source: "https://starwars.fandom.com/wiki/Abandoned_construction_site"
-revision: 15906200
-archived: 2026-12-21
+revision: 15906746
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant underworld locations]]"

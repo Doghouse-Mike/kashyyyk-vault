@@ -1,10 +1,10 @@
 ---
 title: "Ataru Striker"
 source: "https://starwars.fandom.com/wiki/Ataru_Striker"
-revision: 15627632
-archived: 2026-12-02
+revision: 15907174
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi seekers]]"
+  - "[[Category - Jedi Seeker specializations]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"
 kind: "Religion & Force"

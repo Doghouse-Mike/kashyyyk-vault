@@ -1,8 +1,8 @@
 ---
 title: "Janu Coin's Imperial remnant"
 source: "https://starwars.fandom.com/wiki/Janu_Coin's_Imperial_remnant"
-revision: 15665344
-archived: 2026-12-02
+revision: 15907475
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal syndicates and cartels]]"
@@ -42,7 +42,7 @@ Stormtroopers within Janu Coin's remnant
 
 By [[9 ABY]],[^Pillage-date-4] the remnant had carried out a series of [[Pillage of hyperspace routes|hit-and-run operations]] on [[New Republic]] [[Hyperspace route|hyperspace routes]], and was represented on the [[Imperial Remnant]]'s [[Shadow Council (Imperial Remnant)|Shadow Council]] by Commander Coin.[^Chapter-23-2]
 
-The remnant secretly controlled the [[Moon|moon]] of [[Shakari]] and was based out of [[Janu Coin's estate]]. At that time, the remnant was comprised mostly of hired [[Mercenary|mercenaries]], including the [[Iktotchi]] [[Hogsbreth]], with [[Stormtrooper|stormtroopers]] patrolling the estate. These stormtroopers used [[E-11 medium blaster rifle|E-11 medium blaster rifles]], [[T-21 light repeating blaster|T-21 light repeating blasters]] and [[DLT-20A blaster rifle|DLT-20A blaster rifles]]. The remnant also used [[Landspeeder|landspeeders]] and Shakari Gangster Fighters.[^TMAG-1] Around [[14 ABY]],[^TMAG-date-3] the [[Mandalorian]] [[Bounty hunter]] [[Din Djarin]], the [[Foundling]] [[Din Grogu]], and New Republic operative [[Garazeb Orrelios]] captured Coin for the New Republic, leaving the remnant without a leader.[^TMAG-1]
+The remnant secretly controlled the [[Moon|moon]] of [[Shakari]] and was based out of [[Janu Coin's estate]]. At that time, the remnant was comprised mostly of hired [[Mercenary|mercenaries]], including the [[Iktotchi]] [[Hogsbreth]], with [[Stormtrooper|stormtroopers]] patrolling the estate. These stormtroopers used [[E-11 medium blaster rifle|E-11 medium blaster rifles]], [[T-21 light repeating blaster|T-21 light repeating blasters]] and [[DLT-20A blaster rifle|DLT-20A blaster rifles]]. The remnant also used [[Landspeeder|landspeeders]] and [[Shakari Gangster Fighter|Shakari Gangster Fighters]].[^TMAG-1] Around [[14 ABY]],[^TMAG-date-3] the [[Mandalorian]] [[Bounty hunter]] [[Din Djarin]], the [[Foundling]] [[Din Grogu]], and New Republic operative [[Garazeb Orrelios]] captured Coin for the New Republic, leaving the remnant without a leader.[^TMAG-1]
 
 ## Appearances
 
@@ -75,4 +75,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AF%E1%83%90%E1%83%9C%E1%83%A3_%E1%83%99%E1%83%9D%E1%83%98%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9C%E1%83%90%E1%83%A0%E1%83%A9%E1%83%94%E1%83%9C%E1%83%98)
 
 - Related categories:
-- Members of Janu Coin's Imperial remnant
+- [[Category - Members of Janu Coin's Imperial remnant|Members of Janu Coin's Imperial remnant]]

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (956)
+## Pages in this category (959)
 
 - [[Category - 244Core locations|Category:244Core locations]]
 - [[Category - Aaloth locations|Category:Aaloth locations]]
@@ -429,6 +429,7 @@ In other languages
 - [[Category - Jagomir locations|Category:Jagomir locations]]
 - [[Category - Jakku locations|Category:Jakku locations]]
 - [[Category - Janix locations|Category:Janix locations]]
+- [[Category - Jeareh locations|Category:Jeareh locations]]
 - [[Category - Jebble locations|Category:Jebble locations]]
 - [[Category - Jedha locations|Category:Jedha locations]]
 - [[Category - Jelucan locations|Category:Jelucan locations]]
@@ -547,7 +548,9 @@ In other languages
 - [[Category - Mapuzo locations|Category:Mapuzo locations]]
 - [[Category - Maramere locations|Category:Maramere locations]]
 - [[Category - Markez Moon locations|Category:Markez Moon locations]]
+- [[Category - Marshellon locations|Category:Marshellon locations]]
 - [[Category - Mataou locations|Category:Mataou locations]]
+- [[Category - Megalox Beta locations|Category:Megalox Beta locations]]
 - [[Category - Melida - Daan locations|Category:Melida/Daan locations]]
 - [[Category - Merisee locations|Category:Merisee locations]]
 - [[Category - Merokia locations|Category:Merokia locations]]

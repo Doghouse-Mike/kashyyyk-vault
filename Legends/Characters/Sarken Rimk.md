@@ -1,8 +1,8 @@
 ---
 title: "Sarken Rimk"
 source: "https://starwars.fandom.com/wiki/Sarken_Rimk"
-revision: 13896272
-archived: 2026-12-03
+revision: 15906633
+archived: 2026-12-25
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Dorumaa residents]]"
@@ -20,12 +20,13 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Gungan - Legends\|Gungan]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Gungan - Legends\|Gungan]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Male]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
 
-**Sarken Rimk** was a [[Gungan - Legends|Gungan]] who ran a dive instruction business out of his home on [[Whitesand Island]] on [[Dorumaa]]. He was an impatient teacher, and would irritably flip his ears when somebody grated on him. He would also mutter insults under his breath.[^LFC-1]
+**Sarken Rimk** was a [[Gungan - Legends|Gungan]] who ran a dive instruction business out of his home on [[Whitesand Island]] on [[Dorumaa]]. He was an impatient teacher, and would irritably flip his ears when somebody grated on him. He would also mutter insults under his breath.[^LFCG-1]
 
-Secretly, Sarken was slightly [[Force-sensitive - Legends|Force-sensitive]]. He was capable of influencing customers enough that they were always sure that they learned a great deal from him, worthy of leaving a healthy tip.[^LFC-1]
+Secretly, Sarken was slightly [[Force-sensitive - Legends|Force-sensitive]]. He was capable of influencing customers enough that they were always sure that they learned a great deal from him, worthy of leaving a healthy tip.[^LFCG-1]
 
 ## Appearances
 
@@ -37,4 +38,4 @@ Secretly, Sarken was slightly [[Force-sensitive - Legends|Force-sensitive]]. He 
 
 ## Notes and references
 
-[^LFC-1]: *[[Living Force Campaign Guide]]*
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

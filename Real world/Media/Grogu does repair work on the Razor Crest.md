@@ -4,8 +4,8 @@ aliases:
   - "Episode 13"
   - "Episode 13 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_does_repair_work_on_the_Razor_Crest"
-revision: 15895464
-archived: 2026-12-21
+revision: 15909210
+archived: 2026-12-25
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -27,7 +27,7 @@ tags:
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
 > | Prior episode | "[[Grogu vs. a Jedi training remote]]" |
-> | Next episode | "[[Episode 14 (Grogu Cutest In The Galaxy)\|Episode 14]]" |
+> | Next episode | "[[Hey there Grogu]]" |
 
 "**Grogu does repair work on the Razor Crest**"[^YouTube-3] is the thirteenth episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[September 30]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
 

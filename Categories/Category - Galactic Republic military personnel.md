@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (152)
+## Pages in this category (151)
 
 - [[Adar Tallon]]
 - [[Aelan Kalder]]
@@ -54,7 +54,6 @@ In other languages
 - [[Category - Galactic Republic enlisted personnel|Category:Galactic Republic enlisted personnel]]
 - [[Category - Galactic Republic military officers|Category:Galactic Republic military officers]]
 - [[Category - Galactic Republic military sergeants|Category:Galactic Republic military sergeants]]
-- [[Category - Galactic Republic soldiers|Category:Galactic Republic soldiers]]
 - [[Category - Grand Army of the Republic personnel|Category:Grand Army of the Republic personnel]]
 - [[Category - Republic Army personnel|Category:Republic Army personnel]]
 - [[Category - Republic Defense Coalition personnel|Category:Republic Defense Coalition personnel]]

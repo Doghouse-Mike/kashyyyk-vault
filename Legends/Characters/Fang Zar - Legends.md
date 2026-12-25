@@ -3,8 +3,8 @@ title: "Fang Zar/Legends"
 aliases:
   - "Fang Zar/Legends"
 source: "https://starwars.fandom.com/wiki/Fang_Zar/Legends"
-revision: 15905977
-archived: 2026-12-21
+revision: 15908015
+archived: 2026-12-25
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Galactic Empire senators]]"
@@ -222,6 +222,7 @@ Fang Zar was played by [[Warren Owens]] in the deleted *Revenge of the Sith* sce
 - *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured)
 - *[[The Making of Star Wars Revenge of the Sith]]*
+- *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]*
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
 - [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
@@ -234,6 +235,8 @@ Fang Zar was played by [[Warren Owens]] in the deleted *Revenge of the Sith* sce
 
    [Movie Characters killed in the EU](https://web.archive.org/web/20110928021301/https://blogs.starwars.com/holocron/22/comments) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/22/comments) is defunct)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+- *[[Obsessed With Star Wars]]*
+- *[[Star Wars Annual 2009]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -251,6 +254,8 @@ Fang Zar was played by [[Warren Owens]] in the deleted *Revenge of the Sith* sce
 - [The Creatures of Star Wars Episode III: Revenge of the Sith](https://www.youtube.com/watch?v=krNvSGdN2Wg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221229235634/https://www.youtube.com/watch?v=krNvSGdN2Wg)) ([Posted on StarWars.com](https://web.archive.org/web/20191222062633/https://www.starwars.com/video/the-creatures-of-episode-iii))
 - ["An Old Friend" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325213436/https://www.starwars.com/series/clone-wars/an-old-friend-episode-guide))
 - [[The Official Star Wars Fact File Part 40|*The Official Star Wars Fact File Part* 40]] 19 BBY 15-20: Coruscant politics
+- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]*
+- *[[The Star Wars Archives - Episodes I–VI, 1977–2005|The Star Wars Archives: Episodes I–VI, 1977–2005]]*
 
 ## Notes and references
 

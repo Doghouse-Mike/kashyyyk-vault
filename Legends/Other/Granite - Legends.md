@@ -3,8 +3,8 @@ title: "Granite/Legends"
 aliases:
   - "Granite/Legends"
 source: "https://starwars.fandom.com/wiki/Granite/Legends"
-revision: 15801167
-archived: 2026-12-02
+revision: 15907675
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Rocks]]"
@@ -27,6 +27,7 @@ It was exposed at [[Keldabe - Legends|Keldabe]], [[Mandalore - Legends|Mandalore
 ## Sources
 
 - *[[Galaxy Guide 9 - Fragments from the Rim|Galaxy Guide 9: Fragments from the Rim]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Coruscant and the Core Worlds]]*
 - *[[Strongholds of Resistance]]*
 

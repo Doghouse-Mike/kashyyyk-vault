@@ -20,10 +20,11 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (43)
+## Pages in this category (45)
 
 - [[Alduq Besene]]
 - [[Andel Tanner]]
+- [[Artisan colony]]
 - [[Bowrun Stradalla]]
 - [[Category - Jewelers|Category:Jewelers]]
 - [[Cendiary Priests]]
@@ -36,6 +37,7 @@ In other languages
 - [[Gemmaster]]
 - [[Gemwright]]
 - [[Gnool Noob]]
+- [[Gupat Roshti]]
 - [[Henna]]
 - [[Kamka Lira]]
 - [[Kei No Kay]]

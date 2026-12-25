@@ -9,8 +9,8 @@ aliases:
   - "Breather"
   - "Jedi breathing device"
 source: "https://starwars.fandom.com/wiki/A99_aquata_breather/Legends"
-revision: 15796821
-archived: 2026-12-02
+revision: 15907363
+archived: 2026-12-25
 categories:
   - "[[Category - Breath masks]]"
   - "[[Category - Diving equipment]]"
@@ -82,6 +82,7 @@ According to [[Hasbro]], Obi-Wan Kenobi kept an A99 aquata breather in a chest i
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]*
 - [[Star Wars - Episode I Insider's Guide|*Star Wars*: Episode I *Insider's Guide*]]
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]* (Picture only)
 - *[[Arms & Equipment Guide]]*
 - *[[Star Wars - Attack of the Clones - The Data File|Star Wars: Attack of the Clones: The Data File]]*
 - [[The Official Star Wars Fact File 79|*The Official Star Wars Fact File* 79]] JED 5-6: Jedi Field Equipment
@@ -92,8 +93,7 @@ According to [[Hasbro]], Obi-Wan Kenobi kept an A99 aquata breather in a chest i
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [A99 aquata breather](https://web.archive.org/web/20100328111000/http://starwars.com/databank/technology/aquatabreather/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/technology/aquatabreather/index.html) is defunct)
-
-   [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
+- [Jedi breathing device](https://web.archive.org/web/20131024214548/http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/jedibreathingdevice) is defunct)
 - *[[Keeping the Peace]]*
 
 ## Notes and references

@@ -21,9 +21,8 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (18)
 
-- [[02-R0]]
 - [[Adela Tyché]]
 - [[Category - Protocol droids|Category:Protocol droids]]
 - [[Category - Translator droids|Category:Translator droids]]

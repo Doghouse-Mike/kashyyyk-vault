@@ -10,8 +10,8 @@ aliases:
   - "Orson Krenic"
   - "Orson Krennic"
 source: "https://starwars.fandom.com/wiki/Orson_Callan_Krennic"
-revision: 15905217
-archived: 2026-12-21
+revision: 15907884
+archived: 2026-12-25
 categories:
   - "[[Category - Advanced Weapons Research personnel]]"
   - "[[Category - Architects]]"
@@ -228,7 +228,7 @@ Harqque lightly wounded Krennic
 
 Around [[1 BBY]],[^Rogue-One-one-shots-Date-36] as part of his continued efforts to source kyber for the Death Star, Orson Krennic visited the planet [[Harreld]], rich in kyber deposits. At capital city of [[Farron]], Krennic met with [[Harreldian]] leader [[Harqque]] and offered a reportedly lucrative deal, but was refused. Upon being threatened by the Imperial director, Harqque swung a spear that cut Krennic's nose. The leader ordered the Galactic Empire off planet, otherwise war would be waged against the Empire.[^Vader1-37]
 
-Darth Vader, upon hearing of Krennic's failure in assuring compliance from Harreld, took matters into his own hands by landing on Harreld with a force of several [[Stormtrooper|stormtroopers]]. The landing party of four amphibious [[CSL-430 hover transport|CSL-430 hover transports]] was dropped from a [[Sentinel-class landing craft|*Sentinel*-class landing craft]] in the sea, where they attempted to land on a beach head, but were decimated by the local Harreldian forces. However, Vader survived and single-handedly crushed his opponents. Vader made his way into the [[Sacred Hall of Harreld]], where he confronted and dueled Harqque until he gained the upper hand, [[Force choke|Force choking]] Harqque in an attempt to forcibly restart negotiations.[^Vader1-37]
+Darth Vader, upon hearing of Krennic's failure in assuring compliance from Harreld, took matters into his own hands by landing on Harreld with a force of several [[Stormtrooper|stormtroopers]]. The landing party of four amphibious transports was dropped from a [[Sentinel-class landing craft|*Sentinel*-class landing craft]] in the sea, where they attempted to land on a beach head, but were decimated by the local Harreldian forces. However, Vader survived and single-handedly crushed his opponents. Vader made his way into the [[Sacred Hall of Harreld]], where he confronted and dueled Harqque until he gained the upper hand, [[Force choke|Force choking]] Harqque in an attempt to forcibly restart negotiations.[^Vader1-37]
 
 #### Imperial Ball
 

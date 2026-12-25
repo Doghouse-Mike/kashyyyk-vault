@@ -5,8 +5,8 @@ aliases:
   - "Daktillion"
   - "Utapaun bird"
 source: "https://starwars.fandom.com/wiki/Dactillion/Legends"
-revision: 15899330
-archived: 2026-12-21
+revision: 15908226
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of Utapau]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -78,6 +78,10 @@ The dactillions were first envisioned as a Jedi mount on the world of Utapau. As
 
 ## Sources
 
+- [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct) (Second page)
+- [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - ![Swminatures-mini|75](https://static.wikia.nocookie.net/starwars/images/a/aa/Swminatures-mini.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars Miniatures]]* — [[Bounty Hunters (Star Wars Miniatures)|*Bounty Hunters*]] Pack: [Utapaun on Dactillion](https://web.archive.org/web/20070208010910/http://wizards.com/default.asp?x=starwars/article/bountyhuntersgallery)
@@ -87,14 +91,32 @@ The dactillions were first envisioned as a Jedi mount on the world of Utapau. As
 
    "[[Unknown Origins]]" — [[Star Wars Insider 92|*Star Wars Insider* 92]] (Picture only)
 - [Saga Edition Web Enhancement: The Pau'ans](https://web.archive.org/web/20071021083307/http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sagaenhancementpauans) is defunct)
+- *[[Threats of the Galaxy]]*
+- *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Clone Wars Campaign Guide]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 11|*Star Wars: The Official Starships & Vehicles Collection* 11]]
+- [[Star Wars - The Official Starships & Vehicles Collection 11|*Star Wars: The Official Starships & Vehicles Collection* 11]] [[Star Wars A–Z|Star Wars A–Z: Dactillion–Deget, Opula]]
+- *[[The Essential Atlas]]*
+- [[Star Wars - The Official Starships & Vehicles Collection 27|*Star Wars: The Official Starships & Vehicles Collection* 27]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Pau City]]
+- *[[Star Wars - Ultimate Duels|Star Wars: Ultimate Duels]]* (Picture only)
+- *[[Star Wars Character Encyclopedia]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Boga](https://web.archive.org/web/20100312072151/http://starwars.com/databank/creature/boga/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/boga/index.html) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [dactillion](https://web.archive.org/web/20100210051052/http://starwars.com/databank/creature/dactillion/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/creature/dactillion/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Medon, Tion](https://web.archive.org/web/20100209154300/http://starwars.com/databank/character/tionmedon/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/tionmedon/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Utapaun](https://web.archive.org/web/20110524233916/http://starwars.com/databank/species/utapaun/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/utapaun/index.html) is defunct)
+- [[Back from the Drawing Board|Drawing from the Past: How Prehistoric Creatures Influence *Star Wars* Designs]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170822163923/https://www.starwars.com/news/drawing-from-the-past-how-prehistoric-creatures-influence-star-wars-designs)) ([original link](https://www.starwars.com/news/drawing-from-the-past-how-prehistoric-creatures-influence-star-wars-designs) is obsolete)
 - *[[Star Wars - What Makes a Monster_|Star Wars: What Makes a Monster?]]*
-- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+- [[The Official Star Wars Fact File Part 17|*The Official Star Wars Fact File Part* 17]] UTA 1-2: Utapaun Warrior Equipment
+- [[The Official Star Wars Fact File Part 37|*The Official Star Wars Fact File Part* 37]] UTA 1-6: Utapau
+- [[The Official Star Wars Fact File Part 39|*The Official Star Wars Fact File Part* 39]] 19 BBY 25-30: The Battle of Utapau
 
 ## Notes and references
 

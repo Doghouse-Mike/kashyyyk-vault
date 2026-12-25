@@ -3,8 +3,8 @@ title: "Battle of the Floating World"
 aliases:
   - "Battle of Mala"
 source: "https://starwars.fandom.com/wiki/Battle_of_the_Floating_World"
-revision: 15795497
-archived: 2026-12-02
+revision: 15909009
+archived: 2026-12-25
 categories:
   - "[[Category - Battles in 139 ABY]]"
   - "[[Category - Battles of Darth Wredd's insurgency]]"
@@ -24,7 +24,7 @@ tags:
 > | Conflict | [[Darth Wredd's insurgency]][^Legacy-2-17-1] |
 > | Date | [[139 ABY]][^Legacy-2-17-1] |
 > | Place | [[Mala (planet)\|Mala]][^Legacy-2-17-1] |
-> | Outcome | • [[Galactic Federation Triumvirate\|Galactic Triumvirate]] victory[^Legacy-2-18-3]<br>• [[One Sith]] Infiltrators wiped out[^Legacy-2-18-3]<br>• [[Death - Legends\|Death]] of [[Darth Wredd]][^Legacy-2-18-3]<br>• Presumed extinction of the [[One Sith]][^Legacy-2-18-3]<br>• Permanent defeat of the [[Sith - Legends\|Sith]][^Legacy-2-18-3] |
+> | Outcome | • [[Galactic Federation Triumvirate\|Galactic Triumvirate]] victory[^Legacy-2-18-3]<br>• [[One Sith]] Infiltrators wiped out[^Legacy-2-18-3]<br>• [[Death - Legends\|Death]] of [[Darth Wredd]][^Legacy-2-18-3]<br>• Presumed extinction of the [[One Sith]][^Legacy-2-18-3] |
 
 > "*Where is Darth Wredd? You can't protect him from us! We will have his head!*"
 >
@@ -54,7 +54,7 @@ Following [[Ania Solo]]'s rescue and exoneration, the [[Imperial Knight]] [[Jao 
 
 To put the next stage of his plan into action, Darth Wredd traveled to Mala. He then arranged for his captive Jao Assam to escape his holding cell and to transmit their coordinates to the wider galaxy. As planned, this transmission was intercepted by Jao's friend Ania Solo and her companions [[AG-37]] and [[Sauk]], and the One Sith. Following Jao's escape, Empress [[Marasiah Fel]] had assigned Ania with a mission to rescue Jao Assam and provided her with an escort force of [[Trandoshan - Legends|Trandoshan]] stormtroopers.[^Legacy-2-16-5] Unknown to Solo, Empress Fel also intended to hunt down Darth Wredd and eliminate him once and for all. After outliving his usefulness, Wredd had Assam imprisoned in a cave for Ania and her companions to come and rescue. As planned, Ania and her companions arrived in [[AG-37's freighter]] and freed Jao.[^Legacy-2-17-1]
 
-Meanwhile, one of the stormtroopers, [[Blue Two (stormtrooper)|Blue Two]], hung back and transmitted the coordinates to Empress Fel. Jao sensed something was wrong, a concern verified when the stormtroopers detected a small [[Fleet - Legends|fleet]] of incoming civilian vessels. These ships were all carrying One Sith infiltrators who disembarked and proceeded to march on Ania's companions and their stormtrooper escorts. Believing that Ania and her companions were harboring Darth Wredd, the One Sith leader [[Ambassador - Legends|Ambassador]] [[Fanoste]] demanded that they hand over the rogue Sith. Without provocation, Fanoste ordered his forces to attack Ania's company and the Stormtroopers.[^Legacy-2-17-1]
+Meanwhile, one of the stormtroopers, [[Blue Two (stormtrooper)|Blue Two]], hung back and transmitted the coordinates to Empress Fel. Jao [[Force sense - Legends|sensed]] something was wrong, a concern verified when the stormtroopers detected a small [[Fleet - Legends|fleet]] of incoming civilian vessels. These ships were all carrying One Sith infiltrators who disembarked and proceeded to march on Ania's companions and their stormtrooper escorts. Believing that Ania and her companions were harboring Darth Wredd, the One Sith leader [[Ambassador - Legends|Ambassador]] [[Fanoste]] demanded that they hand over the rogue Sith. Without provocation, Fanoste ordered his forces to attack Ania's company and the Stormtroopers.[^Legacy-2-17-1]
 
 ### The Trap
 
@@ -129,7 +129,7 @@ Following the Battle of the Floating World, Empress Fel offered Ania Solo a job 
 
 ## Behind the scenes
 
-The Battle of the Floating World serves as the climax of [[Star Wars - Legacy Volume II Book 4—Empire of One|*Star Wars: Legacy* Volume II Book 4—*Empire of One*]], the final three-story arc in [[Corinna Bechko]] and [[Gabriel Hardman]]'s *[[Star Wars - Legacy Volume 2|Star Wars: Legacy Volume 2]]* comic series.
+The Battle of the Floating World serves as the climax of [[Star Wars - Legacy Volume II Book 4—Empire of One|*Star Wars: Legacy* Volume II Book 4—*Empire of One*]], the final three-story arc in [[Corinna Bechko]] and [[Gabriel Hardman]]'s *[[Star Wars - Legacy Volume 2|Star Wars: Legacy Volume 2]]* comic series.[^Legacy-2-18-3]
 
 ## Appearances
 

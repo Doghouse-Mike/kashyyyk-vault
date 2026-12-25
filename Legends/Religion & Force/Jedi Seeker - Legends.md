@@ -3,10 +3,10 @@ title: "Jedi Seeker/Legends"
 aliases:
   - "Jedi Seeker/Legends"
 source: "https://starwars.fandom.com/wiki/Jedi_Seeker/Legends"
-revision: 15627628
-archived: 2026-12-02
+revision: 15907201
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi culture]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi Seeker]]"
 continuity: "Legends"

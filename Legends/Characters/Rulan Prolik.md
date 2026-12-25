@@ -1,10 +1,11 @@
 ---
 title: "Rulan Prolik"
 aliases:
+  - "Faceless One"
   - "Rulaan Prolik"
 source: "https://starwars.fandom.com/wiki/Rulan_Prolik"
-revision: 15791406
-archived: 2026-12-03
+revision: 15908025
+archived: 2026-12-25
 categories:
   - "[[Category - GenoHaradan Overseers]]"
   - "[[Category - Impersonators]]"
@@ -36,7 +37,7 @@ tags:
 > ―The final entry of a [[Wookiee - Legends|Wookiee]] warrior's datapad journal
 >
 
-**Rulan Prolik** was a [[Rulan Prolik's species|polymorphic being]] who,[^CSWE-2] by [[3956 BBY]],[^Death-1] was an [[Overseer (GenoHaradan)|Overseer]] of the secretive [[Assassin - Legends|assassin]] guild known as the [[GenoHaradan]]. Another Overseer, the [[Rodian - Legends|Rodian]] [[Hulas]], plotted to kill[^Star-Wars-Knights-of-the-Old-Republic-3] him[^CSWE-2] and other Overseers, which would make him the de facto leader of the GenoHaradan.[^Star-Wars-Knights-of-the-Old-Republic-3]
+**Rulan Prolik**, referred to by the [[Wookiee - Legends|Wookiees]] as the **Faceless One**,[^Star-Wars-Knights-of-the-Old-Republic-3] was a [[Rulan Prolik's species|polymorphic being]] who,[^CSWE-2] by [[3956 BBY]],[^Death-1] was an [[Overseer (GenoHaradan)|Overseer]] of the secretive [[Assassin - Legends|assassin]] guild known as the [[GenoHaradan]]. Another Overseer, the [[Rodian - Legends|Rodian]] [[Hulas]], plotted to kill[^Star-Wars-Knights-of-the-Old-Republic-3] him[^CSWE-2] and other Overseers, which would make him the de facto leader of the GenoHaradan.[^Star-Wars-Knights-of-the-Old-Republic-3]
 
 The identities of the four GenoHaradan overseers were meant to remain unknown even to each other, but Hulas managed to learn that Rulan was among the number. Hulas consequently attempted to enlist [[Revan - Legends|Revan]] to [[Assassin - Legends|assassinate]] him, claiming that Rulan was responsible for several prominent assassinations in the [[Outer Rim Territories - Legends|Outer Rim Territories]] and would likely move to the [[Core Worlds - Legends|Core Worlds]], wreaking havoc in the [[Galactic Senate - Legends|Galactic Senate]] itself.
 

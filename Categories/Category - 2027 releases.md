@@ -19,13 +19,15 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (66)
+## Pages in this category (71)
 
 - [[Ahsoka — Escape from Thrawn 1]]
 - [[Ahsoka — Escape from Thrawn 2]]
+- [[Ahsoka — Escape from Thrawn 3]]
 - [[Ahsoka - A Novelization of Season One|Ahsoka: A Novelization of Season One]]
 - [[Ahsoka - A Novelization of Season One (audiobook)|Ahsoka: A Novelization of Season One (audiobook)]]
 - [[Art of Coloring - Star Wars - Starfighter|Art of Coloring: Star Wars: Starfighter]]
+- [[Category - 2027 articles and stories|Category:2027 articles and stories]]
 - [[ColorWorld - Star Wars|ColorWorld: Star Wars]]
 - [[D&D Star Wars Core Rules]]
 - [[Five Rebel Adventures - Step Into Reading Collection|Five Rebel Adventures: Step Into Reading Collection]]
@@ -79,6 +81,9 @@ In other languages
 - [[Starfighter - Rock Pirate Adventures|Starfighter: Rock Pirate Adventures]]
 - [[Starfighter - Rumble with the Rock Pirate|Starfighter: Rumble with the Rock Pirate]]
 - [[Starfighter - The Rock Pirate of Kaneen 1|Starfighter: The Rock Pirate of Kaneen 1]]
+- [[Starfighter - The Rock Pirate of Kaneen 2|Starfighter: The Rock Pirate of Kaneen 2]]
+- [[Starfighter - The Rock Pirate of Kaneen 3|Starfighter: The Rock Pirate of Kaneen 3]]
+- [[Starfighter - The Rock Pirate of Kaneen 4|Starfighter: The Rock Pirate of Kaneen 4]]
 - [[Tales from the Outer Rim - The Legend of Beggar's Canyon|Tales from the Outer Rim: The Legend of Beggar's Canyon]]
 - [[The Art of Star Wars - Starfighter|The Art of Star Wars: Starfighter]]
 - [[The Hero Awakens]]

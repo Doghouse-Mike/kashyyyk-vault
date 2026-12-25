@@ -5,8 +5,8 @@ aliases:
   - "Claatuvac"
   - "Clatuvaac Guild"
 source: "https://starwars.fandom.com/wiki/Claatuvac_Guild/Legends"
-revision: 15738711
-archived: 2026-12-02
+revision: 15906888
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Organizations of Kashyyyk]]"
@@ -75,7 +75,7 @@ Kashyyyk was [[Battle of Kashyyyk (19 BBY)|subjugated]] by the Empire shortly af
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
-- [[Star Wars - The Official Starships & Vehicles Collection 30|*Star Wars: The Official Starships & Vehicles Collection* 30]]
+- [[Star Wars - The Official Starships & Vehicles Collection 30|*Star Wars: The Official Starships & Vehicles Collection* 30]] [[Welcome On Board|Welcome On Board: AT-RT Pilots]]
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - Complete Vehicles (2013)|*Star Wars: Complete Vehicles*]]
 - *[[Enter the Unknown]]*

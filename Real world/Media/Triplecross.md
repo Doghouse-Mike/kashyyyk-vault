@@ -3,8 +3,8 @@ title: "Triplecross"
 aliases:
   - "Triple-Cross"
 source: "https://starwars.fandom.com/wiki/Triplecross"
-revision: 15615508
-archived: 2026-12-03
+revision: 15908348
+archived: 2026-12-25
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"

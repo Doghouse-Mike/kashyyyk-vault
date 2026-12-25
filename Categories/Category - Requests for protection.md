@@ -18,6 +18,7 @@ To place an article in this category, please use the following template:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1)
+## Pages in this category (2)
 
+- [[Bulduga]]
 - [[Category - Administrators' noticeboard|Category:Administrators' noticeboard]]

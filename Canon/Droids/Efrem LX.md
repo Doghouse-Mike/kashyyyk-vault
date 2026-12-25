@@ -1,13 +1,12 @@
 ---
 title: "Efrem LX"
 source: "https://starwars.fandom.com/wiki/Efrem_LX"
-revision: 15708129
-archived: 2026-12-02
+revision: 15907318
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with masculine programming]]"
   - "[[Category - Droids with unspecified pronouns]]"
-  - "[[Category - Individual droids]]"
 continuity: "Canon"
 kind: "Droids"
 tags:

@@ -4,8 +4,8 @@ aliases:
   - "Odupiendo-racing/Legends"
   - "Odupiendo racing"
 source: "https://starwars.fandom.com/wiki/Odupiendo-racing/Legends"
-revision: 15866691
-archived: 2026-12-02
+revision: 15908683
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Racing sports]]"
@@ -70,6 +70,7 @@ Odupiendo-racing first appeared, via viewscreen, in the [[Prequel trilogy|preque
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("odupiendo")
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

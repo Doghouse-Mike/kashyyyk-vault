@@ -3,11 +3,10 @@ title: "BL-OX/LEGO"
 aliases:
   - "BL-OX/LEGO"
 source: "https://starwars.fandom.com/wiki/BL-OX/LEGO"
-revision: 15685741
-archived: 2026-12-02
+revision: 15907298
+archived: 2026-12-25
 categories:
   - "[[Category - Droids with masculine programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - LEGO content]]"
   - "[[Category - Non-canon articles]]"
 affiliation:

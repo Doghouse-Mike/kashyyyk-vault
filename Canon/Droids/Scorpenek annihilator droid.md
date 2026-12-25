@@ -3,8 +3,8 @@ title: "Scorpenek annihilator droid"
 aliases:
   - "Scorpenek droid"
 source: "https://starwars.fandom.com/wiki/Scorpenek_annihilator_droid"
-revision: 15900135
-archived: 2026-12-21
+revision: 15908163
+archived: 2026-12-25
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -72,7 +72,9 @@ Alongside its armament, the Scorpenek droid was also equipped with a personalize
 
 ### Development
 
-The Scorpenek annihilator droid dated back to the time of the Clone Wars,[^Mando-Visual-Guide-4] galactic struggle between the Confederacy of Independent Systems and [[Galactic Republic]] that raged from [[22 BBY]] to [[19 BBY]].[^Timelines-8] During the war, the Confederacy which fielded an [[Separatist Droid Army|army]] of battle droids against the Republic's [[Clone trooper|clone troopers]]. The Droid Army's ranks included the droideka,[^Episode-II-6] a versatile and extremely destructive battle droid[^DroidekaUnit-9] created by the [[Colicoid Creation Nest]][^Build-R2-32-10] with the expression intention of utterly annihilating targets.[^DroidekaUnit-9] The Scorpenek was designed during the war to be the next evolution in the heavy droideka line.[^Mando-Visual-Guide-4] Designed by Colicoid Creation Nest, they were still undergoing testing in the final days of the war. Their testing on [[Colla IV]] was mentioned by [[Corporal]] [[WAC-47]] in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-1]
+The Scorpenek annihilator droid dated back to the time of the Clone Wars,[^Mando-Visual-Guide-4] galactic struggle between the Confederacy of Independent Systems and [[Galactic Republic]] that raged from [[22 BBY]] to [[19 BBY]].[^Timelines-8] During the war, the Confederacy fielded an [[Separatist Droid Army|army]] of battle droids against the Republic's [[Clone trooper|clone troopers]]. The Droid Army's ranks included the droideka,[^Episode-II-6] a versatile and extremely destructive battle droid[^DroidekaUnit-9] created by the [[Colicoid Creation Nest]][^Build-R2-32-10] with the expression intention of utterly annihilating targets.[^DroidekaUnit-9]
+
+The Scorpenek was designed during the war[^Mando-Visual-Guide-4] by Colicoid Creation Nest[^OSWM-124-1] to be the next evolution in the heavy droideka line.[^Mando-Visual-Guide-4] They were still undergoing testing in the final days of the war. Their testing on [[Colla IV]] was mentioned by [[Corporal]] [[WAC-47]] in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-1]
 
 ### Battle for Mos Espa
 

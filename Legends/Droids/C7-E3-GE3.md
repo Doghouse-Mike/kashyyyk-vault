@@ -3,8 +3,8 @@ title: "C7-E3-GE3"
 aliases:
   - "C7-E3"
 source: "https://starwars.fandom.com/wiki/C7-E3-GE3"
-revision: 14155102
-archived: 2026-12-02
+revision: 15907747
+archived: 2026-12-25
 categories:
   - "[[Category - Droids of the Galactic Republic]]"
   - "[[Category - Droids with masculine programming]]"
@@ -49,7 +49,7 @@ When [[T3-M4]] infiltrated the warehouse, the droid C7-E3 reassigned him to C6-E
 
 ## Behind the scenes
 
-In cut content, if the player allowed the right conditions for [[B-4D4-GE3]] to escape Czerka, he and [[T1-N1]] were meant to reach Nar Shaddaa and find employment in Vogga the Hutt's warehouse. The duo took the place of C7-E3 guarding the door that lead to Vogga's transponder codes, and after T3-M4 commented on T1-N1's height he would go berserk and would be destroyed in the ensuing battle.
+In cut content, if the player allowed the right conditions for [[B-4D4-GE3]] to escape Czerka, he and [[T1-N1]] were meant to reach Nar Shaddaa and find employment in Vogga the Hutt's warehouse. The duo took the place of C7-E3 guarding the door that led to Vogga's transponder codes, and after T3-M4 commented on T1-N1's height he would go berserk and would be destroyed in the ensuing battle.
 
 ## Appearances
 

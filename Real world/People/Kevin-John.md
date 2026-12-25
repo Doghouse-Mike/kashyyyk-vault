@@ -1,8 +1,8 @@
 ---
 title: "Kevin-John"
 source: "https://starwars.fandom.com/wiki/Kevin-John"
-revision: 15875016
-archived: 2026-12-02
+revision: 15908600
+archived: 2026-12-25
 categories:
   - "[[Category - Card game artists]]"
   - "[[Category - Citation template usages without cardname]]"

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (43)
 
 - [[Alliance Intelligence (Eternal Alliance)]]
 - [[Alya Aldrete's smuggler fleet]]
@@ -43,6 +43,7 @@ In other languages
 - [[Imperial Navy Intelligence]]
 - [[Intelligence Ministry]]
 - [[Kupohan Spynet]]
+- [[Optimization Strand]]
 - [[Raze's organization]]
 - [[Rebel Alliance Intelligence Service]]
 - [[Resistance spy droid network]]

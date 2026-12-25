@@ -3,8 +3,8 @@ title: "Stance"
 aliases:
   - "CT-1157"
 source: "https://starwars.fandom.com/wiki/Stance"
-revision: 15836369
-archived: 2026-12-03
+revision: 15909355
+archived: 2026-12-25
 categories:
   - "[[Category - 41st Elite Corps personnel]]"
   - "[[Category - Canon articles]]"
@@ -67,5 +67,6 @@ After his death, Dume fought Sear. Towards the end of their fight Sear lit himse
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/CT-1157)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%A2%E1%83%94%E1%83%9C%E1%83%A1%E1%83%98)
 - [português](https://starwars.fandom.com/pt/wiki/CT-1157)

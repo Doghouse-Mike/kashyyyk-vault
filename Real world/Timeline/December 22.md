@@ -3,8 +3,8 @@ title: "December 22"
 aliases:
   - "Dec 22"
 source: "https://starwars.fandom.com/wiki/December_22"
-revision: 15792342
-archived: 2026-12-02
+revision: 15907013
+archived: 2026-12-25
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,8 +28,8 @@ tags:
 - [[2021]] – [[Darth Vader (2020) 19|*Darth Vader* (2020) 19]] published.
 - 2021 – [[The High Republic - Trail of Shadows 3|*The High Republic: Trail of Shadows* 3]] published.
 - [[2023]] – *[[Disney 100 - A Century of Dreams|Disney 100: A Century of Dreams]]* airs on [[Disney+]].
-- [[2026]] – *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* to be published.
-- 2026 – [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)|*Star Wars: The High Republic Adventures — Pathfinders (trade paperback)*]] to be published.
+- [[2026]] – *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* published.
+- 2026 – [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)|*Star Wars: The High Republic Adventures — Pathfinders (trade paperback)*]] published.
 
 ## Notes and references
 

@@ -4,8 +4,8 @@ aliases:
   - "Death star"
   - "Ultimate Weapon"
 source: "https://starwars.fandom.com/wiki/Death_Star"
-revision: 15898615
-archived: 2026-12-21
+revision: 15907794
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Death Stars]]"
@@ -143,7 +143,7 @@ In late 2012, a petition was submitted to the White House website urging that th
 [^14]: [Cassini Flies by Saturn's Tortured Moon Mimas](https://web.archive.org/web/20051001113847/https://www.nasa.gov/mission_pages/cassini/media/cassini-080505.html) on [NASA](https://en.wikipedia.org/wiki/NASA)'s [official website](https://www.nasa.gov) ([[August 5]], [[2005]]) ([original page](https://www.nasa.gov/mission_pages/cassini/media/cassini-080505.html) now obsolete)
 [^15]: [Saturn's moon is Death Star's twin](https://www.newscientist.com/article/dn6999-saturns-moon-is-death-stars-twin) by Kelly Young on [*New Scientist*](https://en.wikipedia.org/wiki/New_Scientist) ([[February 11]], [[2005]]) ([backup link](https://web.archive.org/web/20251116143511/https://www.newscientist.com/article/dn6999-saturns-moon-is-death-stars-twin))
 [^Petition-16]: [This Isn't the Petition Response You're Looking For](https://petitions.whitehouse.gov/response/isnt-petition-response-youre-looking) on White House ([backup link](https://web.archive.org/web/20130112150536/https://petitions.whitehouse.gov/response/isnt-petition-response-youre-looking))
-[^blog-17]: [Planet Earth Abandons Death Star Project In Face Of Superior Galactic Imperial Power](https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170806135255/https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power))
+[^blog-17]: [Planet Earth Abandons Death Star Project In Face Of Superior Galactic Imperial Power](https://web.archive.org/web/20170806135255/https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) is obsolete)
 
 In other languages
 

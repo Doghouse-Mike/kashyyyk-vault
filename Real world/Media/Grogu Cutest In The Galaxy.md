@@ -5,8 +5,8 @@ aliases:
   - "Grogu: Cutest In The Galaxy"
   - "GroguCITG"
 source: "https://starwars.fandom.com/wiki/Grogu_Cutest_In_The_Galaxy"
-revision: 15893926
-archived: 2026-12-21
+revision: 15909215
+archived: 2026-12-25
 categories:
   - "[[Category - Canon animated micro series]]"
   - "[[Category - Canon media]]"
@@ -29,7 +29,7 @@ tags:
 > | **Chronological information** | |
 > | Timeline | During or after [[9 ABY]][^Date-3] |
 
-***Grogu Cutest In The Galaxy*** is a series of silent short animations centered on [[Din Grogu|Grogu]] posted on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels).[^Ep-1-1] The series was made as a tie-in to the new product collection of the same name.[^Product-4] The episodes were lated released on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube) channel.[^YouTube-5]
+***Grogu Cutest In The Galaxy*** is a series of silent short animations centered on [[Din Grogu|Grogu]] posted on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels).[^Ep-1-1] The series was made as a tie-in to the new product collection of the same name.[^Product-4] The episodes were later released on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube) channel.[^YouTube-5]
 
 Star Wars Japan also posted several promotional images of Grogu for *Cutest In The Galaxy*.[^Pumpkins-6] Although the series ended with fifteen episodes,[^Ep-15-2] an extra reel was posted for [New Year's Eve](https://en.wikipedia.org/wiki/New_Year%27s_Eve) [[2025]].[^Bonus-Ep-7]
 
@@ -56,7 +56,7 @@ Star Wars Japan also posted several promotional images of Grogu for *Cutest In T
 | 11 | ![GroguCITG11-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/6/6b/GroguCITG11-Thumbnail.png/revision/latest/scale-to-width-down/800) | "[[Grogu gets a tummy ache during a space chase]]" | [[July 8]], 2025[^Ep-11-17] |
 | 12 | ![GroguCITG12-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/2/23/GroguCITG12-Thumbnail.png/revision/latest/scale-to-width-down/800) | "[[Grogu vs. a Jedi training remote]]" | [[August 26]], 2025[^Ep-12-18] |
 | 13 | ![GroguCITG13-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/6/68/GroguCITG13-Thumbnail.png/revision/latest/scale-to-width-down/800) | "[[Grogu does repair work on the Razor Crest]]" | [[September 30]], 2025[^Ep-13-19] |
-| 14 | ![GroguCITG14-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/b/b7/GroguCITG14-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Episode 14 (Grogu Cutest In The Galaxy)\|Episode 14]]" | [[October 28]], 2025[^Ep-14-20] |
+| 14 | ![GroguCITG14-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/b/b7/GroguCITG14-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Hey there Grogu]]" | [[October 28]], 2025[^Ep-14-20] |
 | 15 | ![GroguCITG15-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/7/77/GroguCITG15-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Grogu meets The Mandalorian]]" | [[November 26]], 2025[^Ep-15-2] |
 
 ## Sources

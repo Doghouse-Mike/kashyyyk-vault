@@ -20,11 +20,12 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8)
+## Pages in this category (9)
 
 - [[Delicacies from the Demon Moon]]
 - [[Essential Cooking Skills]]
 - [[Handree Braman's cookbook]]
+- [[Hugo Durant's cookbook]]
 - [[Humbarine Housekeepers HoloBook]]
 - [[Robbs Ely's recipe book]]
 - [[The Life Day Cookbook]]

@@ -1,8 +1,8 @@
 ---
 title: "Poodoo"
 source: "https://starwars.fandom.com/wiki/Poodoo"
-revision: 15716494
-archived: 2026-12-02
+revision: 15909532
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Slang]]"
@@ -59,7 +59,7 @@ Approximately [[228 BBY|one year later]],[^Date-Adventures-9-21] an irritated [[
 
 #### 33 BBY
 
-During his quest for information about the location of the stolen [[Hope of Glee Anselm]][^Jango-Fett-2-23] in c. [[33 BBY]],[^33-BBY-24] [[Jango Fett]] entered the [[Unidentified human information broker's office|office]] of an [[Unidentified human information broker|information broker]] situated on [[Coruscant]]'s [[Level 1313]]. Upon his arrival, he was met by a group of [[Anselmi]] intent on stopping him from taking the relic. As Fett readied himself to eliminate them all with his [[Wrist rocket|wrist rocket]], the information broker prudently sought refuge behind a stack of crates, muttering, "Oh poodoo!"[^Jango-Fett-2-23]
+During his quest for information about the location of the stolen [[Hope of Glee Anselm]][^Jango-Fett-2-23] around [[33 BBY]],[^33-BBY-24] [[Jango Fett]] entered the [[Unidentified human information broker's office|office]] of an [[Unidentified human information broker|information broker]] situated on [[Coruscant]]'s [[Level 1313]]. Upon his arrival, he was met by a group of [[Anselmi]] intent on stopping him from taking the relic. As Fett readied himself to eliminate them all with his [[Wrist rocket|wrist rocket]], the information broker prudently sought refuge behind a stack of crates, muttering, "Oh poodoo!"[^Jango-Fett-2-23]
 
 During his visit to the planet [[Kwenn]][^The-Living-Force-1] in 33 BBY,[^Date-The-Living-Force-25] [[Jedi Master]] [[Even Piell]] found amusement in examining the local [[Graffiti|graffiti]]. He pointed out to the artist, [[Hadaro]], that the spelling of "*poodoo*" was incorrect. The [[Twi'lek]] retorted with sarcasm, inquiring if Piell was a [[Professor|professor]], to which Piell humorously responded, "Not of poodoo." Nevertheless, he realized that the Twi'lek was indeed referring to a real teacher by using the term "poodoo" in his graffiti.[^The-Living-Force-1]
 
@@ -95,7 +95,7 @@ After engaging in a battle with a [[Megadroid|megadroid]] on [[Golatha]], Anakin
 
 ### Imperial Era
 
-#### Between 19 BBY and 5 AB
+#### Between 19 BBY and 5 ABY
 
 As [[Gatto Gang]] member [[Sylvestarr]] found themself apprehended by [[IG-88B|IG-88]] after losing their stolen [[Environment suit|spacesuit]], they expressed their frustration by muttering, "Poodoo."[^Gatto-33]
 
@@ -103,7 +103,7 @@ As [[Gatto Gang]] member [[Sylvestarr]] found themself apprehended by [[IG-88B|I
 
 During his time in [[Exile (disambiguation)|exile]] on [[Tatooine]], Obi-Wan Kenobi employed a [[Mind trick|Jedi mind trick]] to intervene in a confrontation between [[Greedo]] and a [[Sullustan]]. As the two adversaries departed amicably to enjoy a [[Alcohol|drink]] at the [[Chalmun's Spaceport Cantina|Mos Eisley Cantina]], a disgruntled [[Gabdorin]] observer expressed their discontent by saying, "Ah, poodoo."[^Star-Wars-2015-28-34]
 
-#### Between c. 8 BBY and 2 BBY
+#### Between around 8 BBY and 2 BBY
 
 As [[Phaedra]] maneuvered the *[[Millennium Falcon]]* through a tumultuous dogfight in the skies, her limited [[Pilot|piloting]] experience became evident when she exclaimed, "[[Crikk|Crik]]... I am in deep poodoo here," indicating her awareness of the trouble she was in.[^Han-Chewie-10-8]
 
@@ -209,7 +209,7 @@ In the subtitles for *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]
 [^High-Republic-Adventures-2023-9-22]: [[The High Republic Adventures (2023) 9|*The High Republic Adventures* (2023) 9]]
 [^Jango-Fett-2-23]: [[Jango Fett 2|*Jango Fett* 2]]
 [^33-BBY-24]: [[Ethan Sacks]] ([@ethanjsacks](https://twitter.com/ethanjsacks)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://ghostarchive.org/archive/p1B5E) on [[June 19]], [[2024]]): "Yes, it's a months \[*sic*\] before the events of Phantom Menace. Roughly 33 BBY."  ([original link](https://twitter.com/ethanjsacks/status/1803536198155059605) is obsolete) (screenshot) (Regarding the [[Star Wars - Jango Fett (comic series)|*Star Wars: Jango Fett*]] [[Star Wars comic books|comic-book]] series and in response to: "so i have to know mr. sacks, when would you say this comic takes place in the overall timeline? All I've seen it narrowed down to is 'Between 40 BBY and 32 BBY' since its Valorum's time in office, did you have anything more specific in mind?")
-[^Date-The-Living-Force-25]: According to ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]], *[[The Living Force]]* takes place one [[Standard year|year]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^Date-The-Living-Force-25]: The events of *[[The Living Force]]* take place one [[Standard year|year]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] per ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^AOTC-26]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^SWCL-27]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^TCW-film-28]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]

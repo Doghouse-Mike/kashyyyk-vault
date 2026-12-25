@@ -1,8 +1,8 @@
 ---
 title: "Imperial Bureau of Punitive Correction"
 source: "https://starwars.fandom.com/wiki/Imperial_Bureau_of_Punitive_Correction"
-revision: 15537676
-archived: 2026-12-02
+revision: 15908832
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial bureaus]]"
@@ -27,7 +27,7 @@ tags:
 > ―[[Dorna Parros]], [[HoloNet News]]
 >
 
-The **Imperial Bureau of Punitive Correction** was a bureau of the [[Galactic Empire]] that oversaw punitive corrections during the [[Imperial Era]]. [[Sam Kenzie]] was a rehabilitation [[Officer|officer]] of the bureau.[^Smuggler-s-Guide-1]
+The **Imperial Bureau of Punitive Correction** was a bureau of the [[Galactic Empire]] that oversaw punitive corrections during the [[Imperial Era]]. [[Sam Kenzie]] was a [[Rehabilitation officer|rehabilitation officer]] of the bureau.[^Smuggler-s-Guide-1]
 
 ## Appearances
 

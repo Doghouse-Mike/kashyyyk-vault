@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (218)
+## Pages in this category (219)
 
 - [[Aalto]]
 - [[Ahsoka Tano - Legends|Ahsoka Tano/Legends]]
@@ -117,6 +117,7 @@ In other languages
 - [[Laksh'atz]]
 - [[Lexa Tcheil - Legends|Lexa Tcheil/Legends]]
 - [[Liam - Legends|Liam/Legends]]
+- [[Lissarkh]]
 - [[Lo Bukk]]
 - [[Lora Nadad]]
 - [[Lumas Etima]]

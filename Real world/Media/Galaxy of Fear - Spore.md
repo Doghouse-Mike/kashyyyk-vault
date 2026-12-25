@@ -3,8 +3,8 @@ title: "Galaxy of Fear: Spore"
 aliases:
   - "Galaxy of Fear: Spore"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_Spore"
-revision: 15879251
-archived: 2026-12-02
+revision: 15908527
+archived: 2026-12-25
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -89,7 +89,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Alleth]] (First appearance) - [[Asteroid - Legends\|Asteroid]] - [[Asteroid field - Legends\|Asteroid field]] - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blumfruit - Legends\|Blumfruit]] (Mentioned only) - [[Comet - Legends\|Comet]] (Mentioned only) - [[Galactic Credit Standard - Legends\|Credit]] (Mentioned only) - [[Ethromite]] (First appearance) - [[Force-sensitive - Legends\|Force-sensitive]] - [[Hive mind - Legends\|Hive mind]] - [[Law of Life]] - [[Medpac - Legends\|Medipac]] - Mother Forest - [[Oxygen - Legends\|Oxygen]] - [[Plasma - Legends\|Plasma]] - [[Plastiform]] - [[Plastoid - Legends\|Plastoid]] - [[Speed globe]] (First appearance) - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force sense - Legends\|Force sense]]   - [[Telepathy - Legends\|Telepathy]] - [[Tattoo - Legends\|Tattoo]] - [[Torture - Legends\|Torture]] (Mentioned only) - [[Viewport - Legends\|Viewport]] - [[Viewscreen - Legends\|Viewscreen]] |
+| - [[Alleth]] (First appearance) - [[Asteroid - Legends\|Asteroid]] - [[Asteroid field - Legends\|Asteroid field]] - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blumfruit - Legends\|Blumfruit]] (Mentioned only) - [[Comet - Legends\|Comet]] (Mentioned only) - [[Galactic Credit Standard - Legends\|Credit]] (Mentioned only) - [[Ethromite]] (First appearance) - [[Force-sensitive - Legends\|Force-sensitive]] - [[Hive mind - Legends\|Hive mind]] - [[Law of Life]] - [[Medpac - Legends\|Medipac]] - Mother Forest - [[Oxygen - Legends\|Oxygen]] - [[Plasma - Legends\|Plasma]] - [[Plastiform]] - [[Plastoid - Legends\|Plastoid]] - [[Speed globe]] (First appearance) - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force sense - Legends\|Force sense]]   - [[Force barrier - Legends\|Force barrier]]   - [[Telepathy - Legends\|Telepathy]] - [[Tattoo - Legends\|Tattoo]] - [[Torture - Legends\|Torture]] (Mentioned only) - [[Viewport - Legends\|Viewport]] - [[Viewscreen - Legends\|Viewscreen]] |
 | --- |
 
 ## Notes and references

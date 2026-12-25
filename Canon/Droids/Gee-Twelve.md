@@ -1,13 +1,12 @@
 ---
 title: "Gee-Twelve"
 source: "https://starwars.fandom.com/wiki/Gee-Twelve"
-revision: 15878447
-archived: 2026-12-02
+revision: 15907332
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Droids with unspecified pronouns]]"
-  - "[[Category - Individual droids]]"
 affiliation:
   - "[[Y3-99's Bounty Services]]"
 continuity: "Canon"

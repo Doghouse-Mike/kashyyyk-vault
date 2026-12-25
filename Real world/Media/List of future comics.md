@@ -4,8 +4,8 @@ aliases:
   - "Future comics"
   - "Upcoming comics"
 source: "https://starwars.fandom.com/wiki/List_of_future_comics"
-revision: 15898904
-archived: 2026-12-21
+revision: 15909507
+archived: 2026-12-25
 categories:
   - "[[Category - Future comics]]"
   - "[[Category - Future hardcover collections]]"
@@ -19,8 +19,6 @@ This is a **list of future *[[Star Wars]]* [[Star Wars comic books|comics]]**.
 
 | Title | Type | Publish date |
 | --- | --- | --- |
-| *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1\|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* | Hardcover | [[December 22]], [[2026]] |
-| [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)\|*Star Wars: The High Republic Adventures — Pathfinders*]] | Trade paperback | December 22, 2026 |
 | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | Comic book | [[January 13]], [[2027]] |
 | *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1\|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]* | Hardcover | [[January 19]], 2027 |
 | [[Ahsoka — Escape from Thrawn 1\|*Ahsoka — Escape from Thrawn* 1]] | Comic book | [[January 20]], 2027 |
@@ -38,6 +36,8 @@ This is a **list of future *[[Star Wars]]* [[Star Wars comic books|comics]]**.
 | *[[Tales from the Outer Rim - The Legend of Beggar's Canyon\|Tales from the Outer Rim: The Legend of Beggar's Canyon]]* | Graphic novel | [[March 9]], 2027 |
 | *[[Star Wars - A New Hope — The Complete Manga\|Star Wars: A New Hope — The Complete Manga]]* | Manga hardcover | [[March 16]], 2027 |
 | *[[Star Wars - The Original Marvel Years Omnibus Vol. 1\|Star Wars: The Original Marvel Years Omnibus Vol. 1]]* | Hardcover reprint | March 16, 2027 |
+| [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] | Comic book | [[March 24]], 2027 |
+| [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] | Comic book | [[March 31]], 2027 |
 | *[[Star Wars Legends - Legacy Omnibus Vol. 2\|Star Wars Legends: Legacy Omnibus Vol. 2]]* | Hardcover | [[April 27]], 2027 |
 | *[[Star Wars - A New Hope - 50th Anniversary Deluxe Edition\|Star Wars: A New Hope - 50th Anniversary Deluxe Edition]]* | Hardcover | April 27, 2027 |
 | *[[Star Wars - A New Hope - Triple Take\|Star Wars: A New Hope - Triple Take]]* | Graphic novel | April 27, 2027 |

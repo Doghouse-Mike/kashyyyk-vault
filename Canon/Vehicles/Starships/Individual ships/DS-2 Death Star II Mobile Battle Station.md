@@ -9,8 +9,8 @@ aliases:
   - "Second Death Star"
   - "Second Sun"
 source: "https://starwars.fandom.com/wiki/DS-2_Death_Star_II_Mobile_Battle_Station"
-revision: 15898611
-archived: 2026-12-21
+revision: 15906969
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Death Stars]]"
@@ -287,7 +287,7 @@ As the ships made their way through the tight reactor shaft, Calrissian ordered 
 > ―Leia Organa
 >
 
-![The wreckage of the second Death Star lay in Kef Bir's sea.|250](https://static.wikia.nocookie.net/starwars/images/9/9e/KefBir-SWcom.png/revision/latest/scale-to-width-down/800)
+![The wreckage of the second Death Star lay in Kef Bir's sea.|300](https://static.wikia.nocookie.net/starwars/images/5/5f/DeathStarRuins-LoS.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The wreckage of the second Death Star lay in Kef Bir's sea.

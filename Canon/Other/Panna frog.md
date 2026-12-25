@@ -1,8 +1,8 @@
 ---
 title: "Panna frog"
 source: "https://starwars.fandom.com/wiki/Panna_frog"
-revision: 15905365
-archived: 2026-12-21
+revision: 15907091
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Frogs]]"
@@ -23,3 +23,7 @@ Panna frogs were mentioned in *[[Star Wars - Smuggler's Guide|Star Wars: Smuggle
 ## Notes and references
 
 [^Smugglers-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%91%E3%83%8A%E3%83%BB%E3%83%95%E3%83%AD%E3%83%83%E3%82%B0)

@@ -1,8 +1,8 @@
 ---
 title: "Bravo Squad (clone commandos)"
 source: "https://starwars.fandom.com/wiki/Bravo_Squad_(clone_commandos)"
-revision: 15904966
-archived: 2026-12-21
+revision: 15906909
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Republic commando squads]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 
 **Bravo Squad**,[^Complete-Encyclopedia-3] also referred to as simply **Bravo**, was a [[Squad - Legends|squad]] of [[Clone commando - Legends|clone commandos]] trained by the [[Mandalorian - Legends|Mandalorian]] [[Sergeant - Legends|sergeant]] [[Kal Skirata]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]] to serve in the [[Special Operations Brigade - Legends|Special Operations Brigade]] for the [[Grand Army of the Republic - Legends|army]] of [[Galactic Republic - Legends|Galactic Republic]]. The squad was comprised of [[Cloning - Legends|clones]] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]].[^Triple-Zero-1]
 
-In [[22 BBY - Legends|22 BBY]],[^Fragmented-Date-2] Bravo fought in the [[First Battle of Geonosis - Legends|opening battle]] of the [[Clone Wars - Legends|Clone Wars]] between the Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] on[^Triple-Zero-1] the [[Planet - Legends|planet]][^Atlas-4] [[Geonosis - Legends|Geonosis]]. Bravo sustained heavy casualties[^Triple-Zero-1] with only one member of the squad, [[Ram (2)|Ram]], surviving the battle.[^Complete-Encyclopedia-3] Five [[Galactic Standard Calendar|days]] later, Skirata recognized Ram by the Bravo Squad [[Painting - Legends|paint]] scheme on the clone's [[Katarn-class commando armor - Legends|*Katarn*-class commando]] [[Armor - Legends|armor]] while both were station on [[Coruscant - Legends|Coruscant]],[^Triple-Zero-1] the [[Capital - Legends|capital]] world of the Republic.[^Atlas-4]
+In [[22 BBY - Legends|22 BBY]],[^Fragmented-Date-2] Bravo fought in the [[First Battle of Geonosis - Legends|opening battle]] of the [[Clone Wars - Legends|Clone Wars]] between the Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]] on[^Triple-Zero-1] the [[Planet - Legends|planet]][^Atlas-4] [[Geonosis - Legends|Geonosis]]. Bravo sustained heavy casualties[^Triple-Zero-1] with only one member of the squad, [[Ram (2)|Ram]], surviving the battle.[^Complete-Encyclopedia-3] Five [[Galactic Standard Calendar|days]] later, Skirata recognized Ram by the Bravo Squad [[Painting - Legends|paint]] scheme on the clone's [[Katarn-class commando armor - Legends|*Katarn*-class commando]] [[Armor - Legends|armor]] while both were stationed on [[Coruscant - Legends|Coruscant]],[^Triple-Zero-1] the [[Capital - Legends|capital]] world of the Republic.[^Atlas-4]
 
 ## Behind the scenes
 

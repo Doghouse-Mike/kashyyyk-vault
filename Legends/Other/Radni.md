@@ -1,8 +1,8 @@
 ---
 title: "Radni"
 source: "https://starwars.fandom.com/wiki/Radni"
-revision: 13888855
-archived: 2026-12-02
+revision: 15908232
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Roots]]"
@@ -10,7 +10,12 @@ continuity: "Legends"
 tags:
   - fandom/starwars
 ---
-**Radni** was a type of [[Vegetable - Legends|vegetable]]. Radni roots were used as a chewable form of [[Tobacco - Legends|tobacco]].
+> "*Have a chaw?*"
+>
+> ―Unidentified Givin driver to Boba Fett
+>
+
+**Radni** was a type of [[Vegetable - Legends|vegetable]]. Radni roots were used as a chewable form of [[Tobacco - Legends|tobacco]].[^crossfire-1]
 
 ## Appearances
 
@@ -19,3 +24,7 @@ tags:
 ## Sources
 
 - *[[The Complete Star Wars Encyclopedia]]*
+
+## Notes and references
+
+[^crossfire-1]: *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*

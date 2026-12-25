@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (38)
+## Pages in this category (34)
 
 - [[Bureaucratosis]]
 - [[Category - Culture of the Galactic Republic|Category:Culture of the Galactic Republic]]
@@ -36,7 +36,6 @@ In other languages
 - [[Category - Starship classes of the Galactic Republic|Category:Starship classes of the Galactic Republic]]
 - [[Category - Starships of the Galactic Republic|Category:Starships of the Galactic Republic]]
 - [[Category - Supreme Chancellor elections|Category:Supreme Chancellor elections]]
-- [[Clone trooper - Legends|Clone trooper/Legends]]
 - [[Communications engineer]]
 - [[F-187 fusioncutter]]
 - [[Galactic Credit Standard]]
@@ -49,13 +48,10 @@ In other languages
 - [[Republic crest - Legends|Republic crest/Legends]]
 - [[Republic Database]]
 - [[Republic Enforcement DataCore - Legends|Republic Enforcement DataCore/Legends]]
-- [[Republic officer]]
-- [[Republic officer - Legends|Republic officer/Legends]]
 - [[Republic Pathfinder]]
 - [[Republic peacekeeping troop]]
 - [[Republic protectorate]]
 - [[Republic Security Cordon]]
-- [[Republic trooper]]
 - [[Senatorial rank badge]]
 - [[Speaker's staff]]
 - [[Speaker's staff - Legends|Speaker's staff/Legends]]

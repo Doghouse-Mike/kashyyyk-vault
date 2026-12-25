@@ -3,8 +3,8 @@ title: "Sarrissa Jeng/Legends"
 aliases:
   - "Sarrissa Jeng/Legends"
 source: "https://starwars.fandom.com/wiki/Sarrissa_Jeng/Legends"
-revision: 15890122
-archived: 2026-12-21
+revision: 15909489
+archived: 2026-12-25
 categories:
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
@@ -86,6 +86,7 @@ A Sarissa Jeng action figure was due for release as part of a Geonosis 4-figure 
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
 - [[Photoreceptor (Hyperspace)|Photoreceptor]] - [Sarrissa Jeng](http://www.starwars.com/hyperspace/member/photoreceptor/2003/06/photoreceptor20030611.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
 - [[The Official Star Wars Fact File 102|*The Official Star Wars Fact File* 102]] JED 11-12: Jedi Field Equipment (Picture only)
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
 - [Fightsaber: Mastering the Art of Lightsaber Combat](https://web.archive.org/web/20110629022031/https://www.starwars.com/games/videogames/news20080728.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/games/videogames/news20080728.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] [[Star Wars A–Z|Star Wars A–Z: Bubo–Byss]] (Indirect mention only)

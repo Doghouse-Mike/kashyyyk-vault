@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,081)
+## Pages in this category (6,089)
 
 - [[1.4 FD Laser Cannon Team Unit Expansion]]
 - [[10 Star Wars Greatest Tabletop Games]]
@@ -212,6 +212,7 @@ In other languages
 - [[Aftermath - Life Debt (audiobook)|Aftermath: Life Debt (audiobook)]]
 - [[Aftershock]]
 - [[Aftershock - Feather Frenzy|Aftershock / Feather Frenzy]]
+- [[Afterword]]
 - [[Against All Odds (From a Certain Point of View)]]
 - [[Against All Odds (Star Wars Galactic Storybook)]]
 - [[Age of Empire - First Reactions to the Original Star Wars Sequel|Age of Empire: First Reactions to the Original Star Wars Sequel]]
@@ -774,6 +775,7 @@ In other languages
 - [[Customizable Rebel Officer & Agent Expansion]]
 - [[Customizable Super Tactical Command Droid Expansion]]
 - [[Cut and Run]]
+- [[Cut to the Chase (Star Wars Insider 237)]]
 - [[Cyphers and Masks]]
 - [[Danger in the Desert]]
 - [[Dangerous Business]]
@@ -1022,7 +1024,5 @@ In other languages
 - [[Doctor Aphra (2016) 7]]
 - [[Doctor Aphra (2016) 8]]
 - [[Doctor Aphra (2016) 9]]
-- [[Doctor Aphra (2020) 1]]
-- [[Doctor Aphra (2020) 10]]
 
-*…and 5,081 more — see this note's backlinks.*
+*…and 5,089 more — see this note's backlinks.*

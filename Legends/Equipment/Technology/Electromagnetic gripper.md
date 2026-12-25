@@ -4,8 +4,8 @@ aliases:
   - "Magnetic Feet"
   - "Magnetic feet"
 source: "https://starwars.fandom.com/wiki/Electromagnetic_gripper"
-revision: 15576908
-archived: 2026-12-02
+revision: 15907513
+archived: 2026-12-25
 categories:
   - "[[Category - Droid locomotion systems]]"
   - "[[Category - Legends articles]]"
@@ -20,6 +20,7 @@ tags:
 ## Sources
 
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]* (as magnetic feet)
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
 

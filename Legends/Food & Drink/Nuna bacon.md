@@ -1,8 +1,8 @@
 ---
 title: "Nuna bacon"
 source: "https://starwars.fandom.com/wiki/Nuna_bacon"
-revision: 15905701
-archived: 2026-12-21
+revision: 15908872
+archived: 2026-12-25
 categories:
   - "[[Category - Bacon]]"
   - "[[Category - Food at Dex's Diner]]"
@@ -31,7 +31,7 @@ tags:
 > ―Dex's Diner menu, on the Shawda Clubb sandwich
 >
 
-**Nuna bacon** was a type of [[Bacon - Legends|bacon]] that shared its name[^Dining-at-Dex-s-1] with the [[Nuna - Legends|nuna]] [[Species - Legends|species]], [[Sentience - Legends|non-sentient]] [[Reptavian - Legends|reptavians]] [[Homeworld - Legends|native]][^Wildlife-Field-Guide-2] to the [[Mid Rim - Legends|Mid Rim]] [[Planet - Legends|planet]][^Atlas-3] [[Naboo - Legends|Naboo]].[^Wildlife-Field-Guide-2] At some point no earlier than [[28 BBY - Legends|28 BBY]],[^DexDates-4] the [[Besalisk - Legends|Besalisk]] [[Chef - Legends|chef]] [[Dexter Jettster - Legends|Dexter Jettster]] used nuna bacon in the [[Shawda Clubb sandwich|Shawda Clubb sandwiches]] and [[Besh-Leth-Trill sandwich|Besh-Leth-Trill sandwiches]] sold at his [[Restaurant - Legends|restaurant]], [[Dex's Diner - Legends|Dex's Diner]],[^Dining-at-Dex-s-1] on the [[Core Worlds - Legends|Core Worlds]] planet[^Atlas-3] [[Coruscant - Legends|Coruscant]]. The diner offered the bacon as a [[Foodstuff - Legends|breakfast]] side dish, costing 3.7 [[Galactic Credit Standard - Legends|credits]] for four pieces, or served with [[Anoat oat|Anoat oats]] as part of a [[Pantoran Plate Specials|Pantoran plate special]] for 4.7 credits.[^Dining-at-Dex-s-1]
+**Nuna bacon** was a type of [[Bacon - Legends|bacon]] that shared its name[^Dining-at-Dex-s-1] with the [[Nuna - Legends|nuna]] [[Species - Legends|species]], [[Sentience - Legends|non-sentient]] [[Reptavian - Legends|reptavians]] [[Homeworld - Legends|native]] to[^Wildlife-Field-Guide-2] the [[Mid Rim - Legends|Mid Rim]] [[Planet - Legends|planet]][^Atlas-3] [[Naboo - Legends|Naboo]].[^Wildlife-Field-Guide-2] At some point no earlier than [[28 BBY - Legends|28 BBY]],[^DexDates-4] the [[Besalisk - Legends|Besalisk]] [[Chef - Legends|chef]] [[Dexter Jettster - Legends|Dexter Jettster]] used nuna bacon in the [[Shawda Clubb sandwich|Shawda Clubb sandwiches]] and [[Besh-Leth-Trill sandwich|Besh-Leth-Trill sandwiches]] sold at his [[Restaurant - Legends|restaurant]], [[Dex's Diner - Legends|Dex's Diner]], on[^Dining-at-Dex-s-1] the [[Core Worlds - Legends|Core Worlds]] planet[^Atlas-3] [[Coruscant - Legends|Coruscant]]. The diner offered the bacon as a [[Foodstuff - Legends|breakfast]] side dish, costing 3.7 [[Galactic Credit Standard - Legends|credits]] for four pieces, or served with [[Anoat oat|Anoat oats]] as part of a [[Pantoran Plate Specials|Pantoran plate special]] for 4.7 credits.[^Dining-at-Dex-s-1]
 
 ## Behind the scenes
 

@@ -1,14 +1,13 @@
 ---
 title: "GX-8"
 source: "https://starwars.fandom.com/wiki/GX-8"
-revision: 15813034
-archived: 2026-12-02
+revision: 15907334
+archived: 2026-12-25
 categories:
   - "[[Category - Batuu residents]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with it - its pronouns]]"
   - "[[Category - Droids with unspecified gender programming]]"
-  - "[[Category - Individual droids]]"
 model:
   - "[[Sewing assistant droid]]"
 continuity: "Canon"

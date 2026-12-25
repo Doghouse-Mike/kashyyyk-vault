@@ -4,8 +4,8 @@ aliases:
   - "Solipo"
   - "Yeb"
 source: "https://starwars.fandom.com/wiki/Solipo_Yeb"
-revision: 15870546
-archived: 2026-12-03
+revision: 15908670
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"
@@ -45,6 +45,7 @@ The [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]*, written b
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 

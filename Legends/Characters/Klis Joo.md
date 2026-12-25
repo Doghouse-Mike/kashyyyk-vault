@@ -1,8 +1,8 @@
 ---
 title: "Klis Joo"
 source: "https://starwars.fandom.com/wiki/Klis_Joo"
-revision: 15906339
-archived: 2026-12-21
+revision: 15908019
+archived: 2026-12-25
 categories:
   - "[[Category - Almas residents]]"
   - "[[Category - Duros]]"
@@ -46,7 +46,7 @@ Making frequent visits to the nearby settlement of [[Forard]], a small town serv
 
 ## Personality and traits
 
-Short for a Duros, Klis Joo was more hot-tempered then most Jedi, something that her teachers frowned upon during her time at the Coruscant academy. One of Joo's biggest pet-peeves was being mistake for a [[Neimoidian - Legends|Neimoidian]] like so many of her species. Embracing her knack for technological study, Joo often tinkered with ships at the Temple, at one point taking up a hobby of preparing a racing ship in the [[Eskaron]] Games. When Joo took up public office on Almas, something discouraged by the High Council on Coruscant, the Duros fell out of practice in listening to the Force for guidance, relying on other judgments to help her decisions.[^LFCG-1]
+Short for a Duros, Klis Joo was more hot-tempered then most Jedi, something that her teachers frowned upon during her time at the Coruscant academy. One of Joo's biggest pet-peeves was being mistake for a [[Neimoidian - Legends|Neimoidian]] like so many of her species. Embracing her knack for technological study, Joo often tinkered with ships at the Temple, at one point taking up a hobby of preparing a racing ship in the [[Eskaron Games]]. When Joo took up public office on Almas, something discouraged by the High Council on Coruscant, the Duros fell out of practice in listening to the Force for guidance, relying on other judgments to help her decisions.[^LFCG-1]
 
 ## Appearances
 

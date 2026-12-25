@@ -3,13 +3,12 @@ title: "BLX-5"
 aliases:
   - "Zollux"
 source: "https://starwars.fandom.com/wiki/BLX-5"
-revision: 15824674
-archived: 2026-12-02
+revision: 15907290
+archived: 2026-12-25
 categories:
   - "[[Category - BLX labor droids]]"
   - "[[Category - Droids with he - him pronouns]]"
   - "[[Category - Droids with masculine programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Bollux]]"
 class:
@@ -17,7 +16,7 @@ class:
 model:
   - "[[BLX labor droid]]"
 manufacturer:
-  - "[[Serv-O-Droid, Inc]]"
+  - "[[Serv-O-Droid, Inc. - Legends]]"
 armament:
   - "None"
 homeworld:
@@ -39,7 +38,7 @@ tags:
 > | **Production information** | |
 > | Homeworld | [[Fondor - Legends\|Fondor]][^starsend-1] |
 > | Date created | c. [[100 BBY - Legends\|100 BBY]][^css-2] |
-> | Manufacturer | [[Serv-O-Droid, Inc\|Serv-O-Droid, Inc.]][^css-2] |
+> | Manufacturer | [[Serv-O-Droid, Inc. - Legends\|Serv-O-Droid, Inc.]][^css-2] |
 > | Model | [[BLX labor droid]][^css-2] |
 > | Class | [[Labor droid - Legends\|Labor droid]][^css-2] |
 > | **Technical specifications** | |
@@ -72,7 +71,7 @@ In [[2 BBY - Legends|2 BBY]], Bollux and Blue Max joined Solo's crew when Doc's 
 
 Bollux.
 
-Manufactured at the great [[Fondor - Legends|Fondor]] [[Fondor Shipyards - Legends|Fondor Shipyards]] around [[100 BBY - Legends|100 BBY]], the [[Droid - Legends|droid]] that would become known as "Bollux" was originally constructed as a common [[Serv-O-Droid, Inc|Serv-O-Droid, Inc.]] [[BLX labor droid]], programmed with limited intelligence and assigned to the simple, repetitive task of sweeping sections of the [[Shipyard - Legends|shipyards]] for [[Mynock - Legends|mynocks]] and other vermin. Although the droid designated BLX-5 was intended for frequent [[Memory wipe - Legends|memory wipes]] that would prevent it from developing a complex personality, a series of chance events led to it realizing self-determination. On one of its regular assignments, BLX-5 came across a cluster of mynocks too large for it to handle, and was forced to take shelter from the creatures. As its instructions never specified a return time, BLX-5 remained at its post for several weeks, studying the mynocks' behavior. In the meantime, the droid's managers chalked up BLX-5's disappearance as the routine loss of a [[Labor droid - Legends|labor droid]], a relatively commonplace occurrence. By the time BLX-5 returned, its work designation had already been reassigned to another droid, and it was nearly a year until supervisors realized the error.[^css-2]
+Manufactured at the great [[Fondor - Legends|Fondor]] [[Fondor Shipyards - Legends|Fondor Shipyards]] around [[100 BBY - Legends|100 BBY]], the [[Droid - Legends|droid]] that would become known as "Bollux" was originally constructed as a common [[Serv-O-Droid, Inc. - Legends|Serv-O-Droid, Inc.]] [[BLX labor droid]], programmed with limited intelligence and assigned to the simple, repetitive task of sweeping sections of the [[Shipyard - Legends|shipyards]] for [[Mynock - Legends|mynocks]] and other vermin. Although the droid designated BLX-5 was intended for frequent [[Memory wipe - Legends|memory wipes]] that would prevent it from developing a complex personality, a series of chance events led to it realizing self-determination. On one of its regular assignments, BLX-5 came across a cluster of mynocks too large for it to handle, and was forced to take shelter from the creatures. As its instructions never specified a return time, BLX-5 remained at its post for several weeks, studying the mynocks' behavior. In the meantime, the droid's managers chalked up BLX-5's disappearance as the routine loss of a [[Labor droid - Legends|labor droid]], a relatively commonplace occurrence. By the time BLX-5 returned, its work designation had already been reassigned to another droid, and it was nearly a year until supervisors realized the error.[^css-2]
 
 BLX-5 went that entire period without a memory wipe, and during that period started to develop its own distinct, friendly personality that endeared it to the staff of the shipyards. The droid was subsequently repurposed into a shift overseer, receiving structural modifications and system upgrades in order to contribute more effectively. However, the inexorable march of progress continued, and BLX-5 was soon rendered obsolete by a newer model and left without a job.[^css-2] A free droid—one of few in [[The galaxy - Legends|the galaxy]] at the time—[^negtd-4] BLX-5 soon found a role constructing survival domes and camps for a [[Scout - Legends|scouting]] outfit, which allowed it to travel [[The galaxy - Legends|the galaxy]] and continue to add new modifications in an effort to prevent against being made obsolete again. Nevertheless, that happened continually over the coming decades: BLX-5 earned and lost positions building fortifications for the [[Galactic Republic - Legends|Republic]] military[^css-2] on a construction gang working on weather-control systems, as a [[Regiment - Legends|regimental]] [[Commander - Legends|commander]] during the [[Clone Wars - Legends|Clone Wars]], as a "general roustabout" for a touring show called [[Gan Jan Rue's Traveling Menagerie]],[^starsend-1] and as a technical overseer on a [[Trigdale Foundries]] [[Mining - Legends|mining]] colony.[^css-2] BLX-5 lived a nomadic life for decades, traveling across the galaxy under a variety of aliases, including "Zollux,"[^negtd-4] before ending up in the hands of a group of [[Smuggler - Legends|smugglers]] who won the droid in a dice game.[^css-2]
 

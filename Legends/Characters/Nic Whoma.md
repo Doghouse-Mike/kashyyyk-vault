@@ -1,8 +1,8 @@
 ---
 title: "Nic Whoma"
 source: "https://starwars.fandom.com/wiki/Nic_Whoma"
-revision: 15899151
-archived: 2026-12-21
+revision: 15907525
+archived: 2026-12-25
 categories:
   - "[[Category - Gamblers]]"
   - "[[Category - Gran]]"
@@ -28,7 +28,7 @@ tags:
 
 **Nic Whoma** was a [[Gran - Legends|Gran]] [[Gambler - Legends|gambler]].[^Jedi-1] On one [[Local day - Legends|night]][^AOTC-2] in [[22 BBY - Legends|22 BBY]],[^NEC-3] the Gran was a patron of the [[Outlander Club - Legends|Outlander Club]], a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]][^Club-4] of the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-5] [[Coruscant - Legends|Coruscant]].[^Club-4] During Whoma's visit, the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] fled into the club after [[Plot to assassinate Senator Amidala - Legends|failing]] to [[Death - Legends|assassinate]] [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]]. The [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] soon entered the club in pursuit of the bounty hunter.[^AOTC-2]
 
-When Skywalker separated from his partner to survey the crowd, Whoma socialized with a Bith and a Human near a[^AOTC-2] [[MixRMastR]] [[Droid - Legends|robot]] [[Bartender - Legends|bartender]].[^FF57-6] Later, Whoma interacted with[^AOTC-2] the [[Ithorian - Legends|Ithorian]] [[Ror Ithh]][^Jedi-1] and three [[Rodian - Legends|Rodian]] individuals.[^AOTC-2] Wesell was shortly thereafter apprehended and removed from the club by the two Jedi.[^AOTC-2] The Gran,[^FF96-7] an unsavory gambler[^Jedi-1] with [[Color - Legends|orange]] skin and black [[Eye - Legends|eyes]],[^AOTC-2] added to the interplanetary feel of the Outlander on the night of their visit.[^FF96-7] At the club, Whoma wore[^AOTC-2] a fancy gray crash [[Clothing - Legends|suit]] that mimicked [[Armor - Legends|armor]].[^CE-8]
+When Skywalker separated from his partner to survey the crowd, Whoma socialized with a [[Bith - Legends|Bith]] and a [[Human - Legends|Human]] near a[^AOTC-2] [[MixRMastR]] [[Droid - Legends|robot]] [[Bartender - Legends|bartender]].[^FF57-6] Later, Whoma interacted with[^AOTC-2] the [[Ithorian - Legends|Ithorian]] [[Ror Ithh]][^Jedi-1] and three [[Rodian - Legends|Rodian]] individuals.[^AOTC-2] Wesell was shortly thereafter apprehended and removed from the club by the two Jedi.[^AOTC-2] The Gran,[^FF96-7] an unsavory gambler[^Jedi-1] with [[Color - Legends|orange]] skin and black [[Eye - Legends|eyes]],[^AOTC-2] added to the interplanetary feel of the Outlander on the night of their visit.[^FF96-7] At the club, Whoma wore[^AOTC-2] a fancy gray crash [[Clothing - Legends|suit]] that mimicked [[Armor - Legends|armor]].[^CE-8]
 
 ## Behind the scenes
 

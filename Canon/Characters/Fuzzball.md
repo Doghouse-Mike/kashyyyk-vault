@@ -1,8 +1,8 @@
 ---
 title: "Fuzzball"
 source: "https://starwars.fandom.com/wiki/Fuzzball"
-revision: 15830449
-archived: 2026-12-02
+revision: 15908642
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crossover characters]]"

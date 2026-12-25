@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (294)
+## Pages in this category (295)
 
 - [[12 Galactar Route]]
 - [[455 Tinegris Street]]
@@ -123,6 +123,7 @@ In other languages
 - [[Governor's Mansion (Tasariq)]]
 - [[Graf family manor]]
 - [[Grappa's palace]]
+- [[Grogu's Hut]]
 - [[Guttu the Hutt's private penthouse villa]]
 - [[Gymnasium]]
 - [[Habitat shell]]

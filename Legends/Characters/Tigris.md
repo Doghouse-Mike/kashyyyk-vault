@@ -1,8 +1,8 @@
 ---
 title: "Tigris"
 source: "https://starwars.fandom.com/wiki/Tigris"
-revision: 15810931
-archived: 2026-12-03
+revision: 15909284
+archived: 2026-12-25
 categories:
   - "[[Category - Empire Reborn members]]"
   - "[[Category - Firrerreo]]"
@@ -66,11 +66,16 @@ Later, Hethrir was about to sacrifice Anakin to Waru. With a change of heart, Ti
 
 ## Sources
 
-- *[[The Essential Guide to Characters]]*
+- *[[The Essential Guide to Characters]]* (First pictured)
+- *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
+- *[[The Dark Side Sourcebook]]*
+- [[Aliens in the Empire]] - [Part 2: To a Traitor Go the Spoils](http://www.starwars.com/hyperspace/member/insideronline/97/indexp4.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
+- *[[Jedi Academy Training Manual]]* (Indirect mention only)
+- *[[The Essential Reader's Companion]]*
 
 ## Notes and references
 

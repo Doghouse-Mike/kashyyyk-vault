@@ -1,11 +1,11 @@
 ---
 title: "Jedi Vanguard"
 source: "https://starwars.fandom.com/wiki/Jedi_Vanguard"
-revision: 15813850
-archived: 2026-12-02
+revision: 15907180
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
 government:
   - "Jedi Order"
 continuity: "Canon"
@@ -54,4 +54,4 @@ The title "Jedi Vanguard" first appeared in the mobile [[Star Wars video games|v
 [^Temple-Guard-Reveal-5]: [Kit Reveal: Temple Guard](https://www.ea.com/games/starwars/galaxy-of-heroes/news/kit-reveal-temple-guard) on [[Electronic Arts]]' [official website](https://www.ea.com) ([backup link](https://web.archive.org/web/20250617013109/https://www.ea.com/games/starwars/galaxy-of-heroes/news/kit-reveal-temple-guard))
 
 - Related categories:
-- Jedi Vanguards
+- [[Category - Jedi Vanguards|Jedi Vanguards]]

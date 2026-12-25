@@ -3,8 +3,8 @@ title: "Human/Legends/Sources"
 aliases:
   - "Human/Legends/Sources"
 source: "https://starwars.fandom.com/wiki/Human/Legends/Sources"
-revision: 15901126
-archived: 2026-12-21
+revision: 15907305
+archived: 2026-12-25
 categories:
   - "[[Category - Sources subpages]]"
 tags:
@@ -1153,6 +1153,7 @@ tags:
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[State of the Arts]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]]
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]*

@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (623)
+## Pages in this category (625)
 
 - [[0-0-0]]
 - [[05-D6]]
@@ -192,6 +192,7 @@ In other languages
 - [[D3-X9]]
 - [[D473]]
 - [[D4L1]]
+- [[D8-40]]
 - [[Dad]]
 - [[Dan Android]]
 - [[DC-GNK]]
@@ -238,6 +239,7 @@ In other languages
 - [[Fire (individual)]]
 - [[Fivelines]]
 - [[Fiver]]
+- [[Flek (droid)]]
 - [[FLTCH R-1]]
 - [[Forre Musa]]
 - [[FX-7 - Legends|FX-7/Legends]]

@@ -5,8 +5,8 @@ aliases:
   - "Holographic theater"
   - "Holotheatre"
 source: "https://starwars.fandom.com/wiki/Holotheater/Legends"
-revision: 15770058
-archived: 2026-12-02
+revision: 15907687
+archived: 2026-12-25
 categories:
   - "[[Category - Building types]]"
   - "[[Category - Entertainment]]"
@@ -59,6 +59,7 @@ Holotheaters could be small, and were sometimes included as a feature aboard lux
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Tasariq - The Crystal Planet|Tasariq: The Crystal Planet]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
+- *[[Living Force Campaign Guide]]*
 
 ## Notes and references
 

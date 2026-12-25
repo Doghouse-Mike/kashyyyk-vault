@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (392)
+## Pages in this category (393)
 
 - [[8123]]
 - [[Aakars]]
@@ -102,6 +102,7 @@ In other languages
 - [[Eekee]]
 - [[Egot Pai-4-Yem]]
 - [[Eht]]
+- [[Ela Tips - Legends|Ela Tips/Legends]]
 - [[Elda]]
 - [[Eleventh Brother]]
 - [[Ema]]

@@ -1,8 +1,8 @@
 ---
 title: "Puroth"
 source: "https://starwars.fandom.com/wiki/Puroth"
-revision: 15788314
-archived: 2026-12-02
+revision: 15908449
+archived: 2026-12-25
 categories:
   - "[[Category - Eirraucs]]"
   - "[[Category - Females]]"
@@ -53,6 +53,9 @@ Puroth's lightsaber was used by Grievous in battle with Jedi Master [[Obi-Wan Ke
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]" — [[Star Wars Insider 86|*Star Wars Insider* 86]]
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Endnotes for The Story of General Grievous, Part 2: The Knight Slayer](https://web.archive.org/web/20100328093800/https://blogs.starwars.com/abelgpena/55) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/55) is defunct)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 

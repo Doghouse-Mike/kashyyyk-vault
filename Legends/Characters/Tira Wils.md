@@ -1,8 +1,8 @@
 ---
 title: "Tira Wils"
 source: "https://starwars.fandom.com/wiki/Tira_Wils"
-revision: 13915671
-archived: 2026-12-03
+revision: 15906673
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Females]]"
@@ -22,10 +22,12 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Gender | [[Gender - Legends\|Female]] |
-> | Hair color | White |
-> | Eye color | Milky-white |
-> | Skin color | Blue-green |
+> | Species | [[Near-Human]][^LFCG-1] |
+> | Gender | [[Gender - Legends\|Female]][^LFCG-1] |
+> | Pronouns | She/her[^LFCG-1] |
+> | Hair color | [[Color - Legends\|White]][^LFCG-1] |
+> | Eye color | Milky-white[^LFCG-1] |
+> | Skin color | Blue-green[^LFCG-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Thaereian military]] |
 
@@ -40,3 +42,7 @@ Wil's only focus was in the moment, with her current job. She was loyal to Trams
 ## Sources
 
 - *[[Living Force Campaign Guide]]* (First mentioned)
+
+## Notes and references
+
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

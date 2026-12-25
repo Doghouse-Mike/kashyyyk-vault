@@ -15,10 +15,13 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5)
+## Pages in this category (8)
 
 - [[Ahlenn]]
+- [[Category - Marshellon locations|Category:Marshellon locations]]
+- [[Kotchi]]
 - [[Kyrouac]]
+- [[Marshellon]]
 - [[Phaylenn]]
 - [[Radra IV]]
 - [[Vodilux Star Cluster]]

@@ -3,8 +3,8 @@ title: "Sith undead"
 aliases:
   - "Sith Undead"
 source: "https://starwars.fandom.com/wiki/Sith_undead"
-revision: 15895050
-archived: 2026-12-21
+revision: 15909351
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sithspawn]]"
@@ -52,7 +52,7 @@ In [[10 ABY - Legends|10 ABY]],[^TNEC-4] [[Mara Jade Skywalker|Mara Jade]], a [[
 > ―Ryan Kaufman
 >
 
-The Sith undead appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, developed by [[LucasArts]]. Unlike the other new enemies, the game's manual excluded the Sith undead from its character section,[^MOTS-2] but they were identified prior to *Mysteries of the Sith*'s release on webpages for its FAQ,[^FAQ-6] story,[^Story-7] and features.[^Feat-8] During development, [[Kevin Schmitt]],[^Kiwi-9] [[Ryan Kaufman (real person)|Ryan Kaufman]],[^blog-1] and other team members submitted [[Lightsaber - Legends|lightsaber-weilding]] Sith for use in the game, but they were rejected, leaving their main antagonist in the temple as Sith undead.[^Kiwi-9]
+The Sith undead first appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, developed by [[LucasArts]]. Unlike the other new enemies, the game's manual excluded the Sith undead from its character section,[^MOTS-2] but they were identified prior to *Mysteries of the Sith*'s release on webpages for its FAQ,[^FAQ-6] story,[^Story-7] and features.[^Feat-8] During development, [[Kevin Schmitt]],[^Kiwi-9] [[Ryan Kaufman (real person)|Ryan Kaufman]],[^blog-1] and other team members submitted [[Lightsaber - Legends|lightsaber-weilding]] Sith for use in the game, but LucasArts rejected their Sith enemies due to [[George Lucas]]' plans for the Sith in his upcoming [[Prequel trilogy]]. This left their only Sith presence in the temple as Sith undead.[^Kiwi-9]
 
 ## Appearances
 
@@ -72,7 +72,7 @@ The Sith undead appeared in the [[1998]] [[Star Wars video games|video game]] *[
 [^blog-1]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/ryankaufman/4) — [[Ryan Kaufman (real person)|Ryan Kaufman]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/ryankaufman/4) is defunct)
 [^MOTS-2]: *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*
 [^Ascension-3]: *[[Fate of the Jedi - Ascension|Fate of the Jedi: Ascension]]*
-[^TNEC-4]: The events of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
+[^TNEC-4]: The opening crawl of *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* states that the [[Star Wars video games|game's]] events take place five [[Standard year - Legends|years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*, which *[[The New Essential Chronology]]* dates to [[5 ABY - Legends|5 ABY]]. Therefore, the events of *Mysteries of the Sith* must occur in [[10 ABY - Legends|10 ABY]].
 [^DFS-5]: [[The Dark Forces Saga]]: [Part 1](https://web.archive.org/web/20100430040726/http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050407a) is defunct)
 [^FAQ-6]: [Star Wars: Jedi Knight: Mysteries of the Sith - FAQ](https://web.archive.org/web/20000306153207/http://www.lucasarts.com/products/sith/sith_faq.htm) on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com)  ([original site](http://www.lucasarts.com/products/sith/sith_faq.htm) is defunct)
 [^Story-7]: [Star Wars: Jedi Knight: Mysteries of the Sith - Story](https://web.archive.org/web/20000304184536/http://www.lucasarts.com/products/sith/sith_story.htm) on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com)  ([original site](http://www.lucasarts.com/products/sith/sith_story.htm) is defunct)

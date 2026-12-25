@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (37)
 
 - [[Category - Acme usages with the same archivedate value|Category:Acme usages with the same archivedate value]]
 - [[Category - Amazon usages with the same archivedate value|Category:Amazon usages with the same archivedate value]]
@@ -46,6 +46,7 @@ In other languages
 - [[Category - PenguinRandomHouse usages with the same archivedate value|Category:PenguinRandomHouse usages with the same archivedate value]]
 - [[Category - PlayStationWeb usages with the same archivedate value|Category:PlayStationWeb usages with the same archivedate value]]
 - [[Category - Same archivedate usages - Empty|Category:Same archivedate usages/Empty]]
+- [[Category - Substack usages with the same archivedate value|Category:Substack usages with the same archivedate value]]
 - [[Category - SW usages with the same archivedate value|Category:SW usages with the same archivedate value]]
 - [[Category - SWArchive usages with the same archivedate value|Category:SWArchive usages with the same archivedate value]]
 - [[Category - SWMusicWeb usages with the same archivedate value|Category:SWMusicWeb usages with the same archivedate value]]

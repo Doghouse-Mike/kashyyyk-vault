@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (86)
 
 - [[Anti-Jedi sentiment]]
 - [[Anti-Jedi sentiment - Legends|Anti-Jedi sentiment/Legends]]
@@ -42,6 +42,7 @@ In other languages
 - [[Category - Jedi organizations|Category:Jedi organizations]]
 - [[Category - Jedi prophecies|Category:Jedi prophecies]]
 - [[Category - Jedi ranks|Category:Jedi ranks]]
+- [[Category - Jedi specializations|Category:Jedi specializations]]
 - [[Category - Jedi training|Category:Jedi training]]
 - [[Category - Jedi writings|Category:Jedi writings]]
 - [[Category - Locations of the Jedi Order|Category:Locations of the Jedi Order]]
@@ -77,8 +78,6 @@ In other languages
 - [[Jedi mural]]
 - [[Jedi quest]]
 - [[Jedi Schism]]
-- [[Jedi Seeker]]
-- [[Jedi Seeker - Legends|Jedi Seeker/Legends]]
 - [[Jedi symbol]]
 - [[Jedi training (2)|Jedi training]]
 - [[Jedi training - Legends|Jedi training/Legends]]

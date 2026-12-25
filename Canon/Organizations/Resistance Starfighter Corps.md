@@ -1,8 +1,8 @@
 ---
 title: "Resistance Starfighter Corps"
 source: "https://starwars.fandom.com/wiki/Resistance_Starfighter_Corps"
-revision: 15717369
-archived: 2026-12-03
+revision: 15908694
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Resistance military units]]"
@@ -125,9 +125,10 @@ Resistance pilots normally flew in [[T-70 X-wing starfighter|T-70 X-wing starfig
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Sternenj%C3%A4gerkorps_des_Widerstands)
+- [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%A3%CF%8E%CE%BC%CE%B1_%CE%91%CF%83%CF%84%CF%81%CE%BF%CE%BC%CE%B1%CF%87%CE%B7%CF%84%CE%B9%CE%BA%CF%8E%CE%BD_%CF%84%CE%B7%CF%82_%CE%91%CE%BD%CF%84%CE%AF%CF%83%CF%84%CE%B1%CF%83%CE%B7%CF%82)
 - [español](https://starwars.fandom.com/es/wiki/Cuerpo_de_Cazas_Estelares_de_la_Resistencia)
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%A0%80%ED%95%AD%EA%B5%B0_%EA%B3%B5%EA%B5%B0)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC%E9%9A%8A)
 
 - Related categories:
-- Resistance Starfighter Corps personnel
+- [[Category - Resistance Starfighter Corps personnel|Resistance Starfighter Corps personnel]]

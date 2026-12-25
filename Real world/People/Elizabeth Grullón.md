@@ -3,8 +3,8 @@ title: "Elizabeth Grullón"
 aliases:
   - "Elizabeth Grullon"
 source: "https://starwars.fandom.com/wiki/Elizabeth_Grullón"
-revision: 15829397
-archived: 2026-12-02
+revision: 15909386
+archived: 2026-12-25
 categories:
   - "[[Category - Star Wars Jedi - Fallen Order voice actors]]"
 kind: "People"
@@ -24,7 +24,7 @@ tags:
 > ―Elizabeth Grullon, on how she played Trilla Suduri
 >
 
-**Elizabeth Grullón** is an American actress. In *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]* and *[[Star Wars Zero Company]]*, she portrayed [[Second Sister|Trilla Suduri]].[^Fallen-Order-2]
+**Elizabeth Grullón** is an American actress. In *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]* and *[[Star Wars Zero Company]]*, she portrayed [[Second Sister|Trilla Suduri]].[^Fallen-Order-2] Snippets of her performance in *Fallen Order* were also included in the video game *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*.[^Survivor-3]
 
 ## Sources
 
@@ -37,6 +37,7 @@ tags:
 
 [^Star-Wars-Insider-198-1]: [[Star Wars Insider 198|*Star Wars Insider* 198]]
 [^Fallen-Order-2]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
+[^Survivor-3]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
 
 ## External links
 

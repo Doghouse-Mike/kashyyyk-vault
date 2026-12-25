@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
 - [[Category - Star Wars Adventures (2017) backup stories|Category:Star Wars Adventures (2017) backup stories]]
 - [[Category - Star Wars Adventures (2020) backup stories|Category:Star Wars Adventures (2020) backup stories]]
@@ -31,3 +31,4 @@ In other languages
 - [[The Misadventures of Triple-Zero and Beetee]]
 - [[The Rising]]
 - [[The Sand Will Provide]]
+- [[Untitled backup story]]

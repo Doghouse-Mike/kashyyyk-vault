@@ -3,8 +3,8 @@ title: "Sabotage (disambiguation)"
 aliases:
   - "Sabotage"
 source: "https://starwars.fandom.com/wiki/Sabotage_(disambiguation)"
-revision: 14648917
-archived: 2026-12-03
+revision: 15908155
+archived: 2026-12-25
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -22,7 +22,7 @@ A saboteur of the Rebel Alliance.
 - The **[[Sabotage of the Endurance|sabotage of the *Endurance*]]**, an incident during the [[Clone Wars]]
 - The **[[Sabotage of the Colossus|sabotage of the *Colossus*]]**, an incident during the [[First Order-Resistance War]]
 - **[[Pistoeka sabotage droid|Pistoeka sabotage droids]]**, a model of [[Droid|droid]] also known as "**buzz droids**"
-  - The **[[Mark One Pistoeka sabotage droid]]**
+  - The **[[Mark One buzz droid|Mark One Pistoeka sabotage droid]]**
 
 ## Legends
 

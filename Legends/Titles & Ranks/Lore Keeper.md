@@ -6,10 +6,10 @@ aliases:
   - "Jedi scholar"
   - "Jedi scholars"
 source: "https://starwars.fandom.com/wiki/Lore_Keeper"
-revision: 15803248
-archived: 2026-12-02
+revision: 15907161
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 government:
   - "Council of First Knowledge"
@@ -110,4 +110,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Jedibibliotekarie)
 
 - Related categories:
-- Lore Keepers
+- [[Category - Lore Keepers|Lore Keepers]]

@@ -1,8 +1,8 @@
 ---
 title: "Bot"
 source: "https://starwars.fandom.com/wiki/Bot"
-revision: 14836052
-archived: 2026-12-02
+revision: 15908664
+archived: 2026-12-25
 categories:
   - "[[Category - Agents of the Rebel Alliance]]"
   - "[[Category - Canon articles]]"
@@ -33,7 +33,7 @@ tags:
 
 > "*D-don't kill me. I'm done being brave.*"
 >
-> ―Bot in the [[Millennium Falcon]]
+> ―Bot in the *[[Millennium Falcon]]*
 >
 
 **Bot** was a [[Gender|male]][^HS5-2] [[Duros]] who worked as a [[Spy|spy]] for the [[Alliance to Restore the Republic]].[^HS3-3] At some point before the [[Dragon Void Run]], in which [[Han Solo]] and [[Chewbacca]] took part, Bot was compromised and therefore compelled to [[Death|kill]] [[Aran (Elomin)|Aran]] and other informants working for the Rebel Alliance.[^HS5-2]

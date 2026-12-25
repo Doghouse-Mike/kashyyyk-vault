@@ -11,7 +11,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,187)
+## Pages in this category (1,186)
 
 - [[101 Battle Neks]]
 - [[A Creature in the Stars!]]
@@ -1014,4 +1014,4 @@ tags:
 - [[The Droid Heist]]
 - [[The Duty]]
 
-*…and 187 more — see this note's backlinks.*
+*…and 186 more — see this note's backlinks.*

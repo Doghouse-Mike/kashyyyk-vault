@@ -1,8 +1,8 @@
 ---
 title: "Ginntho's brother"
 source: "https://starwars.fandom.com/wiki/Ginntho's_brother"
-revision: 15616020
-archived: 2026-12-02
+revision: 15909334
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -26,7 +26,7 @@ tags:
 > ―Ginntho
 >
 
-A [[Gender|male]] individual was the **brother** of the [[Anzellan]] [[Slicer|slicer]] [[Ginntho (Anzellan)|Ginntho]]. Sometime after Ginntho changed careers while working at the [[Droid Depot]] on[^Inquisitor-1] the [[Planet|planet]][^GE-Traveler-s-Guide-2] [[Batuu]], she spent time working in a [[Droid|droid]] shop with her brother to learn how build and repair droids, during which time she rebuilt a [[B1-series battle droid]] with modifications to serve as an armorsuit. During this period, Ginntho also picked up slicing and eventually she and her brother went their separate ways.[^Inquisitor-1] Sometime [[20 BBY]] and [[19 BBY]],[^Date-3] Ginntho met the [[Jedi Knight|Jedi Knights]] [[Tualon Yaluna]] and [[Thirteenth Sister|Iskat Akaris]] and mentioned her brother while briefly explaining how she became a slicer.[^Inquisitor-1]
+A [[Gender|male]] individual was the **brother** of the [[Anzellan]] [[Slicer|slicer]] [[Ginntho (Anzellan)|Ginntho]]. Sometime after Ginntho changed careers while working at the [[Droid Depot]] on[^Inquisitor-1] the [[Planet|planet]][^GE-Traveler-s-Guide-2] [[Batuu]], she spent time working in a [[Droid|droid]] shop with her brother to learn how build and repair droids, during which time she rebuilt a [[B1-series battle droid]] with modifications to serve as an armorsuit. During this period, Ginntho also picked up slicing and eventually she and her brother went their separate ways.[^Inquisitor-1] Between [[20 BBY]] and [[19 BBY]],[^Date-3] Ginntho met the [[Jedi Knight|Jedi Knights]] [[Tualon Yaluna]] and [[Thirteenth Sister|Iskat Akaris]] and mentioned her brother while briefly explaining how she became a slicer.[^Inquisitor-1]
 
 ## Behind the scenes
 

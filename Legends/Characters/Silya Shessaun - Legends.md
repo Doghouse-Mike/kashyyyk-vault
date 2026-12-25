@@ -3,8 +3,8 @@ title: "Silya Shessaun/Legends"
 aliases:
   - "Silya Shessaun/Legends"
 source: "https://starwars.fandom.com/wiki/Silya_Shessaun/Legends"
-revision: 15897657
-archived: 2026-12-21
+revision: 15908145
+archived: 2026-12-25
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Apprentice Legislators]]"
@@ -137,6 +137,9 @@ The character's name was featured in a gag image in the "[[Comlink (department)|
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Prequel Update]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (First pictured)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Best of Hyperspace]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (Picture only)
 - [Caught on the Cam: Lisa Shaunessy](https://web.archive.org/web/20041209081317/https://www.starwars.com/episode-iii/bts/profile/f20041208/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/profile/f20041208/index.html) is defunct) (First identified as Silya Shessaun)
 - *[[The Making of Star Wars Revenge of the Sith]]* (Indirect mention only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*

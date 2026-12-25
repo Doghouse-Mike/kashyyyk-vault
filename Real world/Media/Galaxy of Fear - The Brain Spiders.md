@@ -3,8 +3,8 @@ title: "Galaxy of Fear: The Brain Spiders"
 aliases:
   - "Galaxy of Fear: The Brain Spiders"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_The_Brain_Spiders"
-revision: 15786467
-archived: 2026-12-02
+revision: 15909158
+archived: 2026-12-25
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -110,7 +110,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blood - Legends\|Blood]] - [[Desert - Legends\|Desert]] - [[The Force - Legends\|The Force]] (Mentioned only) - [[Galactic Credit Standard - Legends\|Credit]] - [[Death Star plans - Legends\|Death Star plans]] (Mentioned only) - [[Hyperspace - Legends\|Hyperspace]] - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Basic]]     - "[[Bantha fodder - Legends\|Bantha fodder]]" - [[Lume rock]] (First appearance) - [[Meditation chamber - Legends\|Meditation chamber]] - [[Nerf herder - Legends\|Nerfherder]] (Mentioned only) - [[Plasma - Legends\|Plasma]] - [[Skeleton - Legends\|Skeleton]] - *Starbattle* - [[T'bac]] |
+| - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blood - Legends\|Blood]] - [[Desert - Legends\|Desert]] - [[The Force - Legends\|The Force]] (Mentioned only) - [[Galactic Credit Standard - Legends\|Credit]] - [[Death Star plans - Legends\|Death Star plans]] (Mentioned only) - [[Hyperspace - Legends\|Hyperspace]] - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Basic]]     - "[[Bantha fodder - Legends\|Bantha fodder]]" - [[Lume rock]] (First appearance) - [[Meditation chamber - Legends\|Meditation chamber]] - [[Nerf herder - Legends\|Nerfherder]] (Mentioned only) - [[Plasma - Legends\|Plasma]] - [[Skeleton - Legends\|Skeleton]]   - [[Bone - Legends\|Bone]] - *Starbattle* - [[T'bac]] |
 | --- |
 
 ## Notes and references

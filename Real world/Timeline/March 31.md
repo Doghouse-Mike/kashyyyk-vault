@@ -3,8 +3,8 @@ title: "March 31"
 aliases:
   - "Mar 31"
 source: "https://starwars.fandom.com/wiki/March_31"
-revision: 15706228
-archived: 2026-12-02
+revision: 15909502
+archived: 2026-12-25
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -35,6 +35,7 @@ tags:
 - [[2021]] – [[Star Wars Insider 201|*Star Wars Insider* 201]] published.
 - [[2025]] – [[Patty Maloney]] dies.
 - [[2026]] – *[[Star Wars - Legacy of Vader – The Reign of Kylo Ren Vol. 2|Star Wars: Legacy of Vader – The Reign of Kylo Ren Vol. 2]]* published.
+- [[2027]] – [[Ahsoka — Escape from Thrawn 3|*Ahsoka — Escape from Thrawn* 3]] to be published.
 
 ## Notes and references
 

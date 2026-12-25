@@ -5,8 +5,8 @@ aliases:
   - "Captain Pellaeon"
   - "Pellaeon"
 source: "https://starwars.fandom.com/wiki/Gilad_Pellaeon"
-revision: 15814389
-archived: 2026-12-02
+revision: 15908569
+archived: 2026-12-25
 categories:
   - "[[Category - 96th Task Force personnel]]"
   - "[[Category - Canon articles]]"
@@ -46,7 +46,7 @@ tags:
 > | Eye color | Blue[^SWCT-Radiant-4] |
 > | Skin color | Light[^SWCT-Radiant-4] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Republic]][^MandoVG-5]<br>• [[Republic Navy]][^MandoVG-5]<br>• [[Galactic Empire]][^Treason-6]<br>• [[Imperial Navy's officer corps]][^Treason-6]<br>• [[96th Task Force]][^96th-7]<br>• [[Third Fleet]][^Treason-6]<br>• [[Seventh Fleet (Galactic Empire)\|Seventh Fleet]][^Treason-6]<br>• [[Imperial Remnant]][^Mando-23-8]<br>• [[Shadow Council (Imperial Remnant)\|Shadow Council]][^Mando-23-8]<br>• [[Gilad Pellaeon's delegation]][^Mando-23-8] |
+> | Affiliation(s) | • [[Galactic Republic]][^MandoVG-5]<br>• [[Republic Navy]][^MandoVG-5]<br>• [[Galactic Empire]][^Treason-6]<br>• [[Imperial Navy's officer corps]][^Treason-6]<br>• [[96th Task Force]][^96th-7]<br>• [[Third Fleet]][^Treason-6]<br>• [[Seventh Fleet (Galactic Empire)\|Seventh Fleet]][^Treason-6]<br>• [[Imperial Remnant]][^Mando-23-8]<br>• [[Gilad Pellaeon's delegation]][^Mando-23-8]<br>• [[Shadow Council (Imperial Remnant)\|Shadow Council]][^Mando-23-8] |
 
 > "*Pellaeon is completely loyal.*"\
 > "*I agree. But his loyalty is to the Empire, not you.*"
@@ -275,7 +275,7 @@ In these stories, [[Captain - Legends|Captain]] Pellaeon was a prominent [[Imper
 - [[The Mandalorian – The Graphic Novel of Season 3|*The Mandalorian* – The Graphic Novel of Season 3]] (Appears in hologram)
 - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
-   *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 23 - The Spies|Chapter 23: The Spies]]" (First pictured) (Appears in hologram)
+   *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 23 - The Spies|Chapter 23: The Spies]]" (Appears in hologram) (First pictured)
 - [[Ahsoka Season 2|*Ahsoka Season* 2]]
 
 ## Sources

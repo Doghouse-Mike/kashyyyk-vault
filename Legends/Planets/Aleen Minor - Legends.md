@@ -3,8 +3,8 @@ title: "Aleen Minor/Legends"
 aliases:
   - "Aleen Minor/Legends"
 source: "https://starwars.fandom.com/wiki/Aleen_Minor/Legends"
-revision: 15885207
-archived: 2026-12-02
+revision: 15909077
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Republic planets]]"
   - "[[Category - Jedi planets]]"
@@ -35,6 +35,8 @@ other_species:
   - "Aleena"
 languages:
   - "[[Aleena (language) - Legends]]"
+population:
+  - "100–500 million (c. 25 ABY)"
 affiliation:
   - "[[Galactic Republic - Legends]]"
 continuity: "Legends"
@@ -62,7 +64,8 @@ tags:
 > | **Societal information** | |
 > | Other species | [[Aleena - Legends\|Aleena]][^TNEGtAS-7] |
 > | Primary language(s) | [[Aleena (language) - Legends\|Aleena]][^NoP-3] |
-> | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^BoggDatabank-9][^NoP-3] |
+> | Population | 100–500 million (c. [[25 ABY - Legends\|25 ABY]])[^TEA-9] |
+> | Affiliation | [[Galactic Republic - Legends\|Galactic Republic]][^BoggDatabank-10][^NoP-3] |
 
 **Aleen Minor**, often inaccurately referred to as just **Aleen**, was a temperate [[Planet - Legends|planet]] located in the [[Inner Rim - Legends|Inner Rim]] Territories. A colony world of the [[Aleena - Legends|Aleena]] [[Species - Legends|species]], Aleen Minor was often mistaken as the species' [[Homeworld - Legends|homeworld]].
 
@@ -70,7 +73,7 @@ tags:
 
 Aleen Minor was a world located in the Inner Rim. It was the [[Homeworld - Legends|homeworld]] of the [[Aleena - Legends|Aleena]] and had a harsh and difficult environment. The extremely fast predators known as [[Sagcatcher|sagcatchers]] represented a constant threat for the Aleena.[^TNEGtAS-7]
 
-Aleena appreciated speed sports very much so they built many arenas on Aleen Minor.[^FaDCR-5] The [[Aleen Classic]], a popular [[Podracing - Legends|podracing]] event, was held on the world.[^BonkikDatabank-10]
+Aleena appreciated speed sports very much so they built many arenas on Aleen Minor.[^FaDCR-5] The [[Aleen Classic]], a popular [[Podracing - Legends|podracing]] event, was held on the world.[^BonkikDatabank-11]
 
 Aleena from Aleen Minor were also known as master crafter of artisanal [[Laroon wood|laroon wood]], marble, and granite furniture.[^FaDCR-5]
 
@@ -81,9 +84,9 @@ Aleena from Aleen Minor were also known as master crafter of artisanal [[Laroon 
 > ―[[Shadowfeed - Legends|CIS Shadowfeed]]
 >
 
-Aleen Minor was founded by members of the [[Aleena - Legends|Aleena]] species during the an expansionist era experienced on [[Aleen - Legends|Aleen]]. Taking with them the high technologies developed on their homeworld, Aleen Minor developed further as Aleen entered into a self-imposed end to technological advancement and eliminated all industry on their world.[^NoP-3] Aleen Minor was discovered by [[Galactic Republic - Legends|Galactic Republic]] scouts during the [[Great Manifest Period - Legends|Great Manifest Period]].[^TEA-12] Granted direct representation in the [[Galactic Senate - Legends|Galactic Senate]].[^BoggDatabank-9]
+Aleen Minor was founded by members of the [[Aleena - Legends|Aleena]] species during the an expansionist era experienced on [[Aleen - Legends|Aleen]]. Taking with them the high technologies developed on their homeworld, Aleen Minor developed further as Aleen entered into a self-imposed end to technological advancement and eliminated all industry on their world.[^NoP-3] Aleen Minor was discovered by [[Galactic Republic - Legends|Galactic Republic]] scouts during the [[Great Manifest Period - Legends|Great Manifest Period]].[^TEA-9] Granted direct representation in the [[Galactic Senate - Legends|Galactic Senate]].[^BoggDatabank-10]
 
-Over the years aligned with the Senate, the world welcomed the construction of a [[Jedi chapter house (Aleen Minor)|chapter house]] of the [[Jedi Order - Legends|Jedi Order]].[^HNN53-6] The world was represented by [[Senator - Legends|Senator]] [[Bogg Tyrell - Legends|Bogg Tyrell]] during the waning days of the Republic.[^BoggDatabank-9] Aleen Minor remained neutral during the [[Clone Wars - Legends|Clone Wars]].[^Insider76-11]
+Over the years aligned with the Senate, the world welcomed the construction of a [[Jedi chapter house (Aleen Minor)|chapter house]] of the [[Jedi Order - Legends|Jedi Order]].[^HNN53-6] The world was represented by [[Senator - Legends|Senator]] [[Bogg Tyrell - Legends|Bogg Tyrell]] during the waning days of the Republic.[^BoggDatabank-10] Aleen Minor remained neutral during the [[Clone Wars - Legends|Clone Wars]].[^Insider76-12]
 
 Aleen Minor was the homeworld of [[Podracer - Legends|Podracer]] pilot [[Ratts Tyerell - Legends|Ratts Tyerell]].[^TNEGtC-8][^RattsDatabank-13]
 
@@ -137,10 +140,10 @@ Due to the discrepancies between the previous sources and the planet described i
 [^HNN53-6]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Gotal Standoff Ends Violently](https://web.archive.org/web/20130728113423/http://www.holonetnews.com/53/jediwatch/13425_1.html) — [[HoloNet News Vol. 531 53|*HoloNet News Vol. 531* #53]]  ([original site](http://www.holonetnews.com/53/jediwatch/13425_1.html) is defunct)
 [^TNEGtAS-7]: *[[The New Essential Guide to Alien Species]]*
 [^TNEGtC-8]: *[[The New Essential Guide to Characters]]*
-[^BoggDatabank-9]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tyrell, Bogg](https://web.archive.org/web/20100202122957/http://starwars.com/databank/character/boggtyrell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/boggtyrell/index.html) is defunct)
-[^BonkikDatabank-10]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bonkik, Pax](https://web.archive.org/web/20110604041213/http://starwars.com/databank/character/paxbonkik/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/paxbonkik/index.html) is defunct)
-[^Insider76-11]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[CIS Shadowfeed Dispatch 15 - 3 - 21 Edition|CIS Shadowfeed Dispatch 15:3:21 Edition]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]]
-[^TEA-12]: *[[The Essential Atlas]]*
+[^TEA-9]: *[[The Essential Atlas]]*
+[^BoggDatabank-10]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tyrell, Bogg](https://web.archive.org/web/20100202122957/http://starwars.com/databank/character/boggtyrell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/boggtyrell/index.html) is defunct)
+[^BonkikDatabank-11]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Bonkik, Pax](https://web.archive.org/web/20110604041213/http://starwars.com/databank/character/paxbonkik/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/paxbonkik/index.html) is defunct)
+[^Insider76-12]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[CIS Shadowfeed Dispatch 15 - 3 - 21 Edition|CIS Shadowfeed Dispatch 15:3:21 Edition]]" — [[Star Wars Insider 76|*Star Wars Insider* 76]]
 [^RattsDatabank-13]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tyerell, Ratts](https://web.archive.org/web/20110517074358/http://starwars.com/databank/character/rattstyerell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/rattstyerell/index.html) is defunct)
 [^JCFCite-14]: [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/posts/31933546) (post by [[Jason Fry|jasonfy]]) on the [[Jedi Council Forums]]' Literature board ([[October 8]], [[2011]]) ([backup link](https://web.archive.org/web/20260714065629/https://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-169))
 

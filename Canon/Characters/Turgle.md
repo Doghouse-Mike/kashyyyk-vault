@@ -1,8 +1,8 @@
 ---
 title: "Turgle"
 source: "https://starwars.fandom.com/wiki/Turgle"
-revision: 15796183
-archived: 2026-12-03
+revision: 15909419
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -81,7 +81,7 @@ Despite not being native to Koboh, Turgle grew to love the planet and its many l
 
 He also intended to use the planets natural resources and native [[Species|species]] to his advantage in order to find his fortune. Some of his potential schemes included a rancor petting [[Zoo|zoo]], bottling [[Koboh Matter|Koboh matter]] to sell as a miracle cure, a [[Nekko cheese|nekko cheese]] venture, a collapsed [[Mine|mine]] escape room, and a [[Roller mine|roller mine]] roller derby. Talking to [[Moran (Koboh)|Moran]], he stated he also had plans for a Koboh mud [[Spa|spa]], a derelict ship ghost tour, and a cantina for Raiders. He was initially excited when the [[Mirialan]] told him to go to the Raider base and tell them of his plan before he was instructed to do the exact opposite.[^Survivor-3]
 
-Though he rarely let his status as an outcast slow him down, when he first arrived on Koboh he had a moment of reflection where he pondered his lifestyle of scamming and isolation. After he nearly died whilst out on an escapade, it made him think about his life. He told Moran that he did not want to die washed up and lonely on the edge of the galaxy, though Moran would not buy him a drink to celebrate his epiphany despite believing Turgle was a frog reborn. He had a [[DL-44 heavy blaster pistol]] in a [[Holster|holster]] on his hip[^Survivor-3]
+Though he rarely let his status as an outcast slow him down, when he first arrived on Koboh he had a moment of reflection where he pondered his lifestyle of scamming and isolation. After he nearly died whilst out on an escapade, it made him think about his life. He told Moran that he did not want to die washed up and lonely on the edge of the galaxy, though Moran would not buy him a drink to celebrate his epiphany despite believing Turgle was a frog reborn. He had a [[DL-44 heavy blaster pistol]] in a [[Holster|holster]] on his hip.[^Survivor-3]
 
 ## Behind the scenes
 

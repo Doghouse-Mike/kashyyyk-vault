@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (238)
+## Pages in this category (239)
 
 - [['Knack' Restraining bolt|"Knack" Restraining bolt]]
 - [['Lifeline' Astrogation Buffer|"Lifeline" Astrogation Buffer]]
@@ -111,6 +111,7 @@ In other languages
 - [[Endosystem]]
 - [[Energy shield (droid inhibitor)]]
 - [[Energy transducer]]
+- [[Environmental compensator]]
 - [[Existential circuit]]
 - [[Fire suppression system]]
 - [[Flash-freeze unit]]

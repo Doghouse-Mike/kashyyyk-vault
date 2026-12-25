@@ -3,11 +3,10 @@ title: "Star Wars Legends: The Menace Revealed Omnibus Vol. 1"
 aliases:
   - "Star Wars Legends: The Menace Revealed Omnibus Vol. 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Legends:_The_Menace_Revealed_Omnibus_Vol._1"
-revision: 15878627
-archived: 2026-12-03
+revision: 15907015
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
-  - "[[Category - Future hardcover collections]]"
   - "[[Category - Legends Marvel Omnibus volumes]]"
   - "[[Category - Legends media]]"
 kind: "Media"
@@ -33,7 +32,7 @@ tags:
 > | Series | *[[Marvel Omnibus]]* |
 > | Preceded by | [[Star Wars Legends - Rise of the Sith Omnibus\|*Rise of the Sith Omnibus*]] |
 
-***Star Wars Legends: The Menace Revealed Omnibus Vol. 1*** is the upcoming first [[Star Wars Legends|Legends]] hardcover [[Marvel Omnibus|Omnibus]] that collects comics taking place after [[Star Wars - Episode I The Phantom Menace|The Phantom Menace]]. All were previously published in *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]* and [[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|*Vol. 2*]]. The omnibus will be published by [[Marvel Comics]] on [[December 22]], [[2026]].[^PRH-1]
+***Star Wars Legends: The Menace Revealed Omnibus Vol. 1*** is the first [[Star Wars Legends|Legends]] hardcover [[Marvel Omnibus|Omnibus]] that collects comics taking place after [[Star Wars - Episode I The Phantom Menace|The Phantom Menace]]. All were previously published in *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]* and [[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|*Vol. 2*]]. The omnibus was published by [[Marvel Comics]] on [[December 22]], [[2026]].[^PRH-1]
 
 ## Publisher's summary
 

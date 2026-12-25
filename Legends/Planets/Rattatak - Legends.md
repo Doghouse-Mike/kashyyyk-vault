@@ -5,8 +5,8 @@ aliases:
   - "Ratatak"
   - "Rattattak"
 source: "https://starwars.fandom.com/wiki/Rattatak/Legends"
-revision: 15789421
-archived: 2026-12-02
+revision: 15909112
+archived: 2026-12-25
 categories:
   - "[[Category - Guter Wade system locations]]"
   - "[[Category - Legends articles]]"
@@ -142,11 +142,11 @@ Most of the planet was subjugated by the Stunger state.[^TEA-2]
 
 [[Asajj Ventress - Legends|Asajj Ventress]] fights in Rattatak's [[Gladiator - Legends|gladiator]] pits.
 
-It was here that [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] first discovered and [[Dark Acolyte - Legends|recruited]] Asajj as he watched her [[Mission to Rattatak|emerge victorious]] at the [[Gladiator - Legends|gladiatorial]] death matches of [[The Cauldron]]. He introduced her to [[Palpatine - Legends|Darth Sidious]] who gave the [[Dark side of the Force - Legends|dark side]] warrior her first assignment, which was to kill [[Anakin Skywalker - Legends|Anakin Skywalker]], only to test the boy on whether he would be the perfect [[Sith apprentice - Legends|Sith apprentice]]. Later in the Clone Wars, [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] was transported to Rattatak by Asajj after her [[Battle of Jabiim|victory]] on [[Jabiim - Legends|Jabiim]].
+It was on Rattatak that [[Count - Legends|Count]] [[Dooku - Legends|Dooku]] first discovered and [[Dark Acolyte - Legends|recruited]] Asajj as he watched her [[Mission to Rattatak|emerge victorious]] at the [[Gladiator - Legends|gladiatorial]] death matches of [[The Cauldron]]. He introduced her to [[Palpatine - Legends|Darth Sidious]] who gave the [[Dark side of the Force - Legends|dark side]] warrior her first assignment, which was to kill [[Anakin Skywalker - Legends|Anakin Skywalker]], only to test the boy on whether he would be the perfect [[Sith apprentice - Legends|Sith apprentice]]. Later in the Clone Wars, [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] was transported to Rattatak by Asajj after her [[Battle of Jabiim|victory]] on [[Jabiim - Legends|Jabiim]].
 
 ## Inhabitants
 
-The planetary [[Judicial - Legends|judicial]] system is centered around the gladiator games; those convicted, or even merely believed, to be guilty were summarily thrown into the gladiator pits for the remainder of their lives, short as they might be. The [[Rattataki - Legends|Rattataki]] are believed to have descended from an ancient [[Galactic Republic - Legends|Old Republic]] expedition, while the rest of the population are from hundreds of [[Unknown Regions - Legends|Unknown Regions]] worlds. Mercenaries often come to this world, but are stranded by the planet's failed infrastructure. Most animal species have been hunted into extinction, but a few alpha predators still roam the wastelands.
+The planetary [[Judicial - Legends|judicial]] system was centered around the gladiator games; those convicted, or even merely believed, to be guilty were summarily thrown into the gladiator pits for the remainder of their lives, short as they might be. The [[Rattataki - Legends|Rattataki]] were believed to have descended from an ancient [[Galactic Republic - Legends|Old Republic]] expedition, while the rest of the population were from hundreds of [[Unknown Regions - Legends|Unknown Regions]] worlds. Mercenaries often traveled to Rattatak, but were stranded by the planet's failed infrastructure. Most animal species had been hunted into extinction, but a few alpha predators still roamed the wastelands.
 
 ## Behind the scenes
 
@@ -183,8 +183,7 @@ On the profile page for Rattatak in the Essential Atlas, it is erroneously said 
    [Rattatak](https://web.archive.org/web/20110111042702/http://starwars.com/databank/location/rattatak/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/rattatak/index.html) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-
-   [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+- [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 
 ## Notes and references
@@ -209,4 +208,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Rattatak/Legendy)
 
 - Related categories:
-- Rattatak locations
+- [[Category - Rattatak locations|Rattatak locations]]

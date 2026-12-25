@@ -3,11 +3,11 @@ title: "Jedi Temple Guard/Legends"
 aliases:
   - "Jedi Temple Guard/Legends"
 source: "https://starwars.fandom.com/wiki/Jedi_Temple_Guard/Legends"
-revision: 15772855
-archived: 2026-12-02
+revision: 15907205
+archived: 2026-12-25
 categories:
   - "[[Category - Jedi Order organizations]]"
-  - "[[Category - Jedi Sentinels]]"
+  - "[[Category - Jedi Sentinel specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi Temple Guard]]"
 government:
@@ -111,8 +111,7 @@ The Guards later appeared in two subsequent episodes of the series, "[[The Wrong
 - [[Star Wars - The Clone Wars The Complete Season Five|*Star Wars: The Clone Wars* The Complete Season Five]]
 - [[Star Wars Comic 7.3|*Star Wars* Comic 7.3]] (Picture only)
 - ["Voices" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140317173724/https://www.starwars.com/explore/the-clone-wars/ep611) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep611) is obsolete)
-
-   [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
+- [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide)) (First identified as Jedi Temple Guard)
 - *[[Keeping the Peace]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
@@ -123,7 +122,7 @@ The Guards later appeared in two subsequent episodes of the series, "[[The Wrong
 
 [^TORWeb-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Cartel Market Specials: Week of February 13, 2017](https://www.swtor.com/info/news/news-article/20170214) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20171006132742/https://www.swtor.com/info/news/news-article/20170214))
 [^Sabotage-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sabotage (episode)|Sabotage]]"
-[^JTG-3]:  [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
+[^JTG-3]: [Jedi Temple Guard](https://web.archive.org/web/20140106031051/http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jedi-temple-guard) is defunct)
 [^TWJ-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
 [^TOR-5]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 [^NEC-6]: *[[The New Essential Chronology]]*
@@ -144,4 +143,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Stra%C5%BCnik_%C5%9Awi%C4%85tyni_Jedi)
 
 - Related categories:
-- Jedi Temple Guards
+- [[Category - Jedi Temple Guards|Jedi Temple Guards]]

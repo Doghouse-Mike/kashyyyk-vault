@@ -22,7 +22,7 @@ tags:
 - [[Chameleon droid - Legends|Chameleon droid/Legends]]
 - [[Infiltrator demolition droid]]
 - [[Infiltrator - Demolition droid|Infiltrator/Demolition droid]]
-- [[Mark One Pistoeka sabotage droid]]
+- [[Mark One buzz droid]]
 - [[Pistoeka sabotage droid]]
 - [[Pistoeka sabotage droid - Legends|Pistoeka sabotage droid/Legends]]
 - [[Scav droid]]

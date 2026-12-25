@@ -3,8 +3,8 @@ title: "The Living Force"
 aliases:
   - "Star Wars: The Living Force"
 source: "https://starwars.fandom.com/wiki/The_Living_Force"
-revision: 15898995
-archived: 2026-12-21
+revision: 15909525
+archived: 2026-12-25
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon adult novels]]"
@@ -447,7 +447,7 @@ Miscellanea
 
 | [^Gizmodo-1]: [The Jedi Face a Crisis in New *Star Wars* Novel *The Living Force*](https://gizmodo.com/star-wars-the-living-force-book-reveal-jedi-council-1850810565) by Whitbrook, James on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[September 7]], [[2023]]) ([backup link](https://web.archive.org/web/20230907173013/https://gizmodo.com/star-wars-the-living-force-book-reveal-jedi-council-1850810565))
 [^Penguin-2]: [Star Wars: The Living Force](https://www.penguinrandomhouse.com/books/714038/star-wars-the-living-force-by-john-jackson-miller) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20240417150518/https://www.penguinrandomhouse.com/books/714038/star-wars-the-living-force-by-john-jackson-miller))
-[^Date-3]: According to ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]], *The Living Force* takes place one [[Standard year|year]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^Date-3]: The events of *The Living Force* take place one [[Standard year|year]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] per ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^Living-Force-4]: ***The Living Force***
 [^Insider-225-5]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[John Jackson Miller - The Living Prose|John Jackson Miller: The Living Prose]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
 [^Miller-25-years-6]: [[John Jackson Miller]] ([@jjmfaraway](https://twitter.com/jjmfaraway)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jjmfaraway/status/1699838399090422242) on [[September 7]], [[2023]]): "That's the news — for the 25th anniversary of THE PHANTOM MENACE, we've literally written the book on the Jedi Council! April 9, 2024 in hardcover, audiobook and ebook. Remember the day -- or as Qui-Gon says, #BeMindful of THE LIVING FORCE!" ([backup link](https://web.archive.org/web/20231024180701/https://twitter.com/jjmfaraway/status/1699838399090422242))

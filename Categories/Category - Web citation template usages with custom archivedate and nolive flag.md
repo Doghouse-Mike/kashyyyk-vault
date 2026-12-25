@@ -3,11 +3,11 @@ title: "Category:Web citation template usages with custom archivedate and nolive
 aliases:
   - "Category:Web citation template usages with custom archivedate and nolive flag"
 source: "https://starwars.fandom.com/wiki/Category:Web_citation_template_usages_with_custom_archivedate_and_nolive_flag"
-revision: 15905544
-archived: 2026-12-22
+revision: 15908190
+archived: 2026-12-25
 categories:
   - "[[Category - Archivedate usages]]"
-  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - High-priority template and page issues - Empty]]"
 tags:
   - fandom/starwars
 ---

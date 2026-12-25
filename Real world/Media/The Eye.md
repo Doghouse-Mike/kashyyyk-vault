@@ -1,8 +1,8 @@
 ---
 title: "The Eye"
 source: "https://starwars.fandom.com/wiki/The_Eye"
-revision: 15898775
-archived: 2026-12-21
+revision: 15909162
+archived: 2026-12-25
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -49,7 +49,7 @@ tags:
 
 ### The believer and the mercenary
 
-On [[Aldhani]], [[Cassian Jeron Andor]] chats with [[Karis Nemik]], who is anxious about the upcoming [[Aldhani heist|mission]] to infiltrate the [[Aldhani dam|imperial base]]. He confides about feeling anxious despite his faith in the Rebellion and rationalized that mercenaries like "Clem" can be useful tools in the struggle against the [[Galactic Empire]]. Andor agrees that the Empire doesn't play by the rules because the Empire doesn't care about them. Nemik hopes to put his ideas into action tomorrow but Andor warns him to be careful about what he wishes for. While Andor doesn't share his idealism, Nemik is grateful he is here.
+On [[Aldhani]], [[Cassian Jeron Andor]] chats with [[Karis Nemik]], who is anxious about the upcoming [[Aldhani heist|mission]] to infiltrate the [[Aldhani dam|imperial base]]. He confides about feeling anxious despite his faith in the Rebellion and rationalized that mercenaries like "Clem" can be useful tools in the struggle against the [[Galactic Empire]]. Andor agrees that the Empire does not play by the rules because the Empire does not care about them. Nemik hopes to put his ideas into action tomorrow but Andor warns him to be careful about what he wishes for. While Andor does not share his idealism, Nemik is grateful he is here.
 
 ### The Imperial occupation
 
@@ -75,9 +75,9 @@ While Sartha and Kaz infiltrate the Imperial base, the Commandant and his family
 
 While comets streak over the skies, Sartha and Kaz abseil down the dam. Following the ceremony, Beehaz says he will pass the goat hide before departing. The leader of the pilgrims burns the goat hide. After Gorn establishes contact with Barcona and his team, they enter the base with Beehaz and his family. Once inside, Andor seals the entrance and the rebels ambush Beehaz and his family, forcing them down to the ground at gunpoint. Colonel Petigar points a gun at Nemik and demands that the rebels release Leonart. Andor tries to calm the situation but Kaz shoots Petigar in the chest while jumping down from a vent in the ceiling, taking him out. Outside, Gorn tells a soldier that he and his men can rest for the night. The pilgrims light a fire with the goat hide to mark the celebration.
 
-Sartha demands that Commandant Beehaz unlock the vault but Beehaz claims that he doesn't know how to unlock it. Kaz and Sartha place hoods on his wife Roboda and son Leonart. Roboda implores Beehaz to cooperate and he reluctantly allows the rebels to enter the base. Andor and his comrades disarm the guards and Imperial technicians at gunpoint. The rebels disable all communications except for the one for Alkenzi Air Base. The Imperials have their mouths and hands bound with duck tape. In the command room, Vel tells Beehaz to cooperate or they will kill his family. She promises to spare them if they cooperate.
+Sartha demands that Commandant Beehaz unlock the vault but Beehaz claims that he does not know how to unlock it. Kaz and Sartha place hoods on his wife Roboda and son Leonart. Roboda implores Beehaz to cooperate and he reluctantly allows the rebels to enter the base. Andor and his comrades disarm the guards and Imperial technicians at gunpoint. The rebels disable all communications except for the one for Alkenzi Air Base. The Imperials have their mouths and hands bound with duck tape. In the command room, Vel tells Beehaz to cooperate or they will kill his family. She promises to spare them if they cooperate.
 
-When the Imperial officer [[Kimzi]] notices that the communications are down, another Imperial soldier believes that the Eye of Aldhani is interfering with the communications. Barcona and the rebels proceed deeper into the base with the captive Beehaz. Beehaz convinces several personnel to lay down their arms and cooperate with the rebels in order to prevent further bloodshed. Skeen orders several Imperial soldiers to assist with loading the payroll register while Beehaz unlocks the vault. Since Beehaz doesn't have full access to the vault, explosives are used to unlock the rest of the vault.
+When the Imperial officer [[Kimzi]] notices that the communications are down, another Imperial soldier believes that the Eye of Aldhani is interfering with the communications. Barcona and the rebels proceed deeper into the base with the captive Beehaz. Beehaz convinces several personnel to lay down their arms and cooperate with the rebels in order to prevent further bloodshed. Skeen orders several Imperial soldiers to assist with loading the payroll register while Beehaz unlocks the vault. Since Beehaz does not have full access to the vault, explosives are used to unlock the rest of the vault.
 
 The rebels force the Imperials at gunpoint to load large cylinders containing the sector payroll onto a parked freighter. Back in the command center, Kaz dons an Imperial officer's uniform while the intercom receives a transmission about a breach in the vault. Kaz switches off the transmitter and the lights as the hostages watch her from where they sit. Outside, the pilgrims sing and worship in [[Aldhani (language)|Dhani]]. The worshippers lift a dome over a pyre while watching comets fly through the sky. Suspicious about the base's lights and transmitter shutting down, [[Corporal]] Kimzi leads several Imperial Army soldiers down a flight of stairs into the vault.
 
@@ -95,7 +95,7 @@ On the ground, a disguised Kaz exits the base, walking past pilgrims and Imperia
 
 Later on the [[Moon|moon]] of [[Frezno]], Nemik is treated by [[Quadpaw]], a four-armed [[Humanoid|humanoid]] doctor who wears goggles on his eyes. The doctor operates on his back. Outside the hut, Skeen and Andor wait. Skeen tells Andor that their loot is worth 80 million [[Galactic Credit Standard|credits]] and proposes splitting the profit and hiding it. Skeen states that he is a rebel, but that it is him against everyone else. Andor realizes that Skeen is not a genuine rebel but a soldier of fortune. When Andor questions Skeen about his brother, Skeen reveals that he made up the story. Skeen suggests hiding the stolen payroll on a moon eight [[Parsec (2)|parsecs]] away and pocketing the loot. Disgusted, Andor shoots him dead with a [[Blaster|blaster]].
 
-Despite the alien doctor's efforts, Nemik succumbs to his injuries and dies. Sartha thanks him. Andor enters the hut wielding a [[Blaster|blaster]] and offers to buy the doctor's ship for 30,000 credits, "twice what it's worth." Andor reveals that Skeen is dead and that he wanted to take the money and leave them behind. Vel doesn't believe him and describes Andor as a "disgusting bastard." Andor demands his share of the money but offers to leave the freighter and the stolen payroll. He says that he is done and also returns the [[Kuati Signet]]. Before Andor leaves, Sartha convinces him to take [[The Trail of Political Consciousness|Nemik's manifesto]].
+Despite the alien doctor's efforts, Nemik succumbs to his injuries and dies. Sartha thanks him. Andor enters the hut wielding a [[Blaster|blaster]] and offers to buy the doctor's ship for 30,000 credits, "twice what it's worth." Andor reveals that Skeen is dead and that he wanted to take the money and leave them behind. Vel does not believe him and describes Andor as a "disgusting bastard." Andor demands his share of the money but offers to leave the freighter and the stolen payroll. He says that he is done and also returns the [[Kuati Signet]]. Before Andor leaves, Sartha convinces him to take [[The Trail of Political Consciousness|Nemik's manifesto]].
 
 ### Reverberations
 

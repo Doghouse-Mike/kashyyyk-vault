@@ -3,8 +3,8 @@ title: "Shiraya/Legends"
 aliases:
   - "Shiraya/Legends"
 source: "https://starwars.fandom.com/wiki/Shiraya/Legends"
-revision: 15897136
-archived: 2026-12-21
+revision: 15908720
+archived: 2026-12-25
 categories:
   - "[[Category - Deities]]"
   - "[[Category - Females]]"
@@ -45,6 +45,7 @@ tags:
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First described)
 - *[[The Art of Star Wars Episode III - Revenge of the Sith|The Art of Star Wars Episode III: Revenge of the Sith]]*
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 28|*Star Wars: The Official Starships & Vehicles Collection* 28]] [[In A Galaxy Far, Far Away|In A Galaxy Far, Far Away: Coruscant – Senator Padmé Amidala's Apartment]]
 - *[[Star Wars - The Phantom Menace - The Expanded Visual Dictionary|Star Wars: The Phantom Menace: The Expanded Visual Dictionary]]*

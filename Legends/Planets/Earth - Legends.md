@@ -11,8 +11,8 @@ aliases:
   - "Terra Solaris III"
   - "Urthha"
 source: "https://starwars.fandom.com/wiki/Earth/Legends"
-revision: 15765707
-archived: 2026-12-02
+revision: 15907848
+archived: 2026-12-25
 categories:
   - "[[Category - Fath sector locations]]"
   - "[[Category - Legends articles]]"
@@ -138,7 +138,7 @@ The most recent extensive appearance of Earth was in the [[Star Wars Blog]] post
 
    "[[Star Tours - 'The Ultimate Adventure' is Still the Ultimate Ride at Disneyland|*Star Tours*: "The Ultimate Adventure" is Still the Ultimate Ride at Disneyland]]" — [[The Lucasfilm Fan Club Magazine 2|*The Lucasfilm Fan Club Magazine* 2]]
 - *[[Complete Guide to Star Tours]]*
-- [Planet Earth Abandons Death Star Project In Face Of Superior Galactic Imperial Power](https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170806135255/https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power)) (Non-[[Canon|canonical]] source)
+- [Planet Earth Abandons Death Star Project In Face Of Superior Galactic Imperial Power](https://web.archive.org/web/20170806135255/https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) is obsolete) (Non-[[Canon|canonical]] source)
 
 ### Non-canon sources
 
@@ -153,7 +153,7 @@ The most recent extensive appearance of Earth was in the [[Star Wars Blog]] post
 [^ST2-date-4]: According to [[Star Wars Insider 127|*Star Wars Insider* 127]], *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]* takes place between [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] and [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]. In the attraction's queue, the [[Droid - Legends|droid]] [[G2-9T - Legends|G2-9T]] refers to the secret base of the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], the [[Great Temple - Legends|Great Temple]] on [[Yavin 4 - Legends|Yavin 4]]. According to [[Star Wars - Underworld - The Yavin Vassilika|*Underworld: The Yavin Vassilika*]], the Rebels only acquired the key to the Great Temple in [[1 BBY - Legends|1 BBY]]. The attraction must therefore take place after that.
 [^Monsters-and-Aliens-5]: *[[Monsters and Aliens from George Lucas]]*
 [^Into-the-Great-Unknown-6]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Into the Great Unknown]]" — [[Star Wars Tales 19|*Star Wars Tales* 19]]
-[^Death-Star-Blog-7]: [Planet Earth Abandons Death Star Project In Face Of Superior Galactic Imperial Power](https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170806135255/https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power))
+[^Death-Star-Blog-7]: [Planet Earth Abandons Death Star Project In Face Of Superior Galactic Imperial Power](https://web.archive.org/web/20170806135255/https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/planet-earth-abandons-death-star-project-in-face-of-superior-galactic-imperial-power) is obsolete)
 [^Blue-Marble-8]: [The Blue Marble](https://visibleearth.nasa.gov/images/57723/the-blue-marble) on NASA Visible Earth ([backup link](https://web.archive.org/web/20200816141431/https://visibleearth.nasa.gov/images/57723/the-blue-marble))
 [^ST-AC-9]: *[[Star Tours - The Adventures Continue|Star Tours: The Adventures Continue]]*
 [^10]: *[[Disneyland]]*

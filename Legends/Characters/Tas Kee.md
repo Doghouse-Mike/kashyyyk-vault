@@ -1,8 +1,8 @@
 ---
 title: "Tas Kee"
 source: "https://starwars.fandom.com/wiki/Tas_Kee"
-revision: 15884714
-archived: 2026-12-03
+revision: 15909454
+archived: 2026-12-25
 categories:
   - "[[Category - Enforcers]]"
   - "[[Category - Females]]"
@@ -80,6 +80,7 @@ Author [[Daniel Wallace|Daniel Wallace's]] article "[[Who's Who in the Outlander
 - [Coruscant Nightlife](https://web.archive.org/web/20030414012554/https://www.starwars.com/databank/news/2002/06/news20020614.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2002/06/news20020614.html) is defunct)
 - *[[Ultimate Alien Anthology]]*
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]

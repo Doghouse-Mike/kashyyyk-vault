@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (61,816)
+## Pages in this category (61,829)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [['Autoguard' Cybernetic Reflex Suite|"Autoguard" Cybernetic Reflex Suite]]
@@ -1035,4 +1035,4 @@ In other languages
 - [[Acquisition Division]]
 - [[Acquisition specialist]]
 
-*…and 60,816 more — see this note's backlinks.*
+*…and 60,829 more — see this note's backlinks.*

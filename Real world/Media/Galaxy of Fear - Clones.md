@@ -3,8 +3,8 @@ title: "Galaxy of Fear: Clones"
 aliases:
   - "Galaxy of Fear: Clones"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_Clones"
-revision: 15886666
-archived: 2026-12-21
+revision: 15908556
+archived: 2026-12-25
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -54,7 +54,7 @@ tags:
 
 Characters
 
-| - [[Wedge Antilles - Legends\|Wedge Antilles]] (Mentioned only) - [[Tash Arranda - Legends\|Tash Arranda]] and her clones - [[Zak Arranda - Legends\|Zak Arranda]] and his clones - [[Bann]] - [[Aidan Bok]] (Mentioned only) - [[Dr'aan]] (First appearance) - Dr'uun (First appearance) - Durba (First appearance) - [[Mammon Hoole]] and his clone - [[Maga]] (First appearance) - [[Fandomar Nadon]] (Mentioned only) - [[Leia Organa Solo - Legends\|Leia Organa]] (Mentioned only) - Eyal Shah - [[Luke Skywalker - Legends\|Luke Skywalker]] (Mentioned only) - [[Han Solo - Legends\|Han Solo]] (Mentioned only) - [[Spore]] (Mentioned only) - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Darth Vader (clone)\|Darth Vader clone]] (First appearance) |
+| - [[Wedge Antilles - Legends\|Wedge Antilles]] (Mentioned only) - [[Kalf Arranda]] (Mentioned only) - [[Milessa Arranda]] (Mentioned only) - [[Tash Arranda - Legends\|Tash Arranda]] and her clones - [[Zak Arranda - Legends\|Zak Arranda]] and his clones - [[Bann]] - [[Aidan Bok]] (Mentioned only) - [[Dr'aan]] (First appearance) - Dr'uun (First appearance) - Durba (First appearance) - [[Mammon Hoole]] and his clone - [[Maga]] (First appearance) - [[Fandomar Nadon]] (Mentioned only) - [[Leia Organa Solo - Legends\|Leia Organa]] (Mentioned only) - [[Palpatine - Legends\|Palpatine]] (Mentioned only) - Eyal Shah - [[Luke Skywalker - Legends\|Luke Skywalker]] (Mentioned only) - [[Han Solo - Legends\|Han Solo]] (Mentioned only) - [[Spore]] (Mentioned only) - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Darth Vader (clone)\|Darth Vader clone]] (First appearance) |
 | --- |
 
 Organisms
@@ -94,12 +94,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Darth Vader's armor - Legends\|Darth Vader's armor]]   - [[Stormtrooper armor - Legends\|Stormtrooper armor]] - [[Bacta tank - Legends\|Bacta tank]] (Mentioned only) - [[Blaster - Legends\|Blaster]] - [[Cloning - Legends\|Cloning]] - [[Cloning tank]] - [[Comlink - Legends\|Comlink]] - [[Computer - Legends\|Computer]] - [[Darth Vader's armor - Legends\|Darth Vader's armor]] - [[Datacard - Legends\|Datadisk]] - [[Datapad - Legends\|Datapad]] - [[Deflector shield - Legends\|Deflector shield]] (Mentioned only) - [[E-11 blaster rifle - Legends\|E-11 blaster rifle]] - [[Glow panel - Legends\|Glow panel]] (Mentioned only) - [[Hologram - Legends\|Hologram]] (Mentioned only) - [[Hyperdrive motivator - Legends\|Hyperdrive motivator]] (Mentioned only) - [[Lightsaber - Legends\|Lightsaber]] - [[Plastoid - Legends\|Plastoid]] - [[Repulsorlift - Legends\|Repulsor unit]] (Mentioned only) - [[Scanner (disambiguation)\|Scanner]] (Mentioned only) - [[Slave circuit]] - [[Spear - Legends\|Spear]] - [[Steelcrete]] (Mentioned only) - [[Axe - Legends\|Stone ax]] - [[Sublight engine - Legends\|Sublight engine]] - [[Superlaser - Legends\|Superlaser]] (In a dream) |
+| - [[Armor]]   - [[Darth Vader's armor - Legends\|Darth Vader's armor]]   - [[Stormtrooper armor - Legends\|Stormtrooper armor]] - [[Bacta tank - Legends\|Bacta tank]] (Mentioned only) - [[Blaster - Legends\|Blaster]] - [[Cloning - Legends\|Cloning]] - [[Cloning tank]] - [[Comlink - Legends\|Comlink]] - [[Computer - Legends\|Computer]] - [[Datacard - Legends\|Datadisk]] - [[Datapad - Legends\|Datapad]] - [[Deflector shield - Legends\|Deflector shield]] (Mentioned only) - [[E-11 blaster rifle - Legends\|E-11 blaster rifle]] - [[Glow panel - Legends\|Glow panel]] (Mentioned only) - [[Hologram - Legends\|Hologram]] (Mentioned only) - [[Hyperdrive motivator - Legends\|Hyperdrive motivator]] (Mentioned only) - [[Lightsaber - Legends\|Lightsaber]]   - [[Darth Vader's lightsaber - Legends\|Darth Vader's lightsaber]] - [[Plastoid - Legends\|Plastoid]] - [[Repulsorlift - Legends\|Repulsor unit]] (Mentioned only) - [[Scanner (disambiguation)\|Scanner]] (Mentioned only) - [[Slave circuit]] - [[Spear - Legends\|Spear]] - [[Steelcrete]] (Mentioned only) - [[Axe - Legends\|Stone ax]] - [[Sublight engine - Legends\|Sublight engine]] - [[Superlaser - Legends\|Superlaser]] (In a dream) |
 | --- |
 
 Miscellanea
 
-| - [[Galactic Basic Standard - Legends\|Basic]] - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blba tree - Legends\|Blba tree]] - [[Blood - Legends\|Blood]] - [[Blumfruit - Legends\|Blumfruit]] (Mentioned only) - [[Force ghost - Legends\|Force ghost]] (Mentioned only) - [[Grass - Legends\|Grass]] - [[Hyperspace - Legends\|Hyperspace]] (Mentioned only) - [[The Force - Legends\|The Force]]   - [[Disturbance in the Force - Legends\|Disturbance in the Force]]   - [[Force jump - Legends\|Force jump]]   - [[Telekinesis - Legends\|Force push]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Viewport - Legends\|Viewport]] (in a dream) - [[Water - Legends\|Water]] - [[Wood - Legends\|Wood]] |
+| - [[Galactic Basic Standard - Legends\|Basic]] - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blba tree - Legends\|Blba tree]] - [[Blood - Legends\|Blood]] - [[Blumfruit - Legends\|Blumfruit]] (Mentioned only) - [[Force ghost - Legends\|Force ghost]] (Mentioned only) - [[Grass - Legends\|Grass]] - [[Hyperspace - Legends\|Hyperspace]] (Mentioned only) - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Disturbance in the Force - Legends\|Disturbance in the Force]]   - [[Force jump - Legends\|Force jump]]   - [[Force sense - Legends\|Force sense]]   - [[Light side of the Force - Legends\|Light side of the Force]]   - [[Telekinesis - Legends\|Force push]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Viewport - Legends\|Viewport]] (in a dream) - [[Water - Legends\|Water]] - [[Wood - Legends\|Wood]] |
 | --- |
 
 ## Notes and references

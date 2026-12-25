@@ -1,10 +1,10 @@
 ---
 title: "Triad Of The Force"
 source: "https://starwars.fandom.com/wiki/Triad_Of_The_Force"
-revision: 15762394
-archived: 2026-12-03
+revision: 15907011
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 kind: "Companies"
 tags:
   - fandom/starwars
@@ -40,7 +40,7 @@ The podcast attended [[Celebration Anaheim (2022)|Celebration Anaheim]][^Email-1
 ## External links
 
 - [Triad Of The Force: A Puerto Rican Star Wars+ Podcast](https://podcasts.apple.com/us/podcast/triad-of-the-force-a-puerto-rican-star-wars-podcast/id1529625603) on [Apple Podcasts](https://www.apple.com/) ([backup link](https://web.archive.org/web/20250207025735/https://podcasts.apple.com/us/podcast/triad-of-the-force-a-puerto-rican-star-wars-podcast/id1529625603))
-- Triad Of The Force ([@triadoftheforce.bsky.social](https://bsky.app/profile/triadoftheforce.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://web.archive.org/web/20241106175909/https://bsky.app/profile/triadoftheforce.bsky.social))
+- Triad Of The Force ([@triadoftheforce.bsky.social](https://bsky.app/profile/triadoftheforce.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://web.archive.org/web/20241106175909/https://bsky.app/profile/triadoftheforce.bsky.social))
 - Triad Of The Force ([@triadoftheforce](https://www.facebook.com/triadoftheforce)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://web.archive.org/web/20250207030114/https://www.facebook.com/triadoftheforce))
 - Triad of the Force ([@triadoftheforce](https://instagram.com/triadoftheforce)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1112-1922-27/https://www.instagram.com:443/triadoftheforce))
 - [Triad Of The Force: A Puerto Rican Star Wars+ Podcast](https://open.spotify.com/show/46Mq9rGdSHD6z0SNTcQQy4) on [Spotify](https://en.wikipedia.org/wiki/Spotify) ([backup link](https://web.archive.org/web/20221208005014/https://open.spotify.com/show/46Mq9rGdSHD6z0SNTcQQy4))

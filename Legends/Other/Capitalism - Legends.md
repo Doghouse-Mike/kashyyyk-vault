@@ -3,8 +3,8 @@ title: "Capitalism/Legends"
 aliases:
   - "Capitalism/Legends"
 source: "https://starwars.fandom.com/wiki/Capitalism/Legends"
-revision: 15760129
-archived: 2026-12-02
+revision: 15909035
+archived: 2026-12-25
 categories:
   - "[[Category - Confederacy of Independent Systems]]"
   - "[[Category - Economic systems]]"
@@ -54,10 +54,14 @@ Elsewhere in the [[Prequel trilogy|prequel trilogy]], in the opening to the [[20
 ## Appearances
 
 - [[Knights of the Old Republic 44|*Knights of the Old Republic* 44]] (Mentioned only)
-- [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]]) (First mentioned, in book and [[Attack of the Clones (Mighty Chronicles)|*Attack of the Clones* Mighty Chronicles adaptation]])
+- [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]]) (First mentioned, simultaneous with *[[Star Wars - Attack of the Clones Scrapbook|Star Wars: Attack of the Clones Scrapbook]]* and [[Attack of the Clones (Mighty Chronicles)|*Attack of the Clones* Mighty Chronicles adaptation]])
 - [[Attack of the Clones (Mighty Chronicles)|*Attack of the Clones* Mighty Chronicles adaptation]] (Mentioned only)
 - [[Star Wars - Episode II — Attack of the Clones 3|*Star Wars: Episode II — Attack of the Clones* 3]] (Mentioned only)
 - *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]* (Mentioned only)
+
+## Sources
+
+- *[[Star Wars - Attack of the Clones Scrapbook|Star Wars: Attack of the Clones Scrapbook]]*
 
 ## Notes and references
 

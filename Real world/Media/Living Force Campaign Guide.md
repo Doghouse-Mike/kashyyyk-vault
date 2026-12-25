@@ -3,8 +3,8 @@ title: "Living Force Campaign Guide"
 aliases:
   - "LFCG"
 source: "https://starwars.fandom.com/wiki/Living_Force_Campaign_Guide"
-revision: 15906123
-archived: 2026-12-21
+revision: 15909518
+archived: 2026-12-25
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -24,7 +24,7 @@ tags:
 > | Editor(s) | • [[Brian Campbell]]<br>• [[Benjamin Harper\|Ben Harper]]<br>• [[Kim Mohan]] |
 > | **Publication information** | |
 > | Publisher | [[Wizards of the Coast]] |
-> | Release date | March [[2001]][^Date-1] |
+> | Release date | [[March]] [[2001]][^Date-1] |
 > | Media type | Trade Paperback |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9780786919635 |
 
@@ -122,8 +122,8 @@ The Guide provides an overview of the [[Cularin system - Legends|Cularin system]
       - [[IT-O9]]
     - [[Friz Harammel]]
       - [[Daedalus Gas Mines]] Corporation
-        - [[AR-25 Bubbleship transport]]
-        - [[VA-13 Sweeper]]
+        - [[AR-25 transport]]
+        - [[VA-13 'Sweeper'|VA-13 "Sweeper"]]
       - [[Erd Lumas]]
       - [[Tchaw Fenn]]
       - [[Hid Toqema]]
@@ -203,7 +203,7 @@ The Guide provides an overview of the [[Cularin system - Legends|Cularin system]
     - [[Red Fury Brotherhood - Legends|Red Fury Brotherhood]]
     - [[Order of Independent Trade]]
 - 4: Mysterious Places
-  - Cularin: The [[Ishkik caverns|Ishkik Caverns]]
+  - Cularin: The [[Ishkik Caverns]]
   - Cularin: The [[Sacred ch'hala tree grove|Sacred Ch'hala Tree Grove]]
   - Rennokk: [[The Cave City]]
     - [[Kum'Jushkin]]

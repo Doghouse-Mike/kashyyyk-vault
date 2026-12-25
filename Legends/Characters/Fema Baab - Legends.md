@@ -3,8 +3,8 @@ title: "Fema Baab/Legends"
 aliases:
   - "Fema Baab/Legends"
 source: "https://starwars.fandom.com/wiki/Fema_Baab/Legends"
-revision: 15897185
-archived: 2026-12-21
+revision: 15908676
+archived: 2026-12-25
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic senators]]"
@@ -82,6 +82,7 @@ Fema Baab first appeared in the [[2005]] [[Prequel trilogy|prequel trilogy]] fil
 - [Episode III Easter Egg Hunt: Ships Aplenty](https://web.archive.org/web/20050528233807/https://www.starwars.com/episode-iii/bts/production/f20050526) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526) is defunct)
 - [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
 - *[[Star Wars Annual 2010]]* (Picture only)

@@ -3,11 +3,10 @@ title: "Jedi Sage"
 aliases:
   - "Jedi Wizard"
 source: "https://starwars.fandom.com/wiki/Jedi_Sage"
-revision: 15772825
-archived: 2026-12-02
+revision: 15907207
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi Consulars]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Jedi sage (2)]]"
 government:
@@ -82,7 +81,7 @@ The Jedi Sage was originally announced as the "Jedi Wizard." However, after fans
 [^TJP-1]: *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 [^ROTS-2]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^Star-Wars-The-Old-Republic-3]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^Holonet-Jedi-Consular-4]: [Jedi Consular](https://www.swtor.com/holonet/classes/jedi-consular) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190822222550/https://www.swtor.com/holonet/classes/jedi-consular))
+[^Holonet-Jedi-Consular-4]: [Jedi Consular](https://web.archive.org/web/20190822222550/https://www.swtor.com/holonet/classes/jedi-consular) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/classes/jedi-consular) is defunct)
 [^FanFriday-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [STAR WARS: The Old Republic Fan Friday (August 20, 2010)](https://web.archive.org/web/20101130221303/https://www.swtor.com/news/news-article/20100820-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/news/news-article/20100820-0) is obsolete)
 [^Star-Wars-Complete-Locations-2005-6]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 [^TORweb-Vote-for-the-Jedi-Consular-Advanced-Class-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Vote for the Jedi Consular Advanced Class](https://web.archive.org/web/20101107211542/https://www.swtor.com/news/news-article/20101105-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/news/news-article/20101105-0) is obsolete)

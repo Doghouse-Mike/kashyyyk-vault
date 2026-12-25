@@ -3,8 +3,8 @@ title: "Heta Kol"
 aliases:
   - "Heta"
 source: "https://starwars.fandom.com/wiki/Heta_Kol"
-revision: 15801514
-archived: 2026-12-02
+revision: 15907910
+archived: 2026-12-25
 categories:
   - "[[Category - Females]]"
   - "[[Category - Hidden Chain members]]"
@@ -173,7 +173,7 @@ The process caused Sa'har great pain and Ri'kan pleaded with Heta to abandon the
 > ―Shae Vizsla and Heta Kol
 >
 
-However, at that moment the Republic, Mandalorian and Eternal Alliance forces arrived at the planet's orbit, engaging the Hidden Chain and Jadus' forces, starting [[Battle of Khar Shian|the operation]] to stop Heta and Jadus' plans. As the battle in space ensued, a task force of the Alliance Commander, Lana Beniko and Theron Shan was deployed onto the surface of the planet, helping Sa'har against Farr and killing him. The Alliance trio then managed to destroy the power droid that was holding up a barrier around the fortress, which allowed the Mandalorian forces to land as well. Noticing the shield disappearing, Heta blamed it first on the technicians repairing the control panel, but then contacted [[Darz Varad]], a warrior who was deeper in the fortress to report a status update. He responded the fortress was under attack, but was cut off as Shae Vizsla's forces stabbed him through the back.[^Legacy-Reborn-2]
+However, at that moment the Republic, Mandalorian and Eternal Alliance forces arrived at the planet's orbit, engaging the Hidden Chain and Jadus' forces, starting [[Battle on Khar Shian|the operation]] to stop Heta and Jadus' plans. As the battle in space ensued, a task force of the Alliance Commander, Lana Beniko and Theron Shan was deployed onto the surface of the planet, helping Sa'har against Farr and killing him. The Alliance trio then managed to destroy the power droid that was holding up a barrier around the fortress, which allowed the Mandalorian forces to land as well. Noticing the shield disappearing, Heta blamed it first on the technicians repairing the control panel, but then contacted [[Darz Varad]], a warrior who was deeper in the fortress to report a status update. He responded the fortress was under attack, but was cut off as Shae Vizsla's forces stabbed him through the back.[^Legacy-Reborn-2]
 
 Unbeknowst to Heta, Shae, her forces and Darth Malgus had already entered the fortress before the Alliance's attack. The Mandalore then mocked Heta through Darz's comm on his wrist and told her she's coming for the Field Marshal. This shocked Kol greatly, which prompted her to throw insults and threats at Vizsla, but the Mandalorian simply walked away from Darz's body, dismissing Heta's rant. Shae then ordered her team to split up and kill any Hidden Chain warrior they see, but to leave Heta for her. Heta then went on to throw some more insults at her by herself, before noticing an [[Naga Sadow's Fortress Blade|ancient black sword]] on a rack near the machine. As she approached it, ancient Sith voices started speaking to her and as she picked it up, the weapon started brimming with energy, much to her delight. She took off to confront Shae and as they watched it happen, Jadus and Rivix didn't stop her, disregarding her and instead focusing on their plans.[^Legacy-Reborn-2]
 
@@ -246,7 +246,7 @@ Heta Kol first appeared in *[[Star Wars - The Old Republic - Onslaught|Star Wars
 
 ## Notes and references
 
-| [^Death-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.9: Legacy Reborn, released in [[2026]], take place around 3621 BBY. However, main story events take place around [[3622 BBY]] per additional reasoning here.
+| [^Death-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.9: Legacy Reborn, released in [[2026]], take place around [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here.
 [^Legacy-Reborn-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
 [^Spirit-of-Vengeance-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Flashpoint: "Spirit of Vengeance"
 [^battle-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Showdown on Ruhnuk" on [[Ruhnuk]]
@@ -267,3 +267,7 @@ Heta Kol first appeared in *[[Star Wars - The Old Republic - Onslaught|Star Wars
 [^Change3-19]: [Heta Kol: Old Voice & Armor V.S. New Voice & Armor (SWTOR)](https://www.youtube.com/watch?v=XSsSi__OA5w) on the [StrangeGaming](https://www.youtube.com/channel/UChoBtMa-ICWhbqwfPO0QrdQ) [YouTube channel](https://www.youtube.com/channel/UChoBtMa-ICWhbqwfPO0QrdQ) ([backup link](https://web.archive.org/web/20220519113301/https://www.youtube.com/watch?v=XSsSi__OA5w))
 [^Voice-20]: [[Melissa Medina]] ([@melissamedinavo](https://twitter.com/melissamedinavo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/melissamedinavo/status/1494422049435144202)): "I'M MADE FOR SPACE!\<br>I'm officially part of the STAR WARS UNIVERSE as the badass Mandalorian Field Marshal Heta Kol in the latest @SWTOR. Find me in the Spirit of Vengeance storyline & elsewhere, defeat me if you can!\<br>Thank you Darragh & everyone @bioware!" ([backup link](https://web.archive.org/web/20220219130118/https://twitter.com/melissamedinavo/status/1494422049435144202)) |
 | --- |
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Heta_Kol)

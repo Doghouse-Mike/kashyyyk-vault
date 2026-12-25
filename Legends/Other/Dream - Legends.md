@@ -3,8 +3,8 @@ title: "Dream/Legends"
 aliases:
   - "Dream/Legends"
 source: "https://starwars.fandom.com/wiki/Dream/Legends"
-revision: 15799373
-archived: 2026-12-02
+revision: 15907882
+archived: 2026-12-25
 categories:
   - "[[Category - Biological phenomena]]"
   - "[[Category - Legends articles]]"
@@ -79,6 +79,7 @@ Upon entering the [[Jedi Order - Legends|Jedi Order]] to begin his path to Knigh
 - [[1996 Topps Star Wars - Shadows of the Empire|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Leia's Recurring Nightmare](https://www.rebelscum.com/photo.asp?image=/sote/soteTC002.jpg)  ([backup link](https://web.archive.org/web/20160410225038/https://www.rebelscum.com/photo.asp?image=/sote/soteTC002.jpg))
 - *[[Star Wars - The Art of the Brothers Hildebrandt|Star Wars: The Art of the Brothers Hildebrandt]]*
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]]
+- *[[Living Force Campaign Guide]]* (as nightmare)
 - *[[Star Wars Trading Card Game]]* — *[[Attack of the Clones (TCG)|Attack of the Clones]]* Card: [Anakin Skywalker (A)](https://swtcg.com/Content/Images/Cards/AOTC/Anakin_Skywalker_A.webp?v=2)  ([backup link](https://web.archive.org/web/20201116174451/https://swtcg.com/Content/Images/Cards/AOTC/Anakin_Skywalker_A.webp?v=2))
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - *[[Star Wars Art - Visions|Star Wars Art: Visions]]*

@@ -4,8 +4,8 @@ aliases:
   - "Battle of Mon Calamari (Clone Wars)/Legends"
   - "Mission to Mon Calamari"
 source: "https://starwars.fandom.com/wiki/Battle_of_Mon_Calamari_(Clone_Wars)/Legends"
-revision: 15824393
-archived: 2026-12-02
+revision: 15909038
+archived: 2026-12-25
 categories:
   - "[[Category - Battles of Dac]]"
   - "[[Category - Battles of the Clone Wars]]"
@@ -129,6 +129,7 @@ Battle of Mon Calamari
 
    "[[Blood-Feud - Warriors of the Deep!|Blood-Feud: Warriors of the Deep!]]" — [[Star Wars Insider 129|*Star Wars Insider* 129]] (reprinted in [[Star Wars - Aliens, Creatures, and Droids|Aliens, Creatures, and Droids]])
 - [[The Official Star Wars Fact File Part 6|*The Official Star Wars Fact File Part* 6]] 22 BBY 75-80: Dark Side Influence
+- ["Water War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/water-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232305/https://www.starwars.com/series/clone-wars/water-war-episode-guide)) (Indirect mention only)
 - *[[Strongholds of Resistance]]*
 
 ![Fisto battles the Moappa.|200](https://static.wikia.nocookie.net/starwars/images/b/b0/MoappaFisto.jpg/revision/latest/scale-to-width-down/800)

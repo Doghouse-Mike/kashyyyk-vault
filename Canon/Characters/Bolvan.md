@@ -1,8 +1,8 @@
 ---
 title: "Bolvan"
 source: "https://starwars.fandom.com/wiki/Bolvan"
-revision: 15880894
-archived: 2026-12-02
+revision: 15906680
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

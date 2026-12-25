@@ -3,11 +3,11 @@ title: "Republic officer"
 aliases:
   - "Republic Officer"
 source: "https://starwars.fandom.com/wiki/Republic_officer"
-revision: 15717308
-archived: 2026-12-03
+revision: 15907116
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic]]"
+  - "[[Category - Galactic Republic military specializations]]"
 counterpart: "[[Republic officer - Legends]]"
 government:
   - "Galactic Republic"
@@ -66,10 +66,8 @@ However, in the aftermath of the Clone Wars and the subsequent [[Imperial Era|ri
 ## Sources
 
 - ["Storm Over Ryloth" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/storm-over-ryloth-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310030022/https://www.starwars.com/series/clone-wars/storm-over-ryloth-episode-guide))
-
-   [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-
-   [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct) (First identified as Republic officer)
+- [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
+- [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct) (First identified as Republic officer)
 - *[[Rise of the Separatists]]*
 - [Admiral Coburn](https://www.starwars.com/databank/admiral-coburn) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714230013/https://www.starwars.com/databank/admiral-coburn))
 - [Admiral Kilian](https://www.starwars.com/databank/admiral-kilian) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714230043/https://www.starwars.com/databank/admiral-kilian))
@@ -108,4 +106,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Cumhuriyet_subay%C4%B1)
 
 - Related categories:
-- Galactic Republic military officers
+- [[Category - Galactic Republic military officers|Galactic Republic military officers]]

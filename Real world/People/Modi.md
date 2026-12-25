@@ -1,8 +1,8 @@
 ---
 title: "Modi"
 source: "https://starwars.fandom.com/wiki/Modi"
-revision: 15878899
-archived: 2026-12-02
+revision: 15907441
+archived: 2026-12-25
 categories:
   - "[[Category - Reference work artists]]"
 kind: "People"
@@ -22,7 +22,9 @@ tags:
 > ―[[Jason Fry]]
 >
 
-**Modi** is one of the artists involved in *[[The Essential Atlas]]*. Modi was initially notable in *[[Star Wars]]* fandom for maps of [[The galaxy - Legends|the galaxy]] created and hosted at starwarsatlas.uw.hu. Originally, Modi was going to prepare draft maps for the *Atlas* that would be turned into finished products by professional artists; however, given the high quality of the maps prepared, [[Del Rey]] eventually decided to have him create the finished products.[^JCF-2]
+**Modi** is a [Hungarian](https://en.wikipedia.org/wiki/Hungary)-born *Star Wars* artist who was involved in the production of *[[The Essential Atlas]]*.
+
+Modi became notable in *[[Star Wars]]* fandom for maps of [[The galaxy - Legends|the galaxy]] he created and hosted at [starwarsatlas.uw.hu](https://web.archive.org/web/20080730081048if_/http://starwarsatlas.uw.hu:80/). Owing to his reputation, Modi was approached to prepare draft maps for *The Essential Atlas*. It was originally planned that these would be turned into finished products by professional artists; however, given the high quality of the maps prepared, [[Del Rey]] eventually decided to have Modi create the finished products.[^JCF-2] Modi was subsequently involved in the production of supplementary online maps for *The Essential Atlas*, as well as *[[The Essential Guide to Warfare]]*.[^TEGtW-1]
 
 ## Works
 

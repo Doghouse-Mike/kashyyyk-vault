@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (325)
+## Pages in this category (326)
 
 - [[Arena Treats]]
 - [[Baked dru'un slices in fish sauce]]
@@ -306,6 +306,7 @@ In other languages
 - [[Slaur roe]]
 - [[Slide]]
 - [[Slime - Legends|Slime/Legends]]
+- [[Smoked sea leaves]]
 - [[Snak-pod]]
 - [[Snow cone]]
 - [[SoroSuub Stimchew]]

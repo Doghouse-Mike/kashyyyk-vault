@@ -5,8 +5,8 @@ aliases:
   - "SPFX: The Empire Strikes Back"
   - "SPFX: The Making of the Empire Strikes Back"
 source: "https://starwars.fandom.com/wiki/SP_FX:_The_Empire_Strikes_Back"
-revision: 15641504
-archived: 2026-12-03
+revision: 15908067
+archived: 2026-12-25
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Television documentaries]]"
@@ -103,13 +103,82 @@ Japan Laserdisc cover (1995)
 
 Cast
 
-| Starring - [[Mark Hamill]] |
+| - Starring - [[Mark Hamill]] |
 | --- |
 
 Crew
 
 | - Produced by [[Robert Guenette]], Richard Shickel - Written by Richard Shickel - Directed by Robert Guenette - Associate Producers - [[Miki Herman]], Peter Wood - European Location Footage - Michael Parbot - Camera - Michael Parbot, Gil Hubbs, Erik Daarstad - Additional Photography - [[Rick Fichter]], Bruce Hepler, Gilbert Loreaux, [[Dennis Muren]], Eric Pittard, Howard Stein, [[Jim Veilleux]], Joan Weideman - Music - [[John Williams]] - Orchestration - [[Herbert W. Spencer]] - Incidental Music - William Loose, Jack Tillar - Music Editing - Neiman-Tillar Associates - Film Editor - Peter Wood - Assistant Film Editor - Bruce Hepler - Film Researcher - Frances Guenette - Production Manager - Bob Stein - Sound - [[Richard Burrow]], Thierry Benizeau, Gerard Lamps, Marita Murphy, Michael Denecke - Sound Effects Editors - Richard Burrow, Theresa Eckton, [[John Benson]] - Sound Re-Recording - Ryder Sound Services, Inc. - Production Executive - Alan Goland |
 | --- |
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Ponda Baba - Legends\|Ponda Baba]] - [[Braconnor Bakiska - Legends\|Braconnor Bakiska]] - [[Boelo]] - [[Danz Borin - Legends\|Danz Borin]] - [[C-3PO - Legends\|C-3PO]] - [[Lando Calrissian - Legends\|Lando Calrissian]] - [[Chewbacca - Legends\|Chewbacca]] - [[Hem Dazon - Legends\|Hem Dazon]] - [[Karoly D'ulin]] - [[Shada D'ukal]] - [[Cornelius Evazan - Legends\|Cornelius Evazan]] - [[Dannik Jerriko]] - [[Nabrun Leids - Legends\|Nabrun Leids]] - [[Kabe - Legends\|Kabe]] - [[Hrchek Kal Fas - Legends\|Hrchek Kal Fas]] - [[Sai'torr Kal Fas - Legends\|Sai'torr Kal Fas]] - [[Kitik Keed'kak]] - [[Pons Limbic - Legends\|Pons Limbic]] - [[Yerka Mig]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[R2-D2 - Legends\|R2-D2]] - [[Rycar Ryjerd - Legends\|Rycar Ryjerd]] - [[Arleil Schous - Legends\|Arleil Schous]] - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Feltipern Trevagg - Legends\|Feltipern Trevagg]] - [[Unidentified henchman (Tatooine)\|Unidentified henchman]] - [[Unidentified moisture farmer (Mos Eisley)\|Unidentified moisture farmer]] - [[Unidentified tauntaun]] - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Maximilian Veers - Legends\|Maximilian Veers]] - [[Bom Vimdin - Legends\|Bom Vimdin]] - [[Wuher - Legends\|Wuher]] - [[Yoda - Legends\|Yoda]] |
+| --- |
+
+Organisms
+
+| - [[Tauntaun - Legends\|Tauntaun]] - [[Wampa - Legends\|Wampa]] |
+| --- |
+
+Droid models
+
+| - [[Droid - Legends\|Droid]]   - [[Class five droid - Legends\|Class five droid]]     - [[MSE-series]]   - [[Class three droid - Legends\|Class three droid]]     - [[Protocol droid - Legends\|Protocol droid]]       - [[3PO-series protocol droid - Legends\|3PO-series protocol droid]]   - [[Class two droid - Legends\|Class two droid]]     - [[Maintenance droid - Legends\|Maintenance droid]]       - [[Astromech droid - Legends\|Astromech droid]]         - [[R-series - Legends\|R-series]]           - [[R2-series astromech droid - Legends\|R2-series astromech droid]]     - [[Probe droid - Legends\|Probe droid]]       - [[Viper probe droid - Legends\|Viper probe droid]] |
+| --- |
+
+Locations
+
+| - [[Bespin - Legends\|Bespin]] - [[Dagobah - Legends\|Dagobah]] - [[Hoth - Legends\|Hoth]] |
+| --- |
+
+Organizations and titles
+
+| - [[Galactic Empire - Legends\|Galactic Empire]] - [[Stormtrooper - Legends\|Stormtrooper]] |
+| --- |
+
+Sentient species
+
+| - [[Advozse - Legends\|Advozse]] - [[Anzat (species)\|Anzat]] - [[Aqualish - Legends\|Aqualish]]   - [[Quara - Legends\|Quara]] - [[Arcona - Legends\|Arcona]] - [[Bimm - Legends\|Bimm]] - [[Bith - Legends\|Bith]] - [[Chadra-Fan - Legends\|Chadra-Fan]] - [[Defel - Legends\|Defel]] - [[Gotal - Legends\|Gotal]] - [[H'nemthe - Legends\|H'nemthe]] - [[Human - Legends\|Human]] - [[Jawa - Legends\|Jawa]] - [[Morseerian - Legends\|Morseerian]] - [[Saurin - Legends\|Saurin]] - [[Siniteen - Legends\|Siniteen]] - [[Stennes Shifter - Legends\|Stennes Shifter]] - [[Wookiee - Legends\|Wookiee]] - [[Yam'rii - Legends\|Yam'rii]] - [[Yoda's species - Legends\|Yoda's species]] |
+| --- |
+
+Vehicles and vessels
+
+| - [[All Terrain Armored Transport - Legends\|All Terrain Armored Transport]] - [[Starfighter - Legends\|Starfighter]]   - [[T-65B X-wing starfighter - Legends\|T-65B X-wing starfighter]]   - [[TIE - ln space superiority starfighter - Legends\|TIE/ln space superiority starfighter]] |
+| --- |
+
+Miscellanea
+
+| - [[Atmosphere - Legends\|Atmosphere]] - [[Clothing - Legends\|Clothing]]   - [[Bandolier - Legends\|Bandolier]]   - [[Goggles - Legends\|Goggles]]   - [[Hat - Legends\|Hat]] - [[Cyborg - Legends\|Cyborg]] - [[Hair - Legends\|Hair]] - [[Realspace - Legends\|Realspace]] - [[Sentience - Legends\|Sentience]] - [[Species - Legends\|Species]]   - [[Mammal - Legends\|Mammal]]   - [[Reptile - Legends\|Reptile]]     - [[Reptomammal - Legends\|Reptomammal]] - [[Star - Legends\|Star]] |
+| --- |
+
+### Out of universe appearances
+
+**By type** 
+
+| People | Locations | Organizations | Media | Miscellanea |
+| --- | --- | --- | --- | --- |
+
+People
+
+| - [[Rick Baker]] - [[Francis Batsoni]] - [[Chris Bunn]] - [[Ted Burnett]] - [[Alfie Curtis]] - [[Anthony Daniels]] - [[Richard Edlund]] - [[Kim Falkinburg]] - [[Carrie Fisher]] - [[Harrison Ford]] - [[Barbara Frankland]] - [[Stuart Freeborn]] - [[Julian Glover]] - [[Barry Gnome]] - [[Laurie Goode]] - [[Mark Hamill]] - [[Christine Hewett]] - [[Tommy Ilsley]] - [[Brian Johnson]] - [[James Earl Jones]] - [[Irvin Kershner]] - [[George Lucas]] - [[Peter Mayhew]] - [[Penny McCarthy]] - [[Jibralta Merrill]] - [[Dennis Muren]] - [[Frank Oz]] - [[Marcus Powell]] - [[Angela Staines]] - [[Roy Staite]] - [[George Stock]] - [[Ron Tarr]] - [[Phil Tippett]] - [[Diana Sadley Way]] - [[Des Webb]] - [[Billy Dee Williams]] |
+| --- |
+
+Locations
+
+| [[Shepperton Studios]] |
+| --- |
+
+\
+
+\
 
 ## Sources
 

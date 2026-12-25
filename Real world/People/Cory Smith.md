@@ -1,8 +1,8 @@
 ---
 title: "Cory Smith"
 source: "https://starwars.fandom.com/wiki/Cory_Smith"
-revision: 14231484
-archived: 2026-12-02
+revision: 15908502
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -26,3 +26,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Cory_Smith)
+- [français](https://starwars.fandom.com/fr/wiki/Cory_Smith)

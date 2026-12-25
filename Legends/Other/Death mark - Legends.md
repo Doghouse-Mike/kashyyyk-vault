@@ -5,8 +5,8 @@ aliases:
   - "Death-mark"
   - "Deathmark"
 source: "https://starwars.fandom.com/wiki/Death_mark/Legends"
-revision: 15875323
-archived: 2026-12-02
+revision: 15907610
+archived: 2026-12-25
 categories:
   - "[[Category - Death]]"
   - "[[Category - Legends articles]]"
@@ -84,6 +84,7 @@ Death marks imposed by the Empire were meant to be a matter of public record and
 - *[[Shadows of the Empire Sourcebook]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Hoth Limited]]* Card: [Death Mark](https://res.starwarsccg.org/cardlists/images/starwars/Hoth-Dark/large/deathmark.gif) ([backup link](https://web.archive.org/web/20220801192701/https://res.starwarsccg.org/cardlists/images/starwars/Hoth-Dark/large/deathmark.gif))
 - *[[The Thrawn Trilogy Sourcebook]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Rebellion Era Sourcebook]]*
 - *[[Star Wars Trading Card Game]]* — *[[The Empire Strikes Back (TCG)|The Empire Strikes Back]]* Card: [Death Mark](https://swtcg.com/Content/Images/Cards/ESB/Death_Mark.webp?v=2)  ([backup link](https://web.archive.org/web/20220610003631/https://swtcg.com/Content/Images/Cards/ESB/Death_Mark.webp?v=2))
 
@@ -108,4 +109,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Marca_de_la_muerte)
 
 - Related categories:
-- Bounty hunters
+- [[Category - Bounty hunters|Bounty hunters]]

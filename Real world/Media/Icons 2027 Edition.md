@@ -1,8 +1,8 @@
 ---
 title: "Icons 2027 Edition"
 source: "https://starwars.fandom.com/wiki/Icons_2027_Edition"
-revision: 15895804
-archived: 2026-12-21
+revision: 15906952
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -28,16 +28,59 @@ tags:
 
 ### Cover gallery
 
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/9/94/Icons2027EditionLogo.png/revision/latest/scale-to-width-down/800)
+
+Logo
+
 ![Key art by Johnny Morrow|185](https://static.wikia.nocookie.net/starwars/images/d/d8/SWU-Icons2027-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art by Johnny Morrow
 
-![Isolated Ahsoka Tano key art by Johnny Morrow|185](https://static.wikia.nocookie.net/starwars/images/1/14/AhsokaTano-Icons2027KeyArt.png/revision/latest/scale-to-width-down/800)
+![Key art alternate layout|185](https://static.wikia.nocookie.net/starwars/images/6/68/IC27-KeyArt-banner.png/revision/latest/scale-to-width-down/800)
 
-> [!quote] Image text
-> Isolated Ahsoka Tano key art by Johnny Morrow
+Key art alternate layout
 
-Isolated [[Ahsoka Tano]] key art by Johnny Morrow
+![Ahsoka Tano key art by Johnny Morrow|185](https://static.wikia.nocookie.net/starwars/images/1/14/AhsokaTano-Icons2027KeyArt.png/revision/latest/scale-to-width-down/800)
+
+[[Ahsoka Tano]] key art by Johnny Morrow
+
+![Boba Fett key art by Johnny Morrow|185](https://static.wikia.nocookie.net/starwars/images/9/9a/BobaFett-Icons2027.png/revision/latest/scale-to-width-down/800)
+
+[[Boba Fett]] key art by Johnny Morrow
+
+![Lightsaber duel key art|185](https://static.wikia.nocookie.net/starwars/images/c/c6/Icons-KylovsReyArt.png/revision/latest/scale-to-width-down/800)
+
+[[Lightsaber duel]] key art
+
+![Character key art banner|185](https://static.wikia.nocookie.net/starwars/images/c/c5/IC27-KeyArt-CharacterBanner.png/revision/latest/scale-to-width-down/800)
+
+Character key art banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/b/b8/IC27-Icons2027Edition-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/e/e4/IC27-Icons2027Edition-banner.png/revision/latest/scale-to-width-down/800)
+
+Banner
+
+### Content gallery
+
+![Starter box|185](https://static.wikia.nocookie.net/starwars/images/0/06/IC27-StarterBox.png/revision/latest/scale-to-width-down/800)
+
+Starter box
+
+![Starter box contents|185](https://static.wikia.nocookie.net/starwars/images/4/48/IC27-StarterBox-contents.png/revision/latest/scale-to-width-down/800)
+
+Starter box contents
+
+![Leader cards|185](https://static.wikia.nocookie.net/starwars/images/4/41/IC27-LeaderCards.png/revision/latest/scale-to-width-down/800)
+
+Leader cards
+
+![Booster packs|185](https://static.wikia.nocookie.net/starwars/images/1/1c/IC27-BoosterPacks.png/revision/latest/scale-to-width-down/800)
+
+Booster packs
 
 ## Appearances
 

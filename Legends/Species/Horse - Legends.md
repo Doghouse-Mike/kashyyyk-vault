@@ -8,8 +8,8 @@ aliases:
   - "Ewok pony"
   - "Shiva steed"
 source: "https://starwars.fandom.com/wiki/Horse/Legends"
-revision: 15801598
-archived: 2026-12-02
+revision: 15908170
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of Dathomir]]"
   - "[[Category - Creatures of Endor]]"
@@ -71,7 +71,7 @@ Horses could be domesticated so that people could ride them,[^WoSW-1] or to carr
 
 A pulga carrying a basket with [[Cindel Towani]] inside.
 
-Ponies were introduced to [[Endor - Legends|Endor]] by earlier [[Human - Legends|Human]] scouting parties.[^Inside-the-Worlds-of-Star-Wars-Trilogy-15] "Ewok ponies" run wild in the open woodlands and plains of Endor, but were also kept as transport animals by the Ewoks.[^WoSW-1] They mainly used small gaupas to ride, but also used large pulgas for heavier loads.[^CCEA-2] Ponies were not eaten by the [[Condor dragon - Legends|condor dragon]], which found them unpalatable. While larger dragons were known to snatch Ewoks off pony hacks, a mounted Ewok had a better chance of escape, as most would perceive pony and rider as one beast and too heavy to lift.[^WoSW-1]
+Ponies were introduced to [[Endor - Legends|Endor]] by earlier [[Human - Legends|Human]] scouting parties.[^Inside-the-Worlds-of-Star-Wars-Trilogy-15] "Ewok ponies" run wild in the open woodlands and plains of Endor, but were also kept as transport animals by the Ewoks.[^WoSW-1] They mainly used small gaupas to ride, but also used large pulgas for heavier loads.[^CCEA-2] Ponies were not eaten by the [[Condor dragon - Legends|condor dragon]], which found them unpalatable. While larger dragons were known to snatch Ewoks off pony backs, a mounted Ewok had a better chance of escape, as most would perceive pony and rider as one beast and too heavy to lift.[^WoSW-1]
 
 ![Equines on|250](https://static.wikia.nocookie.net/starwars/images/7/70/Protocol_Offensive_Horse.jpg/revision/latest/scale-to-width-down/800)
 

@@ -23,7 +23,6 @@ In other languages
 ## Pages in this category (402)
 
 - [[A'Shar Farless]]
-- [[Aemon Gremm]]
 - [[Alala Ninbiri]]
 - [[Alethios]]
 - [[Alexsandr Kallus]]
@@ -157,6 +156,7 @@ In other languages
 - [[Jiprin Kosh]]
 - [[Jod Na Nawood]]
 - [[Jode]]
+- [[John Comfield]]
 - [[Jonas Carper]]
 - [[Jonus]]
 - [[Joshi]]

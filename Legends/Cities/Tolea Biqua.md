@@ -5,8 +5,8 @@ aliases:
   - "Tolea"
   - "Torlea Biqua"
 source: "https://starwars.fandom.com/wiki/Tolea_Biqua"
-revision: 15807131
-archived: 2026-12-03
+revision: 15908941
+archived: 2026-12-25
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Genarius locations]]"
@@ -22,7 +22,7 @@ tags:
 > | **Location information** | |
 > | Celestial body | [[Genarius]] |
 
-**Tolea Biqua**, sometimes known as **TB**,[^POB-1] was a floating city on [[Genarius]], considered the twin city of [[Varna Biqua]], and built at the direction of [[Crime lord - Legends|crime lord]] [[Riboga]] the [[Hutt - Legends|Hutt]]. Unlike the uniformity of other Genariusan floating cities like [[Ipsus]], Tolea Biqua was disheveled and disorganized. It was a conglomeration of clashing building styles laid out without a clear plan. Surfaces were brightly painted in primary colors, and neon tubes were frequent. From a distance, it looked beautiful, but the illusion did not hold up long when approached.[^LFC-2]
+**Tolea Biqua**, sometimes known as **TB**,[^POB-1] was a [[Floating city (2)|floating city]] on [[Genarius]], considered the twin [[City - Legends|city]] of [[Varna Biqua]], and built at the direction of [[Crime lord - Legends|crime lord]] [[Riboga]] the [[Hutt - Legends|Hutt]]. Unlike the uniformity of other Genariusan floating cities like [[Ipsus]], Tolea Biqua was disheveled and disorganized. It was a conglomeration of clashing building styles laid out without a clear plan. Surfaces were brightly painted in primary colors, and neon tubes were frequent. From a distance, it looked beautiful, but the illusion did not hold up long when approached.[^LFC-2]
 
 Tolea Biqua's radiation shields were designed to absorb and use the radiation of the [[Planet - Legends|planet's]] storms to power the city's bright lights. Without the power absorbed from the storms, in a week Tolea Biqua would use up [[Power cell - Legends|power cells]] which could power a full-sized freighter for a year.[^LFC-2]
 

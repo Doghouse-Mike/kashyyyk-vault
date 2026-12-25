@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (124)
+## Pages in this category (126)
 
 - [[Adi Gallia's second lightsaber - Legends|Adi Gallia's second lightsaber/Legends]]
 - [[Agen Kolar's lightsaber]]
@@ -43,6 +43,7 @@ In other languages
 - [[Bultar Swan's lightsaber - Legends|Bultar Swan's lightsaber/Legends]]
 - [[Cam's lightsaber]]
 - [[Category - Light green lightsabers|Category:Light green lightsabers]]
+- [[Category - Turquoise lightsabers|Category:Turquoise lightsabers]]
 - [[Category - Yellow-green lightsabers|Category:Yellow-green lightsabers]]
 - [[Cere Junda's lightsaber]]
 - [[Char-Ryl-Roy's lightsaber]]
@@ -91,6 +92,7 @@ In other languages
 - [[Lah Kara's lightsaber]]
 - [[Leebon's lightsaber]]
 - [[Leia's lightsaber - Legends|Leia's lightsaber/Legends]]
+- [[Lokan's lightsaber]]
 - [[Lorana Jinzler's lightsaber]]
 - [[Luke Skywalker's green lightsaber]]
 - [[Luke Skywalker's green lightsaber - Legends|Luke Skywalker's green lightsaber/Legends]]

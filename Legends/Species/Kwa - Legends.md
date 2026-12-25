@@ -3,8 +3,8 @@ title: "Kwa/Legends"
 aliases:
   - "Kwa/Legends"
 source: "https://starwars.fandom.com/wiki/Kwa/Legends"
-revision: 15775457
-archived: 2026-12-02
+revision: 15907960
+archived: 2026-12-25
 categories:
   - "[[Category - Client species of the Celestials]]"
   - "[[Category - Extinct sentient species]]"
@@ -136,8 +136,9 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Kwa)
 - [español](https://starwars.fandom.com/es/wiki/Kwa)
+- [français](https://starwars.fandom.com/fr/wiki/Kwa)
 - [italiano](https://starwars.fandom.com/it/wiki/Kwa)
 - [português](https://starwars.fandom.com/pt/wiki/Kwa)
 
 - Related categories:
-- Kwa
+- [[Category - Kwa|Kwa]]

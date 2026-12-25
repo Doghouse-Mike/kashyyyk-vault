@@ -1,8 +1,8 @@
 ---
 title: "Clayton Cowles"
 source: "https://starwars.fandom.com/wiki/Clayton_Cowles"
-revision: 15868146
-archived: 2026-12-02
+revision: 15908356
+archived: 2026-12-25
 categories:
   - "[[Category - Comic book letterers]]"
 kind: "People"
@@ -67,3 +67,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Clayton_Cowles)
+- [français](https://starwars.fandom.com/fr/wiki/Clayton_Cowles)

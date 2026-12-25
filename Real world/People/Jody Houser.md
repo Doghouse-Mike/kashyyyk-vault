@@ -1,8 +1,8 @@
 ---
 title: "Jody Houser"
 source: "https://starwars.fandom.com/wiki/Jody_Houser"
-revision: 15581620
-archived: 2026-12-02
+revision: 15908499
+archived: 2026-12-25
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -99,6 +99,7 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Jody_Houser)
 - [español](https://starwars.fandom.com/es/wiki/Jody_Houser)
+- [français](https://starwars.fandom.com/fr/wiki/Jody_Houser)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AF%E1%83%9D%E1%83%93%E1%83%98_%E1%83%B0%E1%83%90%E1%83%A3%E1%83%A1%E1%83%94%E1%83%A0%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%A7%E3%83%87%E3%82%A3%E3%83%BC%E3%83%BB%E3%83%8F%E3%82%A6%E3%82%B6%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/Jody_Houser)

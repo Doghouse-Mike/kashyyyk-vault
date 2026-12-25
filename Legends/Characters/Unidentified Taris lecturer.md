@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Taris lecturer"
 source: "https://starwars.fandom.com/wiki/Unidentified_Taris_lecturer"
-revision: 15905752
-archived: 2026-12-21
+revision: 15907080
+archived: 2026-12-25
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -34,7 +34,7 @@ tags:
 
 Around [[3964 BBY]],[^Knights-2-Date-3] a [[Human - Legends|Human]] **lecturer** spoke to a group of [[Engineer - Legends|civil engineering]] students in a building on [[Taris - Legends|Taris]],[^Knights-2-1] a [[Planet - Legends|planet]] located in the [[Outer Rim Territories - Legends|Outer Rim]].[^Knights-0-4] During his lecture,[^Faraway-Knights-2-2] the Human detailed the benefits of the [[DX-300 traffic package]], a tool used by civil engineers to regulate traffic. He went on to state the DX-300 eliminated the chaos with traffic regulation that he previously had to deal. The lecturer to dive for cover, when his talk was interrupted by [[Padawan - Legends|Jedi Padawan]] [[Zayne Carrick]] crashing his [[Airspeeder - Legends|airspeeder]] into the building.[^Knights-2-1]
 
-During the incident the lecturer wore a [[Color - Legends|purple]] [[Robe - Legends|robe]] over a black [[Shirt|shirt]] with a white collar as well as a pair of red [[Spectacles|spectacles]]. He had light skin, [[Color - Legends|grey]] [[Hair - Legends|hair]], and blue [[Eye - Legends|eyes]].[^Knights-2-1]
+During the incident the lecturer wore a [[Color - Legends|purple]] [[Robe - Legends|robe]] over a black [[Shirt|shirt]] with a white collar as well as a pair of red [[Spectacles|spectacles]]. He had light skin, grey [[Hair - Legends|hair]], and blue [[Eye - Legends|eyes]].[^Knights-2-1]
 
 ## Behind the scenes
 

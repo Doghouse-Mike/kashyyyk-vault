@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 1"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_1"
-revision: 15889559
-archived: 2026-12-21
+revision: 15909479
+archived: 2026-12-25
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Star Wars/Marvel: Hope Assembles 1
-> ![StarWarsMarvel-HopeAssembles1-RevealCover|250](https://static.wikia.nocookie.net/starwars/images/e/ef/StarWarsMarvel-HopeAssembles1-RevealCover.jpg/revision/latest/scale-to-width-down/800)
+> ![StarWars-Marvel-HopeAssembles-1-Final-Cover|250](https://static.wikia.nocookie.net/starwars/images/1/12/StarWars-Marvel-HopeAssembles-1-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -46,9 +46,13 @@ tags:
 
 ### Cover gallery
 
-![Reveal Main cover by David Marquez|185](https://static.wikia.nocookie.net/starwars/images/e/ef/StarWarsMarvel-HopeAssembles1-RevealCover.jpg/revision/latest/scale-to-width-down/800)
+![Final cover by David Marquez|185](https://static.wikia.nocookie.net/starwars/images/1/12/StarWars-Marvel-HopeAssembles-1-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
 
-Reveal Main cover by [[David Marquez]]
+Final cover by [[David Marquez]]
+
+![Reveal cover by David Marquez|185](https://static.wikia.nocookie.net/starwars/images/e/ef/StarWarsMarvel-HopeAssembles1-RevealCover.jpg/revision/latest/scale-to-width-down/800)
+
+Reveal cover by David Marquez
 
 ![Reveal Alliance variant cover by Alex Ross|185](https://static.wikia.nocookie.net/starwars/images/e/ef/StarWarsMarvel-HopeAssembles1-RevealVariant-Ross.jpg/revision/latest/scale-to-width-down/800)
 
@@ -88,7 +92,7 @@ Reveal Retro variant cover by [[Dan Jurgens]]
 
 Characters
 
-| - [[C-3PO]][^Marvel2-3] - Doctor Doom[^Marvel-2] - [[Greedo]][^Marvel2-3] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Marvel3-4] - [[Peter Parker]] "Spider-Man"[^Marvel-2] - [[R2-D2]][^Marvel2-3] - Steve Rogers "Captain America"[^Marvel3-4] - [[Luke Skywalker]][^Marvel-2] - [[Han Solo]][^Marvel-2] - [[Wilhuff Tarkin]][^Marvel2-3] - Tony Stark "Iron Man"[^Marvel3-4] - [[Anakin Skywalker\|Darth Vader]][^Marvel2-3] - Johnny Storm "Human Torch"[^Book-of-Boba-Fett-4-5] - T'Challa "Black Panther"[^Book-of-Boba-Fett-4-5] - Ben Grimm "Thing"[^Book-of-Boba-Fett-4-5] - Sue Storm "Invisible Woman"[^Book-of-Boba-Fett-4-5] - Thor Odinson[^Book-of-Boba-Fett-4-5] - Natasha Romanoff "Black Widow"[^Book-of-Boba-Fett-4-5] |
+| - [[C-3PO]][^Marvel2-3] - Doctor Doom[^Marvel-2] - [[Greedo]][^Marvel2-3] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Marvel3-4] - [[Peter Parker]] "Spider-Man"[^Marvel-2] - [[R2-D2]][^Marvel2-3] - Steve Rogers "Captain America"[^Marvel3-4] - [[Luke Skywalker]][^Marvel-2] - [[Han Solo]][^Marvel-2] - [[Wilhuff Tarkin]][^Marvel2-3] - [[Tony (disambiguation)\|Tony]] "Iron Man"[^Marvel3-4] - [[Anakin Skywalker\|Darth Vader]][^Marvel2-3] |
 | --- |
 
 Droid models
@@ -143,7 +147,6 @@ Miscellanea
 [^Marvel-2]: [Star Wars/Marvel: Hope Assembles (2027) #1](https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261031204544/https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1))
 [^Marvel2-3]: [The 'Star Wars' and Marvel Universes Collide in 'Hope Assembles' Comic Series](https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20260813112151/https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027))
 [^Marvel3-4]: [Kevin Smith Confirms Captain America Doesn't Know Star Wars](https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261120192458/https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview))
-[^Book-of-Boba-Fett-4-5]: [[The Book of Boba Fett 4|*The Book of Boba Fett* 4]]
 
 ## External links
 

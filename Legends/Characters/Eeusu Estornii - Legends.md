@@ -5,8 +5,8 @@ aliases:
   - "Ecusu Estornii"
   - "Eesu Estornii"
 source: "https://starwars.fandom.com/wiki/Eeusu_Estornii/Legends"
-revision: 15897148
-archived: 2026-12-21
+revision: 15908143
+archived: 2026-12-25
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic senators]]"
@@ -92,6 +92,9 @@ Eeusu Estornii's name was misspelled in the "[[Long Ago, Far Away - Galaxy Fashi
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Prequel Update]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (First pictured)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Best of Hyperspace]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (Picture only)
 - *[[The Making of Star Wars Revenge of the Sith]]* (as Senator Jacquito)
 - *[[Ultimate Missions - Revenge of the Sith|Ultimate Missions: Revenge of the Sith]]* (Picture only)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Eeusu Estornii)

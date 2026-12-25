@@ -3,8 +3,8 @@ title: "Tup"
 aliases:
   - "CT-5385"
 source: "https://starwars.fandom.com/wiki/Tup"
-revision: 15899382
-archived: 2026-12-21
+revision: 15908626
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
@@ -48,7 +48,7 @@ tags:
 > ―Tup, moments before executing General Tiplar
 >
 
-**Tup**, whose [[Clone trooper|clone trooper]] designation was **CT-5385**, was a [[Clone trooper|clone trooper]] who served in the [[501st Legion]] of the [[Grand Army of the Republic]] during the [[Clone Wars]]. Tup was considered a rookie when he began his service under [[Clone Captain]] [[Rex]] at the [[Battle of Umbara]]. He grew close with fellow soldier [[Advanced Recon Commando|ARC trooper]] [[Fives]] during the campaign. When the clones were eventually betrayed by their temporary commander [[Jedi General]] [[Pong Krell]], Tup was instrumental in the capture of the rogue [[Jedi]].
+**Tup**, whose [[Clone trooper|clone trooper]] designation was **CT-5385**, was a [[Clone trooper|clone trooper]] who served in the [[501st Legion]] of the [[Grand Army of the Republic]] during the [[Clone Wars]]. Tup was considered a rookie when he began his service under [[Clone Captain]] [[Rex]] at the [[Battle of Umbara]]. He grew close with fellow [[Soldier|soldier]] [[Advanced Recon Commando|ARC trooper]] [[Fives]] during the campaign. When the clones were eventually betrayed by their temporary commander [[Jedi General]] [[Pong Krell]], Tup was instrumental in the capture of the rogue [[Jedi]].
 
 Tup continued his service in the 501st at the [[Battle of Ringo Vinda]]. However, during the campaign, his [[Behavioral modification biochip|behavioral modification biochip]] malfunctioned as a result of it being damaged by a [[Brain|brain]] [[Tumor|tumor]], resulting in him executing [[Order 66|Clone Protocol 66]] prematurely and killing [[Jedi General]] [[Tiplar]]. He was taken into custody and shipped back to the clone homeworld [[Kamino]]. However, the [[Nu-class attack - transport shuttle|transport]] bringing him back was captured by the [[Confederacy of Independent Systems|Separatists]]. Tup was eventually freed by Jedi General [[Anakin Skywalker]], Rex, and Fives, who saw that he was brought to Kamino.
 

@@ -1,8 +1,8 @@
 ---
 title: "Chelan"
 source: "https://starwars.fandom.com/wiki/Chelan"
-revision: 15815416
-archived: 2026-12-02
+revision: 15908759
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"
@@ -29,7 +29,8 @@ tags:
 
 ## Sources
 
-- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (First mentioned) ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+- *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (Deluxe edition only) (First pictured)
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version) (First identified as Chelan)
 
 ## Notes and references
 

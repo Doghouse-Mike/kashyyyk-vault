@@ -3,13 +3,14 @@ title: "Pondut"
 aliases:
   - "Pondut Station system/Legends"
 source: "https://starwars.fandom.com/wiki/Pondut"
-revision: 15173691
-archived: 2026-12-02
+revision: 15909277
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Shaltin Tunnels]]"
   - "[[Category - Mobile space stations]]"
   - "[[Category - Scientific facilities]]"
+  - "[[Category - Space stations in the Outer Rim Territories]]"
   - "[[Category - XQ Platforms]]"
 counterpart: "[[Pondut Station system]]"
 affiliation:

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified moisture farmer (Mos Eisley)"
 source: "https://starwars.fandom.com/wiki/Unidentified_moisture_farmer_(Mos_Eisley)"
-revision: 15808588
-archived: 2026-12-03
+revision: 15907059
+archived: 2026-12-25
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -31,7 +31,7 @@ A [[Tatooine - Legends|Tatooine]] **[[Moisture farmer - Legends|moisture farmer]
 
 ## Behind the scenes
 
-This moisture farmer first appears in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], portrayed by an uncredited actor, conferring with one of the Tonnika sisters. Many have often identified this moisture farmer as character [[Ariq Joanson]], though [[Leland Chee]] clarified this wasn't Joanson.
+This moisture farmer first appears in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], portrayed by [[Francis Batsoni]][^Meet-SW-2], conferring with one of the Tonnika sisters. Many have often identified this moisture farmer as character [[Ariq Joanson]], though [[Leland Chee]] clarified this wasn't Joanson.
 
 ## Appearances
 
@@ -44,3 +44,4 @@ This moisture farmer first appears in the [[1977]] film [[Star Wars - Episode IV
 ## Notes and references
 
 [^ANH-1]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
+[^Meet-SW-2]: [Meet the Humans from the Mos Eisley Cantina](https://web.archive.org/web/20170706043359/https://www.starwars.com/news/meet-the-humans-from-the-mos-eisley-cantina) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/meet-the-humans-from-the-mos-eisley-cantina) is obsolete)

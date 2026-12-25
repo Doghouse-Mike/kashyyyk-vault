@@ -7,8 +7,8 @@ aliases:
   - "Marvel UK"
   - "Marvel comics"
 source: "https://starwars.fandom.com/wiki/Marvel_Comics"
-revision: 15900601
-archived: 2026-12-21
+revision: 15907016
+archived: 2026-12-25
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -95,6 +95,7 @@ On [[January 3]], [[2014]], an announcement was made that the *Star Wars* comics
 - *[[Star Wars Legends - Legacy Omnibus Vol. 1|Star Wars Legends: Legacy Omnibus Vol. 1]]* (May 2026)
 - *[[Star Wars Legends - The New Republic Omnibus Vol. 3|Star Wars Legends: The New Republic Omnibus Vol. 3]]* (June 2026)
 - *[[Star Wars Legends - The Newspaper Strips Omnibus|Star Wars Legends: The Newspaper Strips Omnibus]]* (July 2026)
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* (December 2026)
 
 ### Canon
 
@@ -189,7 +190,6 @@ On [[January 3]], [[2014]], an announcement was made that the *Star Wars* comics
 
 ### Hardcover
 
-- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* (December 2026)
 - *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]* (January 2027)
 - *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]* (April 2027)
 - *[[Star Wars - A New Hope - 50th Anniversary Deluxe Edition|Star Wars: A New Hope - 50th Anniversary Deluxe Edition]]* (April 2027)

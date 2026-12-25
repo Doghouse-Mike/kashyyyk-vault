@@ -4,11 +4,11 @@ aliases:
   - "General Grievous Halloween Audiocast"
   - "General Grievous Halloween audiocast"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Halloween_Audiocast"
-revision: 14761564
-archived: 2026-12-03
+revision: 15907002
+archived: 2026-12-25
 categories:
   - "[[Category - Hyperspace - The Official Star Wars Fan Club]]"
-  - "[[Category - Podcasts]]"
+  - "[[Category - Official podcasts]]"
 kind: "Battles & Events"
 tags:
   - fandom/starwars

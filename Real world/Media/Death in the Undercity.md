@@ -1,8 +1,8 @@
 ---
 title: "Death in the Undercity"
 source: "https://starwars.fandom.com/wiki/Death_in_the_Undercity"
-revision: 15814960
-archived: 2026-12-02
+revision: 15909036
+archived: 2026-12-25
 categories:
   - "[[Category - 1990 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -103,6 +103,8 @@ Miscellanea
 ## Sources
 
 - [The History of the Quarren](http://www.starwars.com/hyperspace/member/sourcearchive/news20070621.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available)
+- ["Water War" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110916225829/https://www.starwars.com/explore/the-clone-wars/ep401) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep401) is obsolete)
+- ["Water War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/water-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232305/https://www.starwars.com/series/clone-wars/water-war-episode-guide))
 
 ## Notes and references
 

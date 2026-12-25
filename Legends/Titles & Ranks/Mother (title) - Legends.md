@@ -3,8 +3,8 @@ title: "Mother (title)/Legends"
 aliases:
   - "Mother (title)/Legends"
 source: "https://starwars.fandom.com/wiki/Mother_(title)/Legends"
-revision: 15828790
-archived: 2026-12-02
+revision: 15907253
+archived: 2026-12-25
 categories:
   - "[[Category - Dathomirian titles]]"
   - "[[Category - Legends articles]]"
@@ -61,6 +61,7 @@ In the context of the Witches of Dathomir, this title first appeared in [[April]
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]*
 - [A Mother's Memoirs](https://web.archive.org/web/20091016041022/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030102scenario) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030102scenario) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
@@ -68,10 +69,8 @@ In the context of the Witches of Dathomir, this title first appeared in [[April]
    "[[50 Great Reasons to Rewatch Star Wars - The Clone Wars Season Three|50 Great Reasons to Rewatch *Star Wars: The Clone Wars* Season Three]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
-
-   [Mother Talzin](https://web.archive.org/web/20131226051849/http://starwars.com/explore/encyclopedia/characters/mothertalzin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mothertalzin) is defunct)
-
-   [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+- [Mother Talzin](https://web.archive.org/web/20131226051849/http://starwars.com/explore/encyclopedia/characters/mothertalzin) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/mothertalzin) is defunct)
+- [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 
 ## Notes and references
 

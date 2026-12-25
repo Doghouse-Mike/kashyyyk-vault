@@ -5,8 +5,8 @@ aliases:
   - "Battle strike"
   - "Battlestrike"
 source: "https://starwars.fandom.com/wiki/Battlemind"
-revision: 15905157
-archived: 2026-12-21
+revision: 15907931
+archived: 2026-12-25
 categories:
   - "[[Category - Control powers]]"
   - "[[Category - Legends articles]]"
@@ -68,6 +68,7 @@ The most notable practitioner of Battlemind was [[Mace Windu - Legends|Mace Wind
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Duel of the Fates (article)|Duel of the Fates]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- *[[Living Force Campaign Guide]]*
 - [Quinlan Vos: Jedi Without a Past](https://web.archive.org/web/20090826231749/http://www.wizards.com/starwars/article.asp?x=sw20010621b_quinlanvos&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20010621b_quinlanvos&c=rpg) is defunct)
 - *[[The Dark Side Sourcebook]]*
 - *[[Starships of the Galaxy]]*

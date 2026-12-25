@@ -5,8 +5,8 @@ aliases:
   - "Partagaz"
   - "Unidentified Imperial Security Bureau lieutenant"
 source: "https://starwars.fandom.com/wiki/Lio_Partagaz"
-revision: 15890932
-archived: 2026-12-21
+revision: 15907052
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"
@@ -62,7 +62,7 @@ Partagaz served as the ISB board supervisor during a turbulent time in the Empir
 > ―Korali Desler, to Halland Goth on Lio Partagaz
 >
 
-In [[19 BBY]],[^MoEDate-12] the [[Human|human]] [[Gender|male]][^Aldhani-3] Lio Partagaz[^Dawn-Guide-5] was a [[Lieutenant|lieutenant]] within the [[Galactic Empire]]'s [[Imperial Security Bureau]]. The [[ISB Supervisor]] [[Korali Desler]] described him as dedicated, eager, and honored to serve, but inexperienced and unsure what service entailed. Once, Desler questioned Partagz on the purpose of the ISB. Partagaz recited from the operations manual, but Desler stopped him and told him that he was wrong and needed to try again.[^MoE-11]
+In [[19 BBY]],[^MoEDate-12] the [[Human|human]] [[Gender|male]][^Aldhani-3] Lio Partagaz[^Dawn-Guide-5] was a [[Lieutenant|lieutenant]] within the [[Galactic Empire]]'s [[Imperial Security Bureau]]. The [[ISB Supervisor]] [[Korali Desler]] described him as dedicated, eager, and honored to serve, but inexperienced and unsure what service entailed. Once, Desler questioned Partagaz on the purpose of the ISB. Partagaz recited from the operations manual, but Desler stopped him and told him that he was wrong and needed to try again.[^MoE-11]
 
 After thinking deeply, Partagaz gave a speech about the ISB being a healthcare provider that identified symptoms and treated sickness. This answer satisfied Desler, who believed that Partagaz finally understood what service meant. She later remarked to [[Emperor's Royal Guard|Royal Guard]] [[Colonel]] [[Halland Goth]] that he reminded her of Partagaz, and that she believed the Lieutenant would go far in the future.[^MoE-11]
 

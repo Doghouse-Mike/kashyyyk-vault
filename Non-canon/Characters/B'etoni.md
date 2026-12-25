@@ -1,8 +1,8 @@
 ---
 title: "B'etoni"
 source: "https://starwars.fandom.com/wiki/B'etoni"
-revision: 14932888
-archived: 2026-12-02
+revision: 15907070
+archived: 2026-12-25
 categories:
   - "[[Category - Former Jedi]]"
   - "[[Category - Individuals of unspecified gender]]"

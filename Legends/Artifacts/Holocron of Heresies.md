@@ -5,8 +5,8 @@ aliases:
   - "Holocron of Darth Andeddu"
   - "In umbris potestas est"
 source: "https://starwars.fandom.com/wiki/Holocron_of_Heresies"
-revision: 15683913
-archived: 2026-12-02
+revision: 15906978
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith holocrons]]"
@@ -96,6 +96,7 @@ After being placed near Andeddu's decayed remains, the holocron was able to siph
 The [[Sith holocron - Legends|Sith holocron]] with the mysterious phrase
 
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
+- *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Nightsister's Revenge]]* Card: [Holocron of Heresies](https://swg.fandom.com/wiki/Special:Redirect/file/Holocron_of_Heresies_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Holocron_of_Heresies_(card%29.JPG)) (First identified as Holocron of Heresies)
 - [[Star Wars - The Official Starships & Vehicles Collection 63|*Star Wars: The Official Starships & Vehicles Collection* 63]] [[Droids, Aliens & Creatures|Droids, Aliens & Creatures: The Emperor's Clones]]
 

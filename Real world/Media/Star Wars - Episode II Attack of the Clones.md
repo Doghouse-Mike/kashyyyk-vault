@@ -24,8 +24,8 @@ aliases:
   - "Star Wars: Episode II: Attack of the Clones"
   - "Star Wars: Episodio II El Ataque de los Clones"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
-revision: 15905952
-archived: 2026-12-21
+revision: 15909264
+archived: 2026-12-25
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Canon media]]"
@@ -65,7 +65,7 @@ tags:
 
 ***Star Wars*: Episode II *Attack of the Clones*** is a [[2002]] film directed by [[George Lucas]] & written by Lucas and [[Jonathan Hales]]. It is the second part of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].
 
-The film is set ten years after the [[Battle of Naboo]], when [[The galaxy|the galaxy]] is on the brink of civil war. Under the leadership of renegade [[Jedi Master]] [[Count]] [[Dooku]], thousands of systems threaten to secede from the [[Galactic Republic|Republic]]. When an assassination attempt is made on Senator [[Padmé Amidala Naberrie|Padmé Amidala]], the former [[Queen]] of [[Naboo]], Jedi apprentice [[Anakin Skywalker]] is assigned to protect her. In contrast, his mentor [[Obi-Wan Kenobi]] is assigned to investigate the assassination attempt. Soon, the Jedi are drawn into the heart of the [[Confederacy of Independent Systems|Separatist]] [[Separatist Crisis|movement]], and the beginning of a new threat to the galaxy: the [[Clone Wars]].
+The film is set ten years after the [[Battle of Naboo]], when [[The galaxy|the galaxy]] is on the brink of civil war. Under the leadership of renegade [[Jedi Master]] [[Count]] [[Dooku]], thousands of systems threaten to secede from the [[Galactic Republic|Republic]]. When an assassination attempt is made on Senator [[Padmé Amidala Naberrie]], the former [[Queen]] of [[Naboo]], Jedi apprentice [[Anakin Skywalker]] is assigned to protect her. In contrast, his mentor [[Obi-Wan Kenobi]] is assigned to investigate the assassination attempt. Soon, the Jedi are drawn into the heart of the [[Confederacy of Independent Systems|Separatist]] [[Separatist Crisis|movement]], and the beginning of a new threat to the galaxy: the [[Clone Wars]].
 
 *Attack of the Clones* was the first *Star Wars* film to use a high-definition [digital 24-frame](https://en.wikipedia.org/wiki/24p) system for most of its live-action scenes. The film was a financial success, grossing over $600 million at the worldwide box office. However, for the first time, a *Star Wars* film did not earn the highest box-office sales for the year; *Attack of the Clones* ended up fourth behind *[The Lord of the Rings: The Two Towers](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers)*, *[Harry Potter and the Chamber of Secrets](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film%29)*, and *[Spider-Man](https://en.wikipedia.org/wiki/Spider-Man_(2002_film%29)*.
 
@@ -94,9 +94,9 @@ Obi-Wan engages [[Jango Fett]] on [[Kamino]].
 
 During the investigation into the assassination attempt on Amidala, Obi-Wan is led to a mysterious planet called [[Kamino]]—missing from the [[Jedi Archives]]—where he discovers a secret [[Grand Army of the Republic|clone army]] being developed for the Republic. He is told by [[Prime Minister]] [[Lama Su]] that the military was ordered almost ten [[Standard year|years]] ago by Jedi Master [[Sifo-Dyas]]—although Obi-Wan was "under the impression" that Sifo-Dyas was killed before that time. A [[Bounty hunter|bounty hunter]] named Jango Fett was hired as the template for the clones. Obi-Wan meets Jango on Kamino and believes him to be the killer he has been tracking. He tries to capture Jango, which leads to a titanic one-on-one fight between them. Jango makes use of his blasters and missile equipment, managing to defeat Obi-Wan by sending him plummeting into the raging sea below. Thinking he is dead, Jango departs Kamino with his son [[Boba Fett|Boba]]. Unable to capture Jango, Obi-Wan places a [[Homing beacon|homing beacon]] on his ship, *[[Slave I]]*, and follows him to the planet of [[Geonosis]].
 
-![Anakin and spend time on .|250](https://static.wikia.nocookie.net/starwars/images/7/7e/Attack_of_the_clones_3.jpg/revision/latest/scale-to-width-down/800)
+![Anakin and Padmé spend time on .|250](https://static.wikia.nocookie.net/starwars/images/7/7e/Attack_of_the_clones_3.jpg/revision/latest/scale-to-width-down/800)
 
-Anakin and [[Padmé Amidala Naberrie|Padmé]] spend time on [[Naboo]].
+Anakin and Padmé spend time on [[Naboo]].
 
 Meanwhile, Anakin and Padmé have been spending much time together on Naboo, enjoying each other's company and playfully frolicking in the fields. Eventually, Anakin reveals his deep love for her, vowing to do whatever she requests. However, Padmé resists, explaining that it would be impossible for the two of them to be together since she is a Senator and he is a Jedi. Anakin is angered by this and experiences inner conflict between his strong desires for her and his duties as a Jedi.
 

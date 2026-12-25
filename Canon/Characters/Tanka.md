@@ -1,8 +1,8 @@
 ---
 title: "Tanka"
 source: "https://starwars.fandom.com/wiki/Tanka"
-revision: 15087438
-archived: 2026-12-03
+revision: 15909371
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"

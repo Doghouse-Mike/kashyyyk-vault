@@ -9,8 +9,8 @@ aliases:
   - "MSE-6 series repair droid/Canon"
   - "Mouse droid"
 source: "https://starwars.fandom.com/wiki/MSE-6_series_repair_droid"
-revision: 15899931
-archived: 2026-12-21
+revision: 15907148
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -100,6 +100,8 @@ The inside of an MSE-6 series repair droid's chassis
 
 The MSE-6 series repair [[Droid|droid]] was manufactured by [[Rebaxan Columni]] in the days of the [[Galactic Republic]].[^TFA-VD-1] Part of the [[MSE series]][^Poe-Dameron-9-3] of [[Maintenance droid|repair droids]][^AbEverything-4] and resembling a much **larger droid of a similar design**,[^ROTJ-23] the MSE-6 was responsible for making repairs on board ships, and were employed in the hundreds. The MSE-6 stood 0.25 [[Meter|meters]] tall, and had [[Color|black]] plating.[^AbEverything-4] The inside of an MSE-6 droid was composed of several wires, indicator lights, and buttons. An MSE-6 droid could be reprogrammed from this interface.[^The-Escape-24]
 
+A cold weather variant, the [[Polar Mouse Droid|polar mouse droid]], had larger wheels and a heavier bumper.[^TMAG-25]
+
 ### Use
 
 The MSE-6 was equipped with a [[Scomp link|data probe]] and a grasping claw.[^No-Good-Deed-9] It was also equipped with a [[Command order tray|command order tray]] that held sealed orders.[^TFA-VD-1]
@@ -122,11 +124,11 @@ MSE-6 series repair droids were frightened very easily, as seen in the case of [
 > ―Tonra and Sabé
 >
 
-[[Unidentified MSE-6 droid (Mos Espa)|An MSE-6 droid]] was located in a [[Mos Espa]] house on the [[Desert|desert]] [[Planet|planet]] [[Tatooine]].[^QS-25] In [[28 BBY]],[^Date-note-26] the [[Naboo Royal Handmaidens|Naboo Royal Handmaiden]] [[Sabé]] lived in the house for six [[Standard week|weeks]] while attempting to free [[Slavery|slaves]] on the planet. She tried to ignore the [[Droid|droid]] during her stay, but her companion [[Tonra]] formed an attachment to it through the course of their mission. He suggested to Sabé that they take it with them to [[Coruscant]] when they were recalled by their [[Lady|lady]], [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]]. The mouse droid had trouble maneuvering on its wheels and was prone to turn in circles.[^QS-25]
+[[Unidentified MSE-6 droid (Mos Espa)|An MSE-6 droid]] was located in a [[Mos Espa]] house on the [[Desert|desert]] [[Planet|planet]] [[Tatooine]].[^QS-26] In [[28 BBY]],[^Date-note-27] the [[Naboo Royal Handmaidens|Naboo Royal Handmaiden]] [[Sabé]] lived in the house for six [[Standard week|weeks]] while attempting to free [[Slavery|slaves]] on the planet. She tried to ignore the [[Droid|droid]] during her stay, but her companion [[Tonra]] formed an attachment to it through the course of their mission. He suggested to Sabé that they take it with them to [[Coruscant]] when they were recalled by their [[Lady|lady]], [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]]. The mouse droid had trouble maneuvering on its wheels and was prone to turn in circles.[^QS-26]
 
 ### Clone Wars
 
-During the [[Clone Wars]], at least one MSE-6 droid was stationed in the [[Citadel]] on [[Lola Sayu]][^Counterattack-27] in [[20 BBY]].[^Counterattack-date-28] It was present when several [[Jedi]] and [[Clone trooper|clone troopers]] attempted to break [[Even Piell]] out of the prison.[^Counterattack-27]
+During the [[Clone Wars]], at least one MSE-6 droid was stationed in the [[Citadel]] on [[Lola Sayu]][^Counterattack-28] in [[20 BBY]].[^Counterattack-date-29] It was present when several [[Jedi]] and [[Clone trooper|clone troopers]] attempted to break [[Even Piell]] out of the prison.[^Counterattack-28]
 
 ![The MSE-6 droid stationed on a hijacked Venator|220](https://static.wikia.nocookie.net/starwars/images/d/d4/RenownMSE6-PoNR.png/revision/latest/scale-to-width-down/800)
 
@@ -148,7 +150,7 @@ At the end of the Clone Wars, several MSE-6 droids were present at a [[Techno Un
 
 The MSE-6 droid on Vader's *Venator*-class Star Destroyer
 
-Sometime during the [[Imperial Era|reign]] of the [[Galactic Empire]],[^No-Good-Deed-9] in or before [[14 BBY]],[^No-Good-Deed-date-29] Darth Vader was in possession of a [[Darth Vader's Venator-class Star Destroyer|*Venator*-class Star Destroyer]] that he used as a flagship. Stationed there, was an MSE-6 droid. Once, Darth Vader ordered this MSE-6 unit to prepare his [[Meditation chamber|meditation chamber]], however, the droid was interrupted by [[Admiral]] [[Mummert]], who informed Vader that he was unable to deploy starships to the [[Hortolo system]] by his deadline. Vader then [[Telekinesis|choked]] Mummert to death, due to his excuses.[^No-Good-Deed-9]
+Sometime during the [[Imperial Era|reign]] of the [[Galactic Empire]],[^No-Good-Deed-9] in or before [[14 BBY]],[^No-Good-Deed-date-30] Darth Vader was in possession of a [[Darth Vader's Venator-class Star Destroyer|*Venator*-class Star Destroyer]] that he used as a flagship. Stationed there, was an MSE-6 droid. Once, Darth Vader ordered this MSE-6 unit to prepare his [[Meditation chamber|meditation chamber]], however, the droid was interrupted by [[Admiral]] [[Mummert]], who informed Vader that he was unable to deploy starships to the [[Hortolo system]] by his deadline. Vader then [[Telekinesis|choked]] Mummert to death, due to his excuses.[^No-Good-Deed-9]
 
 Then, an Imperial [[General|general]] showed up, and told Vader that he only had 10,000 of the 50,000 troops ready to deploy to the [[Winnikk system]]. Vader then choked him to death as well. Vader then ordered the MSE-6 unit to dispose of the body. The MSE-6 unit returned, and continued preparations of the chamber.[^No-Good-Deed-9]
 
@@ -156,7 +158,7 @@ Yet another officer showed up, and informed Vader they were unable to fix [[Dart
 
 ### Galactic Civil War
 
-During the [[Galactic Civil War]] between the [[Alliance to Restore the Republic]] and the Galactic Empire, Imperial Agent [[Alexsandr Kallus]], secretly [[Fulcrum]], a Rebel spy, used a reprogrammed MSE-6 droid to listen in on a conversation between [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]], [[Governor]] [[Arihnda Pryce]], and Admiral [[Kassius Konstantine]].[^Zero-Hour-30]
+During the [[Galactic Civil War]] between the [[Alliance to Restore the Republic]] and the Galactic Empire, Imperial Agent [[Alexsandr Kallus]], secretly [[Fulcrum]], a Rebel spy, used a reprogrammed MSE-6 droid to listen in on a conversation between [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]], [[Governor]] [[Arihnda Pryce]], and Admiral [[Kassius Konstantine]].[^Zero-Hour-31]
 
 ![The mouse droid Petyr battles a Scourge spider-droid.|140](https://static.wikia.nocookie.net/starwars/images/8/87/PetyrFights-DarkDroids1.png/revision/latest/scale-to-width-down/800)
 
@@ -165,13 +167,13 @@ During the [[Galactic Civil War]] between the [[Alliance to Restore the Republic
 
 The mouse droid Petyr battles a Scourge spider-droid.
 
-Throughout the Imperial Era, MSE-6 droids were used extensively aboard Imperial [[Starship|starships]]. In 1 BBY,[^Date-31] the mouse droid MSE-6-G735Y, or G7 for short, was stationed on the [[DS-1 Orbital Battle Station|DS-1 Death Star Mobile Battle Station]]. G7 was the fastest mouse droid in the [[Imperial Navy|Imperial fleet]], so much so that [[TK-421]], the [[Stormtrooper|stormtrooper]] in charge of maintaining him, wanted to be transferred to [[Coruscant]] with the droid so he can submit it for racing. It bumped into [[Chewbacca]] when he, [[Han Solo]] and [[Luke Skywalker]] were captured by the Death Star's tractor beam. Chewbacca roared at G7, who then scurried away in fear. It was serving as a messenger between TK-421 and the [[Wilhuff Tarkin|Imperial officer]] who he fell in love with.[^Episode-IV-7][^Of-MSE-6-and-Men-32]
+Throughout the Imperial Era, MSE-6 droids were used extensively aboard Imperial [[Starship|starships]]. In 1 BBY,[^Date-32] the mouse droid MSE-6-G735Y, or G7 for short, was stationed on the [[DS-1 Orbital Battle Station|DS-1 Death Star Mobile Battle Station]]. G7 was the fastest mouse droid in the [[Imperial Navy|Imperial fleet]], so much so that [[TK-421]], the [[Stormtrooper|stormtrooper]] in charge of maintaining him, wanted to be transferred to [[Coruscant]] with the droid so he can submit it for racing. It bumped into [[Chewbacca]] when he, [[Han Solo]] and [[Luke Skywalker]] were captured by the Death Star's tractor beam. Chewbacca roared at G7, who then scurried away in fear. It was serving as a messenger between TK-421 and the [[Wilhuff Tarkin|Imperial officer]] who he fell in love with.[^Episode-IV-7][^Of-MSE-6-and-Men-33]
 
 The MSE-6 unit [[Petyr]] was a [[Crusaders|crusader]] of the [[Second Revelation]] droid movement and served undercover in the Empire in search of other enlightened, [[Sentience|sentient]] droids. His sacrifice enabled the Second Revelation to respond to the [[Scourge crisis|threat]] of the [[Scourge]], but it used MSE-6 units as vectors of the infective [[Spider-droid|spider-droids]] to spread its consciousness to other droids throughout the galaxy.[^Dark-Droids-1-10] The [[Tagge Corporation]] used MSE-6s at the [[Time|time]] of the Scourge, with some units featuring the golden emblem of the company at their front.[^Aphra202037-15]
 
 ### Age of the New Republic
 
-During the age of the [[New Republic]], at least one MSE-6 droid was stationed on the [[CR-225T|New Republic Correctional Transport]] *[[Bothan-5]]* in [[9 ABY]].[^The-Mandalorian-year-33] This mouse droid, [[CH-33Z]], was present when the [[Mandalorian]] [[Din Djarin]], the [[Human|human]] [[Migs Mayfeld]], the [[Twi'lek]] [[Xi'an]], the [[Devaronian]] Burg, and the droid [[Q9-0]] conspired to break Xi'an's brother, [[Qin]], out of said ship. When they first boarded, the [[Ranzar Malk's crew|group]] encountered the droid. Burg then shot and destroyed CH-33Z, much to his comrades dismay, which alerted four [[N5 sentry droid|N5 sentry droids]] to their presence.[^Chapter-6-8]
+During the age of the [[New Republic]], at least one MSE-6 droid was stationed on the [[CR-225T|New Republic Correctional Transport]] *[[Bothan-5]]* in [[9 ABY]].[^The-Mandalorian-year-34] This mouse droid, [[CH-33Z]], was present when the [[Mandalorian]] [[Din Djarin]], the [[Human|human]] [[Migs Mayfeld]], the [[Twi'lek]] [[Xi'an]], the [[Devaronian]] Burg, and the droid [[Q9-0]] conspired to break Xi'an's brother, [[Qin]], out of said ship. When they first boarded, the [[Ranzar Malk's crew|group]] encountered the droid. Burg then shot and destroyed CH-33Z, much to his comrades dismay, which alerted four [[N5 sentry droid|N5 sentry droids]] to their presence.[^Chapter-6-8]
 
 ![A mouse droid on Mandalore.|140](https://static.wikia.nocookie.net/starwars/images/4/46/UMSE-6.png/revision/latest/scale-to-width-down/800)
 
@@ -179,17 +181,17 @@ A mouse droid on Mandalore.
 
 Several served [[Gideon|Moff Gideon]] on the hidden [[Mandalore Imperial base|Imperial base]] on [[Mandalore]] during the [[New Republic Era]]. It was present when the [[Children of the Watch]] and the [[Mandalorian resistance]] launched an [[Liberation of Mandalore|assault]] on the base, where it caught [[R5-D4]] [[Slicer|slicing]] into the base's computer to deactivate [[Ray shield|ray shields]] on the base and confronted the droid, before being shocked by the astromech and forced to retreat. Later, the droid returned with several other mouse droids to again confront the interloper, only for it to fly away, causing one of the mouse droid to fall off the ledge. All the mouse droids were equipped with lightbars and sirens.[^Chapter-24-17]
 
-The former [[Acolytes of the Beyond]] member [[Komat]] had a mouse droid named [[M-1]] while living in exile on the planet [[Polaar]]. She used M-1 as as a danger signal due to the planet's [[Distronic radiation|distronic radiation]] [[Poison|poisoning]].[^Shadow-of-the-Sith-34]
+The former [[Acolytes of the Beyond]] member [[Komat]] had a mouse droid named [[M-1]] while living in exile on the planet [[Polaar]]. She used M-1 as as a danger signal due to the planet's [[Distronic radiation|distronic radiation]] [[Poison|poisoning]].[^Shadow-of-the-Sith-35]
 
 ### First Order-Resistance War
 
-During the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]], there was a mouse droid, named 5-L, who was stationed aboard a [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]]. When the [[First Order TIE fighter pilot|TIE pilot]] [[Tamara Ryvora]] wished to leave the First Order, she reprogrammed 5-L to assist her.[^The-Escape-24] The Resistance utilized MSE-6 Droids aboard the [[MC85 Star Cruiser]].[^Star-Wars-Battlefront-II-20] Some time during this era, [[Kat Saka's Kettle]] food stand in [[Black Spire Outpost]] sold their popped grain items in [[MSE-6 Series Repair Droid Souvenir Popcorn Vessel|souvenir containers]] made from hollowed-out MSE-6s.[^Kat-Saka-s-Kettle-35]
+During the [[First Order-Resistance War|war]] between the [[First Order]] and the [[Resistance]], there was a mouse droid, named 5-L, who was stationed aboard a [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]]. When the [[First Order TIE fighter pilot|TIE pilot]] [[Tamara Ryvora]] wished to leave the First Order, she reprogrammed 5-L to assist her.[^The-Escape-24] The Resistance utilized MSE-6 Droids aboard the [[MC85 Star Cruiser]].[^Star-Wars-Battlefront-II-20] Some time during this era, [[Kat Saka's Kettle]] food stand in [[Black Spire Outpost]] sold their popped grain items in [[MSE-6 Series Repair Droid Souvenir Popcorn Vessel|souvenir containers]] made from hollowed-out MSE-6s.[^Kat-Saka-s-Kettle-36]
 
 ## Behind the scenes
 
-MSE-6 series repair droids first appeared in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^Episode-IV-7] and first identified in the [[2015]] reference book *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* written by [[Adam Bray]], [[Kerrie Dougherty]], [[Cole Horton]], and [[Michael Kogge]].[^AbEverything-4] For the first *[[Star Wars]]* film, the droid was tested by production designers on [[March 15]], [[1976]], where it was dubbed "baby box." The test run of the droid was filmed by cameraman [[Gilbert Taylor]] and directed by [[George Lucas]].[^Empire-of-Dreams-36]
+MSE-6 series repair droids first appeared in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^Episode-IV-7] and first identified in the [[2015]] reference book *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* written by [[Adam Bray]], [[Kerrie Dougherty]], [[Cole Horton]], and [[Michael Kogge]].[^AbEverything-4] For the first *[[Star Wars]]* film, the droid was tested by production designers on [[March 15]], [[1976]], where it was dubbed "baby box." The test run of the droid was filmed by cameraman [[Gilbert Taylor]] and directed by [[George Lucas]].[^Empire-of-Dreams-37]
 
-Although *Absolutely Everything You Need to Know*[^AbEverything-4] and the Mouse Droid entry in the [[StarWars.com]] [[Databank (2014-)|Databank]] both gave the height of MSE-6 series repair droids as 0.25 meters,[^Mouse-Droid-5] the [[2020]] reference book *[[Star Wars - Extraordinary Droids|Star Wars: Extraordinary Droids]]* stated that they were 0.4 meters in height.[^Extraordinary-Droids-37]
+Although *Absolutely Everything You Need to Know*[^AbEverything-4] and the Mouse Droid entry in the [[StarWars.com]] [[Databank (2014-)|Databank]] both gave the height of MSE-6 series repair droids as 0.25 meters,[^Mouse-Droid-5] the [[2020]] reference book *[[Star Wars - Extraordinary Droids|Star Wars: Extraordinary Droids]]* stated that they were 0.4 meters in height.[^Extraordinary-Droids-38]
 
 ## Appearances
 
@@ -267,19 +269,20 @@ Although *Absolutely Everything You Need to Know*[^AbEverything-4] and the Mouse
 [^SW-Uprising-22]: *[[Star Wars - Uprising|Star Wars: Uprising]]*—Crew Member: "Modified MSE-6 Repair Droid"
 [^ROTJ-23]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^The-Escape-24]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[The Escape (episode)|The Escape]]"
-[^QS-25]: *[[Queen's Shadow]]*
-[^Date-note-26]: The events of *[[Queen's Shadow]]* take place four [[Standard year|years]] after the [[Invasion of Naboo]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[32 BBY]]. Therefore the events of the book, Sabé's presence on [[Tatooine]], must take place in [[28 BBY]].
-[^Counterattack-27]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Counterattack]]"
-[^Counterattack-date-28]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Counterattack]]" to [[20 BBY]].
-[^No-Good-Deed-date-29]: "No Good Deed..." must occur before or in [[14 BBY]], as by that time, Vader's flagship is the [[Perilous]], and not his [[Venator-class Star Destroyer|Venator-class]] seen in this story.
-[^Zero-Hour-30]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Zero Hour]]"
-[^Date-31]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates the events set prior to the [[Battle of Yavin]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] to [[1 BBY]].
-[^Of-MSE-6-and-Men-32]: "[[Of MSE-6 and Men]]" — *[[From a Certain Point of View]]*
-[^The-Mandalorian-year-33]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 6 - The Prisoner|Chapter 6: The Prisoner]]" to [[9 ABY]].
-[^Shadow-of-the-Sith-34]: *[[Shadow of the Sith]]*
-[^Kat-Saka-s-Kettle-35]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Kat Saka's Kettle]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]]
-[^Empire-of-Dreams-36]: *[[Empire of Dreams - The Story of the Star Wars Trilogy|Empire of Dreams: The Story of the Star Wars Trilogy]]*
-[^Extraordinary-Droids-37]: *[[Star Wars - Extraordinary Droids|Star Wars: Extraordinary Droids]]* |
+[^TMAG-25]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
+[^QS-26]: *[[Queen's Shadow]]*
+[^Date-note-27]: The events of *[[Queen's Shadow]]* take place four [[Standard year|years]] after the [[Invasion of Naboo]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[32 BBY]]. Therefore the events of the book, Sabé's presence on [[Tatooine]], must take place in [[28 BBY]].
+[^Counterattack-28]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Counterattack]]"
+[^Counterattack-date-29]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Counterattack]]" to [[20 BBY]].
+[^No-Good-Deed-date-30]: "No Good Deed..." must occur before or in [[14 BBY]], as by that time, Vader's flagship is the [[Perilous]], and not his [[Venator-class Star Destroyer|Venator-class]] seen in this story.
+[^Zero-Hour-31]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Zero Hour]]"
+[^Date-32]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates the events set prior to the [[Battle of Yavin]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] to [[1 BBY]].
+[^Of-MSE-6-and-Men-33]: "[[Of MSE-6 and Men]]" — *[[From a Certain Point of View]]*
+[^The-Mandalorian-year-34]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 6 - The Prisoner|Chapter 6: The Prisoner]]" to [[9 ABY]].
+[^Shadow-of-the-Sith-35]: *[[Shadow of the Sith]]*
+[^Kat-Saka-s-Kettle-36]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Kat Saka's Kettle]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]]
+[^Empire-of-Dreams-37]: *[[Empire of Dreams - The Story of the Star Wars Trilogy|Empire of Dreams: The Story of the Star Wars Trilogy]]*
+[^Extraordinary-Droids-38]: *[[Star Wars - Extraordinary Droids|Star Wars: Extraordinary Droids]]* |
 | --- |
 
 ## External links

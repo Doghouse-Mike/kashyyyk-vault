@@ -3,8 +3,8 @@ title: "Fall of Atraken"
 aliases:
   - "Attack on Atraken"
 source: "https://starwars.fandom.com/wiki/Fall_of_Atraken"
-revision: 15906093
-archived: 2026-12-21
+revision: 15908146
+archived: 2026-12-25
 categories:
   - "[[Category - Battles in 21 BBY]]"
   - "[[Category - Battles of Atraken]]"
@@ -76,7 +76,7 @@ Jedi General Obi-Wan Kenobi (pictured) regarded the fall of Atraken as an exampl
 
 To [[Jedi General]] and [[Jedi Master|Master]] [[Obi-Wan Kenobi]], the fall of Atraken was an example of how the war was growing darker as it went on: as he later reflected, he believed that worse and worse calamities befell [[The galaxy|the galaxy]] as the years passed and the fighting continued.[^Obi-Wan-4-1] As Atraken's doonium deposits could not be readily reached, the price of doonium ore on the [[Galactic Trade Network (2)|Galactic Trade Network]] dramatically rose.[^OSWM-124-3] Atraken's fate was typical of many economically-attractive worlds: it became the site of a grueling battle, yet the very resource both sides sought to claim was lost thanks to their efforts. Overall, the Clone Wars had become a highly complex conflict in which both sides sought small strategic advantages over the other,[^OF84-4] but those desires could still lead to massive consequences for those caught in the crossfire.[^Obi-Wan-4-1]
 
-Owing to the suddenly raised costs in doonium, the [[InterGalactic Banking Clan]]'s [[Strategic Consulting Division]] advised the Confederacy to stop producing the [[Colicoid Creation Nest]]'s [[Mark One Pistoeka sabotage droid]],[^OSWM-124-3] which featured a doonium inner shell to protect its [[Droid brain|brain core]] and other internal mechanisms.[^Thrawn-6] The [[Neimoidian|Neimoidians]][^OSWM-124-3]—the species who ran the [[Trade Federation]][^CompEncyc-8]—backed the [[Currency|money]]-saving proposal. The Confederacy's corporate backers produced an internal consulting report—which was intercepted by the Republic at some point—about the cost of doonium, with the report outlining that its cost was simply too great for the so-called "buzz droids." Instead, the Colicoid Creation Nest began mass production of the [[Pistoeka sabotage droid|Pistoeka Mark II]], which used cheaper materials and became widespread across the [[Confederacy military]]. The Mark II[^OSWM-124-3] was one of several buzz droid models that succeeded the mark one and did not retain the internal doonium shell.[^Thrawn-6]
+Owing to the suddenly raised costs in doonium, the [[InterGalactic Banking Clan]]'s [[Strategic Consulting Division]] advised the Confederacy to stop producing the [[Colicoid Creation Nest]]'s [[Mark One buzz droid]],[^OSWM-124-3] which featured a doonium inner shell to protect its [[Droid brain|brain core]] and other internal mechanisms.[^Thrawn-6] The [[Neimoidian|Neimoidians]][^OSWM-124-3]—the species who ran the [[Trade Federation]][^CompEncyc-8]—backed the [[Currency|money]]-saving proposal. The Confederacy's corporate backers produced an internal consulting report—which was intercepted by the Republic at some point—about the cost of doonium, with the report outlining that the cost was simply too great to spend on the buzz droid line. Instead, the Colicoid Creation Nest began mass producing the [[Pistoeka sabotage droid|Type II buzz droid]], which used cheaper materials and became widespread across the [[Confederacy military]]. The Type II[^OSWM-124-3] was one of several buzz droid models that succeeded the Mark One, all of which moved away from the internal doonium shell.[^Thrawn-6]
 
 ### Legacy
 
@@ -96,7 +96,7 @@ The droid WAC-47 (pictured) mentioned the fall of Atraken in his report about th
 
 In [[19 BBY]],[^Date-2] [[WAC-47]],[^OSWM-124-3] a [[DUM-series pit droid]] who served as a [[Corporal|corporal]] in the [[Grand Army of the Republic]],[^SunnyDay-9] wrote a report on the buzz droid that was included in [[Clone Commander]] [[Neyo]]'s survival guide "[[Clankers from A to Z and where to find them]]," although WAC-47 admitted that most of what[^OSWM-124-3] he[^CompEncyc-8] knew was taken from a [[Datapad|datapad]] owned by [[Colonel]] [[Meebur Gascon]]. In his report, WAC-47 touched on the role the fall of Atraken—said by WAC-47 to have been "a good two years" back by that point—had in the production of the buzz droid.[^OSWM-124-3]
 
-WAC-47 found it hard to believe that financial consultants who produced the post-Atraken report could know much about battlefield realities, but he recognized that it did make sense to change to cheaper materials for the buzz droid because they were so easily destroyed. WAC-47's report was included in a compendium sent out into the galaxy after the [[Battle of Coruscant]] but before the [[Mission to Mustafar|end of the war]]. By that point, WAC-47 had also heard that collectors were paying high prices to claim surviving Mark I buzz droids,[^OSWM-124-3] something which would remain true into the [[Imperial Era]] as doonium remained in high demand. Alternatively, they were valuable on the black market for the doonium on its own.[^Thrawn-6]
+WAC-47 found it hard to believe that financial consultants who produced the post-Atraken report could know much about battlefield realities, but he recognized that it did make sense to change to cheaper materials for the buzz droid because they were so easily destroyed. WAC-47's report was included in a compendium sent out into the galaxy after the [[Battle of Coruscant]] but before the [[Mission to Mustafar|end of the war]]. By that point, WAC-47 had also heard that collectors were paying high prices to claim surviving Mark One buzz droids,[^OSWM-124-3] something which would remain true into the [[Imperial Era]] as doonium remained in high demand. Alternatively, they were valuable on the black market for the doonium on its own.[^Thrawn-6]
 
 #### Imperial Era reflections
 
@@ -108,14 +108,14 @@ WAC-47 found it hard to believe that financial consultants who produced the post
 > ―Eli Vanto and Thrawn discuss the mark one buzz droid
 >
 
-![Lieutenant Thrawn educates his comrade Eli Vanto about the history of the buzz droid mark one.|300](https://static.wikia.nocookie.net/starwars/images/c/c3/BuzzDroidMark1-ThrawnMangaVol1.png/revision/latest/scale-to-width-down/800)
+![Lieutenant Thrawn educates his comrade Eli Vanto about the history of the Mark One buzz droid.|300](https://static.wikia.nocookie.net/starwars/images/c/c3/BuzzDroidMark1-ThrawnMangaVol1.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Lieutenant Thrawn educates his comrade Eli Vanto about the history of the buzz droid mark one.
+> Lieutenant Thrawn educates his comrade Eli Vanto about the history of the Mark One buzz droid.
 
-Lieutenant Thrawn educates his comrade Eli Vanto about the history of the buzz droid mark one.
+Lieutenant Thrawn educates his comrade Eli Vanto about the history of the Mark One buzz droid.
 
-By [[13 BBY]],[^Timelines-10] [[Lieutenant]] [[Mitth'raw'nuruodo]] "[[Core name|Thrawn]]" of the [[Gozanti-class cruiser|*Gozanti*-class cruiser]] *[[Blood Crow]]* had acquired two mark one buzz droids to help him in his studies of the Clone War, leading to him explaining to his protégé, [[Ensign]] [[Eli N. Vanto|Eli Vanto]], that the buzz droid series stopped using doonium because its cost was too much for the defensive benefits. Based on his description of the mark one, Thrawn also believed his commanding officer, [[Captain]] [[Filia Rossi]], knew the mark one's history. The insurgent [[Nevil Cygni]] also knew about the change between the mark one and subsequent buzz droids.[^Thrawn-6]
+By [[13 BBY]],[^Timelines-10] [[Lieutenant]] [[Mitth'raw'nuruodo]] ("[[Core name|Thrawn]]") of the [[Gozanti-class cruiser|*Gozanti*-class cruiser]] *[[Blood Crow]]* had acquired two Mark One buzz droids to help him in his studies of the Clone War, leading to him explaining to his protégé, [[Ensign]] [[Eli N. Vanto|Eli Vanto]], that the buzz droid series stopped using doonium because its cost was too much for the defensive benefits. Based on his description of the mark one, Thrawn also believed his commanding officer, [[Captain]] [[Filia Rossi]], knew the mark one's history. The insurgent [[Nevil Cygni]] also knew about the change between the mark one and subsequent buzz droids.[^Thrawn-6]
 
 Around [[1 BBY]],[^Frame-Date-11] during[^Obi-Wan-4-1] his[^CompEncyc-8] [[Exile (punishment)|exile]] on[^Obi-Wan-4-1] the Outer Rim[^CompEncyc-8] planet [[Tatooine]], Kenobi reflected on the fall of Atraken and what it represented for the Clone Wars in his [[The Journals of Ben Kenobi|journals]].[^Obi-Wan-4-1] While Kenobi would meet his own end aboard the [[DS-1 Orbital Battle Station]] in 1 [['ABY-BBY' dating system|BBY]],[^Galactic-Atlas-12] he left behind his journals for his [[Padawan|disciple]] [[Luke Skywalker]], who [[Duel in Ben Kenobi's home|recovered]] the journals[^Star-Wars-8-13] in [[0 ABY]][^Star-Wars-6-date-14] and began reading through them.[^Star-Wars-8-13]
 

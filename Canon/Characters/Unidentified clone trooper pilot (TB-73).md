@@ -1,8 +1,8 @@
 ---
 title: "Unidentified clone trooper pilot (TB-73)"
 source: "https://starwars.fandom.com/wiki/Unidentified_clone_trooper_pilot_(TB-73)"
-revision: 15807751
-archived: 2026-12-03
+revision: 15909316
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone trooper pilots]]"
@@ -73,7 +73,7 @@ Similar to most clone trooper pilots, this clone was skilled in both armed and [
 
 ## Equipment
 
-The clone pilot wore [[Plastoid|plastoid]] [[Phase I clone trooper armor]], that was sealed to a temperature-controlled black [[Body glove|body glove]] by magnatomic gription panels.[^SWECG-5] Like all clone troopers, the pilot had a [[Behavioral modification biochip|behavioral modification biochip]] implanted into their [[Brain|brain]] by [[Kaminoan]] [[Scientist|scientists]] to ensure obedience.[^Join-the-Battle-1]
+The clone pilot wore [[Plastoid|plastoid]] [[Phase I clone trooper armor]], that was sealed to a temperature-controlled black [[Body glove|body glove]] by [[Magnatomic gription panel|magnatomic gription panels]].[^SWECG-5] Like all clone troopers, the pilot had a [[Behavioral modification biochip|behavioral modification biochip]] implanted into their [[Brain|brain]] by [[Kaminoan]] [[Scientist|scientists]] to ensure obedience.[^Join-the-Battle-1]
 
 ## Behind the scenes
 

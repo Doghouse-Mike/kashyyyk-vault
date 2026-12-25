@@ -3,8 +3,8 @@ title: "Ars Dangor"
 aliases:
   - "Dangor"
 source: "https://starwars.fandom.com/wiki/Ars_Dangor"
-revision: 15600104
-archived: 2026-12-02
+revision: 15909390
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic bureaucrats]]"

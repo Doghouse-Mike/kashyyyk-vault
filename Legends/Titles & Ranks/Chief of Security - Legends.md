@@ -8,8 +8,8 @@ aliases:
   - "Security Commander"
   - "Security chief"
 source: "https://starwars.fandom.com/wiki/Chief_of_Security/Legends"
-revision: 15760623
-archived: 2026-12-02
+revision: 15907131
+archived: 2026-12-25
 categories:
   - "[[Category - Law enforcement ranks]]"
   - "[[Category - Legends articles]]"
@@ -70,6 +70,7 @@ Until his death in [[19 BBY - Legends|19 BBY]], [[Battlemaster - Legends|Jedi Ba
 - *[[The Black Sands of Socorro]]* (as chief security officer)
 - *[[The Far Orbit Project]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Jedi Knights Trading Card Game]]* — *[[Premiere (Jedi Knights TCG)|Premiere]]* Card: [Major Millich • Security Chief](http://www.decipher.com/jediknights/cardlists/premier/large/53Cmajormillich.html)  ([backup link](https://web.archive.org/web/20080704160204/http://www.decipher.com/jediknights/cardlists/premier/large/53Cmajormillich.html))
 - [Soldiers of Fortune](https://web.archive.org/web/20091016032904/http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) is defunct)
 
@@ -82,7 +83,7 @@ Until his death in [[19 BBY - Legends|19 BBY]], [[Battlemaster - Legends|Jedi Ba
 
 ## Notes and references
 
-[^DatabankCin-1]:  [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
+[^DatabankCin-1]: [Cin Drallig](https://web.archive.org/web/20140107123407/http://starwars.com/explore/encyclopedia/characters/cin-drallig) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cin-drallig) is defunct)
 
 In other languages
 

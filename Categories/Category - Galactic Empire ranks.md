@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (172)
+## Pages in this category (173)
 
 - [[Ace - Legends|Ace/Legends]]
 - [[Air Marshal]]
@@ -157,6 +157,7 @@ In other languages
 - [[Priority Sector High Commander]]
 - [[Regional Director]]
 - [[Regional Prefect]]
+- [[Rehabilitation officer]]
 - [[Research director]]
 - [[Science officer - Legends|Science officer/Legends]]
 - [[Scientific minister]]

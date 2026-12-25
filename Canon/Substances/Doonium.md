@@ -1,8 +1,8 @@
 ---
 title: "Doonium"
 source: "https://starwars.fandom.com/wiki/Doonium"
-revision: 15906091
-archived: 2026-12-21
+revision: 15908160
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Metals]]"
@@ -54,7 +54,7 @@ During the [[High Republic Era]], doonium was used with [[Durasteel|durasteel]] 
 
 Doonium was used in the Mark One buzz droid.
 
-Doonium saw use in [[Mark One Pistoeka sabotage droid|Mark One Pistoeka sabotage droids]] to protect their internal brain core and mechanisms.[^Thrawn-2] This was believed to be because the [[Colicoid|Colicoids]], who designed the Pistoeka, had a penchant for extravagance, as doonium was quite expensive to be used in this way. [[Atraken]] was a major deposit for doomium. However, the [[Fall of Atraken|fall of Atraken]] was an attack that devastated the [[Planet|planet]] and left its doonium deposits virtually inaccessible. This caused doonium prices to be raised by a lot on the [[Galactic Trade Network (2)|Galactic Trade Network]]. As such, the [[Confederacy of Independent Systems|Separatist]] corporations determined that, despite its tactical and defensive benefits, it was impractical to spend this much on doonium for buzz [[Droid|droids]], especially given their short average lifespan. Doonium was replaced with cheaper metals for the [[Pistoeka sabotage droid|Type II model]]. This led to the Mark One being highly sought after by [[Collector|collectors]].[^OSWM-124-1]
+Doonium saw use in [[Mark One buzz droid|Mark One buzz droids]] to protect their internal brain core and mechanisms.[^Thrawn-2] This was believed to be because the [[Colicoid|Colicoids]], who designed the Pistoeka, had a penchant for extravagance, as doonium was quite expensive to be used in this way. [[Atraken]] was a major deposit for doomium. However, the [[Fall of Atraken|fall of Atraken]] was an attack that devastated the [[Planet|planet]] and left its doonium deposits virtually inaccessible. This caused doonium prices to be raised by a lot on the [[Galactic Trade Network (2)|Galactic Trade Network]]. As such, the [[Confederacy of Independent Systems|Separatist]] corporations determined that, despite its tactical and defensive benefits, it was impractical to spend this much on doonium for buzz [[Droid|droids]], especially given their short average lifespan. Doonium was replaced with cheaper metals for the [[Pistoeka sabotage droid|Type II model]]. This led to the Mark One being highly sought after by [[Collector|collectors]].[^OSWM-124-1]
 
 ### Imperial Era
 

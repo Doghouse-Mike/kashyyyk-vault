@@ -3,8 +3,8 @@ title: "Thrawn 6"
 aliases:
   - "Thrawn, Part VI"
 source: "https://starwars.fandom.com/wiki/Thrawn_6"
-revision: 15515452
-archived: 2026-12-03
+revision: 15908149
+archived: 2026-12-25
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -194,7 +194,7 @@ Organisms
 
 Droid models
 
-| - [[Pistoeka sabotage droid]] (Mentioned only)   - [[Mark One Pistoeka sabotage droid]] (Indirect mention only) |
+| - [[Pistoeka sabotage droid]] (Mentioned only)   - [[Mark One buzz droid]] (Indirect mention only) |
 | --- |
 
 Events

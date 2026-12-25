@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 3"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_3"
-revision: 15639165
-archived: 2026-12-03
+revision: 15909136
+archived: 2026-12-25
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -15,21 +15,79 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Star Wars/Marvel: Hope Assembles 3
+> ![StarWarsMarvel-HopeAssembles3-RevealCover|250](https://static.wikia.nocookie.net/starwars/images/e/e1/StarWarsMarvel-HopeAssembles3-RevealCover.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Attribution information** | |
 > | Writer | [[Kevin Smith]][^Announcement-1] |
 > | Penciller | [[David Marquez]][^Announcement-1] |
+> | Cover artist | David Marquez[^Solicit-2] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Announcement-1] |
-> | Publication date | [[2027]][^Announcement-1] |
+> | Publication date | [[March]] [[2027]][^Announcement-1] |
 > | **Chronological information** | |
 > | Series | *[[Star Wars - Marvel - Hope Assembles\|Star Wars/Marvel: Hope Assembles]]*[^Announcement-1] |
 > | Issue number | 3 |
 > | Preceded by | [[Star Wars - Marvel - Hope Assembles 2\|*Star Wars/Marvel: Hope Assembles* 2]] |
 > | Followed by | [[Star Wars - Marvel - Hope Assembles 4\|*Star Wars/Marvel: Hope Assembles* 4]] |
 
-***Star Wars/Marvel: Hope Assembles* 3** is the third issue of the Marvel/*Star Wars* crossover comic series *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. It will be written by [[Kevin Smith]] and illustrated by [[David Marquez]].[^Announcement-1]
+***Star Wars/Marvel: Hope Assembles* 3** is the upcoming third issue of the [[2027]] [[Marvel Comics]] and *[[Star Wars]]* crossover limited [[Star Wars comic books|comic]] series *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. The issue will be written by [[Kevin Smith]], illustrated by [[David Marquez]], and published by Marvel Comics in [[March]] 2027.
+
+## Publisher's summary
+
+*A STORY 50 YEARS IN THE MAKING CONTINUES! As heroes and legends collide across galaxies, OBI-WAN KENOBI joins forces with PROFESSOR X to uncover the source of reality's unraveling. Meanwhile, DARTH VADER faces DOCTOR DOOM in a duel for the ages, HAN SOLO and CHEWBACCA cross paths with SPIDER-MAN, ROCKET and LUKE SKYWALKER, and a heartbreaking secret from the beginning of the saga finally comes to light. The impossible crossover gets even bigger!*
+
+## Media
+
+### Cover gallery
+
+![Reveal Main cover by David Marquez|185](https://static.wikia.nocookie.net/starwars/images/e/e1/StarWarsMarvel-HopeAssembles3-RevealCover.jpg/revision/latest/scale-to-width-down/800)
+
+Reveal Main cover by [[David Marquez]]
+
+## Appearances
+
+**By type**
+
+| Characters | Organisms | Droid models | Events | Locations |
+| --- | --- | --- | --- | --- |
+| Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
+
+Characters
+
+| - [[Wedge Antilles]][^Solicit-2] - [[Chewbacca]][^Solicit-2] - [[Biggs Darklighter]][^Solicit-2] - Doctor Doom[^Solicit-2] - [[Obi-Wan Kenobi]][^Solicit-2] - [[Padmé Amidala Naberrie]] (Variant cover only)[^Solicit-2] - [[Leia Skywalker Organa Solo\|Leia Organa]] (Variant cover only)[^Solicit-2] - [[Peter Parker]] "Spider-Man"[^Solicit-2] - Professor X[^Solicit-2] - [[Rocket (disambiguation)\|Rocket]][^Solicit-2] - Steve Rogers "Captain America"[^Solicit-2] - [[Luke Skywalker]][^Solicit-2] - [[Rey Skywalker]] (Variant cover only)[^Solicit-2] - [[Han Solo]][^Solicit-2] - [[Ahsoka Tano]] (Variant cover only)[^Solicit-2] - [[Tony (disambiguation)\|Tony]] "Iron Man"[^Solicit-2] - [[Anakin Skywalker\|Darth Vader]][^Solicit-2] |
+| --- |
+
+Events
+
+| - [[Imperial Era]][^Solicit-2] |
+| --- |
+
+Organizations and titles
+
+| - [[Alliance to Restore the Republic]][^Solicit-2]   - [[Alliance Military]][^Solicit-2]     - [[Rebel Alliance Navy]][^Solicit-2]       - [[Rebel Alliance Starfighter Corps]][^Solicit-2]         - [[Rebel pilot]][^Solicit-2] - [[Antilles family]][^Solicit-2] - [[Chewbacca's family]][^Solicit-2] - [[Darklighter family]][^Solicit-2] - [[Galactic Empire]][^Solicit-2] - [[Jedi]][^Solicit-2]   - [[Jedi Master]][^Solicit-2]   - [[Padawan]][^Solicit-2] - [[Pilot]][^Solicit-2] - [[Professor]][^Solicit-2] - [[Sith]][^Solicit-2]   - [[Dark Lord of the Sith]][^Solicit-2]   - [[Darth]][^Solicit-2]   - [[Sith apprentice]][^Solicit-2]   - [[Sith Lord]][^Solicit-2] - [[Skywalker family]][^Solicit-2] - [[Smuggler]][^Solicit-2] - [[Solo family]][^Solicit-2] |
+| --- |
+
+Sentient species
+
+| - [[Human]][^Solicit-2]   - [[Corellian]][^Solicit-2] - [[Wookiee]][^Solicit-2] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Starship]][^Solicit-2]   - *[[Millennium Falcon]]* (Variant cover only)[^Solicit-2]   - [[Starfighter]][^Solicit-2]     - [[X-wing starfighter]][^Solicit-2]       - [[T-series X-wing line]][^Solicit-2]         - [[T-65B X-wing starfighter]][^Solicit-2] |
+| --- |
+
+Weapons and technology
+
+| - [[Armor]][^Solicit-2]   - [[Darth Vader's armor]][^Solicit-2]   - [[Helmet]][^Solicit-2]     - [[Flight helmet]][^Solicit-2]       - [[K-22995 light flight helmet]][^Solicit-2] - [[Cybernetics]][^Solicit-2] - [[Lightsaber]][^Solicit-2]   - [[Double-bladed lightsaber]] (Variant cover only)[^Solicit-2]     - [[Keeve Trennis' lightsaber]] (Variant cover only)[^Solicit-2]   - [[Rey's lightsaber]] (Variant cover only)[^Solicit-2]   - [[Skywalker lightsaber]][^Solicit-2] |
+| --- |
+
+Miscellanea
+
+| - [[Clothing]][^Solicit-2]   - [[Flight suit]][^Solicit-2] - [[Cyborg]][^Solicit-2] - [[Force-sensitive]][^Solicit-2] |
+| --- |
 
 ## Sources
 
@@ -38,6 +96,7 @@ tags:
 ## Notes and references
 
 [^Announcement-1]: [*Star Wars* and Marvel Comics Unite in Historic Crossover Event](https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260811180743/https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles))
+[^Solicit-2]: [SCOOP: Official Full Marvel Comics March 2027 Solicits & Solicitations](https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/) on [*Bleeding Cool*](https://en.wikipedia.org/wiki/Bleeding_Cool) ([backup link](https://web.archive.org/web/20261221223832/https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/))
 
 ## External links
 

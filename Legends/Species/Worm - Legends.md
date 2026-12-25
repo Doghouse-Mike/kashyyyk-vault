@@ -5,8 +5,8 @@ aliases:
   - "Giant flatworm"
   - "Worms"
 source: "https://starwars.fandom.com/wiki/Worm/Legends"
-revision: 15879134
-archived: 2026-12-03
+revision: 15906695
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of unspecified diet]]"
   - "[[Category - Legends articles]]"
@@ -61,6 +61,7 @@ Lt. [[Bella (Twi'lek)|Bella]] of [[Sabaoth Squadron - Legends|Sabaoth Squadron]]
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Jabba's Palace Limited]]* Card: [Loje Nella](https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/lojenella.gif) ([backup link](https://web.archive.org/web/20220801203330/https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/lojenella.gif))
 - *[[Alien Encounters]]*
 - *[[The Essential Guide to Planets and Moons]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - *[[The Wildlife of Star Wars - A Field Guide|The Wildlife of Star Wars: A Field Guide]]*
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
@@ -77,4 +78,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Gusano)
 
 - Related categories:
-- Worms
+- [[Category - Worms|Worms]]

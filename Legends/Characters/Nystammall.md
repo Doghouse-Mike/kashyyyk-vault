@@ -1,8 +1,8 @@
 ---
 title: "Nystammall"
 source: "https://starwars.fandom.com/wiki/Nystammall"
-revision: 15015796
-archived: 2026-12-02
+revision: 15908448
+archived: 2026-12-25
 categories:
   - "[[Category - Jedi Generals]]"
   - "[[Category - Legends articles]]"
@@ -43,6 +43,9 @@ When the [[Clone Wars - Legends|Clone Wars]] erupted between the [[Galactic Repu
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]" — [[Star Wars Insider 86|*Star Wars Insider* 86]]
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Endnotes for The Story of General Grievous, Part 2: The Knight Slayer](https://web.archive.org/web/20100328093800/https://blogs.starwars.com/abelgpena/55) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/55) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

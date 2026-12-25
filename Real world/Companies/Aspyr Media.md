@@ -3,8 +3,8 @@ title: "Aspyr Media"
 aliases:
   - "Aspyr"
 source: "https://starwars.fandom.com/wiki/Aspyr_Media"
-revision: 15905548
-archived: 2026-12-21
+revision: 15909487
+archived: 2026-12-25
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"
@@ -24,6 +24,33 @@ tags:
 **Aspyr Media** has released ports of a number of *[[Star Wars]]* [[Star Wars video games|video games]] to devices released by [Apple Inc](https://en.wikipedia.org/wiki/Apple,Inc.). Aspyr is a company that trades in doing this with a number of games. Their library of *Star Wars* ports to Apple's Macintosh systems includes *[[LEGO Star Wars - The Video Game|LEGO Star Wars: The Video Game]]*, *[[Star Wars - The Force Unleashed - Ultimate Sith Edition|Star Wars: The Force Unleashed: Ultimate Sith Edition]]*, *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*, *[[Star Wars - Battlefront|Star Wars: Battlefront]]*, *[[Star Wars - Empire at War|Star Wars: Empire at War]]*, *[[Star Wars - Jedi Knight II - Jedi Outcast|Star Wars: Jedi Knight II: Jedi Outcast]]*, and *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*.[^SW-Games-3] They have released other ports of *Star Wars: Knights of the Old Republic*, for the [iOS](https://en.wikipedia.org/wiki/iOS) on [[May 30]], [[2013]][^KOTOR-iPad-app-4] and for [Android](https://en.wikipedia.org/wiki/Android_(operating_system%29) on [[April 29]], [[2015]].[^KOTOR-android-app-5]
 
 ## Products
+
+| Year | Title | Platforms | Notes |
+| --- | --- | --- | --- |
+| [[2002]] | *[[Star Wars - Galactic Battlegrounds\|Star Wars: Galactic Battlegrounds]]* | Mac OS |  |
+| *[[Star Wars - Jedi Knight II - Jedi Outcast\|Star Wars: Jedi Knight II: Jedi Outcast]]* |  |
+| [[2003]] | *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* |  |
+| [[2004]] | *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* |  |
+| [[2005]] | *[[LEGO Star Wars - The Video Game\|LEGO Star Wars: The Video Game]]* |  |
+| *[[Star Wars - Battlefront\|Star Wars: Battlefront]]* |  |
+| [[2007]] | *[[Star Wars - Empire at War\|Star Wars: Empire at War]]* |  |
+| [[2010]] | *[[Star Wars - The Force Unleashed II\|Star Wars: The Force Unleashed II]]* |  |
+| *[[Star Wars - The Force Unleashed - Ultimate Sith Edition\|Star Wars: The Force Unleashed: Ultimate Sith Edition]]* |  |
+| [[2012]] | *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* |  |
+| [[2013]] | *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* | iOS | *Star Wars: Knights of the Old Republic* ported to a mobile platform for the first time.[^KOTOR-iPad-app-4] |
+| [[2014]] | *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* | Android |  |
+| [[2015]] | *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* | Linux | Steam version on Windows, Linux, and Mac OS platforms updated to support widescreen, controllers, and Steam Workshop for mods.[^SteamNewsKOTOR-6] |
+| [[2019]] | *[[Star Wars - Jedi Knight II - Jedi Outcast\|Star Wars: Jedi Knight II: Jedi Outcast]]* | PS4, Nintendo Switch |  |
+| [[2020]] | *[[Star Wars - Episode I Racer\|Star Wars: Episode I Racer]]* | PS4, Nintendo Switch, Xbox One | Motion controls added in the PS4 and Switch versions.[^SWEIRFAQ-7] |
+| *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* | PS4, Nintendo Switch |  |
+| [[2021]] | *[[Star Wars - Republic Commando\|Star Wars: Republic Commando]]* | PS4, Nintendo Switch |  |
+| *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* | Nintendo Switch |  |
+| [[2022]] | *[[Star Wars - The Force Unleashed\|Star Wars: The Force Unleashed]]* | Nintendo Switch | Port of the Nintendo Wii version of *Star Wars: The Force Unleashed*.[^TFUFAQ-8] |
+| *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* | Nintendo Switch | Remaster with improved resolution and performance.[^SW-KOTOR2-Switch-9] The *Restored Content* mod was planned to be included in a later update, but was ultimately canceled.[^KOTOR2-RC-10] |
+| [[2024]] | *[[Star Wars Battlefront Classic Collection]]* | Windows, PS4, PS5, Nintendo Switch, Xbox One, Xbox Series X/S | Remaster with all DLC maps and characters included.[^SW-BF-11] |
+| *[[Star Wars - Bounty Hunter\|Star Wars: Bounty Hunter]]* | Remaster with updated graphics and controls. Flashlight ability and unlockable Boba Fett skin added.[^PS-BH-12] |
+| [[2025]] | *[[Star Wars - Episode I Jedi Power Battles\|Star Wars: Episode I Jedi Power Battles]]* | Remaster with added characters and togglable lightsaber colors for [[Mace Windu]], [[Adi Gallia]], and [[Plo Koon]].[^SW-JPB-13] |
+| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* |  | Development taken over by [[Saber Interactive]].[^Xbox-Store-14] |
 
 ## Sources
 
@@ -49,6 +76,7 @@ tags:
 [^SW-BF-11]: [*Star Wars Battlefront Classic Collection* Coming March 14](https://www.starwars.com/news/star-wars-battlefront-classic-collection) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240221152705/https://www.starwars.com/news/star-wars-battlefront-classic-collection))
 [^PS-BH-12]: [Jango Fett returns in enhanced Star Wars: Bounty Hunter, coming to PS5 August 1](https://blog.playstation.com/2024/06/27/jango-fett-returns-in-enhanced-star-wars-bounty-hunter-coming-to-ps5-august-1) on [Playstation Blog](https://en.wikipedia.org/wiki/PlayStation#PlayStation_Blog) ([backup link](https://web.archive.org/web/20241112154541/https://blog.playstation.com/2024/06/27/jango-fett-returns-in-enhanced-star-wars-bounty-hunter-coming-to-ps5-august-1))
 [^SW-JPB-13]: [*Star Wars Episode I: Jedi Power Battles* Returns — Reveal](https://www.starwars.com/news/star-wars-episode-i-jedi-power-battles-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241119113150/https://www.starwars.com/news/star-wars-episode-i-jedi-power-battles-announce))
+[^Xbox-Store-14]: [STAR WARS: Knights of the Old Republic Remake™](https://www.xbox.com/en-US/games/store/star-wars-knights-of-the-old-republic-remake/9n9vkfmzqr71) on [Xbox](https://en.wikipedia.org/wiki/Xbox)'s [official website](https://www.xbox.com) ([backup link](https://web.archive.org/web/20261210055116/https://www.xbox.com/en-US/games/store/star-wars-knights-of-the-old-republic-remake/9n9vkfmzqr71))
 
 ## External links
 
@@ -63,29 +91,3 @@ tags:
 In other languages
 
 - [Türkçe](https://starwarsturkiye.com/wiki/Aspyr_Media)
-
-| Year | Title | Platforms | Notes |
-| --- | --- | --- | --- |
-| [[2002]] | *[[Star Wars - Galactic Battlegrounds\|Star Wars: Galactic Battlegrounds]]* | Mac OS |  |
-| *[[Star Wars - Jedi Knight II - Jedi Outcast\|Star Wars: Jedi Knight II: Jedi Outcast]]* |  |
-| [[2003]] | *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* |  |
-| [[2004]] | *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* |  |
-| [[2005]] | *[[LEGO Star Wars - The Video Game\|LEGO Star Wars: The Video Game]]* |  |
-| *[[Star Wars - Battlefront\|Star Wars: Battlefront]]* |  |
-| [[2007]] | *[[Star Wars - Empire at War\|Star Wars: Empire at War]]* |  |
-| [[2010]] | *[[Star Wars - The Force Unleashed II\|Star Wars: The Force Unleashed II]]* |  |
-| *[[Star Wars - The Force Unleashed - Ultimate Sith Edition\|Star Wars: The Force Unleashed: Ultimate Sith Edition]]* |  |
-| [[2012]] | *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* |  |
-| [[2013]] | *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* | iOS | *Star Wars: Knights of the Old Republic* ported to a mobile platform for the first time.[^KOTOR-iPad-app-4] |
-| [[2014]] | *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* | Android |  |
-| [[2015]] | *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* | Linux | Steam version on Windows, Linux, and Mac OS platforms updated to support widescreen, controllers, and Steam Workshop for mods.[^SteamNewsKOTOR-6] |
-| [[2019]] | *[[Star Wars - Jedi Knight II - Jedi Outcast\|Star Wars: Jedi Knight II: Jedi Outcast]]* | PS4, Nintendo Switch |  |
-| [[2020]] | *[[Star Wars - Episode I Racer\|Star Wars: Episode I Racer]]* | PS4, Nintendo Switch, Xbox One | Motion controls added in the PS4 and Switch versions.[^SWEIRFAQ-7] |
-| *[[Star Wars - Jedi Knight - Jedi Academy\|Star Wars: Jedi Knight: Jedi Academy]]* | PS4, Nintendo Switch |
-| [[2021]] | *[[Star Wars - Republic Commando\|Star Wars: Republic Commando]]* | PS4, Nintendo Switch |  |
-| *[[Star Wars - Knights of the Old Republic\|Star Wars: Knights of the Old Republic]]* | Nintendo Switch |  |
-| [[2022]] | *[[Star Wars - The Force Unleashed\|Star Wars: The Force Unleashed]]* | Nintendo Switch | Port of the Nintendo Wii version of *Star Wars: The Force Unleashed*.[^TFUFAQ-8] |
-| *[[Star Wars - Knights of the Old Republic II - The Sith Lords\|Star Wars: Knights of the Old Republic II: The Sith Lords]]* | Nintendo Switch | Remaster with improved resolution and performance.[^SW-KOTOR2-Switch-9] The *Restored Content* mod was planned to be included in a later update, but was ultimately canceled.[^KOTOR2-RC-10] |
-| [[2024]] | *[[Star Wars Battlefront Classic Collection]]* | Windows, PS4, PS5, Nintendo Switch, Xbox One, Xbox Series X/S | Remaster with all DLC maps and characters included.[^SW-BF-11] |
-| *[[Star Wars - Bounty Hunter\|Star Wars: Bounty Hunter]]* | Remaster with updated graphics and controls. Flashlight ability and unlockable Boba Fett skin added.[^PS-BH-12] |
-| [[2025]] | *[[Star Wars - Episode I Jedi Power Battles\|Star Wars: Episode I Jedi Power Battles]]* | Remaster with added characters and togglable lightsaber colors for [[Mace Windu]], [[Adi Gallia]], and [[Plo Koon]].[^SW-JPB-13] |

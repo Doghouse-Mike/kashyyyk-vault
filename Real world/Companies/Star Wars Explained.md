@@ -3,10 +3,10 @@ title: "Star Wars Explained"
 aliases:
   - "Mollie Damon"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Explained"
-revision: 15744195
-archived: 2026-12-03
+revision: 15906999
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 kind: "Companies"
 tags:
   - fandom/starwars
@@ -45,7 +45,7 @@ Star Wars Explained attended [[Celebration Chicago]],[^Email-1] which ran from [
 ## External links
 
 - [Star Wars Explained](https://podcasts.apple.com/us/podcast/star-wars-explained/id1488511803) on [Apple Podcasts](https://www.apple.com/) ([backup link](https://web.archive.org/web/20250207162122/https://podcasts.apple.com/us/podcast/star-wars-explained/id1488511803))
-- Star Wars Explained ([@starwarsexplained.com](https://bsky.app/profile/starwarsexplained.com)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://web.archive.org/web/20250717153644/https://bsky.app/profile/starwarsexplained.com))
+- Star Wars Explained ([@starwarsexplained.com](https://bsky.app/profile/starwarsexplained.com)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://web.archive.org/web/20250717153644/https://bsky.app/profile/starwarsexplained.com))
 - [[Alex Damon]] ([@starwarsexplained](https://instagram.com/starwarsexplained)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-0913-1058-10/https://instagram.com:443/starwarsexplained))
 - [Star wars Explained](https://open.spotify.com/show/3pbE18B1xvD1QgqwDcYsX9) on [Spotify](https://en.wikipedia.org/wiki/Spotify) ([backup link](https://web.archive.org/web/20250102184620/https://open.spotify.com/show/3pbE18B1xvD1QgqwDcYsX9))
 - [[Alex Damon]] ([@starwarsexplained](https://www.threads.com/@starwarsexplained)) on [Threads](https://en.wikipedia.org/wiki/Threads_(social_network%29) ([backup link](https://web.archive.org/web/20260730163906/https://www.threads.com/@starwarsexplained))

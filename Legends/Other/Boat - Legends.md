@@ -12,8 +12,8 @@ aliases:
   - "Somov Rit boats"
   - "Wind-blown boat"
 source: "https://starwars.fandom.com/wiki/Boat/Legends"
-revision: 15759265
-archived: 2026-12-02
+revision: 15907317
+archived: 2026-12-25
 categories:
   - "[[Category - Aquatic vehicle types]]"
   - "[[Category - Legends articles]]"
@@ -61,6 +61,7 @@ The fishermen of the [[Alliance to Restore the Republic - Legends|Rebel Alliance
 - *[[Lords of the Expanse]]*
 - *[[Hideouts & Strongholds]]*
 - *[[The Essential Guide to Droids]]* (as sailing ship)
+- *[[Living Force Campaign Guide]]*
 - *[[Suns of Fortune]]*
 - [[Star Wars - Force and Destiny Beginner Game|*Star Wars: Force and Destiny* Beginner Game]]
 - *[[Strongholds of Resistance]]*

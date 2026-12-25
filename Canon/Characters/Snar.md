@@ -1,10 +1,10 @@
 ---
 title: "Snar"
 source: "https://starwars.fandom.com/wiki/Snar"
-revision: 15904757
-archived: 2026-12-21
+revision: 15908119
+archived: 2026-12-25
 categories:
-  - "[[Category - Alliance to Restore the Republic members]]"
+  - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -22,7 +22,7 @@ tags:
 > | **Descriptive information** | |
 > | Pronouns | He/him[^Pilots-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Alliance to Restore the Republic]][^SE-3] |
+> | Affiliation(s) | • [[Alliance to Restore the Republic]][^SE-3]<br>• [[Rebel Alliance Starfighter Corps]][^Pilots-2] |
 
 > "*I came through a cloud of TIEs with my friend Snar on my right wing, who took a full salvo at point-blank range. Just flew straight into it. There wasn't even anything left of his ship to come out the other side. He was mid-sentence as well, just calling out targets and then…gone.*"
 >

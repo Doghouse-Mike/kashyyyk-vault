@@ -1,8 +1,8 @@
 ---
 title: "Tenoo tree"
 source: "https://starwars.fandom.com/wiki/Tenoo_tree"
-revision: 15820481
-archived: 2026-12-03
+revision: 15909152
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Plants of Tenoo]]"
@@ -28,11 +28,11 @@ tags:
 > ―[[Jedi Initiate]] [[Kai Brightstar]]
 >
 
-**Tenoo trees** were big [[Tree|trees]] growing on [[Tenoo]]. The tree could grow to many varying gigantic heights.[^Get-Well-Nubs-1] Due to its flat surface on top, the Tenoo tree could be used as a steady platform for a [[Starship|starship]] to land on.[^Yoda-s-Mission-2] One particular [[Unidentified giant Tenoo tree|giant Tenoo tree]] had its own ecosystem with many flora and fauna living on top of it.[^Get-Well-Nubs-1]
+**Tenoo trees** were big [[Tree|trees]] growing on [[Tenoo]]. The tree could grow to many varying gigantic heights.[^Get-Well-Nubs-1] Their roots were the most sturdy and durable parts of the tree, and where used by many Tenoo inhabitants to build their homes. [^Rails-3]Due to its flat surface on top, the Tenoo tree could be used as a steady platform for a [[Starship|starship]] to land on.[^Yoda-s-Mission-2] One particular [[Unidentified giant Tenoo tree|giant Tenoo tree]] had its own ecosystem with many flora and fauna living on top of it.[^Get-Well-Nubs-1]
 
 ## Behind the scenes
 
-Tenoo tree first appeared in a *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* short titled "[[Meet the Young Jedi]],"[^Meet-the-Young-Jedi-3] which released on [[March 27]], [[2023]].[^Meet-Release-Date-4] However, the tree was first identified in the first part of the [[Get Well Nubs - The Junk Giant|third episode]] of the [[Young Jedi Adventures Season One|first season]], "[[Get Well Nubs]],"[^Get-Well-Nubs-1] which released on [[May 4]], 2023.[^Get-Well-Nubs-Release-Date-5]
+Tenoo tree first appeared in a *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* short titled "[[Meet the Young Jedi]],"[^Meet-the-Young-Jedi-4] which released on [[March 27]], [[2023]].[^Meet-Release-Date-5] However, the tree was first identified in the first part of the [[Get Well Nubs - The Junk Giant|third episode]] of the [[Young Jedi Adventures Season One|first season]], "[[Get Well Nubs]],"[^Get-Well-Nubs-1] which released on [[May 4]], 2023.[^Get-Well-Nubs-Release-Date-6]
 
 ## Appearances
 
@@ -52,9 +52,10 @@ Tenoo tree first appeared in a *[[Star Wars - Young Jedi Adventures|Star Wars: Y
 
 [^Get-Well-Nubs-1]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Get Well Nubs]]"
 [^Yoda-s-Mission-2]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Yoda's Mission]]"
-[^Meet-the-Young-Jedi-3]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Meet the Young Jedi]]"
-[^Meet-Release-Date-4]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*: [Short 1: Meet the Young Jedi](https://www.youtube.com/watch?v=uCskXmWmNok) on the official Disney Junior [YouTube channel](https://www.youtube.com/@disneyjunior) ([backup link](https://web.archive.org/web/20230327153109/https://www.youtube.com/watch?v=uCskXmWmNok))
-[^Get-Well-Nubs-Release-Date-5]: [Everything New You Can Stream on Disney+ in May 2023](https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20230425070310/https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023))
+[^Rails-3]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Off the Rails (disambiguation)|Off the Rails]]"
+[^Meet-the-Young-Jedi-4]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Meet the Young Jedi]]"
+[^Meet-Release-Date-5]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*: [Short 1: Meet the Young Jedi](https://www.youtube.com/watch?v=uCskXmWmNok) on the official Disney Junior [YouTube channel](https://www.youtube.com/@disneyjunior) ([backup link](https://web.archive.org/web/20230327153109/https://www.youtube.com/watch?v=uCskXmWmNok))
+[^Get-Well-Nubs-Release-Date-6]: [Everything New You Can Stream on Disney+ in May 2023](https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20230425070310/https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023))
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Eclipse"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Eclipse"
-revision: 15673592
-archived: 2026-12-03
+revision: 15908473
+archived: 2026-12-25
 categories:
   - "[[Category - Canon computer and video games]]"
   - "[[Category - Canon media]]"
@@ -66,7 +66,7 @@ In response to the game's announcement, the hashtag #BlackoutStarWarsEclipse was
 
 ## Continuity
 
-*Eclipse* is set to take place during the High Republic Era,[^Announcement-1] a time period originally developed for the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project that officially began in [[January]] 2021 with the release of [[Charles Soule]]'s novel [[The High Republic - Light of the Jedi|*Light of the Jedi*]].[^THR-Revised-Release-Announcement-21] Although announced as the first video game to take place during this era,[^Announcement-1] *Eclipse* was preceded by the [[2020]] VR experience *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]* and its 2021 sequel [[Star Wars - Tales from the Galaxy's Edge – Last Call|*Last Call*]]; both games feature segments set during the High Republic Era wherein the player takes control of the [[Jedi]] [[Ady Sun'Zee]].[^Tales-from-the-Galaxy-s-Edge-22][^TftGE-Last-Call-23]
+*Eclipse* is set to take place during the High Republic Era,[^Announcement-1] a time period originally developed for the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project that officially began in [[January]] 2021 with the release of [[Charles Soule]]'s novel [[The High Republic - Light of the Jedi|*Light of the Jedi*]].[^THR-Revised-Release-Announcement-21] Although announced as the first video game to take place during this era,[^Announcement-1] *Eclipse* was preceded by the [[2020]] VR experience *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]* and its 2021 sequel [[Star Wars - Tales from the Galaxy's Edge – Last Call|*Last Call*]]; both games feature segments set during the High Republic Era wherein the player takes control of the [[Jedi]] [[Ady Sun'Zee]].[^Tales-from-the-Galaxy-s-Edge-22][^TftGE-Last-Call-23] *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*, released in [[2023]], also featured flashbacks to the High Republic.[^Survivor-24]
 
 ## Credits
 
@@ -170,6 +170,7 @@ Miscellanea
 [^THR-Revised-Release-Announcement-21]: [*Star Wars: The High Republic* Sees Revised Release Dates](https://www.starwars.com/news/star-wars-the-high-republic-sees-revised-release-dates) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526132957/https://www.starwars.com/news/star-wars-the-high-republic-sees-revised-release-dates))
 [^Tales-from-the-Galaxy-s-Edge-22]: *[[Star Wars - Tales from the Galaxy's Edge|Star Wars: Tales from the Galaxy's Edge]]*
 [^TftGE-Last-Call-23]: *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]*
+[^Survivor-24]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
 
 ## External links
 

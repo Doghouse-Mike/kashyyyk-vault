@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (905)
+## Pages in this category (906)
 
 - [['The Last Jedi' 360 Experience|"The Last Jedi" 360 Experience]]
 - [[25 Years]]
@@ -663,6 +663,7 @@ In other languages
 - [[Star Wars - Marvel - Hope Assembles 3|Star Wars/Marvel: Hope Assembles 3]]
 - [[Star Wars - Marvel - Hope Assembles 4|Star Wars/Marvel: Hope Assembles 4]]
 - [[Star Wars - Marvel - Hope Assembles 5|Star Wars/Marvel: Hope Assembles 5]]
+- [[Star Wars - Marvel - Hope Assembles 6|Star Wars/Marvel: Hope Assembles 6]]
 - [[Star Wars - Attack of the Clones (Disney Die-Cut Classics)|Star Wars: Attack of the Clones (Disney Die-Cut Classics)]]
 - [[Star Wars - Dad Jokes|Star Wars: Dad Jokes]]
 - [[Star Wars - Dad Jokes Strikes Back|Star Wars: Dad Jokes Strikes Back]]

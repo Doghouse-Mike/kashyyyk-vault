@@ -1,8 +1,8 @@
 ---
 title: "Dixon Just"
 source: "https://starwars.fandom.com/wiki/Dixon_Just"
-revision: 15876542
-archived: 2026-12-02
+revision: 15908681
+archived: 2026-12-25
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -85,6 +85,7 @@ Just was first named in the article "[[Who's Who in the Outlander Club - It's La
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (First identified as Dixon Just)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (Picture only)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode II - Coruscant|Episode II: Coruscant]]" Featurette (Video clip only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

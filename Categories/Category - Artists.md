@@ -48,7 +48,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (154)
+## Pages in this category (155)
 
 - [[Adam Schuman]]
 - [[Adnah Tiblarett]]
@@ -172,6 +172,7 @@ In other languages
 - [[T'gronish]]
 - [[Taieb]]
 - [[Tantagru Motts-Danel]]
+- [[Tarka-Null]]
 - [[Tattooist]]
 - [[Tavris Bahzel]]
 - [[Tema]]

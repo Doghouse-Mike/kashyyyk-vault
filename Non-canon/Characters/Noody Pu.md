@@ -1,8 +1,8 @@
 ---
 title: "Noody Pu"
 source: "https://starwars.fandom.com/wiki/Noody_Pu"
-revision: 14932958
-archived: 2026-12-02
+revision: 15907073
+archived: 2026-12-25
 categories:
   - "[[Category - Former Jedi]]"
   - "[[Category - Individuals of unspecified gender]]"

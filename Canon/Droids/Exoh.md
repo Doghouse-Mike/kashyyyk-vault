@@ -1,8 +1,8 @@
 ---
 title: "Exoh"
 source: "https://starwars.fandom.com/wiki/Exoh"
-revision: 15622995
-archived: 2026-12-02
+revision: 15908202
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Galactic Republic]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|droid] Exoh
-> ![Exoh|250](https://static.wikia.nocookie.net/starwars/images/f/f4/Exoh.png/revision/latest/scale-to-width-down/800)
+> ![Exoh-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/e/eb/Exoh-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

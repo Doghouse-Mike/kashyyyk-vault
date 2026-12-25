@@ -77,7 +77,7 @@ tags:
 
 > [!tip] Trade & places
 > **Major cities:** [[Bollin]], [[Gadrin]], [[Hedrett]], [[Lissken]], [[Mikish]], [[Soboll]], [[Tindark]]  
-> **Points of interest:** [[Cloud Mountain]], [[Hiironi irstat]], [[Ishkik caverns]], [[Kiallquis Mountain Range]], [[Kiirloor]], [[Sacred ch'hala tree grove]]  
+> **Points of interest:** [[Cloud Mountain]], [[Hiironi irstat]], [[Ishkik Caverns]], [[Kiallquis Mountain Range]], [[Kiirloor]], [[Sacred ch'hala tree grove]]  
 
 ## Through the eras
 

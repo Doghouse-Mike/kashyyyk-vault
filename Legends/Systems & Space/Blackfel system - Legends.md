@@ -3,8 +3,8 @@ title: "Blackfel system/Legends"
 aliases:
   - "Blackfel system/Legends"
 source: "https://starwars.fandom.com/wiki/Blackfel_system/Legends"
-revision: 15904790
-archived: 2026-12-21
+revision: 15907907
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Empire star systems]]"
   - "[[Category - Greater Plooriod sector locations]]"
@@ -69,7 +69,7 @@ The Blackfel system was contained [[Blackfel]],[^Boba-Fett-is-Dead-2-3] an [[Gal
 
 Around [[1 BBY - Legends|1 BBY]],[^Boba-Fett-is-Dead-Date-5] [[Stormtrooper - Legends|Stormtrooper]] [[Captain - Legends|Captain]] [[Mac Ewevs]], who was stationed at the [[Imperial base (Blackfel)|Imperial base]] on Blackfel, was hired to [[Death - Legends|kill]] the [[Bounty hunter - Legends|bounty hunter]] [[Boba Fett - Legends|Boba Fett]]. Believing they had succeeded, Ewevs returned to their [[Squad - Legends|squad]] on Blackfel; however, Fett survived and began tracking down his would-be [[Assassin - Legends|assissins]]. When Fett arrived in the Blackfel system, he initially ignored Imperial requests for a clearance code, instead working to damage his [[Shuttle - Legends|shuttle]], the [[Fallon (shuttle)|*Fallon*]]. After passing by at least four [[Imperial-class Star Destroyer - Legends|*Imperial*-class Star Destroyers]] and several [[TIE - ln space superiority starfighter|TIE fighters]] in [[Orbit - Legends|orbit]] over Blackfel, Fett crashed the *Fallon* into the flight control tower killing the [[Unidentified Imperial Officer (Blackfel)|Imperial officer]] who was requesting clearance codes.[^Boba-Fett-is-Dead-2-3]
 
-While Fett, who was disguised as a Stromtrooper, made his way to Ewevs, he was stopped by [[Anakin Skywalker - Legends|Darth Vader]] who demanded to know what had happened. Accepting the bounty hunter's explanation, Vader allowed Fett to continue on his way. When the bounty hunter found Ewevs, he tried to invoke Vader's authority to separate the Captain from their squad; however, Ewevs realized Fett was an impersonator and ordered their Stormtroopers into [[Attack Formation Seven|formation]]. Realizing they had formed up near several [[Grenade - Legends|grenades]], Fett blasted the grenades and blew up the assembled [[Trooper - Legends|troopers]]. Fett then took the injured Captain to a [[Lambda-class T-4a shuttle - Legends|Lambda-class shuttle]], which he proceeded to steal and leave the system.[^Boba-Fett-is-Dead-3-4]
+While Fett, who was disguised as a stromtrooper, made his way to Ewevs, he was stopped by [[Anakin Skywalker - Legends|Darth Vader]] who demanded to know what had happened. Accepting the bounty hunter's explanation, Vader allowed Fett to continue on his way. When the bounty hunter found Ewevs, he tried to invoke Vader's authority to separate the captain from their squad; however, Ewevs realized Fett was an impersonator and ordered their Stormtroopers into [[Attack Formation Seven|formation]]. Realizing they had formed up near several [[Grenade - Legends|grenades]], Fett blasted the grenades and blew up the assembled [[Trooper - Legends|troopers]]. Fett then took the injured captain to a [[Lambda-class T-4a shuttle - Legends|Lambda-class shuttle]], which he proceeded to steal and leave the system.[^Boba-Fett-is-Dead-3-4]
 
 ## Behind the scenes
 

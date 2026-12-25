@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Survivor's Quest"
   - "Survivor’s Quest"
 source: "https://starwars.fandom.com/wiki/Survivor's_Quest"
-revision: 15828718
-archived: 2026-12-03
+revision: 15908080
+archived: 2026-12-25
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Legends media]]"
@@ -130,7 +130,7 @@ Events
 
 Locations
 
-| - [[Core Worlds - Legends\|Core Worlds]] (Mentioned only)   - [[Alderaan - Legends\|Alderaan]] (Mentioned only)   - [[Coruscant - Legends\|Coruscant]] (Mentioned only)     - [[Jedi Temple - Legends\|Jedi Temple]] (Mentioned only) - [[Corporate Sector - Legends\|Corporate Sector]] (Mentioned only) - [[Hadar sector - Legends\|Hadar sector]] (Mentioned only) - [[Inner Rim - Legends\|Inner Rim]] (Mentioned only) - [[Naboo - Legends\|Naboo]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Bastion - Legends\|Bastion]] (Mentioned only)   - [[Comra - Legends\|Comra]] (Mentioned only)   - [[Dagobah - Legends\|Dagobah]] (Mentioned only)   - [[Domgrin system - Legends\|Domgrin system]] (First mentioned)   - [[Geonosis - Legends\|Geonosis]] (Mentioned only)   - [[Gonmore]] (First mentioned)   - [[Honoghr - Legends\|Honoghr]] (Mentioned only)   - [[Jerf Huxley's cantina]] (First appearance)   - [[Mos Eisley - Legends\|Mos Eisley]] (Mentioned only)   - [[Tatooine - Legends\|Tatooine]] (Mentioned only)   - [[Yavin 4 - Legends\|Yavin 4]] (Mentioned only)     - [[Jedi Praxeum\|Jedi academy]] (Mentioned only) - [[Unknown Regions - Legends\|Unknown Regions]]   - [[Brask Oto Command Station]] (First appearance)   - [[Crustai system - Legends\|Crustai system]] (First appearance)     - [[Crustai]] (First appearance)   - [[The Redoubt - Legends\|The Redoubt]] (First appearance)   - [[Sarvchi - Legends\|Sarvchi]] (First mentioned) - [[Wild Space - Legends\|Wild Space]]   - [[Nirauan system - Legends\|Nirauan system]]     - [[Nirauan - Legends\|Nirauan]]       - [[Hand of Thrawn]] (Mentioned only) |
+| - [[Core Worlds - Legends\|Core Worlds]] (Mentioned only)   - [[Alderaan - Legends\|Alderaan]] (Mentioned only)   - [[Coruscant - Legends\|Coruscant]] (Mentioned only)     - [[Jedi Temple - Legends\|Jedi Temple]] (Mentioned only) - [[Corporate Sector - Legends\|Corporate Sector]] (Mentioned only) - [[Hadar sector - Legends\|Hadar sector]] (Mentioned only) - [[Inner Rim - Legends\|Inner Rim]] (Mentioned only) - [[Naboo - Legends\|Naboo]] (Mentioned only) - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Bastion - Legends\|Bastion]] (Mentioned only)   - [[Comra - Legends\|Comra]] (Mentioned only)   - [[Dagobah - Legends\|Dagobah]] (Mentioned only)   - [[Domgrin system - Legends\|Domgrin system]] (First mentioned)   - [[Geonosis - Legends\|Geonosis]] (Mentioned only)   - [[Gonmore]] (First mentioned)   - [[Honoghr - Legends\|Honoghr]] (Mentioned only)   - [[Jerf Huxley's cantina]] (First appearance)   - [[Tatooine - Legends\|Tatooine]] (Mentioned only)     - [[Mos Eisley - Legends\|Mos Eisley]] (Mentioned only)   - [[Yavin 4 - Legends\|Yavin 4]] (Mentioned only)     - [[Jedi Praxeum\|Jedi academy]] (Mentioned only) - [[Unknown Regions - Legends\|Unknown Regions]]   - [[Brask Oto Command Station]] (First appearance)   - [[Crustai system - Legends\|Crustai system]] (First appearance)     - [[Crustai]] (First appearance)   - [[The Redoubt - Legends\|The Redoubt]] (First appearance)   - [[Sarvchi - Legends\|Sarvchi]] (First mentioned) - [[Wild Space - Legends\|Wild Space]]   - [[Nirauan system - Legends\|Nirauan system]]     - [[Nirauan - Legends\|Nirauan]]       - [[Hand of Thrawn]] (Mentioned only) |
 | --- |
 
 Organizations and titles

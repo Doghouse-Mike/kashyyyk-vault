@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (9)
+## Pages in this category (10)
 
 - [[MSE-15 droid]]
 - [[MSE-4]]
@@ -28,4 +28,5 @@ In other languages
 - [[MSE-6 series repair droid]]
 - [[MSE-6 series repair droid - Legends|MSE-6 series repair droid/Legends]]
 - [[MSE-9 General Purpose Droid]]
+- [[Polar Mouse Droid]]
 - [[Unidentified MSE droid series]]

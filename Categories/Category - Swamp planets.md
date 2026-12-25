@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (114)
+## Pages in this category (115)
 
 - [[Ab Dalis]]
 - [[Abraxin]]
@@ -82,6 +82,7 @@ In other languages
 - [[Manpha - Legends|Manpha/Legends]]
 - [[Marca]]
 - [[Marca - Legends|Marca/Legends]]
+- [[Marshellon]]
 - [[Melnea's World - Legends|Melnea's World/Legends]]
 - [[Mijos]]
 - [[Mijos - Legends|Mijos/Legends]]

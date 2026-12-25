@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,814)
+## Pages in this category (6,823)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -776,6 +776,7 @@ In other languages
 - [[CG-412's grandfather]]
 - [[Ch'arb]]
 - [[Cha Niathal's assistant]]
+- [[Cha Okko]]
 - [[Chadkol Gee]]
 - [[Chaf'orm'bintrano's contact]]
 - [[Chaia]]
@@ -1033,6 +1034,5 @@ In other languages
 - [[Darth Tenebrous]]
 - [[Darth Tenebrous's Sith Master]]
 - [[Darth Tigran]]
-- [[Darth VaGhal]]
 
-*…and 5,814 more — see this note's backlinks.*
+*…and 5,823 more — see this note's backlinks.*

@@ -3,8 +3,8 @@ title: "Sathiemon system/Legends"
 aliases:
   - "Sathiemon system/Legends"
 source: "https://starwars.fandom.com/wiki/Sathiemon_system/Legends"
-revision: 15613652
-archived: 2026-12-03
+revision: 15908111
+archived: 2026-12-25
 categories:
   - "[[Category - Galactic Empire star systems]]"
   - "[[Category - Illisurevimurasi sector locations]]"
@@ -53,6 +53,12 @@ The Sathiemon system was established in [[Star Wars - The Essential Atlas Online
 ## Sources
 
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First identified as Sathiemon system)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 132|*Star Wars Insider* 132]] (First pictured)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Star Wars Insider Awards - The Results|*Star Wars Insider* Awards: The Results]]" — [[Star Wars Insider 137|*Star Wars Insider* 137]] (Picture only)
 
 ## Notes and references
 

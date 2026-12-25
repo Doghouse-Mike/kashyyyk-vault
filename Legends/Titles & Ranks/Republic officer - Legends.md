@@ -3,10 +3,10 @@ title: "Republic officer/Legends"
 aliases:
   - "Republic officer/Legends"
 source: "https://starwars.fandom.com/wiki/Republic_officer/Legends"
-revision: 15590434
-archived: 2026-12-03
+revision: 15907115
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Republic officer]]"
 government:
@@ -66,10 +66,8 @@ During the Clone Wars, while [[Cloning - Legends|clones]] such as [[Clone Captai
 ## Sources
 
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
-
-   [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
-
-   [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
+- [Admiral Coburn](https://web.archive.org/web/20131031051336/http://starwars.com/explore/encyclopedia/characters/admiralcoburn) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiralcoburn) is defunct)
+- [Republic attack shuttle](https://web.archive.org/web/20120721004813/http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicattackshuttle) is defunct)
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Join Us or Die]]* Card: [Award Ceremony](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/join-us-or-die/award-ceremony-r755)  ([backup link](https://web.archive.org/web/20171027040709/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/echoes-of-the-force-cycle/join-us-or-die/award-ceremony-r755)) (Picture only)
 
 ## Notes and references
@@ -86,4 +84,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Oficial_de_la_Rep%C3%BAblica)
 
 - Related categories:
-- Galactic Republic military officers
+- [[Category - Galactic Republic military officers|Galactic Republic military officers]]

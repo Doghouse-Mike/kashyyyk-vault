@@ -6,8 +6,8 @@ aliases:
   - "Snubfighters"
   - "Snubship"
 source: "https://starwars.fandom.com/wiki/Snubfighter/Legends"
-revision: 15571460
-archived: 2026-12-03
+revision: 15907329
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Slang]]"
@@ -53,12 +53,12 @@ In the [[Great Hyperspace War - Legends|Great Hyperspace War]], Republic and [[J
 - [[Star Wars Handbook 1 - X-Wing Rogue Squadron|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]]
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Special Edition Limited]]* Card: [Koensayr Manufacturing](https://res.starwarsccg.org/cardlists/images/starwars/SpecialEdition-Light/large/koensayrmanufacturing.gif) ([backup link](https://web.archive.org/web/20220802122436/https://res.starwarsccg.org/cardlists/images/starwars/SpecialEdition-Light/large/koensayrmanufacturing.gif))
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Death Star II Limited]]* Card: [Superlaser Mark II](https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Dark/large/superlasermarkii.gif) ([backup link](https://web.archive.org/web/20220731220930/https://res.starwarsccg.org/cardlists/images/starwars/DeathStarII-Dark/large/superlasermarkii.gif))
+- *[[Living Force Campaign Guide]]*
 - *[[Geonosis and the Outer Rim Worlds]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Balance of the Force]]* Card: [TIE Interceptor](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/tie-interceptor-balance-of-the-force-d01-23)  ([backup link](https://web.archive.org/web/20210824204048/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/balance-of-the-force/tie-interceptor-balance-of-the-force-d01-23))
-
-   [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
+- [clone Z-95 starfighter](https://web.archive.org/web/20140101114158/http://starwars.com/explore/encyclopedia/technology/z95headhunter) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/z95headhunter) is defunct)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - [[Stay on Target (sourcebook)|*Stay on Target*]]
 - *[[Lords of Nal Hutta]]*

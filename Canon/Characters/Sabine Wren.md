@@ -4,9 +4,10 @@ aliases:
   - "Ria Talla"
   - "Sabine"
   - "Spectre-5"
+  - "Stevie"
 source: "https://starwars.fandom.com/wiki/Sabine_Wren"
-revision: 15864519
-archived: 2026-12-03
+revision: 15908577
+archived: 2026-12-25
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Artists]]"

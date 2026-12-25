@@ -1,8 +1,8 @@
 ---
 title: "The Padawan Reading List"
 source: "https://starwars.fandom.com/wiki/The_Padawan_Reading_List"
-revision: 14698766
-archived: 2026-12-03
+revision: 15909310
+archived: 2026-12-25
 categories:
   - "[[Category - 1999 articles and stories]]"
   - "[[Category - Star Wars Galaxy Collector articles]]"
@@ -29,3 +29,7 @@ tags:
 ## Notes and references
 
 [^SWGC7-1]: *Star Wars Galaxy Collector* 7
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9E%E1%83%90%E1%83%93%E1%83%90%E1%83%95%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%99%E1%83%98%E1%83%97%E1%83%AE%E1%83%90%E1%83%95%E1%83%98_%E1%83%A1%E1%83%98%E1%83%90)

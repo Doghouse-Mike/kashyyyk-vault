@@ -1,8 +1,8 @@
 ---
 title: "Karbin"
 source: "https://starwars.fandom.com/wiki/Karbin"
-revision: 15905746
-archived: 2026-12-21
+revision: 15908319
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -81,6 +81,13 @@ Not long after, [[Grand General]] [[Cassio Tagge]] dispatched Commander Karbin t
 
 ### Battle of Vrogas Vas
 
+> "*You are not the only one capable of deception, Karbin. You will delay me from the boy no longer."\
+> "This... This isn't just revenge for the Death Star, is it? This is something else."\
+> "You will never know.*"
+>
+> ―Vader and Karbin
+>
+
 ![Vader delivered Karbin's remains to Palpatine after his death.|180](https://static.wikia.nocookie.net/starwars/images/2/2a/VaderFoundKarbin-2015DarthVader16.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -96,37 +103,44 @@ During his confrontation with [[Tulon Voidgazer]] aboard [[Cylo's whale fleet|Cy
 
 ## Personality and traits
 
-![Karbin's arrival on the planet Vrogas Vas|180](https://static.wikia.nocookie.net/starwars/images/f/f3/KarbinArrival-2015DarthVader14.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Karbin's arrival on the planet Vrogas Vas
-
-Karbin's arrival on the planet Vrogas Vas
-
-A Mon Calamari male[^Darth-Vader-6-4] who stood taller than 1.83 [[Meter|meters]],[^Height-5] Karbin had [[Color|yellow]] [[Eye|eyes]] and mottled brown skin. As a cyborg, he possessed two arms that could split into four, each ending in three fingers, as well as three-clawed feet. Karbin wore a short [[Cape|cape]] fastened with a circular gold clasp, and a [[Clothing|loincloth]] hanging between his legs. His [[Skeleton|skeletal]] cybernetic body was inspired by that of General Grievous, whom Doctor Cylo greatly admired. Cylo regarded Grievous's design as an initial step toward his own cybernetic creations, considering Karbin its successor.[^Darth-Vader-6-4]
-
-Karbin was ambitious and believed his military experience and former rank made him better suited to command than the [[Astarte line|Astarte twins]], [[Aiolin Astarte|Aiolin]] and [[Morit Astarte|Morit]], whom he considered inexperienced in leading a military campaign. He openly questioned Grand General Cassio Tagge's decision to entrust them with the [[Mission to the Anthan system|campaign]] against the [[Plasma Devils]], insisting that he should have been given command instead. However, Tagge rebuked Karbin for challenging his authority, reminding him that he was his superior and that the Emperor regarded Karbin merely as a useful tool. Tagge further emphasized that Karbin had yet to prove himself worthy of being considered his equal.[^Darth-Vader-12-10] Despite his confidence in his ability to challenge Vader, the Sith Lord distinguished Karbin from Cylo's other creations on account of his military background. When confronting Tulon Voidgazer, Vader questioned her ability to stand against a Dark Lord of the Sith, emphasizing that, unlike Karbin, she was a scientist rather than a soldier.[^End-of-Games-2-14] Karbin was also arrogant and vindictive, taking satisfaction in the prospect of Darth Vader's death at his hands. He openly proclaimed that he had engineered Vader's downfall and intended to rise to greater prominence following his demise. Karbin was similarly overconfident in his ability to defeat the Sith Lord, believing that Vader was outmatched when confronted by multiple opponents.[^Vader-Down-5-6]
-
-## Skills and abilities
-
 > "*Rooting out insurgents followed by a full military deployment? The twins have very little experience in running a campaign. It should be me.*"\
 > "*You* were *a general, Karbin. Even if you still held that rank, I am* grand *general. Do not think to question me. The Emperor thinks you a useful tool. You have much to prove before I consider you a peer. Prove yourself.*"
 >
-> ―Karbin and Tagge
+> ―Karbin and Cassio Tagge
 >
 
-With the ability to split his two arms into four, he was able to wield four lightsabers at once and could even rotate his wrists to spin all four blades,[^Darth-Vader-6-4] rendering him as dangerous as, if not more than, the former Separatist leader Grievous.[^HC-31-8] His clawed limbs enabled him to climb walls and ceilings; for instance, he crawled from the ceiling to sneak up on Vader and slash him behind with one of his two lightsabers.[^Vader-Down-6-12]
+![Karbin arrived on Vrogas Vas to hunt down Luke Skywalker, while secretly plotting to eliminate Darth Vader.|180](https://static.wikia.nocookie.net/starwars/images/f/f3/KarbinArrival-2015DarthVader14.png/revision/latest/scale-to-width-down/800)
 
-Karbin was one of Cylo's first creations that Vader killed, yet he had the longest fight with the Sith Lord, despite fleeing briefly after losing one of his arms. Vader even asks for Aphra's help in fighting him, although it was more to save time than fear.[^Vader-Down-6-12]
+> [!quote] Image text
+> Karbin arrived on Vrogas Vas to hunt down Luke Skywalker, while secretly plotting to eliminate Darth Vader.
 
-## Equipment
+Karbin arrived on Vrogas Vas to hunt down Luke Skywalker, while secretly plotting to eliminate Darth Vader.
 
-> "*One saber against four. Admit it, Vader. You are outmatched.*"
+A Mon Calamari male[^Darth-Vader-6-4] who stood taller than 1.83 [[Meter|meters]],[^Height-5] Karbin had [[Color|yellow]] [[Eye|eyes]] and mottled brown skin. As a cyborg, he possessed two arms that could split into four, each ending in three fingers, as well as three-clawed feet. Karbin wore a short [[Cape|cape]] fastened with a circular gold clasp over his body and a [[Clothing|loincloth]] suspended to a [[Belt|belt]] around his waist. His [[Skeleton|skeletal]] cybernetic body was inspired by that of General Grievous, whom Doctor Cylo greatly admired. Cylo regarded Grievous's design as an initial step toward his own cybernetic creations, considering Karbin its successor.[^Darth-Vader-6-4]
+
+Karbin was ambitious and believed his military experience and former rank made him better suited to command than the [[Astarte line|Astarte twins]], [[Aiolin Astarte|Aiolin]] and [[Morit Astarte|Morit]], whom he considered inexperienced in leading a military campaign. He openly questioned Grand General Cassio Tagge's decision to entrust them with the [[Mission to the Anthan system|campaign]] against the [[Plasma Devils]], insisting that he should have been given command instead. However, Tagge rebuked Karbin for challenging his authority, reminding him that he was his superior and that the Emperor regarded Karbin merely as a useful tool. Tagge further emphasized that Karbin had yet to prove himself worthy of being considered his equal.[^Darth-Vader-12-10]
+
+Karbin's ambition extended to his desire to supplant Darth Vader as the Emperor's enforcer. During their confrontation on Vrogas Vas, Karbin revealed that he had orchestrated Vader's downfall, expressing his intention to rise to power following the Sith Lord's demise. He further demonstrated his arrogance by asserting that his numerical advantage and cybernetic enhancements made him superior to Vader. Karbin considered the Sith Lord obsolete and regarded himself as the future of the Empire. Following his defeat, Karbin questioned whether Vader's actions were motivated by something beyond revenge for the destruction of the Death Star, although Vader refused to reveal his true intentions.[^Vader-Down-5-6] Vader later recognized Karbin as a soldier, distinguishing his military background from Voidgazer's scientific expertise.[^End-of-Games-2-14]
+
+## Skills and abilities
+
+> "*One saber against four. Admit it, Vader. You are outmatched. You are obsolete! While I am the future of..*"
 >
 > ―Karbin, to Vader
 >
 
-Karbin's cybernetic body had two arms, which could split to reveal another pair, giving him four arms, each with an articulated three-fingered hand, and thus Commander Karbin could wield up to four lightsabers at once,[^Darth-Vader-6-4] just as his predecessor General Grievous did,[^Episode-III-9] and legs that had three [[Claw|claws]] on each foot. In addition, propulsors attached to his back give him an advantage in combat. Only his head were clearly visible.[^Darth-Vader-6-4]
+His arms could split into two separate pairs, allowing him to wield up to four lightsabers simultaneously. His mechanical limbs also allowed him to climb ceilings with ease. He demonstrated the tactical applications of this ability when he crawled along the ceiling to approach Darth Vader from above, surprising the Sith Lord with a lightsaber strike from behind. His augmented physical capabilities also enabled him to cover significant distances with a single leap, as demonstrated when he quickly closed the distance between himself and Vader after being Force pushed by the Sith Lord. Karbin also demonstrated considerable durability, surviving being struck by a large statue that Vader had brought down using the Force.[^Darth-Vader-6-4]
+
+Karbin was capable of holding his own against Vader in lightsaber combat, utilizing his four lightsabers and unconventional fighting style to challenge the Sith Lord.[^Vader-Down-6-12] His abilities rendered him as dangerous as, if not more than, as the former [[Kaleesh]] general had been.[^HC-31-8] Despite losing one of his arms during their confrontation, Karbin briefly retreated before continuing to engage Vader. He was among the first of Cylo's creations to be killed by Vader, but put up the longest fight against the Sith Lord. Vader eventually requested Doctor Aphra's assistance in dealing with Karbin, primarily to expedite the confrontation rather than because he feared being defeated by him. Vader ultimately gained the upper hand and killed Karbin.[^Vader-Down-6-12]
+
+## Equipment
+
+> "*When you wield the power of the dark side... One lightsaber is all you need.*"
+>
+> ―Vader, to Karbin
+>
+
+Commander Karbin has the ability to wield up to four lightsabers at once. His cybernetic body has two arms that can split into four arms, each with an articulated, three-fingered hand, as well as legs with three [[Claw|claws]] on each foot and propulsors mounted on his back.[^Darth-Vader-6-4]
 
 ## Behind the scenes
 

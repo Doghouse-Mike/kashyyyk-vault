@@ -3,8 +3,8 @@ title: "Aries"
 aliases:
   - "Aries"
 source: "https://starwars.fandom.com/wiki/Aries"
-revision: 15905612
-archived: 2026-12-21
+revision: 15908708
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -36,7 +36,7 @@ Aries was mentioned in the [[2019]] novel [[Alphabet Squadron (novel)|*Alphabet 
 
 ## Notes and references
 
-[^Date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates both the [[Battle of Endor]] and the events of [[Alphabet Squadron (novel)|*Alphabet Squadron*]] to [[4 ABY]]. The novel indicates Aries [[Death|died]] after the [[New Republic]]'s [[Declaration of a New Republic|founding]] but before its events. As *Star Wars: Timelines* placed the establishment of the New Republic to 4 [['ABY-BBY' dating system|ABY]], Aries must have passed away in that [[Standard year|year]].
+[^Date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates both the [[Battle of Endor]] and the events of [[Alphabet Squadron (novel)|*Alphabet Squadron*]] to [[4 ABY]]. The novel indicates Aries [[Death|died]] after the [[New Republic]]'s [[Declaration of a New Republic|founding]] but before its events. As *Star Wars: Timelines* places the establishment of the New Republic to 4 [['ABY-BBY' dating system|ABY]], Aries must have passed away in that [[Standard year|year]].
 [^Alphabet-Squadron-2]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]]
 
 In other languages

@@ -4,8 +4,8 @@ aliases:
   - "Darth Sidious' Sith Chalice/Legends"
   - "Sith Chalice/Legends"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_Sith_Chalice/Legends"
-revision: 15901346
-archived: 2026-12-21
+revision: 15909233
+archived: 2026-12-25
 categories:
   - "[[Category - Darth Sidious' collection]]"
   - "[[Category - Legends articles]]"
@@ -74,6 +74,7 @@ The Sith Chalice first appeared in the final [[Star Wars saga|film]] in the [[Pr
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First identified as Sith Chalice)
 - *[[The Making of Star Wars Revenge of the Sith]]* (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
 - *[[Star Wars - Sith Wars|Star Wars: Sith Wars]]*

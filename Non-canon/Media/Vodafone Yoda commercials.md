@@ -1,8 +1,8 @@
 ---
 title: "Vodafone Yoda commercials"
 source: "https://starwars.fandom.com/wiki/Vodafone_Yoda_commercials"
-revision: 15681087
-archived: 2026-12-03
+revision: 15907445
+archived: 2026-12-25
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - 2013 releases]]"
@@ -21,7 +21,7 @@ tags:
 > | **Production information** | |
 > | Released | [[2012]]-[[2013]][^CampaignLive-2] |
 
-From [[2012]] to [[2013]], British internet and mobile phone service producer Vodafone partnered with Lucasfilm to release a series of television commercials featuring [[Yoda - Legends|Yoda]]. In the adverts, Yoda was animated by Industrial Light and Magic and voiced by [[Tom Kane]],[^Vodafonenewsrelease-1][^RadioTimes-3][^FinancialTimes-4] and they showed him getting into humorous situations in modern-day Britain. The campaign consisted of seven television adverts, in addition to numerous print posters featuring Yoda, which were displayed in public areas in towns and cities across the UK.[^GrandVisual-5][^Marketingie-6] The campaign was discontinued from [[2014]].[^CampaignLive-2]
+From [[2012]] to [[2013]], British internet and mobile phone service provider Vodafone partnered with Lucasfilm to release a series of television commercials featuring [[Yoda - Legends|Yoda]]. In the adverts, Yoda was animated by Industrial Light and Magic and voiced by [[Tom Kane]],[^Vodafonenewsrelease-1][^RadioTimes-3][^FinancialTimes-4] and they showed him getting into humorous situations in modern-day Britain. The campaign consisted of seven television adverts, in addition to numerous print posters featuring Yoda, which were displayed in public areas in towns and cities across the UK.[^GrandVisual-5][^Marketingie-6] The campaign was discontinued from [[2014]].[^CampaignLive-2]
 
 ## The commericials
 

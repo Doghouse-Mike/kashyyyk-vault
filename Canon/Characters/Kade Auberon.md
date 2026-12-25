@@ -4,8 +4,8 @@ aliases:
   - "Auberon"
   - "Rock Pirate of Kaneen"
 source: "https://starwars.fandom.com/wiki/Kade_Auberon"
-revision: 15905358
-archived: 2026-12-21
+revision: 15908535
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -33,7 +33,7 @@ tags:
 > ―Rone Acroline, to Kade Auberon
 >
 
-**Kade Auberon**, the self-styled "**Rock Pirate of Kaneen**," was a [[Human|human]][^Databank-3] [[Gender|male]][^Kade-2] [[Fuel|fuel]] [[Thief|thief]][^Databank-3] and [[Pilot|pilot]] who was sought out by [[Rone Acroline]][^Teaser-1] during the [[New Jedi Order Era]].[^Eras-4] Earning a living as a [[Scoundrel|scoundrel]] scouring [[Asteroid|asteroids]] for deposits of the volatile [[Mineral|mineral]] [[Barcite|barcite]] aboard the [[Starship|starship]] *[[Makytis]]*,[^Databank-3] Kade had a [[Bounty|bounty]] placed on his head by the local Sector Patrol.[^Teaser-1]
+**Kade Auberon**, the self-styled "**Rock Pirate of Kaneen**," was a [[Human|human]][^Databank-3] [[Gender|male]][^Kade-2] [[Fuel|fuel]] [[Thief|thief]][^Databank-3] and [[Pilot|pilot]] who was sought out by [[Rone Acroline]][^Teaser-1] during the [[New Jedi Order Era]].[^Eras-4] Earning a living as a [[Scoundrel|scoundrel]] scouring [[Asteroid|asteroids]] for deposits of the volatile [[Mineral|mineral]] [[Barcite|barcite]] aboard the [[Starship|starship]] *[[Makytis]]*,[^Databank-3] Kade had a [[Bounty|bounty]] placed on his head by the local [[Sector Patrol (Kade Auberon)|Sector Patrol]].[^Teaser-1]
 
 This series of events[^Teaser-1] in [[40 ABY]][^Date-5] sent Kade on an adventure on the "wrong side" of [[The galaxy|the galaxy]],[^Kade-2] forcing Auberon to confront his past.[^Kade-2] Kade's [[Starfighter|starfighter]], a decommissioned [[G17 Imperial reaper]]— considered the fastest starfighter ever built— also played a role in this journey.[^D23-6] Kade owned a rock drill for asteroid mining[^Databank-3] and wore a [[Jacket|jacket]] that depicted a skull-and-crossbones with a stylized [[Rebel Alliance starbird]].[^TrailerArticle-7]
 
@@ -44,6 +44,9 @@ Kade Auberon will be portrayed by [[Ryan Gosling]] in the [[2027]] film *[[Star 
 ## Appearances
 
 - [[Starfighter - The Rock Pirate of Kaneen 1|*Starfighter: The Rock Pirate of Kaneen* 1]]
+- [[Starfighter - The Rock Pirate of Kaneen 2|*Starfighter: The Rock Pirate of Kaneen* 2]]
+- [[Starfighter - The Rock Pirate of Kaneen 3|*Starfighter: The Rock Pirate of Kaneen* 3]]
+- [[Starfighter - The Rock Pirate of Kaneen 4|*Starfighter: The Rock Pirate of Kaneen* 4]]
 - *[[Star Wars - Starfighter|Star Wars: Starfighter]]*
 
 ## Sources

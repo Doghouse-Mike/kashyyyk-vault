@@ -3,8 +3,8 @@ title: "Rosh Penin"
 aliases:
   - "Penin"
 source: "https://starwars.fandom.com/wiki/Rosh_Penin"
-revision: 15791237
-archived: 2026-12-03
+revision: 15907983
+archived: 2026-12-25
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Dark Jedi]]"
@@ -89,9 +89,9 @@ While there, Penin tested his new prosthetic left arm which looked identical to 
 
 ## Personality and traits
 
-> "*I'll bet these Cultists can't take on a Jedi.*"
+> "*I bet that these cult guys can't take on a Jedi.*"
 >
-> ―Rosh Penin
+> ―Rosh Penin, to Jaden Korr on the Disciples of Ragnos
 >
 
 ![Penin at the Academy.|205](https://static.wikia.nocookie.net/starwars/images/e/ed/JKAlevelshot_t1_inter.png/revision/latest/scale-to-width-down/800)

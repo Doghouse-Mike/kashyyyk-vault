@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (58)
+## Pages in this category (57)
 
 - [[Armorer]]
 - [[Armorer - Legends|Armorer/Legends]]
@@ -30,7 +30,7 @@ In other languages
 - [[Bombardier - Legends|Bombardier/Legends]]
 - [[Category - Alliance to Restore the Republic military specializations|Category:Alliance to Restore the Republic military specializations]]
 - [[Category - First Order military specializations|Category:First Order military specializations]]
-- [[Category - Galactic Republic soldiers|Category:Galactic Republic soldiers]]
+- [[Category - Galactic Republic military specializations|Category:Galactic Republic military specializations]]
 - [[Category - Imperial military specializations|Category:Imperial military specializations]]
 - [[Category - Imperial Remnant military specializations|Category:Imperial Remnant military specializations]]
 - [[Category - New Republic military specializations|Category:New Republic military specializations]]
@@ -67,7 +67,6 @@ In other languages
 - [[Operations officer]]
 - [[Plasma sphere specialist]]
 - [[Republic pilot]]
-- [[Republic soldier]]
 - [[Sapper (occupation) - Legends|Sapper (occupation)/Legends]]
 - [[Second defense officer]]
 - [[Sensor officer - Legends|Sensor officer/Legends]]

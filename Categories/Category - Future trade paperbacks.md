@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (10)
 
 - [[List of future comics]]
 - [[Star Wars Modern Era Epic Collection - Mutiny at Mon Cala|Star Wars Modern Era Epic Collection: Mutiny at Mon Cala]]
@@ -37,4 +37,3 @@ In other languages
 - [[Star Wars - Skywalker Strikes (compact edition)|Star Wars: Skywalker Strikes (compact edition)]]
 - [[Star Wars - The Book of Boba Fett (trade paperback)|Star Wars: The Book of Boba Fett (trade paperback)]]
 - [[Star Wars - The Fall of Kylo Ren (trade paperback)|Star Wars: The Fall of Kylo Ren (trade paperback)]]
-- [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)|Star Wars: The High Republic Adventures — Pathfinders (trade paperback)]]

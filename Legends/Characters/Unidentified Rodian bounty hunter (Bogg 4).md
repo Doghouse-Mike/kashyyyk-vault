@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Rodian bounty hunter (Bogg 4)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Rodian_bounty_hunter_(Bogg_4)"
-revision: 15906112
-archived: 2026-12-21
+revision: 15907034
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals of unspecified gender]]"

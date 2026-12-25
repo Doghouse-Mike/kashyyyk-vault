@@ -1,8 +1,8 @@
 ---
 title: "Energy harvester"
 source: "https://starwars.fandom.com/wiki/Energy_harvester"
-revision: 14107664
-archived: 2026-12-02
+revision: 15908296
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mining technology]]"
@@ -15,7 +15,7 @@ tags:
 
 ## Behind the scenes
 
-"Energy harvester" seemed to be a generic term to refer to the ships used to mine Genarius, such as the [[AR-25 Bubbleship transport]].
+"Energy harvester" seemed to be a generic term to refer to the ships used to mine Genarius, such as the [[AR-25 transport]].
 
 ## Appearances
 

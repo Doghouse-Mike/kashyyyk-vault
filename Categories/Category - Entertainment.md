@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (164)
+## Pages in this category (165)
 
 - [[A Forbidden Love]]
 - [[Ackbar Tonight]]
@@ -108,6 +108,7 @@ In other languages
 - [[Jedi TradeChips]]
 - [[Jet-stream meditation pool]]
 - [[Kade Genti, Master of Section Nine]]
+- [[Kaernor's Story]]
 - [[Laser Masters]]
 - [[LavaRide]]
 - [[Light show]]

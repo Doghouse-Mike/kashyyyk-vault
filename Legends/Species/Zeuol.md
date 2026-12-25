@@ -3,8 +3,8 @@ title: "Zeuol"
 aliases:
   - "Zeuolin"
 source: "https://starwars.fandom.com/wiki/Zeuol"
-revision: 15819934
-archived: 2026-12-03
+revision: 15908144
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species]]"
@@ -73,11 +73,18 @@ The head of [[Lucasfilm]] Licensing, [[Sue Rostoni]], gave the character her fin
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Prequel Update]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (First mentioned)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Best of Hyperspace]]" — [[Star Wars Insider 73|*Star Wars Insider* 73]] (Picture only)
+- *[[Ultimate Missions - Revenge of the Sith|Ultimate Missions: Revenge of the Sith]]* (Picture only)
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (Picture only)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Long Ago, Far Away - Galaxy Fashion|Long Ago, Far Away: Galaxy Fashion]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Skywalking]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]] (Picture only)
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct) (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -107,4 +114,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Zeuol)
 
 - Related categories:
-- Zeuols
+- [[Category - Zeuols|Zeuols]]

@@ -1,8 +1,8 @@
 ---
 title: "Thrawn (novel)"
 source: "https://starwars.fandom.com/wiki/Thrawn_(novel)"
-revision: 15840671
-archived: 2026-12-03
+revision: 15908142
+archived: 2026-12-25
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon adult novels]]"
@@ -250,7 +250,7 @@ Organisms
 
 Droid models
 
-| - [[Battle droid]]   - [[Droideka]] - [[Bartender droid]] (First identified as bartender droid)   - [[C5 bartender droid]] (First appearance) - [[Droid starfighter]]   - [[Vulture-class starfighter\|*Vulture*-class starfighter]] - [[Guard droid]] (First mentioned) - [[Pistoeka sabotage droid]]   - [[Mark One Pistoeka sabotage droid]] (First appearance) - [[Protocol droid]] (Mentioned only) - [[Maintenance droid\|Repair droid]]   - [[MSE series]]     - [[MSE-6 series repair droid]] - [[Security droid]] - [[Translator droid]] (Mentioned only) |
+| - [[Battle droid]]   - [[Droideka]] - [[Bartender droid]] (First identified as bartender droid)   - [[C5 bartender droid]] (First appearance) - [[Droid starfighter]]   - [[Vulture-class starfighter\|*Vulture*-class starfighter]] - [[Guard droid]] (First mentioned) - [[Pistoeka sabotage droid]]   - [[Mark One buzz droid]] (First appearance) - [[Protocol droid]] (Mentioned only) - [[Maintenance droid\|Repair droid]]   - [[MSE series]]     - [[MSE-6 series repair droid]] - [[Security droid]] - [[Translator droid]] (Mentioned only) |
 | --- |
 
 Events

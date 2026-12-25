@@ -3,8 +3,8 @@ title: "Ahsoka Season 2: A Special Look"
 aliases:
   - "Ahsoka Season 2: A Special Look"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Season_2:_A_Special_Look"
-revision: 15906348
-archived: 2026-12-21
+revision: 15907935
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -40,7 +40,7 @@ tags:
 
 Characters
 
-| - [[Lokan]] - Lokan's apprentice (First mentioned) - [[Anakin Skywalker]] - [[Ahsoka Tano]] |
+| - [[Lokan]] - [[Lokan's apprentice]] (First mentioned) - [[Anakin Skywalker]] - [[Ahsoka Tano]] |
 | --- |
 
 ## Notes and references
@@ -51,3 +51,9 @@ Characters
 ## External links
 
 - [Ahsoka Season 2 | A Special Look](https://www.disneyplus.com/browse/entity-c3f39d3a-5116-469d-8dee-660b305e6d57) on [[Disney+]] ([backup link](https://web.archive.org/web/20261221170112/https://www.disneyplus.com/browse/entity-c3f39d3a-5116-469d-8dee-660b305e6d57))
+
+\
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%A1%E1%83%9D%E1%83%99%E1%83%90:_%E1%83%9B%E1%83%94%E1%83%9D%E1%83%A0%E1%83%94_%E1%83%A1%E1%83%94%E1%83%96%E1%83%9D%E1%83%9C%E1%83%98:_%E1%83%A1%E1%83%9E%E1%83%94%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A8%E1%83%94%E1%83%97%E1%83%95%E1%83%90%E1%83%9A%E1%83%98%E1%83%94%E1%83%A0%E1%83%94%E1%83%91%E1%83%90)

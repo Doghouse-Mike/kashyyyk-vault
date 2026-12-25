@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (844)
+## Pages in this category (845)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[A. Drax]]
@@ -352,6 +352,7 @@ In other languages
 - [[Jho]]
 - [[Jiandy]]
 - [[Joenn]]
+- [[John Comfield]]
 - [[Jom Barell]]
 - [[Jom Irimore]]
 - [[Jon (rebel)]]
@@ -627,7 +628,6 @@ In other languages
 - [[Skritt]]
 - [[Slick (Rebel)]]
 - [[Sloan Rusper]]
-- [[Snar]]
 - [[Solla Kyler]]
 - [[Sondiv Sella]]
 - [[Sosha Soruna]]
@@ -635,6 +635,7 @@ In other languages
 - [[Sova]]
 - [[Squeaky (droid)]]
 - [[Stannik Nhaa]]
+- [[Stockwell]]
 - [[Stoer Kilos]]
 - [[Straker]]
 - [[Sw'isi]]

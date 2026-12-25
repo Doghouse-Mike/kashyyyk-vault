@@ -1,8 +1,8 @@
 ---
 title: "Pit Fight Night"
 source: "https://starwars.fandom.com/wiki/Pit_Fight_Night"
-revision: 15906597
-archived: 2026-12-21
+revision: 15907099
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gaming events]]"
@@ -24,3 +24,7 @@ Pit Fight Night was mentioned in *[[Star Wars - Smuggler's Guide|Star Wars: Smug
 ## Notes and references
 
 [^Smugglers-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%94%E3%83%83%E3%83%88%E3%83%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88%E3%83%BB%E3%83%8A%E3%82%A4%E3%83%88)

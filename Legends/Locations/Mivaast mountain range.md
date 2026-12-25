@@ -1,8 +1,8 @@
 ---
 title: "Mivaast mountain range"
 source: "https://starwars.fandom.com/wiki/Mivaast_mountain_range"
-revision: 12893905
-archived: 2026-12-02
+revision: 15906817
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin locations]]"
   - "[[Category - Legends articles]]"
@@ -12,7 +12,7 @@ kind: "Locations"
 tags:
   - fandom/starwars
 ---
-The **Mivaast mountain range** was a [[Mountain - Legends|mountain]] range that was located on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. The [[Ishkik caverns]], an extensive underground cave system, ran into the Mivaast range.
+The **Mivaast mountain range** was a [[Mountain - Legends|mountain]] range that was located on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. The [[Ishkik Caverns]], an extensive underground cave system, ran into the Mivaast range.
 
 ## Appearances
 

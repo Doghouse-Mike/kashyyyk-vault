@@ -1,14 +1,14 @@
 ---
 title: "Tkaczuk"
 source: "https://starwars.fandom.com/wiki/Tkaczuk"
-revision: 15625319
-archived: 2026-12-03
+revision: 15906637
+archived: 2026-12-25
 categories:
   - "[[Category - Acklays]]"
   - "[[Category - Named creatures]]"
-  - "[[Category - Non-canon articles]]"
+  - "[[Category - Non-canon Legends articles]]"
 homeworld:
-  - "[[Coruscant]]"
+  - "[[Coruscant - Legends]]"
 continuity: "Non-canon"
 kind: "Characters"
 tags:
@@ -20,11 +20,11 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Coruscant]][^Furball-1] |
+> | Homeworld | [[Coruscant - Legends\|Coruscant]][^Furball-1] |
 > | **Descriptive information** | |
-> | Species | [[Acklay]][^Furball-1] |
+> | Species | [[Acklay - Legends\|Acklay]][^Furball-1] |
 
-**Tkaczuk** was an [[Acklay|acklay]] that lived in the [[Coruscant Zoo|Coruscant Intergalactic Zoo]].[^Furball-1] In [[179 BBY]],[^Date-2] Tkaczuk and [[Mr. Growls]], another acklay, disappeared from the zoo.[^Furball-1]
+**Tkaczuk** was an [[Acklay - Legends|Acklay]] that lived in the [[Coruscant Zoo|Coruscant Intergalactic Zoo]].[^Furball-1] In [[179 BBY]],[^Date-2] Tkaczuk and [[Mr. Growls]], another acklay, disappeared from the zoo.[^Furball-1]
 
 ## Behind the scenes
 

@@ -3,10 +3,10 @@ title: "Rebel Force Radio"
 aliases:
   - "RebelForce Radio"
 source: "https://starwars.fandom.com/wiki/Rebel_Force_Radio"
-revision: 15876356
-archived: 2026-12-02
+revision: 15908033
+archived: 2026-12-25
 categories:
-  - "[[Category - Podcasts]]"
+  - "[[Category - Unofficial podcasts]]"
 tags:
   - fandom/starwars
 ---

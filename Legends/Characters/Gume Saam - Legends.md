@@ -3,8 +3,8 @@ title: "Gume Saam/Legends"
 aliases:
   - "Gume Saam/Legends"
 source: "https://starwars.fandom.com/wiki/Gume_Saam/Legends"
-revision: 15865105
-archived: 2026-12-02
+revision: 15909342
+archived: 2026-12-25
 categories:
   - "[[Category - Confederacy of Independent Systems bureaucrats]]"
   - "[[Category - Galactic Republic senators]]"
@@ -124,6 +124,7 @@ In his appearance in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First identified as Gume Saam)
 - *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
@@ -132,6 +133,7 @@ In his appearance in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars
 - [*The Clone Wars* Episode Guide: Heroes on Both Sides](https://web.archive.org/web/20110629044901/https://www.starwars.com/theclonewars/guide/episode310.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode310.html) is defunct)
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - ["Heroes on Both Sides" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide))
+- [[The Official Star Wars Fact File Part 56|*The Official Star Wars Fact File Part* 56]] 20 BBY 5-8: Negotiation or Militarisation?
 
 ## Notes and references
 
@@ -143,7 +145,7 @@ In his appearance in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars
 [^Insider-101-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Ask Lobot]]" — [[Star Wars Insider 101|*Star Wars Insider* 101]]
 [^TEA-7]: *[[The Essential Atlas]]*
 [^HoBS-date-8]: [[The Official Star Wars Fact File Part 56|*The Official Star Wars Fact File Part* 56]] 20 BBY 5-8: Negotiation or Militarisation? dates the events of "[[Heroes on Both Sides]]" to the start of [[20 BBY - Legends|20 BBY]].
-[^Burtoni-Encyclopedia-9]:  [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
+[^Burtoni-Encyclopedia-9]: [Halle Burtoni](https://web.archive.org/web/20131024155545/http://starwars.com/explore/encyclopedia/characters/halleburtoni) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/halleburtoni) is defunct)
 [^ROTS-date-10]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] to [[19 BBY - Legends|19 BBY]].
 [^ROTS-11]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^SWC-TP-12]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*

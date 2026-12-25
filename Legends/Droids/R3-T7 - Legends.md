@@ -4,8 +4,8 @@ aliases:
   - "R3-T7/Legends"
   - "R4-T7"
 source: "https://starwars.fandom.com/wiki/R3-T7/Legends"
-revision: 15906551
-archived: 2026-12-21
+revision: 15909460
+archived: 2026-12-25
 categories:
   - "[[Category - Droids with he - him pronouns]]"
   - "[[Category - Droids with it - its pronouns]]"
@@ -23,6 +23,8 @@ manufacturer:
   - "[[Industrial Automaton - Legends]]"
 product_line:
   - "[[R-series - Legends]]"
+homeworld:
+  - "[[Nubia - Legends]]"
 equipment:
   - "Intellex V"
 continuity: "Legends"
@@ -38,6 +40,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
+> | Homeworld | [[Nubia - Legends\|Nubia]][^FF123-1] |
 > | Manufacturer | [[Industrial Automaton - Legends\|Industrial Automaton]][^FF123-1] |
 > | Product line | [[R-series - Legends\|R-series]][^FF123-1] |
 > | Model | [[R3-series astromech droid - Legends\|R3-series astromech droid]][^FF123-1] |
@@ -71,7 +74,7 @@ Within the course of a few [[Standard hour - Legends|hours]], R3-T7 was left wit
 
 R3-T7 rolled along a street on Coruscant.
 
-While on an errand for its new master, the droid was attacked by a street gang that blasted it at point-blank range. Though the attack should have been the end of R3-T7, its owner was determined to not throw away the droid just yet. It was fixed through a back-alley repair job, but the droid was not as it once was; R3-T7's blast damage was not fully repaired, and it frequently shorted out in flashes of electrical charges. This happened once a day usually, wiping the droid's memories and causing it to wander aimlessly until the merchant collected it. R3-T7's master eventually gave up on the droid and abandoned it on the street.[^FF123-1] Just before the [[First Battle of Geonosis - Legends|outbreak]] of the Clone Wars, the droid wandered the streets of Coruscant's [[CoCo Town - Legends|CoCo Town]].[^CSWE-6]
+While on an errand for its new master, the droid was attacked by a street gang that blasted it at point-blank range. Though the attack should have been the end of R3-T7, its owner was determined to not throw away the droid just yet. It was fixed through a back-alley repair job, but the droid was not as it once was; R3-T7's blast damage was not fully repaired, and it frequently shorted out in flashes of electrical charges. This happened once a day usually, [[Memory wipe - Legends|wiping]] the droid's memories and causing it to wander aimlessly until the merchant collected it. R3-T7's master eventually gave up on the droid and abandoned it on the street.[^FF123-1] Just before the [[First Battle of Geonosis - Legends|outbreak]] of the Clone Wars, the droid wandered the streets of Coruscant's [[CoCo Town - Legends|CoCo Town]].[^CSWE-6]
 
 On one [[Local day - Legends|night]] before the war's outbreak[^AOTC-4] in 22 [['ABY-BBY' dating system - Legends|BBY]],[^NEC-5] the droid strolled along a street in the Uscru District with pedestrian traffic as the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] pulled [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] out of[^AOTC-4] the [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall known as the [[Outlander Club - Legends|Outlander Club]].[^CSWE2-7] What eventually became of R3-T7 was not known. It was likely the droid ended up in a garbage pit, though it was possible a droid appreciator came across R3-T7 and realized how advanced the droid was.[^FF123-1]
 
@@ -119,6 +122,7 @@ According to [[Pablo Hidalgo]], the droid was originally meant to appear in the 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 69|*Star Wars Insider* 69]]
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
 - [[The Official Star Wars Fact File 123|*The Official Star Wars Fact File* 123]] AST 15-16: R3-T7 Astromech Droid
 - *[[The Official Star Wars Fact File Index]]*
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)

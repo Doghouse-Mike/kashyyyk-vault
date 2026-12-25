@@ -3,8 +3,8 @@ title: "Melee/Legends"
 aliases:
   - "Melee/Legends"
 source: "https://starwars.fandom.com/wiki/Melee/Legends"
-revision: 15872401
-archived: 2026-12-02
+revision: 15909470
+archived: 2026-12-25
 categories:
   - "[[Category - Besadii servants]]"
   - "[[Category - Females]]"
@@ -55,7 +55,7 @@ When Gardulla was fed to her own [[Gardulla's krayt dragon|canyon krayt dragon]]
 
 ### In the service of Gardulla the Elder
 
-Melee was a [[Human - Legends|Human]] [[Gender - Legends|girl]] who was a [[Homeworld - Legends|native]] of the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]]. Having been [[Currency - Legends|sold]] as property since her earliest recollections, she knew nothing of her origins and was[^db-1] one of many[^CSWE-3] [[Slavery - Legends|enslaved]] by[^db-1] the [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]][^Gardulla-4] [[Gardulla Besadii the Elder - Legends|Gardulla Besadii the Elder]]. First keeping the girl as a cleaner, Gardulla took note of her hands, tiny and useful in fixing machinery. She then became skilled in the mechanics of [[Podracer - Legends|Podracers]]. Secretly, the girl had dreams of adventures among the [[Star - Legends|stars]], though the harshness of the world[^db-1] she grew up on[^CSWE-3] forced her to keep them to herself and she adopted a tough attitude. She befriended [[Seek - Legends|Seek]], the local bully of [[Slave Quarters Row - Legends|Slave Quarters Row]] in the[^db-1] [[City - Legends|city]][^MosEspa-5] [[Mos Espa - Legends|Mos Espa]], and the two formed a pair that teased the children who dared to dream of a better life,[^db-1] even though Seek had dreams of his own.[^Journal-6] Melee secretly adored[^CSWE-3] the enslaved boy [[Anakin Skywalker - Legends|Anakin Skywalker]], and her insults to him were a cover for her deeply felt, yet inarticulate feelings.[^db-1]
+Melee was a [[Human - Legends|Human]] [[Gender - Legends|girl]] who was a [[Homeworld - Legends|native]] of the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]]. Having been [[Currency - Legends|sold]] as property since her earliest recollections, she knew nothing of her origins and was[^db-1] one of many[^CSWE-3] [[Slavery - Legends|enslaved]] by[^db-1] the [[Hutt - Legends|Hutt]] [[Crime lord - Legends|crime lord]][^Gardulla-4] [[Gardulla Besadii the Elder - Legends|Gardulla Besadii the Elder]]. First keeping the girl as a cleaner, Gardulla took note of her hands, tiny and useful in fixing machinery. She then became skilled in the mechanics of [[Podracer - Legends|Podracers]]. Secretly, the girl had dreams of adventures among the [[Star - Legends|stars]], though the harshness of the world[^db-1] she grew up on[^CSWE-3] forced her to keep them to herself. Melee adopted a tough attitude and befriended [[Seek - Legends|Seek]], the local bully of [[Slave Quarters Row - Legends|Slave Quarters Row]] in the[^db-1] [[City - Legends|city]][^MosEspa-5] [[Mos Espa - Legends|Mos Espa]]. The pair teased the children who dared to dream of a better life,[^db-1] even though Seek had dreams of his own.[^Journal-6] Melee secretly adored[^CSWE-3] the enslaved boy [[Anakin Skywalker - Legends|Anakin Skywalker]], and her insults to him were a cover for her deeply felt, yet inarticulate feelings.[^db-1]
 
 ![Melee and her friends viewed Skywalker's podracer.|300](https://static.wikia.nocookie.net/starwars/images/f/f9/AnakinAndFriends-TPM.png/revision/latest/scale-to-width-down/800)
 
@@ -101,6 +101,7 @@ The character of Melee first appeared in [[George Lucas]]'s [[Star Wars - Episod
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]* Card: [Podrace Prep](https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Light/large/podraceprep.gif) ([backup link](https://web.archive.org/web/20210826001920/https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Light/large/podraceprep.gif))
 - *[[Young Jedi Collectible Card Game]]* — *[[Boonta Eve Podrace (YJCCG)|Boonta Eve Podrace]]* Card: [Melee](https://web.archive.org/web/http://decipher.com/youngjedi/cardlists/boontaevepodrace/light/large/9meleeanakinsfriend.html)
 - [[The Official Star Wars Fact File 9|*The Official Star Wars Fact File* 9]] POD 1-4: Boonta Eve Classic Podrace (Indirect mention only)
+- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
 - [What's the Story, Round 3](https://web.archive.org/web/20080409103808/https://www.starwars.com/databank/updates/news20051118.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20051118.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)

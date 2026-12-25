@@ -1,8 +1,8 @@
 ---
 title: "Xel Chardin"
 source: "https://starwars.fandom.com/wiki/Xel_Chardin"
-revision: 15906296
-archived: 2026-12-21
+revision: 15906650
+archived: 2026-12-25
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -27,8 +27,8 @@ tags:
 > | Hair color | [[Color - Legends\|Black]][^Revenge-1] |
 > | Skin color | Fair (with green [[Tattoo - Legends\|tattoos]])[^Revenge-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Jedi Order]][^Revenge-1] |
-> | Masters | [[Ojiee]] ([[Jedi Master]])[^Revenge-1] |
+> | Affiliation(s) | [[Jedi Order - Legends\|Jedi Order]][^Revenge-1] |
+> | Masters | [[Ojiee]] ([[Jedi Master - Legends\|Jedi Master]])[^Revenge-1] |
 
 **Xel Chardin** was a [[Kiffar - Legends|Kiffar]] [[Padawan - Legends|Jedi apprentice]], who [[Jedi training - Legends|trained]] under the [[Human - Legends|human]] [[Jedi Master - Legends|Jedi Master]] [[Ojiee]].[^Revenge-1]
 

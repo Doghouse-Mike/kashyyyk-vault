@@ -19,9 +19,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (4)
+## Pages in this category (5)
 
 - [[Category - BD explorer droids|Category:BD explorer droids]]
+- [[Category - BDX droids|Category:BDX droids]]
 - [[DD-1A]]
 - [[RE-1]]
 - [[SD-7]]

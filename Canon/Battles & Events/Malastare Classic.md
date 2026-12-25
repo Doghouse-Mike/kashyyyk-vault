@@ -1,8 +1,8 @@
 ---
 title: "Malastare Classic"
 source: "https://starwars.fandom.com/wiki/Malastare_Classic"
-revision: 15898936
-archived: 2026-12-21
+revision: 15907085
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events on Malastare]]"
@@ -34,3 +34,7 @@ The Malastare Classic was mentioned in *[[Star Wars - Smuggler's Guide|Star Wars
 ## Notes and references
 
 [^Smugglers-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A2%E3%83%BB%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF)

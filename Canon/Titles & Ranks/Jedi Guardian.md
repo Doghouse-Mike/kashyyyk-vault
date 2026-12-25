@@ -3,11 +3,11 @@ title: "Jedi Guardian"
 aliases:
   - "Warrior Master"
 source: "https://starwars.fandom.com/wiki/Jedi_Guardian"
-revision: 15508875
-archived: 2026-12-02
+revision: 15907206
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Law enforcement ranks]]"
   - "[[Category - Stubs]]"
 counterpart: "[[Jedi Guardian - Legends]]"
@@ -44,8 +44,7 @@ tags:
 
 ## Sources
 
-
-   [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+- [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [Hidden Knowledge: 5 Fascinating Facts about the Jedi Temple](https://web.archive.org/web/20200509144442/https://www.starwars.com/news/hidden-knowledge-5-fascinating-facts-about-the-jedi-temple) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/hidden-knowledge-5-fascinating-facts-about-the-jedi-temple) is obsolete) (First identified as Warrior Master)
 - *[[Nexus of Power]]*
 - *[[Savage Spirits]]* (First identified as Jedi Guardian)
@@ -64,4 +63,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Guardi%C3%A1n_Jedi)
 
 - Related categories:
-- Jedi Guardians
+- [[Category - Jedi Guardians|Jedi Guardians]]

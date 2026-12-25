@@ -1,8 +1,8 @@
 ---
 title: "Advertisement"
 source: "https://starwars.fandom.com/wiki/Advertisement"
-revision: 14985104
-archived: 2026-12-02
+revision: 15908369
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Paintings and posters]]"
@@ -26,7 +26,7 @@ tags:
 
 ## Behind the scenes
 
-The *Advertisement* can be obtained via the rare loot system. The advertisement in question dated back to an early version of [[Jabba Desilijic Tiure - Legends|Jabba's]] Themepark, but it is no longer available as of 2004. The picture came in either a normal or ornate frames of gold or silver color.
+The *Advertisement* can be obtained via the rare loot system. The advertisement in question dated back to an early version of [[Jabba Desilijic Tiure - Legends|Jabba's]] Themepark, but it is no longer available as of [[2004]]. The picture came in either a normal or ornate frames of gold or silver color.
 
 ## Appearances
 

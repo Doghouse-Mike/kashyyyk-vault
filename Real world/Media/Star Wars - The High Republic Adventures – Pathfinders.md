@@ -3,8 +3,8 @@ title: "Star Wars: The High Republic Adventures – Pathfinders"
 aliases:
   - "Star Wars: The High Republic Adventures – Pathfinders"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders"
-revision: 15885602
-archived: 2026-12-03
+revision: 15907020
+archived: 2026-12-25
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Dark Horse Comics comic miniseries]]"
@@ -78,4 +78,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%90%E1%83%A7%E1%83%95%E1%83%90%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%90:_%E1%83%97%E1%83%90%E1%83%95%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%95%E1%83%9A%E1%83%94%E1%83%91%E1%83%98:_%E1%83%9B%E1%83%94%E1%83%99%E1%83%95%E1%83%9A%E1%83%94%E1%83%94%E1%83%91%E1%83%98)
 
 - Related categories:
-- The High Republic Adventures – Pathfinders issues
+- [[Category - The High Republic Adventures – Pathfinders issues|The High Republic Adventures – Pathfinders issues]]

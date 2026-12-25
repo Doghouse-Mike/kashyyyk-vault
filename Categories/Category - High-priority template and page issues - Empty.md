@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (83)
+## Pages in this category (85)
 
 - [[Category - 1st usages with audiobook in parameter|Category:1st usages with audiobook in parameter]]
 - [[Category - 1stID usages without parameters|Category:1stID usages without parameters]]
@@ -56,6 +56,7 @@ In other languages
 - [[Category - Infoboxes with scrollboxes|Category:Infoboxes with scrollboxes]]
 - [[Category - Infoboxes with unnamed parameters|Category:Infoboxes with unnamed parameters]]
 - [[Category - Infoboxes with unrecognized parameters|Category:Infoboxes with unrecognized parameters]]
+- [[Category - Infoboxes without name or title value|Category:Infoboxes without name or title value]]
 - [[Category - Infoboxes without preloads|Category:Infoboxes without preloads]]
 - [[Category - Invalid ProjectStatusCounter values|Category:Invalid ProjectStatusCounter values]]
 - [[Category - Invalid reprint parameters in game citation templates|Category:Invalid reprint parameters in game citation templates]]
@@ -84,7 +85,6 @@ In other languages
 - [[Category - Quotes with obsolete sourcing|Category:Quotes with obsolete sourcing]]
 - [[Category - Set values with undefined formatting text in lookup data|Category:Set values with undefined formatting text in lookup data]]
 - [[Category - Social media citations with missing permanent archival links|Category:Social media citations with missing permanent archival links]]
-- [[Category - SWCT usages with physical Topps set|Category:SWCT usages with physical Topps set]]
 - [[Category - Template usages with missing parameters|Category:Template usages with missing parameters]]
 - [[Category - Templates with duplicate parameters|Category:Templates with duplicate parameters]]
 - [[Category - TOR dates usages without act argument|Category:TOR dates usages without act argument]]
@@ -98,6 +98,8 @@ In other languages
 - [[Category - Usages of Template - Ab with abridged audiobooks|Category:Usages of Template:Ab with abridged audiobooks]]
 - [[Category - Usages of Template - Dialogue with only two speakers|Category:Usages of Template:Dialogue with only two speakers]]
 - [[Category - Usages of Template - WP without parameters|Category:Usages of Template:WP without parameters]]
+- [[Category - Web citation template usages with custom archivedate and nolive flag|Category:Web citation template usages with custom archivedate and nolive flag]]
+- [[Category - Web citation template usages with invalid URL parameters|Category:Web citation template usages with invalid URL parameters]]
 - [[Category - Web citation template usages with positional parameters|Category:Web citation template usages with positional parameters]]
 - [[Category - Web citation template usages without text parameter|Category:Web citation template usages without text parameter]]
 - [[Category - Web citation template usages without URL parameter|Category:Web citation template usages without URL parameter]]

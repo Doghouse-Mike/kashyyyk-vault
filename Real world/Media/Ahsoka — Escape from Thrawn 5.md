@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 5"
 aliases:
   - "Ahsoka - Escape from Thrawn 5"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_5"
-revision: 15731676
-archived: 2026-12-02
+revision: 15908438
+archived: 2026-12-25
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Future comics]]"
@@ -24,11 +24,11 @@ tags:
 > | Publisher | [[Marvel Comics]][^SW-com-1] |
 > | **Chronological information** | |
 > | Timeline | [[9 ABY]][^Date-2] |
-> | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]* |
-> | Issue number | 5 |
+> | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]*[^SW-com-1] |
+> | Issue number | 5[^SW-com-1] |
 > | Preceded by | [[Ahsoka — Escape from Thrawn 4\|*Ahsoka — Escape from Thrawn* 4]] |
 
-***Ahsoka — Escape from Thrawn* 5** is the fifth and final issue of the five-issue miniseries *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*, which will tell the story of [[Ezra Bridger]]'s escape from the *[[Chimaera]]* during the events of the [[Part Eight - The Jedi, the Witch, and the Warlord|finale]] of the [[Ahsoka Season 1|first season]] of the television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. It will be written by [[Rodney Barnes]] using a story by [[Dave Filoni]], drawn by [[Andrea Di Vito]], and will be published by [[Marvel Comics]].[^SW-com-1]
+***Ahsoka — Escape from Thrawn* 5** is the upcoming fifth and final issue of the [[2027]] [[Star Wars comic books|comic]] miniseries *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*. It will tell the story of [[Ezra Bridger]]'s escape from the *[[Chimaera]]* during the events of the [[Part Eight - The Jedi, the Witch, and the Warlord|finale]] of the [[Ahsoka Season 1|first season]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. The issue will be written by [[Rodney Barnes]] using a story by [[Dave Filoni]], illustrated by [[Andrea Di Vito]], and published by [[Marvel Comics]].
 
 ## Sources
 

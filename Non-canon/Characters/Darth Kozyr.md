@@ -1,8 +1,8 @@
 ---
 title: "Darth Kozyr"
 source: "https://starwars.fandom.com/wiki/Darth_Kozyr"
-revision: 14945801
-archived: 2026-12-02
+revision: 15907076
+archived: 2026-12-25
 categories:
   - "[[Category - Darths]]"
   - "[[Category - Individuals of unspecified gender]]"

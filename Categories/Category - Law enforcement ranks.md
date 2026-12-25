@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (100)
+## Pages in this category (99)
 
 - [[Agent]]
 - [[Agent - Legends|Agent/Legends]]
@@ -78,7 +78,6 @@ In other languages
 - [[Jedi Peacekeeper]]
 - [[Jedi Sentinel - Legends|Jedi Sentinel/Legends]]
 - [[Jedi Shadow]]
-- [[Judicial]]
 - [[Judicial Inspector]]
 - [[Judicial - Legends|Judicial/Legends]]
 - [[Junior Lieutenant - Legends|Junior Lieutenant/Legends]]

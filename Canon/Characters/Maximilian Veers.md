@@ -7,8 +7,8 @@ aliases:
   - "Maximillian Veers"
   - "Veers"
 source: "https://starwars.fandom.com/wiki/Maximilian_Veers"
-revision: 15892396
-archived: 2026-12-21
+revision: 15909530
+archived: 2026-12-25
 categories:
   - "[[Category - Blizzard Force personnel]]"
   - "[[Category - Canon articles]]"
@@ -40,7 +40,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Denon]][^USW-1] |
-> | Born | In or after [[44 BBY]][^Birth-date-2] |
+> | Born | During or after [[44 BBY]][^Birth-date-2] |
 > | **Descriptive information** | |
 > | Species | [[Human]][^USW-1] |
 > | Gender | [[Gender\|Male]][^SWE-3] |
@@ -247,7 +247,7 @@ Maximilian Veers appears as the main antagonist in the 2015 [[LEGO Star Wars|LEG
 ## Notes and references
 
 | [^USW-1]: *[[Ultimate Star Wars]]*
-[^Birth-date-2]: In *[[The Living Force]]*, Maximilian Veers is described as "a sandy-[[Hair|haired]] [[Human|human]] of eleven at most." Since ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]] dates the events of *The Living Force* to a [[Standard year|year]] prior to [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*, Veers' [[Reproduction|birth]] date can be approximated to [[44 BBY]] at the earliest.
+[^Birth-date-2]: The events of *[[The Living Force]]* take place one [[Standard year|year]] before the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] per ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]], which equates to [[33 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. In the novel, Maximilian Veers is described as "a sandy-[[Hair|haired]] [[Human|human]] of eleven at most," Veers' [[Reproduction|birth]] date can be approximated to [[44 BBY]] at the earliest.
 [^SWE-3]: [General Veers](https://web.archive.org/web/20131230204902/http://starwars.com/explore/encyclopedia/characters/general-veers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/general-veers) is defunct)
 [^TFA-head-to-head-4]: *[[Star Wars - The Force Awakens - Head-to-Head|Star Wars: The Force Awakens: Head-to-Head]]*
 [^Living-Force-5]: *[[The Living Force]]*

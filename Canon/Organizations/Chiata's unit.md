@@ -1,8 +1,8 @@
 ---
 title: "Chiata's unit"
 source: "https://starwars.fandom.com/wiki/Chiata's_unit"
-revision: 15533389
-archived: 2026-12-02
+revision: 15908087
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grand Army of the Republic units]]"
@@ -31,7 +31,7 @@ tags:
 > ―The Clone Commander in a message, to Chiata
 >
 
-A **unit** of [[Clone trooper|clone troopers]] served under [[Jedi General]] [[Chiata]] in the [[Grand Army of the Republic]] during the [[Clone Wars]]. They were outfitted with [[Phase II clone trooper armor]] customized in light [[Color|yellow]] markings, identical to the [[13th Battalion]] under [[Jedi]] [[General]] [[Jaro Tapal]]. In the final [[Standard day|days]] of the conflict, Chiata and her forces [[Battle against a Separatist dreadnought|engaged]] a [[Providence-class Dreadnought|Separatist dreadnought]], although [[Unidentified Venator-class Star Destroyer (Zeffo)|their]] [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] [[Crash Site|crashed]] on [[Zeffo]]. After the crash, the [[Unidentified Clone Commander (Zeffo)|Clone Commander]] of the unit received [[Order 66]] from [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]], culminating in a [[Skirmish on Zeffo|skirmish]] that led to the [[Death|death]] of some clone forces and Chiata and her [[Padawan]] [[Marseph]].[^JFO-1]
+A **unit** of [[Clone trooper|clone troopers]] served under [[Jedi General]] [[Chiata]] in the [[Grand Army of the Republic]] during the [[Clone Wars]]. They were outfitted with [[Phase II clone trooper armor]], some customized in light [[Color|yellow]] markings identical to the [[13th Battalion]] under [[Jedi]] [[General]] [[Jaro Tapal]]. In the final [[Standard day|days]] of the conflict, Chiata and her forces [[Battle against a Separatist dreadnought|engaged]] a [[Providence-class Dreadnought|Separatist dreadnought]], although [[Unidentified Venator-class Star Destroyer (Zeffo)|their]] [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] [[Crash Site|crashed]] on [[Zeffo]]. After the crash, the [[Unidentified Clone Commander (Zeffo)|Clone Commander]] of the unit received [[Order 66]] from [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]], culminating in a [[Skirmish on Zeffo|skirmish]] that led to the [[Death|death]] of some clone forces and Chiata and her [[Padawan]] [[Marseph]].[^JFO-1]
 
 ## Description
 

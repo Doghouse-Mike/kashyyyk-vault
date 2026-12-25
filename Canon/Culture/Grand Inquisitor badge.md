@@ -1,8 +1,8 @@
 ---
 title: "Grand Inquisitor badge"
 source: "https://starwars.fandom.com/wiki/Grand_Inquisitor_badge"
-revision: 15836415
-archived: 2026-12-02
+revision: 15908516
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Symbols]]"
@@ -40,12 +40,13 @@ The **Grand Inquisitor badge**,[^Dawn-1] or **Grand Inquisitor pin**,[^DV27-2] w
 - *[[Star Wars - The Black Series|Star Wars: The Black Series]]* (*Star Wars: Obi-Wan Kenobi* Figure: [#03: Reva (Third Sister)](https://hasbropulse.com/products/star-wars-the-black-series-reva-third-sister))  (content now obsolete; [backup link](https://web.archive.org/web/20220526170206/https://hasbropulse.com/products/star-wars-the-black-series-reva-third-sister))
 - [Databank Download: Grand Inquisitor, Fallen Jedi & Third Sister Preview](https://www.atomicmassgames.com/transmission/databank-download-grand-inquisitor-fallen-jedi-third-sister-preview) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20230907161928/https://www.atomicmassgames.com/transmission/databank-download-grand-inquisitor-fallen-jedi-third-sister-preview)) (Picture only)
 - *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* (First identified as Grand Inquisitor badge)
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Spark of Rebellion (Star Wars - Unlimited)|Spark of Rebellion]]* Card: [Grand Inquisitor: Hunting the Jedi (Hyperspace)](https://starwarsunlimited.com/cards?cid=1882478690)  ([backup link](https://megalodon.jp/2026-0920-2309-46/https://starwarsunlimited.com:443/cards?cid=1882478690)) (Picture only)
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Spark of Rebellion (Star Wars - Unlimited)|Spark of Rebellion]]* Card: [Grand Inquisitor: Hunting the Jedi (Hyperspace)](https://starwarsunlimited.com/cards?cid=1882478690)  (content now obsolete; [backup link](https://megalodon.jp/2026-0920-2309-46/https://starwarsunlimited.com:443/cards?cid=1882478690)) (Picture only)
 - [[Star Wars Starships & Vehicles 72|*Star Wars Starships & Vehicles*: The *Scythe*]] [[Pilots and Crew Members|Pilots and Crew Members: The Inquisitors]] (Picture only)
 - *[[Weird But True! Star Wars]]* (Picture only)
 - [[Star Wars - Darth Vader 27 (magazine)|*Star Wars: Darth Vader* 27]] [[The Dark Side (department)|The Dark Side: Grand Inquisitor]] (First identified as Grand Inquisitor pin)
 - [Behind Unlimited: Designing Legends of the Force](https://www.starwarsunlimited.com/articles/behind-unlimited-designing-legends-of-the-force) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20250717154946/https://www.starwarsunlimited.com/articles/behind-unlimited-designing-legends-of-the-force)) (Picture only)
 - [Behind Unlimited: On Character Selection](https://www.starwarsunlimited.com/articles/behind-unlimited-on-character-selection) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20251204185600/https://www.starwarsunlimited.com/articles/behind-unlimited-on-character-selection)) (Picture only)
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Icons 2027 Edition]]* Card: [Third Sister: Reckless (Hpyerspace)](https://starwarsunlimited.com/card/6b070f0ae43167f267a31026?printing=6b08306d6685a37424506018)  (**[backup link](https://ghostarchive.org/archive/bcKwk)**) (Picture only)
 
 ## Notes and references
 

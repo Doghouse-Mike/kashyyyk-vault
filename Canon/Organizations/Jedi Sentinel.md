@@ -4,11 +4,11 @@ aliases:
   - "Apprentice Sentinel"
   - "Jedi Sential"
 source: "https://starwars.fandom.com/wiki/Jedi_Sentinel"
-revision: 15720307
-archived: 2026-12-02
+revision: 15907140
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
 counterpart: "[[Jedi Sentinel - Legends]]"
 affiliation:
   - "[[Jedi Order]]"
@@ -97,4 +97,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Centinela_Jedi)
 
 - Related categories:
-- Jedi Sentinels
+- [[Category - Jedi Sentinels|Jedi Sentinels]]

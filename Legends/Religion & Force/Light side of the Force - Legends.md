@@ -8,8 +8,8 @@ aliases:
   - "Light Side of the force"
   - "Light side of the force"
 source: "https://starwars.fandom.com/wiki/Light_side_of_the_Force/Legends"
-revision: 15887994
-archived: 2026-12-21
+revision: 15906785
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - The Force]]"
@@ -142,11 +142,11 @@ An ancient prophecy foretold of a being who would bring balance to the Force and
 
 ## Behind the scenes
 
-Ashla was the name given to the light side of the Force in the [[Adventures of the Starkiller, Episode I - The Star Wars|second draft]] of the script for *[[Star Wars - Episode IV A New Hope|A New Hope]]* and was established as a canon name for "the positive energy of the universe" that would later be called the Force in the [[Star Wars Legends|Expanded Universe]] in the *[[Power of the Jedi Sourcebook]]*. *[[The New Essential Chronology]]* revealed Ashla to be what the early Jedi called the light side.
+Ashla was the name given to the light side of the Force in the [[Adventures of the Starkiller, Episode I - The Star Wars|second draft]] of the script for *[[Star Wars - Episode IV A New Hope|A New Hope]]* and was established as a canon name for "the positive energy of the universe" that would later be called the Force in the [[Star Wars Legends|*Star Wars* Legends]] continuity in *[[Power of the Jedi Sourcebook]]*. *[[The New Essential Chronology]]* revealed Ashla to be what the early Jedi called the light side.
 
-The *Power of the Jedi Sourcebook* states that the [[Potentium]] (the view that the Force is one, and its sides are just a matter of choice of [[Force power - Legends|Force powers]]) is a corrupt, misguided philosophy, thus being the first source to establish from the official perspective that the Jedi Orthodox philosophy reflects the true nature of the Force.
+*Power of the Jedi Sourcebook* states that the [[Potentium]] (the view that the Force is one, and its sides are just a matter of choice of [[Force power - Legends|Force powers]]) is a corrupt, misguided philosophy, thus being the first source to establish from the official perspective that the Jedi Orthodox philosophy reflects the true nature of the Force.
 
-Throughout the films, the "light side" of the Force is never directly named. It is only mentioned by name in sources from the Expanded Universe.
+Throughout the films, the "light side" of the Force is never directly named. It is only mentioned by name in *Star Wars* Legends.
 
 ## Appearances
 
@@ -168,7 +168,7 @@ Throughout the films, the "light side" of the Force is never directly named. It 
 [^Sacrifice-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Sacrifice (episode)|Sacrifice]]"
 [^ROTS-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^TSL-4]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
-[^Tales-of-the-Jedi-audio--5]: [[Tales of the Jedi (audio drama)|*Tales of the Jedi* audio drama]]
+[^TOTJ-5-5]: [[Tales of the Jedi 5|*Tales of the Jedi* 5]]
 [^Episode-2-6]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^KotOR-7]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^OF-8]: [[Outbound Flight (novel)|*Outbound Flight*]]

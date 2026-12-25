@@ -1,8 +1,8 @@
 ---
 title: "A'nang"
 source: "https://starwars.fandom.com/wiki/A'nang"
-revision: 15752412
-archived: 2026-12-02
+revision: 15907968
+archived: 2026-12-25
 categories:
   - "[[Category - Force Adepts]]"
   - "[[Category - Kwa]]"
@@ -60,3 +60,4 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/A%27nang)
 - [español](https://starwars.fandom.com/es/wiki/A%27nang)
+- [français](https://starwars.fandom.com/fr/wiki/A%27nang)

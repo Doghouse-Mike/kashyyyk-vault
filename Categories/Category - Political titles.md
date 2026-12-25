@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (322)
+## Pages in this category (323)
 
 - [[Acting Governor]]
 - [[Adjutant Advisor]]
@@ -101,6 +101,7 @@ In other languages
 - [[Consul of Natural Resources]]
 - [[Consul to the Supreme Tribunal]]
 - [[Consul - Legends|Consul/Legends]]
+- [[Council Chair]]
 - [[Council-Aide]]
 - [[Cultural Minister]]
 - [[Darama]]

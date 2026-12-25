@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (346)
+## Pages in this category (347)
 
 - [[2 Warpod]]
 - [[A-type Stiletto]]
@@ -288,6 +288,7 @@ In other languages
 - [[Scarab-class starfighter]]
 - [[ScragHull commando boat]]
 - [[Seeker (aircraft)]]
+- [[Shakari Gangster Fighter]]
 - [[Shock Hauler 33]]
 - [[Sigil (starfighter)]]
 - [[Sith fighter]]

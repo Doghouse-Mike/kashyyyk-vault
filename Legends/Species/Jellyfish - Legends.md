@@ -4,8 +4,8 @@ aliases:
   - "Jellyfish/Legends"
   - "Mon Calamarian jellyfish"
 source: "https://starwars.fandom.com/wiki/Jellyfish/Legends"
-revision: 15658936
-archived: 2026-12-02
+revision: 15906686
+archived: 2026-12-25
 categories:
   - "[[Category - Creatures of unspecified diet]]"
   - "[[Category - Legends articles]]"
@@ -81,9 +81,9 @@ Other uses for *jellyfish* include:
 
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[Living Force Campaign Guide]]*
 - *[[The Essential Atlas]]*
-
-   [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
+- [Hydroid Medusa](https://web.archive.org/web/20140101144305/http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/hydroidmedusa) is defunct)
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references
@@ -92,4 +92,4 @@ Other uses for *jellyfish* include:
 [^Peurs-2]: "[[La somme de toutes les peurs]]" — [[Casus Belli 99|*Casus Belli* 99]]
 
 - Related categories:
-- Jellyfish
+- [[Category - Jellyfish|Jellyfish]]

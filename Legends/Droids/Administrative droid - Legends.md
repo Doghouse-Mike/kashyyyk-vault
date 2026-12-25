@@ -6,8 +6,8 @@ aliases:
   - "Administrative Droid"
   - "Civil-service droid"
 source: "https://starwars.fandom.com/wiki/Administrative_droid/Legends"
-revision: 14958401
-archived: 2026-12-02
+revision: 15906698
+archived: 2026-12-25
 categories:
   - "[[Category - Class three droid models]]"
   - "[[Category - Droid classifications]]"
@@ -49,6 +49,7 @@ Manufacturers who produced these types of droids included such companies as [[Cy
 - *[[Galaxy Guide 7 - Mos Eisley|Galaxy Guide 7: Mos Eisley]]* (as administrative Droid)
 - *[[Galaxy Guide 9 - Fragments from the Rim|Galaxy Guide 9: Fragments from the Rim]]* (as administration droid)
 - *[[The Essential Guide to Droids]]*
+- *[[Living Force Campaign Guide]]*
 - *[[The New Essential Guide to Droids]]*
 - *[[Knights of the Old Republic Campaign Guide]]*
 
@@ -57,5 +58,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Droide_administrativo/Leyendas)
 
 - Related categories:
-- Administrative droid models
-- Administrative droids
+- [[Category - Administrative droid models|Administrative droid models]]
+- [[Category - Administrative droids|Administrative droids]]

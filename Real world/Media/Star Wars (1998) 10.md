@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 10: Outlander, Part 4"
   - "Star Wars: Republic 10: Outlander, Part 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_10"
-revision: 14741289
-archived: 2026-12-03
+revision: 15909440
+archived: 2026-12-25
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"
@@ -67,6 +67,7 @@ Cover art
 - [[Star Wars - Outlander (trade paperback)|*Star Wars: Outlander* trade paperback]]
 - *[[Star Wars Omnibus - Emissaries and Assassins|Star Wars Omnibus: Emissaries and Assassins]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "High ore"
 source: "https://starwars.fandom.com/wiki/High_ore"
-revision: 15906138
-archived: 2026-12-21
+revision: 15908860
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ores]]"
@@ -23,7 +23,7 @@ However, following the [[Battle of Yavin]] between the rebels and the [[Galactic
 
 ## Behind the scenes
 
-High ore was mentioned in the [[Han Solo 1|first issue]] of the [[Star Wars comic books|comic book]] series *[[Star Wars - Han Solo|Star Wars: Han Solo]]*,[^HS1-1] which was written by [[Marjorie Liu]] and published by [[Marvel Comics]] on [[June 15]], [[2016]].[^Marvel-4]
+High ore was mentioned in the [[Han Solo 1|first issue]] of the [[2016]] [[Star Wars comic books|comic book]] miniseries *[[Star Wars - Han Solo|Star Wars: Han Solo]]*. The issue was written by [[Marjorie Liu]] and published by [[Marvel Comics]][^HS1-1] on [[June 15]], 2016.[^Marvel-4]
 
 ## Appearances
 

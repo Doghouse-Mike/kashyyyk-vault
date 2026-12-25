@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (58)
+## Pages in this category (59)
 
 - [[Abandoned lommite mines]]
 - [[Adrens quarters]]
@@ -78,6 +78,7 @@ In other languages
 - [[Tarkin Memorial Conference Center]]
 - [[The Warden's stronghold]]
 - [[Unidentified air scrubber farm]]
+- [[Unidentified bunker (Eriadu City)]]
 - [[Unidentified commissary]]
 - [[Unidentified galaxy-class spaceport]]
 - [[Unidentified public shipyard]]

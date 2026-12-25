@@ -1,8 +1,8 @@
 ---
 title: "Morla"
 source: "https://starwars.fandom.com/wiki/Morla"
-revision: 15769560
-archived: 2026-12-02
+revision: 15907182
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Morla
-> ![Morla-THRAP-1|250](https://static.wikia.nocookie.net/starwars/images/c/c8/Morla-THRAP-1.png/revision/latest/scale-to-width-down/800)
+> ![Morla-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/6/61/Morla-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

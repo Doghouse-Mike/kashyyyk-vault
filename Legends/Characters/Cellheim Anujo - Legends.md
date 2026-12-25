@@ -3,8 +3,8 @@ title: "Cellheim Anujo/Legends"
 aliases:
   - "Cellheim Anujo/Legends"
 source: "https://starwars.fandom.com/wiki/Cellheim_Anujo/Legends"
-revision: 15895618
-archived: 2026-12-21
+revision: 15908674
+archived: 2026-12-25
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Galactic Republic bureaucrats]]"
@@ -82,6 +82,7 @@ The character was portrayed by [[T.V. Moore]][^Snapshot-15] during filming in [A
 - *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* (First identified as Cellheim Anujo)
 - [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars Annual 2010]]* (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

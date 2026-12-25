@@ -1,8 +1,8 @@
 ---
 title: "Darth Sidious' collection"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_collection"
-revision: 15707303
-archived: 2026-12-02
+revision: 15909235
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sith artifacts]]"
@@ -68,4 +68,4 @@ As his public persona, Sheev Palpatine, Sith artifacts, including a [[Darth Sidi
 [^VE-3]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 
 - Related categories:
-- Darth Sidious' collection
+- [[Category - Darth Sidious' collection|Darth Sidious' collection]]

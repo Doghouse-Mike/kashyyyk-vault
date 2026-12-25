@@ -3,13 +3,12 @@ title: "Star Wars: The High Republic Adventures — Pathfinders (trade paperback
 aliases:
   - "Star Wars: The High Republic Adventures — Pathfinders (trade paperback)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_—_Pathfinders_(trade_paperback)"
-revision: 15885601
-archived: 2026-12-03
+revision: 15907017
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
   - "[[Category - Dark Horse Comics trade paperbacks]]"
-  - "[[Category - Future trade paperbacks]]"
   - "[[Category - Star Wars - The High Republic trade paperbacks]]"
 kind: "Media"
 tags:
@@ -33,7 +32,7 @@ tags:
 > | Timeline | c. [[362 BBY]][^Date-2] |
 > | Series | • *[[Star Wars - The High Republic\|Star Wars: The High Republic]]* (Phase II)<br>• *[[Star Wars - The High Republic Adventures – Pathfinders\|Star Wars: The High Republic Adventures – Pathfinders]]* |
 
-***Star Wars: The High Republic Adventures — Pathfinders*** is an upcoming [[Canon|canon]] [[Star Wars comic books|trade paperback]] that collects the entirety of the comic-book [[Star Wars - The High Republic Adventures – Pathfinders|miniseries of the same name]]. It will be published by [[Dark Horse Comics]] on [[December 22]], [[2026]].[^PRH-1]
+***Star Wars: The High Republic Adventures — Pathfinders*** is the [[Canon|canon]] [[Star Wars comic books|trade paperback]] that collects the entirety of the comic-book [[Star Wars - The High Republic Adventures – Pathfinders|miniseries of the same name]]. It was published by [[Dark Horse Comics]] on [[December 22]], [[2026]].[^PRH-1]
 
 ## Publisher's summary
 

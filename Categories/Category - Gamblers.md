@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (295)
+## Pages in this category (296)
 
 - [[Aelon Reglis]]
 - [[Anni Capstan]]
@@ -229,6 +229,7 @@ In other languages
 - [[Romeo Treblanc]]
 - [[Rooty]]
 - [[Saucer Head]]
+- [[Seib Nod]]
 - [[Sel Maa]]
 - [[Selnia]]
 - [[Setauh]]

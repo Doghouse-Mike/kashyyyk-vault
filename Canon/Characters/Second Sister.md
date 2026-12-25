@@ -4,8 +4,8 @@ aliases:
   - "Trilla"
   - "Trilla Suduri"
 source: "https://starwars.fandom.com/wiki/Second_Sister"
-revision: 15879796
-archived: 2026-12-03
+revision: 15909539
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -370,6 +370,8 @@ Initial plans for the *Fallen Order* game envisioned [[The Grand Inquisitor|the 
 During production of the *[[Star Wars - Obi-Wan Kenobi|Obi-Wan Kenobi]]* project when it was initially conceived as a film, writer [[Stuart Beattie]] created a narrative arc for [[Reva Sevander]] that was deemed similar to the Second Sister, to the point that Beattie went so far as to say "Oh, wow, this is Reva!" when playing the game. According to Beattie, such comparisons were simply coincidental as he was writing the *Kenobi* script without being informed of the Second Sister's storyline prior to the game's release.[^Reva-Similarities-28]
 
 The Second Sister features as a character in the mobile game *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*, also published by EA. Her character has the unique ability "Everyone is Expendable" wherein whenever an enemy or Imperial ally is killed, she gains permanent buffs for the rest of the encounter. Her special abilities are also unable to be avoided when the Second Sister inflicts the "Purge" ability on an enemy.[^GOH-10]
+
+Footage of the Second Sister is included in the video game *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*, as part of a recap video that summarizes the events and overall story of *Jedi Fallen Order*.[^Survivor-17]
 
 The Second Sister re-appeared as a minor antagonist in the [[2026]] [turn-based tactics](https://en.wikipedia.org/wiki/Turn-based_tactics) video game *[[Star Wars Zero Company]]*, developed by [[Bit Reactor]] with additional help by Respawn and published by EA, which was also written by *Fallen Order*'s writer [[Aaron Contreras]]. The character was once again performed by Elizabeth Grullón.[^SWZC-4]
 

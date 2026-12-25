@@ -1,8 +1,8 @@
 ---
 title: "Firkrann"
 source: "https://starwars.fandom.com/wiki/Firkrann"
-revision: 14205134
-archived: 2026-12-02
+revision: 15908450
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber crystals]]"
@@ -37,6 +37,9 @@ This [[Crystal - Legends|crystal]] is used in *[[Star Wars - The Force Unleashed
 
 - [[Star Wars - Knights of the Old Republic - Prima's Official Strategy Guide|*Star Wars: Knights of the Old Republic*: Prima's Official Strategy Guide]]
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]]
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Endnotes for The Story of General Grievous, Part 2: The Knight Slayer](https://web.archive.org/web/20100328093800/https://blogs.starwars.com/abelgpena/55) — [[Abel G. Peña]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/abelgpena/55) is defunct)
 - *[[Knights of the Old Republic Campaign Guide]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Jedi Academy Training Manual]]*

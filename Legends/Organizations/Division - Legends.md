@@ -3,8 +3,8 @@ title: "Division/Legends"
 aliases:
   - "Division/Legends"
 source: "https://starwars.fandom.com/wiki/Division/Legends"
-revision: 15765035
-archived: 2026-12-02
+revision: 15907142
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Organizational military units]]"
@@ -89,6 +89,7 @@ On page 97 of the novel *[[Dark Nest III - The Swarm War|Dark Nest III: The Swar
 - *[[Cracken's Threat Dossier]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]*
 - *[[Rules of Engagement - The Rebel SpecForce Handbook|Rules of Engagement: The Rebel SpecForce Handbook]]*
+- *[[Living Force Campaign Guide]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

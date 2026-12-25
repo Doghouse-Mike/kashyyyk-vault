@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (113)
 
 - [[Aayla Secura]]
 - [[Aayla Secura - Legends|Aayla Secura/Legends]]
@@ -109,7 +109,6 @@ In other languages
 - [[Sephjet Josall - Legends|Sephjet Josall/Legends]]
 - [[Shaak Ti]]
 - [[Shaak Ti - Legends|Shaak Ti/Legends]]
-- [[Sidn-ee]]
 - [[Siri Tachi - Legends|Siri Tachi/Legends]]
 - [[Sora Bulq]]
 - [[Sora Bulq - Legends|Sora Bulq/Legends]]
@@ -126,7 +125,6 @@ In other languages
 - [[The Dark Woman]]
 - [[Theca]]
 - [[Thirteenth Sister]]
-- [[Till-ee]]
 - [[Tu'ala]]
 - [[Tualon Yaluna]]
 - [[Unidentified female Jedi (F)]]

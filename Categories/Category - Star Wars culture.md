@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (32)
 
 - [[1138 (easter egg)]]
 - [[327 (disambiguation)]]
@@ -30,6 +30,7 @@ In other languages
 - [[Category - Parodies|Category:Parodies]]
 - [[Category - Podcasts|Category:Podcasts]]
 - [[Category - Real-world events|Category:Real-world events]]
+- [[Category - Unofficial podcasts|Category:Unofficial podcasts]]
 - [[Category - Unofficial websites|Category:Unofficial websites]]
 - [[Content cut from Star Wars]]
 - [[Fanon]]

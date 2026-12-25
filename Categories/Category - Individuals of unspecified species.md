@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10,155)
+## Pages in this category (10,162)
 
 - [['Deathfire'|"Deathfire"]]
 - [['Deathfire' - Legends|"Deathfire"/Legends]]
@@ -1023,4 +1023,4 @@ In other languages
 - [[Brotwu (Brotwu's father)]]
 - [[Brreot Roht]]
 
-*…and 9,155 more — see this note's backlinks.*
+*…and 9,162 more — see this note's backlinks.*

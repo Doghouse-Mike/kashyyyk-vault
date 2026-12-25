@@ -1,8 +1,8 @@
 ---
 title: "Eskaron"
 source: "https://starwars.fandom.com/wiki/Eskaron"
-revision: 15104406
-archived: 2026-12-02
+revision: 15908017
+archived: 2026-12-25
 categories:
   - "[[Category - Cularin system locations]]"
   - "[[Category - Legends articles]]"
@@ -48,7 +48,7 @@ tags:
 
 Originally a habitable moon, Eskaron was perforated by long networks of tunnels created by [[Space worm - Legends|space worms]], which fed on a type of metal within the [[Planet - Legends|planet]]. The [[Worm - Legends|worms]] exposed Eskaron's molten core which expanded and destroyed the local [[Atmosphere - Legends|atmosphere]], killing several of the worms. Once all of that metal was consumed, the space worms moved on, leaving behind only the tunnels and some [[The Worm|remains]].[^LFC-3]
 
-The tunnels varied in size, from only a few [[Meter - Legends|meters]] up to several [[Kilometer - Legends|kilometers]] wide. Most tunnels were large enough for [[Starship - Legends|starships]] to fly through, so organized races were set up by [[Riboga]] the [[Hutt - Legends|Hutt]] since [[72 BBY - Legends|72 BBY]], an activity which continued after [[Nirama]] took over Riboga's organization in [[53 BBY - Legends|53 BBY]]. Nirama took a cut of the revenues, and also made bets on the results of the race. The races were active in [[32 BBY - Legends|32 BBY]]. The governor of [[Forard]] city, [[Klis Joo]], was building a racer for the Eskaron races as a hobby at that time.[^LFC-3]
+The tunnels varied in size, from only a few [[Meter - Legends|meters]] up to several [[Kilometer - Legends|kilometers]] wide. Most tunnels were large enough for [[Starship - Legends|starships]] to fly through, so [[Eskaron Games|organized races]] were set up by [[Riboga]] the [[Hutt - Legends|Hutt]] since [[72 BBY - Legends|72 BBY]], an activity which continued after [[Nirama]] took over Riboga's organization in [[53 BBY - Legends|53 BBY]]. Nirama took a cut of the revenues, and also made bets on the results of the race. The races were active in [[32 BBY - Legends|32 BBY]]. The governor of [[Forard]] city, [[Klis Joo]], was building a racer for the Eskaron races as a hobby at that time.[^LFC-3]
 
 The tunnels were also used to test piloting skills and the [[Blood Velkers]] gang held rites of initiation there.[^LFC-3]
 
@@ -73,4 +73,4 @@ At that point, during a race at that track between Raptor [[Gael Kinner]]'s [[G-
 [^POB-4]: "[[The Price of Business]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 - Related categories:
-- Eskaron locations
+- [[Category - Eskaron locations|Eskaron locations]]

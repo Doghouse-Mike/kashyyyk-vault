@@ -12,3 +12,9 @@ tags:
 ---
 \
 Usages of [[Category - Social media citation templates|social media citation templates]] that are missing archival links, but specifically ones that used a shared ArchiveAccess module.
+
+%% fandom2obsidian: category members below, regenerated each run %%
+
+## Pages in this category (1)
+
+- [[Kia Asamiya]]

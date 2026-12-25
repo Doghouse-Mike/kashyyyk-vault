@@ -3,12 +3,11 @@ title: "Gel"
 aliases:
   - "Gel (android)"
 source: "https://starwars.fandom.com/wiki/Gel"
-revision: 15210541
-archived: 2026-12-02
+revision: 15907333
+archived: 2026-12-25
 categories:
   - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Droids with unspecified pronouns]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Non-canon articles]]"
 continuity: "Non-canon"
 kind: "Droids"

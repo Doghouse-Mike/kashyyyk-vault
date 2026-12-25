@@ -5,8 +5,8 @@ aliases:
   - "Star fighter"
   - "Starfighters"
 source: "https://starwars.fandom.com/wiki/Starfighter"
-revision: 15898612
-archived: 2026-12-21
+revision: 15907492
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starship types]]"
@@ -149,7 +149,7 @@ A number of starfighter classes were used by private security forces, such as th
 > ―[[Maz Kanata]], to Resistance Commander [[Poe Dameron]]
 >
 
-In its early days, the New Republic continued to operate the rebellion's old starfighter classes, and even continued stealing TIEs when the need arose.[^Aftermath-50] Beginning in [[5 ABY]], the New Republic operated the [[T-70 X-wing starfighter]],[^Empire-s-End-52] which was an upgraded version of the T-65. They also operated [[RZ-2 A-wing interceptor|RZ-2 A-wing interceptors]]. By the time of the cold war, the [[New Republic Defense Fleet]] had retired all of the older starfighter classes (as well as some of the newer ones, such as the [[B-wing Mark II]]) in favor of the [[T-85 X-wing starfighter|T-85 X-wing]].[^Before-the-Awakening-53]
+In its early days, the New Republic continued to operate the rebellion's old starfighter classes, and even continued stealing TIEs when the need arose.[^Aftermath-50] Beginning in [[5 ABY]], the New Republic operated the [[T-70 X-wing starfighter]],[^Empire-s-End-52] which was an upgraded version of the T-65. They also operated [[RZ-2 A-wing interceptor|RZ-2 A-wing interceptors]]. By the time of the cold war, the [[New Republic Defense Fleet]] had retired all of the older starfighter classes (as well as some of the newer ones, such as the [[B-wing Mark II]]) in favor of the [[T-85 X-wing starfighter|T-85 X-wing]].[^Before-the-Awakening-53] The [[Shakari Gangster Fighter|Shakari Gangster Fighters]] were used by [[Commander]] [[Janu Coin]]'s [[Janu Coin's Imperial remnant|Imperial remnant faction]].[^TMAG-54]
 
 ![The TIE silencer was considered the ultimate evolution of the TIE design.|300](https://static.wikia.nocookie.net/starwars/images/2/22/TIE_Silencer.png/revision/latest/scale-to-width-down/800)
 
@@ -158,7 +158,7 @@ In its early days, the New Republic continued to operate the rebellion's old sta
 
 The TIE silencer was considered the ultimate evolution of the TIE design.
 
-The [[First Order Navy]] continued the TIE line that the Empire had begun, with the new models upgraded to modern combat standards. This new generation of TIEs included the [[TIE - fo space superiority fighter|TIE/fo space superiority fighter]], the two-seat [[TIE - sf space superiority fighter|TIE/sf space superiority fighter]] used by the [[First Order Special Forces]],[^TFA-54] and the [[TIE - vn space superiority fighter|TIE/vn space superiority fighter]] used by [[Ben Solo|Kylo Ren]].[^SW-Show-55] The [[TIE - wi Interceptor|TIE/wi Interceptor]] and [[TIE - wi interceptor (2)|TIE/wi modified interceptor]] would also come to exist.[^Episode-IX-56] Meanwhile, the [[Resistance]]'s [[Resistance Starfighter Corps|Starfighter Corps]] continued using T-70s donated by sympathetic [[New Republic Senate|senators]].[^TFA-54] They also made use of a small number of single-seat A-wings[^Poe-Dameron-57][^TLJ-58] and a few Z-95 Headhunters[^Before-the-Awakening-53] for covert operations. On occasion, Resistance personnel would steal First Order TIEs, just like their Rebel predecessors had 30 years before.[^TFA-54]
+The [[First Order Navy]] continued the TIE line that the Empire had begun, with the new models upgraded to modern combat standards. This new generation of TIEs included the [[TIE - fo space superiority fighter|TIE/fo space superiority fighter]], the two-seat [[TIE - sf space superiority fighter|TIE/sf space superiority fighter]] used by the [[First Order Special Forces]],[^TFA-55] and the [[TIE - vn space superiority fighter|TIE/vn space superiority fighter]] used by [[Ben Solo|Kylo Ren]].[^SW-Show-56] The [[TIE - wi Interceptor|TIE/wi Interceptor]] and [[TIE - wi interceptor (2)|TIE/wi modified interceptor]] would also come to exist.[^Episode-IX-57] Meanwhile, the [[Resistance]]'s [[Resistance Starfighter Corps|Starfighter Corps]] continued using T-70s donated by sympathetic [[New Republic Senate|senators]].[^TFA-55] They also made use of a small number of single-seat A-wings[^Poe-Dameron-58][^TLJ-59] and a few Z-95 Headhunters[^Before-the-Awakening-53] for covert operations. On occasion, Resistance personnel would steal First Order TIEs, just like their Rebel predecessors had 30 years before.[^TFA-55]
 
 ## Appearances
 
@@ -235,11 +235,12 @@ The [[First Order Navy]] continued the TIE line that the Empire had begun, with 
 [^Resistance-Reborn-51]: *[[Resistance Reborn]]*
 [^Empire-s-End-52]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
 [^Before-the-Awakening-53]: *[[Before the Awakening]]*
-[^TFA-54]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^SW-Show-55]: *[[The Star Wars Show]]*: [Kylo Ren's New Ship, The Last Jedi Cast at D23, & Star Wars: Galaxy's Edge!](https://www.youtube.com/watch?v=tMTExpDs7WA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200112070955/https://www.youtube.com/watch?v=tMTExpDs7WA)) ([Posted on StarWars.com](https://web.archive.org/web/20200103153728/https://www.starwars.com/video/kylo-ren-s-new-ship-the-last-jedi-cast-at-d23-and-star-wars-galaxy-s-edge))
-[^Episode-IX-56]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^Poe-Dameron-57]: ° *[[Star Wars - Poe Dameron|Star Wars: Poe Dameron]]*
-[^TLJ-58]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]] |
+[^TMAG-54]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
+[^TFA-55]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^SW-Show-56]: *[[The Star Wars Show]]*: [Kylo Ren's New Ship, The Last Jedi Cast at D23, & Star Wars: Galaxy's Edge!](https://www.youtube.com/watch?v=tMTExpDs7WA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200112070955/https://www.youtube.com/watch?v=tMTExpDs7WA)) ([Posted on StarWars.com](https://web.archive.org/web/20200103153728/https://www.starwars.com/video/kylo-ren-s-new-ship-the-last-jedi-cast-at-d23-and-star-wars-galaxy-s-edge))
+[^Episode-IX-57]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^Poe-Dameron-58]: ° *[[Star Wars - Poe Dameron|Star Wars: Poe Dameron]]*
+[^TLJ-59]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]] |
 | --- |
 
 ## External links

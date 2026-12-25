@@ -3,8 +3,8 @@ title: "Way, Way Out Past the Barrier"
 aliases:
   - "Way, Way Out Past The Barrier"
 source: "https://starwars.fandom.com/wiki/Way,_Way_Out_Past_the_Barrier"
-revision: 15901911
-archived: 2026-12-21
+revision: 15909243
+archived: 2026-12-25
 categories:
   - "[[Category - 2024 releases]]"
   - "[[Category - Canon media]]"
@@ -76,7 +76,7 @@ Meanwhile, Wim and Neel go to a food stall where they are served by a [[Unidenti
 
 A crustacean alien accuses the hairy fry cook of cheating and hurts his arm. He asks the boys where they found an Old Republic credit in mint condition. Neel tells the crustacean alien that Wim's father gave it to him as lunch money. A [[Nikto]] private named [[Vane]] asks the children where they are from, promoting Neel to tell them that they are from At Attin. The spacers respond with laughter. Vane thinks the coin is a fake but the crustacean alien disagrees and warns him to back off with a knife. When one of the aliens suggests the children have more, Wim pours his bowl over the grill to create a distraction, allowing them to flee.
 
-Meanwhile, Fern and KB try to convince Melna that they are from At Attin but she doesn't believe them. Wim and Neel flee Vane and the crustacean alien. As the pursuers converge on the children, Fern fires her blaster, causing an object to fall to the ground. Vane attempts to convince Fern to drop her gun while the alien vendor says there is not enough money to go around. The crustacean believes the children are indeed from At Attin but Vane disagrees.
+Meanwhile, Fern and KB try to convince Melna that they are from At Attin but she does not believe them. Wim and Neel flee Vane and the crustacean alien. As the pursuers converge on the children, Fern fires her blaster, causing an object to fall to the ground. Vane attempts to convince Fern to drop her gun while the alien vendor says there is not enough money to go around. The crustacean believes the children are indeed from At Attin but Vane disagrees.
 
 Vane disarms Fern and points the blaster at her. As the children raise their hands, SM-33 comes to their rescue and raises his legs, one of which is a peg. He confronts Vane, who demands the droid return to his ship. Fern adds that SM-33 is defending KB and the boys. Vane attempts to attack SM-33 but the droid throws the Nikto into the stand selling the flying droids. He then throws the fry cook into the path of a flying droid and pummels the crustacean alien. SM-33 then fights several pirates, throwing one of them into the pet kiosk, freeing several fuzz balls from their cage. SM-33 counsels the children to return to their ship.
 
@@ -90,9 +90,9 @@ Brutus demands to know how the younglings and their droid got the past their coo
 
 Inside their cell, Wim grumbles at the bad turn of their adventure. Fern is upbeat and suggests they come up with a rescue plan. Neel moans while KB says they should find a way off the brig. Neel releases the four-eyed ray to get the key to their cell but it gets confused and scurries away. KB says that repaying SM-33 is the second step of their plan while the third step is finding a way home to At Attin, which the pirates and spacers regard as a myth. KB recalls a legend about At Attin holding an eternal treasure, which Wim regards as dumb.
 
-Fern blames Wim for the misadventure. Wim suggests bribing their way to freedom but Fern doesn't trust the pirates. Wim blames Fern for sending them to the pirate port and landing them in trouble. A [[Jod Na Nawood|hooded figure]] calls out to the children from behind, telling them to stop fighting. Fern tells him to back away but the hooded figure offers to help them escape and find their ship in return for taking him along. He says that the key hanging nearby is their key to freedom.
+Fern blames Wim for the misadventure. Wim suggests bribing their way to freedom but Fern does not trust the pirates. Wim blames Fern for sending them to the pirate port and landing them in trouble. A [[Jod Na Nawood|hooded figure]] calls out to the children from behind, telling them to stop fighting. Fern tells him to back away but the hooded figure offers to help them escape and find their ship in return for taking him along. He says that the key hanging nearby is their key to freedom.
 
-Fern points out that they can't reach it. The hooded figure reassures them that distance is an illusion and appears to use [[The Force|the Force]] to levitate the keys and their ring towards them. Wim remakes that the stranger is a Jedi but he raises a finger to his lip. He asks the children if they can keep a secret.
+Fern points out that they cannot reach it. The hooded figure reassures them that distance is an illusion and appears to use [[The Force|the Force]] to levitate the keys and their ring towards them. Wim remakes that the stranger is a Jedi but he raises a finger to his lip. He asks the children if they can keep a secret.
 
 ## Credits
 

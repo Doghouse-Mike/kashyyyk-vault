@@ -3,8 +3,8 @@ title: "Nee Alavar/Legends"
 aliases:
   - "Nee Alavar/Legends"
 source: "https://starwars.fandom.com/wiki/Nee_Alavar/Legends"
-revision: 15901309
-archived: 2026-12-21
+revision: 15908945
+archived: 2026-12-25
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -142,6 +142,7 @@ While filming the landing platform scene, Owen asked director [[George Lucas]] i
 - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
 - [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
@@ -153,6 +154,7 @@ While filming the landing platform scene, Owen asked director [[George Lucas]] i
 
    [Endnotes for "Death in the Slave Pits of Lorrd"](https://web.archive.org/web/20090629180129/https://blogs.starwars.com/taloncard/12) — [[Adrick Tolliver|TalonCard86]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/taloncard/12) is defunct)
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
+- *[[Star Wars Annual 2010]]* (Picture only)
 - *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
@@ -180,6 +182,12 @@ While filming the landing platform scene, Owen asked director [[George Lucas]] i
 [^MakingOf-18]: *[[The Making of Star Wars Revenge of the Sith]]*
 [^Deleted-19]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] Deleted Scene: Confronting the Chancellor
 [^TaunWe-20]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Taun We's Here]]" — [[Star Wars Insider 210|*Star Wars Insider* 210]]
+
+## External links
+
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Senator Roster](https://web.archive.org/web/20081011160234/https://blogs.starwars.com/teekay-421/10) — [[Tim Veekhoven|Sompeetalay]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/teekay-421/10) is defunct)
 
 In other languages
 

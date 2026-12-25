@@ -5,10 +5,10 @@ aliases:
   - "Jedi chronicler"
   - "Jedi chroniclers"
 source: "https://starwars.fandom.com/wiki/Jedi_historian"
-revision: 15772784
-archived: 2026-12-02
+revision: 15907160
+archived: 2026-12-25
 categories:
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi Consular specializations]]"
   - "[[Category - Legends articles]]"
 government:
   - "Council of First Knowledge"
@@ -143,4 +143,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Jedi_Archivist)
 
 - Related categories:
-- Lore Keepers
+- [[Category - Lore Keepers|Lore Keepers]]

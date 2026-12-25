@@ -5,8 +5,8 @@ aliases:
   - "Da Soocha system"
   - "Syax system"
 source: "https://starwars.fandom.com/wiki/Cyax_system/Legends"
-revision: 15796451
-archived: 2026-12-02
+revision: 15909495
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square S-11]]"
@@ -35,7 +35,7 @@ tags:
 > | Suns | [[Cyax]] |
 > | Orbiting bodies | • [[Da Soocha]][^TEGtPaM-1]<br>• At least 5, including:<br>• [[Da Soocha III]]<br>• [[Da Soocha V]][^TEGtPaM-1]<br>• [[Napdu]] |
 
-The **Cyax system**, also known as the **Da Soocha system**, contained the [[Planet - Legends|planet]] [[Da Soocha]], and its [[Star - Legends|star]], [[Cyax]]. Seen from the [[Hutt - Legends|Hutt]] world of [[Varl - Legends|Varl]], Cyax was one of the brightest stars on the sky,[^TEA-2] and the Hutts had many legends of the [[Star system - Legends|system]]. For some reason, it was considered taboo by the Hutts, and they left the system unexplored when they left Varl,[^TEA-2] and erased it from their astrogation charts.
+The **Cyax system**, also known as the **Da Soocha system**, contained the [[Planet - Legends|planet]] [[Da Soocha]], and its [[Star - Legends|star]], [[Cyax]]. Seen from the [[Hutt - Legends|Hutt]] world of [[Varl - Legends|Varl]], Cyax was one of the brightest stars on the sky, and the Hutts had many legends of the [[Star system - Legends|system]]. For some reason, it was considered taboo by the Hutts, and they left the system unexplored when they left Varl,[^TEA-2] and erased it from their astrogation charts.
 
 During the campaign against the reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]], [[Green Squadron (New Republic)|Green Squadron]] was performing a patrol mission in the Cyax system when it encountered a target which did not broadcast any [[Transponder code - Legends|ID codes]]. The [[Squadron - Legends|squadron]] moved to intercept the [[Starship - Legends|vessel]] when its commander, [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Gial Ackbar]], identified it as the [[Flagship - Legends|flagship]] [[Defiance (MC90 Star Cruiser)|*Defiance*]] whose transponder had been damaged by an [[Galactic Empire - Legends|Imperial]] convoy during a recon mission in the [[Core Worlds - Legends|Galactic Core]].[^SW-DEa-3]
 

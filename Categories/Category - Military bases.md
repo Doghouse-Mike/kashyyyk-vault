@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (123)
+## Pages in this category (124)
 
 - [[Abediah Viess' base]]
 - [[Abyssin Outpost]]
@@ -123,6 +123,7 @@ In other languages
 - [[Sondarr Base]]
 - [[Sperin]]
 - [[Starkiller Base]]
+- [[Stockwell's Base]]
 - [[Syward military base]]
 - [[Telosian Military Base]]
 - [[Terak's Keep]]

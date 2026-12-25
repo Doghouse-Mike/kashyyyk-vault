@@ -3,8 +3,8 @@ title: "Darth Wredd"
 aliases:
   - "Wredd"
 source: "https://starwars.fandom.com/wiki/Darth_Wredd"
-revision: 15169596
-archived: 2026-12-02
+revision: 15908257
+archived: 2026-12-25
 categories:
   - "[[Category - Darths]]"
   - "[[Category - Humans]]"
@@ -225,7 +225,7 @@ In response, Darth Wredd presented Jao Assam with the shattered hilt of his swor
 
 Darth Wredd killing other Sith
 
-As planned, Ania Solo and her companions followed Jao Assam's coordinates which led them to Mala. Ania and her companions were escorted by a squad of [[Trandoshan - Legends|Trandoshan]] stormtroopers. Despite Ania's strict orders that her stormtroopers send no outgoing transmissions, one of the stormtroopers, [[Blue Two - Legends|Blue Two]], had been ordered by Empress Fel to transmit Ania's coordinates as soon as they had landed at their destination. Unknown to Ania, Fel and her Imperial Knight had planned to track down and eliminate Darth Wredd. Unknown to both Ania and the Imperials, Darth Wredd had already anticipated this development and had planned to lure the Imperials into his trap. However, Wredd was not aware that undercover One Sith operatives on Coruscant had noticed their "public" escape from the Imperial prison and had informed their comrades. Seeking to crush Wredd's insurgency so that they could continue with their policy of infiltrating galactic governments and commerce, the One Sith mustered a fleet of civilian starships and traveled to Mala.[^Legacy-17-15]
+As planned, Ania Solo and her companions followed Jao Assam's coordinates which led them to Mala. Ania and her companions were escorted by a squad of [[Trandoshan - Legends|Trandoshan]] stormtroopers. Despite Ania's strict orders that her stormtroopers send no outgoing transmissions, one of the stormtroopers, [[Blue Two (stormtrooper)|Blue Two]], had been ordered by Empress Fel to transmit Ania's coordinates as soon as they had landed at their destination. Unknown to Ania, Fel and her Imperial Knight had planned to track down and eliminate Darth Wredd. Unknown to both Ania and the Imperials, Darth Wredd had already anticipated this development and had planned to lure the Imperials into his trap. However, Wredd was not aware that undercover One Sith operatives on Coruscant had noticed their "public" escape from the Imperial prison and had informed their comrades. Seeking to crush Wredd's insurgency so that they could continue with their policy of infiltrating galactic governments and commerce, the One Sith mustered a fleet of civilian starships and traveled to Mala.[^Legacy-17-15]
 
 After landing on Mala, Darth Wredd imprisoned Jao in an underground cave; using Force restraints to suspend the captive Imperial Knight. Darth Wredd then disappeared into hiding, relishing the opportune moment to spring his trap on the unsuspecting Imperials. As planned, Ania and her stormtroopers freed the captive Jao. However, the One Sith arrived short later and converged on Ania, her companions, and the stormtroopers. The One Sith were led by the [[Twi'lek - Legends|Twi'lek]] [[Diplomat - Legends|diplomat]] [[Fanoste]], who had secreted himself into a strategic position. Believing that Ania and the Imperials were harboring the fugitive Wredd, Fanoste demanded that they hand him over. The One Sith then launched a frontal attack on the stormtroopers and Ania's company, who responded by firing on the Sith. At that moment, Wredd reappeared and personally slew Fanoste. He then handed a Sith lightsaber to Jao, and the two Force-users then fought back against the One Sith.[^Legacy-17-15]
 

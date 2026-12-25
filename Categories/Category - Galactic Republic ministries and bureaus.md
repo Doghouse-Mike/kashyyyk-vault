@@ -15,7 +15,7 @@ This category is for ministries and bureaus of the [[Galactic Republic]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[Bureau of Acculturation]]
 - [[Bureau of Ships and Services]]
@@ -36,6 +36,7 @@ This category is for ministries and bureaus of the [[Galactic Republic]].
 - [[Ministry of Public Information]]
 - [[Ministry of Science (Galactic Republic)]]
 - [[Ministry of Science (Galactic Republic) - Legends|Ministry of Science (Galactic Republic)/Legends]]
+- [[Republic Bureau of Exploration and Colonization]]
 - [[Republic Bureau of Xenology]]
 - [[Republic Measures & Standards Bureau]]
 - [[Republic Ministry of Economic Development]]

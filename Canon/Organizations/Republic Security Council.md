@@ -1,8 +1,8 @@
 ---
 title: "Republic Security Council"
 source: "https://starwars.fandom.com/wiki/Republic_Security_Council"
-revision: 15818225
-archived: 2026-12-03
+revision: 15908368
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Senate committees]]"
@@ -30,7 +30,7 @@ tags:
 > ―Padmé Amidala, to Anakin Skywalker
 >
 
-The **Republic Security Council**, or the **Security Council**, was a [[Galactic Senate]] committee of the [[Galactic Republic]] responsible for protecting the Republic and had a large role in overseeing the war effort during the [[Clone Wars]]. In [[22 BBY]], Republic [[Senator]] of [[Naboo]] [[Padmé Amidala Naberrie|Padmé Amidala]] speculated that the Security Council wanted to treat the [[Cadesura disaster]] as a military matter. The council also served to advise the [[Supreme Chancellor]] and possessed the ability to activate any of the [[Grand Army of the Republic|Grand Army's]] [[Executive Order Codes for the Grand Army of the Republic|150 general orders]].
+The **Republic Security Council**, or the **Security Council**, was a [[Galactic Senate]] committee of the [[Galactic Republic]] responsible for protecting the Republic and that had a large role in overseeing the war effort during the [[Clone Wars]]. In [[22 BBY]], Republic [[Senator]] of [[Naboo]] [[Padmé Amidala Naberrie|Padmé Amidala]] speculated that the Security Council wanted to treat the [[Cadesura disaster]] as a military matter. The council also served to advise the [[Supreme Chancellor]] and possessed the ability to activate any of the [[Grand Army of the Republic|Grand Army's]] [[Executive Order Codes for the Grand Army of the Republic|150 general orders]].
 
 ## Description
 

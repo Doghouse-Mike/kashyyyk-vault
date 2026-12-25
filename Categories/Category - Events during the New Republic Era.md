@@ -20,11 +20,12 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (23)
 
 - [[Adarlon famine]]
 - [[Annexation of Didyma V]]
 - [[Bail Organa statue-dedication ceremony]]
+- [[Capture of an Imperial commandant]]
 - [[Category - Conflicts during the New Republic Era|Category:Conflicts during the New Republic Era]]
 - [[Category - Events during the Cold War|Category:Events during the Cold War]]
 - [[Category - Events during the First Order–Resistance war|Category:Events during the First Order–Resistance war]]

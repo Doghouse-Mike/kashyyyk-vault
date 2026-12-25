@@ -1,8 +1,8 @@
 ---
 title: "Denov"
 source: "https://starwars.fandom.com/wiki/Denov"
-revision: 14509750
-archived: 2026-12-02
+revision: 15908651
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -55,7 +55,7 @@ Denov was willing to work for the infamous bounty hunter Boba Fett and betray th
 
 ## Behind the scenes
 
-Denov first appeared as a hologram in *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*, a [[Star Wars comic books|graphic novella]] written by [[Jeremy Barlow]], penciled by [[Daxiong]], and released in [[2011]] as part of the *[[Star Wars Adventures (disambiguation)|Star Wars Adventures]]* series. The novella does not make clear the Snivvian's gender or if it was actually Denov who acted as the Stroms' mole.
+Denov first appeared as a hologram in *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*, a [[Star Wars comic books|graphic novella]] written by [[Jeremy Barlow]], penciled by [[Daxiong]],[^BFatSoF-1] and released by [[Dark Horse Comics]] on [[April 27]], [[2011]] as part of the [[Star Wars Adventures (graphic novels)|*Star Wars Adventures*]] series.[^Dark-Horse-2] The novella does not make clear the Snivvian's gender or if it was actually Denov who acted as the Stroms' mole.[^BFatSoF-1]
 
 ## Appearances
 
@@ -64,3 +64,4 @@ Denov first appeared as a hologram in *[[Star Wars Adventures - Boba Fett and th
 ## Notes and references
 
 [^BFatSoF-1]: *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*
+[^Dark-Horse-2]: [Star Wars Adventures: Boba Fett and the Ship of Fear](https://www.darkhorse.com/Books/16-619/Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20181218035419/https://www.darkhorse.com/Books/16-619/Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear))

@@ -4,8 +4,8 @@ aliases:
   - "Khoonda (settlement)"
   - "Matale estate"
 source: "https://starwars.fandom.com/wiki/Khoonda_plains_settlement"
-revision: 15899545
-archived: 2026-12-21
+revision: 15908220
+archived: 2026-12-25
 categories:
   - "[[Category - Dantooine locations]]"
   - "[[Category - Estates]]"
@@ -36,7 +36,7 @@ tags:
 > ―[[Dillan]]
 >
 
-The **Khoonda plains settlement**, also simply known as **Khoonda**, was a estate on the [[Planet - Legends|planet]] [[Dantooine - Legends|Dantooine]] that served as the [[Capital|center of government]] for the [[Khoonda]] government.[^KOTOR2-2] Once known as **Matale estate**, the original residence that occupied the grounds of Khoonda originally served as the residence of the [[Matale family]], and was owned was [[Ahlan Matale]], who lived with his son, [[Shen Matale|Shen]].[^KOTOR-3]
+The **Khoonda plains settlement**, also simply known as **Khoonda**, was a estate on the [[Planet - Legends|planet]] [[Dantooine - Legends|Dantooine]] that served as the [[Capital|center of government]] for the [[Khoonda]] government.[^KOTOR2-2] Once known as **Matale estate**, the original residence that occupied the grounds of Khoonda once served as the residence of the [[Matale family]], and was owned was [[Ahlan Matale]], who lived with his son, [[Shen Matale|Shen]].[^KOTOR-3]
 
 Near the close of the Jedi Civil War at [[3956 BBY]], a battle group under the command of [[Darth Malak]] assaulted the area around the [[Jedi Enclave]] as well as the nearby [[Rakatan ruins (Dantooine)|Rakatan ruins]]. The Matale estate was damaged in the attack, and the fate of its inhabitants are unknown.
 

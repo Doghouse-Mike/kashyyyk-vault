@@ -3,8 +3,8 @@ title: "Central Council (Genarius)"
 aliases:
   - "Central Council"
 source: "https://starwars.fandom.com/wiki/Central_Council_(Genarius)"
-revision: 13889219
-archived: 2026-12-02
+revision: 15908936
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Legislatures]]"
@@ -19,7 +19,7 @@ Initially, the [[City - Legends|cities]] of Generius, which had been built auton
 
 Riboga, who had organized [[Smuggler - Legends|smugglers]] in a crime network, decided to organize the individual city governments in a similar way. He firstly talked with the different governors, appealing to their greed and showing how they could economically profit from an association. Although there were dozens of cities, Riboga only approached to five of the most important cities, holding a 50% of the total planetary population, but a 90-95% of the wealth and productivity.
 
-The Central Council initially included two representatives of each of the five cities, and Riboga himself as the Council Chair. The other, smaller cities, begging for power and recognition, paid a tribute to the Council in a racketeering scheme which was supposed to give them eventual vote in the Council, although only the small cities supposed that. Every two years, the Council was completely renewed, with Riboga choosing the new members. The cities kept their basic autonomy, but the Council was to approve any new trade relation with an extra-planetary interest.
+The Central Council initially included two representatives of each of the five cities, and Riboga himself as the [[Council Chair]]. The other, smaller cities, begging for power and recognition, paid a tribute to the Council in a racketeering scheme which was supposed to give them eventual vote in the Council, although only the small cities supposed that. Every two years, the Council was completely renewed, with Riboga choosing the new members. The cities kept their basic autonomy, but the Council was to approve any new trade relation with an extra-planetary interest.
 
 Eventually, Riboga felt satisfied with the status quo and authority of the Council, and left the Chair, although he still manipulated the Council from behind the scenes. The Council maintained Riboga's vision, including the abusive extortion to weaker cities and the mandatory retirement after two years. The Chair was chosen at that point, from among the members of the retiring Council.
 

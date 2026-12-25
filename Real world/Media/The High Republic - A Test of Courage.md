@@ -4,8 +4,8 @@ aliases:
   - "The High Republic: A Test of Courage"
   - "A Test of Courage"
 source: "https://starwars.fandom.com/wiki/The_High_Republic:_A_Test_of_Courage"
-revision: 15895403
-archived: 2026-12-21
+revision: 15908326
+archived: 2026-12-25
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -79,13 +79,13 @@ While traveling in the shuttle, Avon toys with the idea of analyzing Jedi [[Kybe
 
 ### The jungle moon
 
-After landing, Avon awakes Honesty Weft and tells him that they have landed on a jungle moon. To honor his late father's memory, Honesty decides to judge people by their actions instead of their expectations. The youths explore the surrounding jungle and flood plain. Honesty is annoyed that the others discussed their exploration plans while he was asleep. When the scientifically-minded Avon suggests that sleeping was the best way to deal with grief stemming from the loss of his father, Vernestra advises Avon to be more careful with her words, saying that "science cannot replace empathy." Avon also finds a [[Survey droid|scout droid]] named [[SD-7]] ("Essdee") in the cargo shuttle which she activates to aid with their exploration. Vernestra also hands Honesty a small [[Blaster|blaster]] due to his prior training to be a military combat officer.
+After landing, Avon awakes Honesty Weft and tells him that they have landed on a jungle moon. To honor his late father's memory, Honesty decides to follow his advice and judge people by their actions instead of his expectations. The youths explore the surrounding jungle and flood plain. Honesty is annoyed that the others discussed their exploration plans while he was asleep. When the scientifically-minded Avon suggests that sleeping was the best way to deal with grief stemming from the loss of his father, Vernestra advises Avon to be more careful with her words, saying that "science cannot replace empathy." Avon also finds a [[Survey droid|scout droid]] named [[SD-7]] ("Essdee") in the cargo shuttle which she activates to aid with their exploration. Avon also hands Honesty a small [[Blaster|blaster]] due to his prior training to be a military combat officer.
 
 Vernestra and Imri use their lightsabers to slash their way through the jungle. The group also discover that the moon's atmosphere produces acid rain. While slashing a path through the jungle, Vernestra modifies her lightsaber into a [[Lightwhip|lightwhip]], a weapon dating back to the [[Sith Wars]]. With the help of Avon's scout droid, the group find a cave behind a boulder. Vernestra and Imri use their Force powers to hurl the boulder away, allowing the group to seek shelter inside the cave before heavy acid rain inundates the floodplain.
 
-Inside the cave, Imri struggles with his jealousy towards the talented Vernestra. While fiddling with his damaged lightsaber, Imri takes the opportunity to inform the curious Avon about the significance of the weapon and kyber crystals to the Jedi. Vernestra tries to reassure Imri about dealing with his self-doubt and finding a new Jedi Master. While Imri is uncomfortable with Avon's curiosity with kyber crystals, Vernestra reassures him that Avon has a good heart.
+Inside the cave, Imri struggles with his jealousy towards the talented Vernestra. While fiddling with his damaged lightsaber, Imri takes the opportunity to inform the curious Avon about the significance of the weapon and kyber crystals to the Jedi. Vernestra tries to reassure Imri about dealing with his self-doubt and finding a new Jedi Master. While Vernestra is uncomfortable with Avon's curiosity with kyber crystals, Imri reassures her that Avon has a good heart.
 
-Overcome by hunger, Avon decides to eat [[Nuna|nuna]] jerky, which she is not a big fan off. Under Avon's direction, J-6 determines that they are on the jungle moon of Wevo by cross-referencing jungle locations with an acidic rain component in [[Leric Schmireland]]'s almanac. Wevo is a remote jungle moon that is far from established trade routes. With the group running low on water, Honesty discovers a new water source in the form of a fruit that is popular with [[Handsy|handsies]], a primate species native to the moon. J-6 determines the fruits to be safe for consumption.
+Overcome by hunger, Avon decides to eat [[Nuna|nuna]] jerky, which she is not a big fan of. Under Avon's direction, J-6 determines that they are on the jungle moon of Wevo by cross-referencing jungle locations with an acidic rain component in [[Leric Schmireland]]'s almanac. Wevo is a remote jungle moon that is far from established trade routes. With the group running low on water, Honesty discovers a new water source in the form of a fruit that is popular with [[Handsy|handsies]], a primate species native to the moon. J-6 determines the fruits to be safe for consumption.
 
 ### The Nihil threat
 

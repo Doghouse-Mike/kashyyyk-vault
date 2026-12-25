@@ -1,12 +1,11 @@
 ---
 title: "Effcee"
 source: "https://starwars.fandom.com/wiki/Effcee"
-revision: 14984514
-archived: 2026-12-02
+revision: 15907316
+archived: 2026-12-25
 categories:
   - "[[Category - Droids of the New Republic]]"
   - "[[Category - Droids with feminine programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Legends articles]]"
 affiliation:
   - "[[New Republic - Legends]]"

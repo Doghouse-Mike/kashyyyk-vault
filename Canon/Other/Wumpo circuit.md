@@ -1,8 +1,8 @@
 ---
 title: "Wumpo circuit"
 source: "https://starwars.fandom.com/wiki/Wumpo_circuit"
-revision: 15906098
-archived: 2026-12-21
+revision: 15907086
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - In-universe articles]]"
@@ -24,3 +24,7 @@ The wumpo circuit was mentioned in *[[Star Wars - Smuggler's Guide|Star Wars: Sm
 ## Notes and references
 
 [^Smugglers-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A6%E3%83%B3%E3%83%9D%E3%83%BB%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%83%E3%83%88)

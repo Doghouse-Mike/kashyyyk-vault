@@ -3,8 +3,8 @@ title: "Celebration VI"
 aliases:
   - "Star Wars: Transmission"
 source: "https://starwars.fandom.com/wiki/Celebration_VI"
-revision: 15762306
-archived: 2026-12-02
+revision: 15909118
+archived: 2026-12-25
 categories:
   - "[[Category - Official Star Wars conventions]]"
   - "[[Category - Stubs]]"
@@ -52,3 +52,4 @@ Aside from *Star Wars*–related events, there was a eulogy given by Mark Hamill
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Celebration_VI)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Celebration_VI)

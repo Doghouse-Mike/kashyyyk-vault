@@ -5,8 +5,8 @@ aliases:
   - "Fringe dweller"
   - "Fringers"
 source: "https://starwars.fandom.com/wiki/Fringer/Legends"
-revision: 15884764
-archived: 2026-12-02
+revision: 15907147
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"
@@ -71,6 +71,7 @@ Fringer was one the eight starting classes established in the [[Star Wars Rolepl
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[The University of Sanbra Guide to Intelligent Life - The Marvel Series|The University of Sanbra Guide to Intelligent Life: The Marvel Series]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
+- *[[Living Force Campaign Guide]]*
 - [Shaggy Slaves: The Gentle Talz](https://web.archive.org/web/20090624123814/http://www.wizards.com/starwars/article.asp?x=sw20011011b_talz&c=rpg) on [[Wizards.com]]  ([original site](http://www.wizards.com/starwars/article.asp?x=sw20011011b_talz&c=rpg) is defunct)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

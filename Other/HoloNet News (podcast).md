@@ -1,12 +1,11 @@
 ---
 title: "HoloNet News (podcast)"
 source: "https://starwars.fandom.com/wiki/HoloNet_News_(podcast)"
-revision: 14662604
-archived: 2026-12-02
+revision: 15906994
+archived: 2026-12-25
 categories:
   - "[[Category - HoloNet News]]"
-  - "[[Category - Podcasts]]"
-  - "[[Category - StarWars.com]]"
+  - "[[Category - Official podcasts]]"
 tags:
   - fandom/starwars
 ---

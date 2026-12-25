@@ -13,7 +13,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (160)
+## Pages in this category (159)
 
 - [[Category - Abrams usages with the same archivedate value|Category:Abrams usages with the same archivedate value]]
 - [[Category - Altaya usages with the same archivedate value|Category:Altaya usages with the same archivedate value]]
@@ -136,7 +136,6 @@ tags:
 - [[Category - SquareEnix usages with the same archivedate value|Category:SquareEnix usages with the same archivedate value]]
 - [[Category - Steam usages with the same archivedate value|Category:Steam usages with the same archivedate value]]
 - [[Category - StudioFun usages with the same archivedate value|Category:StudioFun usages with the same archivedate value]]
-- [[Category - Substack usages with the same archivedate value|Category:Substack usages with the same archivedate value]]
 - [[Category - Suvudu usages with the same archivedate value|Category:Suvudu usages with the same archivedate value]]
 - [[Category - SWBoards usages with the same archivedate value|Category:SWBoards usages with the same archivedate value]]
 - [[Category - SWE usages with the same archivedate value|Category:SWE usages with the same archivedate value]]

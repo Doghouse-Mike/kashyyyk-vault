@@ -1,8 +1,8 @@
 ---
 title: "Secession of Yag'Dhul"
 source: "https://starwars.fandom.com/wiki/Secession_of_Yag'Dhul"
-revision: 15783501
-archived: 2026-12-03
+revision: 15909114
+archived: 2026-12-25
 categories:
   - "[[Category - Events during the Separatist Crisis]]"
   - "[[Category - Events in 22 BBY]]"
@@ -64,6 +64,10 @@ As the splintering of the Republic became increasingly common, the [[Body Calcul
 At a conference following the Senate session in which the Givin proclaimed their independence, the [[Loyalist Committee - Legends|Loyalist Committee]] voiced its dismay at the secession of Yag'Dhul. However, the emotional reaction was mixed: while Senator [[Bail Prestor Organa - Legends|Bail Organa]] urged respect for the beliefs of the Givin theocracy, Senator [[Ask Aak - Legends|Ask Aak]] accused the Givin of cowardice.[^NEW54-1]
 
 Yag'Dhul had been a very prosperous world that possessed valuable technological, [[Science - Legends|scientific]], and [[Mineral - Legends|mineral]] resources. Thus, the Republic suffered a major blow with the formal secession of this planet and its domains,[^NEW54-1] while the Separatists gained an important ally in the form of talented Givin [[Astrogation - Legends|astrogators]], who helped develop newer and faster [[Hyperspace route - Legends|hyperspace routes]] for the Confederacy.[^IC73-3][^IC74-4] The Secession of Yag'Dhul also provided the Separatists with access to, and control of, the [[Rimma Trade Route - Legends|Rimma Trade Route]] and the [[Corellian Trade Spine - Legends|Corellian Trade Spine]].[^CEI194-5]
+
+## Behind the scenes
+
+The Secession of Yag'Dhul was introduced in *[[HoloNet News Vol. 531 54]]*, an issue published on the [[In-universe|in-universe]] [[HoloNet News (original website)|Holonet News website]].[^NEW54-1]
 
 ## Appearances
 

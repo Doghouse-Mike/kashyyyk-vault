@@ -3,8 +3,8 @@ title: "Dar'manda"
 aliases:
   - "Dar'manda (group)"
 source: "https://starwars.fandom.com/wiki/Dar'manda"
-revision: 15823840
-archived: 2026-12-02
+revision: 15907926
+archived: 2026-12-25
 categories:
   - "[[Category - Criminal organizations]]"
   - "[[Category - Hidden Chain]]"
@@ -112,5 +112,9 @@ If Bask Sunn was not killed on Ruhnuk by the Alliance Commander,[^Showdown-on-Ru
 
 - [[Brian Hagan]] ([@fulcrum919](https://www.artstation.com/fulcrum919)) on [ArtStation](https://www.artstation.com): [Old Republic Art, Part 1](https://www.artstation.com/artwork/rAGx92) ([backup link](https://web.archive.org/web/20241004144018/https://www.artstation.com/artwork/rAGx92))
 
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Dar%27manda)
+
 - Related categories:
-- Dar'manda
+- [[Category - Dar'manda|Dar'manda]]

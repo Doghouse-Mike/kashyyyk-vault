@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,000)
+## Pages in this category (1,001)
 
 - [['One Eye'|"One Eye"]]
 - [[1-JAC]]
@@ -494,6 +494,7 @@ In other languages
 - [[Lotas]]
 - [[Lucia (soldier)]]
 - [[Lunasa]]
+- [[M'ass Straka]]
 - [[M'Kyas Love]]
 - [[M-1991]]
 - [[Mad Midge]]
@@ -1025,4 +1026,5 @@ In other languages
 - [[Zo'Tannath]]
 - [[Zussh]]
 - [[Zutton]]
-- [[Zutton - Legends|Zutton/Legends]]
+
+*…and 1 more — see this note's backlinks.*

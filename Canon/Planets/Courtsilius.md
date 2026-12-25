@@ -1,8 +1,8 @@
 ---
 title: "Courtsilius"
 source: "https://starwars.fandom.com/wiki/Courtsilius"
-revision: 15811247
-archived: 2026-12-02
+revision: 15908193
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Destroyed planets]]"
@@ -55,6 +55,12 @@ tags:
 ## History
 
 ### Republic Era
+
+> "*Didn't anyone ever tell you it's suicide to cross the slugrats?*"\
+> "*Friend, today's the first time I've heard 'slug' and 'rat' in the same word!*"
+>
+> ―A slugrat gangster and Tesh Hawks, during their mission on Courtsilius
+>
 
 At one point [[Standard decade|decades]] prior to the [[Proclamation of the New Order|rise of the]] [[Galactic Empire]], the planet was the site of the little-remembered [[Courtsilius Wax Revolution]], an atrocity involving the [[Chrysalis Party]] that resulted in the death of 10% of the planet's population.[^MOF-6] The [[Chandrilan]] [[Politics|politician]] [[Mon Mothma]] had learned of the event by [[29 BBY]].[^MonWaxDate-7]
 

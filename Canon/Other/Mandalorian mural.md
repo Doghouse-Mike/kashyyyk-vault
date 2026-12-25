@@ -1,8 +1,8 @@
 ---
 title: "Mandalorian mural"
 source: "https://starwars.fandom.com/wiki/Mandalorian_mural"
-revision: 15834736
-archived: 2026-12-02
+revision: 15909134
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mandalorian culture]]"
@@ -74,7 +74,7 @@ The model for the similarly designed Mandalorian vault was done by [[Andre Kirk]
 - ["An Inside Man" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/an-inside-man-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200526062614/https://www.starwars.com/series/star-wars-rebels/an-inside-man-episode-guide))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (Indirect mention only)
 - [Darth Maul Character Commentary with Dave Filoni | Star Wars: Clone Wars and Rebels](https://www.youtube.com/watch?v=wz8FO1IkyFA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260331180820/https://www.youtube.com/watch?v=wz8FO1IkyFA))
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Duchess's Protector](https://starwarsunlimited.com/cards?cid=2943731349)  ([backup link](https://megalodon.jp/2026-1118-1902-24/https://starwarsunlimited.com:443/cards?cid=2943731349)) (Picture only)
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Duchess's Protector](https://starwarsunlimited.com/cards?cid=2943731349)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1902-24/https://starwarsunlimited.com:443/cards?cid=2943731349)) (Picture only)
 
 ## Notes and references
 
@@ -84,7 +84,7 @@ The model for the similarly designed Mandalorian vault was done by [[Andre Kirk]
 [^FriendinNeed-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^Date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]" to [[20 BBY]].
 [^Shattered-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
-[^SWU-7]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Duchess's Protector](https://starwarsunlimited.com/cards?cid=2943731349)  ([backup link](https://megalodon.jp/2026-1118-1902-24/https://starwarsunlimited.com:443/cards?cid=2943731349))
+[^SWU-7]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Duchess's Protector](https://starwarsunlimited.com/cards?cid=2943731349)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1902-24/https://starwarsunlimited.com:443/cards?cid=2943731349))
 [^LawlessDate-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]" to [[19 BBY]].
 [^The-Lawless-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
 [^Insideman-10]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[An Inside Man]]"
@@ -101,4 +101,5 @@ The model for the similarly designed Mandalorian vault was done by [[Andre Kirk]
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Mural_mandaloriano)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%9C%E1%83%93%E1%83%90%E1%83%9A%E1%83%9D%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A4%E1%83%A0%E1%83%94%E1%83%A1%E1%83%99%E1%83%90)
 - [Türkçe](https://starwarsturkiye.com/wiki/Mandalor_duvar_resimleri)

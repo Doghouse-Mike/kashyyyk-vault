@@ -8,10 +8,10 @@ aliases:
   - "Heavy clone trooper"
   - "White Job"
 source: "https://starwars.fandom.com/wiki/Clone_trooper/Legends"
-revision: 15905881
-archived: 2026-12-21
+revision: 15907120
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Clone trooper]]"
 affiliation:

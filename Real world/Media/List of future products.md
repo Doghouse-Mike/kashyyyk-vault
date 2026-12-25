@@ -3,8 +3,8 @@ title: "List of future products"
 aliases:
   - "Release Dates"
 source: "https://starwars.fandom.com/wiki/List_of_future_products"
-revision: 15905058
-archived: 2026-12-21
+revision: 15909125
+archived: 2026-12-25
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -17,8 +17,6 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 
 | Date | Type | Title |
 | --- | --- | --- |
-| 2026-12-22 | TPB | [[Star Wars - The High Republic Adventures — Pathfinders (trade paperback)\|*Star Wars: The High Republic Adventures — Pathfinders* trade paperback]] |
-| 2026-12-22 | TPB | *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1\|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]* |
 | 2026-XX-XX | Activity Book | *[[LEGO Star Wars - The Greatest Jedi\|LEGO Star Wars: The Greatest Jedi]]* |
 | 2027-01-05 | Audiobook | [[Star Wars 5-Minute Stories (audiobook)\|*Star Wars 5-Minute Stories* audiobook]] |
 | 2027-01-05 | Book Collection | *[[Five Rebel Adventures - Step Into Reading Collection\|Five Rebel Adventures: Step Into Reading Collection]]* |
@@ -89,6 +87,10 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | 2027-XX-XX | TV Season | [[Maul - Shadow Lord Season 2\|*Maul - Shadow Lord* Season 2]] |
 | 2027-XX-XX | Comic Series | *[[Star Wars - X-Wing Academy\|Star Wars: X-Wing Academy]]* |
 | 2027-XX-XX | Comic Series | *[[Star Wars - Starfighter - The Rock Pirate of Kaneen\|Star Wars: Starfighter: The Rock Pirate of Kaneen]]* |
+| 2027-XX-XX | Comic Book | [[Starfighter - The Rock Pirate of Kaneen 2\|*Starfighter: The Rock Pirate of Kaneen* 2]] |
+| 2027-XX-XX | Comic Book | [[Starfighter - The Rock Pirate of Kaneen 3\|*Starfighter: The Rock Pirate of Kaneen* 3]] |
+| 2027-XX-XX | Comic Book | [[Starfighter - The Rock Pirate of Kaneen 4\|*Starfighter: The Rock Pirate of Kaneen* 4]] |
+| 2027-XX-XX | Comic Story | [[Untitled backup story]] |
 | 2027-XX-XX | Book | [[Star Wars - Starfighter (junior novelization)\|*Star Wars: Starfighter* junior novelization]] |
 | 2027-XX-XX | Comic Book | [[Starfighter - The Rock Pirate of Kaneen 1\|*Starfighter: The Rock Pirate of Kaneen* 1]] |
 | 2027-XX-XX | Graphic Novel | *[[Smugglers and Scoundrels - The Black Sun Eclipse\|Smugglers and Scoundrels: The Black Sun Eclipse]]* |
@@ -107,6 +109,7 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | Type | Title |
 | --- | --- |
 | Video Game | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic – Remake]]* |
+| Comic Book | [[Star Wars - Marvel - Hope Assembles 6\|*Star Wars/Marvel: Hope Assembles* 6]] |
 | Video Game | *[[Star Wars - Fate of the Old Republic\|Star Wars: Fate of the Old Republic]]* |
 | Graphic Novel | [[Path of the Lightsaber, Vol. 2\|*Path of the Lightsaber*, Vol. 2]] |
 | Graphic Novel | [[Thrawn - The Manga, Vol. 2\|*Thrawn: The Manga*, Vol. 2]] |

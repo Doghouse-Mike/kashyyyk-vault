@@ -1,8 +1,8 @@
 ---
 title: "Mission to Ryloth (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Ryloth_(disambiguation)"
-revision: 15568054
-archived: 2026-12-02
+revision: 15908312
+archived: 2026-12-25
 categories:
   - "[[Category - Disambiguation pages]]"
   - "[[Category - Missions to Ryloth]]"
@@ -22,6 +22,7 @@ tags:
 
 [[Star Wars Legends|*Star Wars* Legends]]
 
+- **[[Mission to Ryloth (Alliance Commander)]]**, carried out by the [[Alliance Commander]].
 - **[[Mission to Ryloth (Boba Fett)]]**, carried out by [[Boba Fett - Legends|Boba Fett]].
 - **[[Mission to Ryloth (Jedi Order)]]**, carried out by the [[Jedi Master - Legends|Jedi Master]] [[Tholme - Legends|Tholme]].
 - **[[Peacekeeping mission on Ryloth]]**

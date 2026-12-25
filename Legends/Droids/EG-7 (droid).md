@@ -1,11 +1,15 @@
 ---
 title: "EG-7 (droid)"
 source: "https://starwars.fandom.com/wiki/EG-7_(droid)"
-revision: 15607417
-archived: 2026-12-02
+revision: 15907276
+archived: 2026-12-25
 categories:
-  - "[[Category - Individual droids]]"
+  - "[[Category - Droids of the Alliance to Restore the Republic]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Power droids]]"
+  - "[[Category - Tatooinians]]"
+class:
+  - "Power droid"
 affiliation:
   - "[[Alliance to Restore the Republic - Legends]]"
 homeworld:
@@ -22,6 +26,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Homeworld | [[Tatooine - Legends\|Tatooine]] |
+> | Class | [[Power droid - Legends\|Power droid]] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
 
@@ -31,8 +36,8 @@ tags:
 
 ## Behind the scenes
 
-The same design for EG-7 is used repeatedly in the game, as the stranded droid at the mass launcher training mission, the droid on the counterweight lift platform, and the repair droid on the moisture farm. Aside from EG-7, the same voice is used for each one of these power droids.
+The same design for EG-7 is used repeatedly in the game, as the stranded [[Droid - Legends|droid]] at the mass launcher training mission, the droid on the counterweight lift platform, and the [[Maintenance droid|repair droid]] on the moisture farm. Aside from EG-7, the same voice is used for each one of these power droids.
 
 ## Appearances
 
-- *[[Star Wars - DroidWorks|Star Wars: DroidWorks]]*
+- *[[Star Wars - DroidWorks|Star Wars: DroidWorks]]* (First appearance)

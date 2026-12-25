@@ -21,9 +21,8 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (13)
 
-- [[Ataru Striker]]
 - [[Cere Junda]]
 - [[Cherff Maota]]
 - [[Cibaba]]

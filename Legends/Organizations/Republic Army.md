@@ -4,8 +4,8 @@ aliases:
   - "Galactic Republic Army"
   - "Old Republic Army"
 source: "https://starwars.fandom.com/wiki/Republic_Army"
-revision: 15894091
-archived: 2026-12-21
+revision: 15907163
+archived: 2026-12-25
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Legends articles]]"
@@ -183,6 +183,7 @@ The Republic Army during the Cold War utilized ranks of:[^Star-Wars-The-Old-Repu
 - *[[The Jedi Academy Sourcebook]]*
 - *[[Star Wars - The Roleplaying Game, Second Edition, Revised and Expanded|Star Wars: The Roleplaying Game, Second Edition, Revised and Expanded]]*
 - *[[Tales of the Jedi Companion]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Knights of the Old Republic Campaign Guide]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 

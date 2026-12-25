@@ -1,8 +1,8 @@
 ---
 title: "Maisie Boon"
 source: "https://starwars.fandom.com/wiki/Maisie_Boon"
-revision: 15904941
-archived: 2026-12-21
+revision: 15908276
+archived: 2026-12-25
 categories:
   - "[[Category - Star Wars - The Acolyte production staff]]"
 kind: "People"
@@ -26,4 +26,4 @@ tags:
 
 ## External links
 
-- Maisie Boon ([@maisieboonhair](https://instagram.com/maisieboonhair)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://web.archive.org/web/https://instagram.com/maisieboonhair)  needs confirmation (maisieboonhair))
+- Maisie Boon ([@maisieboonhair](https://instagram.com/maisieboonhair)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1223-1907-01/https://www.instagram.com:443/maisieboonhair))

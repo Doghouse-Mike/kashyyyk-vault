@@ -1,8 +1,8 @@
 ---
 title: "Control"
 source: "https://starwars.fandom.com/wiki/Control"
-revision: 15900246
-archived: 2026-12-21
+revision: 15907933
+archived: 2026-12-25
 categories:
   - "[[Category - Force powers by area]]"
   - "[[Category - Legends articles]]"
@@ -41,6 +41,8 @@ The discipline of Control was centered around three main abilities: *[[Tutaminis
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Control & Set For Stun](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/control&setforstun.gif) ([backup link](https://web.archive.org/web/20220802173057/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/control&setforstun.gif))
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Control & Tunnel Vision](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/control&tunnelvision.gif) ([backup link](https://web.archive.org/web/20220802171656/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/control&tunnelvision.gif))
+
+- *[[Living Force Campaign Guide]]*
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]*
 

@@ -1,8 +1,8 @@
 ---
 title: "Pinnacle Base"
 source: "https://starwars.fandom.com/wiki/Pinnacle_Base"
-revision: 15791691
-archived: 2026-12-02
+revision: 15909282
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - New Republic military bases]]"
@@ -31,6 +31,7 @@ Later, the base was destroyed along with the rest of Pinnacle Moon by the Empero
 
 - [[Dark Empire 1|*Dark Empire* 1]] (First mentioned)
 - [[Dark Empire 2|*Dark Empire* 2]] (First appearance)
+- [[Dark Empire 6|*Dark Empire* 6]]
 - [[Dark Empire II 1|*Dark Empire II* 1]]
 - [[Dark Empire II 5|*Dark Empire II* 5]]
 - *[[Jedi Search]]* (Mentioned only)

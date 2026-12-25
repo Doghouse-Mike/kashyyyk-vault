@@ -4,8 +4,8 @@ aliases:
   - "Spice freighter/Legends"
   - "Spice hauler"
 source: "https://starwars.fandom.com/wiki/Spice_freighter/Legends"
-revision: 15788077
-archived: 2026-12-03
+revision: 15907345
+archived: 2026-12-25
 categories:
   - "[[Category - Freighter classes]]"
   - "[[Category - Legends articles]]"
@@ -45,8 +45,8 @@ Spice freighters were first mentioned in the [[1977]] film [[Star Wars - Episode
 - *[[Secrets of the Sisar Run]]*
 - *[[Star Wars Trilogy Sourcebook, Special Edition]]* (as spice hauler)
 - *[[Rules of Engagement - The Rebel SpecForce Handbook|Rules of Engagement: The Rebel SpecForce Handbook]]*
-
-   [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
+- *[[Living Force Campaign Guide]]*
+- [*Twilight*](https://web.archive.org/web/20140111135417/http://starwars.com/explore/encyclopedia/technology/twilight) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/twilight) is defunct)
 
 ## Notes and references
 

@@ -5,8 +5,8 @@ aliases:
   - "Quarren-Mon Calamari war"
   - "Quarren–Mon Calamari war"
 source: "https://starwars.fandom.com/wiki/Quarren–Mon_Calamari_War"
-revision: 14186665
-archived: 2026-12-02
+revision: 15909037
+archived: 2026-12-25
 categories:
   - "[[Category - Battles of Dac]]"
   - "[[Category - Civil wars]]"
@@ -47,9 +47,11 @@ While the Quarren recovered from the previous war, the Mon Calamari prepared for
 ## Sources
 
 - *[[The New Essential Guide to Alien Species]]*
+- ["Water War" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20110916225829/https://www.starwars.com/explore/the-clone-wars/ep401) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep401) is obsolete) (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Blood-Feud - Warriors of the Deep!|Blood-Feud: Warriors of the Deep!]]" — [[Star Wars Insider 129|*Star Wars Insider* 129]] (reprinted in [[Star Wars - Aliens, Creatures, and Droids|Aliens, Creatures, and Droids]])
+- ["Water War" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/water-war-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191010232305/https://www.starwars.com/series/clone-wars/water-war-episode-guide)) (Picture only)
 - *[[Fly Casual]]*
 
 ## Notes and references

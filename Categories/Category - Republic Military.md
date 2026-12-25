@@ -20,11 +20,12 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (32)
 
 - [[Autoturret - Legends|Autoturret/Legends]]
 - [[Category - Galactic Republic military bases|Category:Galactic Republic military bases]]
 - [[Category - Galactic Republic military personnel|Category:Galactic Republic military personnel]]
+- [[Category - Galactic Republic military specializations|Category:Galactic Republic military specializations]]
 - [[Category - Grand Army of the Republic|Category:Grand Army of the Republic]]
 - [[Category - Republic Military organizations|Category:Republic Military organizations]]
 - [[Category - Republic Military ranks|Category:Republic Military ranks]]

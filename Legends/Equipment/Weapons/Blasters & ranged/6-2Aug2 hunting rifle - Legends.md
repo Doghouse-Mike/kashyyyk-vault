@@ -5,8 +5,8 @@ aliases:
   - "6-2Aug2"
   - "6-2Aug2 Hunting Rifle"
 source: "https://starwars.fandom.com/wiki/6-2Aug2_hunting_rifle/Legends"
-revision: 15792824
-archived: 2026-12-02
+revision: 15909072
+archived: 2026-12-25
 categories:
   - "[[Category - Czerka Arms products]]"
   - "[[Category - Legends articles]]"
@@ -51,7 +51,7 @@ The **6-2Aug2 hunting rifle** was a [[Slugthrower - Legends|slugthrower]] produc
 
 A Czerka 6-2Aug2 hunting rifle
 
-The 6-2Aug2 had an elongated barrel that allowed for precise, long-range shooting, making up for the lack of a laser targeting sight or scope. The 6-2Aug2 was known to be easy to repair and maintain. It was quite similar to the Tusken [[Cycler rifle]] although more modern and with a faster rate of fire.
+The 6-2Aug2 had an elongated barrel that allowed for precise, long-range shooting, making up for the lack of a laser targeting sight or scope. The 6-2Aug2 was known to be easy to repair and maintain. It was quite similar to the Tusken [[Cycler rifle - Legends|Cycler rifle]] although more modern and with a faster rate of fire.
 
 [[Luke Skywalker - Legends|Luke Skywalker]] owned a 6-2Aug2 during his youth on [[Tatooine - Legends|Tatooine]].[^NEGWT-1] His [[Owen Lars - Legends|uncle]] started teaching him to use it when he was only seven [[Standard year - Legends|years]] old, the same age Owen started. Luke often used [[Womp rat - Legends|womp rats]] as target practice; by the time he was seventeen, he could shoot them from the driver's seat of his [[Landspeeder - Legends|landspeeder]] without stopping to aim. The rifle was destroyed during a fight with the [[Tusken Raider - Legends|Tusken Raider]] [[URoRRuR'R'R]] in the [[Jundland Wastes - Legends|Jundland Wastes]] prior to the [[Destruction of Alderaan - Legends|destruction of Alderaan]] in [[0 BBY - Legends|0 BBY]].
 

@@ -13,7 +13,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (185)
+## Pages in this category (187)
 
 - [[Category - Abrams usages with archived URLs not in Archive|Category:Abrams usages with archived URLs not in Archive]]
 - [[Category - Acme usages with archived URLs not in Archive|Category:Acme usages with archived URLs not in Archive]]
@@ -167,6 +167,7 @@ tags:
 - [[Category - SWKids usages with archived URLs not in Archive|Category:SWKids usages with archived URLs not in Archive]]
 - [[Category - SWMiniCite usages with archived URLs not in Archive|Category:SWMiniCite usages with archived URLs not in Archive]]
 - [[Category - SWMusicWeb usages with archived URLs not in Archive|Category:SWMusicWeb usages with archived URLs not in Archive]]
+- [[Category - SWU usages with archived URLs not in Archive|Category:SWU usages with archived URLs not in Archive]]
 - [[Category - Target usages with archived URLs not in Archive|Category:Target usages with archived URLs not in Archive]]
 - [[Category - Taschen usages with archived URLs not in Archive|Category:Taschen usages with archived URLs not in Archive]]
 - [[Category - TCG usages with archived URLs not in Archive|Category:TCG usages with archived URLs not in Archive]]
@@ -191,6 +192,7 @@ tags:
 - [[Category - Unbound usages with archived URLs not in Archive|Category:Unbound usages with archived URLs not in Archive]]
 - [[Category - UnexpectedGames usages with archived URLs not in Archive|Category:UnexpectedGames usages with archived URLs not in Archive]]
 - [[Category - UniversalMusic usages with archived URLs not in Archive|Category:UniversalMusic usages with archived URLs not in Archive]]
+- [[Category - UnlimitedWeb usages with archived URLs not in Archive|Category:UnlimitedWeb usages with archived URLs not in Archive]]
 - [[Category - UprisingWeb usages with archived URLs not in Archive|Category:UprisingWeb usages with archived URLs not in Archive]]
 - [[Category - Viz usages with archived URLs not in Archive|Category:Viz usages with archived URLs not in Archive]]
 - [[Category - Webtoon usages with archived URLs not in Archive|Category:Webtoon usages with archived URLs not in Archive]]

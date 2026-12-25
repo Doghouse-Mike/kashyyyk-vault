@@ -3,8 +3,8 @@ title: "Sarah Michelle Gellar"
 aliases:
   - "Sarah Michelle Geller"
 source: "https://starwars.fandom.com/wiki/Sarah_Michelle_Gellar"
-revision: 14588182
-archived: 2026-12-03
+revision: 15907555
+archived: 2026-12-25
 categories:
   - "[[Category - Star Wars Rebels voice actors]]"
 kind: "People"
@@ -33,22 +33,13 @@ tags:
 
 ### Filmography
 
-- *[[Star Wars Rebels]]* ([[Seventh Sister]])
-  - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
-
-     *[[Star Wars Rebels]]* — "[[Always Two There Are]]"
-  - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
-
-     *[[Star Wars Rebels]]* — "[[The Future of the Force]]"
-  - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
-
-     *[[Star Wars Rebels]]* — "[[Legacy (episode)|Legacy]]"
-  - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
-
-     *[[Star Wars Rebels]]* — "[[Shroud of Darkness]]"
-  - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
-
-     *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]"
+| Year | Title | Contribution(s) | Notes |
+| --- | --- | --- | --- |
+| [[2015]] | ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Always Two There Are]]" | [[Seventh Sister]] | Voice[^Always-5] |
+| 2015 | ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Future of the Force]]" | Seventh Sister | Voice[^Future-6] |
+| 2015 | ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Legacy (episode)\|Legacy]]" | Seventh Sister | Voice[^Legacy-7] |
+| [[2016]] | ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Shroud of Darkness]]" | Seventh Sister | Voice[^Shroud-8] |
+| 2015 | ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]" | Seventh Sister | Voice[^Twilight-9] |
 
 ## Sources
 
@@ -71,6 +62,11 @@ tags:
 [^BFPAssion-2]: [Sarah Michelle Gellar Is Ready To Fight Her Next Battle](http://www.buzzfeed.com/jarettwieselman/the-passion-of-sarah-michelle-gellar) by Jarett Wieselman on [www.buzzfeed.com](http://www.buzzfeed.com) ([[October 14]], [[2015]]) ([backup link](https://web.archive.org/web/20230520161145/http://www.buzzfeed.com/jarettwieselman/the-passion-of-sarah-michelle-gellar))
 [^Gellar-Buzzfeed-3]: [Sarah Michelle Gellar Reveals Her Mysterious New "Star Wars Rebels" Role](https://www.buzzfeed.com/keelyflaherty/sarah-michelle-gellar-reveals-her-mysterious-new-star-wars-r) by Flaherty, Keely on BuzzFeed ([[October 2]], [[2015]]) ([backup link](https://web.archive.org/web/20191121202240/https://www.buzzfeed.com/keelyflaherty/sarah-michelle-gellar-reveals-her-mysterious-new-star-wars-r))
 [^Gellar-Season-2-4]: [Sarah Michelle Gellar joins 'Star Wars Rebels' for Season 2](http://www.latimes.com/entertainment/tv/showtracker/la-et-st-sarah-michelle-gellar-joins-star-wars-rebels-for-season-two-20150303-story.html) by Day, Patrick Kevin on the [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([[March 3]], [[2015]]) ([backup link](https://web.archive.org/web/20161118194607/http://www.latimes.com/entertainment/tv/showtracker/la-et-st-sarah-michelle-gellar-joins-star-wars-rebels-for-season-two-20150303-story.html))
+[^Always-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Always Two There Are]]"
+[^Future-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Future of the Force]]"
+[^Legacy-7]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Legacy (episode)|Legacy]]"
+[^Shroud-8]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Shroud of Darkness]]"
+[^Twilight-9]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Twilight of the Apprentice]]"
 
 ## External links
 

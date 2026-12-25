@@ -1,8 +1,8 @@
 ---
 title: "Test Unit 08-B"
 source: "https://starwars.fandom.com/wiki/Test_Unit_08-B"
-revision: 15820505
-archived: 2026-12-03
+revision: 15907446
+archived: 2026-12-25
 categories:
   - "[[Category - Apparel of Confederacy of Independent Systems]]"
   - "[[Category - Canon articles]]"
@@ -23,7 +23,7 @@ tags:
 > | **Physical and technical specifications** | |
 > | Color | [[Color\|Purple]], Blue, Grey[^Outlaws-1] |
 
-**Test Unit 08-B** was an experimental [[Clothing|garment]] created by the [[Confederacy of Independent Systems]] during the [[Clone Wars]]. The project was overseen by Dr. [[Aiyah Pellorean]]. The garment was made with a [[Cobolite weave|cobolite weave]] produced a weapons amplification field of 2.41 [[Meter|meters]]. The field increased the effectiveness of ion weapons but had a side effect of causing nearby [[Battle droid|battle droids]] to become violently disorientated. Due to the importance of battle droids to the war effort, Pellorean was ordered to halt their work until peace was achieved. It included a [[Color|blue]] undershirt, purple jacket, grey pants and a grey belt. The outfit along with its final report was stored in a [[Unidentified Separatist bunker|bunker]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Akiva]].[^Outlaws-1]
+**Test Unit 08-B** was an experimental [[Clothing|garment]] created by the [[Confederacy of Independent Systems]] during the [[Clone Wars]]. The project was overseen by Dr. [[Aiyah Pellorean]]. The garment was made with a [[Cobolite weave|cobolite weave]] produced a weapons amplification field of 2.41 [[Meter|meters]]. The field increased the effectiveness of ion weapons but had a side effect of causing nearby [[Battle droid|battle droids]] to become violently disorientated. Due to the importance of battle droids to the war effort, Pellorean was ordered to halt their work until peace was achieved. It included a [[Color|blue]] undershirt, purple jacket, blue pants and a grey belt. The outfit along with its final report was stored in a [[Unidentified Separatist bunker|bunker]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Akiva]].[^Outlaws-1]
 
 In [[3 ABY]][^OutlawsDate-2] [[Kay Vess]] was able to locate and open the bunker on Akiva. Inside she retrieved the garment.
 

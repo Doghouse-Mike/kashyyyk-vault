@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (224)
+## Pages in this category (223)
 
 - [[Aayla Secura]]
 - [[Aleco Stusea]]
@@ -116,7 +116,6 @@ In other languages
 - [[Lene Kostana]]
 - [[Lien-Tsai Qel-Droma]]
 - [[Lodaka]]
-- [[Lokan]]
 - [[Luke Skywalker]]
 - [[Luminara Unduli]]
 - [[Lyr Farseeker]]

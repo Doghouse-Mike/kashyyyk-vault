@@ -1,8 +1,8 @@
 ---
 title: "Sense"
 source: "https://starwars.fandom.com/wiki/Sense"
-revision: 15900250
-archived: 2026-12-21
+revision: 15907946
+archived: 2026-12-25
 categories:
   - "[[Category - Force powers by area]]"
   - "[[Category - Legends articles]]"
@@ -36,6 +36,8 @@ The Jedi Order divided Sense abilities into four main groups: [[Life Detection|*
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Sense & Recoil In Fear](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/sense&recoilinfear.gif) ([backup link](https://web.archive.org/web/20210826165104/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/sense&recoilinfear.gif))
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Sense & Uncertain Is The Future](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/sense&uncertainisthefuture.gif) ([backup link](https://web.archive.org/web/20220802173704/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/sense&uncertainisthefuture.gif))
+
+- *[[Living Force Campaign Guide]]*
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]*
 

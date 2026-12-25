@@ -11,8 +11,8 @@ aliases:
   - "Kitchen-droid"
   - "Rectory droid"
 source: "https://starwars.fandom.com/wiki/Cooking_droid/Legends"
-revision: 15761390
-archived: 2026-12-02
+revision: 15906703
+archived: 2026-12-25
 categories:
   - "[[Category - Class three droid models]]"
   - "[[Category - Droid classifications]]"
@@ -72,6 +72,7 @@ In [[20 BBY - Legends|20 BBY]], a rectory droid working in the [[Jedi Temple - L
    "[[Cynabar's Droid Datalog (article series)|Cynabar's Droid Datalog]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
 - *[[The Far Orbit Project]]*
 - *[[The Essential Guide to Droids]]* (as chefbot)
+- *[[Living Force Campaign Guide]]* (as chef droid)
 - *[[The New Essential Guide to Droids]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)
@@ -83,5 +84,5 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Dr%C3%B3ide_cozinheiro)
 
 - Related categories:
-- Cooking droid models
-- Cooking droids
+- [[Category - Cooking droid models|Cooking droid models]]
+- [[Category - Cooking droids|Cooking droids]]

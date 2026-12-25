@@ -20,8 +20,9 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (13)
+## Pages in this category (14)
 
+- [[02-R0]]
 - [[C-D20]]
 - [[Category - F7V Valet - Translator Droids|Category:F7V Valet/Translator Droids]]
 - [[Category - RST Model Translator Droids|Category:RST Model Translator Droids]]

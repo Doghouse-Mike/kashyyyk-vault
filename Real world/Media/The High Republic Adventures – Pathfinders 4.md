@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 4"
 aliases:
   - "Pathfinders 4"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_4"
-revision: 15886397
-archived: 2026-12-21
+revision: 15908339
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -21,7 +21,8 @@ tags:
 > | **Attribution information** | |
 > | Writer | [[George Mann]][^Dark-Horse-1] |
 > | Penciller | [[Caio Filipe]][^Dark-Horse-1] |
-> | Letterer | =\*[[Tyler Smith]][^Issue-2]<br>• [[Bobby Bradford]][^Issue-2] |
+> | Inker | Caio Filipe[^Dark-Horse-1] |
+> | Letterer | • [[Tyler Smith]][^Issue-2]<br>• [[Bobby Bradford]][^Issue-2] |
 > | Colorist | [[Michael Atiyeh]][^Dark-Horse-1] |
 > | Cover artist | [[Jake Bartok]][^Dark-Horse-1] |
 > | Editor | [[Spencer Cushing]][^Issue-2] |

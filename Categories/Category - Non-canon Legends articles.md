@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,568)
+## Pages in this category (2,585)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[1125 BBY]]
@@ -425,6 +425,7 @@ In other languages
 - [[Contingency sphere]]
 - [[Contract of the Common Ownership Agreement]]
 - [[Cooking with Jabba]]
+- [[Cor (Jedi master)]]
 - [[Coral-monk]]
 - [[Coralya]]
 - [[Corax]]
@@ -735,6 +736,7 @@ In other languages
 - [[Forbidden Systems]]
 - [[Force travel]]
 - [[Force vampire]]
+- [[Forest Trail]]
 - [[Fort IV]]
 - [[Fort V]]
 - [[Fourth Moon of Nuhatu]]
@@ -1021,7 +1023,5 @@ In other languages
 - [[Irem Gehldon]]
 - [[Iron Filing Field]]
 - [[Irrational echo]]
-- [[Isorpian Raiders]]
-- [[Isshala Daprovan]]
 
-*…and 1,568 more — see this note's backlinks.*
+*…and 1,585 more — see this note's backlinks.*

@@ -1,11 +1,10 @@
 ---
 title: "Aemon Gremm"
 source: "https://starwars.fandom.com/wiki/Aemon_Gremm"
-revision: 15905230
-archived: 2026-12-21
+revision: 15907889
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Captains]]"
   - "[[Category - Hylobon Enforcers]]"
   - "[[Category - Hylobons]]"
   - "[[Category - Individuals with he - him pronouns]]"

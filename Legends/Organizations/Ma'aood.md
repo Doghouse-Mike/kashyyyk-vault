@@ -1,8 +1,8 @@
 ---
 title: "Ma'aood"
 source: "https://starwars.fandom.com/wiki/Ma'aood"
-revision: 15900675
-archived: 2026-12-21
+revision: 15906737
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Undefined social groups]]"
@@ -16,7 +16,7 @@ tags:
 > ―Lobot, to Lando Calrissian
 >
 
-The **Ma'aood** were a group beings known for building wondrous temples.[^CSWE-2] The [[Ma'aood chief designer|chief designer]] of the [[Ma'aood funerary temple|Ma'aood funerary temples]] ensured that all the obvious passages were filled with traps that appeared as inviting as possible to beings that entered the temples.[^Shield-of-Lies-1] By around [[16 ABY - Legends|16 ABY]],[^Shield-of-Lies-Date-3] [[Lobot - Legends|Lobot]], a [[Human - Legends|Human]] [[Cyborg - Legends|cyborg]], was familiar with the chief designer's directive to install traps in the Ma'aood temples.[^Shield-of-Lies-1] At somepoint between 16 [['ABY-BBY' dating system - Legends|ABY]] and [[17 ABY - Legends|17 ABY]],[^Shield-of-Lies-Date-3] while exploring the organic [[Starship - Legends|starship]] *[[Teljkon Vagabond]]*, Lobot recounted the fact to his friend [[Lando Calrissian - Legends|Lando Calrissian]].[^Shield-of-Lies-1]
+The **Ma'aood** were a group of beings known for building wondrous temples.[^CSWE-2] The [[Ma'aood chief designer|chief designer]] of the [[Ma'aood funerary temple|Ma'aood funerary temples]] ensured that all the obvious passages were filled with traps that appeared as inviting as possible to beings that entered the temples.[^Shield-of-Lies-1] By around [[16 ABY - Legends|16 ABY]],[^Shield-of-Lies-Date-3] [[Lobot - Legends|Lobot]], a [[Human - Legends|Human]] [[Cyborg - Legends|cyborg]], was familiar with the chief designer's directive to install traps in the Ma'aood temples.[^Shield-of-Lies-1] At somepoint between 16 [['ABY-BBY' dating system - Legends|ABY]] and [[17 ABY - Legends|17 ABY]],[^Shield-of-Lies-Date-3] while exploring the organic [[Starship - Legends|starship]] *[[Teljkon Vagabond]]*, Lobot recounted the fact to his friend [[Lando Calrissian - Legends|Lando Calrissian]].[^Shield-of-Lies-1]
 
 ## Behind the scenes
 

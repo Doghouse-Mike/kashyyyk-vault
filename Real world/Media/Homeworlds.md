@@ -1,8 +1,8 @@
 ---
 title: "Homeworlds"
 source: "https://starwars.fandom.com/wiki/Homeworlds"
-revision: 15905442
-archived: 2026-12-21
+revision: 15906921
+archived: 2026-12-25
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -30,6 +30,10 @@ tags:
 
 ### Cover gallery
 
+![Logo|185](https://static.wikia.nocookie.net/starwars/images/3/34/SWU-Homeworlds-logo.png/revision/latest/scale-to-width-down/800)
+
+Logo
+
 ![Key art|185](https://static.wikia.nocookie.net/starwars/images/a/a6/SWH09-Homeworlds-KeyArt.png/revision/latest/scale-to-width-down/800)
 
 Key art
@@ -37,6 +41,38 @@ Key art
 ![Alternate key art|185](https://static.wikia.nocookie.net/starwars/images/9/92/SWH09-AltKeyArt.png/revision/latest/scale-to-width-down/800)
 
 Alternate key art
+
+![Banner|185](https://static.wikia.nocookie.net/starwars/images/3/33/SWH09-Homeworlds-banner.png/revision/latest/scale-to-width-down/800)
+
+Banner
+
+![Poster|185](https://static.wikia.nocookie.net/starwars/images/2/26/SWH09-Homeworlds-poster.png/revision/latest/scale-to-width-down/800)
+
+Poster
+
+### Content gallery
+
+![|185](https://static.wikia.nocookie.net/starwars/images/4/4f/SWH09-PrereleaseKit.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/8/80/SWH09-PrereleaseKit-back.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/6/6d/SWH09-LeaderCards.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/1/10/SWH09-BoosterPacks.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/8/8a/SWH09-CarboniteBoosterPack.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/0/04/SWH09-SpotlightDeck-Hero.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/f/fe/SWH09-SpotlightDeck-HeroBack.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/5/55/SWH09-SpotlightDeck-HeroCards.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/1/14/SWH09-SpotlightDeck-Villain.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/d/d4/SWH09-SpotlightDeck-VillainBack.png/revision/latest/scale-to-width-down/800)
+
+![|185](https://static.wikia.nocookie.net/starwars/images/0/0c/SWH09-SpotlightDeck-VillainCards.png/revision/latest/scale-to-width-down/800)
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "DX-300 traffic package"
 source: "https://starwars.fandom.com/wiki/DX-300_traffic_package"
-revision: 15905688
-archived: 2026-12-21
+revision: 15908974
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Technology]]"

@@ -4,8 +4,8 @@ aliases:
   - "Grey robed Dark Jedi"
   - "Grey-robed Dark Jedi"
 source: "https://starwars.fandom.com/wiki/Gray-robed_Dark_Jedi"
-revision: 15464951
-archived: 2026-12-02
+revision: 15909369
+archived: 2026-12-25
 categories:
   - "[[Category - Dark Jedi]]"
   - "[[Category - Humans]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Gray-robed Dark Jedi
-> ![GrayRobedDarkJedi-KotOR|250](https://static.wikia.nocookie.net/starwars/images/3/31/GrayRobedDarkJedi-KotOR.jpg/revision/latest/scale-to-width-down/800)
+> ![GrayRobedDarkJedi|250](https://static.wikia.nocookie.net/starwars/images/5/5a/GrayRobedDarkJedi.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

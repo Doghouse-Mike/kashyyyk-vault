@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (32)
 
 - [[Axe]]
 - [[Axe - Legends|Axe/Legends]]
@@ -48,6 +48,7 @@ In other languages
 - [[Shock lance]]
 - [[Shock-lance]]
 - [[Trandoshan hunter's lance]]
+- [[Utapaun bident - Legends|Utapaun bident/Legends]]
 - [[Vibro-staff]]
 - [[Vibrostaff - Legends|Vibrostaff/Legends]]
 - [[Wan-shen - Legends|Wan-shen/Legends]]

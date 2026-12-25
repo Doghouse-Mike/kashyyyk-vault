@@ -1,8 +1,8 @@
 ---
 title: "Joga"
 source: "https://starwars.fandom.com/wiki/Joga"
-revision: 15642697
-archived: 2026-12-02
+revision: 15908457
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic individuals]]"
@@ -17,6 +17,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Joga
+> ![Joga-THRAPathfinders3|250](https://static.wikia.nocookie.net/starwars/images/f/f1/Joga-THRAPathfinders3.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |

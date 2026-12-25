@@ -7,8 +7,8 @@ aliases:
   - "University of Aldera"
   - "University of Alderaan at Aldera"
 source: "https://starwars.fandom.com/wiki/University_of_Alderaan/Legends"
-revision: 15008404
-archived: 2026-12-03
+revision: 15906756
+archived: 2026-12-25
 categories:
   - "[[Category - Aldera locations]]"
   - "[[Category - Legends articles]]"
@@ -83,6 +83,7 @@ Like the rest of Alderaan, its main building was destroyed by the [[Death Star -
 
 - *[[The Illustrated Star Wars Universe]]* (First mentioned)
 - *[[The Black Sands of Socorro]]* (as Alderaan University)
+- *[[Living Force Campaign Guide]]*
 - [[The Official Star Wars Fact File 18|*The Official Star Wars Fact File* 18]] ALD 1-4: Alderaan
 - *[[Coruscant and the Core Worlds]]*
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*

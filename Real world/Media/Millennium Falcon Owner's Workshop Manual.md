@@ -3,8 +3,8 @@ title: "Millennium Falcon Owner's Workshop Manual"
 aliases:
   - "Millennium Falcon Owners' Workshop Manual"
 source: "https://starwars.fandom.com/wiki/Millennium_Falcon_Owner's_Workshop_Manual"
-revision: 15772482
-archived: 2026-12-02
+revision: 15909146
+archived: 2026-12-25
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - 2012 releases]]"
@@ -140,7 +140,7 @@ Miscellanea
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Technisches_Handbuch_%E2%80%93_Millennium_Falke)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%97%E1%83%90%E1%83%A1%E1%83%AC%E1%83%9A%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98_%E1%83%A8%E1%83%90%E1%83%95%E1%83%90%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%A4%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9D%E1%83%A1%E1%83%9C%E1%83%9D%E1%83%A1%E1%83%97%E1%83%95%E1%83%98%E1%83%A1)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%97%E1%83%90%E1%83%A1%E1%83%AC%E1%83%9A%E1%83%9D%E1%83%95%E1%83%90%E1%83%9C%E1%83%98_%E1%83%A8%E1%83%90%E1%83%95%E1%83%90%E1%83%A0%E1%83%93%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%A2%E1%83%94%E1%83%A5%E1%83%9C%E1%83%98%E1%83%99%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%9B%E1%83%AB%E1%83%A6%E1%83%95%E1%83%90%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Millennium_Falcon_Owner%27s_Workshop_Manual)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA:_%E3%83%9F%E3%83%AC%E3%83%8B%E3%82%A2%E3%83%A0%E3%83%BB%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B3%E3%83%B3_%E3%83%A1%E3%82%AB%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BA%EF%BC%9A%E3%83%9F%E3%83%AC%E3%83%8B%E3%82%A2%E3%83%A0%E3%83%BB%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B3%E3%83%B3_%E3%83%A1%E3%82%AB%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [polski](https://www.ossus.pl/biblioteka/Millennium_Falcon_Owner%27s_Workshop_Manual)

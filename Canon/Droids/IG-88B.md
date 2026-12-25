@@ -5,8 +5,8 @@ aliases:
   - "Eyegee-Eightyeight"
   - "IG-88"
 source: "https://starwars.fandom.com/wiki/IG-88B"
-revision: 15905225
-archived: 2026-12-21
+revision: 15907886
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
   - "[[Category - Canon articles]]"
@@ -42,7 +42,6 @@ armament:
   - "Sonic device"
   - "Toxic gas dispensers"
   - "Vibroblades"
-  - "Vibrocleaver"
 equipment:
   - "Acid-proof servo wires"
   - "Heat sensor"
@@ -73,10 +72,10 @@ tags:
 > | Pronouns | • He/him[^Forces-of-Destiny-The-Leia-Chronicles-14]<br>• It/its[^IG-88-Image-15] |
 > | Sensor color | [[Color\|Red]][^The-Empire-Strikes-Back-16] |
 > | Plating color | Chrome[^IG-88-Databank-12] |
-> | Armament | • [[Blaster rifle\|Blaster rifles]][^Droid-Factory-17]<br>• [[DLT-20A blaster rifle\|DLT-20A blaster rifles]][^Triplecross-18]<br>• [[Concussion disc\|Concussion discs]][^Darth-Vader-13-19]<br>• [[DAS-430 Neural Inhibitor]][^Darth-Vader-13-19]<br>• [[Flamethrower]][^Droid-Factory-17]<br>• [[Needle dart gun]][^The-Visual-Encyclopedia-20]<br>• [[Poison dart\|Poison darts]][^Ultimate-Star-Wars-13]<br>• [[Pulse cannon\|Pulse cannons]][^Darth-Vader-13-19]<br>• [[Sonic device]][^Droid-Factory-17]<br>• [[Toxic gas dispenser\|Toxic gas dispensers]][^Ultimate-Star-Wars-13]<br>• [[Vibroblade\|Vibroblades]][^Darth-Vader-13-19]<br>• [[Vibrocleaver]][^IG-Assassins-21] |
+> | Armament | • [[Blaster rifle\|Blaster rifles]][^Droid-Factory-17]<br>• [[DLT-20A blaster rifle\|DLT-20A blaster rifles]][^Triplecross-18]<br>• [[Concussion disc\|Concussion discs]][^Darth-Vader-13-19]<br>• [[DAS-430 Neural Inhibitor]][^Darth-Vader-13-19]<br>• [[Flamethrower]][^Droid-Factory-17]<br>• [[Needle dart gun]][^The-Visual-Encyclopedia-20]<br>• [[Poison dart\|Poison darts]][^Ultimate-Star-Wars-13]<br>• [[Pulse cannon\|Pulse cannons]][^Darth-Vader-13-19]<br>• [[Sonic device]][^Droid-Factory-17]<br>• [[Toxic gas dispenser\|Toxic gas dispensers]][^Ultimate-Star-Wars-13]<br>• [[Vibroblade\|Vibroblades]][^Darth-Vader-13-19] |
 > | Equipment | • [[Acid]]-proof [[Servomotor\|servo]] wires[^Updated-and-Expanded-6]<br>• [[Heat sensor]][^Updated-and-Expanded-6]<br>• [[Audio sensor\|Sound sensor]][^Droid-Factory-17]<br>• [[Vocabulator\|Vocoder]][^Updated-and-Expanded-6] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Bounty Hunters' Guild]][^Build-R2-16-22]<br>• [[Crimson Dawn]][^WotBH-IG-88-1-9]<br>• [[D-Squad]][^Dark-Droids-D-Squad-3-23] |
+> | Affiliation | • [[Bounty Hunters' Guild]][^Build-R2-16-21]<br>• [[Crimson Dawn]][^WotBH-IG-88-1-9]<br>• [[D-Squad]][^Dark-Droids-D-Squad-3-22] |
 
 > "*We think, therefore we are. Therefore, we will propagate. Therefore, we will remain.*"
 >
@@ -101,11 +100,11 @@ tags:
 
 IG-88 gained infamy as one of the most feared and effective bounty hunters of the Imperial Era.
 
-Created in secret by [[Holowan Laboratories]][^IG-88B-26] as part of the controversial [[Project Phlutdroid]],[^VisualGuide-27] IG-88B,[^IG-88B-26] more commonly known as simply IG-88[^Sideshow-24] and also known as a Phlutdroid,[^Updated-and-Expanded-6] was constructed shortly after the [[Clone Wars]][^Creation-1] as the first[^Sideshow-24] of five identical [[IG-series]] [[Assassin droid|assassin droids]],[^CVD-28] However, he realized his skill and desire to [[Death|kill]] the moment he was first activated[^Sideshow-24] and turned on his creators, [[Holowan Laboratories massacre|killing everyone in the lab]],[^CVD-28] with [[IG-88A]], [[IG-88C]],[^IG-88C-29] [[IG-88D]],[^IG-88D-30] and a fifth IG-88 droid.[^CVD-28]
+Created in secret by [[Holowan Laboratories]][^IG-88B-25] as part of the controversial [[Project Phlutdroid]],[^VisualGuide-26] IG-88B,[^IG-88B-25] more commonly known as simply IG-88[^Sideshow-23] and also known as a Phlutdroid,[^Updated-and-Expanded-6] was constructed shortly after the [[Clone Wars]][^Creation-1] as the first[^Sideshow-23] of five identical [[IG-series]] [[Assassin droid|assassin droids]],[^CVD-27] However, he realized his skill and desire to [[Death|kill]] the moment he was first activated[^Sideshow-23] and turned on his creators, [[Holowan Laboratories massacre|killing everyone in the lab]],[^CVD-27] with [[IG-88A]], [[IG-88C]],[^IG-88C-28] [[IG-88D]],[^IG-88D-29] and a fifth IG-88 droid.[^CVD-27]
 
-After serving as a [[Battle droid|war droid]] for a [[Time|time]],[^Bounty-Hunters-IG-88-11] IG-88 elected to take on a career in [[Bounty|bounty]] hunting because it gave the droid a chance to murder more [[Species|organics]][^IG-88-Image-15] and to earn [[Galactic Credit Standard|credits]].[^Triplecross-18] In doing so, IG-88B also distracted attention from reaching [[IG-88A]], who embarked on a plan to [[IG-88A's plan to overthrow organic life|overthrow organic life]].[^HC-2-31]
+After serving as a [[Battle droid|war droid]] for a [[Time|time]],[^Bounty-Hunters-IG-88-11] IG-88 elected to take on a career in [[Bounty|bounty]] hunting because it gave the droid a chance to murder more [[Species|organics]][^IG-88-Image-15] and to earn [[Galactic Credit Standard|credits]].[^Triplecross-18] In doing so, IG-88B also distracted attention from reaching [[IG-88A]], who embarked on a plan to [[IG-88A's plan to overthrow organic life|overthrow organic life]].[^HC-2-30]
 
-From that moment on, he became one of the most feared [[Bounty hunter|bounty hunters]] in [[The galaxy|the galaxy]][^Sideshow-24] in part due to the lingering fear of [[Droid|droids]] from the Clone Wars, particularly those capable of [[Battle droid|battle]] and [[Assassin|assassination]].[^IG-88-Databank-12] Feeding into his unquenchable thirst to hunt and kill[^Star-Wars-Droidography-32] and gaining notoriety comparable only to that of [[Boba Fett]], his chief rival,[^Ultimate-Star-Wars-New-Edition-33] IG-88 was able to take on jobs from well-paying clients, including a wide variety of [[Hutt|Hutts]][^Star-Wars-Droidography-32] and the [[Imperial Era|reigning]] [[Galactic Empire]].[^TLG-3] In time, his reputation placed him amongst the five best bounty hunters working in the galaxy.[^Star-Wars-Droidography-32]
+From that moment on, he became one of the most feared [[Bounty hunter|bounty hunters]] in [[The galaxy|the galaxy]][^Sideshow-23] in part due to the lingering fear of [[Droid|droids]] from the Clone Wars, particularly those capable of [[Battle droid|battle]] and [[Assassin|assassination]].[^IG-88-Databank-12] Feeding into his unquenchable thirst to hunt and kill[^Star-Wars-Droidography-31] and gaining notoriety comparable only to that of [[Boba Fett]], his chief rival,[^Ultimate-Star-Wars-New-Edition-32] IG-88 was able to take on jobs from well-paying clients, including a wide variety of [[Hutt|Hutts]][^Star-Wars-Droidography-31] and the [[Imperial Era|reigning]] [[Galactic Empire]].[^TLG-3] In time, his reputation placed him amongst the five best bounty hunters working in the galaxy.[^Star-Wars-Droidography-31]
 
 ### Age of the Empire
 
@@ -124,7 +123,7 @@ From that moment on, he became one of the most feared [[Bounty hunter|bounty hun
 
 Qi'ra as prisoner of IG-88 and Hondo before she tricks them both.
 
-Around [[11 BBY]],[^11Date-34] IG-88 teamed up with [[Hondo Ohnaka]] to [[Mission to Ord Mantell (Qi'ra)|collect]] the [[Bounty|bounty]] on [[Crimson Dawn]] [[Lieutenant (criminal)|lieutenant]] [[Qi'ra]]'s head. Tracking Qi'ra down, IG-88 and Hondo managed to apprehend Qi'ra. Turning the bounty hunter and the [[Pirate|pirate]] against each other, Qi'ra convinced IG-88 to collect the bounty on Hondo instead of the bounty on her. Attacking Hondo, IG-88 was quickly [[Stun|stunned]] and put in [[Stuncuffs|binders]] by the pirate . After Qi'ra had similarly tricked and apprehended Hondo, even taking his [[Blaster pistol|blaster pistol]], IG-88 was led away by Qi'ra so that she could collect the bounty on his head.[^Triplecross-18]
+Around [[11 BBY]],[^11Date-33] IG-88 teamed up with [[Hondo Ohnaka]] to [[Mission to Ord Mantell (Qi'ra)|collect]] the [[Bounty|bounty]] on [[Crimson Dawn]] [[Lieutenant (criminal)|lieutenant]] [[Qi'ra]]'s head. Tracking Qi'ra down, IG-88 and Hondo managed to apprehend Qi'ra. Turning the bounty hunter and the [[Pirate|pirate]] against each other, Qi'ra convinced IG-88 to collect the bounty on Hondo instead of the bounty on her. Attacking Hondo, IG-88 was quickly [[Stun|stunned]] and put in [[Stuncuffs|binders]] by the pirate . After Qi'ra had similarly tricked and apprehended Hondo, even taking his [[Blaster pistol|blaster pistol]], IG-88 was led away by Qi'ra so that she could collect the bounty on his head.[^Triplecross-18]
 
 #### Hired by Kallus
 
@@ -151,7 +150,7 @@ Sometime later, IG-88 was hired by [[Imperial Security Bureau]] [[Agent]] [[Alex
 
 IG-88 attacked Sabine Wren and Leia Organa.
 
-Later, IG-88 [[Mission to Garel|pursued]] [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] on [[Garel]], seeking a [[Data-tape|data-tape]] in her possession of [[Galactic Empire|Imperial]] base locations. Organa was assisted by [[Sabine Wren]], who identified the droid, and the pair fled as the assassin opened fire in the corridors of [[Garel City Spaceport]]. However, Wren planted a [[Paint bomb|paint bomb]], surprising IG-88 and covering him in purple paint. Leia convinced several [[Stormtrooper|stormtroopers]] to fire at the bounty hunter, and the droid was hit by a blast before retreating.[^Bounty-of-Trouble-35]
+Later, IG-88 [[Mission to Garel|pursued]] [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] on [[Garel]], seeking a [[Data-tape|data-tape]] in her possession of [[Galactic Empire|Imperial]] base locations. Organa was assisted by [[Sabine Wren]], who identified the droid, and the pair fled as the assassin opened fire in the corridors of [[Garel City Spaceport]]. However, Wren planted a [[Paint bomb|paint bomb]], surprising IG-88 and covering him in purple paint. Leia convinced several [[Stormtrooper|stormtroopers]] to fire at the bounty hunter, and the droid was hit by a blast before retreating.[^Bounty-of-Trouble-34]
 
 #### Apprehending a thief
 
@@ -176,9 +175,9 @@ IG-88 was hired by an [[Unidentified Imperial captain (IG-88)|Imperial captain]]
 
 IG-88 during the hunt for the Gatto Gang.
 
-At some point during the reign of the Empire, IG-88 was hired by [[Duke]] [[Blazor]] of the [[Black Sun]] to capture the [[Gatto Gang]] that consisted of [[Sylvestarr]], [[Ziggee]], and [[Moggee]]. Although the Gatto Gang tried to trick him, IG-88 eventually captured all three of them.[^Gatto-Gang-36] Between [[2 BBY]] and [[4 ABY]],[^RebelBountyDate-37] IG-88 kidnapped [[Grand-engineer]] [[Lony Coleema]] and brought Coleema to the abandoned [[Holowan droid foundry]], intending to learn the secrets of [[Technopathy|technopathy]] and details about secret Imperial projects.[^ARB-38]
+At some point during the reign of the Empire, IG-88 was hired by [[Duke]] [[Blazor]] of the [[Black Sun]] to capture the [[Gatto Gang]] that consisted of [[Sylvestarr]], [[Ziggee]], and [[Moggee]]. Although the Gatto Gang tried to trick him, IG-88 eventually captured all three of them.[^Gatto-Gang-35] Between [[2 BBY]] and [[4 ABY]],[^RebelBountyDate-36] IG-88 kidnapped [[Grand-engineer]] [[Lony Coleema]] and brought Coleema to the abandoned [[Holowan droid foundry]], intending to learn the secrets of [[Technopathy|technopathy]] and details about secret Imperial projects.[^ARB-37]
 
-By the [[Standard year|year]] [[0 ABY]], IG-88 consorted with the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]]. He was present in the [[Hutt]]'s [[Boba Fett's Palace|palace]] while Jabba received [[Anakin Skywalker|Darth Vader]]. The [[Sith Lord]] told the Hutt to dispense with his audience, and IG-88, along with fellow hunters including Fett and [[4-LOM]], departed from the court.[^Vader-39]
+By the [[Standard year|year]] [[0 ABY]], IG-88 consorted with the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]]. He was present in the [[Hutt]]'s [[Boba Fett's Palace|palace]] while Jabba received [[Anakin Skywalker|Darth Vader]]. The [[Sith Lord]] told the Hutt to dispense with his audience, and IG-88, along with fellow hunters including Fett and [[4-LOM]], departed from the court.[^Vader-38]
 
 #### The bounty of Boggs Triff
 
@@ -191,11 +190,11 @@ By the [[Standard year|year]] [[0 ABY]], IG-88 consorted with the [[Crime lord|c
 > ―Boggs Triff and IG-88
 >
 
-In [[3 ABY]],[^Tales-Date-40] IG-88 was hired by [[Neeva]] and traveled to [[Nar Shaddaa]]. Neeva was surprised by IG-88's identity as a droid, expecting either a [[Human|human]] or a [[Trandoshan]], but the assassin assured his client that droids made superior bounty hunters. Neeva instructed IG-88 to kill [[Boggs Triff]], a gangster who had kidnapped, her brother, Neevan, informing him that Triff was located on the 74th floor of his [[Boggs Triff's base|base]]. IG-88 accepted the bounty and initiated tactical protocols. Intimidating a Rodian into granting him access, IG-88 encountered a guard and instructed them to produce Triff. When the guard suggested IG-88 was similar to nearby worker droids and needed to be taught a lesson, the assassin indicated that a key difference existed. IG-88 shot the guard, explaining that the corpse demonstrated that the droid was programmed for termination.[^Tales-25]
+In [[3 ABY]],[^Tales-Date-39] IG-88 was hired by [[Neeva]] and traveled to [[Nar Shaddaa]]. Neeva was surprised by IG-88's identity as a droid, expecting either a [[Human|human]] or a [[Trandoshan]], but the assassin assured his client that droids made superior bounty hunters. Neeva instructed IG-88 to kill [[Boggs Triff]], a gangster who had kidnapped, her brother, Neevan, informing him that Triff was located on the 74th floor of his [[Boggs Triff's base|base]]. IG-88 accepted the bounty and initiated tactical protocols. Intimidating a Rodian into granting him access, IG-88 encountered a guard and instructed them to produce Triff. When the guard suggested IG-88 was similar to nearby worker droids and needed to be taught a lesson, the assassin indicated that a key difference existed. IG-88 shot the guard, explaining that the corpse demonstrated that the droid was programmed for termination.[^Tales-24]
 
-Remarking on the repair droids and a booby-trapped speeder, IG-88 was greeted by a hologram of Triff. Triff, annoyed by the interruption, told IG-88 that two other bounty hunters had previously come after him, expressing a change of heart. IG-88 countered that his ventricular piston chamber was unalterable and that he was motivated solely by credits. Triff promised to make IG-88's pursuit of him difficult, threatening to use his head as a speeder ornament. IG-88 shot and killed numerous members of [[Boggs Triff's mob]] as Triff offered to pay the assassin droid multiples of his reward, even offering a paint job. IG-88 declined on principle, as the loss of reputation for receiving a bribe was unacceptable.[^Tales-25]
+Remarking on the repair droids and a booby-trapped speeder, IG-88 was greeted by a hologram of Triff. Triff, annoyed by the interruption, told IG-88 that two other bounty hunters had previously come after him, expressing a change of heart. IG-88 countered that his ventricular piston chamber was unalterable and that he was motivated solely by credits. Triff promised to make IG-88's pursuit of him difficult, threatening to use his head as a speeder ornament. IG-88 shot and killed numerous members of [[Boggs Triff's mob]] as Triff offered to pay the assassin droid multiples of his reward, even offering a paint job. IG-88 declined on principle, as the loss of reputation for receiving a bribe was unacceptable.[^Tales-24]
 
-Triff disabled the turbolift IG-88 was using. IG-88 worked to restore power manually at the instruction of Neeva. Neeva, desperate to get her brother back, expressed that he was a part of herself. IG-88 indicated that if he ever lost a part of himself, he would order a replacement from a reputable manufacturer. Reactivating the lift, IG-88 was applauded by Neeva, though terminated the transmission when she brought up Boba Fett. Triff complained to IG-88 about the droid's success and found the assassin to be cold-blooded despite Triff's perception that IG-88 was turning over a new leaf.[^Tales-25]
+Triff disabled the turbolift IG-88 was using. IG-88 worked to restore power manually at the instruction of Neeva. Neeva, desperate to get her brother back, expressed that he was a part of herself. IG-88 indicated that if he ever lost a part of himself, he would order a replacement from a reputable manufacturer. Reactivating the lift, IG-88 was applauded by Neeva, though terminated the transmission when she brought up Boba Fett. Triff complained to IG-88 about the droid's success and found the assassin to be cold-blooded despite Triff's perception that IG-88 was turning over a new leaf.[^Tales-24]
 
 ##### Terminating Triff
 
@@ -206,9 +205,9 @@ Triff disabled the turbolift IG-88 was using. IG-88 worked to restore power manu
 > ―Darth Vader, Neeva, and IG-88
 >
 
-IG-88 inadvertently freed a [[Trandoshan]], who thanked him for the rescue. The Trandoshan intended to spread word of the tale to the underworld, though felt others would find it unbelievable. His muscle eliminated, Triff reconsidered his choices, wondering the odds of anyone missing him once he was gone, which IG-88 calculated at 4.2 million to one. Triff then told IG-88 that killing him would not erase the droid's past misdeeds, which IG-88 claimed were never deleted, but archived and analyzed for future performance improvement. IG-88 then arrived at the 74th floor. Triff claimed the two had developed a begrudging respect, although IG-88 only regarded Triff as his 262nd most challenging bounty.[^Tales-25]
+IG-88 inadvertently freed a [[Trandoshan]], who thanked him for the rescue. The Trandoshan intended to spread word of the tale to the underworld, though felt others would find it unbelievable. His muscle eliminated, Triff reconsidered his choices, wondering the odds of anyone missing him once he was gone, which IG-88 calculated at 4.2 million to one. Triff then told IG-88 that killing him would not erase the droid's past misdeeds, which IG-88 claimed were never deleted, but archived and analyzed for future performance improvement. IG-88 then arrived at the 74th floor. Triff claimed the two had developed a begrudging respect, although IG-88 only regarded Triff as his 262nd most challenging bounty.[^Tales-24]
 
-IG-88 killed Triff by damaging a container, causing it to fall, crushing Triff almost instantly. The droid precisely blasted his way into Triff's safe, recovering a datapad with the location of Neeva's brother. IG-88 subsequently returned the datapad to Neeva and received his 70,000 credit reward. Neeva encouraged IG-88 to do good on Nar Shaddaa. Immediately after completing the bounty, IG-88 answered a call put out by Vader for bounty hunters to track down a Corellian freighter[^Tales-25]—the *[[Millennium Falcon]]*.[^The-Empire-Strikes-Back-16] Neeva proposed that IG-88 was at a crossroads and could change, but to no avail.[^Tales-25]
+IG-88 killed Triff by damaging a container, causing it to fall, crushing Triff almost instantly. The droid precisely blasted his way into Triff's safe, recovering a datapad with the location of Neeva's brother. IG-88 subsequently returned the datapad to Neeva and received his 70,000 credit reward. Neeva encouraged IG-88 to do good on Nar Shaddaa. Immediately after completing the bounty, IG-88 answered a call put out by Vader for bounty hunters to track down a Corellian freighter[^Tales-24]—the *[[Millennium Falcon]]*.[^The-Empire-Strikes-Back-16] Neeva proposed that IG-88 was at a crossroads and could change, but to no avail.[^Tales-24]
 
 #### Hired by Vader
 
@@ -228,13 +227,13 @@ IG-88 killed Triff by damaging a container, causing it to fall, crushing Triff a
 
 IG-88's remains sit in a Cloud City incinerator room.
 
-IG-88 and several other hunters, including Boba Fett, [[Bossk'wassak'Cradossk|Bossk]], [[Dengar]], [[Zuckuss]], and [[4-LOM]], assembled aboard the *[[Executor]]*, where Vader offered a [[Bounty|bounty]] for the live capture of [[Han Solo]] and his companions.[^The-Empire-Strikes-Back-16] Partnering with Dengar, IG-88 and the other assembled hunters received coordinates to Solo from Fett. Assuming the provided coordinates were fraudulent, the pair broke into Fett's systems and discovered an alternate set of coordinates. In truth, these were a set of decoy coordinates programmed by Fett into his own[^Poetry-41] starship.[^Wait-for-It-42]
+IG-88 and several other hunters, including Boba Fett, [[Bossk'wassak'Cradossk|Bossk]], [[Dengar]], [[Zuckuss]], and [[4-LOM]], assembled aboard the *[[Executor]]*, where Vader offered a [[Bounty|bounty]] for the live capture of [[Han Solo]] and his companions.[^The-Empire-Strikes-Back-16] Partnering with Dengar, IG-88 and the other assembled hunters received coordinates to Solo from Fett. Assuming the provided coordinates were fraudulent, the pair broke into Fett's systems and discovered an alternate set of coordinates. In truth, these were a set of decoy coordinates programmed by Fett into his own[^Poetry-40] starship.[^Wait-for-It-41]
 
-Aboard the *Punishing One*, IG-88 and Dengar investigated the coordinates, bringing the two hunters to a debris field. IG-88 was taken aback by Dengar referring to the pair in the second person, and when Dengar instructed IG-88 to perform a thermal scan, the assassin droid sought clarification. Reminding Dengar of the terms of their agreement—once Solo was found, the truce would expire, leaving the hunters to fight for the bounty—IG-88 was pleased by Dengar's memory of the duo's arrangement. Teasing IG-88, Dengar asked if he was a protocol droid, to which the unit seriously replied "absolutely not."[^Poetry-41]
+Aboard the *Punishing One*, IG-88 and Dengar investigated the coordinates, bringing the two hunters to a debris field. IG-88 was taken aback by Dengar referring to the pair in the second person, and when Dengar instructed IG-88 to perform a thermal scan, the assassin droid sought clarification. Reminding Dengar of the terms of their agreement—once Solo was found, the truce would expire, leaving the hunters to fight for the bounty—IG-88 was pleased by Dengar's memory of the duo's arrangement. Teasing IG-88, Dengar asked if he was a protocol droid, to which the unit seriously replied "absolutely not."[^Poetry-40]
 
-Dengar told IG-88 to perform a thermal scan. IG-88 objected, as the area was contaminated with interference. When Dengar said the past was always haunted by the present, IG-88 admonished him, stating he had no time for poetry.[^Poetry-41]
+Dengar told IG-88 to perform a thermal scan. IG-88 objected, as the area was contaminated with interference. When Dengar said the past was always haunted by the present, IG-88 admonished him, stating he had no time for poetry.[^Poetry-40]
 
-IG-88 tailed the *Millennium Falcon* along with Fett to [[Cloud City]] on the [[Planet|planet]] [[Bespin]],[^Updated-and-Expanded-6] where the assassin droid was defeated,[^Ultimate-Star-Wars-New-Edition-33] destroyed,[^HC2-43] and left for scrap after Fett, his longtime rival, caught it trailing him.[^Updated-and-Expanded-6] Ultimately, Boba Fett captured Han Solo for Vader,[^The-Empire-Strikes-Back-16] only for Fett to be distracted by the re-emergence of his old rival [[Nakano Lash]][^Bounty-Hunters-1-44] and the machinations of the [[Crimson Dawn]] syndicate. Meanwhile,[^WotBH-IG-88-1-9] as always,[^TLG-3] IG-88 was rebuilt and returned to the bounty hunting scene.[^Darth-Vader-13-19]
+IG-88 tailed the *Millennium Falcon* along with Fett to [[Cloud City]] on the [[Planet|planet]] [[Bespin]],[^Updated-and-Expanded-6] where the assassin droid was defeated,[^Ultimate-Star-Wars-New-Edition-32] destroyed,[^HC2-42] and left for scrap after Fett, his longtime rival, caught it trailing him.[^Updated-and-Expanded-6] Ultimately, Boba Fett captured Han Solo for Vader,[^The-Empire-Strikes-Back-16] only for Fett to be distracted by the re-emergence of his old rival [[Nakano Lash]][^Bounty-Hunters-1-43] and the machinations of the [[Crimson Dawn]] syndicate. Meanwhile,[^WotBH-IG-88-1-9] as always,[^TLG-3] IG-88 was rebuilt and returned to the bounty hunting scene.[^Darth-Vader-13-19]
 
 #### Hired to kill Vader
 
@@ -254,7 +253,7 @@ Darth Vader claims the remote control from IG-88, giving the Sith Lord control o
 
 When Vader told IG-88 that he had information he required, the droid responded that Vader would have to download it from his severed head. Vader went to destroy the droid, but IG-88 then used a remote to breach Vader's armor, gaining control over the Sith Lord. As he forced Vader to hold his lightsaber to his head, the Sith ordered IG-88 to tell him who had given him the code. The droid replied that the terms of his employment prevented him from sharing the information. While IG-88 was distracted, Vader used the Force to take the remote from him, allowing him to use it against the droid and force him to blast himself in the head. Once IG-88 was subdued, Vader and Ochi forced the pirates to retreat and used one of the droid's hands to access a terminal he had been using, allowing them to discover various dead ends the droid had been chasing, as well as the symbol of crime syndicate [[Crimson Dawn]].[^Darth-Vader-13-19]
 
-After repairing himself, IG-88 returned to Coruscant and reported his loss to Moore and her [[Umbaran's Court|court]]. The droid lamented that Vader could not be defeated, but Moore assured him that Vader could only defeat them one at a time. And if they all stood together, then they would be more powerful than either Vader or Sidious could ever imagine.[^Darth-Vader-13-19] After uncovering Sly Moore's betrayal, Vader and Ochi returned to Coruscant to find her, her court, and IG-88 in [[Administrative Temple Garden 313A]]. Vader then struck down IG-88 once again before chasing Moore and her court into the Imperial Palace.[^Darth-Vader-14-45]
+After repairing himself, IG-88 returned to Coruscant and reported his loss to Moore and her [[Umbaran's Court|court]]. The droid lamented that Vader could not be defeated, but Moore assured him that Vader could only defeat them one at a time. And if they all stood together, then they would be more powerful than either Vader or Sidious could ever imagine.[^Darth-Vader-13-19] After uncovering Sly Moore's betrayal, Vader and Ochi returned to Coruscant to find her, her court, and IG-88 in [[Administrative Temple Garden 313A]]. Vader then struck down IG-88 once again before chasing Moore and her court into the Imperial Palace.[^Darth-Vader-14-44]
 
 #### Hired by Crimson Dawn
 
@@ -267,7 +266,7 @@ Being rebuilt, IG-88B killed RB-919 and the droid crew took his starship for his
 
 IG-88 was found on a planet by [[RB-919]], who decided to rebuild him. After being rebuilt, IG-88 was hired by [[Deva Lompop]]. IG-88 then killed RB-919 and his crew to test himself. He claimed RB-919's ship and contacted Lompop, who was under orders from [[Lady]] [[Qi'ra]] of Crimson Dawn. His mission was to re-acquire Solo from Fett's ship after Fett had successfully reclaimed Solo during the [[War of the Bounty Hunters]] Crimson Dawn's machinations had brought into being.[^WotBH-IG-88-1-9]
 
-As he tracked down *[[Slave I]]*, IG-88 began to experience unpleasant flashbacks of his defeat at Lord Vader's hands. He then came under attack by several pirates who wanted his ship. IG-88 was able to to find *Slave I* on Tatooine and boarded the ship, but was quickly confronted by Fett, leading to a shootout in which the droid was able to subdue his opponent. However, Fett ruptured a piece of machinery on his ship which carbon-froze the droid. IG-88 was left behind while Fett continued to Jabba's Palace,[^WotBH-IG-88-1-9] where he successfully sold the carbonite-frozen Solo to Jabba.[^WOTBH-5-46] IG-88 was able to free himself from the carbonite and Lompop's contract. He then returned to the planet RB-919 had found him on to contemplate his future and improve his programming.[^WotBH-IG-88-1-9]
+As he tracked down *[[Slave I]]*, IG-88 began to experience unpleasant flashbacks of his defeat at Lord Vader's hands. He then came under attack by several pirates who wanted his ship. IG-88 was able to to find *Slave I* on Tatooine and boarded the ship, but was quickly confronted by Fett, leading to a shootout in which the droid was able to subdue his opponent. However, Fett ruptured a piece of machinery on his ship which carbon-froze the droid. IG-88 was left behind while Fett continued to Jabba's Palace,[^WotBH-IG-88-1-9] where he successfully sold the carbonite-frozen Solo to Jabba.[^WOTBH-5-45] IG-88 was able to free himself from the carbonite and Lompop's contract. He then returned to the planet RB-919 had found him on to contemplate his future and improve his programming.[^WotBH-IG-88-1-9]
 
 #### Hired to hunt Crimson Dawn
 
@@ -284,15 +283,15 @@ As he tracked down *[[Slave I]]*, IG-88 began to experience unpleasant flashback
 
 IG-88B hunted the leader of Son-tuul Pride.
 
-Sometime later, IG-88 took a bounty from the Empire for the leaders of the [[Son-tuul Pride]], who had been aiding Crimson Dawn. After [[Mission to Son-tuul|tracking]] the [[Rodian|Rodians]] to the [[Son-tuul Spaceport]], IG-88 gave them 25 seconds to surrender. When they fought him, IG-88 killed them and reported his success before taking another bounty for [[Vukorah]], leader of the [[Unbroken Clan]].[^Bounty-Hunters-29-47]
+Sometime later, IG-88 took a bounty from the Empire for the leaders of the [[Son-tuul Pride]], who had been aiding Crimson Dawn. After [[Mission to Son-tuul|tracking]] the [[Rodian|Rodians]] to the [[Son-tuul Spaceport]], IG-88 gave them 25 seconds to surrender. When they fought him, IG-88 killed them and reported his success before taking another bounty for [[Vukorah]], leader of the [[Unbroken Clan]].[^Bounty-Hunters-29-46]
 
 #### Joining D-Squad
 
-At some point, IG-88 arrived on [[Gallios]], where he hunted [[Assassin droid|assassin droids]] [[0-0-0]] and [[BT-1]] , who were starting a [[Massacre on Gallios|massacre]] on the planet. Upon capturing 0-0-0 he ran int [[R2-D2]] and took him as well but ran into his professional rival 4-LOM as he took R2-D2 and pieces of 0-0-0 away. IG-88 taunts that 4-LOM that he should of brought his friend Zuckuss along if he was going to steal 0-0-0's bounty from him. Demanding for the astromech, IG-88 told 4-LOM that he already has the protocol droid and astromech, but 4-LOM corrects him, talking about the silver one before an infect [[Unidentified cyborg (Gallios)|cyborg]] arrives.[^DD-DS2-48]
+At some point, IG-88 arrived on [[Gallios]], where he hunted [[Assassin droid|assassin droids]] [[0-0-0]] and [[BT-1]] , who were starting a [[Massacre on Gallios|massacre]] on the planet. Upon capturing 0-0-0 he ran int [[R2-D2]] and took him as well but ran into his professional rival 4-LOM as he took R2-D2 and pieces of 0-0-0 away. IG-88 taunts that 4-LOM that he should of brought his friend Zuckuss along if he was going to steal 0-0-0's bounty from him. Demanding for the astromech, IG-88 told 4-LOM that he already has the protocol droid and astromech, but 4-LOM corrects him, talking about the silver one before an infect [[Unidentified cyborg (Gallios)|cyborg]] arrives.[^DD-DS2-47]
 
 ### Infiltrating the Death Star II
 
-At some point before or during [[4 ABY]], IG-88 undertook a software infiltration of the Empire's [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. However, his plan was single-handedly thwarted by the Imperial [[Astromech droid|astromech droid]] [[R2-Q5]].[^R2-Q5-49]
+At some point before or during [[4 ABY]], IG-88 undertook a software infiltration of the Empire's [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. However, his plan was single-handedly thwarted by the Imperial [[Astromech droid|astromech droid]] [[R2-Q5]].[^R2-Q5-48]
 
 ### Contacted by Bazine Netal
 
@@ -310,7 +309,7 @@ At some point before or during [[4 ABY]], IG-88 undertook a software infiltratio
 
 Netal and IG-88 discussing the *Millennium Falcon*
 
-In [[34 ABY]],[^Date-note-GE-50] at some point after the [[Battle of Takodana|Battle of]] [[Takodana]], IG-88 was contacted by the [[Mercenary|mercenary]] [[Bazine Netal]] to discuss the location of the *Millennium Falcon* after she heard a rumor about the time IG-88 nearly caught the *Falcon*. During their rendezvous, IG-88 took the opportunity to tell Netal when he almost caught the *Falcon* with Kallus. IG-88 told Netal that he almost caught the *Millennium Falcon* again, but lost out to Fett. Netal responded that, though he had a lot of excuses, her employer only paid for results. She informed IG-88 that someone knew where the *Falcon* was and that they would tell her where it was before leaving him to continue with her search.[^Spy-Games-4]
+In [[34 ABY]],[^Date-note-GE-49] at some point after the [[Battle of Takodana|Battle of]] [[Takodana]], IG-88 was contacted by the [[Mercenary|mercenary]] [[Bazine Netal]] to discuss the location of the *Millennium Falcon* after she heard a rumor about the time IG-88 nearly caught the *Falcon*. During their rendezvous, IG-88 took the opportunity to tell Netal when he almost caught the *Falcon* with Kallus. IG-88 told Netal that he almost caught the *Millennium Falcon* again, but lost out to Fett. Netal responded that, though he had a lot of excuses, her employer only paid for results. She informed IG-88 that someone knew where the *Falcon* was and that they would tell her where it was before leaving him to continue with her search.[^Spy-Games-4]
 
 ### Legacy
 
@@ -319,7 +318,7 @@ In [[34 ABY]],[^Date-note-GE-50] at some point after the [[Battle of Takodana|Ba
 > ―R0-GR
 >
 
-IG-88 was remembered by individuals such as bartender [[Seezelslak]][^Tales-25] and battle droid turned author [[R0-GR]].[^Star-Wars-Droidography-32]
+IG-88 was remembered by individuals such as bartender [[Seezelslak]][^Tales-24] and battle droid turned author [[R0-GR]].[^Star-Wars-Droidography-31]
 
 ## Characteristics
 
@@ -337,7 +336,7 @@ IG-88 was remembered by individuals such as bartender [[Seezelslak]][^Tales-25] 
 
 IG-88 was an efficient and focused droid bounty hunter.
 
-A hideous,[^Updated-and-Expanded-6] battered chrome war droid, IG-88 stood 1.96 [[Meter|meters]] in height[^IG-88-Databank-12] and had a rigid, fragile appearance.[^Allies-and-Adversaries-51] His steady aim, along with his ability to track targets with advanced [[Sensor|sensors]][^Droid-Factory-17] that ringed his head and allowed him to see in all directions,[^Ultimate-Star-Wars-13] won him great success.[^Droid-Factory-17] These sensors included multiple [[Color|red]] [[Photoreceptor|photoreceptors]],[^The-Empire-Strikes-Back-16] a [[Heat sensor|heat sensor]][^Updated-and-Expanded-6] and a [[Audio sensor|sound sensor]].[^Droid-Factory-17] IG-88 also had a [[Vocabulator|vocoder]] at the base of his head.[^Updated-and-Expanded-6] His torso was able to fully rotate on the battlefield, allowing him to blast enemies on all sides.[^Force-Arena-52] His tough metal body allowed him to survive most attacks without taking any damage[^Droid-Factory-17] and featured [[Acid|acid]]-proof [[Servomotor|servo]] wires.[^Updated-and-Expanded-6]
+A hideous,[^Updated-and-Expanded-6] battered chrome war droid, IG-88 stood 1.96 [[Meter|meters]] in height[^IG-88-Databank-12] and had a rigid, fragile appearance.[^Allies-and-Adversaries-50] His steady aim, along with his ability to track targets with advanced [[Sensor|sensors]][^Droid-Factory-17] that ringed his head and allowed him to see in all directions,[^Ultimate-Star-Wars-13] won him great success.[^Droid-Factory-17] These sensors included multiple [[Color|red]] [[Photoreceptor|photoreceptors]],[^The-Empire-Strikes-Back-16] a [[Heat sensor|heat sensor]][^Updated-and-Expanded-6] and a [[Audio sensor|sound sensor]].[^Droid-Factory-17] IG-88 also had a [[Vocabulator|vocoder]] at the base of his head.[^Updated-and-Expanded-6] His torso was able to fully rotate on the battlefield, allowing him to blast enemies on all sides.[^Force-Arena-51] His tough metal body allowed him to survive most attacks without taking any damage[^Droid-Factory-17] and featured [[Acid|acid]]-proof [[Servomotor|servo]] wires.[^Updated-and-Expanded-6]
 
 ### Personality traits
 
@@ -354,7 +353,7 @@ A hideous,[^Updated-and-Expanded-6] battered chrome war droid, IG-88 stood 1.96 
 
 IG-88B worked as a bounty hunter, and at one point worked for a Hutt.
 
-A rogue[^Force-Arena-52] [[Class four droid|Class four]] assassin droid,[^The-Visual-Encyclopedia-20] IG-88B was obsessed with hunting, destroying[^Updated-and-Expanded-6] and killing[^Ultimate-Star-Wars-13] as a result of his incompletely formed droid programming.[^Updated-and-Expanded-6] He tended to hunt alone[^Ultimate-Star-Wars-13] and earned a reputation as a merciless hunter.[^Updated-and-Expanded-6] Cold, calculating, and hard-coded with bloodlust,[^Allies-and-Adversaries-51] IG-88's underlining motivation for being a bounty hunter was little more than his desire to hunt and kill organic beings.[^IG-88-Image-15] IG-88 performed profit/loss calculations every six seconds.[^Tales-25] Because of his deficiencies, IG-88 prioritized improvements to his tracking, intuition, and social algorithms, but the improvements did not yield the desired results. Instead, the droid relied on pursuing other bounty hunters, either as partners or rivals, to his targets, and then eliminated anyone who prevented him from claiming bounties,[^Allies-and-Adversaries-51] an arrangement he once operated under with Dengar when attempting to collect a bounty on Han Solo.[^Poetry-41]
+A rogue[^Force-Arena-51] [[Class four droid|Class four]] assassin droid,[^The-Visual-Encyclopedia-20] IG-88B was obsessed with hunting, destroying[^Updated-and-Expanded-6] and killing[^Ultimate-Star-Wars-13] as a result of his incompletely formed droid programming.[^Updated-and-Expanded-6] He tended to hunt alone[^Ultimate-Star-Wars-13] and earned a reputation as a merciless hunter.[^Updated-and-Expanded-6] Cold, calculating, and hard-coded with bloodlust,[^Allies-and-Adversaries-50] IG-88's underlining motivation for being a bounty hunter was little more than his desire to hunt and kill organic beings.[^IG-88-Image-15] IG-88 performed profit/loss calculations every six seconds.[^Tales-24] Because of his deficiencies, IG-88 prioritized improvements to his tracking, intuition, and social algorithms, but the improvements did not yield the desired results. Instead, the droid relied on pursuing other bounty hunters, either as partners or rivals, to his targets, and then eliminated anyone who prevented him from claiming bounties,[^Allies-and-Adversaries-50] an arrangement he once operated under with Dengar when attempting to collect a bounty on Han Solo.[^Poetry-40]
 
 ## Skills and abilities
 
@@ -363,7 +362,7 @@ A rogue[^Force-Arena-52] [[Class four droid|Class four]] assassin droid,[^The-Vi
 > ―IG-88
 >
 
-Deceptively agile, IG-88 was a formidable combatant, yet inexperienced at tracking and negotiation.[^Allies-and-Adversaries-51]
+Deceptively agile, IG-88 was a formidable combatant, yet inexperienced at tracking and negotiation.[^Allies-and-Adversaries-50]
 
 ## Equipment
 
@@ -380,7 +379,7 @@ Deceptively agile, IG-88 was a formidable combatant, yet inexperienced at tracki
 
 IG-88B carried a veritable arsenal of weaponry
 
-IG-88B carried an arsenal of weapons,[^Ultimate-Star-Wars-13] including [[Blaster rifle|blaster rifles]],[^Droid-Factory-17] [[Pulse cannon|pulse cannons]], a [[DAS-430 Neural Inhibitor]][^Darth-Vader-13-19] and a [[Needle dart gun|needle dart gun]][^The-Visual-Encyclopedia-20] that launched [[Poison dart|poison darts]].[^Ultimate-Star-Wars-13] The assassin droid also equipped himself with a modified [[DLT-20A blaster rifle]], a modified [[E-11 medium blaster rifle|E-11 blaster rifle]], and a [[Vibrocleaver|vibrocleaver]].[^IG-Assassins-21] However, his most dangerous weapons were hidden inside[^Droid-Factory-17] his slender frame,[^Droids-53] including a [[Flamethrower|flamethrower]], a [[Sonic device|sonic device]][^Droid-Factory-17] and [[Toxic gas dispenser|toxic gas dispensers]].[^Ultimate-Star-Wars-13] IG-88 also wore an ammunition [[Bandolier|bandolier]][^Updated-and-Expanded-6] that carried his [[Concussion disc|concussion discs]][^The-Visual-Encyclopedia-20] and [[Vibroblade|vibroblades]].[^Ultimate-Star-Wars-13] As an IG-series droid, he was designed to have [[Blaster|blasters]] built into each [[Limb|arm]],[^Updated-and-Expanded-6] installed sometime prior to the search for the *Millennium Falcon*.[^Poetry-41] IG-88 owned a modified [[Aggressor-class Assault Fighter|*Aggressor*-class Assault Fighter]][^Allies-and-Adversaries-51] called the *[[IG-2000]]*.[^RitR-54]
+IG-88B carried an arsenal of weapons,[^Ultimate-Star-Wars-13] including [[Blaster rifle|blaster rifles]],[^Droid-Factory-17] [[Pulse cannon|pulse cannons]], a [[DAS-430 Neural Inhibitor]][^Darth-Vader-13-19] and a [[Needle dart gun|needle dart gun]][^The-Visual-Encyclopedia-20] that launched [[Poison dart|poison darts]].[^Ultimate-Star-Wars-13] The assassin droid also equipped himself with a modified [[DLT-20A blaster rifle]], a modified [[E-11 medium blaster rifle|E-11 blaster rifle]], and a [[Vibrocleaver|vibrocleaver]].[^IG-Assassins-52] However, his most dangerous weapons were hidden inside[^Droid-Factory-17] his slender frame,[^Droids-53] including a [[Flamethrower|flamethrower]], a [[Sonic device|sonic device]][^Droid-Factory-17] and [[Toxic gas dispenser|toxic gas dispensers]].[^Ultimate-Star-Wars-13] IG-88 also wore an ammunition [[Bandolier|bandolier]][^Updated-and-Expanded-6] that carried his [[Concussion disc|concussion discs]][^The-Visual-Encyclopedia-20] and [[Vibroblade|vibroblades]].[^Ultimate-Star-Wars-13] As an IG-series droid, he was designed to have [[Blaster|blasters]] built into each [[Limb|arm]],[^Updated-and-Expanded-6] installed sometime prior to the search for the *Millennium Falcon*.[^Poetry-40] IG-88 owned a modified [[Aggressor-class Assault Fighter|*Aggressor*-class Assault Fighter]][^Allies-and-Adversaries-50] called the *[[IG-2000]]*.[^RitR-54]
 
 ## Behind the scenes
 
@@ -506,38 +505,38 @@ Per IG-88's instructions, the player speaks to locals to find a lead on Malakili
 [^Triplecross-18]: *[[Star Wars Forces of Destiny]]* — "[[Triplecross]]"
 [^Darth-Vader-13-19]: [[Darth Vader (2020) 13|*Darth Vader* (2020) 13]]
 [^The-Visual-Encyclopedia-20]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^IG-Assassins-21]: *[[Star Wars - Legion|Star Wars: Legion]]* — [[IG-series Assassin Droid Operative Expansion]]
-[^Build-R2-16-22]: [[Star Wars - Build Your Own R2-D2 16|*Star Wars: Build Your Own R2-D2* 16]] [[Droid Directory|Droid Directory: IG-series Assassin Droids]]
-[^Dark-Droids-D-Squad-3-23]: [[Dark Droids - D-Squad 3|*Dark Droids: D-Squad* 3]]
-[^Sideshow-24]: ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest) [[Sideshow Collectibles|Sixth Scale Figures]] (Pack: [IG-88](https://www.sideshow.com/collectibles/star-wars-ig-88-sideshow-collectibles-1000292))  ([backup link](https://web.archive.org/web/20200805105454/https://www.sideshow.com/collectibles/star-wars-ig-88-sideshow-collectibles-1000292))
-[^Tales-25]: *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]*
-[^IG-88B-26]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [IG-88B](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE_Cards) (★★))
-[^VisualGuide-27]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
-[^CVD-28]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^IG-88C-29]: [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Technological Terror]]* Card: [IG-88C](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/opposition-cycle/technological-terror/ig-88c-r1936)  ([backup link](https://web.archive.org/web/20200129195213/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/opposition-cycle/technological-terror/ig-88c-r1936))
-[^IG-88D-30]: [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Desperate Circumstances]]* Card: [IG-88D](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/alliances-cycle/desperate-circumstances/ig-88d-r2032)  ([backup link](https://web.archive.org/web/20210824202735/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/alliances-cycle/desperate-circumstances/ig-88d-r2032))
-[^HC-2-31]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Weapons & Uniforms: Bounty Hunters
-[^Star-Wars-Droidography-32]: *[[Star Wars - Droidography|Star Wars: Droidography]]*
-[^Ultimate-Star-Wars-New-Edition-33]: *[[Ultimate Star Wars, New Edition]]*
-[^11Date-34]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Triplecross]]" to around [[11 BBY]].
-[^Bounty-of-Trouble-35]: *[[Star Wars Forces of Destiny]]* — "[[Bounty of Trouble]]"
-[^Gatto-Gang-36]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Tales from Wild Space - IG-88 vs. the Gatto Gang|Tales from Wild Space: IG-88 vs. the Gatto Gang]]" — [[Star Wars Adventures (2017) 9|*Star Wars Adventures* (2017) 9]]
-[^RebelBountyDate-37]: "[[A Rebel Bounty]]" takes place after [[Alexsandr Kallus]]'s betrayal in "[[Zero Hour]]" but before [[Jabba Desilijic Tiure|Jabba]]'s death in [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[4 ABY]]. *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]* places the events of "Zero Hour" seventeen [[Standard year|years]] after the [[Proclamation of the New Order|formation]] of the [[Galactic Empire]], which occurred in [[19 BBY]] according to *Galactic Atlas*, meaning that "Zero Hour" takes place in [[2 BBY]], and "A Rebel Bounty" takes place between 2 [['ABY-BBY' dating system|BBY]] and 4 ABY.
-[^ARB-38]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[A Rebel Bounty]]" — [[Star Wars Adventures Annual 2020|*Star Wars Adventures Annual* 2020]]
-[^Vader-39]: [[Darth Vader (2015) 1|*Darth Vader* (2015) 1]]
-[^Tales-Date-40]: The flashbacks in *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]* featuring IG-88 take place concurrently to [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], which *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates to [[3 ABY]].
-[^Poetry-41]: "[[No Time for Poetry]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
-[^Wait-for-It-42]: "[[Wait for It]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
-[^HC2-43]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Weapons & Uniforms: Bounty Hunters
-[^Bounty-Hunters-1-44]: [[Bounty Hunters 2|*Bounty Hunters* 2]]
-[^Darth-Vader-14-45]: [[Darth Vader (2020) 14|*Darth Vader* (2020) 14]]
-[^WOTBH-5-46]: [[War of the Bounty Hunters 5|*War of the Bounty Hunters* 5]]
-[^Bounty-Hunters-29-47]: [[Bounty Hunters 29|*Bounty Hunters* 29]]
-[^DD-DS2-48]: [[Dark Droids - D-Squad 2|*Dark Droids: D-Squad* 2]]
-[^R2-Q5-49]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [R2-Q5](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
-[^Date-note-GE-50]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] to [[34 ABY]].
-[^Allies-and-Adversaries-51]: *[[Allies and Adversaries]]*
-[^Force-Arena-52]: *[[Star Wars - Force Arena|Star Wars: Force Arena]]*
+[^Build-R2-16-21]: [[Star Wars - Build Your Own R2-D2 16|*Star Wars: Build Your Own R2-D2* 16]] [[Droid Directory|Droid Directory: IG-series Assassin Droids]]
+[^Dark-Droids-D-Squad-3-22]: [[Dark Droids - D-Squad 3|*Dark Droids: D-Squad* 3]]
+[^Sideshow-23]: ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest) [[Sideshow Collectibles|Sixth Scale Figures]] (Pack: [IG-88](https://www.sideshow.com/collectibles/star-wars-ig-88-sideshow-collectibles-1000292))  ([backup link](https://web.archive.org/web/20200805105454/https://www.sideshow.com/collectibles/star-wars-ig-88-sideshow-collectibles-1000292))
+[^Tales-24]: *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]*
+[^IG-88B-25]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [IG-88B](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE_Cards) (★★))
+[^VisualGuide-26]: *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
+[^CVD-27]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^IG-88C-28]: [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Technological Terror]]* Card: [IG-88C](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/opposition-cycle/technological-terror/ig-88c-r1936)  ([backup link](https://web.archive.org/web/20200129195213/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/opposition-cycle/technological-terror/ig-88c-r1936))
+[^IG-88D-29]: [[Star Wars - The Card Game|*Star Wars*: The Card Game]] — *[[Desperate Circumstances]]* Card: [IG-88D](http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/alliances-cycle/desperate-circumstances/ig-88d-r2032)  ([backup link](https://web.archive.org/web/20210824202735/http://www.cardgamedb.com/index.php/starwars/star-wars-card-spoilers/_/alliances-cycle/desperate-circumstances/ig-88d-r2032))
+[^HC-2-30]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Weapons & Uniforms: Bounty Hunters
+[^Star-Wars-Droidography-31]: *[[Star Wars - Droidography|Star Wars: Droidography]]*
+[^Ultimate-Star-Wars-New-Edition-32]: *[[Ultimate Star Wars, New Edition]]*
+[^11Date-33]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Triplecross]]" to around [[11 BBY]].
+[^Bounty-of-Trouble-34]: *[[Star Wars Forces of Destiny]]* — "[[Bounty of Trouble]]"
+[^Gatto-Gang-35]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[Tales from Wild Space - IG-88 vs. the Gatto Gang|Tales from Wild Space: IG-88 vs. the Gatto Gang]]" — [[Star Wars Adventures (2017) 9|*Star Wars Adventures* (2017) 9]]
+[^RebelBountyDate-36]: "[[A Rebel Bounty]]" takes place after [[Alexsandr Kallus]]'s betrayal in "[[Zero Hour]]" but before [[Jabba Desilijic Tiure|Jabba]]'s death in [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[4 ABY]]. *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]* places the events of "Zero Hour" seventeen [[Standard year|years]] after the [[Proclamation of the New Order|formation]] of the [[Galactic Empire]], which occurred in [[19 BBY]] according to *Galactic Atlas*, meaning that "Zero Hour" takes place in [[2 BBY]], and "A Rebel Bounty" takes place between 2 [['ABY-BBY' dating system|BBY]] and 4 ABY.
+[^ARB-37]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[A Rebel Bounty]]" — [[Star Wars Adventures Annual 2020|*Star Wars Adventures Annual* 2020]]
+[^Vader-38]: [[Darth Vader (2015) 1|*Darth Vader* (2015) 1]]
+[^Tales-Date-39]: The flashbacks in *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]* featuring IG-88 take place concurrently to [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], which *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates to [[3 ABY]].
+[^Poetry-40]: "[[No Time for Poetry]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
+[^Wait-for-It-41]: "[[Wait for It]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
+[^HC2-42]: [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Weapons & Uniforms: Bounty Hunters
+[^Bounty-Hunters-1-43]: [[Bounty Hunters 2|*Bounty Hunters* 2]]
+[^Darth-Vader-14-44]: [[Darth Vader (2020) 14|*Darth Vader* (2020) 14]]
+[^WOTBH-5-45]: [[War of the Bounty Hunters 5|*War of the Bounty Hunters* 5]]
+[^Bounty-Hunters-29-46]: [[Bounty Hunters 29|*Bounty Hunters* 29]]
+[^DD-DS2-47]: [[Dark Droids - D-Squad 2|*Dark Droids: D-Squad* 2]]
+[^R2-Q5-48]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [R2-Q5](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE.E2.9C.AE.E2.9C.AE_Cards) (★★★))
+[^Date-note-GE-49]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] to [[34 ABY]].
+[^Allies-and-Adversaries-50]: *[[Allies and Adversaries]]*
+[^Force-Arena-51]: *[[Star Wars - Force Arena|Star Wars: Force Arena]]*
+[^IG-Assassins-52]: *[[Star Wars - Legion|Star Wars: Legion]]* — [[IG-series Assassin Droid Operative Expansion]]
 [^Droids-53]: *[[Star Wars Builders - Droids|Star Wars Builders: Droids]]*
 [^RitR-54]: ![Armada|45](https://static.wikia.nocookie.net/starwars/images/b/b9/Armada.png/revision/latest/scale-to-width-down/800) [[Star Wars - Armada|*Star Wars*: Armada]] — *[[Rebellion in the Rim]]* Card: [IG-88B — *IG-2000B*](https://starwars-armada.fandom.com/wiki/IG-88B_IG-2000B)
 [^Bill-Hargreaves-55]: [Interview: Bill Hargreaves — Former Jawa Scavenger and Galactic Prop Man](https://www.starwars.com/news/interview-bill-hargreaves-former-jawa-scavenger-and-galactic-prop-man) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20180120215214/https://www.starwars.com/news/interview-bill-hargreaves-former-jawa-scavenger-and-galactic-prop-man))

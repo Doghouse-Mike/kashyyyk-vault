@@ -17,6 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1)
+## Pages in this category (2)
 
+- [[Ahsoka - Sabine's Loth-Cat|Ahsoka: Sabine's Loth-Cat]]
 - [[Category - Star Wars - Fun with Nubs episodes|Category:Star Wars: Fun with Nubs episodes]]

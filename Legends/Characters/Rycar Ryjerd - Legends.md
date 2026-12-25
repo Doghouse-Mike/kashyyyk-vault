@@ -4,8 +4,8 @@ aliases:
   - "Rycar Ryjerd/Legends"
   - "Flash Gordon Midget"
 source: "https://starwars.fandom.com/wiki/Rycar_Ryjerd/Legends"
-revision: 15791494
-archived: 2026-12-03
+revision: 15907054
+archived: 2026-12-25
 categories:
   - "[[Category - Arms dealers]]"
   - "[[Category - Bimms]]"
@@ -40,6 +40,10 @@ tags:
 **Rycar Ryjerd** was the father of [[Rayc Ryjerd]]. Oftentimes, he found employment in the [[Chalmun's Spaceport Cantina - Legends|Mos Eisley Cantina]] on [[Tatooine - Legends|Tatooine]], training people to be [[Pilot - Legends|pilots]] or to help [[Smuggler - Legends|smugglers]] make a run. At one point, he was a partner of [[Nabrun Leids - Legends|Nabrun Leids]], but they later went their own ways, while maintaining a friendly competition. Ryjerd was an expert [[Smuggler - Legends|gun-runner]], and flew weapons for [[Jabba Desilijic Tiure - Legends|Jabba]] between [[Nar Shaddaa - Legends|Nar Shaddaa]] and Tatooine. He had a droll sense of humor, and was considered by others to be an idiot. His personal [[Bodyguard - Legends|bodyguard]] was [[Shud Haloo]].
 
 In [[3 ABY - Legends|3 ABY]], he was one of the competitors in a race near [[Novolek Beacon - Legends|Novolek Beacon]] organized by [[Mal Biron]] to select skilled smugglers for employment by [[Black Sun - Legends|Black Sun]]. His [[Starship - Legends|ship]] was named the [[Tower (freighter)|*Tower*]].
+
+## Behind the scenes
+
+[[Marcus Powell]] portrayed Rycar Ryjerd in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^Meet-the-Humans-4]
 
 ## Appearances
 
@@ -91,6 +95,7 @@ In [[3 ABY - Legends|3 ABY]], he was one of the competitors in a race near [[Nov
 [^Secrets-of-the-Sisar-Run-1]: *[[Secrets of the Sisar Run]]*
 [^ANH-2]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^CCG-Jabba-s-Palace-3]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Jabba's Palace Limited]]* Card: [Rayc Ryjerd](https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/raycryjerd.gif) ([backup link](https://web.archive.org/web/20220802095009/https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/raycryjerd.gif))
+[^Meet-the-Humans-4]: [Meet the Humans from the Mos Eisley Cantina](https://web.archive.org/web/20170706043359/https://www.starwars.com/news/meet-the-humans-from-the-mos-eisley-cantina) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/meet-the-humans-from-the-mos-eisley-cantina) is obsolete)
 
 In other languages
 

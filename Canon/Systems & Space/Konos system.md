@@ -1,8 +1,8 @@
 ---
 title: "Konos system"
 source: "https://starwars.fandom.com/wiki/Konos_system"
-revision: 15905340
-archived: 2026-12-21
+revision: 15908051
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square N-10]]"

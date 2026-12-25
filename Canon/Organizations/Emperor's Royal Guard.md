@@ -13,11 +13,11 @@ aliases:
   - "Royal Guards"
   - "Royal guards"
 source: "https://starwars.fandom.com/wiki/Emperor's_Royal_Guard"
-revision: 15899647
-archived: 2026-12-21
+revision: 15907081
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Imperial military specializations]]"
   - "[[Category - Imperial military units]]"
   - "[[Category - Organizations of the Office of the Supreme Chancellor]]"

@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (504)
+## Pages in this category (506)
 
 - [['Snakes' Den'|"Snakes' Den"]]
 - [[A'Lenba starport]]
@@ -217,6 +217,7 @@ In other languages
 - [[Jalor Docking Facilities]]
 - [[Janix Spaceport]]
 - [[Janos Starport]]
+- [[Jeareh Central]]
 - [[Jedha City spaceport]]
 - [[Jenith Spaceport]]
 - [[Jigani Port]]
@@ -369,6 +370,7 @@ In other languages
 - [[Port Hoshim]]
 - [[Port Kalla]]
 - [[Port of Corellia]]
+- [[Port of Marshellon]]
 - [[Port of Ottega]]
 - [[Port of Qaestar]]
 - [[Port Pevaria]]

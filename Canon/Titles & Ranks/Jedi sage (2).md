@@ -3,11 +3,11 @@ title: "Jedi sage"
 aliases:
   - "Jedi sage"
 source: "https://starwars.fandom.com/wiki/Jedi_sage"
-revision: 15508892
-archived: 2026-12-02
+revision: 15907208
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
 counterpart: "[[Jedi Sage]]"
 continuity: "Canon"
 kind: "Titles & Ranks"

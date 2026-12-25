@@ -3,11 +3,12 @@ title: "Category:Clone trooper variants"
 aliases:
   - "Category:Clone trooper variants"
 source: "https://starwars.fandom.com/wiki/Category:Clone_trooper_variants"
-revision: 15684086
-archived: 2026-12-21
+revision: 15907114
+archived: 2026-12-25
 categories:
-  - "[[Category - Galactic Republic soldiers]]"
+  - "[[Category - Galactic Republic military specializations]]"
   - "[[Category - Grand Army of the Republic]]"
+kind: "Organizations"
 tags:
   - fandom/starwars
 ---

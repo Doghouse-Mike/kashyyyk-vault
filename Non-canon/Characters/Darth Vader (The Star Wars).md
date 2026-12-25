@@ -1,8 +1,8 @@
 ---
 title: "Darth Vader (The Star Wars)"
 source: "https://starwars.fandom.com/wiki/Darth_Vader_(The_Star_Wars)"
-revision: 15784115
-archived: 2026-12-02
+revision: 15907443
+archived: 2026-12-25
 categories:
   - "[[Category - Admirals and generals]]"
   - "[[Category - Humans]]"

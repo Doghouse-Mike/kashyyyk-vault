@@ -7,8 +7,8 @@ aliases:
   - "The New Sith Wars"
   - "War of the Fittest"
 source: "https://starwars.fandom.com/wiki/New_Sith_Wars"
-revision: 15805100
-archived: 2026-12-02
+revision: 15907094
+archived: 2026-12-25
 categories:
   - "[[Category - Conflicts during the Draggulch Period]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -578,6 +578,8 @@ As opposed to the thousand-year war against the Jedi depicted in the *Star Wars*
 [^SW-All-Films-Are-Personal-An-Oral-History-of-Star-Wars-Episode-I-The-Phantom-Menace--61]: ["All Films Are Personal": An Oral History of *Star Wars*: Episode I *The Phantom Menace*](https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200614060327/https://www.starwars.com/news/star-wars-episode-i-the-phantom-menace-oral-history)) |
 | --- |
 
+![|400](https://static.wikia.nocookie.net/starwars/images/8/89/EasyTimeline_-_SHIELD_-_ac20fbc9272d6a92bf3f39a284a6cb7c4b2024ab38de405387d956234a2583ea.png/revision/latest/scale-to-width-down/800)
+
 |  |  |
 | --- | --- |
 
@@ -595,4 +597,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Yeni_Sith_Sava%C5%9Flar%C4%B1)
 
 - Related categories:
-- New Sith Wars
+- [[Category - New Sith Wars|New Sith Wars]]

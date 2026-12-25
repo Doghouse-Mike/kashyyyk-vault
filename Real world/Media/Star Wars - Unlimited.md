@@ -6,8 +6,8 @@ aliases:
   - "SWU"
   - "Star Wars Unlimited"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Unlimited"
-revision: 15905719
-archived: 2026-12-21
+revision: 15908043
+archived: 2026-12-25
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -36,36 +36,36 @@ Development of the game started in mid [[2020]],[^First-look-3] with Danny Schae
 
 ## Expansions
 
-- **SWH01**: [[Spark of Rebellion (Star Wars - Unlimited)|*Spark of Rebellion*]] ([[March 8]], [[2024]])
-- **SWH02**: *[[Shadows of the Galaxy]]* ([[July 12]], [[2024]])
-- **SWH03**: *[[Twilight of the Republic]]* ([[November 8]], [[2024]])
+- **SWH01**: [[Spark of Rebellion (Star Wars - Unlimited)|*Spark of Rebellion*]] ([[March 7]], [[2024]])
+- **SWH02**: *[[Shadows of the Galaxy]]* ([[July 11]], [[2024]])
+- **SWH03**: *[[Twilight of the Republic]]* ([[November 7]], [[2024]])
 - **SWH04**: *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* ([[March 14]], [[2025]])
-- **SWH05**: *[[Legends of the Force]]* ([[July 11]], [[2025]])
-- **SWH06**: *[[Secrets of Power]]* ([[November 7]], [[2025]])
-- **SWH07**: *[[A Lawless Time]]* ([[March 13]], [[2026]])
-- **SWH08**: *[[Ashes of the Empire]]* ([[July 17]], [[2026]])
-- **SWH09**: *[[Homeworlds]]* ([[October 9]], [[2026]])
+- **SWH05**: *[[Legends of the Force]]* ([[July 10]], [[2025]])
+- **SWH06**: *[[Secrets of Power]]* ([[November 6]], [[2025]])
+- **SWH07**: *[[A Lawless Time]]* ([[March 12]], [[2026]])
+- **SWH08**: *[[Ashes of the Empire]]* ([[July 16]], [[2026]])
+- **SWH09**: *[[Homeworlds]]* ([[October 8]], [[2026]])
 - **SWH10**: *[[Legacy of Skywalker]]* ([[February 12]], [[2027]])
 - *System Overload* ([[May]] [[2027]])
 - *Galaxy at War* ([[October]] [[2027]])
 
 ### Other sets
 
-- **SWHA002**: *[[Intro Battle - Hoth|Intro Battle: Hoth]]* ([[October 3]], [[2025]])
+- **SWHA002**: *[[Intro Battle - Hoth|Intro Battle: Hoth]]* ([[October 2]], [[2025]])
 
 #### Twin Suns
 
-- **SWHA024**: *[[2026 Twin Suns]]* ([[May 8]] [[2026]])
+- **SWHA024**: *[[2026 Twin Suns]]* ([[May 7]] [[2026]])
 - *2027 Twin Suns* ([[May]] [[2027]])
 
 #### Icons
 
-- **IC27**: *[[Icons 2027 Edition]]* ([[November 20]], [[2026]])
+- **IC27**: *[[Icons 2027 Edition]]* ([[November 19]], [[2026]])
 - **IC28**: *Icons 2028 Edition* ([[August]] [[2027]])
 
 ## Sources
 
-- [Fantasy Flight Games to Release *Star Wars*™: Unlimited](https://www.starwarsunlimited.com/articles/press-release) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230522215714/https://www.starwarsunlimited.com/articles/press-release))
+- [Fantasy Flight Games to Release *Star Wars*™: Unlimited](https://www.starwarsunlimited.com/articles/press-release) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230517040322/https://www.starwarsunlimited.com/articles/press-release))
 - [*Star Wars*: Unlimited](https://www.starwarsunlimited.com/articles/star-wars-unlimited-first-look) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230529180126/https://www.starwarsunlimited.com/articles/star-wars-unlimited-first-look))
 - [*Star Wars*: Unlimited at Gen Con 2023](https://www.starwarsunlimited.com/articles/star-wars-unlimited-at-gen-con-2023) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230629154319/https://www.starwarsunlimited.com/articles/star-wars-unlimited-at-gen-con-2023))
 - [Unlimited Fun Every Day](https://www.starwarsunlimited.com/articles/unlimited-fun-every-day) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230713152050/https://www.starwarsunlimited.com/articles/unlimited-fun-every-day))
@@ -86,7 +86,7 @@ Development of the game started in mid [[2020]],[^First-look-3] with Danny Schae
 
 ## Notes and references
 
-[^Announcement-1]: [Fantasy Flight Games to Release *Star Wars*™: Unlimited](https://www.starwarsunlimited.com/articles/press-release) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230522215714/https://www.starwarsunlimited.com/articles/press-release))
+[^Announcement-1]: [Fantasy Flight Games to Release *Star Wars*™: Unlimited](https://www.starwarsunlimited.com/articles/press-release) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230517040322/https://www.starwarsunlimited.com/articles/press-release))
 [^IGN-2]: [Exclusive: Star Wars: Unlimited Release Date](https://www.ign.com/articles/exclusive-star-wars-unlimited-release-date) by Joshua Yehl on [*IGN*](https://en.wikipedia.org/wiki/IGN) ([[October 5]], [[2023]]) ([backup link](https://web.archive.org/web/20231005122852/https://www.ign.com/articles/exclusive-star-wars-unlimited-release-date))
 [^First-look-3]: Cite error: Invalid `<ref>` tag; no text was provided for refs named `First look`
 [^Under-Construction-4]: [Under Construction](https://www.starwarsunlimited.com/articles/under-construction) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20231129203927/https://www.starwarsunlimited.com/articles/under-construction))

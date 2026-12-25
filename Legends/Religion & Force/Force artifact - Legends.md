@@ -2,11 +2,12 @@
 title: "Force artifact/Legends"
 aliases:
   - "Force artifact/Legends"
+  - "Force Talisman"
   - "Force relic"
   - "Force talisman"
 source: "https://starwars.fandom.com/wiki/Force_artifact/Legends"
-revision: 15800654
-archived: 2026-12-02
+revision: 15908301
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -32,6 +33,7 @@ A **Force artifact**, also known as **Force relic**,[^COE-2-1] **Force talisman*
 
 ## Sources
 
+- *[[Living Force Campaign Guide]]* (as Force talisman)
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]* (as Force talisman)
 - [Komari Vosa](https://web.archive.org/web/20091016011143/http://www.wizards.com/default.asp?x=starwars/article/sw20021121komari) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20021121komari) is defunct)
 - [[Castaways of Endor]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/fans/hyperspace/source/feature20081201.html)) (content obsolete and backup link not available) (First identified as Force artifact)
@@ -52,4 +54,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Artefacto_de_la_Fuerza)
 
 - Related categories:
-- Force-sensitive objects
+- [[Category - Force-sensitive objects|Force-sensitive objects]]

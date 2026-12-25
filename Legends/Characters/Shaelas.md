@@ -1,8 +1,8 @@
 ---
 title: "Shaelas"
 source: "https://starwars.fandom.com/wiki/Shaelas"
-revision: 15667260
-archived: 2026-12-03
+revision: 15909363
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -52,7 +52,7 @@ Revan brought this news to Shaelas, and assured him that Shasa has left the Sith
 
 ## Behind the scenes
 
-If the player still has the datapad from the Sith Embassy, then he can give it to Shaelas.
+If the player still has the datapad from the Sith Embassy, then they can give it to Shaelas.
 
 ## Appearances
 

@@ -1,11 +1,10 @@
 ---
 title: "Fivelines"
 source: "https://starwars.fandom.com/wiki/Fivelines"
-revision: 15543558
-archived: 2026-12-02
+revision: 15907321
+archived: 2026-12-25
 categories:
   - "[[Category - Droids with masculine programming]]"
-  - "[[Category - Individual droids]]"
   - "[[Category - Legends articles]]"
 homeworld:
   - "[[Ronyards - Legends]]"

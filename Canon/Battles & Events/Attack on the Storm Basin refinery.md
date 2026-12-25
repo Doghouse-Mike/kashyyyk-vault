@@ -3,8 +3,8 @@ title: "Attack on the Storm Basin refinery"
 aliases:
   - "Attack on Storm Basin"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_Storm_Basin_refinery"
-revision: 15731747
-archived: 2026-12-02
+revision: 15908196
+archived: 2026-12-25
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Bespin]]"

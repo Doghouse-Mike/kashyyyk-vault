@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Diollan bounty hunter"
 source: "https://starwars.fandom.com/wiki/Unidentified_Diollan_bounty_hunter"
-revision: 15906116
-archived: 2026-12-21
+revision: 15907033
+archived: 2026-12-25
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Diollans]]"

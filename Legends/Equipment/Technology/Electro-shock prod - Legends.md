@@ -8,8 +8,8 @@ aliases:
   - "Electroshock Probe"
   - "Electroshock probe"
 source: "https://starwars.fandom.com/wiki/Electro-shock_prod/Legends"
-revision: 15765881
-archived: 2026-12-02
+revision: 15907392
+archived: 2026-12-25
 categories:
   - "[[Category - Droid tools and equipment]]"
   - "[[Category - Droid weaponry]]"
@@ -69,6 +69,7 @@ In the video game *[[Star Wars - Knights of the Old Republic II - The Sith Lords
 - *[[Cynabar's Fantastic Technology - Droids|Cynabar's Fantastic Technology: Droids]]* (as electro probe)
 - *[[Star Wars - The Art of the Brothers Hildebrandt|Star Wars: The Art of the Brothers Hildebrandt]]* (Picture only)
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]* (as electroshock probe)
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - [[Star Wars - Knights of the Old Republic II - The Sith Lords - Prima Official Game Guide|*Star Wars: Knights of the Old Republic II: The Sith Lords*: Prima Official Game Guide]] (as "droid shock arm")
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*

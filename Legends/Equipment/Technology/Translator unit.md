@@ -1,8 +1,8 @@
 ---
 title: "Translator unit"
 source: "https://starwars.fandom.com/wiki/Translator_unit"
-revision: 15353078
-archived: 2026-12-03
+revision: 15907547
+archived: 2026-12-25
 categories:
   - "[[Category - Droid parts]]"
   - "[[Category - Legends articles]]"
@@ -25,10 +25,11 @@ A **translator unit** was a piece of equipment that could be installed on [[Droi
 - *[[Galladinium's Fantastic Technology]]*
 - *[[Cynabar's Fantastic Technology - Droids|Cynabar's Fantastic Technology: Droids]]*
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
+- *[[Living Force Campaign Guide]]*
 - *[[Star Wars Roleplaying Game Revised Core Rulebook]]*
 - [We Don't Need That Scum](https://web.archive.org/web/20090603071210/http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050120a) is defunct)
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
 - *[[Galaxy at War]]*
 
 - Related categories:
-- Translator units
+- [[Category - Translator units|Translator units]]

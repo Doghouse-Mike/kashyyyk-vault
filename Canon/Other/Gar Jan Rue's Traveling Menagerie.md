@@ -1,8 +1,8 @@
 ---
 title: "Gar Jan Rue's Traveling Menagerie"
 source: "https://starwars.fandom.com/wiki/Gar_Jan_Rue's_Traveling_Menagerie"
-revision: 15906598
-archived: 2026-12-21
+revision: 15907101
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Circuses]]"
@@ -23,3 +23,7 @@ Gar Jan Rue's Traveling Menagerie was mentioned in *[[Star Wars - Smuggler's Gui
 ## Notes and references
 
 [^Smugglers-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AC%E3%83%BC%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%BB%E3%83%AB%E3%83%BC%E3%81%AE%E5%B7%A1%E6%A5%AD%E5%8B%95%E7%89%A9%E5%9C%92)

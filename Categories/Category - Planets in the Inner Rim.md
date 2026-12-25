@@ -27,7 +27,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (417)
+## Pages in this category (419)
 
 - [[Abatrang]]
 - [[Adari]]
@@ -215,6 +215,7 @@ In other languages
 - [[Korda Six]]
 - [[Kortatka]]
 - [[Kotab]]
+- [[Kotchi]]
 - [[Kroctar]]
 - [[Ktil - Legends|Ktil/Legends]]
 - [[Kudo]]
@@ -245,6 +246,7 @@ In other languages
 - [[Mardona III]]
 - [[Marjune]]
 - [[Marotan]]
+- [[Marshellon]]
 - [[Mase]]
 - [[Matarri]]
 - [[Mathas]]

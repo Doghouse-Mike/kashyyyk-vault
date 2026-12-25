@@ -1,8 +1,8 @@
 ---
 title: "Tusskrek"
 source: "https://starwars.fandom.com/wiki/Tusskrek"
-revision: 13957081
-archived: 2026-12-03
+revision: 15906670
+archived: 2026-12-25
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -16,10 +16,10 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Trandoshan - Legends\|Trandoshan]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Trandoshan - Legends\|Trandoshan]][^LFCG-1] |
+> | Pronouns | He/him[^LFCG-1] |
 
-A hundred years after [[Reidi Artom]] surveyed the [[Cularin system - Legends|Cularin system]], an expedition was mounted to visit [[Cularin - Legends|Cularin's]] molten moon, [[Rennokk]]. **Tusskrek** was a member of that expedition. The expedition was attacked by a lava creature. Tusskrek was the only member of the party to escape, though the creature did manage to damage the ship. Tusskrek was accused of making up the lava creature to cover for his own faulty piloting.
+**Tusskrek** was a [[Trandoshan - Legends|Trandoshan]]. A hundred [[Standard year - Legends|years]] after [[Reidi Artom]] surveyed the [[Cularin system - Legends|Cularin system]], an expedition was mounted to visit [[Cularin - Legends|Cularin's]] molten moon, [[Rennokk]]. **Tusskrek** was a member of that expedition. The expedition was attacked by a lava creature. Tusskrek was the only member of the party to escape, though the creature did manage to damage the ship. Tusskrek was accused of making up the lava creature to cover for his own faulty piloting.[^LFCG-1]
 
 ## Behind the scenes
 
@@ -28,3 +28,7 @@ The *[[Living Force Campaign Guide]]* describes in two places an expedition to R
 ## Sources
 
 - *[[Living Force Campaign Guide]]* (First mentioned)
+
+## Notes and references
+
+[^LFCG-1]: *[[Living Force Campaign Guide]]*

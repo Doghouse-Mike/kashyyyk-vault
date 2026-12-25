@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[A-9 Vigilance interceptor]]
 - [[Arquitens-class 546]]
@@ -42,6 +42,7 @@ In other languages
 - [[LightStealth-18 Reconnaissance Ship]]
 - [[Outland TIE fighter]]
 - [[Preybird-class starfighter]]
+- [[Shakari Gangster Fighter]]
 - [[Sienar Sentinel]]
 - [[Sorannan-class Star Destroyer]]
 - [[Starhunter]]

@@ -6,8 +6,8 @@ aliases:
   - "All Terrain Armored Transport (early rebellion against the Empire)"
   - "All Terrain Armored Transport (original)"
 source: "https://starwars.fandom.com/wiki/All_Terrain_Armored_Transport_(Prototype)"
-revision: 15873466
-archived: 2026-12-02
+revision: 15908721
+archived: 2026-12-25
 categories:
   - "[[Category - AT-series models]]"
   - "[[Category - Canon articles]]"
@@ -94,16 +94,23 @@ The **All Terrain Armored Transport (Prototype)**, also known as **AT-AT/P** or 
 > ―Cere Junda, warning Cal Kestis as he embarked to steal an AT-AT/P in active combat
 >
 
-The All Terrain Armored Transport (Prototype), or AT-AT/P, was a prototype model of [[AT-series]] [[Walker|walker]].[^DRVG-3] was pitted against rebels during the [[Early rebellion against the Galactic Empire|early rebellion against the Galactic Empire]].[^Relics-Trivia-2] Manufactured by [[Kuat Drive Yards]],[^EB-1] the AT-AT/P was the successor of the [[All Terrain Tactical Enforcer]] (AT-TE) that saw use during the [[Clone Wars]].[^sweATTE-11] The Imperial AT-AT/P was armed with two heavy [[Laser cannon|laser cannon]] [[Turret|turrets]], four anti-personnel [[Blaster|blasters]], and a dorsal twin [[Laser|laser]] turret at the rear.[^EB-1] A [[Gozanti-class cruiser|*Gozanti*-class cruiser]] was capable of carrying two AT-AT/P.[^A-Princess-on-Lothal-12] A single [[Walker|walker]] was operated by two [[AT-AT pilot|AT-AT drivers]], who [[Pilot|piloted]] the machinery alongside an optional [[Vehicle commander|vehicle commander]].[^Relics-7]
-
-![A walker was manned by two AT-AT/P pilots based in the .|224](https://static.wikia.nocookie.net/starwars/images/c/cb/ProtoATATCockpit.png/revision/latest/scale-to-width-down/800)
+![A walker was manned by two AT-AT/P pilots based in the cockpit.|224](https://static.wikia.nocookie.net/starwars/images/c/cb/ProtoATATCockpit.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> A walker was manned by two AT-AT/P pilots based in the .
+> A walker was manned by two AT-AT/P pilots based in the cockpit.
 
-A walker was manned by two AT-AT/P pilots based in the [[Cockpit|cockpit]].
+A walker was manned by two AT-AT/P pilots based in the cockpit.
+
+The All Terrain Armored Transport (Prototype), or AT-AT/P, was a prototype model of [[AT-series]] [[Walker|walker]].[^DRVG-3] was pitted against rebels during the [[Early rebellion against the Galactic Empire|early rebellion against the Galactic Empire]].[^Relics-Trivia-2] Manufactured by [[Kuat Drive Yards]],[^EB-1] the AT-AT/P was the successor of the [[All Terrain Tactical Enforcer]] (AT-TE) that saw use during the [[Clone Wars]].[^sweATTE-11] The Imperial AT-AT/P was armed with two heavy [[Laser cannon|laser cannon]] [[Turret|turrets]], four anti-personnel [[Blaster|blasters]], and a dorsal twin [[Laser|laser]] turret at the rear.[^EB-1] A [[Gozanti-class cruiser|*Gozanti*-class cruiser]] was capable of carrying two AT-AT/P.[^A-Princess-on-Lothal-12] A single [[Walker|walker]] was operated by two [[AT-AT pilot|AT-AT drivers]], who [[Pilot|piloted]] the machinery alongside an optional [[Vehicle commander|vehicle commander]].[^Relics-7]
 
 Many [[Commanding officer|commanders]] placed the AT-AT/P at the forefront of battle, though some sent [[All Terrain Defense Pod|All Terrain Defense Pods]] (AT-DPs) to operate alongside the hulking[^Relics-7][^An-Inside-Man-10][^Jedi-Night-13] combat walker[^Relics-Trivia-2] The Imperial [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]] had his AT-AT/P walkers flanked by [[K79-S80 Imperial Troop Transport|Imperial Troop Transports]] and [[Stormtrooper|stormtroopers]].[^Zero-Hour-14]
+
+![The AT-AT/P was able to absorb fire from enemy ships, but they were not invulnerable|224](https://static.wikia.nocookie.net/starwars/images/9/9b/Evac_ship.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The AT-AT/P was able to absorb fire from enemy ships, but they were not invulnerable
+
+The AT-AT/P was able to absorb fire from enemy ships, but they were not invulnerable
 
 The AT-AT/P was larger than the [[All Terrain Armored Transport (Galactic Civil War)|later AT-AT model]] used[^Relics-Trivia-2] during the [[Galactic Civil War]],[^CL2016-15] which measured twenty- and twenty-two point five [[Meter|meters]] in length and height respectively.[^incredibuilds-16][^sweATAT-17] However, as with the later model,[^ESB-18] its [[Limb|legs]] were attenuated as with other walkers such as the AT-TE or AT-DP,[^Commander-19] allowing the early walker model to be exploitable by [[Lightsaber|lightsaber]] strikes[^Zero-Hour-14] and, in one instance,[^ESB-18] [[Power harpoon and tow cable|magnetic harpoons]][^Adventures-of-Luke-Skywalker-20] that tripped the entire walker[^ESB-18] and exposed its vulnerable neck[^Relics-7] to laser [[Cannon|cannon]][^Snowspeeder-SWE-21] or [[Mass-driver cannon|heavy projectile cannon]][^AT-TE-Walker-DB-22] fire that severely damaged the vehicle.[^ESB-18][^Relics-7]
 
@@ -180,6 +187,13 @@ In [[2 BBY]],[^Timelines-8] [[Lieutenant]] [[Yogar Lyste]] deployed two AT-AT/P 
 
 ##### Battle of Atollon
 
+![Joopa Base, an AT-AT/P captured by rogue clone troopers on Seelos|240](https://static.wikia.nocookie.net/starwars/images/e/e5/Joopa-Base.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Joopa Base, an AT-AT/P captured by rogue clone troopers on Seelos
+
+*Joopa Base*, an AT-AT/P captured by rogue clone troopers on Seelos
+
 > "*I know that sound.*"\
 > "*Yeah. And I hate that sound.*"\
 > "*Lousy four-leggers.*"\
@@ -187,13 +201,6 @@ In [[2 BBY]],[^Timelines-8] [[Lieutenant]] [[Yogar Lyste]] deployed two AT-AT/P 
 >
 > ―Captain Rex and Garazeb Orrelios
 >
-
-![AT-AT/Ps shifted their cockpits upwards to take down the airborne Bendu|240](https://static.wikia.nocookie.net/starwars/images/a/a3/Bendu_lighting_form.jpg/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> AT-AT/Ps shifted their cockpits upwards to take down the airborne Bendu
-
-AT-AT/Ps shifted their cockpits upwards to take down the airborne Bendu
 
 Thrawn then deployed six of these during the [[Battle of Atollon|battle]] on [[Atollon]]. Jarrus destroyed one with his lightsaber. The [[Force wielder]] [[Bendu]] then destroyed three of the AT-AT/P walkers, though the last two were able to shoot him down from the [[Atmosphere|sky]].[^Zero-Hour-14]
 
@@ -223,6 +230,13 @@ Despite being obsolete and succeeded by the standard production model by the tim
 Despite [[Walker Three]] managing to destroy the smaller walker, Djarin planted two [[Grav charge|grav charges]] on the legs of the third one before attacking the second one commanded by [[Fremmet]], blowing it up from the hatch above. After sending his two AT-AT pilots to fight the [[Mandalorian]], Barro set the last walker to [[Autopilot|autopilot]] and sets of [[Grenade|explosives]], as they and all of Barro's [[Barro's Imperial remnant|forces]] were destroyed with Barro attempting to escape in a [[INT-4 Interceptor]] but was shot down and killed.[^TMAG-6]
 
 ## Behind the scenes
+
+![Concept art of the AT-AT/P from Star Wars Rebels, where they first debuted in canon.|250](https://static.wikia.nocookie.net/starwars/images/f/f6/ModifiedATTEvsATAT-ConceptArt.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Concept art of the AT-AT/P from Star Wars Rebels, where they first debuted in canon.
+
+Concept art of the AT-AT/P from *Star Wars Rebels*, where they first debuted in canon.
 
 The design of the All Terrain Armored Transport in *[[Star Wars Rebels]]* is taken from early illustrations produced for [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]] by [[Joe Johnston]] and [[Ralph McQuarrie]]. In particular, the early-[[1978]] Johnston sketch and McQuarrie's early-[[1982]] illustration.[^Relics-Trivia-5-31]
 
@@ -286,17 +300,17 @@ The design of the All Terrain Armored Transport in *[[Star Wars Rebels]]* is tak
 [^Timelines-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^Jedi-Fallen-Order-9]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
 [^An-Inside-Man-10]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[An Inside Man]]"
-[^sweATTE-11]:  [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
+[^sweATTE-11]: [AT-TE walker](https://web.archive.org/web/20140108163924/http://starwars.com/explore/encyclopedia/technology/attewalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/attewalker) is defunct)
 [^A-Princess-on-Lothal-12]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A Princess on Lothal]]"
 [^Jedi-Night-13]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Jedi Night]]"
 [^Zero-Hour-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Zero Hour]]"
 [^CL2016-15]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^incredibuilds-16]: *[[IncrediBuilds - Star Wars - Rogue One - AT-ACT|IncrediBuilds: Star Wars: Rogue One: AT-ACT]]*
-[^sweATAT-17]:  [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
+[^sweATAT-17]: [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
 [^ESB-18]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 [^Commander-19]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^Adventures-of-Luke-Skywalker-20]: *[[The Adventures of Luke Skywalker, Jedi Knight]]*
-[^Snowspeeder-SWE-21]:  [snowspeeder](https://web.archive.org/web/20131230202734/http://starwars.com/explore/encyclopedia/technology/snowspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/snowspeeder) is defunct)
+[^Snowspeeder-SWE-21]: [snowspeeder](https://web.archive.org/web/20131230202734/http://starwars.com/explore/encyclopedia/technology/snowspeeder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/snowspeeder) is defunct)
 [^AT-TE-Walker-DB-22]: [AT-TE Walker](https://www.starwars.com/databank/at-te-walker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211124222759/https://www.starwars.com/databank/at-te-walker))
 [^Point-Rain-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
 [^Darth-Vader-2017-14-24]: [[Darth Vader (2017) 14|*Darth Vader* (2017) 14]]

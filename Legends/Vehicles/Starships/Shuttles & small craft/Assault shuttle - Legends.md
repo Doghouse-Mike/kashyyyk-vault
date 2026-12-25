@@ -6,8 +6,8 @@ aliases:
   - "Chiss assault shuttle"
   - "Dark side assault shuttle"
 source: "https://starwars.fandom.com/wiki/Assault_shuttle/Legends"
-revision: 15756575
-archived: 2026-12-02
+revision: 15907351
+archived: 2026-12-25
 categories:
   - "[[Category - Assault ship classes]]"
   - "[[Category - Legends articles]]"
@@ -50,7 +50,7 @@ Years later, [[Boc Aseca]] led a team of Imperial commandos boarding [[Duno Dree
 
 ## Sources
 
-| - *[[The Star Wars Rules Companion]]* - *[[Imperial Sourcebook]]* - *[[The Rebel Alliance Sourcebook]]* - *[[Death Star Technical Companion]]* - *[[Dark Force Rising Sourcebook]]* - [[Wanted by Cracken (sourcebook)\|*Wanted by Cracken*]] - [[Death Star Technical Companion (Second Edition)\|*Death Star Technical Companion*, Second Edition]] - *[[The Last Command Sourcebook]]* - [[The Rebel Alliance Sourcebook (Second Edition)\|*The Rebel Alliance Sourcebook*, Second Edition]] - *[[Star Wars Miniatures Battles Companion]]* - [[Imperial Sourcebook (Second Edition)\|*Imperial Sourcebook*, Second Edition]] - *[[Alliance Intelligence Reports]]* - *[[The Essential Guide to Characters]]* - *[[Star Wars Gamemaster Screen, Revised]]* - *[[The Truce at Bakura Sourcebook]]* - *[[The Essential Guide to Vehicles and Vessels]]* - *[[The Jedi Academy Sourcebook]]* - *[[The Thrawn Trilogy Sourcebook]]* - *[[Pirates & Privateers]]* - *[[Cracken's Threat Dossier]]* - [[Star Wars Handbook 1 - X-Wing Rogue Squadron\|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]] - *[[Hideouts & Strongholds]]* - *[[Star Wars Roleplaying Game Core Rulebook]]* - *[[Strongholds of Resistance]]* - *[[Keeping the Peace]]* |
+| - *[[The Star Wars Rules Companion]]* - *[[Imperial Sourcebook]]* - *[[The Rebel Alliance Sourcebook]]* - *[[Death Star Technical Companion]]* - *[[Dark Force Rising Sourcebook]]* - [[Wanted by Cracken (sourcebook)\|*Wanted by Cracken*]] - [[Death Star Technical Companion (Second Edition)\|*Death Star Technical Companion*, Second Edition]] - *[[The Last Command Sourcebook]]* - [[The Rebel Alliance Sourcebook (Second Edition)\|*The Rebel Alliance Sourcebook*, Second Edition]] - *[[Star Wars Miniatures Battles Companion]]* - [[Imperial Sourcebook (Second Edition)\|*Imperial Sourcebook*, Second Edition]] - *[[Alliance Intelligence Reports]]* - *[[The Essential Guide to Characters]]* - *[[Star Wars Gamemaster Screen, Revised]]* - *[[The Truce at Bakura Sourcebook]]* - *[[The Essential Guide to Vehicles and Vessels]]* - *[[The Jedi Academy Sourcebook]]* - *[[The Thrawn Trilogy Sourcebook]]* - *[[Pirates & Privateers]]* - *[[Cracken's Threat Dossier]]* - [[Star Wars Handbook 1 - X-Wing Rogue Squadron\|*Star Wars Handbook* 1: *X-Wing Rogue Squadron*]] - *[[Hideouts & Strongholds]]* - *[[Star Wars Roleplaying Game Core Rulebook]]* - *[[Living Force Campaign Guide]]* - *[[Strongholds of Resistance]]* - *[[Keeping the Peace]]* |
 | --- |
 
 ## Notes and references
@@ -66,5 +66,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Taarruz_meki%C4%9Fi/Legends)
 
 - Related categories:
-- Assault shuttle classes
-- Assault shuttles
+- [[Category - Assault shuttle classes|Assault shuttle classes]]
+- [[Category - Assault shuttles|Assault shuttles]]

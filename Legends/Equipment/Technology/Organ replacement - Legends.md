@@ -4,8 +4,8 @@ aliases:
   - "Organ replacement/Legends"
   - "Organ replacement surgery"
 source: "https://starwars.fandom.com/wiki/Organ_replacement/Legends"
-revision: 15785038
-archived: 2026-12-02
+revision: 15909160
+archived: 2026-12-25
 categories:
   - "[[Category - Culture of Bakura]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ The monks of the [[B'omarr Order - Legends|B'omarr Order]] regularly had their b
 ## Appearances
 
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]])
-- *[[Galaxy of Fear - The Brain Spiders|Galaxy of Fear: The Brain Spiders]]*
+- *[[Galaxy of Fear - The Brain Spiders|Galaxy of Fear: The Brain Spiders]]* (First appearance)
 
 ## Sources
 

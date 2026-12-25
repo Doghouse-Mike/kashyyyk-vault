@@ -1,11 +1,11 @@
 ---
 title: "Consular Jedi"
 source: "https://starwars.fandom.com/wiki/Consular_Jedi"
-revision: 15706426
-archived: 2026-12-02
+revision: 15907136
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Jedi ranks]]"
+  - "[[Category - Jedi specializations]]"
   - "[[Category - Stubs]]"
 counterpart: "[[Jedi Consular]]"
 government:
@@ -65,4 +65,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B6%D0%B5%D0%B4%D0%B0%D0%B9-%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB)
 
 - Related categories:
-- Jedi Consulars
+- [[Category - Jedi Consulars|Jedi Consulars]]

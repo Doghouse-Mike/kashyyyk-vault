@@ -1,8 +1,8 @@
 ---
 title: "Heb"
 source: "https://starwars.fandom.com/wiki/Heb"
-revision: 15642694
-archived: 2026-12-02
+revision: 15908341
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic individuals]]"
@@ -17,6 +17,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Heb
+> ![Heb-THRAPathfinders3|250](https://static.wikia.nocookie.net/starwars/images/0/0c/Heb-THRAPathfinders3.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |

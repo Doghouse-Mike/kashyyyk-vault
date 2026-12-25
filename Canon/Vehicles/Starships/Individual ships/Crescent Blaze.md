@@ -1,8 +1,8 @@
 ---
 title: "Crescent Blaze"
 source: "https://starwars.fandom.com/wiki/Crescent_Blaze"
-revision: 15446276
-archived: 2026-12-02
+revision: 15909374
+archived: 2026-12-25
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pacifier-class sector patrol cruisers]]"
@@ -14,6 +14,8 @@ type: "Patrol cruiser"
 model:
   - "[[Pacifier-class sector patrol cruiser]]"
 hyperdrive: "Equipped"
+armament:
+  - "Cannons"
 continuity: "Canon"
 kind: "Starships"
 ship_class: "Individual ships"
@@ -29,10 +31,11 @@ tags:
 > | **Technical specifications** | |
 > | Engine unit(s) | [[Engine\|Equipped]][^TOTF-1] |
 > | Hyperdrive rating | [[Hyperdrive\|Equipped]][^TOTF-1] |
+> | Armament | [[Cannon\|Cannons]][^TOTF-1] |
 > | **Usage** | |
 > | Affiliation | • [[Galactic Republic]][^TOTF-1]<br>• [[Republic Defense Coalition]][^TOTF-1] |
 
-The ***Crescent Blaze*** was a [[Pacifier-class sector patrol cruiser|*Pacifier*-class sector patrol cruiser]] in service to the [[Galactic Republic]]'s [[Republic Defense Coalition]][^TOTF-1] by [[228 BBY]].[^Date-2]
+The ***Crescent Blaze*** was a [[Pacifier-class sector patrol cruiser|*Pacifier*-class sector patrol cruiser]] in service to the [[Galactic Republic]]'s [[Republic Defense Coalition]][^TOTF-1] by [[228 BBY]].[^Date-2] The *Blaze* participated in the [[Destruction of the Lightning Crash|destruction of the Lightning Crash]], in which it engaged with [[Nihil]] [[Starship|ships]] defending the [[Lightning Crash]] while [[Jedi Vector|Jedi Vectors]] led by [[Elzar Mann]] took out the station itself.[^TOTF-1]
 
 ## Behind the scenes
 

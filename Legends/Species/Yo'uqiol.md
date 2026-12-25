@@ -3,8 +3,8 @@ title: "Yo'uqiol"
 aliases:
   - "Hand of death"
 source: "https://starwars.fandom.com/wiki/Yo'uqiol"
-revision: 14950513
-archived: 2026-12-03
+revision: 15909406
+archived: 2026-12-25
 categories:
   - "[[Category - Carnivorous plants]]"
   - "[[Category - Legends articles]]"
@@ -44,7 +44,8 @@ These hybrids were often exported off-planet to be used as a biological land min
 
 ## Sources
 
-- *[[Creatures of the Galaxy]]*
+- *[[Creatures of the Galaxy]]* (First mentioned)
+- *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Alter (Jedi Order)"
 source: "https://starwars.fandom.com/wiki/Alter_(Jedi_Order)"
-revision: 15900243
-archived: 2026-12-21
+revision: 15907930
+archived: 2026-12-25
 categories:
   - "[[Category - Force powers by area]]"
   - "[[Category - Legends articles]]"
@@ -42,6 +42,7 @@ The fundamental Alter techniques were [[Telekinesis - Legends|telekinesis]], [[M
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Alter & Collateral Damage](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/alter&collateraldamage.gif) ([backup link](https://web.archive.org/web/20220802170958/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Dark/large/alter&collateraldamage.gif))
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Reflections II - Expanding the Galaxy|Reflections II: Expanding the Galaxy]]* Card: [Alter & Friendly Fire](https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/alter&friendlyfire.gif) ([backup link](https://web.archive.org/web/20220802171106/https://res.starwarsccg.org/cardlists/images/starwars/ReflectionsII-Light/large/alter&friendlyfire.gif))
+- *[[Living Force Campaign Guide]]*
 
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]*
 

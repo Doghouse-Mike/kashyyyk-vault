@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (309)
+## Pages in this category (310)
 
 - [[Abek's Station]]
 - [[Abrihom]]
@@ -220,6 +220,7 @@ In other languages
 - [[Parabaw Station]]
 - [[Parlatal Station]]
 - [[Phaedacomm]]
+- [[Pondut]]
 - [[Port Tooga]]
 - [[Proculus Station]]
 - [[Qektoth Confederation Space Station]]
