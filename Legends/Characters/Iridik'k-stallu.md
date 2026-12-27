@@ -1,8 +1,8 @@
 ---
 title: "Iridik'k-stallu"
 source: "https://starwars.fandom.com/wiki/Iridik'k-stallu"
-revision: 15908955
-archived: 2026-12-25
+revision: 15910403
+archived: 2026-12-27
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -45,7 +45,7 @@ Iridik'k-stallu was first mentioned in the [[2005]] [[Star Wars - Revenge of the
 
 [^ROTS-1]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
 [^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 114 ("Iridik'k-stallu, Senator")
-[^Date-3]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], and thus its novelization, to [[19 BBY - Legends|19 BBY]].
+[^Date-3]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], and thus its [[Star Wars - Revenge of the Sith (novelization)|novelization]], to [[19 BBY - Legends|19 BBY]].
 
 In other languages
 

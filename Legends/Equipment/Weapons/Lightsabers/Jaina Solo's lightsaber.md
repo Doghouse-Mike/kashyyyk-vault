@@ -1,8 +1,8 @@
 ---
 title: "Jaina Solo's lightsaber"
 source: "https://starwars.fandom.com/wiki/Jaina_Solo's_lightsaber"
-revision: 15793594
-archived: 2026-12-02
+revision: 15911058
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Purple lightsabers]]"
@@ -52,7 +52,7 @@ tags:
 
 Jaina using her lightsaber to battle Jacen
 
-At the age of thirteen, Jaina began attending [[Luke Skywalker - Legends|her uncle's]] [[Jedi Praxeum]]. There, along with the rest of her class, she constructed her lightsaber, along with synth crystals, that would produce a purple blade.
+At the age of thirteen, Jaina began attending [[Luke Skywalker - Legends|her uncle's]] [[Jedi Praxeum]]. There, along with the rest of her class, she constructed her lightsaber, along with synth crystals, that would produce a purple blade.[^YJK-L-2]
 
 ## Appearances
 
@@ -76,3 +76,4 @@ At the age of thirteen, Jaina began attending [[Luke Skywalker - Legends|her unc
 ## Notes and references
 
 [^TERC-1]: *[[The Essential Reader's Companion]]*
+[^YJK-L-2]: *[[Young Jedi Knights - Lightsabers|Young Jedi Knights: Lightsabers]]*

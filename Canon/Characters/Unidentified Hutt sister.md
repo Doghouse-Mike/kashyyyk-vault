@@ -3,8 +3,8 @@ title: "Unidentified Hutt sister"
 aliases:
   - "Sister Hutt"
 source: "https://starwars.fandom.com/wiki/Unidentified_Hutt_sister"
-revision: 15909391
-archived: 2026-12-25
+revision: 15909959
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
@@ -59,7 +59,7 @@ The Hutt sister
 
 In [[9 ABY]],[^9-ABY-6] the [[Gender|female]] [[Hutt]] and her [[Unidentified Hutt brother|brother]] met with [[Boba Fett]] outside of the [[Garsa Fwip's Sanctuary|Sanctuary]] in an attempt to make their claim for Jabba's criminal empire.[^Chapter-2-1] Afterwards they sent [[Krrsantan]] to [[Assassination attempt on Boba Fett|kill]] Boba Fett, although they failed. The following day the Twins arrived in [[Boba Fett's Palace]] to apologize for the assassination attempt and they gave him a [[Boba's rancor|rancor]]. Eventually she and her brother left Tatooine after they learned Jabba's territory was promised to the [[Pyke Syndicate]] by [[Mayor of Mos Espa|Mayor]] [[Mok Shaiz]] and they had no interest in starting a war over a "worthless rock".[^Chapter-3-5]
 
-Soon after, she and her brother had returned to [[Nal Hutta]] to take to rule over the Hutt Cartel. They assumed leadership of the cartel's dealings in Jabba's demise, though their claim to the throne was illegitimate due to Jabba's son and sole surviving heir, [[Rotta]]. The Twins conspired to kill Rotta to end any debate about their claim to the throne. When the [[Mandalorian]] [[Din Djarin]] betrays them and helps Rotta to escape, the Twins hire another bounty hunter, [[Embo]] to capture Din Djarin and bring him to Nal Hutta to pay for his betrayal and they succeed to capture Rotta too. They remove Djarin's [[Helmet|helmet]] and give him to [[Hutt's dragonsnake|their dragonsnake]]. Djarin says as they saw his face he will kill them. During the [[Battle of Nal Hutta (Din Djarin)|Battle of Nal Hutta]], Din Djarin fights Embo while [[Din Grogu|Grogu]] faces Embo's [[Anooba|anooba]] [[Keibu]] and Rotta fights the Twins. Rotta managed to break the trap door to the Dragonsnake's lair, and the Twins fell into the waters below with Embo and Keibu. Embo abandoned them and fled with Keibu. The female Hutt pushed her brother who was eaten by the [[Dragonsnake]] to try to escape but she is devoured soon after.
+Soon after, she and her brother had returned to [[Nal Hutta]] to take to rule over the Hutt Cartel. They assumed leadership of the cartel's dealings in Jabba's demise, though their claim to the throne was illegitimate due to Jabba's son and sole surviving heir, [[Rotta]]. The Twins conspired to kill Rotta to end any debate about their claim to the throne. When the [[Mandalorian]] [[Din Djarin]] betrays them and helps Rotta to escape, the Twins hire another bounty hunter, [[Embo]] to capture Din Djarin and bring him to Nal Hutta to pay for his betrayal and they succeed to capture Rotta too. They remove Djarin's [[Helmet|helmet]] and give him to [[Hutt's dragonsnake|their dragonsnake]]. Djarin says as they saw his face he will kill them. During the [[Battle of Nal Hutta (Din Djarin)|Battle of Nal Hutta]], Din Djarin fights Embo while [[Din Grogu|Grogu]] faces Embo's [[Anooba|anooba]] [[Keibu]] and Rotta fights the Twins. Rotta managed to break the trap door to the Dragonsnake's lair, and the Twins fell into the waters below with Embo and Keibu. Embo abandoned them and fled with Keibu. The female Hutt pushed her brother who was eaten by the [[Dragonsnake]] to try to escape but she is devoured soon after.[^MandalorianandGrogu-4]
 
 ## Personality and traits
 
@@ -68,7 +68,7 @@ Soon after, she and her brother had returned to [[Nal Hutta]] to take to rule ov
 > ―The Hutt brother, to Boba Fett
 >
 
-According to her brother, this female Hutt was less patient and was upset by Fett's refusal to obey them.[^Chapter-2-1] Ultimately, she proved despite their bond she valued her life more when she pushed her own brother towards the Dragonsnake in a vain attempt to save herself.
+According to her brother, this female Hutt was less patient and was upset by Fett's refusal to obey them.[^Chapter-2-1] Ultimately, she proved despite their bond she valued her life more when she pushed her own brother towards the Dragonsnake in a vain attempt to save herself.[^MandalorianandGrogu-4]
 
 ## Behind the scenes
 

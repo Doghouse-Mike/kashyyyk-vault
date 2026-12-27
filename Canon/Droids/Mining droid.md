@@ -7,8 +7,8 @@ aliases:
   - "Mining droids"
   - "Polis Massa mining droid"
 source: "https://starwars.fandom.com/wiki/Mining_droid"
-revision: 15830956
-archived: 2026-12-02
+revision: 15911075
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid classifications]]"
@@ -60,6 +60,7 @@ A [[DLC-13 mining droid (2)|DLC-13 mining droid]].
 - [Star Wars Outlaws: Behind The Scenes - Crafting a Galaxy of Opportunity](https://www.youtube.com/watch?v=kP-qOFPg314) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20230723012209/https://www.youtube.com/watch?v=kP-qOFPg314))
 - [Star Wars Outlaws: Bringing Nix & ND-5 To Life](https://www.youtube.com/watch?v=MSays-SEb8c) on the official [[Ubisoft]] [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20241125141104/https://www.youtube.com/watch?v=MSays-SEb8c))
 - *[[The Art of Star Wars - Outlaws|The Art of Star Wars: Outlaws]]* (Picture only)
+- [RT-CH8 "Ratchet"](https://www.starwars.com/databank/rt-ch8-ratchet) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20261226043137/https://www.starwars.com/databank/rt-ch8-ratchet))
 
 ## Notes and references
 
@@ -74,5 +75,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E6%8E%A1%E9%89%B1%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
 
 - Related categories:
-- Mining droid models
-- Mining droids
+- [[Category - Mining droid models|Mining droid models]]
+- [[Category - Mining droids|Mining droids]]

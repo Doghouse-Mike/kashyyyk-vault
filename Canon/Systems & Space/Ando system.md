@@ -1,8 +1,8 @@
 ---
 title: "Ando system"
 source: "https://starwars.fandom.com/wiki/Ando_system"
-revision: 15738944
-archived: 2026-12-02
+revision: 15910155
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems star systems]]"
@@ -61,6 +61,7 @@ The [[Ando system - Legends|system]] was first mentioned in the [[Star Wars Lege
 ## Appearances
 
 - [[Obi-Wan 4|*Obi-Wan* 4]] (First appearance) (In flashback(s))
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 
 ## Sources
 

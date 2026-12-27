@@ -5,8 +5,8 @@ aliases:
   - "Mission to Jabba the Hutt's palace (Galactic Civil War)"
   - "Mission to steal from Jabba"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Han_Solo"
-revision: 15901005
-archived: 2026-12-21
+revision: 15909963
+archived: 2026-12-27
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Canon articles]]"
@@ -79,7 +79,7 @@ Calrissian infiltrated [[Boba Fett's Palace|the palace]] under the alias of "Tam
 
 C-3PO talks to Jabba's [[TT-8L - Y7 gatekeeper droid|gatekeeper droid]].
 
-In preparation for his arrival, Skywalker sent the [[Protocol droid|protocol droid]] [[C-3PO]] and the [[Astromech droid|astromech droid]] [[R2-D2]] (inside whom he had hidden his [[Lightsaber|lightsaber]]) to Jabba's palace, under the pretense of negotiating for Solo. After being greeted and interrogated by a [[TT-8L - Y7 gatekeeper droid|TT-8L/Y7 gatekeeper droid]], they were stopped by Gamorrean guards, led by [[Bib Fortuna]]. Upon telling Fortuna that they would only give the message to Jabba himself, they were brought before the crime lord. R2 played a message from Skywalker, who offered the droids as gifts in an attempt to gain an audience with Jabba, much to 3PO's surprise. The Hutt kept the droids but flatly refused the offer, not wanting to part with his "favorite decoration", revealing Han's carbonite slab hanging in an alcove in the room, much to 3PO's horror.
+In preparation for his arrival, Skywalker sent the [[Protocol droid|protocol droid]] [[C-3PO]] and the [[Astromech droid|astromech droid]] [[R2-D2]] (inside whom he had hidden his [[Lightsaber|lightsaber]]) to Jabba's palace, under the pretense of negotiating for Solo. After being greeted and interrogated by a [[TT-8L - Y7 gatekeeper droid|TT-8L/Y7 gatekeeper droid]], they were stopped by Gamorrean guards, led by [[Bib Fortuna]]. Upon telling Fortuna that they would only give the message to Jabba himself, they were brought before the crime lord. R2 played a message from Skywalker, who offered the droids as gifts in an attempt to gain an audience with Jabba, much to 3PO's surprise. The Hutt kept the droids but flatly refused the offer, not wanting to part with his "favorite decoration", revealing Han's carbonite slab hanging in an alcove in the room, much to 3PO's horror.[^Episode-VI-4]
 
 Taken down to the droid "assessment" room,[^Complete-Locations-20] R2-D2 and C-3PO were brought before [[EV-9D9]] to be assigned jobs within the palace. 3PO became the Hutt's new translator—to replace [[80-M]], who was being torn apart as they spoke—while R2 was assigned to be a server aboard the *[[Khetanna]]*.[^Episode-VI-4]
 

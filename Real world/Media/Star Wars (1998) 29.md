@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 29: The Hunt for Aurra Sing, Part 2"
   - "Star Wars: Republic 29: The Hunt for Aurra Sing, Part 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_29"
-revision: 15823924
-archived: 2026-12-03
+revision: 15909707
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -82,6 +82,7 @@ Full cover art
 - [[Star Wars - The Hunt for Aurra Sing (trade paperback)|*Star Wars: The Hunt for Aurra Sing* trade paperback]]
 - *[[Star Wars Omnibus - Menace Revealed|Star Wars Omnibus: Menace Revealed]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

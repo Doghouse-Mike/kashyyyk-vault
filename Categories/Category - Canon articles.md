@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (61,829)
+## Pages in this category (61,858)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [['Autoguard' Cybernetic Reflex Suite|"Autoguard" Cybernetic Reflex Suite]]
@@ -429,6 +429,7 @@ In other languages
 - [[35 ABY]]
 - [[35 BBY]]
 - [[350 BBY]]
+- [[350th-floor]]
 - [[357 BBY]]
 - [[36 BBY]]
 - [[362 BBY]]
@@ -615,6 +616,7 @@ In other languages
 - [[65 BBY]]
 - [[66 BBY]]
 - [[6609]]
+- [[66K]]
 - [[67 BBY]]
 - [[675 test zone]]
 - [[679 BBY]]
@@ -1032,7 +1034,5 @@ In other languages
 - [[Acorn]]
 - [[Acoustic signaller]]
 - [[ACP Repeater Gun]]
-- [[Acquisition Division]]
-- [[Acquisition specialist]]
 
-*…and 60,829 more — see this note's backlinks.*
+*…and 60,858 more — see this note's backlinks.*

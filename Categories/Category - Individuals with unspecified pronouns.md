@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,823)
+## Pages in this category (6,824)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -1035,4 +1035,4 @@ In other languages
 - [[Darth Tenebrous's Sith Master]]
 - [[Darth Tigran]]
 
-*…and 5,823 more — see this note's backlinks.*
+*…and 5,824 more — see this note's backlinks.*

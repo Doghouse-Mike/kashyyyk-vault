@@ -3,8 +3,8 @@ title: "Boranall"
 aliases:
   - "Boranal"
 source: "https://starwars.fandom.com/wiki/Boranall"
-revision: 15622913
-archived: 2026-12-02
+revision: 15909549
+archived: 2026-12-27
 categories:
   - "[[Category - Doldur sector locations]]"
   - "[[Category - Legends articles]]"
@@ -45,11 +45,11 @@ tags:
 > | Other species | • [[Human - Legends\|Humans]]<br>• Other species |
 > | Affiliation | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^Annihilation-2] |
 
-**Boranall** was a temperate [[Planet - Legends|world]] in the [[Mid Rim - Legends|Mid Rim]].[^Atlas-1] In [[3640 BBY]],[^ERC-3] Boranall was [[Battle of Boranall|attacked]] by the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] warship *[[Ascendant Spear]]* in order to suppress rebellion in the [[Boranall system - Legends|Boranall system]].[^Annihilation-2]
+**Boranall** was a temperate [[Planet - Legends|world]] in the [[Mid Rim - Legends|Mid Rim]].[^Atlas-1] In [[3640 BBY]],[^ERC-3] Boranall was [[Battle of Boranall|attacked]] by the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]] warship *[[Ascendant Spear]]* in order to suppress a rebellion in the [[Boranall system - Legends|Boranall system]].[^Annihilation-2]
 
 **The following section contains information from a *[[Star Wars Tales]]* [[Star Wars Tales 1|1]]–[[Star Wars Tales 20|20]] story that was referenced in no other [[Star Wars Legends|*Star Wars* Legends]] source. [[Lucasfilm]] considered all *Tales* 1–20 content that was not "completely outrageous or intentionally comic" to have some level of [[Canon|canonicity]] within the Legends continuity. Editor discretion is advised.**
 
-Many centuries before the [[Invasion of Naboo - Legends|Invasion of Naboo]], [[Shang-Troy Thanabo]] was directed to this planet by [[The Force - Legends|the Force]]. He discovered a pregnant woman, whose [[The Twins (Jedi)|twin sons]] he helped deliver. He took them as his [[Padawan - Legends|Padawans]].
+Many centuries before the [[Invasion of Naboo - Legends|Invasion of Naboo]], [[Shang-Troy Thanabo]] was directed to this planet by [[The Force - Legends|the Force]]. He discovered a pregnant woman, whose [[The Twins (Jedi)|twin sons]] he helped deliver. He took them as his [[Padawan - Legends|Padawans]].[^Mythology-4]
 
 ***Star Wars Tales* 1–20 information ends here.**
 
@@ -68,6 +68,7 @@ Many centuries before the [[Invasion of Naboo - Legends|Invasion of Naboo]], [[S
 [^Atlas-1]: *[[The Essential Atlas]]*
 [^Annihilation-2]: *[[The Old Republic - Annihilation|The Old Republic: Annihilation]]*
 [^ERC-3]: *[[The Essential Reader's Companion]]*
+[^Mythology-4]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Mythology]]" — [[Star Wars Tales 14|*Star Wars Tales* 14]]
 
 In other languages
 

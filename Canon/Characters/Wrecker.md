@@ -3,8 +3,8 @@ title: "Wrecker"
 aliases:
   - "CT-9903"
 source: "https://starwars.fandom.com/wiki/Wrecker"
-revision: 15823423
-archived: 2026-12-03
+revision: 15910289
+archived: 2026-12-27
 categories:
   - "[[Category - Bodyguards]]"
   - "[[Category - CT-99s]]"
@@ -264,7 +264,7 @@ The Bad Batch later took a new mission to steal a [[Zardimallo|zardimallo]] from
 
 After their return to Ord Mantell and delivering the lizard to Cid, Wrecker asked for Omega and himself to be excused to buy [[Mantell Mix]], which had become their tradition for each mission they complete; he even whispered that it pleased the kid, to an unconvinced Hunter. After receiving their food, Wrecker told the [[Pantoran]] vendor to put it on Cid's tab, which only increased the debt they owed to the Trandoshan.[^Battle-Scars-18]
 
-Upon returning to [[Cid's Parlor]], Wrecker was delighted to to see Rex and ran up to embrace him, explaining to Omega that he's the one "reg" the squad actually likes. Rex then spoke with Omega, who identified him as Generation One clone. Amused, Rex quips that he has been around. Wrecker agreed before suddenly clutching his head in pain and requested another med pack from Tech, which Rex noticed. Brushing it off as another [[Headache|headache]], Echo explained that that it was getting more frequent for him. Learning that the Batch had still yet to remove their chips, Rex readied himself to draw his blaster, warning the Bad Batch that they cannot control themselves once the chips activate and that they'd become a danger to everyone around them, even Omega. Hunter then asked how they could remove the chips. Rex then relaxed, promising to be in touch with a solution.[^Battle-Scars-18]
+Upon returning to [[Cid's Parlor]], Wrecker was delighted to to see Rex and ran up to embrace him, explaining to Omega that he's the one "reg" the squad actually likes. Rex then spoke with Omega, who identified him as Generation One clone. Amused, Rex quips that he has been around. Wrecker agreed before suddenly clutching his head in pain and requested another med patch from Tech, which Rex noticed. Brushing it off as another [[Headache|headache]], Echo explained that that it was getting more frequent for him. Learning that the Batch had still yet to remove their chips, Rex readied himself to draw his blaster, warning the Bad Batch that they cannot control themselves once the chips activate and that they'd become a danger to everyone around them, even Omega. Hunter then asked how they could remove the chips. Rex then relaxed, promising to be in touch with a solution.[^Battle-Scars-18]
 
 Later, while on their way to the planet [[Bracca]], Wrecker was concerned about the plan of removing the inhibitor chip. Upon hearing Omega deny having an inhibitor chip implanted in her head, Wrecker questioned the reason, but became distracted as they arrived in Bracca's orbit. Landing on the planet, they found Rex, who spotted an intact medical wing of a Star Destroyer. As they make their way, they noticed a member of the [[Scrapper Guild]], patrolling the graveyard. Hiding in a ship, they made their way to the medical wing, though it was separated by a wide gap.[^Battle-Scars-18]
 

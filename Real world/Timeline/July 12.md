@@ -3,8 +3,8 @@ title: "July 12"
 aliases:
   - "Jul 12"
 source: "https://starwars.fandom.com/wiki/July_12"
-revision: 15891236
-archived: 2026-12-21
+revision: 15909732
+archived: 2026-12-27
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -35,7 +35,7 @@ tags:
 ## Notes and references
 
 [^Ben-Burtt-1]: *[[This Week! in Star Wars]]* [The Bad Batch Returns, Your Photos of The Child, and More!](https://www.youtube.com/watch?v=EU-glArwz-U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200716192443/https://www.youtube.com/watch?v=EU-glArwz-U)) ([Posted on StarWars.com](https://web.archive.org/web/20200718152410/https://www.starwars.com/video/the-bad-batch-returns-your-photos-of-the-child-and-more))
-[^Phil-Lord-2]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951/))
+[^Phil-Lord-2]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951) on [*Tribute*](https://en.wikipedia.org/wiki/Tribute_(magazine%29) ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951))
 
 ## External links
 

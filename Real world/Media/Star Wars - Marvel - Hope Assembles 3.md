@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 3"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_3"
-revision: 15909136
-archived: 2026-12-25
+revision: 15909933
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Star Wars/Marvel: Hope Assembles 3
-> ![StarWarsMarvel-HopeAssembles3-RevealCover|250](https://static.wikia.nocookie.net/starwars/images/e/e1/StarWarsMarvel-HopeAssembles3-RevealCover.jpg/revision/latest/scale-to-width-down/800)
+> ![StarWarsMarvel-HopeAssembles3-SolicitCover|250](https://static.wikia.nocookie.net/starwars/images/f/fb/StarWarsMarvel-HopeAssembles3-SolicitCover.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -25,14 +25,14 @@ tags:
 > | Cover artist | David Marquez[^Solicit-2] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Announcement-1] |
-> | Publication date | [[March]] [[2027]][^Announcement-1] |
+> | Publication date | [[March 24]], [[2027]][^Announcement-1] |
 > | **Chronological information** | |
 > | Series | *[[Star Wars - Marvel - Hope Assembles\|Star Wars/Marvel: Hope Assembles]]*[^Announcement-1] |
-> | Issue number | 3 |
+> | Issue number | 3[^Announcement-1] |
 > | Preceded by | [[Star Wars - Marvel - Hope Assembles 2\|*Star Wars/Marvel: Hope Assembles* 2]] |
 > | Followed by | [[Star Wars - Marvel - Hope Assembles 4\|*Star Wars/Marvel: Hope Assembles* 4]] |
 
-***Star Wars/Marvel: Hope Assembles* 3** is the upcoming third issue of the [[2027]] [[Marvel Comics]] and *[[Star Wars]]* crossover limited [[Star Wars comic books|comic]] series *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. The issue will be written by [[Kevin Smith]], illustrated by [[David Marquez]], and published by Marvel Comics in [[March]] 2027.
+***Star Wars/Marvel: Hope Assembles* 3** is the upcoming third issue of the [[2027]] [[Marvel Comics]] and *[[Star Wars]]* crossover limited [[Star Wars comic books|comic]] series *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. The issue will be written by [[Kevin Smith]], illustrated by [[David Marquez]], and published by Marvel Comics on [[March 24]], 2027.
 
 ## Publisher's summary
 
@@ -42,9 +42,31 @@ tags:
 
 ### Cover gallery
 
+![Solicit Main cover by David Marquez|185](https://static.wikia.nocookie.net/starwars/images/f/fb/StarWarsMarvel-HopeAssembles3-SolicitCover.jpg/revision/latest/scale-to-width-down/800)
+
+Solicit Main cover by [[David Marquez]]
+
 ![Reveal Main cover by David Marquez|185](https://static.wikia.nocookie.net/starwars/images/e/e1/StarWarsMarvel-HopeAssembles3-RevealCover.jpg/revision/latest/scale-to-width-down/800)
 
-Reveal Main cover by [[David Marquez]]
+Reveal Main cover by David Marquez
+
+![Solicit Battle variant cover by Stephen Platt|185](https://static.wikia.nocookie.net/starwars/images/5/5d/StarWarsMarvel-HopeAssembles3-SolicitVariant-Platt.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Solicit Battle variant cover by Stephen Platt
+
+Solicit Battle variant cover by Stephen Platt
+
+![Solicit Retro variant cover by Ron Lim|185](https://static.wikia.nocookie.net/starwars/images/f/f3/StarWarsMarvel-HopeAssembles3-SolicitVariant-Lim.jpg/revision/latest/scale-to-width-down/800)
+
+Solicit Retro variant cover by Ron Lim
+
+![Solicit Women's History Month variant cover by Nogi San|185](https://static.wikia.nocookie.net/starwars/images/4/46/StarWarsMarvel-HopeAssembles3-SolicitVariant-San.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Solicit Women's History Month variant cover by Nogi San
+
+Solicit Women's History Month variant cover by [[Nogi San]]
 
 ## Appearances
 
@@ -96,7 +118,7 @@ Miscellanea
 ## Notes and references
 
 [^Announcement-1]: [*Star Wars* and Marvel Comics Unite in Historic Crossover Event](https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260811180743/https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles))
-[^Solicit-2]: [SCOOP: Official Full Marvel Comics March 2027 Solicits & Solicitations](https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/) on [*Bleeding Cool*](https://en.wikipedia.org/wiki/Bleeding_Cool) ([backup link](https://web.archive.org/web/20261221223832/https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/))
+[^Solicit-2]: [Full March 2027 Marvel Comics solicitations: Daredevil #700, Indiana Jones returns, and more](https://aiptcomics.com/2026/12/23/full-march-2027-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20261225192459/https://aiptcomics.com/2026/12/23/full-march-2027-marvel-comics-solicitations/))
 
 ## External links
 

@@ -3,8 +3,8 @@ title: "Les détectives de la Guerre des Étoiles"
 aliases:
   - "Les détectives de la guerre des étoiles"
 source: "https://starwars.fandom.com/wiki/Les_détectives_de_la_Guerre_des_Étoiles"
-revision: 15835221
-archived: 2026-12-02
+revision: 15910659
+archived: 2026-12-27
 categories:
   - "[[Category - 1994 miscellaneous releases]]"
   - "[[Category - Casus Belli articles]]"
@@ -40,5 +40,7 @@ tags:
 
 |  |
 | --- |
+
+## Notes and references
 
 [^Issue-1]: [[Casus Belli HS12|*Casus Belli* HS12]]

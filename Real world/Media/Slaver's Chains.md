@@ -1,8 +1,8 @@
 ---
 title: "Slaver's Chains"
 source: "https://starwars.fandom.com/wiki/Slaver's_Chains"
-revision: 15835731
-archived: 2026-12-03
+revision: 15910648
+archived: 2026-12-27
 categories:
   - "[[Category - 1996 miscellaneous releases]]"
   - "[[Category - Shadis adventures]]"
@@ -58,5 +58,7 @@ Vehicles and vessels
 
 | - [[Morrt (starship)\|*Morrt*]] - *[[Shining Comet]]* - *[[Tarnta's Fang]]* |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[SHADIS Magazine 28|*SHADIS Magazine* 28]]

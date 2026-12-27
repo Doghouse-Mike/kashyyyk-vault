@@ -3,8 +3,8 @@ title: "Entertainment Weekly Books"
 aliases:
   - "Entertainment Weekly"
 source: "https://starwars.fandom.com/wiki/Entertainment_Weekly_Books"
-revision: 15882849
-archived: 2026-12-02
+revision: 15910475
+archived: 2026-12-27
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Organizations"

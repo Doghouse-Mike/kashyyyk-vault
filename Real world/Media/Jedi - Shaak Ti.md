@@ -3,8 +3,8 @@ title: "Jedi: Shaak Ti"
 aliases:
   - "Jedi: Shaak Ti"
 source: "https://starwars.fandom.com/wiki/Jedi:_Shaak_Ti"
-revision: 14738245
-archived: 2026-12-02
+revision: 15910051
+archived: 2026-12-27
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -66,6 +66,7 @@ Cover art
 - *[[Star Wars - Clone Wars Volume 2 - Victories and Sacrifices|Star Wars: Clone Wars Volume 2: Victories and Sacrifices]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (359)
+## Pages in this category (360)
 
 - [[Adea Rite]]
 - [[Aga (Imperial)]]
@@ -150,6 +150,7 @@ In other languages
 - [[Kagi]]
 - [[Kargrek]]
 - [[Kater]]
+- [[Katja Mox]]
 - [[Kaviik Eske]]
 - [[Keela Hevis]]
 - [[Kent Deezling]]

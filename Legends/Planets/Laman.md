@@ -1,12 +1,13 @@
 ---
 title: "Laman"
 source: "https://starwars.fandom.com/wiki/Laman"
-revision: 15905307
-archived: 2026-12-21
+revision: 15910776
+archived: 2026-12-27
 categories:
   - "[[Category - Colonies locations]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square L-13]]"
+  - "[[Category - Locations of unspecified type]]"
 region:
   - "[[Colonies - Legends]]"
   - "[[Southern Core]]"

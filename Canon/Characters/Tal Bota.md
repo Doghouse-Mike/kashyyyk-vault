@@ -1,13 +1,13 @@
 ---
 title: "Tal Bota"
 source: "https://starwars.fandom.com/wiki/Tal_Bota"
-revision: 15892254
-archived: 2026-12-21
+revision: 15910588
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Holodrama characters]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
-  - "[[Category - Jedi Masters during the Old Republic-era]]"
   - "[[Category - Males]]"
 skin_color:
   - "Dark"
@@ -30,7 +30,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Jedi Order]][^HRA-6-1] |
 
-**Tal Bota** was a [[Human|human]] [[Gender|male]] [[Jedi Master]] who lived in the [[Age of the Old Republic|Old Republic-era]], in a [[Time|time]] where he often fought the [[Sith]]. By the [[High Republic Era]], Bota was considered an iconic [[Jedi]], and [[Jedi Initiate|younglings]] such as [[Lula Mrala-Talisola|Lula Talisola]] and [[Farzala Tarabal]] watched [[Holodrama|holodramas]] of his exploits. In the holos, which were heavily fictionalized, Bota was depicted as going on solo missions where he fought dozens of Sith minions at once and pulled [[Star Cruiser|Star Cruisers]] out of the sky single-handedly. Bota was depicted in the [[Hologram|holograms]] as having dark [[Color|brown]] skin and a black [[Hair|beard]], wearing brown and cream [[Jedi apparel|Jedi robes]] and wielding a blue-bladed [[Lightsaber|lightsaber]].[^HRA-6-1]
+**Tal Bota** was a mostly fictional [[Human|human]] [[Gender|male]] [[Jedi Master]] who lived in a [[Time|time]] where the [[Jedi]] often fought the [[Sith]]. By the [[High Republic Era]], Bota was considered a Jedi icon, and [[Jedi Initiate|younglings]] such as [[Lula Mrala-Talisola|Lula Talisola]] and [[Farzala Tarabal]] watched [[Holodrama|holodramas]] of his exploits sometimes considering him the greatest Jedi of all. In the holos, which were heavily fictionalized, Bota was depicted as going on solo missions where he fearlessly fought dozens of Sith minions at once and pulled [[Star Cruiser|Star Cruisers]] out of the sky single-handedly. Bota was depicted in the [[Hologram|holograms]] as having dark [[Color|brown]] skin and a black [[Hair|beard]], wearing brown and cream [[Jedi apparel|Jedi robes]] and wielding a blue-bladed [[Lightsaber|lightsaber]].[^HRA-6-1]
 
 ## Appearances
 

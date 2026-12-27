@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 10: Outlander, Part 4"
   - "Star Wars: Republic 10: Outlander, Part 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_10"
-revision: 15909440
-archived: 2026-12-25
+revision: 15909686
+archived: 2026-12-27
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"

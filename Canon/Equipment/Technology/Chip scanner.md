@@ -3,8 +3,8 @@ title: "Chip scanner"
 aliases:
   - "Inhibitor chip scanner"
 source: "https://starwars.fandom.com/wiki/Chip_scanner"
-revision: 14319127
-archived: 2026-12-02
+revision: 15910491
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Medical sensors]]"
@@ -26,7 +26,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Type | [[Scanner (disambiguation)\|Scanner]][^Battle-Scars-1] |
+> | Type | Scanner[^Battle-Scars-1] |
 > | Creators | [[Tech]][^Replacements-2] |
 > | Date created | c. [[19 BBY]][^Date-note-3] |
 > | Owners | Tech[^Replacements-2] |

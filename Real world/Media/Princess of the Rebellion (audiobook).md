@@ -1,8 +1,8 @@
 ---
 title: "Princess of the Rebellion (audiobook)"
 source: "https://starwars.fandom.com/wiki/Princess_of_the_Rebellion_(audiobook)"
-revision: 15899257
-archived: 2026-12-21
+revision: 15909952
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -57,28 +57,51 @@ tags:
 
 Characters
 
-| - [[Bail Prestor Organa]] (Mentioned only)[^Penguin-1] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Penguin-1] - [[Luke Skywalker]][^Penguin-1] - [[Han Solo]][^Penguin-1] |
+| - [[Bail Prestor Organa]][^Penguin-1] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Penguin-1] - [[Luke Skywalker]][^Penguin-1] - [[Han Solo]][^Penguin-1] |
 | --- |
 
 Events
 
-| - [[Galactic Civil War]][^Penguin-1]   - [[Battle of Yavin]][^Penguin-1] |
+| - [[Imperial Era]][^Penguin-1]   - [[Galactic Civil War]][^Penguin-1]     - [[Battle of Yavin]][^Penguin-1]     - [[Destruction of Alderaan]][^Penguin-1]     - [[Evacuation of Yavin 4]][^Penguin-1] |
 | --- |
 
 Locations
 
-| - [[Yavin 4]][^Penguin-1] |
+| - [[Alderaan]][^Penguin-1] - [[Yavin 4]][^Penguin-1]   - [[Great Temple]][^Penguin-1] |
 | --- |
 
 Organizations and titles
 
-| - [[Alliance to Restore the Republic]][^Penguin-1] |
+| - [[Alliance to Restore the Republic]][^Penguin-1]   - [[Alliance Military]][^Penguin-1]     - [[Rebel pilot]][^Penguin-1] - [[Elder Houses]][^Penguin-1]   - [[House of Organa]][^Penguin-1]     - [[Princess]][^Penguin-1] - [[Galactic Empire]][^Penguin-1] - [[Jedi]][^Penguin-1]   - [[Padawan]][^Penguin-1] - [[Pilot]][^Penguin-1] - [[Skywalker family]][^Penguin-1] - [[Smuggler]][^Penguin-1] |
 | --- |
+
+Sentient species
+
+| - [[Human]][^Penguin-1]   - [[Alderaanian]][^Penguin-1]   - [[Corellian]][^Penguin-1] |
+| --- |
+
+Vehicles and vessels
+
+| - [[Death Star]][^Penguin-1]   - [[DS-1 Orbital Battle Station]][^Penguin-1] |
+| --- |
+
+Weapons and technology
+
+| - [[Hologram]][^NYCC-3] |
+| --- |
+
+Miscellanea
+
+| - [[Chalcedony]][^NYCC-3] - [[Clothing]][^NYCC-3] - [[Force-sensitive]][^Penguin-1] - [[Necklace]][^NYCC-3]   - [[Chalcedony waves]][^NYCC-3] - [[Planet]][^NYCC-3] |
+| --- |
+
+\
 
 ## Notes and references
 
 [^Penguin-1]: [Star Wars: Princess of the Rebellion](https://www.penguinrandomhouse.com/books/842531/star-wars-princess-of-the-rebellion-by-claudia-gray/9798217546688) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261009075832/https://www.penguinrandomhouse.com/books/842531/star-wars-princess-of-the-rebellion-by-claudia-gray/9798217546688)) (audiobook)
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Evacuation of Yavin 4|evacuation of Yavin 4]] to [[0 ABY]].
+[^NYCC-3]: [NYCC 2026: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261007131944/https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals))
 
 ## External links
 

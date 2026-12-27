@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (88)
+## Pages in this category (89)
 
 - [[Abron Mar's R-41 Starchaser]]
 - [[Ace of Staves (starship)]]
@@ -78,6 +78,7 @@ In other languages
 - [[Lucky Despot]]
 - [[Lucky Star (Mos Entha)]]
 - [[Majestic Gundark]]
+- [[Makytis]]
 - [[Merchant One]]
 - [[Merkel]]
 - [[Meryx (starship)]]

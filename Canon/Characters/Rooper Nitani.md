@@ -1,8 +1,8 @@
 ---
 title: "Rooper Nitani"
 source: "https://starwars.fandom.com/wiki/Rooper_Nitani"
-revision: 15769737
-archived: 2026-12-03
+revision: 15909880
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -10,6 +10,7 @@ categories:
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Jedi Masters during the High Republic Era]]"
   - "[[Category - Pathfinder Jedi]]"
+  - "[[Category - Pilots]]"
 homeworld:
   - "[[Rohm]]"
 skin_color:

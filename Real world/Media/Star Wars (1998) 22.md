@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 22: Twilight, Part 4"
   - "Star Wars: Republic 22: Twilight, Part 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_22"
-revision: 15415086
-archived: 2026-12-03
+revision: 15909700
+archived: 2026-12-27
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -67,6 +67,7 @@ Full cover art
 - [[Star Wars - Twilight (trade paperback)|*Star Wars: Twilight* trade paperback]]
 - *[[Star Wars Omnibus - Quinlan Vos - Jedi in Darkness|Star Wars Omnibus: Quinlan Vos: Jedi in Darkness]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

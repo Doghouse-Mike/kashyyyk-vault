@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Advanced Recon Force commander"
 source: "https://starwars.fandom.com/wiki/Unidentified_Advanced_Recon_Force_commander"
-revision: 15722374
-archived: 2026-12-03
+revision: 15910695
+archived: 2026-12-27
 categories:
   - "[[Category - Advanced Recon Force Scout Troopers]]"
   - "[[Category - Canon articles]]"
@@ -94,3 +94,7 @@ The ARF Clone Commander first appeared, albeit unnamed, in the animated theatric
 [^TCW-film-3]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^Episode-II-4]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Announcement-5]: [*Star Wars: The Clone Wars* In Theaters and on Television in 2008](https://web.archive.org/web/20110703034237/https://www.starwars.com/theclonewars/news/announcement.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/news/announcement.html) is defunct)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%9E%E1%83%94%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%AC%E1%83%98%E1%83%9C%E1%83%90%E1%83%95%E1%83%94_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%96%E1%83%95%E1%83%94%E1%83%A0%E1%83%90%E1%83%95_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D%E1%83%97%E1%83%90_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%9B%E1%83%94%E1%83%97%E1%83%90%E1%83%A3%E1%83%A0%E1%83%98)

@@ -1,8 +1,8 @@
 ---
 title: "Tree Carers"
 source: "https://starwars.fandom.com/wiki/Tree_Carers"
-revision: 14440367
-archived: 2026-12-03
+revision: 15910690
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Families]]"
@@ -23,7 +23,7 @@ tags:
 > | Family type | • Quasi-religious[^SWCL-1]<br>• Family[^SWCL-1] |
 > | Other locations | [[Kachirho]], [[Kashyyyk]][^SWCL-1] |
 
-The **Tree Carers** were a family that lived in the [[City|city]] of [[Kachirho]]. Every one hundred years, the Tree Carers gathered [[Wroshyr (disambiguation)|wroshyr]] cones and planted new [[Tree|trees]]. They also maintained a shrine near the top of the city.[^SWCL-1]
+The **Tree Carers** were a family that lived in the [[City|city]] of [[Kachirho]]. Every one hundred years, the Tree Carers gathered [[Wroshyr tree|wroshyr]] cones and planted new [[Tree|trees]]. They also maintained a shrine near the top of the city.[^SWCL-1]
 
 ## Sources
 

@@ -4,8 +4,8 @@ aliases:
   - "Juan Gimenez"
   - "Juan Giminez"
 source: "https://starwars.fandom.com/wiki/Juan_Giménez"
-revision: 15878095
-archived: 2026-12-02
+revision: 15910138
+archived: 2026-12-27
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"

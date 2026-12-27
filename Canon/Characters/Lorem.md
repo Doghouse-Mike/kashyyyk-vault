@@ -1,8 +1,8 @@
 ---
 title: "Lorem"
 source: "https://starwars.fandom.com/wiki/Lorem"
-revision: 15873452
-archived: 2026-12-02
+revision: 15910773
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -65,7 +65,7 @@ Lorem, Azier and their colleague [[Maela]] then discussed the fact that no all o
 > ―Lorem, Harch, and Azier discuss Maela's discovery[^FACPOV-1]
 >
 
-![Lorem's colleague Maela discovered the rebel base based on footage from a probe droid (pictured) on Hoth.|300](https://static.wikia.nocookie.net/starwars/images/a/af/StarWars2020-1-Sprouse-textless.png/revision/latest/scale-to-width-down/800)
+![Lorem's colleague Maela discovered the rebel base based on footage from a probe droid (pictured) on Hoth.|300](https://static.wikia.nocookie.net/starwars/images/8/8c/ViperProbeDroid-SoPArtFeature.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Lorem's colleague Maela discovered the rebel base based on footage from a probe droid (pictured) on Hoth.

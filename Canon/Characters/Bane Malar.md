@@ -1,8 +1,8 @@
 ---
 title: "Bane Malar"
 source: "https://starwars.fandom.com/wiki/Bane_Malar"
-revision: 15808628
-archived: 2026-12-02
+revision: 15910628
+archived: 2026-12-27
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Canon articles]]"
@@ -40,7 +40,7 @@ tags:
 
 ### The Hunt for Phaedra
 
-> "*You try anything, the only **choice** I'll give you is where to shoot you **first**.*"
+> "*You try anything, the only* choice *I'll give you is where to shoot you* first*.*"
 >
 > ―Bane Malar to Phaedra
 >
@@ -64,8 +64,8 @@ After destroying the decoy shuttle, the group believed their mission was complet
 Bane capturing Rik Duel
 
 > "*Reach for that blaster, lose your hand.*"\
-> "*If you're gonna kill me, what do I need my **hand** for? You... **are** here to kill me, right?*"\
-> "*Nothing personal. **Jabba's** orders...*"
+> "*If you're gonna kill me, what do I need my* hand *for? You...* are *here to kill me, right?*"\
+> "*Nothing personal.* Jabba's *orders…*"
 >
 > ―Bane Malar and Rik Duel
 >
@@ -82,7 +82,7 @@ By [[4 ABY]],[^reprobatesDate-7] Malar tracked down the scoundrel [[Rik Duel]] o
 > ―Eightyem and Bane Malar
 >
 
-Malar was present in the [[Boba Fett's Palace|palace]] of Jabba the Hutt when the crime lord was visited by [[Twi'lek]] [[Criminal|criminal]] [[Silvan Kaan]][^Jabba-s-Palace-1-2] in 4 ABY.[^Date-3] Malar grew suspicious of Kaan and Jabba's [[Translator droid|translator droid]], [[80-M|Eightyem]], whom Kaan had persuaded into a partnership. The bounty hunter took Eightyem aside and, instructing the [[Droid|droid]] not to lie, confronted him about his actions. Though Malar made direct accusations towards the droid, the interpreter maintained a façade of ignorance, causing the bounty hunter to admit his own uncertainty as to the violations committed. Malar then told Eightyem that he would discover the truth of the matter. Eightyem informed Kaan of what had transpired, though the Twi'lek remained unconcerned.[^Jabba-s-Palace-1-2]
+Malar was present in the [[Boba Fett's Palace|palace]] of Jabba the Hutt when the crime lord was visited by [[Twi'lek]] [[Category - Criminals|criminal]] [[Silvan Kaan]][^Jabba-s-Palace-1-2] in 4 ABY.[^Date-3] Malar grew suspicious of Kaan and Jabba's [[Translator droid|translator droid]], [[80-M|Eightyem]], whom Kaan had persuaded into a partnership. The bounty hunter took Eightyem aside and, instructing the [[Droid|droid]] not to lie, confronted him about his actions. Though Malar made direct accusations towards the droid, the interpreter maintained a façade of ignorance, causing the bounty hunter to admit his own uncertainty as to the violations committed. Malar then told Eightyem that he would discover the truth of the matter. Eightyem informed Kaan of what had transpired, though the Twi'lek remained unconcerned.[^Jabba-s-Palace-1-2]
 
 Malar later foiled an attempt on Jabba's life by [[Charn Roondha]], an [[Ithorian]] who collected taxes imposed by the Hutt. The bounty hunter held the would-be [[Assassin|assassin]] at the point of his own weapon, a [[WESTAR-35 blaster pistol]] that Malar noted Roondha was likely not cleared to have on his person, a fact confirmed by Jabba's aide, [[Bib Fortuna]]. The weapon had indeed been smuggled in by Eightyem on Kaan's suggestion.[^Jabba-s-Palace-1-2]
 
@@ -96,7 +96,7 @@ Sometime later at Jabba's Palace, Malar ambushed Kaan as he removed Eightyem's r
 
 Bane aiming his blaster rifle
 
-> "*Fine. But if anyone gets to **kill** her, it's **me**.*"
+> "*Fine. But if anyone gets to* kill *her, it's* me*.*"
 >
 > ―Bane Malar to Zam Wesell
 >

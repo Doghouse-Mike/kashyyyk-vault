@@ -1,8 +1,8 @@
 ---
 title: "Battle of Pinnacle Base"
 source: "https://starwars.fandom.com/wiki/Battle_of_Pinnacle_Base"
-revision: 15909049
-archived: 2026-12-25
+revision: 15910516
+archived: 2026-12-27
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Da Soocha V]]"
@@ -21,8 +21,8 @@ tags:
 > |---|---|
 > | Previous | • [[Battle of Calamari]][^DE-1]<br>• [[Duel on Byss]][^DE-5-2] |
 > | Next | [[Battle of Balmorra]][^DEII-1-3] |
-> | Conflict | [[Galactic Civil War - Legends\|Galactic Civil War]] ([[Operation Shadow Hand]])[^TEC-4] |
-> | Date | [[10 ABY - Legends\|10 ABY]][^TEC-4] |
+> | Conflict | [[Galactic Civil War - Legends\|Galactic Civil War]] ([[Operation Shadow Hand]])[^DE-1] |
+> | Date | [[10 ABY - Legends\|10 ABY]][^NEC-4] |
 > | Place | [[Da Soocha V]][^DE-1] |
 > | Outcome | • [[New Republic - Legends\|New Republic]] victory[^DE-1]<br>• [[Luke Skywalker - Legends\|Luke Skywalker]] is freed from the [[Dark side of the Force - Legends\|Dark Side of the Force]] and betrays the [[Dark Empire]][^DE-1]<br>• 2nd death of [[Palpatine - Legends\|Palpatine]] in a [[Cloning - Legends\|clone]] body[^DE-1] |
 
@@ -41,9 +41,9 @@ The **Battle of Pinnacle Base** was fought between the [[New Republic - Legends|
 > ―Emperor Palpatine and Luke Skywalker
 >
 
-After a [[Force storm (wormhole)|Force storm]] took [[Luke Skywalker - Legends|Luke Skywalker]] from [[Coruscant - Legends|Coruscant]][^DE-1-6] to [[Byss - Legends|Byss]], Luke discovered that [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] still lived despite his death at the [[Battle of Endor - Legends|Battle of Endor]]. Skywalker, deciding it was the best way to defeat the [[Emperor - Legends|Emperor]] due to his ability to [[Essence transfer|cheat death]], became his [[Sith apprentice - Legends|apprentice]].[^DE-2-7] Later, Luke's twin sister [[Leia Organa Solo - Legends|Leia Organa Solo]] traveled there to attempt to rescue him. Unfortunately, she only succeeded in getting herself and her companions captured.[^DE-4-8] However, Luke aided their escape and provided them with the command codes that controlled the [[World Devastator|World Devastators]] ravaging [[Mon Calamari - Legends|Mon Calamari]], allowing the New Republic to win the [[Battle of Calamari|battle]].[^DE-5-2]
+After a [[Force storm (wormhole)|Force storm]] took [[Luke Skywalker - Legends|Luke Skywalker]] from [[Coruscant - Legends|Coruscant]][^DE-1-6] to [[Byss - Legends|Byss]], Luke discovered that [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] survived his apparent death at the [[Battle of Endor - Legends|Battle of Endor]] by [[Essence transfer|transferring his spirit]] into a [[Cloning - Legends|clone]] of himself. Skywalker, deciding it was the best way to defeat the [[Emperor - Legends|Emperor]] due to his ability to cheat death, became his [[Sith apprentice - Legends|apprentice]].[^DE-2-7] Later, Luke's twin sister [[Leia Organa Solo - Legends|Leia Organa Solo]] traveled there to attempt to rescue him. Unfortunately, she only succeeded in getting herself and her companions captured.[^DE-4-8] However, Luke aided their escape and provided them with the command codes that controlled the [[World Devastator|World Devastators]][^DE-5-2] ravaging [[Dac - Legends|Calamari]],[^DE-2-7] allowing the New Republic to win the [[Battle of Calamari|battle]].[^DE-1]
 
-However, when Luke attempted to openly rebel against the Emperor, he was beaten into submission by the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]] during a contentious [[Duel on Byss|duel]] at the [[Emperor's Citadel]] on Byss.[^DE-5-2]
+However, when Luke attempted to openly rebel against the Emperor and destroyed some of Palpatine's clones, Palpatine transferred his spirit into a young clone and defeated Luke in a [[Duel on Byss|duel]] in the [[Emperor's Citadel]] on Byss, forcing Luke to submit to him.[^DE-5-2]
 
 ### Palpatine's arrival
 
@@ -59,7 +59,7 @@ However, when Luke attempted to openly rebel against the Emperor, he was beaten 
 
 Emperor Palpatine making his demands to the New Republic via hologram, with a corrupted Luke Skywalker at his side.
 
-Arriving above Pinnacle Moon in the [[Eclipse (Eclipse-class)|*Eclipse*]] accompanied by two [[Allegiance-class battlecruiser|*Allegiance*-class battlecruisers]], a third ship and a subservient Luke in tow, Palpatine's sudden arrival caught the New Republic defenders off-guard, allowing the Dark Lord of the Sith to make his demands to the Republic unchallenged. He demanded that Leia Organa Solo surrender to him and board his vessel, and bring along the [[Tedryn Holocron]], which she had stolen from him. Palpatine also promised that if the Republic complied with his demands, he would discuss a truce.[^DE-1]
+Arriving above Pinnacle Moon in the [[Eclipse (Eclipse-class)|*Eclipse*]] accompanied by two [[Allegiance-class battlecruiser|*Allegiance*-class battlecruisers]], a third ship and a subservient Luke in tow, Palpatine's sudden arrival caught the New Republic defenders off-guard, allowing the Emperor to make his demands to the Republic unchallenged. He demanded that Leia Organa Solo surrender to him and board his vessel, and bring along the [[Tedryn Holocron]], which she had stolen from him. Palpatine also promised that if the Republic complied with his demands, he would discuss a truce.[^DE-1]
 
 After studying the prophecy of [[Bodo Baas's Master]] told to her by [[Bodo Baas|Baas's]] hologram, Leia willingly boarded *Eclipse*, where Palpatine held her brother, Luke, under his influence. Attempting to break Organa and bring her unborn child under his influence, Palpatine goaded Skywalker into attacking her and proving himself still worthy of following the way of the [[Dark side of the Force - Legends|dark side of the Force]]. Parrying his attack with [[Leia's lightsaber - Legends|her lightsaber]], Leia reached out to Luke's lingering good side, and managed to bring Luke out of his mental captivity. The [[Jedi Master - Legends|Jedi Master]] turned on his former master.[^DE-1]
 
@@ -80,7 +80,7 @@ After studying the prophecy of [[Bodo Baas's Master]] told to her by [[Bodo Baas
 
 Luke Skywalker, freed from Palpatine's influence with the support of his sister, duels the Emperor aboard the *Eclipse*.
 
-Enraged, Palpatine brandished a [[Palpatine's blue-bladed lightsaber|blue-bladed lightsaber]] and attacked Luke. The two then engaged in a vicious lightsaber duel. The fight was powerful and brutal, with both combatants changing battle positions, utilizing several fighting styles and trading numerous blows as Leia watched.[^DE-1] Luke and Palpatine moved so fast that even Leia struggled to see them, but she could feel the tremendous power of the clash as titanic waves of light and darkness, and that the light was winning.[^DE-Audio-5] Despite his viciousness and tremendous power, Palpatine was finally driven off guard and defeated by Luke, losing his left hand.[^DE-1]
+Enraged, Palpatine brandished a [[Palpatine's blue-bladed lightsaber|blue-bladed lightsaber]] and attacked Luke. The two then engaged in a lightsaber duel as Leia watched.[^DE-1] Luke and Palpatine moved so fast that Leia struggled to see them, but she could feel the tremendous power of the clash as titanic waves of light and darkness, and that the light was winning.[^DE-Audio-5] The duel ended when Luke cut Palpatine's left hand off.[^DE-1]
 
 ### Force storm
 
@@ -98,7 +98,7 @@ Enraged, Palpatine brandished a [[Palpatine's blue-bladed lightsaber|blue-bladed
 
 Consumed by his own Force storm and cut off from the Dark Side by Luke and Leia, the reborn Emperor perished aboard the *Eclipse*.
 
-Despite losing his hand, the Dark Lord of the Sith was hardly defeated. He claimed that he saw through the dark side that Luke wanted to overthrow him and take his place as Emperor. Declaring that the Jedi underestimated his power, and enraged by the loss of his limb, Palpatine summoned a Force storm and began to destroy the New Republic fleet.[^DE-1]
+Despite losing his hand, the Emperor was hardly defeated. He claimed that he saw through the dark side that Luke wanted to overthrow him and take his place as Emperor. Declaring that the Jedi underestimated his power, and enraged by the loss of his limb, Palpatine summoned a Force storm and began to destroy the New Republic fleet.[^DE-1]
 
 Using [[Force harmony]],[^DES-9] Skywalker and Organa Solo surrounded the Emperor with a wave of [[Light side of the Force - Legends|light side]] energy, cutting him off from the [[Dark side of the Force - Legends|dark side]], and, thus, his power. With Palpatine unable to control the storm, it spun out of control and began to devour the *Eclipse*. The Skywalker siblings escaped the ship as it was torn apart, taking Palpatine's current body with it. After destroying the *Eclipse*, the storm quickly dissipated.[^DE-1]
 
@@ -143,18 +143,24 @@ The confrontation between Luke, Leia and Palpatine's clone is depicted in [[Jedi
 
 - *[[Dark Empire Sourcebook]]* (First identified as Battle of Pinnacle Base)
 - *[[Galaxy Guide 11 - Criminal Organizations|Galaxy Guide 11: Criminal Organizations]]*
+- *[[The Essential Guide to Characters]]*
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- [[Star Wars Handbook 3 - Dark Empire|*Star Wars Handbook* 3: *Dark Empire*]]
+- *[[The New Essential Guide to Characters]]*
+- *[[The New Essential Chronology]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Essential Atlas]]*
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
+- *[[The Essential Guide to Warfare]]*
 
 ## Notes and references
 
 [^DE-1]: [[Dark Empire 6|*Dark Empire* 6]]
 [^DE-5-2]: [[Dark Empire 5|*Dark Empire* 5]]
 [^DEII-1-3]: [[Dark Empire II 1|*Dark Empire II* 1]]
-[^TEC-4]: *[[The New Essential Chronology]]*
+[^NEC-4]: *[[The New Essential Chronology]]*
 [^DE-Audio-5]: [[Dark Empire (audio drama)|*Dark Empire* audio drama]]
 [^DE-1-6]: [[Dark Empire 1|*Dark Empire* 1]]
 [^DE-2-7]: [[Dark Empire 2|*Dark Empire* 2]]

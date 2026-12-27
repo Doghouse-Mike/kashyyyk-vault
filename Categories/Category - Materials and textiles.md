@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (312)
+## Pages in this category (313)
 
 - [[Adesote fabric]]
 - [[Adobe]]
@@ -106,6 +106,7 @@ In other languages
 - [[Duro-plastic]]
 - [[Dyan-thread]]
 - [[Elastex]]
+- [[Electromagnetic baffling thread]]
 - [[Epoxy armor]]
 - [[Ferro-ceramic]]
 - [[Ferrostone]]

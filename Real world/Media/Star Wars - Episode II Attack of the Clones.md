@@ -24,8 +24,8 @@ aliases:
   - "Star Wars: Episode II: Attack of the Clones"
   - "Star Wars: Episodio II El Ataque de los Clones"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones"
-revision: 15909264
-archived: 2026-12-25
+revision: 15910901
+archived: 2026-12-27
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Canon media]]"
@@ -35,7 +35,7 @@ kind: "Media"
 tags:
   - fandom/starwars
 ---
-> [!infobox|media] "Star Wars": Episode II Attack of the Clones
+> [!infobox|media] Star Wars : Episode II Attack of the Clones
 > ![Attack-Clones-Poster|250](https://static.wikia.nocookie.net/starwars/images/d/dd/Attack-Clones-Poster.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |

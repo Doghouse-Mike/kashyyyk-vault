@@ -1,11 +1,11 @@
 ---
-title: "Category:Images of thought dowsers"
+title: "Category:Images of Thought Dowsers"
 aliases:
-  - "Category:Images of thought dowsers"
-source: "https://starwars.fandom.com/wiki/Category:Images_of_thought_dowsers"
-revision: 12012014
-archived: 2026-12-22
+  - "Category:Images of Thought Dowsers"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_Thought_Dowsers"
+revision: 15911001
+archived: 2026-12-27
 tags:
   - fandom/starwars
 ---
-This category is for images of [[Thought Dowser|thought dowsers]].
+This category is for images of [[Thought Dowser|Thought Dowsers]].

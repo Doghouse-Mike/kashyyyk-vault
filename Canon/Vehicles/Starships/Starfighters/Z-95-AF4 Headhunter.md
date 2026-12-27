@@ -1,8 +1,8 @@
 ---
 title: "Z-95-AF4 Headhunter"
 source: "https://starwars.fandom.com/wiki/Z-95-AF4_Headhunter"
-revision: 15725450
-archived: 2026-12-03
+revision: 15909660
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hutt starship classes]]"

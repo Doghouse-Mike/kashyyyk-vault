@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (267)
+## Pages in this category (269)
 
 - [[Ack-platt]]
 - [[Adar]]
@@ -87,6 +87,7 @@ In other languages
 - [[Fambaa - Legends|Fambaa/Legends]]
 - [[Fecklen]]
 - [[Felshade]]
+- [[Fenner's rock]]
 - [[Firehead]]
 - [[Flame ibbot]]
 - [[Flit]]
@@ -266,6 +267,7 @@ In other languages
 - [[Unidentified avian]]
 - [[Unidentified canine pack animal]]
 - [[Unidentified green creature]]
+- [[Unidentified Kashyyyk quadruped]]
 - [[Unidentified pack beast]]
 - [[Unidentified quadruped]]
 - [[Uxibeast]]

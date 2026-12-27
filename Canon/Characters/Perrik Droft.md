@@ -1,11 +1,12 @@
 ---
 title: "Perrik Droft"
 source: "https://starwars.fandom.com/wiki/Perrik_Droft"
-revision: 15670167
-archived: 2026-12-02
+revision: 15910451
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chemists]]"
+  - "[[Category - Environmental science team members]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -23,7 +24,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic]][^Seeds-of-Starlight-1]<br>• [[Republic Defense Coalition]][^Seeds-of-Starlight-1] |
 
-**Perrik Droft** was a [[Chemist|chemist]] of a [[Environmental team|science team]] of the [[Republic Defense Coalition]] who lived during the [[High Republic Era]].[^Seeds-of-Starlight-1]
+**Perrik Droft** was a [[Chemist|chemist]] of a [[Environmental science team|science team]] of the [[Republic Defense Coalition]] who lived during the [[High Republic Era]].[^Seeds-of-Starlight-1]
 
 ## Behind the scenes
 

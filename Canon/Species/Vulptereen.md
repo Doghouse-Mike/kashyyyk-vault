@@ -1,8 +1,8 @@
 ---
 title: "Vulptereen"
 source: "https://starwars.fandom.com/wiki/Vulptereen"
-revision: 15822146
-archived: 2026-12-03
+revision: 15910212
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Core Worlds sentient species]]"
@@ -38,6 +38,7 @@ tags:
 - [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] (First appearance)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (Appears in hologram)
 - [[Star Wars (2015) 11|*Star Wars* (2015) 11]]
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 - *[[Pirate's Price]]* (and [[Pirate's Price (audiobook)|audiobook]])
 
 ## Sources
@@ -59,4 +60,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%97%E3%82%BF%E3%83%AA%E3%83%BC%E3%83%B3)
 
 - Related categories:
-- Vulptereens
+- [[Category - Vulptereens|Vulptereens]]

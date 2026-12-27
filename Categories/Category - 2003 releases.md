@@ -129,7 +129,7 @@ In other languages
 - [[Star Wars - A Long Time Ago... Volume 5 - Fool's Bounty|Star Wars: A Long Time Ago... Volume 5: Fool's Bounty]]
 - [[Star Wars - A Long Time Ago... Volume 6 - Wookiee World|Star Wars: A Long Time Ago... Volume 6: Wookiee World]]
 - [[Star Wars - A Long Time Ago... Volume 7 - Far, Far Away|Star Wars: A Long Time Ago... Volume 7: Far, Far Away]]
-- [[Star Wars - Characters, Creatures, and Droids|Star Wars: Characters, Creatures, and Droids]]
+- [[Star Wars - Characters, Creatures and Droids|Star Wars: Characters, Creatures and Droids]]
 - [[Star Wars - Clone Wars Volume 1 - The Defense of Kamino|Star Wars: Clone Wars Volume 1: The Defense of Kamino]]
 - [[Star Wars - Clone Wars Volume 2 - Victories and Sacrifices|Star Wars: Clone Wars Volume 2: Victories and Sacrifices]]
 - [[Star Wars - Clone Wars - Planetary Forces|Star Wars: Clone Wars: Planetary Forces]]

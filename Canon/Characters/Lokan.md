@@ -3,8 +3,8 @@ title: "Lokan"
 aliases:
   - "Unidentified cyan-bladed lightsaber wielder"
 source: "https://starwars.fandom.com/wiki/Lokan"
-revision: 15909455
-archived: 2026-12-25
+revision: 15910778
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"
@@ -32,11 +32,13 @@ tags:
 > | Affiliation(s) | [[Jedi Order]][^Special-Look-1] |
 > | Apprentices | [[Lokan's apprentice]][^Special-Look-1] |
 
-**Lokan** was a [[Humanoid|humanoid]] [[Jedi]] of the [[Jedi Order]] during the [[Clone Wars]]. At some point, the [[Jedi Grand Council]] dispatched [[Jedi Knight]] [[Anakin Skywalker]] and his [[Padawan]] [[Ahsoka Tano]] to track down Lokan to either [[Prisoner|capture]] or [[Death|kill]] the Jedi. In the ensuing confrontation in a snowy [[Forest|forest]], the three Jedi engaged in a [[Lightsaber duel|lightsaber duel]]. Lokan wielded a triple-bladed [[Lokan's lightsaber|lightsaber]] with a[^Special-Look-1] [[Color|green]][^Special-Look-AD-2] blade, and had an [[Lokan's apprentice|apprentice]] who[^Special-Look-1] he[^Special-Look-AD-2] believed would one day walk the way of the [[God|gods]] to light the way forward.[^Special-Look-1]
+**Lokan** was a [[Humanoid|humanoid]] [[Jedi]] of the [[Jedi Order]] during the [[Clone Wars]]. At some point, the [[Jedi Grand Council]] dispatched [[Jedi Knight]] [[Anakin Skywalker]] and his [[Padawan]] [[Ahsoka Tano]] to track down Lokan to either [[Prisoner|capture]] or [[Death|kill]] the Jedi. In the ensuing confrontation in a snowy [[Forest|forest]], the three Jedi engaged in a [[Lightsaber duel|lightsaber duel]]. Lokan had an [[Lokan's apprentice|apprentice]] who[^Special-Look-1] he[^Special-Look-AD-2] believed would one day walk the way of the [[God|gods]] to light the way forward.[^Special-Look-1]
+
+Lokan wielded a triple-bladed [[Lokan's lightsaber|lightsaber]] with a [[Color|cyan]] blade.[^Special-Look-1]
 
 ## Behind the scenes
 
-Lokan will appear in [[Ahsoka Season 2|Season Two]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, which will premier on [[January 20]], [[2027]].[^Special-Look-1] He will be portrayed by Andy Lister.[^Getty-3] The character was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] Lokan was first named in an article by [*Esquire*](https://en.wikipedia.org/wiki/Esquire_(magazine%29) released on [[December 1]] later that year, which showed an image of Lister and Anakin Skywalker [actor](https://en.wikipedia.org/wiki/Actor) [[Hayden Christensen]] training their fight choreography with fight coordinator [[Anton Simpson-Tidy]].[^Esquire-5]
+Lokan will appear in [[Ahsoka Season 2|Season Two]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, a live-action television series that is set to premiere on [[Disney+]] on [[January 20]], [[2027]].[^Special-Look-1] He will be portrayed by Andy Lister.[^Getty-3] The character was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] Lokan was first named in an article by [*Esquire*](https://en.wikipedia.org/wiki/Esquire_(magazine%29) released on [[December 1]] later that year, which showed an image of Lister and Anakin Skywalker [actor](https://en.wikipedia.org/wiki/Actor) [[Hayden Christensen]] training their fight choreography with fight coordinator [[Anton Simpson-Tidy]].[^Esquire-5]
 
 ## Appearances
 

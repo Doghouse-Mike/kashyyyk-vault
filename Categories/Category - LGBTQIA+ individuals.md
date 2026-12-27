@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (240)
+## Pages in this category (239)
 
 - [[Ackmena]]
 - [[Adrialla]]
@@ -196,7 +196,6 @@ In other languages
 - [[Odelia]]
 - [[Ora Nem]]
 - [[Orka]]
-- [[Pashma]]
 - [[Pavol]]
 - [[Phel and Sana Starros' father]]
 - [[Pova]]

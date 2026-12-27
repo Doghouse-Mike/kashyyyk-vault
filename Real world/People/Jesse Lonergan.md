@@ -3,8 +3,8 @@ title: "Jesse Lonergan"
 aliases:
   - "Jess Lonergan"
 source: "https://starwars.fandom.com/wiki/Jesse_Lonergan"
-revision: 15889931
-archived: 2026-12-21
+revision: 15910770
+archived: 2026-12-27
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -80,8 +80,8 @@ On [Twitter](https://en.wikipedia.org/wiki/Twitter), prior to the issue's releas
 [^THRA9-4]: [[The High Republic Adventures (2021) 9|*The High Republic Adventures* (2021) 9]]
 [^Quote-5]: Jesse Lonergan ([@jesselonergans](https://twitter.com/jesselonergans)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jesselonergans/status/1470945046186897408) on [[December 15]], [[2021]]): "Thanks! It's pretty thrilling to be in the Star Wars universe!" ([backup link](https://web.archive.org/web/20211215023828/https://twitter.com/jesselonergans/status/1470945046186897408))
 [^Antos-6]: Jesse Lonergan ([@jesselonergans](https://twitter.com/jesselonergans)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jesselonergans/status/1455955753781575683) on [[November 3]], [[2021]]): "Not sure I can show any finished art yet, but here are some layouts I did for @djolder's 8-page story in the Star Wars High Republic Adventures Annual! Thanks to Daniel and @HeatherAntos for making it happen!" ([backup link](https://web.archive.org/web/20211103175122/https://twitter.com/jesselonergans/status/1455955753781575683))
-[^DJOMeet-7]: [Star Wars: The High Republic Adventures Annual 2021 — Jesse Lonergan](https://www.jesselonergan.com/star-wars-the-high-republic-adventures-annual-2021) ([backup link](https://web.archive.org/web/20221017234615/https://www.jesselonergan.com/star-wars-the-high-republic-adventures-annual-2021))
-[^LA-8]: [About Hampshire College (And Directions To Get Here) - HCSSiM](https://hcssim.org/hampshire-college-directions) on [hcssim.org](https://hcssim.org) ([backup link](https://web.archive.org/web/20260829214518/https://hcssim.org/hampshire-college-directions))
+[^DJOMeet-7]: [Star Wars: The High Republic Adventures Annual 2021](https://www.jesselonergan.com/star-wars-the-high-republic-adventures-annual-2021) on Jesse Lonergan's [official website](https://www.jesselonergan.com) ([backup link](https://web.archive.org/web/20221017234615/https://www.jesselonergan.com/star-wars-the-high-republic-adventures-annual-2021))
+[^LA-8]: [About Hampshire College (And Directions To Get Here)](https://hcssim.org/hampshire-college-directions) on [HCSSiM](https://en.wikipedia.org/wiki/Hampshire_College_Summer_Studies_in_Mathematics)'s [official website](https://hcssim.org) ([backup link](https://web.archive.org/web/20260829214518/https://hcssim.org/hampshire-college-directions))
 [^Artbook-9]: *[[The Art of Star Wars - The High Republic - Volume I|The Art of Star Wars: The High Republic: Volume I]]*
 [^Phase-I-10]: [[Star Wars - The High Republic - Chronological Reader's Guide|Every *Star Wars: The High Republic* Book and Comic Series (So Far)]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201215163653/https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series) recorded on December 15, 2020; content not present on [current version](https://www.starwars.com/news/every-star-wars-the-high-republic-book-and-comic-series))
 [^NYCC-Date-11]: [Star Wars: The High Republic Adventures #9 - 2021 NYCC Exclusive](https://web.archive.org/web/20211005105042/https://nycc.idwpublishing.com/products/star-wars-the-high-republic-adventures-9-2021-nycc-exclusive) on [[IDW Publishing]]'s [official website](https://www.idwpublishing.com)  ([original link](https://nycc.idwpublishing.com/products/star-wars-the-high-republic-adventures-9-2021-nycc-exclusive) is obsolete)

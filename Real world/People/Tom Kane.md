@@ -1,8 +1,8 @@
 ---
 title: "Tom Kane"
 source: "https://starwars.fandom.com/wiki/Tom_Kane"
-revision: 15592395
-archived: 2026-12-03
+revision: 15910332
+archived: 2026-12-27
 categories:
   - "[[Category - Actors who have portrayed Boba Fett]]"
   - "[[Category - Actors who have portrayed C-3PO]]"
@@ -143,7 +143,6 @@ On [[December 30]], 2020, Kane's daughter Sam disclosed that her father had suff
 | [[2012]] | [[The Clone Wars - Season Five\|*Star Wars: The Clone Wars* Season Five]] | Narrator, [[Rigosso]], [[Oked]], [[Borkus]], Yoda |
 | *[[Star Wars - Smuggler's Gambit\|Star Wars: Smuggler's Gambit]]* | Lieutenant Kane, Narrator |
 | *[[Kinect Star Wars]]* | Yoda, C-3PO, Naturalist, Imperial Commander |
-| *Star Wars Droids: The Jawa Adventure* | C-3PO |
 | *[[LEGO Star Wars - The Empire Strikes Out\|LEGO Star Wars: The Empire Strikes Out]]* | Narrator, Yoda |
 | [[2013]] | *[[LEGO Star Wars - The Yoda Chronicles\|LEGO Star Wars: The Yoda Chronicles]]* | Narrator, Yoda, [[Qui-Gon Jinn]] |
 | *[[Star Wars Pinball]]* | Yoda, Narrator |

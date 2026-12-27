@@ -37,7 +37,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16,742)
+## Pages in this category (16,744)
 
 - [['Avenger'|"Avenger"]]
 - [['Backdraft'|"Backdraft"]]
@@ -1040,4 +1040,4 @@ In other languages
 - [[Ballard]]
 - [[Ballax]]
 
-*…and 15,742 more — see this note's backlinks.*
+*…and 15,744 more — see this note's backlinks.*

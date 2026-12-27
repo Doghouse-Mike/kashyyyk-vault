@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 9: Outlander, Part 3"
   - "Star Wars: Republic 9: Outlander, Part 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_9"
-revision: 15909438
-archived: 2026-12-25
+revision: 15909685
+archived: 2026-12-27
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"

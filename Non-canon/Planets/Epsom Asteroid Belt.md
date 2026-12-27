@@ -1,8 +1,8 @@
 ---
 title: "Epsom Asteroid Belt"
 source: "https://starwars.fandom.com/wiki/Epsom_Asteroid_Belt"
-revision: 15784287
-archived: 2026-12-02
+revision: 15910099
+archived: 2026-12-27
 categories:
   - "[[Category - Asteroid fields in the Outer Rim Territories]]"
   - "[[Category - Asteroid fields in the Slice]]"
@@ -52,7 +52,7 @@ The Epsom Asteroid Belt was mentioned in "[[Limping Lady (article)|Limping Lady]
 
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First mentioned)
 
 ## Notes and references
 

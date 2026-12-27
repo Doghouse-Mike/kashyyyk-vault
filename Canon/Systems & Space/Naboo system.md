@@ -1,8 +1,8 @@
 ---
 title: "Naboo system"
 source: "https://starwars.fandom.com/wiki/Naboo_system"
-revision: 15821706
-archived: 2026-12-02
+revision: 15910600
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chommell sector locations]]"
@@ -37,19 +37,19 @@ tags:
 > | Region | • [[Mid Rim Territories]][^Ultimate-SW-1]<br>• [[Occlusion Zone]][^Temptation-of-the-Force-2] |
 > | Sector | [[Chommell sector]][^Ultimate-SW-1] |
 > | Grid square | [[Standard Galactic Grid\|O-17]][^TFABG-3] |
-> | Orbiting bodies | • [[Behpour]][^Fry-4]<br>• [[Naboo]][^Ultimate-SW-1]<br>• 4 [[Moon\|moons]]:[^Thrawn-Alliances-5]<br>• [[Ohma-D'un]][^Rise-6]<br>• [[Onoam]][^Leia-7]<br>• [[Veruna]][^VE-8]<br>• [[Rori]][^Nexus-of-Power-9] |
-> | Trade routes | • [[Enarc Run]][^Rise-6]<br>• [[Old Trade Federation Route]][^Rise-6] |
+> | Orbiting bodies | • [[Behpour]][^Fry-4]<br>• [[Naboo]][^Ultimate-SW-1]<br>• [[Ohma-D'un]][^Rise-5]<br>• [[Onoam]][^Leia-6]<br>• [[Veruna]][^VE-7]<br>• [[Rori]][^Nexus-of-Power-8] |
+> | Trade routes | • [[Enarc Run]][^Rise-5]<br>• [[Old Trade Federation Route]][^Rise-5] |
 
 > "*The chair recognizes the senator from the sovereign system of Naboo.*"
 >
 > ―[[Finis Valorum]]
 >
 
-The **Naboo system** was a [[Star system|solar system]] of the [[Chommell sector]], in [[The galaxy|the galaxy]]'s [[Mid Rim Territories|Mid Rim]]. It notably contained the pastoral [[Planet|planet]] of [[Naboo]].[^Ultimate-SW-1] In the last decades of the [[Galactic Republic]], it was represented in the [[Galactic Senate]] by [[Darth Sidious|Sheev Palpatine]],[^Episode-I-10] and then [[Padmé Amidala Naberrie|Padmé Amidala]].[^Episode-II-11]
+The **Naboo system** was a [[Star system|solar system]] of the [[Chommell sector]], in [[The galaxy|the galaxy]]'s [[Mid Rim Territories|Mid Rim]]. It notably contained the pastoral [[Planet|planet]] of [[Naboo]].[^Ultimate-SW-1] In the last decades of the [[Galactic Republic]], it was represented in the [[Galactic Senate]] by [[Darth Sidious|Sheev Palpatine]],[^Episode-I-9] and then [[Padmé Amidala Naberrie|Padmé Amidala]].[^Episode-II-10]
 
 ## Behind the scenes
 
-*[[Rise of the Separatists]]* lists the three moons of Naboo as [[Ohma-D'un]], [[Rori]], and [[Veruna]].[^Rise-6] However, [[Claudia Gray]]'s novel *[[Leia, Princess of Alderaan]]* featured a moon of Naboo called [[Onoam]].[^Leia-7]
+*[[Rise of the Separatists]]* lists the three moons of Naboo as [[Ohma-D'un]], [[Rori]], and [[Veruna]].[^Rise-5] However, [[Claudia Gray]]'s novel *[[Leia, Princess of Alderaan]]* featured a moon of Naboo called [[Onoam]].[^Leia-6]
 
 ## Appearances
 
@@ -88,13 +88,12 @@ The **Naboo system** was a [[Star system|solar system]] of the [[Chommell sector
 [^Temptation-of-the-Force-2]: *[[The High Republic - Temptation of the Force|The High Republic: Temptation of the Force]]*
 [^TFABG-3]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^Fry-4]: A number of [[Canon|canon]] locations that originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity lack specific entries in the "[[Star Systems of the Galaxy]]" appendix, but in the Legends continuity were located in [[Star system|star systems]] that are listed in the appendix with a name different than that location, such as [[Vergesso Prime]]'s location in the [[Lybeya system]]. Per Email from on [[July 31]], [[2025]] — Used with permission, the appendix's author [[Jason Fry]] indicated that the canon locations should be considered to be located in the corresponding canon systems of the same name as the Legends system.
-[^Thrawn-Alliances-5]: *[[Thrawn - Alliances|Thrawn: Alliances]]*
-[^Rise-6]: *[[Rise of the Separatists]]*
-[^Leia-7]: *[[Leia, Princess of Alderaan]]*
-[^VE-8]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^Nexus-of-Power-9]: *[[Nexus of Power]]*
-[^Episode-I-10]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^Episode-II-11]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^Rise-5]: *[[Rise of the Separatists]]*
+[^Leia-6]: *[[Leia, Princess of Alderaan]]*
+[^VE-7]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^Nexus-of-Power-8]: *[[Nexus of Power]]*
+[^Episode-I-9]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+[^Episode-II-10]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 
 In other languages
 
@@ -105,7 +104,7 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Naboo_sistemi)
 
 - Related categories:
-- Battles in the Naboo system
-- Creatures of the Naboo system
-- Naboo system locations
-- Organizations of the Naboo system
+- [[Category - Battles in the Naboo system|Battles in the Naboo system]]
+- [[Category - Creatures of the Naboo system|Creatures of the Naboo system]]
+- [[Category - Naboo system locations|Naboo system locations]]
+- [[Category - Organizations of the Naboo system|Organizations of the Naboo system]]

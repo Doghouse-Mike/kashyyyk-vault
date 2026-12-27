@@ -1,8 +1,8 @@
 ---
 title: "Mission to Kashyyyk (Clone Force 99)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Kashyyyk_(Clone_Force_99)"
-revision: 15816604
-archived: 2026-12-02
+revision: 15910964
+archived: 2026-12-27
 categories:
   - "[[Category - Battles of the occupation of Kashyyyk]]"
   - "[[Category - Canon articles]]"
@@ -29,6 +29,13 @@ The **mission to Kashyyyk** was a skirmish that took place on the [[Planet|plane
 ## Prelude
 
 ### Occupation of Kashyyyk
+
+![Trandoshan mercenaries used incinerator tanks supplied by the Empire to subjugate the planet.|300](https://static.wikia.nocookie.net/starwars/images/5/54/TrandoshanCollaborator-HomeworldsWP.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Trandoshan mercenaries used incinerator tanks supplied by the Empire to subjugate the planet.
+
+Trandoshan mercenaries used incinerator tanks supplied by the Empire to subjugate the planet.
 
 Sometime after its [[Proclamation of the New Order|formation]] at the conclusion of the [[Clone Wars]],[^Episode-III-6] the [[Galactic Empire]] launched a [[Pacification of Kashyyyk|siege]][^Ahsoka-7] and subsequent [[Enslavement of Kashyyyk|occupation]] of the planet of Kashyyyk.[^Tribe-3] The Empire targeted Kashyyyk primarily for its wealth in natural resources and to exploit the native Wookiee population as [[Slavery|slave labor]].[^Land-Sea-and-Air-II-8] In its efforts to make way for industrialization,[^Fallen-Order-9] the Empire enlisted the aid of Trandohsan mercenaries, who were known to have a fierce and ancient rivalry with the Wookiees. Using Imperial-supplied [[AAT Incinerator|incinerator tanks]], which had been modified to fire deadly torrents of fire, the Trandoshan mercenaries begun to deforest large swaths of forest on the planet, often destroying any Wookiee villages that happened to be in the way.[^Tribe-3]
 

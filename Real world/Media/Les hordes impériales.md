@@ -3,8 +3,8 @@ title: "Les hordes impériales"
 aliases:
   - "Les Hordes impériales"
 source: "https://starwars.fandom.com/wiki/Les_hordes_impériales"
-revision: 15809281
-archived: 2026-12-02
+revision: 15910658
+archived: 2026-12-27
 categories:
   - "[[Category - 1994 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -62,5 +62,7 @@ Sentient species
 
 | - [[Slang (species)\|Slang]] (First appearance) - [[Twi'lek - Legends\|Twi'lek]]   - Mutant Twi'lek (First appearance) |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 80|*Casus Belli* 80]]

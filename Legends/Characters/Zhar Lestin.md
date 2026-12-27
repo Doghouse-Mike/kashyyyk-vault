@@ -4,8 +4,8 @@ aliases:
   - "Master Zhar"
   - "Master Zhar Lestin"
 source: "https://starwars.fandom.com/wiki/Zhar_Lestin"
-revision: 15550612
-archived: 2026-12-03
+revision: 15910902
+archived: 2026-12-27
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Jedi Council members]]"
@@ -75,7 +75,7 @@ Zhar survived the [[Attack on Dantooine (Jedi Civil War)|attack on Dantooine]] b
 
 ### Death on Katarr
 
-After the end of the [[Jedi Civil War]], however, Jedi Master [[Atris]] called a [[Conclave at Katarr|council]] on [[Katarr - Legends|Katarr]] at which the most powerful members of the [[Jedi Order - Legends|Jedi Order]] were to attend, including Zhar, Vandar and [[Dorak]].[^Vrook-4] They gathered on the [[Miraluka - Legends|Miraluka]] colony to attempt to find a hidden Sith threat that had been stalking the remnants of the Order in the [[First Jedi Purge]], already thinned dramatically after the war with Revan, Malak, and [[Exar Kun - Legends|Exar Kun]] before them. They were all killed by the very threat that they had gathered to find, along with the Miraluka and all other life on the planet, for [[Darth Nihilus]] could not resist the opportunity to feed on them. Atris had sensed what could happen on Katarr but still didn't warn the Jedi, as she wanted to draw out the Sith; as such she was responsible for their deaths.[^Atris-5]
+After the end of the [[Jedi Civil War]], however, Jedi Master [[Atris]] called a [[Conclave at Katarr|council]] on [[Katarr - Legends|Katarr]] at which the most powerful members of the [[Jedi Order - Legends|Jedi Order]] were to attend, including Zhar, Vandar and [[Dorak]].[^Vrook-4] They gathered on the [[Miraluka - Legends|Miraluka]] colony to attempt to find a hidden Sith threat that had been stalking the remnants of the Order in the [[First Jedi Purge]], already thinned dramatically after the war with Revan, Malak, and [[Exar Kun - Legends|Exar Kun]] before them. They were all killed by the very threat that they had gathered to find, along with the Miraluka and all other life on the planet, for [[Darth Nihilus]] could not resist the opportunity to feed on them. Atris had sensed what could happen on Katarr but still didn't warn the Jedi, as she wanted to draw out the Sith; as such, she was responsible for their deaths.[^Atris-5]
 
 ## Appearances
 

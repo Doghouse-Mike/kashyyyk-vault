@@ -3,8 +3,8 @@ title: "Edcel Bar Gane"
 aliases:
   - "Edcel Bar Gane/Canon"
 source: "https://starwars.fandom.com/wiki/Edcel_Bar_Gane"
-revision: 15897802
-archived: 2026-12-21
+revision: 15910411
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic senators]]"
@@ -102,6 +102,7 @@ The character was voiced by [[Stephen Stanton]] in *[[Star Wars - The Clone Wars
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Edcel_Bar_Gane)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%93%E1%83%A1%E1%83%94%E1%83%9A_%E1%83%91%E1%83%90%E1%83%A0_%E1%83%92%E1%83%94%E1%83%98%E1%83%9C%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A8%E3%83%89%E3%82%BB%E3%83%AB%E3%83%BB%E3%83%90%E3%83%BC%E3%83%BB%E3%82%B2%E3%82%A4%E3%83%B3)
 - [polski](https://www.ossus.pl/biblioteka/Edcel_Bar_Gane)
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%95%D0%B4%D1%81%D0%B5%D0%BB_%D0%91%D0%B0%D1%80-%D2%90%D0%B5%D0%B9%D0%BD)

@@ -19,7 +19,7 @@ Individual air vehicles. For classes and models, see [[Category - Air vehicle mo
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Anakin's flying machines]]
 - [[Bloodskull]]
@@ -37,6 +37,7 @@ Individual air vehicles. For classes and models, see [[Category - Air vehicle mo
 - [[Lillia]]
 - [[Minnow Hawk]]
 - [[OB-CPO]]
+- [[Para-wing glider - Canon|Para-wing glider/Canon]]
 - [[Unidentified maintenance wagon]]
 - [[Unidentified transport (Siroc's rival)]]
 - [[Unidentified transport (Siroc)]]

@@ -4,8 +4,8 @@ aliases:
   - "Pathfinders 1"
   - "The High Republic Adventures: Pathfinders 1"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_1"
-revision: 15779199
-archived: 2026-12-03
+revision: 15911016
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -77,7 +77,7 @@ Solicitation cover by Jake Bartok
 
 Characters
 
-| - [[Anula]] (First appearance) - [[Petro Arglass]] (First appearance) - [[Bekell]] (First appearance) - [[Filson Bood]] (First appearance) - [[Atticus Cale]] (Appears as a corpse) - [[Exoh]] (First appearance) - [[EX-32]] (First appearance) - [[Ezal]] (First appearance) - [[Vix Fonnick]] (Cover only) - [[Harby]] (First appearance) - [[Septimo Lek]] (First appearance) - [[Morla]] (First appearance) - [[Pol]] (First appearance) - [[Talik]] (First appearance) - [[Temesh]] (First appearance) |
+| - [[Anula]] (First appearance) - [[Petro Arglass]] (First appearance) - [[Bekell]] (First appearance) - [[Filson Bood]] (First appearance) - [[Atticus Cale]] (Appears as a corpse) - [[Exoh]] (First appearance) - [[EX-32]] (First appearance) - [[EX-78]] (First appearance) - [[Ezal]] (First appearance) - [[Vix Fonnick]] (Cover only) - [[Harby]] (First appearance) - [[Septimo Lek]] (First appearance) - [[Morla]] (First appearance) - [[Pol]] (First appearance) - [[Talik]] (First appearance) - [[Temesh]] (First appearance) |
 | --- |
 
 Organisms
@@ -102,7 +102,7 @@ Locations
 
 Organizations and titles
 
-| - [[Aide]]   - [[Chief Aide]] - [[Galactic Republic]]   - [[Office of the Frontier]] (Mentioned only)     - Proctor (First appearance) (Appears in hologram)   - [[Republic Pathfinder]]     - [[Communications team]]     - [[Outer Rim Exploration Team]]       - Pathfinder team (Lightbringer) (First appearance) - [[General]] - Jagoth Dominion (First appearance) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Master]]   - [[Pathfinder Jedi]] |
+| - [[Aide]]   - [[Chief Aide]] - [[Galactic Republic]]   - [[Office of the Frontier]] (Mentioned only)     - Proctor (First appearance) (Appears in hologram)   - [[Republic Pathfinder]]     - [[Communications team]]     - [[Outer Rim Exploration Team]]       - Pathfinder team (Lightbringer) (First appearance) - [[General]] - Jagothian Dominion (First appearance) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Master]]   - [[Pathfinder Jedi]] |
 | --- |
 
 Sentient species

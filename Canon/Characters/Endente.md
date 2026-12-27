@@ -1,8 +1,8 @@
 ---
 title: "Endente"
 source: "https://starwars.fandom.com/wiki/Endente"
-revision: 15459991
-archived: 2026-12-02
+revision: 15910454
+archived: 2026-12-27
 categories:
   - "[[Category - Arms dealers]]"
   - "[[Category - Canon articles]]"
@@ -68,3 +68,4 @@ Endente first appeared in an unfinished episode of *[[Star Wars - The Clone Wars
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Endente)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%9C%E1%83%93%E1%83%94%E1%83%9C%E1%83%A2%E1%83%98)

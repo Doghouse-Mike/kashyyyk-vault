@@ -6,8 +6,8 @@ aliases:
   - "Amaxine space station"
   - "Amaxine station"
 source: "https://starwars.fandom.com/wiki/Amaxine_Space_Station"
-revision: 15884950
-archived: 2026-12-02
+revision: 15910552
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire space stations]]"
@@ -69,7 +69,7 @@ The **Amaxine Space Station**, also known as the **Amaxine Station**, was an anc
 
 The overgrown environment of the Amaxine Space Station's interior
 
-The Amaxine Space Station[^Aphra-30-9] was an ancient [[Space station|space station]] in [[The galaxy|the galaxy]][^ITD-2] that consisted of a central sphere encircled by a number of rings.[^The-Rise-of-Kylo-Ren-1-1] It was located in a [[Amaxine Station system|star system]] where it orbited a [[Unidentified star (Amaxine station)|dying]] [[Star|star]].[^ITD-2] The station had several [[Amaxine transport pod|hyperdrive pods]] that would travel through hyperspace to a predetermined location.[^OotS-10]
+The Amaxine Space Station[^Aphra-30-9] was an ancient [[Space station|space station]] in [[The galaxy|the galaxy]][^ITD-2] that consisted of a central sphere encircled by a number of rings.[^The-Rise-of-Kylo-Ren-1-1] It was located in a [[Amaxine Station system|star system]] where it orbited a [[Unidentified star (Amaxine station)|dying]] [[Star|star]]. The station had at least two docking bays,[^ITD-2] and several [[Amaxine transport pod|hyperdrive pods]] that would travel through hyperspace to a predetermined location.[^OotS-10]
 
 ## Role
 

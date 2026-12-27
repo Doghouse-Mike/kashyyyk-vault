@@ -1,6 +1,6 @@
 ---
 planet: "[[Zoma V]]"
-continuity: "Legends"
+continuity: "Non-canon"
 region:
   - "[[Outer Rim Territories - Legends]]"
   - "[[The Slice - Legends]]"
@@ -27,7 +27,7 @@ generated_by: "cheatsheets.py"
 tags:
   - cheatsheet
 ---
-*Legends* · [[Zoma V|Full article]]
+*Non-canon* · [[Zoma V|Full article]]
 
 > [!abstract] Location
 > **Grid square:** S-17  

@@ -3,8 +3,8 @@ title: "Walt Simonson"
 aliases:
   - "Walter Simonson"
 source: "https://starwars.fandom.com/wiki/Walt_Simonson"
-revision: 15891304
-archived: 2026-12-21
+revision: 15910136
+archived: 2026-12-27
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Comic book cover artists]]"
@@ -25,11 +25,9 @@ tags:
 > | Occupation | • Writer<br>• Artist |
 > | Companies | [[Marvel Comics]] |
 
-**Walter "Walt" Simonson** (born [[September 2]], [[1940s#1946|1946]])[^John-Jackson-Miller-1] is a comic book creator who was a regular penciller, writer, and cover artist for the [[Star Wars (1977)|*Marvel Star Wars*]] series of comics. Simonson's early professional work was for [DC Comics](https://en.wikipedia.org/wiki/DC_Comics), illustrating war stories in the early 1970s. Soon after, he and writer [[Archie Goodwin]] co-created the critically acclaimed [*Manhunter*](https://en.wikipedia.org/wiki/Manhunter_(comics%29) backup feature in [*Detective Comics*](https://en.wikipedia.org/wiki/Detective_Comics).
+**Walter "Walt" Simonson** (born [[September 2]], [[1940s#1946|1946]])[^John-Jackson-Miller-1] is a comic book creator who was a regular penciller, writer, and cover artist for the [[Star Wars (1977)|*Marvel Star Wars*]] series of comics.
 
-Before he became the regular penciller on [[Star Wars]], he worked on a single issue with Goodwin and they co-created the fan favorite character, [[Beilert Valance - Legends|Beilert Valance]] in [[Star Wars (1977) 16|*The Hunter*]]. In [[1981]] he took over the pencilling chores on a regular basis, and this time working with writer [[David Michelinie]] developed such characters as [[Lumiya|Shira Brie]] and [[Plif - Legends|Plif]] and concepts like the [[Talking bomb|talking bomb]].
-
-The character [[Wald (pilot)|Wald]], created by Simonson for [[Star Wars (1977) 60|*Marvel Star Wars #60*]], is remarkably similar to him.
+Before he became the regular penciller on [[Star Wars]], he worked on a single issue with Goodwin and they co-created the character, [[Beilert Valance - Legends|Beilert Valance]] in [[Star Wars (1977) 16|*The Hunter*]]. In [[1981]] he took over the pencilling on a regular basis, and this time working with writer [[David Michelinie]] developed such characters as [[Lumiya|Shira Brie]] and [[Plif - Legends|Plif]] and concepts like the [[Talking bomb|talking bomb]].
 
 ## Works
 

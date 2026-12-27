@@ -1,8 +1,8 @@
 ---
 title: "Rescue from Jabba's Palace (World of Reading)"
 source: "https://starwars.fandom.com/wiki/Rescue_from_Jabba's_Palace_(World_of_Reading)"
-revision: 15582577
-archived: 2026-12-03
+revision: 15909915
+archived: 2026-12-27
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Adaptations that need plot summary]]"
@@ -140,6 +140,7 @@ Miscellanea
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Rescue_from_Jabba%27s_Palace)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A0%E1%83%A9%E1%83%94%E1%83%9C%E1%83%90_%E1%83%AF%E1%83%90%E1%83%91%E1%83%90%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%98%E1%83%93%E1%83%90%E1%83%9C_(World_of_Reading%29)
+- [Deutsch](https://www.jedipedia.net/wiki/Rescue_from_Jabba%E2%80%99s_Palace)
+- [français](https://starwars.fandom.com/fr/wiki/Rescue_from_Jabba%27s_Palace)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AE%E1%83%A1%E1%83%9C%E1%83%90_%E1%83%AF%E1%83%90%E1%83%91%E1%83%90%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%AE%E1%83%9A%E1%83%98%E1%83%93%E1%83%90%E1%83%9C_(World_of_Reading%29)
 - [polski](https://www.ossus.pl/biblioteka/Rescue_from_Jabba%27s_Palace)

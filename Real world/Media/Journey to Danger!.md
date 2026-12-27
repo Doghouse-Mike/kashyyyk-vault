@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: My First Comic Journey to Danger!"
   - "Star Wars: My First Comic Reader 1"
 source: "https://starwars.fandom.com/wiki/Journey_to_Danger!"
-revision: 15833844
-archived: 2026-12-02
+revision: 15909719
+archived: 2026-12-27
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"

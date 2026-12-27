@@ -1,8 +1,8 @@
 ---
 title: "Dark Tree"
 source: "https://starwars.fandom.com/wiki/Dark_Tree"
-revision: 15909074
-archived: 2026-12-25
+revision: 15910704
+archived: 2026-12-27
 categories:
   - "[[Category - Dark Force Temple locations]]"
   - "[[Category - Individual trees]]"
@@ -27,9 +27,9 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Sith - Legends\|Sith]][^MOTS-1]<br>• [[Prophets of the Dark Side]][^Ascension-2] |
 
-The **Dark Tree** was an outpost of the [[Dark Force Temple]] on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]],[^MOTS-1] once under the control of the [[Prophets of the Dark Side]], a group of [[Sith - Legends|Sith]] [[Sith cultist - Legends|cultists]] who followed the [[Dark Force]] [[Sith cult - Legends|cult]].[^Ascension-2] Built inside of a giant [[Tree - Legends|tree]] in the [[Swamp - Legends|swamp]],[^MOTS-1] within the wide influence of the [[Sith temple - Legends|Sith temple's]] [[Vergence - Legends|power]],[^Ascension-2] the outpost housed a [[Stone - Legends|stone]] room that protected a passage to the temple's gates. At the tree's base, two [[Unidentified Sith statues|Sith statues]] and a [[The Force - Legends|Force]] [[Force-sensitive - Legends|sensitivity-testing]] lock protected the outpost's entrance.[^MOTS-1]
+The **Dark Tree** was an outpost of the [[Dark Force Temple]] on the [[Planet - Legends|planet]] [[Dromund Kaas - Legends|Dromund Kaas]],[^MOTS-1] once under the control of the [[Prophets of the Dark Side]], followers of the [[Dark Force]] [[Sith cult - Legends|cult]].[^Ascension-2] Built inside a giant [[Tree - Legends|tree]] in a [[Swamp - Legends|swamp]],[^MOTS-1] within the influence of the [[Sith temple - Legends|Sith temple's]] [[Vergence - Legends|power]],[^Ascension-2] the outpost housed a [[Stone - Legends|stone]] room that protected a passage to the temple's gates. At the tree's base, two [[Unidentified Sith statues|Sith statues]] and a [[Force-sensitive - Legends|Force sensitivity–testing]] lock protected the outpost's entrance.[^MOTS-1]
 
-In [[10 ABY - Legends|10 ABY]],[^Date-3] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] [[Mission to Dromund Kaas (New Republic)|explored]] the Sith world, looking for her friend and fellow Jedi [[Kyle Katarn]], and she encountered the Dark Tree and passed through its entrance test.[^MOTS-1] Fueled by the dark nexus of the temple,[^Ascension-2] [[Dark Mara]], a twisted manifestation of the [[Dark side of the Force - Legends|dark side]], [[Lightsaber combat - Legends|attacked]] her. Jade defeated her dark double in a [[Lightsaber duel - Legends|duel]] using her [[Mara Jade's second lightsaber|lightsaber]], and the Dark Tree revealed its secret passage.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^Date-3] the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] [[Mission to Dromund Kaas (New Republic)|explored]] the Sith world in search of fellow Jedi [[Kyle Katarn]], and she encountered the Dark Tree and passed through its entrance test.[^MOTS-1] Fueled by the dark nexus of the temple,[^Ascension-2] [[Dark Mara]], a twisted manifestation of the [[Dark side of the Force - Legends|dark side]], [[Lightsaber combat - Legends|attacked]] her. Jade defeated her dark double in a [[Lightsaber duel - Legends|duel]] using her [[Mara Jade's second lightsaber|lightsaber]], and the Dark Tree revealed its secret passage.[^MOTS-1]
 
 ## Behind the scenes
 

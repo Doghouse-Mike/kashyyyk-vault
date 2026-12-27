@@ -1,8 +1,8 @@
 ---
 title: "Petro (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Petro_(disambiguation)"
-revision: 15477323
-archived: 2026-12-02
+revision: 15911017
+archived: 2026-12-27
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -17,7 +17,7 @@ Petro, a Jedi Initiate
 ## Canon
 
 - **[[Petro]]**, a [[Jedi Initiate|Jedi youngling]] during the [[Clone Wars]]
-- **[[Petro Arglass]]**, a [[General|general]] who served in the Jagoth Dominion
+- **[[Petro Arglass]]**, a [[General|general]] who served in the Jagothian Dominion
 
 ## Legends
 

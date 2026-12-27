@@ -3,11 +3,11 @@ title: "Category:Manuals and instruction guides"
 aliases:
   - "Category:Manuals and instruction guides"
 source: "https://starwars.fandom.com/wiki/Category:Manuals_and_instruction_guides"
-revision: 10663775
-archived: 2026-12-22
+revision: 15909764
+archived: 2026-12-27
 categories:
-  - "[[Category - Books]]"
   - "[[Category - Documents]]"
+  - "[[Category - In-universe guides and reference books]]"
 kind: "Media"
 tags:
   - fandom/starwars

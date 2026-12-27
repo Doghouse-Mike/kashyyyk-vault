@@ -5,8 +5,8 @@ aliases:
   - "Florn (planet)"
   - "Tinatorn"
 source: "https://starwars.fandom.com/wiki/Florn/Legends"
-revision: 15909522
-archived: 2026-12-25
+revision: 15909892
+archived: 2026-12-27
 categories:
   - "[[Category - Darth Revan's Sith Empire planets]]"
   - "[[Category - Jungle planets]]"
@@ -82,16 +82,33 @@ The planet was located in the [[Outer Rim Territories - Legends|Outer Rim]]. The
 
 - *[[The Essential Guide to Characters]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [Dice Ibegon](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/diceibegon.gif) ([backup link](https://web.archive.org/web/20220802101824/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/diceibegon.gif))
+- *[[The Star Wars Trilogy Scrapbook - The Galactic Empire|The Star Wars Trilogy Scrapbook: The Galactic Empire]]*
+- *[[Star Wars Chronicles]]*
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Jabba's Palace Limited]]* Card: [Florn Lamproid](https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/flornlamproid.gif) ([backup link](https://web.archive.org/web/20220801202351/https://res.starwarsccg.org/cardlists/images/starwars/JabbasPalace-Light/large/flornlamproid.gif))
 - *[[Star Wars Encyclopedia]]*
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
-- *[[The New Essential Guide to Alien Species]]*
+- ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest)
+
+   [[Star Wars - The Power of the Force (1995 toy line)|*Star Wars: The Power of the Force* (1995)]] (Pack: [Lak Sivrak](https://www.rebelscum.com/POTF2laksivrak.asp))  ([backup link](https://web.archive.org/web/20190926185239/https://www.rebelscum.com/POTF2laksivrak.asp))
+- [[The Official Star Wars Fact File 22|*The Official Star Wars Fact File* 22]] CAN 1-6: Mos Eisley Cantina Characters
+- [[Cantina Roll-Call - Shedding Light on Some Alien Aliases|Cantina Roll-Call: Shedding Light on Some Alien Aliases]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20060529045036/https://www.starwars.com/episode-iv/bts/article/f20030502/index.html)) ([original site](https://www.starwars.com/episode-iv/bts/article/f20030502/index.html) is defunct)
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+- *[[The New Essential Guide to Alien Species]]* (First pictured)
 - *[[The Complete Star Wars Encyclopedia]]*
+- *[[Star Wars - The Legacy Collection|Star Wars: The Legacy Collection]]* (Pack: [#37: Trinto Duaba & Dice Ibegon](https://www.rebelscum.com/TLC37trintodice.asp))  ([backup link](https://web.archive.org/web/20190906171731/https://www.rebelscum.com/TLC37trintodice.asp))
 - *[[The Essential Atlas]]*
+- [The Secret History and Continuing Adventures of *Star Wars: The Essential Atlas*](https://web.archive.org/web/20090902035640/https://www.starwars.com/vault/books/atlasbts20080831/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/atlasbts20080831/index.html) is defunct)
 - [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
+- *[[Star Wars - Head-to-Head Tag Teams|Star Wars: Head-to-Head Tag Teams]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Ibegon, Dice](https://web.archive.org/web/20100918105618/http://starwars.com/databank/character/diceibegon/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/diceibegon/index.html) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
+- *[[The Essential Reader's Companion]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
+- *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]*
+- [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 ## Notes and references
 
@@ -99,6 +116,12 @@ The planet was located in the [[Outer Rim Territories - Legends|Outer Rim]]. The
 [^Xim-Week-2]: [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
 [^TEA-3]: *[[The Essential Atlas]]*
 [^BoS-4]: *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
+
+## External links
+
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Endnotes for Star Wars: Book of Sith (part 1)](https://web.archive.org/web/20120514170645/https://blogs.starwars.com/danwallace/223) — [[Daniel Wallace]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/danwallace/223) is defunct)
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Tomi Skaak"
 source: "https://starwars.fandom.com/wiki/Tomi_Skaak"
-revision: 15821818
-archived: 2026-12-03
+revision: 15909747
+archived: 2026-12-27
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Humans]]"
@@ -46,7 +46,7 @@ tags:
 > ―Boss Nass, to a spacer
 >
 
-Following the [[Battle of Yavin - Legends|Battle of Yavin]], Tomi Skaak had become a leader of the Skaak Tippers,[^SWG-RtGAsbtST-2] a criminal group of [[Slicer - Legends|slicers]] and [[Information broker - Legends|information brokers]] active on [[Naboo - Legends|Naboo]].[^CDHZ-3] Tomi Skaak operated from a [[Skaak Tipper Bunker|bunker]] in the [[Lasay Swamp]].[^SWG-RtGAsbtST-2] In [[1 ABY - Legends|1 ABY]],[^SWG-timeline-1] Tomi Skaak's group had stolen a valuable [[Gungan - Legends|Gungan]] artifact. [[Boss - Legends|Boss]] [[Rugor Nass - Legends|Rugor Nass]] then sent a [[Spacer - Legends|spacer]] to the Skaak Tipper bunker in order to retrieve the Gungan artifact. Several Skaak Tippers, including Tomi Skaak were killed during the assault. The spacer later recovered the artifact from [[Dee Skaak]] in the [[Skaak Tipper Cave]].[^SWG-RtGAsbtST-2]
+Following the [[Battle of Yavin - Legends|Battle of Yavin]], Tomi Skaak had become a leader of the Skaak Tippers,[^SWG-RtGAsbtST-2] a criminal group of [[Slicer - Legends|slicers]] and [[Information broker - Legends|information brokers]] active on [[Naboo - Legends|Naboo]].[^CDHZ-3] Skaak operated from a [[Skaak Tipper Bunker|bunker]] in the [[Lasay Swamp]].[^SWG-RtGAsbtST-2] In [[1 ABY - Legends|1 ABY]],[^SWG-timeline-1] Tomi Skaak's group had stolen a valuable [[Gungan - Legends|Gungan]] artifact. [[Boss - Legends|Boss]] [[Rugor Nass - Legends|Rugor Nass]] then sent a [[Spacer - Legends|spacer]] to the Skaak Tipper bunker in order to retrieve the Gungan artifact. Several Skaak Tippers, including Tomi Skaak were killed during the assault. The spacer later recovered the artifact from [[Dee Skaak]] in the [[Skaak Tipper Cave]].[^SWG-RtGAsbtST-2]
 
 ## Behind the scenes
 

@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Republic: Blast Radius"
   - "Star Wars: Republic 53: Blast Radius"
 source: "https://starwars.fandom.com/wiki/Republic_53"
-revision: 15905018
-archived: 2026-12-21
+revision: 15910035
+archived: 2026-12-27
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -68,6 +68,7 @@ Full cover art
 - *[[Star Wars - Clone Wars Volume 2 - Victories and Sacrifices|Star Wars: Clone Wars Volume 2: Victories and Sacrifices]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

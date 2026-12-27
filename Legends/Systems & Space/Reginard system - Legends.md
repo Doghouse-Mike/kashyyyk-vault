@@ -3,8 +3,8 @@ title: "Reginard system/Legends"
 aliases:
   - "Reginard system/Legends"
 source: "https://starwars.fandom.com/wiki/Reginard_system/Legends"
-revision: 15789987
-archived: 2026-12-02
+revision: 15910131
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
@@ -42,14 +42,14 @@ The **Reginard system** in the [[Pakuuni sector - Legends|Pakuuni sector]] in th
 
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First appearance)
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Death by Triflexia]]" — [[Challenge 76|*Challenge* 76]] ([[List of unlicensed sources|Unlicensed]])
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[The Essential Atlas]]* (First [[Canon|canonically]] mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

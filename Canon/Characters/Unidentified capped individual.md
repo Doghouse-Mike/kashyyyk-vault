@@ -1,8 +1,8 @@
 ---
 title: "Unidentified capped individual"
 source: "https://starwars.fandom.com/wiki/Unidentified_capped_individual"
-revision: 15474347
-archived: 2026-12-03
+revision: 15911056
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -14,7 +14,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Unidentified capped individual
-> ![Bluecapperson|250](https://static.wikia.nocookie.net/starwars/images/f/f6/Bluecapperson.jpg/revision/latest/scale-to-width-down/800)
+> ![CappedIndividual-THRAEchoesFear2|250](https://static.wikia.nocookie.net/starwars/images/b/b1/CappedIndividual-THRAEchoesFear2.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

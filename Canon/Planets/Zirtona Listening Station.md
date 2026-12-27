@@ -5,8 +5,8 @@ aliases:
   - "Zirtona listening post"
   - "Zirtona listening station"
 source: "https://starwars.fandom.com/wiki/Zirtona_Listening_Station"
-revision: 15769765
-archived: 2026-12-02
+revision: 15911040
+archived: 2026-12-27
 categories:
   - "[[Category - Asteroids in the Outer Rim Territories]]"
   - "[[Category - Canon articles]]"
@@ -26,7 +26,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Zirtona Listening Station
-> ![Zirtona|250](https://static.wikia.nocookie.net/starwars/images/f/f2/Zirtona.png/revision/latest/scale-to-width-down/800)
+> ![ZirtonaListeningStation-THRAPathfinders4|250](https://static.wikia.nocookie.net/starwars/images/8/80/ZirtonaListeningStation-THRAPathfinders4.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

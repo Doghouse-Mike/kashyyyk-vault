@@ -1,8 +1,8 @@
 ---
 title: "Reginard"
 source: "https://starwars.fandom.com/wiki/Reginard"
-revision: 15789985
-archived: 2026-12-02
+revision: 15910130
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
@@ -49,19 +49,20 @@ Reginard was an uninhabited [[Planet - Legends|planet]] of forests-and-oceans in
 
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Chessa's Doom]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]] (First [[Canon|canonical]] appearance)
+   "[[Chessa's Doom]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]] (First [[Canon|canonically]] mentioned)
 
 ### Non-canon appearances
 
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First appearance)
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Death by Triflexia]]" — [[Challenge 76|*Challenge* 76]] ([[List of unlicensed sources|Unlicensed]])
 
 ## Sources
 
+- *[[The Essential Atlas]]*
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references

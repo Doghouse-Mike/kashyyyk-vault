@@ -7,11 +7,11 @@ aliases:
   - "Pod-racing"
   - "Podraces"
 source: "https://starwars.fandom.com/wiki/Podracing/Legends"
-revision: 15885748
-archived: 2026-12-21
+revision: 15911054
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
-  - "[[Category - Racing sports]]"
+  - "[[Category - Podracing]]"
 counterpart: "[[Podracing]]"
 continuity: "Legends"
 kind: "Culture"

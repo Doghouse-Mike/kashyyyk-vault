@@ -3,8 +3,8 @@ title: "Legacy (2013) 9"
 aliases:
   - "Star Wars: Legacy Volume 2 9"
 source: "https://starwars.fandom.com/wiki/Legacy_(2013)_9"
-revision: 15831183
-archived: 2026-12-02
+revision: 15910087
+archived: 2026-12-27
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends media]]"
@@ -68,6 +68,7 @@ Cover art
 
 - *[[Star Wars - Legacy Volume II Book 2—Outcasts of the Broken Ring|Star Wars: Legacy Volume II Book 2—Outcasts of the Broken Ring]]*
 - *[[Star Wars Legends Epic Collection - Legacy Vol. 4|Star Wars Legends Epic Collection: Legacy Vol. 4]]*
+- *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]*
 
 ## Appearances
 

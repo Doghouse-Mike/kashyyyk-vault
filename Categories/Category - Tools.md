@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (273)
+## Pages in this category (276)
 
 - [[Adze]]
 - [[Aeromagnifier]]
@@ -166,6 +166,7 @@ In other languages
 - [[Lifter winch]]
 - [[Light pen - Legends|Light pen/Legends]]
 - [[Lightsaber stand]]
+- [[Lotho Junker omnislug]]
 - [[Lubricant gun]]
 - [[Macrosander]]
 - [[Maghook]]
@@ -192,8 +193,10 @@ In other languages
 - [[Mon Calamari hex-clamp]]
 - [[Moobian torsion valve - Legends|Moobian torsion valve/Legends]]
 - [[Nanopincer]]
+- [[Novic patellar]]
 - [[Odometer]]
 - [[Old-style bread oven - Legends|Old-style bread oven/Legends]]
+- [[Omnislug]]
 - [[Osteo fragmenter]]
 - [[Painting stick]]
 - [[PCW-876]]

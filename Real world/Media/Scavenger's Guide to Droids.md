@@ -1,8 +1,8 @@
 ---
 title: "Scavenger's Guide to Droids"
 source: "https://starwars.fandom.com/wiki/Scavenger's_Guide_to_Droids"
-revision: 15890233
-archived: 2026-12-21
+revision: 15910775
+archived: 2026-12-27
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -73,7 +73,7 @@ Droid models
 
 Locations
 
-| - [[Baarstal]] - [[Inner Rim - Legends\|Inner Rim]]   - [[Mechis III - Legends\|Mechis III]]     - [[Mechis City]]   - [[Telti - Legends\|Telti]]     - Dome 01 - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Elshandruu Pica]]   - [[Katchan]] - [[Raxus Prime - Legends\|Raxus Prime]] (Mentioned only) - [[Thuna III]] - [[U-One]] |
+| - [[Baarstal]] - [[Inner Rim - Legends\|Inner Rim]]   - [[Mechis III - Legends\|Mechis III]]     - [[Mechis City]]   - [[Telti - Legends\|Telti]]     - Dome 01 - [[Laman]] (First mentioned) - [[Outer Rim Territories - Legends\|Outer Rim Territories]]   - [[Elshandruu Pica]]   - [[Katchan]] - [[Raxus Prime - Legends\|Raxus Prime]] (Mentioned only) - [[Thuna III]] - [[U-One]] |
 | --- |
 
 Organizations and titles

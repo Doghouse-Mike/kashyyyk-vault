@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 3"
 aliases:
   - "Pathfinders 3"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_3"
-revision: 15908337
-archived: 2026-12-25
+revision: 15910427
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -80,7 +80,7 @@ Characters
 
 Organisms
 
-| - [[Plant]] |
+| - Microspore (First mentioned) - [[Plant]] |
 | --- |
 
 Droid models
@@ -100,7 +100,7 @@ Locations
 
 Organizations and titles
 
-| - [[Galactic Republic]]   - [[Communications team]]   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - Pathfinder team - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
+| - [[Galactic Republic]]   - [[Communications team]]   - [[Environmental science team]] (First appearance) (First identified as environmantal science team)     - [[Environmental science team (Bathoris)]] (First appearance)   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - Pathfinder team - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
 | --- |
 
 Sentient species

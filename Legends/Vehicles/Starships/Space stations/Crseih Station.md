@@ -4,17 +4,18 @@ aliases:
   - "Asylum Station"
   - "Crseih Research Station"
 source: "https://starwars.fandom.com/wiki/Crseih_Station"
-revision: 15763199
-archived: 2026-12-02
+revision: 15909585
+archived: 2026-12-27
 categories:
   - "[[Category - Asteroid bases]]"
-  - "[[Category - Asteroids in the Outer Rim Territories]]"
-  - "[[Category - Asteroids in the Slice]]"
   - "[[Category - Empire Reborn astronomical objects]]"
   - "[[Category - Galactic Empire scientific facilities]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
+  - "[[Category - Mobile space stations]]"
   - "[[Category - Pakuuni sector locations]]"
+  - "[[Category - Planetoids in the Outer Rim Territories]]"
+  - "[[Category - Planetoids in the Slice]]"
   - "[[Category - Prison stations]]"
   - "[[Category - Space stations in the Outer Rim Territories]]"
   - "[[Category - Space stations in the Slice]]"
@@ -57,7 +58,7 @@ tags:
 > | Affiliation | [[Empire Reborn]] |
 > | Present for battles/events | [[Confrontation on Crseih Station]] |
 
-**Crseih Station** was an [[Outer Rim Territories - Legends|Outer Rim]] [[Asteroid - Legends|asteroid]] [[Prison - Legends|prison]] of the [[Galactic Empire - Legends|Galactic Empire]], also known as **Asylum Station** and **Crseih Research Station**. It was run by [[Procurator of Justice]] [[Hethrir]], who used it as a research center for experiments that tested the limits of [[Realspace - Legends|realspace]], [[Hyperspace - Legends|hyperspace]], and [[Otherspace|otherspace]].
+**Crseih Station** was an [[Outer Rim Territories - Legends|Outer Rim]] [[Asteroid - Legends|asteroid]] [[Prison - Legends|prison]] of the [[Galactic Empire - Legends|Galactic Empire]], also known as **Crseih Research Station**, **Crseih**, **Asylum Station**, and **Asylum**. It was run by [[Procurator of Justice]] [[Hethrir]], who used it as a research center for experiments that tested the limits of [[Realspace - Legends|realspace]], [[Hyperspace - Legends|hyperspace]], and [[Otherspace|otherspace]].
 
 ## Construction
 
@@ -75,7 +76,7 @@ Waru could heal people by feeding them some of the Force energy he had collected
 
 Thus, due to this, and as Crseih Station became a free trading spot and a slave market, religious worshipers began flocking to Crseih to seek healing at the Altar of Waru. Eventually, this reached [[Jedi Master - Legends|Jedi Master]] [[Luke Skywalker - Legends|Luke Skywalker]] who decided to investigate and left for Crseih with [[Han Solo - Legends|Han Solo]] and [[C-3PO - Legends|C-3PO]]. Later, Hethrir kidnapped the [[The Force - Legends|Force]]-strong children of [[New Republic - Legends|New Republic]] [[Chief of State (New Republic) - Legends|Chief of State]] [[Leia Organa Solo - Legends|Leia Organa Solo]] and decided to sacrifice [[Anakin Solo]] - the youngest and yet the strongest in the Force - to Waru in exchange for his help.
 
-![One of 's on Crseih Station|145](https://static.wikia.nocookie.net/starwars/images/a/af/Crystal_soldier.jpg/revision/latest/scale-to-width-down/800)
+![One of 's on Crseih Station|200](https://static.wikia.nocookie.net/starwars/images/a/af/Crystal_soldier.jpg/revision/latest/scale-to-width-down/800)
 
 One of [[Hethrir]]'s [[Empire Youth]] on Crseih Station
 
@@ -91,12 +92,26 @@ Crseih Station's hyperdrive was quickly reactivated and made a quick jump into h
 
 ## Sources
 
-- [[Star Wars Galaxy Magazine 1|*Star Wars Galaxy Magazine* 1]]
+- ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
+
+   "[[A Book Excerpt|A Book Excerpt: *The Crystal Star*]]" — [[Star Wars Galaxy Magazine 1|*Star Wars Galaxy Magazine* 1]] (First mentioned)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 24|*Star Wars Insider* 24]] (Indirect mention only)
 - *[[The Essential Guide to Characters]]*
 - *[[Star Wars Gamemaster Screen, Revised]]*
+- *[[Star Wars Encyclopedia]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- [[The Official Star Wars Fact File 110|*The Official Star Wars Fact File* 110]] SOL 27-30: Han Solo
 - *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
+- *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]* (Indirect mention only)
+- *[[The Essential Reader's Companion]]*
+- [[Star Wars Year by Year - A Visual Chronicle (updated edition)|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]] (Indirect mention only)
+- *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]* (Indirect mention only)
+- *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]* (Indirect mention only)
 
 ## Notes and references
 

@@ -8,8 +8,8 @@ aliases:
   - "Star Wars: Republic 27: Starcrash"
   - "Starcrash"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_27"
-revision: 14782253
-archived: 2026-12-03
+revision: 15909705
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -76,6 +76,7 @@ Cover art
 
 - *[[Star Wars Omnibus - Menace Revealed|Star Wars Omnibus: Menace Revealed]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

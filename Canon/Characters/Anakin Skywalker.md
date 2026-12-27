@@ -28,8 +28,8 @@ aliases:
   - "Vadar"
   - "Vader"
 source: "https://starwars.fandom.com/wiki/Anakin_Skywalker"
-revision: 15908013
-archived: 2026-12-25
+revision: 15910785
+archived: 2026-12-27
 categories:
   - "[[Category - 7th Sky Corps personnel]]"
   - "[[Category - Aces]]"
@@ -493,7 +493,7 @@ However, Kenobi noticed his Padawan was blinded by a need for victory, telling h
 > ―Padmé Amidala and Anakin Skywalker
 >
 
-![Skywalker was tasked with protecting Senator Amidala, whom he had not seen in a decade, an experience he described as intoxicating.|294](https://static.wikia.nocookie.net/starwars/images/1/19/Anakin_Padme_Reunite.png/revision/latest/scale-to-width-down/800)
+![Skywalker was tasked with protecting Senator Amidala, whom he had not seen in a decade, an experience he described as intoxicating.|300](https://static.wikia.nocookie.net/starwars/images/1/19/Anakin_Padme_Reunite.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Skywalker was tasked with protecting Senator Amidala, whom he had not seen in a decade, an experience he described as intoxicating.
@@ -504,9 +504,12 @@ Ten years after the Battle of Naboo in [[22 BBY]],[^Timelines-2] as the [[Separa
 
 However, Jar Jar, who was a representative in the Senate during this time, said Padmé was very happy to see him too. During that night, Anakin and Padmé agreed on a plan of using her as bait, in order to capture the assassin, much to Obi-Wan's dismay. Anakin told him that although Padmé had covered the cameras in her bedchamber, he was certain he would sense if anything were to happen in the room. Kenobi had doubts about his Padawan's power. Shortly after, when his master noticed that Skywalker was tired, he admitted that he had constant nightmares about his mother; he also revealed his powerful affection for Amidala. Obi-Wan warned him to control his emotions, saying that Padmé was a politician after all, and could not be trusted. This led the two into a debate about whether every politician, including Amidala and Palpatine, was corrupt. As Skywalker expressed his faith in Palpatine's benevolence, he sensed something in Padmé's room. He arrived just in time to cut two venomous [[Kouhun|kouhuns]] in half, just a few centimeters from the senator's face. Obi-Wan noticed the assassin's droid at the window and threw himself out, grabbing it.[^Episode-II-14]
 
-![Skywalker and Kenobi chasing Zam Wesell|231](https://static.wikia.nocookie.net/starwars/images/d/dd/Koro-2.jpg/revision/latest/scale-to-width-down/800)
+![Skywalker sensed the kouhuns in Amidala's room just in time to save her life.|300](https://static.wikia.nocookie.net/starwars/images/3/3b/Vigilance-SoR.png/revision/latest/scale-to-width-down/800)
 
-Skywalker and Kenobi chasing Zam Wesell
+> [!quote] Image text
+> Skywalker sensed the kouhuns in Amidala's room just in time to save her life.
+
+Skywalker sensed the kouhuns in Amidala's room just in time to save her life.
 
 Anakin rushed to a row of speeders parked near Padmé's apartment. When the bounty hunter [[Zam Wesell]] shot her droid down, Skywalker arrived upon the scene as his Master was in free fall. Catching Kenobi, the Padawan continued the pursuit of Wesell's [[Koro-2 all-environment Exodrive airspeeder|airspeeder]]. Spotting the Jedi, Wesell took her speeder on a nosedive—plunging several meters toward the lower levels of Coruscant. With the Jedi relentlessly pursuing her, Wesell flew through the exhaust flames of the [[Kerdos Company recycling plant]], hoping that the flames would scorch her adversaries in the open-top speeder. Seeing the pair still chasing her and unharmed by the flames, Wesell fired at the couplings of a nearby electrical plant, causing the Jedi's speeder to be inundated by electrical shock.[^Episode-II-14]
 

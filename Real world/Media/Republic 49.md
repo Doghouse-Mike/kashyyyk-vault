@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Republic: Sacrifice"
   - "Star Wars: Republic 49: Sacrifice"
 source: "https://starwars.fandom.com/wiki/Republic_49"
-revision: 15584033
-archived: 2026-12-03
+revision: 15910031
+archived: 2026-12-27
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends media]]"
@@ -85,6 +85,7 @@ Full cover art
 - *[[Star Wars - Clone Wars Volume 1 - The Defense of Kamino|Star Wars: Clone Wars Volume 1: The Defense of Kamino]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

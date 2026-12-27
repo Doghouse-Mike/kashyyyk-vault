@@ -3,8 +3,8 @@ title: "The Crystal Star (abridged audiobook)"
 aliases:
   - "The Crystal Star (audiobook)"
 source: "https://starwars.fandom.com/wiki/The_Crystal_Star_(abridged_audiobook)"
-revision: 15379390
-archived: 2026-12-03
+revision: 15909556
+archived: 2026-12-27
 categories:
   - "[[Category - 1994 releases]]"
   - "[[Category - Abridged audiobooks without unabridged versions]]"
@@ -56,6 +56,39 @@ tags:
 
 - ISBN 9780553471946; November 1, 1994; Bantam Doubleday Dell Audio Publishing; Cassette tape[^Random-House-Cassette-4]
 - ISBN 9780553754650; February 20, 2007; Random House Audio; Digital audiobook[^Penguin-1]
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 24|*Star Wars Insider* 24]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 25|*Star Wars Insider* 25]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 26|*Star Wars Insider* 26]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 27|*Star Wars Insider* 27]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 28|*Star Wars Insider* 28]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 29|*Star Wars Insider* 29]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 30|*Star Wars Insider* 30]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 31|*Star Wars Insider* 31]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[The Jawa Trader|Jawa Trader]]" — [[Star Wars Insider 32|*Star Wars Insider* 32]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Anthony Heald - Man of 1,000 Voices|Anthony Heald: Man of 1,000 Voices]]" — [[Star Wars Insider 60|*Star Wars Insider* 60]]
 
 ## Notes and references
 

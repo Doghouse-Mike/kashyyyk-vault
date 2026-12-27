@@ -1,8 +1,8 @@
 ---
 title: "Engle"
 source: "https://starwars.fandom.com/wiki/Engle"
-revision: 15557168
-archived: 2026-12-02
+revision: 15910447
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone trooper pilots]]"
@@ -53,3 +53,4 @@ Engle had the standard [[Phase II clone trooper armor|Phase II armor]] worn by c
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Engle)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%9C%E1%83%92%E1%83%9A%E1%83%98)

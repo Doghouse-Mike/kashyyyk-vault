@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (55)
+## Pages in this category (56)
 
 - [[1]]
 - [[Airam Platform]]
@@ -29,6 +29,7 @@ In other languages
 - [[AZ 77 (Venzeiia 2)]]
 - [[Category - Death Stars|Category:Death Stars]]
 - [[Category - Kor Chokk|Category:Kor Chokk]]
+- [[Crseih Station]]
 - [[Darksaber (superweapon)]]
 - [[Darth Star]]
 - [[Death Star]]

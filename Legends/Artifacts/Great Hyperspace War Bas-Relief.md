@@ -4,8 +4,8 @@ aliases:
   - "Massassi Frieze"
   - "Massassi frieze"
 source: "https://starwars.fandom.com/wiki/Great_Hyperspace_War_Bas-Relief"
-revision: 15904761
-archived: 2026-12-21
+revision: 15911122
+archived: 2026-12-27
 categories:
   - "[[Category - Art]]"
   - "[[Category - Darth Sidious' collection]]"
@@ -44,7 +44,7 @@ tags:
 > | Heritage | Sith[^CL-1] |
 > | Affiliation | • [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^TOR-1-2]<br>• [[Order of the Sith Lords]][^CL-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^CL-1] |
 
-The **Great Hyperspace War Bas-Relief** was a [[Sith - Legends|Sith]] bas-relief frieze depicting a battle between [[Jedi - Legends|Jedi]] and Sith during the [[Great Hyperspace War - Legends|Great Hyperspace War]]. The frieze depicted overwhelmed Jedi warriors falling to Sith-inculcated [[Sithspawn - Legends|creatures]]. Although the war was won by the Jedi, the frieze glorified the Sith. It was excavated from an archaeological dig on the [[Moon - Legends|moon]] [[Yavin 4 - Legends|Yavin 4]] and was owned by the [[Sith Emperor]] [[Tenebrae|Vitiate]] and later [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] as part of his collection of [[Sith artifact - Legends|Sith artifacts]].
+The **Great Hyperspace War Bas-Relief** was a [[Sith - Legends|Sith]] bas-relief frieze depicting a battle between [[Jedi - Legends|Jedi]] and Sith during the [[Great Hyperspace War - Legends|Great Hyperspace War]]. The frieze depicted overwhelmed Jedi warriors falling to Sith-inculcated [[Sithspawn - Legends|creatures]]. Although the war was won by the Jedi, the frieze glorified the Sith. It was [[Archaeological dig on Yavin 4 - Legends|excavated]] from an [[Archaeology - Legends|archaeological]] dig on the [[Moon - Legends|moon]] [[Yavin 4 - Legends|Yavin 4]] and was owned by the [[Sith Emperor]] [[Tenebrae|Vitiate]] and later [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] as part of his collection of [[Sith artifact - Legends|Sith artifacts]].
 
 ## Description
 
@@ -52,7 +52,7 @@ The enormous sculpted[^BTS-3] Great Hyperspace War Bas-Relief[^SWG-4] was a bas-
 
 ## History
 
-The bas-relief frieze was created at some point after the Great Hyperspace War,[^BTS-3] and was uncovered in an [[Archaeology - Legends|archaeological]] [[Archaeological dig on Yavin 4 - Legends|excavation]] of a site on[^CL-1] the [[Outer Rim Territories - Legends|Outer Rim Territories]] [[Moon - Legends|moon]][^GatORW-12] [[Yavin 4 - Legends|Yavin 4]]. The site was associated with the [[Massassi - Legends|Massassi]],[^CL-1] a [[Species - Legends|subspecies]] of the [[Sith (species) - Legends|Sith]] species[^KotORCG-13] who fought alongside them in the Great Hyperspace War.[^TOTJ-TFOTSE-3-14]
+The bas-relief frieze was created at some point after the Great Hyperspace War,[^BTS-3] and was uncovered in an [[Archaeology - Legends|archaeological]] [[Archaeological dig on Yavin 4 - Legends|excavation]] of a site on[^CL-1] the [[Outer Rim Territories - Legends|Outer Rim Territories]] [[Moon - Legends|moon]][^GatORW-12] [[Yavin 4 - Legends|Yavin 4]]. The site was associated with the [[Massassi - Legends|Massassi]],[^CL-1] a [[Subspecies - Legends|subspecies]] of the [[Sith (species) - Legends|Sith]] [[Species - Legends|species]][^KotORCG-13] who fought alongside them in the Great Hyperspace War.[^TOTJ-TFOTSE-3-14]
 
 ![The bas-relief in the Imperial Citadel on Dromund Kaas.|250](https://static.wikia.nocookie.net/starwars/images/5/57/GreatHyperspaceWarBasRelief-BotE.jpg/revision/latest/scale-to-width-down/800)
 
@@ -104,6 +104,13 @@ Bas-Relief in Palpatine's Antechamber by Erik Tiemens[^Art-of-ROTS-21]
 ![Bas-Relief Details by Erik Tiemens[21|185](https://static.wikia.nocookie.net/starwars/images/7/72/BasReliefDetails-Tiemens.jpg/revision/latest/scale-to-width-down/800)
 
 Bas-Relief Details by Erik Tiemens[^Art-of-ROTS-21]
+
+![Bas-Relief in Palpatine's Antechamber by the Sydney art department[25|185](https://static.wikia.nocookie.net/starwars/images/4/45/BasReliefCyclorama.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Bas-Relief in Palpatine's Antechamber by the Sydney art department[25
+
+Bas-Relief in Palpatine's Antechamber by the Sydney art department[^Making-of-ROTS-25]
 
 |  |
 | --- |

@@ -1,8 +1,8 @@
 ---
 title: "Battle of Shaylin 18"
 source: "https://starwars.fandom.com/wiki/Battle_of_Shaylin_18"
-revision: 15483661
-archived: 2026-12-02
+revision: 15910140
+archived: 2026-12-27
 categories:
   - "[[Category - Battles in the Pakuuni sector]]"
   - "[[Category - Battles of the Galactic Civil War]]"
@@ -27,7 +27,7 @@ The **Battle of Shaylin 18** was a crucial battle between the [[Alliance to Rest
 
 ## Sources
 
-- *[[Alliance Intelligence Reports]]*
+- *[[Alliance Intelligence Reports]]* (First mentioned)
 - *[[The Essential Atlas]]*
 
 ## Notes and references

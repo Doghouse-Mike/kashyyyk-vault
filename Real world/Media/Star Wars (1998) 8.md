@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 8: Outlander, Part 2"
   - "Star Wars: Republic 8: Outlander, Part 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_8"
-revision: 15909436
-archived: 2026-12-25
+revision: 15909684
+archived: 2026-12-27
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"

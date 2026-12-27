@@ -1,8 +1,8 @@
 ---
 title: "Vicrul's scythe"
 source: "https://starwars.fandom.com/wiki/Vicrul's_scythe"
-revision: 15885005
-archived: 2026-12-03
+revision: 15911066
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Personal weapons]]"

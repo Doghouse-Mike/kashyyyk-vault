@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 62: No Man's Land"
   - "Star Wars: Republic 62: No Man's Land"
 source: "https://starwars.fandom.com/wiki/Republic_62"
-revision: 15738477
-archived: 2026-12-03
+revision: 15910044
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -72,6 +72,7 @@ Full cover art
 - *[[Star Wars - Clone Wars Volume 5 - The Best Blades|Star Wars: Clone Wars Volume 5: The Best Blades]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 2 - The Enemy on All Sides|Star Wars Omnibus: Clone Wars Volume 2: The Enemy on All Sides]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 2|Star Wars Legends Epic Collection: The Clone Wars Vol. 2]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

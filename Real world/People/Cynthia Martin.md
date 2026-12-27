@@ -1,8 +1,8 @@
 ---
 title: "Cynthia Martin"
 source: "https://starwars.fandom.com/wiki/Cynthia_Martin"
-revision: 15892209
-archived: 2026-12-21
+revision: 15910908
+archived: 2026-12-27
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -21,7 +21,9 @@ tags:
 
 **Cynthia Martin** (born [[September 19]], [[1960s#1961|1961]])[^John-Jackson-Miller-1] is a [[Star Wars comic books|comic]] artist who was a recurring penciler for [[Marvel Comics]].
 
-## Sources
+## Works
+
+### Bibliography
 
 - [[Star Wars (1977) 93|*Star Wars* (1977) 93]] (Cover only)
 - [[Star Wars (1977) 94|*Star Wars* (1977) 94]]
@@ -38,6 +40,7 @@ tags:
 
 ## Sources
 
+- [The Circle is Now Complete: Classic Marvel Talents](https://web.archive.org/web/20050207070338/https://www.starwars.com/eu/lit/comics/f20020718/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/f20020718/index.html) is defunct)
 - *[[Star Wars - Luke Skywalker, Last Hope for the Galaxy|Star Wars: Luke Skywalker, Last Hope for the Galaxy]]*
 
 ## Notes and references
@@ -46,10 +49,7 @@ tags:
 
 ## External links
 
-- [The Circle is Now Complete: Classic Marvel Talents](https://web.archive.org/web/20050207070338/https://www.starwars.com/eu/lit/comics/f20020718/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/comics/f20020718/index.html) is defunct)
 - [Cynthia Martin](https://en.wikipedia.org/wiki/Cynthia_Martin) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
-
-\
 
 In other languages
 

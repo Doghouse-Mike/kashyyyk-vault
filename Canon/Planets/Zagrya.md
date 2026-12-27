@@ -1,8 +1,8 @@
 ---
 title: "Zagrya"
 source: "https://starwars.fandom.com/wiki/Zagrya"
-revision: 15884904
-archived: 2026-12-03
+revision: 15909946
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Planets in the Inner Rim]]"

@@ -4,8 +4,8 @@ aliases:
   - "Retinal scan/Legends"
   - "Retinal scanner"
 source: "https://starwars.fandom.com/wiki/Retinal_scan/Legends"
-revision: 15877013
-archived: 2026-12-03
+revision: 15909742
+archived: 2026-12-27
 categories:
   - "[[Category - Biological identification]]"
   - "[[Category - Legends articles]]"
@@ -30,6 +30,7 @@ During [[Jerec (Inquisitor)|Jerec]]'s search for the [[Valley of the Jedi]], ren
 
 - [[Red Harvest (novel)|*Red Harvest*]] (and [[Red Harvest (audiobook)|audiobook]])
 - *[[Jedi Quest - The False Peace|Jedi Quest: The False Peace]]*
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]* (Mentioned only)
 - *[[The Cestus Deception]]*
 - *[[The Abduction]]* (reprinted in *[[Classic Adventures]]*)
 - *[[Dark Forces - Rebel Agent|Dark Forces: Rebel Agent]]* (as eye-scan)

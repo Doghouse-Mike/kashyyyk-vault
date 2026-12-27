@@ -27,9 +27,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (54)
+## Pages in this category (56)
 
 - [[10 Ways the Corruption Will RUIN Your Life!]]
+- [[Almanac of the Unknown]]
 - [[Amara's Shadowfeed]]
 - [[Arcadian Jazz]]
 - [[Blast Proof]]
@@ -65,6 +66,7 @@ In other languages
 - [[Kade Genti, Master of Section Nine]]
 - [[Kresch]]
 - [[Left Beneath the Snow - Rebel Grief on Hoth|Left Beneath the Snow: Rebel Grief on Hoth]]
+- [[Love on the Rift]]
 - [[Media droid]]
 - [[Myrra's counsel network]]
 - [[Pilot Radio]]

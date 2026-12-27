@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (28)
 
 - [[Alonso San Tekka]]
 - [[Ambar]]
@@ -31,7 +31,6 @@ In other languages
 - [[Dietrix Jago]]
 - [[EX-32]]
 - [[EX-78]]
-- [[Exoh]]
 - [[Ezal]]
 - [[Golo]]
 - [[Grint Rupar]]

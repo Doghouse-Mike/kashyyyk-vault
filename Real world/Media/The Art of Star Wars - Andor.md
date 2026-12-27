@@ -4,8 +4,8 @@ aliases:
   - "The Art of Star Wars: Andor"
   - "The Art of Andor"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_Andor"
-revision: 15840035
-archived: 2026-12-03
+revision: 15910272
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon art books]]"

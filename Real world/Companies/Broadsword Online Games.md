@@ -1,8 +1,8 @@
 ---
 title: "Broadsword Online Games"
 source: "https://starwars.fandom.com/wiki/Broadsword_Online_Games"
-revision: 15886798
-archived: 2026-12-21
+revision: 15910682
+archived: 2026-12-27
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"
@@ -23,7 +23,7 @@ tags:
 
 In June [[2023]], [[BioWare]] handed off development and further update of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* to Broadsword Online Games after almost 12 years under BioWare. The majority of the *Old Republic* development team at BioWare was intended to join Broadsword to continue to work on the game.[^Gamespot-2][^TOR-4][^bioware-5]
 
-## Games
+## Products
 
 | **Year** | **Title** | **Platform** |
 | --- | --- | --- |

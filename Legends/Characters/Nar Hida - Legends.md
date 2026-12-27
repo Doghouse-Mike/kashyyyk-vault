@@ -4,8 +4,8 @@ aliases:
   - "Nar Hida/Legends"
   - "Hida"
 source: "https://starwars.fandom.com/wiki/Nar_Hida/Legends"
-revision: 15909459
-archived: 2026-12-25
+revision: 15911020
+archived: 2026-12-27
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -61,13 +61,6 @@ In [[22 BBY - Legends|22 BBY]],[^nec-3] Hida was able to secure passage for his 
 
 Presented with the opportunity of robbing a sleeping [[Bith - Legends|Bith]] passenger on the *Jendirian Valley*, Hida only hesitated momentarily. As he moved to do the deed, he was grabbed on the arm by a young man and pulled aside.[^db-1] The man was actually the disguised [[Jedi - Legends|Jedi]] [[Padawan - Legends|Padawan]] [[Anakin Skywalker - Legends|Anakin Skywalker]], who was traveling from Coruscant incognito.[^blog-4] He told Hida that the Bith was carrying a hidden [[Blaster pistol - Legends|blaster pistol]] and would have surely used it had the Luptoomian been allowed to follow through on his intended course of action. Hida was reluctant to believe the man but was convinced by Skywalker's companion, who was in fact [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]], also in disguise. She told him to trust Skywalker as the young Jedi had the power to [[Force vision - Legends|see things before they happened]].[^db-1]
 
-![Anakin Skywalker and Padmé Amidala (pictured) inspired Hida to donate to the Refugee Relief Movement.|350](https://static.wikia.nocookie.net/starwars/images/6/64/Anakin_and_Padme_refugees.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Anakin Skywalker and Padmé Amidala (pictured) inspired Hida to donate to the Refugee Relief Movement.
-
-Anakin Skywalker and Padmé Amidala (pictured) inspired Hida to donate to the Refugee Relief Movement.
-
 Amidala then donated some [[Galactic Credit Standard - Legends|credits]] to Hida and instructed him to contact the [[Refugee Relief Movement - Legends|Refugee Relief Movement]] on the [[Planet - Legends|world]] of [[Naboo - Legends|Naboo]], where the freighter would be stopping. Upon reaching the planet, Hida did as Amidala had told him, and the movement arranged for him and his family to be relocated to Luptoom. Back on Luptoom, Hida was able to build himself up out of poverty and turn his fortunes around. When the [[Clone Wars - Legends|Clone Wars]] [[First Battle of Geonosis - Legends|broke out]] later[^db-1] in 22 [['ABY-BBY' dating system - Legends|BBY]],[^nec-3] Hida continually donated to the Refugee Relief Movement, inspired by the young couple that had helped him on the *Jendirian Valley*.[^db-1]
 
 ## Personality and traits
@@ -80,8 +73,6 @@ On the *Jendirian Valley*,[^aotc-2] Hida wore flowing, green [[Clothing - Legend
 
 ## Behind the scenes
 
-### Creation and filming
-
 ![Nar Hida was one of many extras in Star Wars: Episode II Attack of the Clones.|300](https://static.wikia.nocookie.net/starwars/images/1/18/Freighter_trampers.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -89,20 +80,11 @@ On the *Jendirian Valley*,[^aotc-2] Hida wore flowing, green [[Clothing - Legend
 
 Nar Hida was one of many extras in *Star Wars*: Episode II *Attack of the Clones*.
 
-The character Nar Hida first appeared as an unnamed extra in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], in the scenes aboard the *Jendirian Valley*. The scenes aboard the ship were filmed in the art department depot of building 48 at [[Fox Studios, Sydney]].[^365Days-6] The extra, in costume, was featured in the [[StarWars.com|Starwars.com]] [[Making Episode II Webdocs|Making Episode II Webdoc]] "A Twinkle Beyond Pluto,"[^Twinkle-7] which released before the film on [[July 31]], [[2001]].[^ATBP-Date-8]
+Nar Hida first appeared, unnamed, in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]. The *Jendirian Valley* scenes with the character, who was portrayed by an uncredited extra, were filmed in the art department depot of building 48 at [[Fox Studios, Sydney]].[^365Days-6] The character was revealed when the extra, in costume, was featured in the [[StarWars.com|Starwars.com]] [[Making Episode II Webdocs|Making Episode II Webdoc]] "A Twinkle Beyond Pluto,"[^Twinkle-7] which released before the film on [[July 31]], [[2001]].[^ATBP-Date-8] After Episode II's release, Hida was first named in *[[Star Wars - Characters, Creatures and Droids|Star Wars: Characters, Creatures and Droids]]*, a calendar published by Cedco in [[2003]]. The calendar incorrectly placed the character in the film's [[Outlander Club - Legends|Outlander Club]] scenes, however.[^Calendar-9]
 
-### Databank entry
+The character was expounded upon by [[Gregory Walker]], writing under the username NarbFlick, through the "[[What's The Story_|What's The Story?]]" feature for members of the [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] fan club on [[StarWars.com]].[^blog-4] On [[September 28]], [[2006]],[^Round7-10] Walker's winning entry was published with the seventh round of entries though the program on the StarWars.com [[Databank (original)|Databank]]. In writing the entry, Walker tied the character to the Baath brothers, characters that had been used by him in his two previous winning "What's The Story?" entries, [[Magaloof - Legends|Magaloof]] and [[Acros-Krik]]. Unintentionally, a theme of criminality ran through Walker's winning "What's The Story?" entries, to varying degrees, with Hida, his final one, being the more noble of the three.[^blog-4]
 
-In [[2006]], the character was named and expounded upon by [[Gregory Walker]], writing as NarbFlick, through the [[StarWars.com]] [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] feature "[[What's The Story_|What's The Story?]]" In writing his winning [[Databank (original)|Databank]] entry, Walker tied the character to the Baath brothers, who originated in [[2003]]'s *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]* and had been used by Walker in his two previous winning "What's The Story?" entries, [[Magaloof - Legends|Magaloof]] and [[Acros-Krik]]. Unintentionally, a theme of criminality ran through Walker's winning "What's The Story?" entries, to varying degrees, with Hida, his final one, being the more noble of the three. He also created entirely new characters in Hida's unnamed daughter and wife.[^blog-4]
-
-![Though the What's The Story feature (example pictured), Hida was named and expanded upon.|200](https://static.wikia.nocookie.net/starwars/images/1/15/Whats_The_Story_entry_example.jpg/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Though the What's The Story feature (example pictured), Hida was named and expanded upon.
-
-Though the *What's The Story* feature (example pictured), Hida was named and expanded upon.
-
-Walker was able to introduce other new elements to [[Canon|canon]] in writing about Hida, such as the planet Luptoom, which was later referenced in [[Nathan O'Keefe]]'s "What's The Story?" entry for [[Teyora Rekab]]. Originally, Walker had intended to have Hida attempt to rob Amidala and end up wounded by Skywalker, but he felt that Skywalker's [[Dark side of the Force - Legends|dark side]] had been shown too much in previous *[[Star Wars]]* material, and was almost cliched. Instead he chose to have Hida rob a Bith passenger, but had originally included a segment of dialogue in his entry to augment the tale. The dialogue was eventually cut out by StarWars.com editors, to Walker's relief—he had felt that in straying from the standard Databank format, his entry would be disqualified. As such, he was surprised when it was chosen, and was happy with the compromise made by the StarWars.com staff.[^blog-4]
+Originally, Walker had intended to have Hida attempt to rob Amidala and end up wounded by Skywalker, but he felt that Skywalker's [[Dark side of the Force - Legends|dark side]] had been shown too much in previous *[[Star Wars]]* material and was almost cliched. Instead, he chose to have Hida rob a Bith passenger but had originally included a segment of dialogue in his entry to augment the tale. The dialogue was eventually cut out by StarWars.com editors, to Walker's relief—he had felt that in straying from the standard Databank format, his entry would be disqualified. As such, he was surprised when it was chosen and was happy with the compromise made by the StarWars.com staff.[^blog-4]
 
 ## Appearances
 
@@ -116,7 +98,7 @@ Walker was able to introduce other new elements to [[Canon|canon]] in writing ab
    "[[Inside Attack of the Clones|Inside *Attack of the Clones*]]" — [[Star Wars Insider 61|*Star Wars Insider* 61]] (Picture only)
 - [[The Official Star Wars Fact File 36|*The Official Star Wars Fact File* 36]] FRE 1-4: Freighter Trampers (Picture only)
 - *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]* (Picture only)
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (First identified as Nar Hida)
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]] (First identified as Nar Hida)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 - [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)
 - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
@@ -137,6 +119,8 @@ Walker was able to introduce other new elements to [[Canon|canon]] in writing ab
 [^365Days-6]: *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]*
 [^Twinkle-7]: [[Making Episode II Webdocs]]: [Part 5: A Twinkle Beyond Pluto](https://www.starwars.com/video/a-twinkle-beyond-pluto) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191214132902/https://www.starwars.com/video/a-twinkle-beyond-pluto))
 [^ATBP-Date-8]: [*Making Episode II Webdocs* archive](https://web.archive.org/web/20080624031853/https://www.starwars.com/episode-ii/bts/me2/archive.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/me2/archive.html) is defunct)
+[^Calendar-9]: [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
+[^Round7-10]: [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)
 
 In other languages
 

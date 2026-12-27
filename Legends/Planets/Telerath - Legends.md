@@ -3,8 +3,8 @@ title: "Telerath/Legends"
 aliases:
   - "Telerath/Legends"
 source: "https://starwars.fandom.com/wiki/Telerath/Legends"
-revision: 15893531
-archived: 2026-12-21
+revision: 15909806
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Vaathkree Trade Corridor]]"
@@ -139,6 +139,11 @@ Telerath first appeared in the [[Knights of the Old Republic 11|eleventh issue]]
 - [[Knights of the Old Republic 23|*Knights of the Old Republic* 23]] (Mentioned only)
 - [[Dark Times - Blue Harvest, Part 1|*Dark Times: Blue Harvest*, Part 1]]
 - [[Dark Times - Blue Harvest, Part 2|*Dark Times: Blue Harvest*, Part 2]]
+- [[Dark Times 13|*Dark Times* 13]]
+- [[Dark Times 14|*Dark Times* 14]]
+- [[Dark Times 15|*Dark Times* 15]]
+- [[Dark Times 16|*Dark Times* 16]]
+- [[Dark Times 17|*Dark Times* 17]]
 - [[Dark Times—Out of the Wilderness 1|*Dark Times—Out of the Wilderness* 1]]
 - [[Dark Times—Out of the Wilderness 4|*Dark Times—Out of the Wilderness* 4]] (Mentioned only)
 - [[Dark Times—Out of the Wilderness 5|*Dark Times—Out of the Wilderness* 5]] (Mentioned only)

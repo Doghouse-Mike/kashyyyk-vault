@@ -3,8 +3,8 @@ title: "Mhatma 5"
 aliases:
   - "Mhatma"
 source: "https://starwars.fandom.com/wiki/Mhatma_5"
-revision: 15144490
-archived: 2026-12-02
+revision: 15910350
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-16]]"
@@ -17,7 +17,6 @@ sector:
 system:
   - "[[Mhatma system - Legends]]"
 grid_square: "I-16"
-orbital_position: "5"
 class:
   - "Terrestrial"
 climate:
@@ -37,7 +36,6 @@ tags:
 > | Sector | [[Freestanding subsectors - Legends\|Freestanding subsectors]][^EAOC-1] |
 > | System | [[Mhatma system - Legends\|Mhatma system]][^EAOC-1] |
 > | Grid square | I-16[^TEA-2] |
-> | Orbital position | 5[^Creatures-3] |
 > | **Physical information** | |
 > | Class | Terrestrial[^Creatures-3] |
 > | Climate | [[Temperature - Legends\|Cold]][^Creatures-3] |

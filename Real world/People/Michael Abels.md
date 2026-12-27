@@ -1,8 +1,8 @@
 ---
 title: "Michael Abels"
 source: "https://starwars.fandom.com/wiki/Michael_Abels"
-revision: 15877733
-archived: 2026-12-02
+revision: 15910143
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - The Acolyte production staff]]"
 kind: "People"
@@ -17,7 +17,7 @@ tags:
 > | **Career** | |
 > | Occupation | Composer[^AcolyteAnnouncement-1] |
 
-**Michael Abels** is the composer of the [[2024]] television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*.[^AcolyteAnnouncement-1] Abels co-wrote the opera [*Omar*](https://en.wikipedia.org/wiki/Omar_(opera%29) with [Rhiannon Giddens](https://en.wikipedia.org/wiki/Rhiannon_Giddens) and scored films such as [Jordan Peele's](https://en.wikipedia.org/wiki/Jordan_Peele) [*Get Out*](https://en.wikipedia.org/wiki/Get_Out) and [*Us*](https://en.wikipedia.org/wiki/Us_(2019_film%29).
+**Michael Abels** is the composer of the [[2024]] television series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*.[^AcolyteAnnouncement-1]
 
 ## Works
 

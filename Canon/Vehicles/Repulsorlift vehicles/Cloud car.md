@@ -1,8 +1,8 @@
 ---
 title: "Cloud car"
 source: "https://starwars.fandom.com/wiki/Cloud_car"
-revision: 15811060
-archived: 2026-12-02
+revision: 15910895
+archived: 2026-12-27
 categories:
   - "[[Category - Atmospheric repulsorcraft models]]"
   - "[[Category - Canon articles]]"
@@ -23,7 +23,7 @@ tags:
 **Other version:** [[Cloud car - Legends|Legends]]
 
 > [!infobox|repulsorlift-vehicle] Cloud car
-> ![Cloud-car-v2|250](https://static.wikia.nocookie.net/starwars/images/3/3b/Cloud-car-v2.png/revision/latest/scale-to-width-down/800)
+> ![TwinPodCloudCar-SotG|250](https://static.wikia.nocookie.net/starwars/images/f/f1/TwinPodCloudCar-SotG.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -102,4 +102,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%BB%E3%82%AB%E3%83%BC)
 
 - Related categories:
-- Cloud car models
+- [[Category - Cloud car models|Cloud car models]]

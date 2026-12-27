@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (36)
 
 - [['Honest stone'|"Honest stone"]]
 - [[Blobstacle course]]
@@ -57,5 +57,4 @@ In other languages
 - [[Second Ilthmar Defense]]
 - [[Sheg-knuckle]]
 - [[Stick dice]]
-- [[To-Ba]]
 - [[Video game]]

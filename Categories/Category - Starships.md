@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (221)
+## Pages in this category (220)
 
 - [['Changeling' Mark 71NB|"Changeling" Mark 71NB]]
 - [[Abubaka II]]
@@ -136,7 +136,6 @@ In other languages
 - [[Lurdo's ship]]
 - [[Madman's Fortune]]
 - [[Maid of Sentiile]]
-- [[Makytis]]
 - [[Mama Tried]]
 - [[Mandellian Gambit]]
 - [[Marialew's ship]]

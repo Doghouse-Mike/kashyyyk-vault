@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (157)
+## Pages in this category (158)
 
 - [[Advanced Development Laboratories]]
 - [[Agriculture Administration]]
@@ -75,7 +75,8 @@ In other languages
 - [[Elia-An clan]]
 - [[Elia-An colony]]
 - [[Emergences task force]]
-- [[Environmental team]]
+- [[Environmental science team]]
+- [[Environmental science team (Bathoris)]]
 - [[Four Sages of Dwartii]]
 - [[Future Glory Committee]]
 - [[Galactic Agricultural Alliance]]

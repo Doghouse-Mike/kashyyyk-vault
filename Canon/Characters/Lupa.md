@@ -1,10 +1,11 @@
 ---
 title: "Lupa"
 source: "https://starwars.fandom.com/wiki/Lupa"
-revision: 15642698
-archived: 2026-12-02
+revision: 15910638
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Environmental science team (Bathoris)]]"
   - "[[Category - Galactic Republic individuals]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -24,7 +25,7 @@ tags:
 > | Hair color | [[Color\|Black]][^Pathfinders-3-1] |
 > | Skin color | Dark[^Pathfinders-3-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Galactic Republic]][^Pathfinders-3-1] |
+> | Affiliation(s) | • [[Galactic Republic]][^Pathfinders-3-1]<br>• [[Environmental science team (Bathoris)\|Environmental science team]][^Pathfinders-3-1] |
 
 **Lupa** was a [[Human|human]] who was stationed at the Bathoris Environmental Research Station on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Bathoris]] during the [[High Republic Era]].[^Pathfinders-3-1]
 

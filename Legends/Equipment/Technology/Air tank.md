@@ -3,8 +3,8 @@ title: "Air tank"
 aliases:
   - "Air Tank"
 source: "https://starwars.fandom.com/wiki/Air_tank"
-revision: 15447219
-archived: 2026-12-02
+revision: 15909754
+archived: 2026-12-27
 categories:
   - "[[Category - Containers]]"
   - "[[Category - Legends articles]]"
@@ -24,6 +24,10 @@ tags:
 > | Cost | 100 [[Galactic Credit Standard - Legends\|credits]][^SWS-1] |
 
 An **air tank** was a container used to store [[Oxygen - Legends|oxygen]] or other equivalent [[Gas - Legends|gases]]. They were available to purchase in large [[City - Legends|cities]] and [[Spaceport - Legends|spaceports]] throughout [[The galaxy - Legends|the galaxy]], and generally cost one hundred [[Galactic Credit Standard - Legends|credits]].[^SWS-1] Larger air tanks could be fitted to [[Breath mask - Legends|breath masks]] such as the [[Roamer-6 breath mask - Legends|Roamer-6]] to increase the amount of air available to the wearer.[^EGWT-2]
+
+## Appearances
+
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*
 
 ## Sources
 

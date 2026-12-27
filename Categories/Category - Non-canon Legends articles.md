@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,585)
+## Pages in this category (2,587)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[1125 BBY]]
@@ -685,6 +685,7 @@ In other languages
 - [[Epsilon-class shuttle]]
 - [[Epsom Asteroid Belt]]
 - [[Eridani]]
+- [[Eridicon IV]]
 - [[Ershack]]
 - [[Escape from Port Lennax]]
 - [[Espaa Valorum]]
@@ -1022,6 +1023,5 @@ In other languages
 - [[Ipisestec]]
 - [[Irem Gehldon]]
 - [[Iron Filing Field]]
-- [[Irrational echo]]
 
-*…and 1,585 more — see this note's backlinks.*
+*…and 1,587 more — see this note's backlinks.*

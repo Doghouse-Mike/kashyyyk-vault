@@ -7,8 +7,8 @@ aliases:
   - "Villie Grahrk"
   - "Vilmarh Grarhk"
 source: "https://starwars.fandom.com/wiki/Vilmarh_Grahrk"
-revision: 15883075
-archived: 2026-12-03
+revision: 15909853
+archived: 2026-12-27
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Devaronians]]"
@@ -139,4 +139,5 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Vilmarh_Grahrk)
 - [español](https://starwars.fandom.com/es/wiki/Vilmarh_Grahrk)
 - [magyar](https://starwars.fandom.com/hu/wiki/Vilmarh_Grahrk)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Vilmarh_Grahrk)
 - [polski](https://www.ossus.pl/biblioteka/Vilmarh_Grahrk)

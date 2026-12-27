@@ -14,7 +14,7 @@ This category is for [[In-universe|in-universe]] fictional characters in [[Holod
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Bellis (Love on Deck 5)]]
 - [[Brin]]
@@ -34,6 +34,7 @@ This category is for [[In-universe|in-universe]] fictional characters in [[Holod
 - [[Nojak]]
 - [[Pema]]
 - [[Suna]]
+- [[Tal Bota]]
 - [[Talesh Makeric]]
 - [[Talesh Makeric's father]]
 - [[Taryn]]

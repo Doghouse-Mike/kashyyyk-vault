@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 35: Darkness, Part 4"
   - "Star Wars: Republic 35: Darkness, Part 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_35"
-revision: 14741314
-archived: 2026-12-03
+revision: 15909714
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -81,6 +81,7 @@ Full cover art
 - [[Star Wars - Darkness (trade paperback)|*Star Wars: Darkness* trade paperback]]
 - *[[Star Wars Omnibus - Quinlan Vos - Jedi in Darkness|Star Wars Omnibus: Quinlan Vos: Jedi in Darkness]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

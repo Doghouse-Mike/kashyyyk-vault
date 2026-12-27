@@ -3,8 +3,8 @@ title: "Shaylin system/Legends"
 aliases:
   - "Shaylin system/Legends"
 source: "https://starwars.fandom.com/wiki/Shaylin_system/Legends"
-revision: 15111847
-archived: 2026-12-03
+revision: 15910142
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Overic Griplink]]"
@@ -42,7 +42,7 @@ The **Shaylin system** was a [[Star system - Legends|system]] in the [[Outer Rim
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[The Essential Atlas]]* (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 - [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
 

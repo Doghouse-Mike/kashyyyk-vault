@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Supreme Chancellor (Pra-Tre Veter)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Supreme_Chancellor_(Pra-Tre_Veter)"
-revision: 15507582
-archived: 2026-12-03
+revision: 15910418
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -27,7 +27,7 @@ tags:
 > ―Yoda and Pra-Tre Veter
 >
 
-An individual served as **Supreme Chancellor** of the [[Galactic Republic]][^Yoda-3-1] [[Standard decade|decades]] after [[382 BBY]],[^Date-1-2] during the [[High Republic Era]]. After [[Jedi Order|Jedi]] [[Grand Master]][^High-Republic-Character-Encyclopedia-3] [[Yoda]] learned that the [[Ocean|oceans]] of[^Yoda-3-1] the [[Galactic Frontier]][^SW-com-4] [[Planet|world]] [[Turrak]] were devoid of [[Fish|fish]] and other life, he informed[^Yoda-3-1] [[Jedi Master]][^Yoda-1-5] [[Pra-Tre Veter]] of his discovery. Afterward, Veter suggested that an [[Environmental team|environmental team]] could be sent, and added that[^Yoda-3-1] he[^High-Republic-Character-Encyclopedia-3] could speak with the [[Supreme Chancellor]]. In response, Yoda told Veter he would be grateful and thanked him.[^Yoda-3-1]
+An individual served as **Supreme Chancellor** of the [[Galactic Republic]][^Yoda-3-1] [[Standard decade|decades]] after [[382 BBY]],[^Date-1-2] during the [[High Republic Era]]. After [[Jedi Order|Jedi]] [[Grand Master]][^High-Republic-Character-Encyclopedia-3] [[Yoda]] learned that the [[Ocean|oceans]] of[^Yoda-3-1] the [[Galactic Frontier]][^SW-com-4] [[Planet|world]] [[Turrak]] were devoid of [[Fish|fish]] and other life, he informed[^Yoda-3-1] [[Jedi Master]][^Yoda-1-5] [[Pra-Tre Veter]] of his discovery. Afterward, Veter suggested that an [[Environmental science team|environmental team]] could be sent, and added that[^Yoda-3-1] he[^High-Republic-Character-Encyclopedia-3] could speak with the [[Supreme Chancellor]]. In response, Yoda told Veter he would be grateful and thanked him.[^Yoda-3-1]
 
 ## Behind the scenes
 

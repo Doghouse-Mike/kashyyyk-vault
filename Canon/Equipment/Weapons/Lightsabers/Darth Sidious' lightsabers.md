@@ -4,8 +4,8 @@ aliases:
   - "Darth Sidious' lightsaber"
   - "Darth Sidious's lightsabers"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_lightsabers"
-revision: 15906320
-archived: 2026-12-21
+revision: 15910430
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Red lightsabers]]"
@@ -75,7 +75,7 @@ One of the weapons was normally hidden inside a [[Neuranium|neuranium]] sculptur
 
 ### Creation
 
-[[Darth]] Sidious or Sheev Palpatine's lightsabers were constructed by him during his [[Sith apprentice|apprenticeship]] under [[Darth Plagueis]].[^Ultimate-Star-Wars-2]
+[[Darth]] Sidious constructed his lightsabers during his [[Sith apprentice|apprenticeship]] under [[Darth Plagueis]].[^Ultimate-Star-Wars-2]
 
 ### Clone Wars
 
@@ -112,7 +112,7 @@ Sidious later wielded one of his lightsabers during the [[Second Battle of Datho
 
 Palpatine brandishes one of his lightsabers against the Jedi
 
-Near the end of the [[Clone Wars]], [[Supreme Chancellor|Chancellor]] Palpatine [[Duel in Palpatine's office|fought]] against [[Jedi Master|Jedi Masters]] [[Mace Windu]], [[Kit Fisto]], [[Saesee Tiin]], and [[Agen Kolar]] using one of his lightsabers. He slew Kolar and Tiin easily, killed Fisto shortly afterward, but had an extended confrontation with Windu. The [[Jedi]] Master guided the duel toward the bay window of the Sith Lord's office and out onto the wind-blown ledge outside. Windu disarmed the [[Sith Lord]] with a surgically precise kick to the face, throwing Sidious off-balance and causing the Sith Lord to drop his lightsaber as he flailed for purchase which fell out the window into the seemingly bottomless streets of Coruscant before his friend and final apprentice [[Jedi Knight]] [[Anakin Skywalker]] arrived.[^Episode-III-1] Consequently, Sidious was forced to use his remaining lightsaber from there on out even if he was as deadly with one as he was with two.[^Lawless-trivia-gallery-10]
+Near the end of the [[Clone Wars]], [[Supreme Chancellor]] Sheev Palpatine, having been revealed to be Darth Sidious, [[Duel in Palpatine's office|fought]] against [[Jedi Master|Jedi Masters]] [[Mace Windu]], [[Kit Fisto]], [[Saesee Tiin]], and [[Agen Kolar]] using one of his lightsabers. He slew Kolar and Tiin easily, killed Fisto shortly afterward, but had an extended confrontation with Windu. The [[Jedi]] Master guided the duel toward the bay window of the Sith Lord's office and out onto the wind-blown ledge outside. Windu disarmed the [[Sith Lord]] with a surgically precise kick to the face, throwing Sidious off-balance and causing the Sith Lord to drop his lightsaber as he flailed for purchase which fell out the window into the seemingly bottomless streets of Coruscant before his friend and final apprentice [[Jedi Knight]] [[Anakin Skywalker]] arrived.[^Episode-III-1] Consequently, Sidious was forced to use his remaining lightsaber from there on out even if he was as deadly with one as he was with two.[^Lawless-trivia-gallery-10]
 
 #### Showdown in the Senate Building
 

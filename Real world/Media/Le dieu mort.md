@@ -4,8 +4,8 @@ aliases:
   - "Trois mini scenarios: Le Dieu mort"
   - "Trois mini scénarios: Le Dieu mort"
 source: "https://starwars.fandom.com/wiki/Le_dieu_mort"
-revision: 15809275
-archived: 2026-12-02
+revision: 15910652
+archived: 2026-12-27
 categories:
   - "[[Category - 1991 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -75,5 +75,7 @@ Miscellanea
 
 | - [[Archaeology - Legends\|Archaeology]] - [[Galaxy - Legends\|Galaxy]] - [[Magic - Legends\|Magic]] - [[Mummy - Legends\|Mummy]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 66|*Casus Belli* 66]]

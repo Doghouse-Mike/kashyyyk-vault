@@ -5,8 +5,8 @@ aliases:
   - "Legacy—War 6"
   - "Star Wars: Legacy—War 6"
 source: "https://starwars.fandom.com/wiki/Legacy_—_War_6"
-revision: 15415144
-archived: 2026-12-02
+revision: 15910077
+archived: 2026-12-27
 categories:
   - "[[Category - 2011 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -70,6 +70,7 @@ Cover art
 - [[Star Wars - Legacy — War (trade paperback)|*Star Wars: Legacy — War* trade paperback]]
 - *[[Star Wars - Legacy Book 3|Star Wars: Legacy Book 3]]*
 - *[[Star Wars Legends Epic Collection - Legacy Vol. 3|Star Wars Legends Epic Collection: Legacy Vol. 3]]*
+- *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]*
 
 ## Appearances
 

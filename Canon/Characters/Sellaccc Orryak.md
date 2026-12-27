@@ -3,8 +3,8 @@ title: "Sellaccc Orryak"
 aliases:
   - "Ssilock"
 source: "https://starwars.fandom.com/wiki/Sellaccc_Orryak"
-revision: 15900502
-archived: 2026-12-21
+revision: 15910808
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -52,7 +52,7 @@ Orryak was a resident of the [[Planet|planet]] Tenoo in the [[Outer Rim Territor
 
 Orryak discovered this when a group of younglings from the local [[Tenoo Jedi Temple|Jedi Temple]] entered the grounds of the former mayor's office after getting past Speeds. One of them loudly proclaimed that Speeds and the others were indeed the Ganguls and had a stolen speeder. The cleverness of the younglings amused Orryak as she emerged from the office. Speeds was instantly concerned for himself and apologized for not keeping them on the other side of the gate. She didn't reply to his apology, but approached the younglings and attempted to scare them away with a show of her weapon while suggesting they leave.[^The-Ganguls-1]
 
-The younglings stood their ground and ignited their [[Training lightsaber|training sabers]]. Orryak laughed at how the younglings thought they could actually stop the Ganguls. Toda-Joh disarmed the younglings, and Orryak ordered Speeds to trap the younglings with an [[Stun net|electric net]]. With the kids captured, Orryak told Speeds to lock them in the town's holding cell until the gang figured out what to do with them. She also instructed him to have Ori stand guard, indicating that the boy had shown himself to be competent.
+The younglings stood their ground and ignited their [[Training lightsaber|training sabers]]. Orryak laughed at how the younglings thought they could actually stop the Ganguls. Toda-Joh disarmed the younglings, and Orryak ordered Speeds to trap the younglings with an [[Stun net|electric net]]. With the kids captured, Orryak told Speeds to lock them in the town's holding cell until the gang figured out what to do with them. She also instructed him to have Ori stand guard, indicating that the boy had shown himself to be competent.[^The-Ganguls-1]
 
 Before the Ganguls could do anything to them, the younglings and townsfolk had amassed outside the mayor's office. Walking out to try to bring the town back into compliance, Orryak learned that Ori let the younglings out of the cell. She told him that he of all people should know better. Toda-Joh suggested that the gang flee as they were outnumbered, and Speeds echoed the sentiment. Orryak angrily told the town that if they want to drive them out, fine, but they'd regret it. The town replied that they just wanted their stuff back and the Ganguls out of Aklyyr Bend, and Orryak told them they'll get it back.[^The-Ganguls-1]
 

@@ -28,6 +28,7 @@ tags:
 > **Region:** [[Mid Rim - Legends]], [[The Slice - Legends]]  
 > **Sector:** [[Halla sector - Legends]]  
 > **System:** [[Omiddelon system - Legends]]  
+> **Suns:** [[Omiddelon system's star]]  
 
 > [!note] World
 > **Class:** Terrestrial  

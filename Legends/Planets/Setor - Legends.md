@@ -3,8 +3,8 @@ title: "Setor/Legends"
 aliases:
   - "Setor/Legends"
 source: "https://starwars.fandom.com/wiki/Setor/Legends"
-revision: 15102323
-archived: 2026-12-02
+revision: 15910849
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square L-8]]"
@@ -52,7 +52,7 @@ Setor was a [[Planet - Legends|world]][^GG22-2] located in the [[Setor system - 
 
 Colonists from Setor intended to settle Wetyin's Colony.
 
-Nearly a [[Standard decade - Legends|decade]] before the [[Battle of Yavin - Legends|Battle of Yavin]], a group of [[Colonist - Legends|colonists]][^TEA-1] were [[Exile (punishment) - Legends|exiled]] from Setor[^GG22-2] after suffering persecution.[^CSWE-3] The colonists were sent to the world [[Wetyin's Colony (planet)|Wetyin's Colony]], in the [[Outer Rim Territories - Legends|Outer Rim Territories']] [[Gordian Reach - Legends|Gordian Reach]], with [[Bulk freighter - Legends|bulk freighters]] filled with [[Grain - Legends|grain]] [[Seed - Legends|seed]] and [[Embryo|embryos]] of the [[Nerf - Legends|nerf]] creatures. The [[Galactic Empire - Legends|Galactic Empire]] also granted the Setor exiles title to all agriculturally-promising uninhabited worlds of the Gordian Reach; however, the change in the budgets of the Imperial [[Minister - Legends|ministries]] then left the colonists virtually abandoned on Wetyin's Colony.[^TEA-1]
+Nearly a [[Standard decade - Legends|decade]] before the [[Battle of Yavin - Legends|Battle of Yavin]], a group of [[Colonist - Legends|colonists]][^TEA-1] were [[Exile (punishment) - Legends|exiled]] from Setor[^GG22-2] after suffering persecution.[^CSWE-3] The colonists were sent to the world [[Wetyin's Colony (planet)|Wetyin's Colony]], in the [[Outer Rim Territories - Legends|Outer Rim Territories']] [[Gordian Reach - Legends|Gordian Reach]], with [[Bulk freighter - Legends|bulk freighters]] filled with [[Grain - Legends|grain]] [[Seed - Legends|seed]] and [[Embryo|embryos]] of the [[Nerf - Legends|nerf]] creatures. The [[Galactic Empire - Legends|Galactic Empire]] also granted the Setor exiles title to all agriculturally-promising uninhabited worlds of the Gordian Reach; however, the change in the budgets of the Imperial ministries then left the colonists virtually abandoned on Wetyin's Colony.[^TEA-1]
 
 Eventually, [[Scout - Legends|scouts]] from Wetyin's Colony searched for a new [[Homeworld - Legends|homeworld]] for their people.[^FF-4] When the scout [[Lile Gorsek]] sent a report on an initial flyover of the [[Jungle - Legends|jungle]] [[Moon - Legends|moon]] [[Yavin 4 - Legends|Yavin 4]] to [[Commander - Legends|Commander]] [[Deffan]] of Wetyin's Colony, the former expressed confidence that that celestial body would eventually allow the colonists to rival and even eclipse Setor itself.[^GG22-2]
 

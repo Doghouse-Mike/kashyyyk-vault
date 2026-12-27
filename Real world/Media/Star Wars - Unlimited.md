@@ -6,8 +6,8 @@ aliases:
   - "SWU"
   - "Star Wars Unlimited"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Unlimited"
-revision: 15908043
-archived: 2026-12-25
+revision: 15910906
+archived: 2026-12-27
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -88,10 +88,10 @@ Development of the game started in mid [[2020]],[^First-look-3] with Danny Schae
 
 [^Announcement-1]: [Fantasy Flight Games to Release *Star Wars*™: Unlimited](https://www.starwarsunlimited.com/articles/press-release) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20230517040322/https://www.starwarsunlimited.com/articles/press-release))
 [^IGN-2]: [Exclusive: Star Wars: Unlimited Release Date](https://www.ign.com/articles/exclusive-star-wars-unlimited-release-date) by Joshua Yehl on [*IGN*](https://en.wikipedia.org/wiki/IGN) ([[October 5]], [[2023]]) ([backup link](https://web.archive.org/web/20231005122852/https://www.ign.com/articles/exclusive-star-wars-unlimited-release-date))
-[^First-look-3]: Cite error: Invalid `<ref>` tag; no text was provided for refs named `First look`
+[^First-look-3]: [Star Wars: Unlimited First Look](https://www.youtube.com/watch?v=GoIRGHGsdQM) on the official [[Fantasy Flight Games]] [YouTube channel](https://www.youtube.com/c/FantasyFlightGames1) ([backup link](https://web.archive.org/web/20230516201146/https://www.youtube.com/watch?v=GoIRGHGsdQM))
 [^Under-Construction-4]: [Under Construction](https://www.starwarsunlimited.com/articles/under-construction) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20231129203927/https://www.starwarsunlimited.com/articles/under-construction))
 [^Twin-Suns-5]: [Twin Suns](https://www.starwarsunlimited.com/articles/twin-suns) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20240210181855/https://www.starwarsunlimited.com/articles/twin-suns))
-[^Designer-Insight-6]: Cite error: Invalid `<ref>` tag; no text was provided for refs named `Designer Insight`
+[^Designer-Insight-6]: [STAR WARS: Unlimited Designer Insight | Fantasy Flight Games](https://www.youtube.com/watch?v=FbA5ZtoUegE) on the official [[Fantasy Flight Games]] [YouTube channel](https://www.youtube.com/c/FantasyFlightGames1) ([backup link](https://web.archive.org/web/20231207011821/https://www.youtube.com/watch?v=FbA5ZtoUegE))
 [^Inside-Unlimited-7]: [Inside Unlimited](https://www.starwarsunlimited.com/articles/inside-unlimited) on ***Star Wars*: Unlimited's** [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20231207015229/https://www.starwarsunlimited.com/articles/inside-unlimited))
 
 ## External links

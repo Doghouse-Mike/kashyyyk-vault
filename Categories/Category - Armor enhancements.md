@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (96)
+## Pages in this category (97)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [['Big Shock'|"Big Shock"]]
@@ -52,6 +52,7 @@ In other languages
 - [[Category - Self-repair systems|Category:Self-repair systems]]
 - [[Category - Strength enhancing systems|Category:Strength enhancing systems]]
 - [[Category - Utility arms|Category:Utility arms]]
+- [[Chemical pump]]
 - [[Cortosis weave]]
 - [[Cortosis-weave]]
 - [[Customized heat diffusion plating]]

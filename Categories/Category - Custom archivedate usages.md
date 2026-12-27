@@ -18,9 +18,11 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (4)
+## Pages in this category (6)
 
 - [[Category - Custom archivedate usages - Empty|Category:Custom archivedate usages/Empty]]
 - [[Category - Instagram usages with custom archivedate|Category:Instagram usages with custom archivedate]]
+- [[Category - SWU usages with custom archivedate|Category:SWU usages with custom archivedate]]
 - [[Category - Twitter usages with custom archivedate|Category:Twitter usages with custom archivedate]]
+- [[Category - UnlimitedWeb usages with custom archivedate|Category:UnlimitedWeb usages with custom archivedate]]
 - [[Category - YouTube usages with custom archivedate|Category:YouTube usages with custom archivedate]]

@@ -1,8 +1,8 @@
 ---
 title: "Septimo Lek"
 source: "https://starwars.fandom.com/wiki/Septimo_Lek"
-revision: 15623223
-archived: 2026-12-03
+revision: 15911012
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clerical workers and assistants]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Septimo Lek
-> ![SeptimoLek|250](https://static.wikia.nocookie.net/starwars/images/7/76/SeptimoLek.png/revision/latest/scale-to-width-down/800)
+> ![SeptimoLek-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/e/e3/SeptimoLek-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -26,7 +26,7 @@ tags:
 > | Hair color | [[Color\|White]][^Pathfinders-1-1] |
 > | Skin color | Blue[^Pathfinders-1-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | Jagoth Dominion[^Pathfinders-1-1] |
+> | Affiliation(s) | Jagothian Dominion[^Pathfinders-1-1] |
 
 > **Temesh**: "*I am Septimo Lek, an aide of General Arglass. I'm here to receive this shuttle on his behalf.*"
 >
@@ -39,7 +39,7 @@ tags:
 > ―Temesh and Anula, to Septimo Lek, with Temesh impersonating the aide[^Pathfinders-1-1]
 >
 
-**Septimo Lek** was an individual who served as the [[Chief Aide|chief aide]] to [[General]] [[Petro Arglass]] of the Jagoth Dominion on the [[Planet|planet]] [[Jagoth]] during the [[High Republic Era]].[^Pathfinders-1-1]
+**Septimo Lek** was an individual who served as the [[Chief Aide|chief aide]] to [[General]] [[Petro Arglass]] of the Jagothian Dominion on the [[Planet|planet]] [[Jagoth]] during the [[High Republic Era]].[^Pathfinders-1-1]
 
 ## Appearances
 

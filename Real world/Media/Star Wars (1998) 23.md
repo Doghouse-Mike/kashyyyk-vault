@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 23: Infinity's End, Part 1"
   - "Star Wars: Republic 23: Infinity's End, Part 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_23"
-revision: 14741302
-archived: 2026-12-03
+revision: 15909701
+archived: 2026-12-27
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -66,6 +66,7 @@ Full cover art
 
 - *[[Star Wars Omnibus - Quinlan Vos - Jedi in Darkness|Star Wars Omnibus: Quinlan Vos: Jedi in Darkness]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

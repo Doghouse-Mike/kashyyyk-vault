@@ -1,8 +1,8 @@
 ---
 title: "Michael Culver"
 source: "https://starwars.fandom.com/wiki/Michael_Culver"
-revision: 15876381
-archived: 2026-12-02
+revision: 15910104
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
 kind: "People"
@@ -20,11 +20,7 @@ tags:
 > | **Career** | |
 > | Occupation | Actor |
 
-**Michael Culver** ([[June 16]], [[1930s#1938|1938]] – [[February 27]], [[2024]])[^Obituary-1] was an actor who portrayed [[Captain]] [[Lorth Needa]] in [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]]. His on-screen roles outside the franchise included an appearance in the first episode of the acclaimed crime drama *Wallander* alongside fellow Imperial actor [[Malcolm Tierney]], as well as two uncredited appearances in the Bond films *From Russia With Love* and *Thunderball*.
-
-Culver was more prolific as a stage actor, first appearing in several roles with the Dundee Repertory Theatre in 1959 (performing in thirty-five different plays within a two year span) before progressing to the illustrious Old Vic, where many other *Star Wars* actors have also appeared; [[John Boyega]], [[James Earl Jones]], [[Indira Varma]], [[Daniel Mays]] and fellow Imperial [[Michael Pennington]] are others who have also worked with the company.
-
-In addition, Culver also narrated several documentaries and has written poetry. He appeared at a number of *Star Wars* conventions.
+**Michael Culver** ([[June 16]], [[1930s#1938|1938]] – [[February 27]], [[2024]])[^Obituary-1] was an actor who portrayed [[Captain]] [[Lorth Needa]] in [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]].
 
 ## Sources
 

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (102)
+## Pages in this category (103)
 
 - [[Bootana Hutta - Legends|Bootana Hutta/Legends]]
 - [[Boz Pity]]
@@ -83,6 +83,7 @@ In other languages
 - [[Nyss]]
 - [[Omiddelon III]]
 - [[Omiddelon system]]
+- [[Omiddelon system's star]]
 - [[Omiddelon system - Legends|Omiddelon system/Legends]]
 - [[Periphery]]
 - [[Periphery - Legends|Periphery/Legends]]

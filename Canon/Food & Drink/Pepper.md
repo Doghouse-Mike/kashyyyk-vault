@@ -1,8 +1,8 @@
 ---
 title: "Pepper"
 source: "https://starwars.fandom.com/wiki/Pepper"
-revision: 15817531
-archived: 2026-12-02
+revision: 15909824
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Food additives]]"
@@ -20,21 +20,23 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Historical information** | |
+> | Found | • [[Chandrila]] ([[Chando pepper]])[^Cookbook-1]<br>• [[Nal Hutta]] (Spicy swamp pepper)[^Mando-Cookbook-2] |
 > | **Food specifications** | |
 > | Type | [[Vegetable]][^Cookbook-1] |
-> | Edible by | • [[Artiodac\|Artiodacs]][^Cookbook-1]<br>• [[Human\|Humans]][^HttJ-2]<br>• [[Ikkrukkian\|Ikkrukkians]][^LOTJ-3]<br>• [[Tholothian\|Tholothians]][^LOTJ-3]<br>• [[Twi'lek\|Twi'leks]][^LOTJ-3] |
-> | Dishes | [[Roasted Chando Peppers]][^Cookbook-1] |
+> | Edible by | • [[Ardennian]][^Mando-Cookbook-2]<br>• [[Artiodac\|Artiodacs]][^Cookbook-1]<br>• [[Human\|Humans]][^HttJ-3]<br>• [[Hutt]][^Mando-Cookbook-2]<br>• [[Ikkrukkian\|Ikkrukkians]][^LOTJ-4]<br>• [[Tholothian\|Tholothians]][^LOTJ-4]<br>• [[Twi'lek\|Twi'leks]][^LOTJ-4] |
+> | Dishes | • Nal Hutta Blistered Peppers[^Mando-Cookbook-2]<br>• [[Roasted Chando Peppers]][^Cookbook-1] |
 
 > "*When most folks think about peppers, they instantly assume they're going to be spicy. But some peppers have a natural sweetness to 'em that opens up a whole new world of cookin' possibility.*"
 >
 > ―Strono Tuggs
 >
 
-**Pepper** was a type of [[Vegetable|vegetable]][^Cookbook-1] and [[Foodstuff|food]] additive[^HttJ-2] which came in both spicy and sweet varieties.[^Cookbook-1] While on a [[Mission on Denon|mission]] to the [[Planet|planet]] [[Denon]] during the [[Galactic Civil War]], the [[Alliance to Restore the Republic]] agents [[Luke Skywalker]] and [[Nakari Kelen]] found a picnic table stocked with [[Salt|salt]] and pepper after ordering cartoons of [[Noodle|noodles]] from a nearby [[Sakhet's Noodles|noodle bar]]. Kelen added pepper to the [[Nerf nugget|nerf nuggets]] that came with her noodles before eating them.[^HttJ-2] The [[Garden|garden]] of [[Wedge Antilles]] and [[Norra Wexley]] had peppers in it.[^Resistance-Reborn-4] [[Artiodac]] [[Chef|chef]] [[Strono Tuggs]] invented the dish [[Roasted Chando Peppers]] from [[Chandrila|Chandrilan]] [[Chando pepper|chando peppers]], a sweet and edible variety of the vegetable.[^Cookbook-1]
+**Pepper** was a type of [[Vegetable|vegetable]][^Cookbook-1] and [[Foodstuff|food]] additive[^HttJ-3] which came in both spicy and sweet varieties.[^Cookbook-1] While on a [[Mission on Denon|mission]] to the [[Planet|planet]] [[Denon]] during the [[Galactic Civil War]], the [[Alliance to Restore the Republic]] agents [[Luke Skywalker]] and [[Nakari Kelen]] found a picnic table stocked with [[Salt|salt]] and pepper after ordering cartoons of [[Noodle|noodles]] from a nearby [[Sakhet's Noodles|noodle bar]]. Kelen added pepper to the [[Nerf nugget|nerf nuggets]] that came with her noodles before eating them.[^HttJ-3] The [[Garden|garden]] of [[Wedge Antilles]] and [[Norra Wexley]] had peppers in it.[^Resistance-Reborn-5] [[Artiodac]] [[Chef|chef]] [[Strono Tuggs]] invented the dish [[Roasted Chando Peppers]] from [[Chandrila|Chandrilan]] [[Chando pepper|chando peppers]], a sweet and edible variety of the vegetable.[^Cookbook-1] Spicy swamp peppers were found on [[Nal Hutta]] and used by the cook [[Hugo Durant]] to make Nal Hutta Blistered Peppers.[^Mando-Cookbook-2]
 
 ## Behind the scenes
 
-Pepper first [[Canon|canonically]] appeared in the [[2015]] novel *[[Heir to the Jedi]]*, written by [[Kevin Hearne]].[^HttJ-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Pepper - Legends|pepper]] was first mentioned in the *[[Shadows of the Empire Sourcebook]]*, published by [[West End Games]] in [[1996]].[^Shadows-5]
+Pepper first [[Canon|canonically]] appeared in the [[2015]] novel *[[Heir to the Jedi]]*, written by [[Kevin Hearne]].[^HttJ-3] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Pepper - Legends|pepper]] was first mentioned in the *[[Shadows of the Empire Sourcebook]]*, published by [[West End Games]] in [[1996]].[^Shadows-6]
 
 ## Appearances
 
@@ -52,14 +54,16 @@ Pepper first [[Canon|canonically]] appeared in the [[2015]] novel *[[Heir to the
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars - Galaxy's Edge - The Official Black Spire Outpost Cookbook|Star Wars: Galaxy's Edge: The Official Black Spire Outpost Cookbook]]*
 - *[[The Art of Star Wars - Outlaws|The Art of Star Wars: Outlaws]]* (Picture only)
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 
 ## Notes and references
 
 [^Cookbook-1]: *[[Star Wars - Galaxy's Edge - The Official Black Spire Outpost Cookbook|Star Wars: Galaxy's Edge: The Official Black Spire Outpost Cookbook]]*
-[^HttJ-2]: *[[Heir to the Jedi]]*
-[^LOTJ-3]: *[[The High Republic - Light of the Jedi|The High Republic: Light of the Jedi]]*
-[^Resistance-Reborn-4]: *[[Resistance Reborn]]*
-[^Shadows-5]: *[[Shadows of the Empire Sourcebook]]*
+[^Mando-Cookbook-2]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^HttJ-3]: *[[Heir to the Jedi]]*
+[^LOTJ-4]: *[[The High Republic - Light of the Jedi|The High Republic: Light of the Jedi]]*
+[^Resistance-Reborn-5]: *[[Resistance Reborn]]*
+[^Shadows-6]: *[[Shadows of the Empire Sourcebook]]*
 
 ## External links
 
@@ -70,4 +74,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AC%E1%83%98%E1%83%AC%E1%83%90%E1%83%99%E1%83%90)
 
 - Related categories:
-- Peppers
+- [[Category - Peppers|Peppers]]

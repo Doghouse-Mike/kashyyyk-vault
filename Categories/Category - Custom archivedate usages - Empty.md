@@ -13,7 +13,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (190)
+## Pages in this category (188)
 
 - [[Category - Abrams usages with custom archivedate|Category:Abrams usages with custom archivedate]]
 - [[Category - Acme usages with custom archivedate|Category:Acme usages with custom archivedate]]
@@ -170,7 +170,6 @@ tags:
 - [[Category - SWKids usages with custom archivedate|Category:SWKids usages with custom archivedate]]
 - [[Category - SWMiniCite usages with custom archivedate|Category:SWMiniCite usages with custom archivedate]]
 - [[Category - SWMusicWeb usages with custom archivedate|Category:SWMusicWeb usages with custom archivedate]]
-- [[Category - SWU usages with custom archivedate|Category:SWU usages with custom archivedate]]
 - [[Category - Target usages with custom archivedate|Category:Target usages with custom archivedate]]
 - [[Category - Taschen usages with custom archivedate|Category:Taschen usages with custom archivedate]]
 - [[Category - TCG usages with custom archivedate|Category:TCG usages with custom archivedate]]
@@ -195,7 +194,6 @@ tags:
 - [[Category - Unbound usages with custom archivedate|Category:Unbound usages with custom archivedate]]
 - [[Category - UnexpectedGames usages with custom archivedate|Category:UnexpectedGames usages with custom archivedate]]
 - [[Category - UniversalMusic usages with custom archivedate|Category:UniversalMusic usages with custom archivedate]]
-- [[Category - UnlimitedWeb usages with custom archivedate|Category:UnlimitedWeb usages with custom archivedate]]
 - [[Category - UprisingWeb usages with custom archivedate|Category:UprisingWeb usages with custom archivedate]]
 - [[Category - Viz usages with custom archivedate|Category:Viz usages with custom archivedate]]
 - [[Category - Webtoon usages with custom archivedate|Category:Webtoon usages with custom archivedate]]

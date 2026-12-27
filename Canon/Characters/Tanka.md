@@ -1,8 +1,8 @@
 ---
 title: "Tanka"
 source: "https://starwars.fandom.com/wiki/Tanka"
-revision: 15909371
-archived: 2026-12-25
+revision: 15909960
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -33,7 +33,7 @@ tags:
 > ―Tanka
 >
 
-**Tanka** was a [[Trandoshan]] who was a member of the [[Revengers]], a group that fought the [[Crimson Dawn]] criminal syndicate. After Crimson Dawn destroyed the [[Unidentified village (Ankala Sahm and Tanka)|village]] where Tanka and [[Ankala Sahm]] resided, the two joined [[S'ira]], whose own village the syndicate had destroyed, to form the organization, making their goal to seek out where Crimson Dawn was operating and attack its operatives.
+**Tanka** was a [[Trandoshan]] who was a member of the [[Revengers]], a group that fought the [[Crimson Dawn]] criminal syndicate. After Crimson Dawn destroyed the [[Unidentified village (Ankala Sahm and Tanka)|village]] where Tanka and [[Ankala Sahm]] resided, the two joined [[S'ira]], whose own village the syndicate had destroyed, to form the organization, making their goal to seek out where Crimson Dawn was operating and attack its operatives.[^Vader-18-1]
 
 While on [[Calior]], where [[Chief Regional Auditor]] [[Cygnus Anton]] of the [[Galactic Empire]] was making demands to the locals while accompanied by Crimson Dawn enforcers, the Revengers were [[Skirmish on Calior|assisted]] by servants of the [[Dark Lord of the Sith|Sith Lord]] [[Anakin Skywalker|Darth Vader]], who was also on a quest to eliminate the syndicate. Vader recruited Tanka and the other members of the Revengers as [[Vader's crew|part]] of his quest.[^Vader-18-1]
 

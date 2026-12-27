@@ -5,8 +5,8 @@ aliases:
   - "SD-10 robotic infantry soldier"
   - "SD10"
 source: "https://starwars.fandom.com/wiki/SD-10_battle_droid"
-revision: 15654239
-archived: 2026-12-03
+revision: 15910743
+archived: 2026-12-27
 categories:
   - "[[Category - Balmorran Arms products]]"
   - "[[Category - Droid models of the Galactic Empire]]"
@@ -72,7 +72,7 @@ Stronger and more intelligent that its predecessors, particularly the [[SD-9 bat
 > [!quote] Image text
 > SD-10 battle droids alongside soldiers during the Battle of Balmorra
 
-SD-10 battle droids alongside [[Balmorra - Legends|Balmorra]] soldiers during the Battle of Balmorra
+SD-10 battle droids alongside [[Balmorra - Legends|Balmorran]] soldiers during the Battle of Balmorra
 
 Created in [[10 ABY - Legends|10 ABY]] during the reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] [[Operation Shadow Hand|campaign]], the SD-10 was manufactured in the vast droid foundries of [[Balmorra - Legends|Balmorra]]. Resentful of the [[Galactic Empire - Legends|Imperial]] presence, [[Governor - Legends|Governor]] [[Hinch Beltane]] had his engineers, technicians, and designers fit the SD-10s with fast-reaction servos, point-of-impact shield generators, and experimental self-healing metals. Their databanks also contained the tactics programmed into the SD-9s along with foolproof methods of defeating those tactics.
 

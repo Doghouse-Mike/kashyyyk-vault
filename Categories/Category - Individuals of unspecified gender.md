@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12,049)
+## Pages in this category (12,051)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -1034,4 +1034,4 @@ In other languages
 - [[Brantis Mo Fresk's barker]]
 - [[Brashan]]
 
-*…and 11,049 more — see this note's backlinks.*
+*…and 11,051 more — see this note's backlinks.*

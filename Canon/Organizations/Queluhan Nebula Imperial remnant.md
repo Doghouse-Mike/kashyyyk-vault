@@ -1,8 +1,8 @@
 ---
 title: "Queluhan Nebula Imperial remnant"
 source: "https://starwars.fandom.com/wiki/Queluhan_Nebula_Imperial_remnant"
-revision: 15897262
-archived: 2026-12-21
+revision: 15909971
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial holdouts]]"
@@ -26,7 +26,6 @@ tags:
 > | Location(s) | [[Queluhan Nebula]][^Lost-Stars-1] |
 > | **Historical information** | |
 > | Formed from | [[Galactic Empire]][^Lost-Stars-1] |
-> | Date founded | Sometime after [[5 ABY]] |
 
 > "*You will be avenged—when the Empire rises again.*"
 >

@@ -4,8 +4,8 @@ aliases:
   - "Thrawn: The Manga, Vol. 1"
   - "Thrawn, Vol. 1"
 source: "https://starwars.fandom.com/wiki/Thrawn:_The_Manga,_Vol._1"
-revision: 15908139
-archived: 2026-12-25
+revision: 15909720
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon manga volumes]]"
@@ -78,7 +78,7 @@ Droid models
 
 Locations
 
-| - [[Wild Space]]   - [[Unidentified planet (Thrawn's exile)\|Unidentified planet]] |
+| - [[Core Worlds]]   - [[Coruscant]]     - [[Imperial City]]       - [[Royal Imperial Academy]] - [[Wild Space]]   - [[Unidentified planet (Thrawn's exile)\|Unidentified planet]] |
 | --- |
 
 Organizations and titles

@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (190)
+## Pages in this category (192)
 
 - [[925-H]]
 - [[Aka Du]]
@@ -108,12 +108,14 @@ In other languages
 - [[Gotra]]
 - [[Great Cause (Shadowspawn)]]
 - [[Grok]]
+- [[Guavian mecha-nest]]
 - [[Habacha]]
 - [[Hexa]]
 - [[Hexba]]
 - [[Hohokum]]
 - [[Holopedia]]
 - [[Hoxla]]
+- [[Hullepi (culture)]]
 - [[Hyperdrive attenuator]]
 - [[Hyperpin]]
 - [[Hyperspectral imaging]]

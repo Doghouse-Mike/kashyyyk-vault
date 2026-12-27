@@ -3,8 +3,8 @@ title: "Eridicon system/Legends"
 aliases:
   - "Eridicon system/Legends"
 source: "https://starwars.fandom.com/wiki/Eridicon_system/Legends"
-revision: 15111670
-archived: 2026-12-02
+revision: 15910092
+archived: 2026-12-27
 categories:
   - "[[Category - Calamari sector locations]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ The **Eridicon system** was a [[Star system - Legends|star system]] in the [[Cal
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[The Essential Atlas]]* (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

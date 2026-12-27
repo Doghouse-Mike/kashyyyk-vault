@@ -1,8 +1,8 @@
 ---
 title: "Leonore Luxury Liners Incorporated"
 source: "https://starwars.fandom.com/wiki/Leonore_Luxury_Liners_Incorporated"
-revision: 13831762
-archived: 2026-12-02
+revision: 15910527
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Shipwrights]]"
@@ -35,3 +35,7 @@ In the new *[[Star Wars]]* [[Canon|canon]], Leonore Luxury Liners Incorporated w
 
 [^S-S-1]: *[[Starships and Speeders]]*
 [^X-Wing-2]: *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AC%E3%82%AA%E3%83%8E%E3%82%A2%E3%83%BB%E3%83%A9%E3%82%B0%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E3%82%BA%E7%A4%BE)

@@ -1,8 +1,8 @@
 ---
 title: "Bad Business"
 source: "https://starwars.fandom.com/wiki/Bad_Business"
-revision: 15607027
-archived: 2026-12-02
+revision: 15909689
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -59,6 +59,7 @@ The events of the story were later referenced in *[[The Complete Star Wars Encyc
 - [[Star Wars Tales 8|*Star Wars Tales* 8]]
 - *[[Star Wars Tales Volume 2]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

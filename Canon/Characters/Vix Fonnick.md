@@ -3,13 +3,14 @@ title: "Vix Fonnick"
 aliases:
   - "Bly Fonnic"
 source: "https://starwars.fandom.com/wiki/Vix_Fonnick"
-revision: 15822105
-archived: 2026-12-03
+revision: 15909879
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Jedi Masters during the High Republic Era]]"
+  - "[[Category - Pilots]]"
   - "[[Category - Rutian Twi'leks]]"
 skin_color:
   - "Blue"

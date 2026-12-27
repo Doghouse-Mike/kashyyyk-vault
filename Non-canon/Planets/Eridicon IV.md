@@ -3,12 +3,12 @@ title: "Eridicon IV"
 aliases:
   - "Eridicon"
 source: "https://starwars.fandom.com/wiki/Eridicon_IV"
-revision: 15799803
-archived: 2026-12-02
+revision: 15910096
+archived: 2026-12-27
 categories:
   - "[[Category - Calamari sector locations]]"
-  - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Planets in the Outer Rim Territories]]"
   - "[[Category - Planets in the Slice]]"
 region:
@@ -18,7 +18,7 @@ sector:
 system:
   - "[[Eridicon system - Legends]]"
 grid_square: "T-6"
-continuity: "Legends"
+continuity: "Non-canon"
 kind: "Planets"
 tags:
   - fandom/starwars
@@ -36,15 +36,9 @@ tags:
 
 ## Appearances
 
-### Non-canon appearances
-
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First appearance) ([[List of unlicensed sources|Unlicensed]])
-
-## Sources
-
-- *[[The Essential Atlas]]*
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First mentioned)
 
 ## Notes and references
 

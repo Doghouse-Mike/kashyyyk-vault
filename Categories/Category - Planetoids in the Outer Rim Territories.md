@@ -16,12 +16,13 @@ This category is for [[Planetoid|planetoids]] located in the [[Outer Rim Territo
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (27)
+## Pages in this category (28)
 
 - [[400,324 Henryson]]
 - [[Abandoned planetoid]]
 - [[Brenu]]
 - [[Chrellis]]
+- [[Crseih Station]]
 - [[Dantooine's Second Star]]
 - [[Haven (planetoid)]]
 - [[Huip]]

@@ -4,8 +4,8 @@ aliases:
   - "Auberon"
   - "Rock Pirate of Kaneen"
 source: "https://starwars.fandom.com/wiki/Kade_Auberon"
-revision: 15908535
-archived: 2026-12-25
+revision: 15911073
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -58,6 +58,7 @@ Kade Auberon will be portrayed by [[Ryan Gosling]] in the [[2027]] film *[[Star 
 - [*Star Wars: Starfighter* Teaser Trailer and Poster Art](https://www.starwars.com/news/star-wars-starfighter-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261130171011/https://www.starwars.com/news/star-wars-starfighter-trailer))
 - [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://www.youtube.com/watch?v=-2--8j4JRcI) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261130170416/https://www.youtube.com/watch?v=-2--8j4JRcI))
 - [Kade Auberon](https://www.starwars.com/databank/kade-auberon) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20261130214949/https://www.starwars.com/databank/kade-auberon)) (First identified as Rock Pirate of Kaneen)
+- [RT-CH8 "Ratchet"](https://www.starwars.com/databank/rt-ch8-ratchet) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20261226043137/https://www.starwars.com/databank/rt-ch8-ratchet))
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "Artuo Pratuhr"
 aliases:
   - "Artuo"
 source: "https://starwars.fandom.com/wiki/Artuo_Pratuhr"
-revision: 15909504
-archived: 2026-12-25
+revision: 15910025
+archived: 2026-12-27
 categories:
   - "[[Category - Archaeologists]]"
   - "[[Category - Humans]]"
@@ -105,7 +105,7 @@ Pratuhr would go on to make his first appearance in an illustration in *[[Jango 
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons (Picture only)
 - [[The Official Star Wars Fact File 98|*The Official Star Wars Fact File* 98]] (Cover only)
 - [[Star Wars (Hasbro toy line)|Hasbro's *Star Wars* toy line]] ('03 Basic Figure: [#38: Ayy Vida (Outlander Nightclub Patron)](https://www.rebelscum.com/sw0338ayyvida.asp))  ([backup link](https://web.archive.org/web/20210126032252/https://www.rebelscum.com/sw0338ayyvida.asp)) (Picture only)
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (Picture only)
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]] (Picture only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]] (First identified as Artuo Pratuhr)

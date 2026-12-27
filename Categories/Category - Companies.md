@@ -27,7 +27,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (167)
+## Pages in this category (168)
 
 - [[Adarian government]]
 - [[AestheTech Incorporated]]
@@ -61,6 +61,7 @@ In other languages
 - [[Czerka Interstellar]]
 - [[Daa Corporation]]
 - [[Damask Holdings]]
+- [[Devaronian Explorers]]
 - [[Dex Acquisitions]]
 - [[Dieterschach]]
 - [[Drekker Industries]]

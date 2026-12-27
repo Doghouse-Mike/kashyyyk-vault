@@ -1,8 +1,8 @@
 ---
 title: "Docking Bay 35"
 source: "https://starwars.fandom.com/wiki/Docking_Bay_35"
-revision: 15784195
-archived: 2026-12-02
+revision: 15910098
+archived: 2026-12-27
 categories:
   - "[[Category - Mos Eisley hangars and docking bays]]"
   - "[[Category - Non-canon Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First appearance)
 
 ## Notes and references
 

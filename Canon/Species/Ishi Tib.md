@@ -1,8 +1,8 @@
 ---
 title: "Ishi Tib"
 source: "https://starwars.fandom.com/wiki/Ishi_Tib"
-revision: 15908032
-archived: 2026-12-25
+revision: 15909572
+archived: 2026-12-27
 categories:
   - "[[Category - Amphibian sentient species]]"
   - "[[Category - Canon articles]]"
@@ -78,7 +78,9 @@ The species was most comfortable underwater.[^VE-6] Ishi Tib spoke a [[Language|
 
 ## History
 
-Ishi Tib evolved from large [[Bone|bony]] [[Fish|fish]] that lived in the [[Coral|coral]] reefs of their home planet.[^Lead-By-Example-FFG-8] Ishi Tib were seen in the wider galaxy by [[382 BBY]].[^THRDate-15] The species was represented in the [[Galactic Senate]].[^Episode-II-16]
+Ishi Tib evolved from large [[Bone|bony]] [[Fish|fish]] that lived in the [[Coral|coral]] reefs of their home planet.[^Lead-By-Example-FFG-8] Ishi Tib were seen in the wider galaxy by [[382 BBY]].[^THRDate-15] The species was represented in the [[Galactic Senate]] during the [[Republic Era]].[^Episode-II-16]
+
+The [[Galactic Empire]] established authority over the Ishi Tibs and their homeworld[^Trouble-at-Tibrin-7] following [[Emperor]] [[Darth Sidious|Sheev Palpatine]]'s [[Proclamation of the New Order|rise to power]] in [[19 BBY]].[^Timelines-17] Following the destruction of the [[DS-1 Orbital Battle Station|Death Star]] at the [[Battle of Yavin]], Mariod [[Govi]] of Tibrin negotiated a deal with [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] for the Ishi Tib people to formally fight on the side of the [[Alliance to Restore the Republic|Rebel Alliance]] in the [[Galactic Civil War]].[^Trouble-at-Tibrin-Part-II-18]
 
 ## Ishi Tib in the galaxy
 
@@ -86,13 +88,13 @@ Ishi Tib evolved from large [[Bone|bony]] [[Fish|fish]] that lived in the [[Cora
 
 An Ishi Tib [[Lieutenant|lieutenant]] of the [[New Republic Defense Fleet]]
 
-Most Ishi Tib did not leave their homeworld. Those who did were highly sought after by other governments and corporations. Their aptitude for overseeing complex projects had made them especially sought after as tacticians, executives, project managers, planners, and accountants.[^Lead-By-Example-FFG-8] However, some Ishi Tib worked in criminal professions, such as [[Pirate|piracy]][^A-Test-of-Strength-17] or in the employ of [[Crime lord|crime lords]].[^AEYNTK-18] [[Unidentified Ishi Tib pirate|One]] such Ishi Tib was a member of the [[Ohnaka Gang]].[^A-Test-of-Strength-17] Another, [[Benjar Pranic]], served in the [[Silvo's pirates|pirate crew]] of [[Captain]] [[Jod Na Nawood|Silvo]] during the [[New Republic Era]].[^Very-Interesting-19] A [[Unidentified Ishi Tib pirate (Silvo's pirates)|second Ishi Tib]] also served with Silvo. Both that pirate[^SC-101-20] and Pranic supported [[First Mate]] [[Brutus]]'s mutiny against Silvo.[^Very-Interesting-19]
+Most Ishi Tib did not leave their homeworld. Those who did were highly sought after by other governments and corporations. Their aptitude for overseeing complex projects had made them especially sought after as tacticians, executives, project managers, planners, and accountants.[^Lead-By-Example-FFG-8] However, some Ishi Tib worked in criminal professions, such as [[Pirate|piracy]][^A-Test-of-Strength-19] or in the employ of [[Crime lord|crime lords]].[^AEYNTK-20] [[Unidentified Ishi Tib pirate|One]] such Ishi Tib was a member of the [[Ohnaka Gang]].[^A-Test-of-Strength-19] Another, [[Benjar Pranic]], served in the [[Silvo's pirates|pirate crew]] of [[Captain]] [[Jod Na Nawood|Silvo]] during the [[New Republic Era]].[^Very-Interesting-21] A [[Unidentified Ishi Tib pirate (Silvo's pirates)|second Ishi Tib]] also served with Silvo. Both that pirate[^SC-101-22] and Pranic supported [[First Mate]] [[Brutus]]'s mutiny against Silvo.[^Very-Interesting-21]
 
-[[Shasa Tiel]] worked for the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]][^AEYNTK-18] and traveled on Jabba's [[Sail barge|sail barge]], the *[[Khetanna]]*, during the [[Rescue of Han Solo]].[^Episode-VI-9] The Ishi Tib [[Pendewqell]] worked for [[Sidon Ithano]].[^Corsair-21] One Ishi Tib criminal was located on [[Lothal]] and was shot by the Imperial [[Lieutenant]] [[Jenkes]][^Ezra-s-Gamble-22] in 5 ABY.[^EzrasGambleDate-23] On the ringed [[Space station|space station]] [[Glavis Ringworld]] there was an Ishi Tib who was the master of a guild.[^Return-24] In 0 ABY,[^DateSW2015-8-25] an Ishi Tib was present at a [[Unidentified bar (Nar Shaddaa)|bar]] on [[Nar Shaddaa|Nar Shadda]], he was surprised when Jedi Knight [[Luke Skywalker]] drew his lightsaber.[^SW2015-8-26]
+[[Shasa Tiel]] worked for the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]][^AEYNTK-20] and traveled on Jabba's [[Sail barge|sail barge]], the *[[Khetanna]]*, during the [[Rescue of Han Solo]].[^Episode-VI-9] The Ishi Tib [[Pendewqell]] worked for [[Sidon Ithano]].[^Corsair-23] One Ishi Tib criminal was located on [[Lothal]] and was shot by the Imperial [[Lieutenant]] [[Jenkes]][^Ezra-s-Gamble-24] in 5 ABY.[^EzrasGambleDate-25] On the ringed [[Space station|space station]] [[Glavis Ringworld]] there was an Ishi Tib who was the master of a guild.[^Return-26] In 0 ABY,[^DateSW2015-8-27] an Ishi Tib was present at a [[Unidentified bar (Nar Shaddaa)|bar]] on [[Nar Shaddaa|Nar Shadda]], he was surprised when Jedi Knight [[Luke Skywalker]] drew his lightsaber.[^SW2015-8-28]
 
-Waks Burr was a patron[^AOTC-27] of the [[Outlander Club]] in the [[Uscru Entertainment District]] of the [[Planet|planet]] [[Coruscant]][^Coruscant-28] in [[22 BBY]].[^Date-29] [[Waks Trode]] was present in the [[Galaxies Opera House]] in the [[Uscru District]] of Coruscant during a performance of the [[Opera|opera]] *[[Squid Lake]]*.[^USWNE-30] [[Mich Matt]] was an Ishi Tib technician that was kidnapped by the Empire to work on a secret project but was rescued by the young rebel [[Ezra Bridger]].[^INR-31]
+Waks Burr was a patron[^AOTC-29] of the [[Outlander Club]] in the [[Uscru Entertainment District]] of the [[Planet|planet]] [[Coruscant]][^Coruscant-30] in [[22 BBY]].[^Date-31] [[Waks Trode]] was present in the [[Galaxies Opera House]] in the [[Uscru District]] of Coruscant during a performance of the [[Opera|opera]] *[[Squid Lake]]*.[^USWNE-32] [[Mich Matt]] was an Ishi Tib technician that was kidnapped by the Empire to work on a secret project but was rescued by the young rebel [[Ezra Bridger]].[^INR-33]
 
-Many Ishi Tib worked in more legitimate environments. Of these, [[Gume Saam]] was a [[Senator|senator]] representing the [[Techno Union]] in the [[Galactic Senate|Republic Senate]][^heroes-32] while [[Gani Riduli]] represented the [[InterGalactic Banking Clan|Banking Clan]] in the [[Imperial Senate]].[^TCC-33] [[Govi]] served as the [[Mariod]] of Tibrin in the early period of the [[Galactic Civil War]].[^Trouble-at-Tibrin-7] An Ishi Tib, [[Ral Garas]], served as an advisor to [[King]] [[Amand]] of the [[Planet|planet]] [[Molos]].[^Lead-By-Example-FFG-8] During the Galactic Civil War, some Ishi Tib fought for the [[Alliance to Restore the Republic]],[^Battlefront-34] including [[Volk Aymeric]], who [[Captain|captained]] an [[Remembrance|EF76 Nebulon-B escort frigate]].[^Moving-Target-14] Many Ishi Tib who joined the Rebel Alliance were greatly admired for their tactical prowess.[^Lead-By-Example-FFG-8] Four Ishi Tib,[^Episode-VI-9] including [[Vek Drow]][^CheeDiscord-35] were present at the briefing before the [[Battle for Endor]][^Episode-VI-9] aboard the [[Flagship|flagship]] of the [[Rebel Alliance Navy|Alliance Fleet]], *[[Home One]]*.[^CGttSWG-36] [[Beke Mon'z]] was an Ishi Tib operative of the [[New Republic Security Bureau]].[^Free-Fall-37] At least one Ishi Tib, [[Blish]] volunteered to be a member in the [[Republic Defense Coalition]] during the [[High Republic Era]].[^Tears-of-the-Nameless-38] An Ishi Tib, [[Harta]], lived in [[Black Spire Outpost]] on[^Elee-Me-39] the [[Outer Rim Territories|Outer Rim]][^TGTB-40] and owned the [[Black Spire Station]].[^Staff-41]
+Many Ishi Tib worked in more legitimate environments. Of these, [[Gume Saam]] was a [[Senator|senator]] representing the [[Techno Union]] in the [[Galactic Senate|Republic Senate]][^heroes-34] while [[Gani Riduli]] represented the [[InterGalactic Banking Clan|Banking Clan]] in the [[Imperial Senate]].[^TCC-35] [[Govi]] served as the [[Mariod]] of Tibrin in the early period of the [[Galactic Civil War]].[^Trouble-at-Tibrin-7] An Ishi Tib, [[Ral Garas]], served as an advisor to [[King]] [[Amand]] of the [[Planet|planet]] [[Molos]].[^Lead-By-Example-FFG-8] During the Galactic Civil War, some Ishi Tib fought for the [[Alliance to Restore the Republic]],[^Battlefront-36] including [[Volk Aymeric]], who [[Captain|captained]] an [[Remembrance|EF76 Nebulon-B escort frigate]].[^Moving-Target-14] Many Ishi Tib who joined the Rebel Alliance were greatly admired for their tactical prowess.[^Lead-By-Example-FFG-8] Four Ishi Tib,[^Episode-VI-9] including [[Vek Drow]][^CheeDiscord-37] were present at the briefing before the [[Battle for Endor]][^Episode-VI-9] aboard the [[Flagship|flagship]] of the [[Rebel Alliance Navy|Alliance Fleet]], *[[Home One]]*.[^CGttSWG-38] [[Beke Mon'z]] was an Ishi Tib operative of the [[New Republic Security Bureau]].[^Free-Fall-39] At least one Ishi Tib, [[Blish]] volunteered to be a member in the [[Republic Defense Coalition]] during the [[High Republic Era]].[^Tears-of-the-Nameless-40] An Ishi Tib, [[Harta]], lived in [[Black Spire Outpost]] on[^Elee-Me-41] the [[Outer Rim Territories|Outer Rim]][^TGTB-42] and owned the [[Black Spire Station]].[^Staff-43]
 
 ## Behind the scenes
 
@@ -103,9 +105,9 @@ Many Ishi Tib worked in more legitimate environments. Of these, [[Gume Saam]] wa
 
 Ishi Tib hands made for Return of the Jedi
 
-The Ishi Tib first appeared in [[1983]]'s [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], directed by [[Richard Marquand]].[^Episode-VI-9] The design of the species was based on a maquette sculpted by [[Chris Walas]], who stated that this maquette was his favorite of the ones he made for the film. The maquette featured a flesh-like tone compared to how Ishi Tib would eventually look.[^WalasMaquetteInterview-42]
+The Ishi Tib first appeared in [[1983]]'s [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], directed by [[Richard Marquand]].[^Episode-VI-9] The design of the species was based on a maquette sculpted by [[Chris Walas]], who stated that this maquette was his favorite of the ones he made for the film. The maquette featured a flesh-like tone compared to how Ishi Tib would eventually look.[^WalasMaquetteInterview-44]
 
-During Production on the film the Ishi Tib had the production name of "Starfish".[^Archeology2025-43] [[Nilo Rodis-Jamero]], a costume designer and costume artist on *Return of the Jedi*, sketched one of the Ishi Tib Rebel Alliance members seen in the [[Home One]] briefing room.[^ArtOf-44] The Ishi Tib mask which was used in *Return of the Jedi*, sculpted by [[Tony McVey]], was copied and used for other Ishi Tibs in the film[^Archeology2025-43][^SpinaTibEmail-45] Ishi Tib originally had mitten-like hands in *Return of the Jedi*,[^Episode-VI-9] but when the species returned for [[Star Wars - Episode I The Phantom Menace|*Star Wars:* Episode I *The Phantom Menace*]], new hand molds were made that replaced them with the flipper-like hands,[^The-Phantom-Menace-4] with all subsequent live-action Ishi Tib following suit.[^Shadow-Warrior-3] The Ishi Tib made for *The Phantom Menace* all had a second face on the back of their respective mask to use as a second species.[^SpinaTibEmail-45] [[Canon|Canonically]], the Ishi Tib were first identified in the episode guide for the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[A Test of Strength]]."[^Guide-46]
+During Production on the film the Ishi Tib had the production name of "Starfish".[^Archeology2025-45] [[Nilo Rodis-Jamero]], a costume designer and costume artist on *Return of the Jedi*, sketched one of the Ishi Tib Rebel Alliance members seen in the [[Home One]] briefing room.[^ArtOf-46] The Ishi Tib mask which was used in *Return of the Jedi*, sculpted by [[Tony McVey]], was copied and used for other Ishi Tibs in the film[^Archeology2025-45][^SpinaTibEmail-47] Ishi Tib originally had mitten-like hands in *Return of the Jedi*,[^Episode-VI-9] but when the species returned for [[Star Wars - Episode I The Phantom Menace|*Star Wars:* Episode I *The Phantom Menace*]], new hand molds were made that replaced them with the flipper-like hands,[^The-Phantom-Menace-4] with all subsequent live-action Ishi Tib following suit.[^Shadow-Warrior-3] The Ishi Tib made for *The Phantom Menace* all had a second face on the back of their respective mask to use as a second species.[^SpinaTibEmail-47] [[Canon|Canonically]], the Ishi Tib were first identified in the episode guide for the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* episode "[[A Test of Strength]]."[^Guide-48]
 
 ### Concept art gallery
 
@@ -137,9 +139,9 @@ The side of the original "Starfish" maquette by Chris Walas
 
 The back of the original "Starfish" maquette by Chris Walas
 
-![Concept art by Nilo Rodis-Jamero[44|185](https://static.wikia.nocookie.net/starwars/images/2/2a/NiloIshiTibAlliance.png/revision/latest/scale-to-width-down/800)
+![Concept art by Nilo Rodis-Jamero[46|185](https://static.wikia.nocookie.net/starwars/images/2/2a/NiloIshiTibAlliance.png/revision/latest/scale-to-width-down/800)
 
-Concept art by Nilo Rodis-Jamero[^ArtOf-44]
+Concept art by Nilo Rodis-Jamero[^ArtOf-46]
 
 |  |
 | --- |
@@ -172,36 +174,38 @@ Concept art by Nilo Rodis-Jamero[^ArtOf-44]
 [^Moving-Target-14]: *[[Moving Target - A Princess Leia Adventure|Moving Target: A Princess Leia Adventure]]*
 [^THRDate-15]: *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates the events of *The High Republic* (2022) 5 to [[382 BBY]].
 [^Episode-II-16]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^A-Test-of-Strength-17]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
-[^AEYNTK-18]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
-[^Very-Interesting-19]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Very Interesting, As an Astrogation Problem]]"
-[^SC-101-20]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[This Could Be a Real Adventure]]"
-[^Corsair-21]: "[[The Crimson Corsair and the Lost Treasure of Count Dooku]]"
-[^Ezra-s-Gamble-22]: *[[Ezra's Gamble]]*
-[^EzrasGambleDate-23]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Ezra's Gamble]]*, which includes the [[Death|death]] of the **Ishi Tib** on [[Lothal]], to [[5 BBY]].
-[^Return-24]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
-[^DateSW2015-8-25]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Star Wars* (2015) 8 to [[0 ABY]].
-[^SW2015-8-26]: [[Star Wars (2015) 8|*Star Wars* (2015) 8]]
-[^AOTC-27]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Coruscant-28]: "[[Coruscant (reference book)|Coruscant]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^Date-29]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] to [[22 BBY]].
-[^USWNE-30]: *[[Ultimate Star Wars, New Edition]]*
-[^INR-31]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[In the Name of the Rebellion]]"
-[^heroes-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
-[^TCC-33]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Clone Conspiracy]]"
-[^Battlefront-34]: *[[Star Wars Battlefront]]*
-[^CheeDiscord-35]: Leland Chee (@.holocronkeeper) in [[Wookieepedia]]'s Discord server ([[April 1]], [[2025]]): "For example, I decided that Vek Drow is an Ishi Tib in Return of the Jedi. Were they at Mos Eisley for the Boonta Eve race? Who knows. But at least that RotJ character has a name." ([message link](https://discord.com/channels/397848917036761090/492457166771322881/1356665374845829290)) (screenshot)
-[^CGttSWG-36]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
-[^Free-Fall-37]: *[[Poe Dameron - Free Fall|Poe Dameron: Free Fall]]*
-[^Tears-of-the-Nameless-38]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
-[^Elee-Me-39]: *[[Elee & Me]]*
-[^TGTB-40]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]*
-[^Staff-41]: [[Black Spire Station]] has official backstory elements that, while not directly published for the public, are officially [[Canon|canon]] details that can be obtained verbally from cast members working in the area.
-[^WalasMaquetteInterview-42]: [Chris Walas on Designing Ishi Tib for Return of the Jedi](https://www.youtube.com/watch?v=kHuOMeYngVM) on the [Regal Robot](https://www.youtube.com/@RegalRobot) [YouTube channel](https://www.youtube.com/@RegalRobot) ([backup link](https://web.archive.org/web/20250917193801/https://www.youtube.com/watch?v=kHuOMeYngVM))
-[^Archeology2025-43]: [BTS - Return of the Jedi's Creatures | Full Panel #indianacomicconvention #starwarshistory #rotj](https://www.youtube.com/watch?v=kzWqHmjdZZ0) on the [FanX Comic Conventions](https://www.youtube.com/@FanXComicConventions) [YouTube channel](https://www.youtube.com/@FanXComicConventions) ([backup link](https://web.archive.org/web/20250331075359/https://www.youtube.com/watch?v=kzWqHmjdZZ0))
-[^ArtOf-44]: *[[The Art of Star Wars Episode VI - Return of the Jedi|The Art of Star Wars Episode VI: Return of the Jedi]]*
-[^SpinaTibEmail-45]: Email from Tom Spina on [[November 4]], [[2025]] — Used with permission
-[^Guide-46]: ["A Test of Strength" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121109212042/https://www.starwars.com/explore/the-clone-wars/ep507) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep507) is obsolete) |
+[^Timelines-17]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Trouble-at-Tibrin-Part-II-18]: ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800) "[[The Trouble at Tibrin, Part II]]" — [[Star Wars Adventures (2017) 5|*Star Wars Adventures* (2017) 5]]
+[^A-Test-of-Strength-19]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Test of Strength]]"
+[^AEYNTK-20]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
+[^Very-Interesting-21]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[Very Interesting, As an Astrogation Problem]]"
+[^SC-101-22]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[This Could Be a Real Adventure]]"
+[^Corsair-23]: "[[The Crimson Corsair and the Lost Treasure of Count Dooku]]"
+[^Ezra-s-Gamble-24]: *[[Ezra's Gamble]]*
+[^EzrasGambleDate-25]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Ezra's Gamble]]*, which includes the [[Death|death]] of the **Ishi Tib** on [[Lothal]], to [[5 BBY]].
+[^Return-26]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
+[^DateSW2015-8-27]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Star Wars* (2015) 8 to [[0 ABY]].
+[^SW2015-8-28]: [[Star Wars (2015) 8|*Star Wars* (2015) 8]]
+[^AOTC-29]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^Coruscant-30]: "[[Coruscant (reference book)|Coruscant]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Date-31]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] to [[22 BBY]].
+[^USWNE-32]: *[[Ultimate Star Wars, New Edition]]*
+[^INR-33]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[In the Name of the Rebellion]]"
+[^heroes-34]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Heroes on Both Sides]]"
+[^TCC-35]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Clone Conspiracy]]"
+[^Battlefront-36]: *[[Star Wars Battlefront]]*
+[^CheeDiscord-37]: Leland Chee (@.holocronkeeper) in [[Wookieepedia]]'s Discord server ([[April 1]], [[2025]]): "For example, I decided that Vek Drow is an Ishi Tib in Return of the Jedi. Were they at Mos Eisley for the Boonta Eve race? Who knows. But at least that RotJ character has a name." ([message link](https://discord.com/channels/397848917036761090/492457166771322881/1356665374845829290)) (screenshot)
+[^CGttSWG-38]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+[^Free-Fall-39]: *[[Poe Dameron - Free Fall|Poe Dameron: Free Fall]]*
+[^Tears-of-the-Nameless-40]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
+[^Elee-Me-41]: *[[Elee & Me]]*
+[^TGTB-42]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]*
+[^Staff-43]: [[Black Spire Station]] has official backstory elements that, while not directly published for the public, are officially [[Canon|canon]] details that can be obtained verbally from cast members working in the area.
+[^WalasMaquetteInterview-44]: [Chris Walas on Designing Ishi Tib for Return of the Jedi](https://www.youtube.com/watch?v=kHuOMeYngVM) on the [Regal Robot](https://www.youtube.com/@RegalRobot) [YouTube channel](https://www.youtube.com/@RegalRobot) ([backup link](https://web.archive.org/web/20250917193801/https://www.youtube.com/watch?v=kHuOMeYngVM))
+[^Archeology2025-45]: [BTS - Return of the Jedi's Creatures | Full Panel #indianacomicconvention #starwarshistory #rotj](https://www.youtube.com/watch?v=kzWqHmjdZZ0) on the [FanX Comic Conventions](https://www.youtube.com/@FanXComicConventions) [YouTube channel](https://www.youtube.com/@FanXComicConventions) ([backup link](https://web.archive.org/web/20250331075359/https://www.youtube.com/watch?v=kzWqHmjdZZ0))
+[^ArtOf-46]: *[[The Art of Star Wars Episode VI - Return of the Jedi|The Art of Star Wars Episode VI: Return of the Jedi]]*
+[^SpinaTibEmail-47]: Email from Tom Spina on [[November 4]], [[2025]] — Used with permission
+[^Guide-48]: ["A Test of Strength" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20121109212042/https://www.starwars.com/explore/the-clone-wars/ep507) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep507) is obsolete) |
 | --- |
 
 In other languages

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Adarian traveler's sandals]]
 - [[Aleemas]]
@@ -37,6 +37,7 @@ In other languages
 - [[Liwari shoes]]
 - [[Liwari shoes - Legends|Liwari shoes/Legends]]
 - [[Magic shoes]]
+- [[Magnetization hull grippers]]
 - [[Master-Grav 1000]]
 - [[Positive grip shoes]]
 - [[Repulsorlift skate]]

@@ -3,8 +3,8 @@ title: "Darth Xarion"
 aliases:
   - "Xarion"
 source: "https://starwars.fandom.com/wiki/Darth_Xarion"
-revision: 15899880
-archived: 2026-12-21
+revision: 15910970
+archived: 2026-12-27
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -55,7 +55,7 @@ In Update 5.10 *Jedi Under Siege*, Darth Xarion is indirectly mentioned by [[NR-
 
 For Imperial players, after [[Darth Malgus]] is defeated on [[Elom (planet) - Legends|Elom]], Xarion will arrive to help restrain him with the Force and arrest him.[^Ruins-of-Nul-9]
 
-In Update 8.0 *Masters of the Force*, Darth Xarion will be killed Jadus' followers alongside the Imperial Guard, loyal soldiers, [[Maiya Vix]], and either [[Darth Acina|Acina]] or [[Darth Vowrawn|Vowrawn]] depending on the choices made in *War for Iokath*.[^Galaxy-in-Chaos-2]
+In Update 8.0 *Masters of the Force*, Darth Xarion will be killed Jadus' followers alongside the Imperial Guard, loyal soldiers, [[Maiya Vix]], and either [[Darth Acina|Acina]] or [[Darth Vowrawn|Vowrawn]] depending on the choices made in *War for Iokath*.[^Odessen-10]
 
 ## Appearances
 
@@ -63,6 +63,7 @@ In Update 8.0 *Masters of the Force*, Darth Xarion will be killed Jadus' followe
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* (Indirect mention only)
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (First appearance)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- [[Star Wars - The Old Republic - Masters of the Force|*Star Wars: The Old Republic: Masters of the Force*]]
 
 ## Sources
 
@@ -76,7 +77,7 @@ In Update 8.0 *Masters of the Force*, Darth Xarion will be killed Jadus' followe
 ## Notes and references
 
 [^8-0-Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
-[^Galaxy-in-Chaos-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]] Cite error: Invalid `<ref>` tag; name "Galaxy in Chaos" defined multiple times with different content
+[^Galaxy-in-Chaos-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]
 [^Onslaught-3]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 [^Shinytoy-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Imperial Mission: "Shiny New Toy" on Dantooine
 [^Blind-Hatred-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Diplomacy Crew Skill mission: "Blind Hatred"
@@ -84,6 +85,7 @@ In Update 8.0 *Masters of the Force*, Darth Xarion will be killed Jadus' followe
 [^Secrets-Unmasked-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Imperial Mission: "Secrets Unmasked" on Odessen
 [^TOR-Dates-Forums-8]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)) the events of Game Updates released in [[2017]] can be placed in [[3629 BBY]], the events from Game Update 5.9 through 5.10 can be placed in [[3628 BBY]], and the events from Game Update 5.10.3 can be placed in [[3627 BBY]]. Therefore, the events of Game Update 5.10: Jedi Under Siege can be placed in 3628 [[Galactic Standard Calendar|BBY]].
 [^Ruins-of-Nul-9]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Flashpoint: "Ruins of Nul"
+[^Odessen-10]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Odessen]]
 
 In other languages
 

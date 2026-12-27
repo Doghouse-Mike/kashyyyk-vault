@@ -3,8 +3,8 @@ title: "71st Elite Mechanized Assault Group"
 aliases:
   - "71st Elite Mechanized"
 source: "https://starwars.fandom.com/wiki/71st_Elite_Mechanized_Assault_Group"
-revision: 15901918
-archived: 2026-12-21
+revision: 15910700
+archived: 2026-12-27
 categories:
   - "[[Category - Imperial Army battlegroups]]"
   - "[[Category - Legends articles]]"
@@ -31,7 +31,7 @@ tags:
 
 > "*The century tank is the pride of the 71st Elite Mechanized Assault Group.*"
 >
-> ―Imperial Handbook: A Commander's Guide on the 71st Elite Mechanized Assault Group
+> ―*Imperial Handbook: A Commander's Guide*
 >
 
 The **71st Elite Mechanized Assault Group** was an elite unit that operated within the [[Imperial Army - Legends|army]] of the [[Galactic Empire - Legends|Galactic Empire]][^Imperial-Handbook-2] by [[0 BBY - Legends|0 BBY]].[^Handbook-Date-3] The [[Battle group - Legends|assault group]] utilized [[TIE crawler - Legends|century tanks]], a type of compact treaded assault [[Tank - Legends|vehicle]] also known as TIE crawlers. *[[Imperial Handbook - A Commander's Guide|Imperial Handbook: A Commander's Guide]]*, an [[Imperial Military - Legends|Imperial Military]] manual[^Imperial-Handbook-2] published by the same [[Standard year - Legends|year]],[^Handbook-Date-3] noted that the century tank was the pride of the 71st Elite Mechanized Assault Group.[^Imperial-Handbook-2] The group used a [[Color - Legends|dark-gray]] paint scheme on their TIE crawlers.[^Model-1]

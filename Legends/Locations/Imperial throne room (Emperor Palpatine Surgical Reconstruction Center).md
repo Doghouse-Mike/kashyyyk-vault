@@ -1,8 +1,8 @@
 ---
 title: "Imperial throne room (Emperor Palpatine Surgical Reconstruction Center)"
 source: "https://starwars.fandom.com/wiki/Imperial_throne_room_(Emperor_Palpatine_Surgical_Reconstruction_Center)"
-revision: 15771204
-archived: 2026-12-02
+revision: 15909809
+archived: 2026-12-27
 categories:
   - "[[Category - Coruscant medical facilities]]"
   - "[[Category - Emperor's throne rooms]]"
@@ -46,6 +46,7 @@ As his old [[Chancellor's Suite - Legends|offices]] were in ruins in the [[Repub
 - [[Dark Times 1|*Dark Times* 1]]
 - *[[Dark Lord - The Rise of Darth Vader|Dark Lord: The Rise of Darth Vader]]* (and [[Dark Lord - The Rise of Darth Vader (unabridged audiobook)|unabridged audiobook]])
 - [[Dark Times 12|*Dark Times* 12]] (Vision)
+- [[Dark Times 13|*Dark Times* 13]]
 
 ## Notes and references
 

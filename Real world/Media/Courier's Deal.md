@@ -1,8 +1,8 @@
 ---
 title: "Courier's Deal"
 source: "https://starwars.fandom.com/wiki/Courier's_Deal"
-revision: 15264191
-archived: 2026-12-02
+revision: 15910290
+archived: 2026-12-27
 categories:
   - "[[Category - 1994 articles and stories]]"
   - "[[Category - Creatures of the Galaxy narratives]]"
@@ -39,7 +39,7 @@ tags:
 
 Characters
 
-| - [[Myinyar]] (First appearance) |
+| - [[Myinyar]] (First appearance) - [[Unidentified female Human (Ando)]] (First appearance) |
 | --- |
 
 Organizations and titles

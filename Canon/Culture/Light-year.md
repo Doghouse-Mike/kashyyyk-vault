@@ -5,8 +5,8 @@ aliases:
   - "Light years"
   - "Ly"
 source: "https://starwars.fandom.com/wiki/Light-year"
-revision: 15867034
-archived: 2026-12-02
+revision: 15910611
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -25,6 +25,8 @@ tags:
 >
 
 The **light-year**[^Trkn-2] (also spelled "light year")[^Skywalker-Strikes-1] was a unit of distance used in astronomy.[^Trkn-2] It corresponded to the distance that light traveled in a [[Standard year|standard year]], which was approximately 9.5 trillion [[Kilometer|kilometers]].[^Falcon-61-3]
+
+Since the [[Galactic Standard Calendar]] year was 365 days, a Galactic Standard Light Year would have been exactly 9,454,254,955,488,000 meters.
 
 ## Appearances
 

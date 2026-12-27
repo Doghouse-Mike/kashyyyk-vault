@@ -1,8 +1,8 @@
 ---
 title: "Lyndsay Pearson"
 source: "https://starwars.fandom.com/wiki/Lyndsay_Pearson"
-revision: 15889891
-archived: 2026-12-21
+revision: 15910898
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars game developers]]"
 kind: "People"

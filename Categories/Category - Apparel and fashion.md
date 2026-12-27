@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (24)
 
 - [['Hard Wear' work clothes|"Hard Wear" work clothes]]
 - [[Acachlan suit]]
@@ -36,10 +36,12 @@ In other languages
 - [[Category - Hunters of the Outer Rim equipment|Category:Hunters of the Outer Rim equipment]]
 - [[Category - Personal apparel|Category:Personal apparel]]
 - [[Cerean cuff]]
+- [[Chemical handkerchief]]
 - [[Clothing]]
 - [[Clothing - Legends|Clothing/Legends]]
 - [[Crimson Prowler gear]]
 - [[Jerkin - Legends|Jerkin/Legends]]
+- [[Neural-shock lapel]]
 - [[Shimmersilk pajamas]]
 - [[Skull stone]]
 - [[Subtram Hunter gear]]

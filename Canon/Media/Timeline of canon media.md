@@ -1,8 +1,8 @@
 ---
 title: "Timeline of canon media"
 source: "https://starwars.fandom.com/wiki/Timeline_of_canon_media"
-revision: 15909538
-archived: 2026-12-25
+revision: 15909919
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Media timelines]]"
@@ -2410,7 +2410,7 @@ Canon media that is not listed on the timeline currently is tracked here.
 | c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka 8\|*Ahsoka* 8]]  - Comic adaptation of "[[Part Eight - The Jedi, the Witch, and the Warlord\|Part Eight: The Jedi, the Witch, and the Warlord]]." | 2025-02-19 |
 | c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka — Escape from Thrawn 1\|*Ahsoka — Escape from Thrawn* 1]] | 2027-01-20 |
 | c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka — Escape from Thrawn 2\|*Ahsoka — Escape from Thrawn* 2]] | 2027-02-24 |
-| c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] | 2027-XX-XX |
+| c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] | 2027-03-31 |
 | c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka — Escape from Thrawn 4\|*Ahsoka — Escape from Thrawn* 4]] | 2027-XX-XX |
 | c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka — Escape from Thrawn 5\|*Ahsoka — Escape from Thrawn* 5]] | 2027-XX-XX |
 | c. [[9 ABY]][^Skeleton-Crew-date-250] | TV | ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Skeleton Crew\|Star Wars: Skeleton Crew]]* — "[[This Could Be a Real Adventure]]" | 2024-12-02 |

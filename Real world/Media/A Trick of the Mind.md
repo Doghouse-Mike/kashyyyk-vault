@@ -1,8 +1,8 @@
 ---
 title: "A Trick of the Mind"
 source: "https://starwars.fandom.com/wiki/A_Trick_of_the_Mind"
-revision: 15873008
-archived: 2026-12-02
+revision: 15910640
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -22,7 +22,7 @@ tags:
 > | Colorist | [[Rachelle Rosenberg]][^Reveal-1] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Reveal-1] |
-> | Publication date | [[December 20]] [[2023]][^Reveal-1] |
+> | Publication date | [[December 20]], [[2023]][^Reveal-1] |
 > | Published in | [[Revelations (2023) 1\|*Revelations* 1]][^Reveal-1] |
 > | **General information** | |
 > | Timeline | [[3 ABY]] or [[4 ABY]][^Date-2] |

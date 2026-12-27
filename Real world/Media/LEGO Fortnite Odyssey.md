@@ -1,8 +1,8 @@
 ---
 title: "LEGO Fortnite Odyssey"
 source: "https://starwars.fandom.com/wiki/LEGO_Fortnite_Odyssey"
-revision: 15680557
-archived: 2026-12-02
+revision: 15909976
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Fortnite game modes]]"
@@ -67,7 +67,7 @@ Uncredited crew
 
 Characters
 
-| - [[Ackzat]] (First appearance) - [[Bravara]] (First appearance) - [[C-43S]] (First appearance) - [[Grrraaalf]] (First appearance) - [[Mak Krissido]] (First appearance) - [[M-6JR]] (First appearance) - [[Beck Pirra]] (First appearance) - [[Kaa'lim P'uhn]] (First appearance) - [[Myrna Rondo]] (First appearance) - [[Su Sifta]] (First appearance) - [[Tal Tirrus]] (First appearance) |
+| - [[Ackzat]] (First appearance) - [[Bravara]] (First appearance) - [[C-43S]] (First appearance) - [[Grrraaalf]] (First appearance) - [[Mak Krissido]] (First appearance) - [[M-6JR]] (First appearance) - Malakili's Revenge (First appearance) - [[Beck Pirra]] (First appearance) - [[Kaa'lim P'uhn]] (First appearance) - [[Myrna Rondo]] (First appearance) - [[Su Sifta]] (First appearance) - [[Tal Tirrus]] (First appearance) |
 | --- |
 
 Organisms
@@ -107,7 +107,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Beskar]] - [[Carbonite]] (Mentioned only) - [[Clothing]]   - [[Bandolier]]   - [[Cape]]   - [[Robe]]     - [[Jedi apparel]] - [[Durasteel]] - [[Ear]] - [[Eye]] - [[Foodstuff]]   - [[Blue milk]]   - [[Meiloorun fruit]] (Mentioned only) - [[Hair]] - [[Holodrama]] (Mentioned only) - [[Hyperspace]] (Mentioned only) - [[Imperial crest]] - [[Kyber crystal]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]]   - [[Shyriiwook]] - [[Limb]] - [[Midi-chlorian]] (Mentioned only) - [[Military rank]]   - [[Rank insignia plaque]]   - [[Rebel command insignia]] - [[Moisture vaporator]] - [[Mouth]] - [[Music]]   - "[[Mad About Me]]" - [[Nose]] - [[Oil bath]] - [[Plastoid]] - [[Rebel Alliance starbird]] |
+| - [[Beskar]] - [[Carbonite]] (Mentioned only) - [[Clothing]]   - [[Bandolier]]   - [[Cape]]   - [[Robe]]     - [[Jedi apparel]] - [[Durasteel]] - [[Ear]] - [[Eye]] - [[Foodstuff]]   - [[Blue milk]]   - [[Meiloorun fruit]] (Mentioned only) - [[Hair]] - [[Holodrama]] (Mentioned only) - [[Hyperspace]] (Mentioned only) - [[Imperial crest]] - [[Kyber crystal]] - [[Language]]   - [[Galactic Basic Standard]]   - [[Shyriiwook]] - [[Limb]] - [[Midi-chlorian]] (Mentioned only) - [[Military rank]]   - [[Rank insignia plaque]]   - [[Rebel command insignia]] - [[Moisture vaporator]] - [[Mouth]] - [[Music]]   - "[[Mad About Me]]" - [[Nose]] - [[Oil bath]] - [[Plastoid]] - [[Rebel Alliance starbird]] |
 | --- |
 
 ## Sources

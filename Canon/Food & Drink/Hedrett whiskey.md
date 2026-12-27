@@ -1,8 +1,8 @@
 ---
 title: "Hedrett whiskey"
 source: "https://starwars.fandom.com/wiki/Hedrett_whiskey"
-revision: 15908932
-archived: 2026-12-25
+revision: 15909826
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Whiskies]]"

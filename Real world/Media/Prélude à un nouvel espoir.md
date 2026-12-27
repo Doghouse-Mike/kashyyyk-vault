@@ -4,8 +4,8 @@ aliases:
   - "Prelude a un Nouvel Espoir"
   - "Prélude à un Nouvel Espoir"
 source: "https://starwars.fandom.com/wiki/Prélude_à_un_nouvel_espoir"
-revision: 15809286
-archived: 2026-12-02
+revision: 15910664
+archived: 2026-12-27
 categories:
   - "[[Category - 1997 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -66,5 +66,7 @@ Sentient species
 
 | - [[Falleen - Legends\|Falleen]] - [[Human - Legends\|Human]]   - [[Alderaanian - Legends\|Alderaanian]] - [[Hutt - Legends\|Hutt]] - [[Killik - Legends\|Killik]] (Mentioned only) - [[Twi'lek - Legends\|Twi'lek]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 103|*Casus Belli* 103]]

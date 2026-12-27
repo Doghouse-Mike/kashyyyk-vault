@@ -20,7 +20,8 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2)
+## Pages in this category (3)
 
 - [[Join the Rebellion]]
+- [[The Paths to Power]]
 - [[The Trail of Political Consciousness]]

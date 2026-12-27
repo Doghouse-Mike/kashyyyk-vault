@@ -3,8 +3,8 @@ title: "RK-9"
 aliases:
   - "Arkay-Nine"
 source: "https://starwars.fandom.com/wiki/RK-9"
-revision: 15818378
-archived: 2026-12-02
+revision: 15910990
+archived: 2026-12-27
 categories:
   - "[[Category - Aqua droids]]"
   - "[[Category - Canon articles]]"

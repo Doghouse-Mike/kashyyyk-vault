@@ -3,8 +3,8 @@ title: "Terence McGovern"
 aliases:
   - "Terry McGovern"
 source: "https://starwars.fandom.com/wiki/Terence_McGovern"
-revision: 15885939
-archived: 2026-12-03
+revision: 15910672
+archived: 2026-12-27
 categories:
   - "[[Category - Actors who have portrayed Gial Ackbar]]"
   - "[[Category - Star Wars - Episode I Racer voice actors]]"
@@ -33,6 +33,9 @@ tags:
 ### Filmography
 
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] - Cantina Walla, Various Stormtroopers
+
+### Gameography
+
 - *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* – [[Alliance to Restore the Republic - Legends|Rebel]] Commander, [[Pirate - Legends|Pirate]] Raider, Rebel Soldier 2, Stormtrooper 2, Civilian Man, [[Trandoshan - Legends|Trandoshan]], [[Abron Mar]]
 - [[Star Wars - Rogue Squadron (video game)|*Star Wars: Rogue Squadron*]] – [[Crix Madine - Legends|Crix Madine]], [[Wes Janson - Legends|Wes Janson]]
 - *[[Star Wars Trilogy Arcade]]* – [[Gial Ackbar - Legends|Admiral Ackbar]], Controller, Rebel B

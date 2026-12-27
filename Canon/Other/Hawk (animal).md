@@ -1,8 +1,8 @@
 ---
 title: "Hawk (animal)"
 source: "https://starwars.fandom.com/wiki/Hawk_(animal)"
-revision: 15394041
-archived: 2026-12-02
+revision: 15910537
+archived: 2026-12-27
 categories:
   - "[[Category - Birds]]"
   - "[[Category - Canon articles]]"
@@ -46,5 +46,9 @@ Other species of hawk included the [[Drayberian hawk]],[^The-Cold-2] the [[Edgeh
 [^Lost-Stars-4]: *[[Lost Stars]]*
 [^AEYNTK-5]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BF%E3%82%AB)
+
 - Related categories:
-- Hawks
+- [[Category - Hawks|Hawks]]

@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 1"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_1"
-revision: 15909479
-archived: 2026-12-25
+revision: 15909722
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -122,7 +122,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Space station]][^Marvel2-3]   - [[Battle station]][^Marvel2-3]     - [[Death Star]][^Marvel2-3]       - [[DS-1 Orbital Battle Station]][^Marvel2-3] - [[Starship]][^Marvel2-3]   - [[Capital ship]][^Marvel2-3]     - [[Star Destroyer]][^Marvel2-3]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]][^Marvel2-3]         - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Marvel2-3]           - *[[Devastator]]*[^Marvel2-3]   - [[Consular ship]] (Mentioned only)[^Marvel2-3]   - [[Shuttle]][^Marvel2-3]     - [[TIE boarding craft]][^Marvel2-3]   - [[Starfighter]][^Marvel2-3]     - [[TIE series]][^Marvel2-3]       - [[TIE Advanced x1]][^Marvel2-3]         - [[Darth Vader's TIE Advanced]][^Marvel2-3]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]][^Marvel3-4] |
+| - [[Space station]][^Marvel2-3]   - [[Battle station]][^Marvel2-3]     - [[Death Star]][^Marvel2-3]       - [[DS-1 Orbital Battle Station]][^Marvel2-3] - [[Starship]][^Marvel2-3]   - [[Capital ship]][^Marvel2-3]     - [[Star Destroyer]][^Marvel2-3]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]][^Marvel2-3]         - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Marvel2-3]           - *[[Devastator]]*[^Marvel2-3]   - [[Consular ship]][^Marvel2-3]     - [[Corvette]][^Marvel2-3]       - [[CR90 corvette]][^Marvel2-3]         - *[[Tantive IV]]*[^Marvel2-3]   - [[Shuttle]][^Marvel2-3]     - [[TIE boarding craft]][^Marvel2-3]   - [[Starfighter]][^Marvel2-3]     - [[TIE series]][^Marvel2-3]       - [[TIE Advanced x1]][^Marvel2-3]         - [[Darth Vader's TIE Advanced]][^Marvel2-3]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]][^Marvel3-4] |
 | --- |
 
 Weapons and technology

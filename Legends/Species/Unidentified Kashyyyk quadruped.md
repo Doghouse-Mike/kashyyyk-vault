@@ -1,11 +1,12 @@
 ---
 title: "Unidentified Kashyyyk quadruped"
 source: "https://starwars.fandom.com/wiki/Unidentified_Kashyyyk_quadruped"
-revision: 15879523
-archived: 2026-12-03
+revision: 15910405
+archived: 2026-12-27
 categories:
   - "[[Category - Creatures of Kashyyyk]]"
   - "[[Category - Creatures of unspecified biology]]"
+  - "[[Category - Herd and pack creatures]]"
   - "[[Category - Legends articles]]"
 designation: "Non-sentient"
 homeworld:

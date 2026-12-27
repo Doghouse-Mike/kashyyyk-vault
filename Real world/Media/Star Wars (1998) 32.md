@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 32: Darkness, Part 1"
   - "Star Wars: Republic 32: Darkness, Part 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_32"
-revision: 15883070
-archived: 2026-12-03
+revision: 15909711
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -71,6 +71,7 @@ Polish - *Star Wars: Ciemność 1*.
 - [[Star Wars - Darkness (trade paperback)|*Star Wars: Darkness* trade paperback]]
 - *[[Star Wars Omnibus - Quinlan Vos - Jedi in Darkness|Star Wars Omnibus: Quinlan Vos: Jedi in Darkness]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

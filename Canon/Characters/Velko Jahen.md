@@ -4,8 +4,8 @@ aliases:
   - "Jahen"
   - "Velko"
 source: "https://starwars.fandom.com/wiki/Velko_Jahen"
-revision: 15724327
-archived: 2026-12-03
+revision: 15910752
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clerical workers and assistants]]"
@@ -45,6 +45,8 @@ tags:
 > | Affiliation(s) | • [[Gagic Alliance]][^First-Duty-1]<br>• [[Velko Jahen's platoon]][^Hidden-Danger-3]<br>• [[Galactic Republic]][^First-Duty-1]<br>• Republic administration corps[^First-Duty-1]<br>• [[Republic Defense Coalition]][^High-Republic-1-4]<br>• [[Stormwall Defense Fleet]][^Fear-of-the-Jedi-1-5] |
 
 **Velko Jahen** was a [[Soikan]] [[Gender|female]] who served as an [[Aide|aide]] to the [[Galactic Republic]] [[Rodor Keen|head]] of the [[Starlight Beacon]] [[Space station|space station]] during the [[High Republic Era]]. After arriving on the station, Velko had to deal with her new job and experiencing the [[Jedi]] of the [[Jedi Order]] for the first time.[^First-Duty-1]
+
+Jahen was a combat veteran who served in the [[Soikan conflict|Soikan Civil War]], fighting in the [[Gagic Alliance]] before joining the Republic administrative corps.[^THR-Encyclopedia-2]
 
 At some point after the [[Slaughter on Daivak]], Jahen approached [[Estala Maru]] while he was conversing with [[Jedi Knight]] [[Keeve Trennis]] and reported an ongoing [[Nihil]] attack in the [[Rseik sector]]. Maru thanked her for the information and gave the mission to Trennis.[^The-High-Republic-7-6]
 

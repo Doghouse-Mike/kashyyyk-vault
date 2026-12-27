@@ -3,8 +3,8 @@ title: "Power lance/Legends"
 aliases:
   - "Power lance/Legends"
 source: "https://starwars.fandom.com/wiki/Power_lance/Legends"
-revision: 15909022
-archived: 2026-12-25
+revision: 15909805
+archived: 2026-12-27
 categories:
   - "[[Category - Confederacy military]]"
   - "[[Category - Electrical weaponry]]"

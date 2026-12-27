@@ -3,8 +3,8 @@ title: "AdmiralD'orl001"
 aliases:
   - "James Lord"
 source: "https://starwars.fandom.com/wiki/AdmiralD'orl001"
-revision: 15875103
-archived: 2026-12-02
+revision: 15909895
+archived: 2026-12-27
 categories:
   - "[[Category - What's The Story_ authors]]"
 kind: "People"

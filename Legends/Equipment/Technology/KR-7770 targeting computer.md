@@ -1,9 +1,10 @@
 ---
 title: "KR-7770 targeting computer"
 source: "https://starwars.fandom.com/wiki/KR-7770_targeting_computer"
-revision: 14118685
-archived: 2026-12-02
+revision: 15910616
+archived: 2026-12-27
 categories:
+  - "[[Category - Candidates for speedy deletion]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Targeting systems]]"
 type: "Advanced targeting computer"

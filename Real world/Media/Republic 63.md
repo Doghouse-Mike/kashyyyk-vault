@@ -10,8 +10,8 @@ aliases:
   - "Star Wars: Republic 63: Striking from the Shadows"
   - "Striking from the Shadows"
 source: "https://starwars.fandom.com/wiki/Republic_63"
-revision: 15626670
-archived: 2026-12-03
+revision: 15910045
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -70,6 +70,7 @@ Full cover art
 - *[[Star Wars - 30th Anniversary Collection Volume 5 - Light and Dark|Star Wars: 30th Anniversary Collection Volume 5: Light and Dark]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 2|Star Wars Legends Epic Collection: The Clone Wars Vol. 2]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

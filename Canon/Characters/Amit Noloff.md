@@ -1,8 +1,8 @@
 ---
 title: "Amit Noloff"
 source: "https://starwars.fandom.com/wiki/Amit_Noloff"
-revision: 15697257
-archived: 2026-12-02
+revision: 15910431
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -73,5 +73,6 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Amit_Noloff)
 - [français](https://starwars.fandom.com/fr/wiki/Amit_Noloff)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%9B%E1%83%98%E1%83%A2_%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%9D%E1%83%A4%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%9F%E3%83%83%E3%83%88%E3%83%BB%E3%83%8E%E3%83%AD%E3%83%95)
 - [polski](https://www.ossus.pl/biblioteka/Amit_Noloff)

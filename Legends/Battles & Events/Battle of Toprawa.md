@@ -1,8 +1,8 @@
 ---
 title: "Battle of Toprawa"
 source: "https://starwars.fandom.com/wiki/Battle_of_Toprawa"
-revision: 15472791
-archived: 2026-12-02
+revision: 15910339
+archived: 2026-12-27
 categories:
   - "[[Category - Battles in 0 BBY]]"
   - "[[Category - Battles of Operation Skyhook]]"

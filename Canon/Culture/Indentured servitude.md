@@ -1,8 +1,8 @@
 ---
 title: "Indentured servitude"
 source: "https://starwars.fandom.com/wiki/Indentured_servitude"
-revision: 15901051
-archived: 2026-12-21
+revision: 15910317
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Society and culture]]"
@@ -33,6 +33,7 @@ During the [[High Republic Era]], indentures were authorized within companies th
 - [[Han Solo & Chewbacca 9|*Han Solo & Chewbacca* 9]] (Mentioned only)
 - [[Rogue One – Jyn Erso 1|*Rogue One – Jyn Erso* 1]]
 - [[Return of the Jedi – Max Rebo 1|*Return of the Jedi – Max Rebo* 1]] (In flashback(s))
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* (Mentioned only)
 - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 7 - The Reckoning|Chapter 7: The Reckoning]]" (Mentioned only)

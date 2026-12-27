@@ -20,9 +20,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (106)
+## Pages in this category (107)
 
 - [['Duraskin' implant|"Duraskin" implant]]
+- [[66K]]
 - [[Advanced aural amplifier]]
 - [[Appetite limiter]]
 - [[Appraiser's eye]]

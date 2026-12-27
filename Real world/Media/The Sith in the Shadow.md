@@ -3,8 +3,8 @@ title: "The Sith in the Shadow"
 aliases:
   - "Sith in the Shadow"
 source: "https://starwars.fandom.com/wiki/The_Sith_in_the_Shadow"
-revision: 15611022
-archived: 2026-12-03
+revision: 15909716
+archived: 2026-12-27
 categories:
   - "[[Category - 2002 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -46,6 +46,7 @@ tags:
 - [[Star Wars Tales 13|*Star Wars Tales* 13]]
 - *[[Star Wars Tales Volume 4]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

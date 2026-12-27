@@ -3,8 +3,8 @@ title: "Showdown at Ocean's Deep"
 aliases:
   - "Showdown at the Ocean's Bottom"
 source: "https://starwars.fandom.com/wiki/Showdown_at_Ocean's_Deep"
-revision: 15871366
-archived: 2026-12-03
+revision: 15910641
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -24,7 +24,7 @@ tags:
 > | Colorist | [[Andrew Dalhouse]][^Reveal-1] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Reveal-1] |
-> | Publication date | [[December 20]] [[2023]][^Reveal-1] |
+> | Publication date | [[December 20]], [[2023]][^Reveal-1] |
 > | Published in | [[Revelations (2023) 1\|*Revelations* 1]][^Reveal-1] |
 > | **General information** | |
 > | Timeline | By [[48 BBY]][^Date-2] |

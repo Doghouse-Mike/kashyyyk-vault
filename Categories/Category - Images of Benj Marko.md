@@ -3,8 +3,8 @@ title: "Category:Images of Benj Marko"
 aliases:
   - "Category:Images of Benj Marko"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Benj_Marko"
-revision: 12480314
-archived: 2026-12-21
+revision: 15909847
+archived: 2026-12-27
 tags:
   - fandom/starwars
 ---

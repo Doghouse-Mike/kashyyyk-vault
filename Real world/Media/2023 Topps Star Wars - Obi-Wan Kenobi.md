@@ -5,8 +5,8 @@ aliases:
   - "2023 Topps Disney Star Wars Obi-Wan Kenobi"
   - "2023 Topps Disney Star Wars: Obi-Wan Kenobi"
 source: "https://starwars.fandom.com/wiki/2023_Topps_Star_Wars:_Obi-Wan_Kenobi"
-revision: 15715382
-archived: 2026-12-02
+revision: 15910814
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Topps trading card sets]]"
@@ -64,3 +64,7 @@ Sentient species
 ## External links
 
 - [2023 Topps Star Wars Obi-Wan Kenobi - Value Box SE](https://www.topps.com/2023-topps-star-wars-obi-wan-kenobi-collector-s-hobby-box.html) on [[Topps]]' [official website](https://www.topps.com) ([backup link](https://web.archive.org/web/20230818005714/https://www.topps.com/2023-topps-star-wars-obi-wan-kenobi-collector-s-hobby-box.html))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/2023_Topps_Star_Wars:_Obi-Wan_Kenobi)

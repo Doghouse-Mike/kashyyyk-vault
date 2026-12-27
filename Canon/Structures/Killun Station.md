@@ -1,8 +1,8 @@
 ---
 title: "Killun Station"
 source: "https://starwars.fandom.com/wiki/Killun_Station"
-revision: 15712393
-archived: 2026-12-02
+revision: 15910855
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Security Bureau locations]]"
@@ -40,6 +40,13 @@ tags:
 Killun Station was an [[Imperial Security Bureau]] outpost built onto one of the misty moon [[Killun 71]]'s jagged landmasses. Since it held sensitive data including Imperial clearance codes, the station was tightly guarded. [[Stormtrooper|Stormtroopers]] were posted at all entrances and all visiting personnel and [[Droid|droids]] had to pass through [[Walkthrough identification scanner|walkthrough identification scanners]].[^Databank-2]
 
 ## History
+
+![AP-5 and a disguised Chopper infiltrated Killun Station.|250](https://static.wikia.nocookie.net/starwars/images/8/84/UndercoverOperation-SoP.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> AP-5 and a disguised Chopper infiltrated Killun Station.
+
+AP-5 and a disguised Chopper infiltrated Killun Station.
 
 In [[2 BBY]], Killun Station was breached by the [[Alliance to Restore the Republic|rebel]] [[Droid|droids]] [[AP-5]] and [[C1-10P|Chopper]] during a [[Mission to recover Imperial codes|mission]] to steal clearance codes for the [[Phoenix Cell]]'s upcoming raid on [[Lothal]]. While AP-5 managed to steal the clearance codes from the [[Central Computer Core]], Chopper was remotely reprogammed by a team of Imperial intelligence officers led by [[Boon|LT-319]], who was based aboard an [[IGV-55 surveillance vessel]].[^DAD-1]
 

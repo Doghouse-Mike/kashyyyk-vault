@@ -17,6 +17,7 @@ A list of turquoise [[Lightsaber|lightsabers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1)
+## Pages in this category (2)
 
+- [[Lokan's lightsaber]]
 - [[Tenel Ka Djo's lightsaber]]

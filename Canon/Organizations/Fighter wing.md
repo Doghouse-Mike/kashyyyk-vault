@@ -3,8 +3,8 @@ title: "Fighter wing"
 aliases:
   - "Attack wing"
 source: "https://starwars.fandom.com/wiki/Fighter_wing"
-revision: 15812369
-archived: 2026-12-02
+revision: 15910860
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Organizational military units]]"
@@ -21,9 +21,12 @@ tags:
 > ―An Imperial Navy Trooper and Captain [[Elk]]
 >
 
-![from the|280](https://static.wikia.nocookie.net/starwars/images/3/36/BellicoseFighterWing-VaderDarkVisions2.png/revision/latest/scale-to-width-down/800)
+![An Imperial fighter wing from the Bellicose|280](https://static.wikia.nocookie.net/starwars/images/3/36/BellicoseFighterWing-VaderDarkVisions2.png/revision/latest/scale-to-width-down/800)
 
-[[Bellicose's fighter wing|An Imperial fighter wing]] from the [[Bellicose (Imperial-class)|*Bellicose*]]
+> [!quote] Image text
+> An Imperial fighter wing from the Bellicose
+
+An Imperial fighter wing from the *Bellicose*
 
 A **fighter wing**, also referred to as an **attack wing**, **flight wing**, or simply a **wing** was an organizational unit of [[Starfighter|starfighters]] used in various [[Navy|navies]] or [[Fleet|fleets]].
 
@@ -83,7 +86,9 @@ Concurrently with the Clone Wars, shortly prior to an engagement above [[Primea]
 
 ### During the Imperial Era
 
-During the [[Imperial Era]], which saw the rise of rebellious activity and the [[Galactic Civil War]], both the Galactic Empire[^Forged-in-Battle-20] and the Rebel Alliance deployed fighter wings.[^Darth-Vader-14-9] On [[Cymoon 1]], scores of fighter wings protected the important Imperial [[Weapons Factory Alpha]] in concert with a [[Cymoon regiment|full regiment]] and a [[Cymoon system battle group|system battle group]] in orbit. Due to the various number of ad hoc groups, however, efficacy was reduced due to communications breakdowns between the units.[^Forged-in-Battle-20] Imperial Star Destroyers were each equipped with one fighter wing, and [[Bellicose's fighter wing|one fighter wing]] was stationed on the [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]] [[Bellicose (Imperial-class)|*Bellicose*]]. The fighter wing served as the ship's complement, and included [[Beta Squadron]]. The entire fighter wing was lost due to the recklessness of the ship's commander, [[Tylux]], though the *Bellicose* was soon destroyed as well.[^Dark-Visions-2-19] During the [[Battle of Vrogas Vas]], the Rebel Alliance [[Amber Wing]] was stationed at the [[Rebel Refueling Base]] and was annihilated by [[Anakin Skywalker|Darth Vader]].[^Darth-Vader-14-9] Many fighter wings served within [[Death Squadron]], and participated in the [[Battle of Mako-Ta]].[^SW-53-29] The *[[Ultima II]]* launched a [[Unidentified fighter wing (Ultima II)|fighter wing]] during the [[Battle of Ab Dalis]], though Imperial forces were defeated.[^SW-15-2020-30]
+During the [[Imperial Era]], which saw the rise of rebellious activity and the [[Galactic Civil War]], both the Galactic Empire[^Forged-in-Battle-20] and the Rebel Alliance deployed fighter wings.[^Darth-Vader-14-9] On [[Cymoon 1]], scores of fighter wings protected the important Imperial [[Weapons Factory Alpha]] in concert with a [[Cymoon regiment|full regiment]] and a [[Cymoon system battle group|system battle group]] in orbit. Due to the various number of ad hoc groups, however, efficacy was reduced due to communications breakdowns between the units.[^Forged-in-Battle-20] Imperial Star Destroyers were each equipped with at least one fighter wing. [[Bellicose's fighter wing|One fighter wing]] was stationed on the [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]] [[Bellicose (Imperial-class)|*Bellicose*]]. The fighter wing served as the ship's complement, and included [[Beta Squadron]]. The entire fighter wing was lost due to the recklessness of the ship's commander, [[Tylux]], though the *Bellicose* was soon destroyed as well.[^Dark-Visions-2-19]
+
+During the [[Battle of Vrogas Vas]], the Rebel Alliance [[Amber Wing]] was stationed at the [[Rebel Refueling Base]] and was annihilated by [[Anakin Skywalker|Darth Vader]].[^Darth-Vader-14-9] Many fighter wings served within [[Death Squadron]], and participated in the [[Battle of Mako-Ta]].[^SW-53-29] The *[[Ultima II]]* launched a [[Unidentified fighter wing (Ultima II)|fighter wing]] during the [[Battle of Ab Dalis]], though Imperial forces were defeated.[^SW-15-2020-30]
 
 The [[181st Imperial Fighter Wing]] was deployed by the Galactic Empire, and was known for the [[Color|red]] stripes that adorned their fighters. This menacing display inspired other Imperial squadrons to adopt similar designs.[^Squadrons-31] Another unit was the famed elite [[204th Imperial Fighter Wing]], also known as "Shadow Wing." The 204th was led by Colonel [[Shakara Nuress]]. It consisted of [[Squadron Two (Shadow Wing)|Squadron Two]], [[Squadron Three (Shadow Wing)|Squadron Three]], [[Squadron Four (Shadow Wing)|Squadron Four]], [[Squadron Five (Shadow Wing)|Squadron Five]], [[Squadron Six]], and another squadron.[^Shadow-Fall-32] After the [[Battle of Endor]], the New Republic [[Hunt for Shadow Wing|hunted]] the 204th, as it was considered a deadly threat to Republic operations.[^Alphabet-Squadron-21]
 

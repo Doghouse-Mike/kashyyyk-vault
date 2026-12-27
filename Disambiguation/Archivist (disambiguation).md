@@ -1,8 +1,8 @@
 ---
 title: "Archivist (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Archivist_(disambiguation)"
-revision: 11034207
-archived: 2026-12-02
+revision: 15911087
+archived: 2026-12-27
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -16,6 +16,9 @@ tags:
   - **[[Jedi archivist]]**, archivists who were part of the [[Jedi Order]]
   - **[[Master Archivist]]**, an archivist title
 - "**[[The Archivist]]**," a [[Force-sensitive]] individual
+  - [[The Archivist's Holocron]]
+  - [[The Archivist's office]]
+- **The Archivist**, a manifestation of a [[Holocron|holocron]]
 
 ## Legends
 

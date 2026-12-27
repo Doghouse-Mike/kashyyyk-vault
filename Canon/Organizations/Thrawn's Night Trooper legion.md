@@ -1,8 +1,8 @@
 ---
 title: "Thrawn's Night Trooper legion"
 source: "https://starwars.fandom.com/wiki/Thrawn's_Night_Trooper_legion"
-revision: 15893200
-archived: 2026-12-21
+revision: 15911114
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Legions]]"

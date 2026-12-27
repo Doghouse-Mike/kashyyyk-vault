@@ -1,8 +1,8 @@
 ---
 title: "Bounty 239"
 source: "https://starwars.fandom.com/wiki/Bounty_239"
-revision: 15783995
-archived: 2026-12-02
+revision: 15909767
+archived: 2026-12-27
 categories:
   - "[[Category - Bith]]"
   - "[[Category - Criminals]]"

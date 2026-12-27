@@ -1,8 +1,8 @@
 ---
 title: "Kylo Ren's second helmet"
 source: "https://starwars.fandom.com/wiki/Kylo_Ren's_second_helmet"
-revision: 15888807
-archived: 2026-12-21
+revision: 15909944
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Helmets]]"

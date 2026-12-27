@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 17: Emissaries to Malastare, Part 5"
   - "Star Wars: Republic 17: Emissaries to Malastare, Part 5"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_17"
-revision: 14741296
-archived: 2026-12-03
+revision: 15909694
+archived: 2026-12-27
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -66,6 +66,7 @@ Full cover art
 - [[Star Wars - Emissaries to Malastare (trade paperback)|*Star Wars: Emissaries to Malastare* trade paperback]]
 - *[[Star Wars Omnibus - Emissaries and Assassins|Star Wars Omnibus: Emissaries and Assassins]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

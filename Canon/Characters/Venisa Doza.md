@@ -3,8 +3,8 @@ title: "Venisa Doza"
 aliases:
   - "Mrs. Doza"
 source: "https://starwars.fandom.com/wiki/Venisa_Doza"
-revision: 15724348
-archived: 2026-12-03
+revision: 15910409
+archived: 2026-12-27
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"
@@ -47,7 +47,7 @@ tags:
 
 **Venisa Doza** was a [[Human|human]] [[Gender|female]] [[Pilot|pilot]] who served in the [[Alliance to Restore the Republic|Rebel Alliance]] and the [[Resistance]], and the [[Marriage|wife]] of [[Captain]] [[Imanuel Doza]] and [[Parent|mother]] of [[Torra Doza]]. After persuading her future husband to defect from the [[Galactic Empire]] during the [[Galactic Civil War]], Venisa and her husband settled down as the owners of the refueling station *[[Colossus]]* on [[Castilon]] in the [[Mid Rim Territories]]. However, at the beginning of the [[Cold War]], when it became clear that the Imperial successor state the [[First Order]] was emerging as a serious threat to [[The galaxy|the galaxy]] at large, Venisa left her home and joined the Resistance, a paramilitary organization set up by [[Heroes of Yavin|rebel hero]] [[General]] [[Leia Skywalker Organa Solo|Leia Organa]]. Venisa saw her [[Doza family|family]] once a year on Torra's [[Birthday|birthday]], but after [[First Order-Resistance War|war]] formally broke out between the First Order and Resistance, an attempted [[Skirmish by a signal beacon|rendezvous]] with the *Colossus*, on [[Hunt for the Colossus|the run]] in the [[Outer Rim Territories|Outer Rim]], failed. Venisa was then captured by the First Order before [[Escape of Venisa Doza|escaping]], missing her daughter's 16th birthday.
 
-Despite missing this pivotal moment in her daughter's life, Venisa was not separated from her family for long. In command of Jade Squadron, she returned to the *Colossus* seeking assistance for a mission to rescue stranded Resistance recruits on [[Dantooine]]. The mission was a success despite the loss of one shuttle to enemy fire, and Jade Squadron were granted a temporary berth on the Colossus. Venisa later led the defence of the platform during a [[Battle of Barabesh|skirmish]] in the [[Barabesh system]], resulting in the destruction of the *[[Thunderer]]*.
+Despite missing this pivotal moment in her daughter's life, Venisa was not separated from her family for long. In command of Jade Squadron, she returned to the *Colossus* seeking assistance for a mission to rescue stranded Resistance recruits on [[Dantooine]]. The mission was a success despite the loss of one shuttle to enemy fire, and Jade Squadron were granted a temporary berth on the *Colossus*. Venisa later led the defence of the platform during a [[Battle of Barabesh|skirmish]] in the [[Barabesh system]], resulting in the destruction of the *[[Thunderer]]*.
 
 ## Biography
 

@@ -1,10 +1,11 @@
 ---
 title: "Joga"
 source: "https://starwars.fandom.com/wiki/Joga"
-revision: 15908457
-archived: 2026-12-25
+revision: 15910636
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Environmental science team (Bathoris)]]"
   - "[[Category - Galactic Republic individuals]]"
   - "[[Category - Individuals of unidentified species]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -25,7 +26,7 @@ tags:
 > | Hair color | [[Color\|Gray]][^Pathfinders-3-1] |
 > | Skin color | Blue-green[^Pathfinders-3-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Galactic Republic]][^Pathfinders-3-1] |
+> | Affiliation(s) | • [[Galactic Republic]][^Pathfinders-3-1]<br>• [[Environmental science team (Bathoris)\|Environmental science team]][^Pathfinders-3-1] |
 
 **Joga** was an individual who was stationed at the Bathoris Environmental Research Station on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Bathoris]] during the [[High Republic Era]].[^Pathfinders-3-1]
 

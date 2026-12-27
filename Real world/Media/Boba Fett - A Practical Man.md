@@ -4,8 +4,8 @@ aliases:
   - "Boba Fett: A Practical Man"
   - "A Practical Man"
 source: "https://starwars.fandom.com/wiki/Boba_Fett:_A_Practical_Man"
-revision: 15900171
-archived: 2026-12-21
+revision: 15909815
+archived: 2026-12-27
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -173,6 +173,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Boba_Fett:_Ein_Pragmatiker)
 - [español](https://starwars.fandom.com/es/wiki/Boba_Fett:_A_Practical_Man)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%9D%E1%83%91%E1%83%90_%E1%83%A4%E1%83%94%E1%83%A2%E1%83%98:_%E1%83%9E%E1%83%A0%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%9B%E1%83%90%E1%83%9B%E1%83%90%E1%83%99%E1%83%90%E1%83%AA%E1%83%98)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%9D%E1%83%91%E1%83%90_%E1%83%A4%E1%83%94%E1%83%A2%E1%83%98:_%E1%83%9E%E1%83%A0%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Boba_Fett:_A_Practical_Man)
 - [српски / srpski](https://starwars.fandom.com/sr/wiki/Boba_Fett:_A_Practical_Man)

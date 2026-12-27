@@ -5,8 +5,8 @@ aliases:
   - "Legacy—War 1"
   - "Star Wars: Legacy—War 1"
 source: "https://starwars.fandom.com/wiki/Legacy_—_War_1"
-revision: 15415136
-archived: 2026-12-02
+revision: 15910072
+archived: 2026-12-27
 categories:
   - "[[Category - 2010 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -68,6 +68,7 @@ Full cover art
 - [[Star Wars - Legacy — War (trade paperback)|*Star Wars: Legacy — War* trade paperback]]
 - *[[Star Wars - Legacy Book 3|Star Wars: Legacy Book 3]]*
 - *[[Star Wars Legends Epic Collection - Legacy Vol. 3|Star Wars Legends Epic Collection: Legacy Vol. 3]]*
+- *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]*
 
 ## Appearances
 

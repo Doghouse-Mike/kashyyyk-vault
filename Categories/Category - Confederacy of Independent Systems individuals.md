@@ -26,7 +26,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (245)
+## Pages in this category (246)
 
 - [[Agruss]]
 - [[Agruss - Legends|Agruss/Legends]]
@@ -219,6 +219,7 @@ In other languages
 - [[Unidentified criminal (striped helmet)]]
 - [[Unidentified Gamorrean mechanic (Mon Gazza)]]
 - [[Unidentified Geonosian spy]]
+- [[Unidentified Givin driver]]
 - [[Unidentified Gossam]]
 - [[Unidentified Handmaiden 1]]
 - [[Unidentified Handmaiden 2]]

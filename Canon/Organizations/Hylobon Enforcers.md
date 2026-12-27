@@ -1,8 +1,8 @@
 ---
 title: "Hylobon Enforcers"
 source: "https://starwars.fandom.com/wiki/Hylobon_Enforcers"
-revision: 15907893
-archived: 2026-12-25
+revision: 15910386
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crimson Dawn personnel]]"
@@ -35,9 +35,12 @@ The **Hylobon Enforcers**[^Force-Arena-4] were the personal guards of [[Dryden V
 
 ## History
 
-![Two enforcers with their helmets open.|250](https://static.wikia.nocookie.net/starwars/images/c/cc/HylobonEnforcers-SoloOMG.png/revision/latest/scale-to-width-down/800)
+![Several Hylobon Enforcers came under attack by the Cloud-Riders.|300](https://static.wikia.nocookie.net/starwars/images/a/a2/AttackFromAllSides-ALTArtFeature.png/revision/latest/scale-to-width-down/800)
 
-Two enforcers with their helmets open.
+> [!quote] Image text
+> Several Hylobon Enforcers came under attack by the Cloud-Riders.
+
+Several Hylobon Enforcers came under attack by the Cloud-Riders.
 
 On the [[Planet|planet]] [[Vandor]], the enforcers were present on [[Dryden Vos]]' [[Yacht|yacht]] *[[First Light]]*, where the criminal [[Tobias Beckett]] and the members of his [[Beckett's gang|gang]] was forced to give up their weapons to enforcer [[Aemon Gremm]] before their meeting with Vos.[^Solo-1]
 

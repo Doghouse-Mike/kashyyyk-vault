@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 3"
 aliases:
   - "Ahsoka - Escape from Thrawn 3"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_3"
-revision: 15909135
-archived: 2026-12-25
+revision: 15909913
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -15,6 +15,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Ahsoka — Escape from Thrawn 3
+> ![Ahsoka-EscapeFromThrawn3-SolicitCover|250](https://static.wikia.nocookie.net/starwars/images/1/14/Ahsoka-EscapeFromThrawn3-SolicitCover.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Attribution information** | |
@@ -23,7 +25,7 @@ tags:
 > | Cover artist | [[Phil Noto]][^SW-com-1] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^SW-com-1] |
-> | Publication date | [[March]] [[2027]][^Solicit-2] |
+> | Publication date | [[March 31]], [[2027]][^Solicit-2] |
 > | **Chronological information** | |
 > | Timeline | [[9 ABY]][^Date-3] |
 > | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]*[^SW-com-1] |
@@ -31,11 +33,19 @@ tags:
 > | Preceded by | [[Ahsoka — Escape from Thrawn 2\|*Ahsoka — Escape from Thrawn* 2]] |
 > | Followed by | [[Ahsoka — Escape from Thrawn 4\|*Ahsoka — Escape from Thrawn* 4]] |
 
-***Ahsoka — Escape from Thrawn* 3** is the upcoming third issue of the [[2027]] [[Star Wars comic books|comic]] miniseries *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*. It will tell the story of [[Ezra Bridger]]'s escape from the *[[Chimaera]]* during the events of the [[Part Eight - The Jedi, the Witch, and the Warlord|finale]] of the [[Ahsoka Season 1|first season]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. The issue will be written by [[Rodney Barnes]] using a story by [[Dave Filoni]], illustrated by [[Andrea Di Vito]], and published by [[Marvel Comics]] in [[March]] 2027.
+***Ahsoka — Escape from Thrawn* 3** is the upcoming third issue of the [[2027]] [[Star Wars comic books|comic]] miniseries *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]*. It will tell the story of [[Ezra Bridger]]'s escape from the *[[Chimaera]]* during the events of the [[Part Eight - The Jedi, the Witch, and the Warlord|finale]] of the [[Ahsoka Season 1|first season]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. The issue will be written by [[Rodney Barnes]] using a story by [[Dave Filoni]], illustrated by [[Andrea Di Vito]], and published by [[Marvel Comics]] on [[March 31]], 2027.
 
 ## Publisher's summary
 
 *DAVE FILONI'S UNTOLD TALE FROM AHSOKA SEASON 1 CONTINUES! The chase reaches its breaking point! As THRAWN closes in on his triumphant return, EZRA BRIDGER risks everything to stop the CHIMAERA from completing its mission. Dodging deadly foes, impossible odds and a raging battle among the stars, Ezra's bid for freedom may instead place him directly in the path of destruction.*
+
+## Media
+
+### Cover gallery
+
+![Solicit cover by Phil Noto|185](https://static.wikia.nocookie.net/starwars/images/1/14/Ahsoka-EscapeFromThrawn3-SolicitCover.jpg/revision/latest/scale-to-width-down/800)
+
+Solicit cover by [[Phil Noto]]
 
 ## Appearances
 
@@ -72,12 +82,12 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]][^Solicit-2]   - [[Helmet]][^Solicit-2]   - [[Kama]][^Solicit-2]   - [[Stormtrooper armor]][^Solicit-2] - [[Lightsaber]][^Solicit-2]   - [[Ezra's third lightsaber]][^Solicit-2] |
+| - [[Armor]][^Solicit-2]   - [[Helmet]][^Solicit-2]   - [[Kama]][^Solicit-2]   - [[Stormtrooper armor]][^Solicit-2] - [[Lightsaber]][^Solicit-2]   - [[Ezra's third lightsaber]][^Solicit-2] - [[Melee weapon]][^Solicit-2] |
 | --- |
 
 Miscellanea
 
-| - [[Flagship]][^Solicit-2] - [[The Force]][^Solicit-2]   - [[Dark side of the Force]][^Solicit-2]     - [[Magick]][^Solicit-2]   - [[Force-sensitive]][^Solicit-2] - [[Imperial crest]][^Solicit-2] - [[Legion]][^Solicit-2] - [[Star]][^Solicit-2] |
+| - [[Clothing]][^Solicit-2] - [[Flagship]][^Solicit-2] - [[The Force]][^Solicit-2]   - [[Dark side of the Force]][^Solicit-2]     - [[Magick]][^Solicit-2]   - [[Force-sensitive]][^Solicit-2] - [[Imperial crest]][^Solicit-2] - [[Legion]][^Solicit-2] - [[Lightsaber combat]][^Solicit-2]   - [[Lightsaber duel]][^Solicit-2] - [[Star]][^Solicit-2] |
 | --- |
 
 ## Sources
@@ -87,7 +97,7 @@ Miscellanea
 ## Notes and references
 
 [^SW-com-1]: [NYCC 2026: Thrawn Returns in an Untold Story from Dave Filoni - Exclusive Reveal](https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261007131944/https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals))
-[^Solicit-2]: [SCOOP: Official Full Marvel Comics March 2027 Solicits & Solicitations](https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/) on [*Bleeding Cool*](https://en.wikipedia.org/wiki/Bleeding_Cool) ([backup link](https://web.archive.org/web/20261221223832/https://bleedingcool.com/comics/official-full-marvel-comics-march-2027-solicits-and-solicitations/))
+[^Solicit-2]: [Full March 2027 Marvel Comics solicitations: Daredevil #700, Indiana Jones returns, and more](https://aiptcomics.com/2026/12/23/full-march-2027-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20261225192459/https://aiptcomics.com/2026/12/23/full-march-2027-marvel-comics-solicitations/))
 [^Date-3]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] places the events of "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[9 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*. Since "[[Part Eight - The Jedi, the Witch, and the Warlord|Part Eight: The Jedi, the Witch, and the Warlord]]" takes place shortly after "Part Seven: Dreams and Madness," the events of the "Part Eight: The Jedi, the Witch, and the Warlord" must take place in 9 [['ABY-BBY' dating system|ABY]]. Since the events of *[[Star Wars - Ahsoka — Escape from Thrawn|Star Wars: Ahsoka — Escape from Thrawn]]* take place between "Part Seven" and "Part Eight," the events of ***Ahsoka — Escape from Thrawn* 3** must take place in 9 ABY as well.
 
 \

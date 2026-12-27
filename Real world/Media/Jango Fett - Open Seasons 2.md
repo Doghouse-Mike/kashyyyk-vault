@@ -3,8 +3,8 @@ title: "Jango Fett: Open Seasons 2"
 aliases:
   - "Jango Fett: Open Seasons 2"
 source: "https://starwars.fandom.com/wiki/Jango_Fett:_Open_Seasons_2"
-revision: 15909429
-archived: 2026-12-25
+revision: 15909680
+archived: 2026-12-27
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends media]]"

@@ -16,11 +16,10 @@ This category is for [[Jedi Master|Jedi Masters]] who served in the [[Jedi Order
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (5)
 
 - [[Atu To]]
 - [[Odan-Urr]]
 - [[Ooroo]]
 - [[Oyo Olik]]
 - [[Taelo (Jedi Master)]]
-- [[Tal Bota]]

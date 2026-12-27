@@ -4,8 +4,8 @@ aliases:
   - "Hydroponics/Legends"
   - "Hydroponics recycling"
 source: "https://starwars.fandom.com/wiki/Hydroponics/Legends"
-revision: 15801685
-archived: 2026-12-02
+revision: 15909757
+archived: 2026-12-27
 categories:
   - "[[Category - Agricultural technology]]"
   - "[[Category - Legends articles]]"
@@ -29,6 +29,7 @@ tags:
 - *[[Dawn of the Jedi - Into the Void|Dawn of the Jedi: Into the Void]]* (and [[Dawn of the Jedi - Into the Void (audiobook)|audiobook]]) (In flashback(s))
 - *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*
 - [[Death Star (novel)|*Death Star*]]
 - *[[Han Solo at Stars' End]]* (First appearance)
 - [[Operation - Elrood (book)|*Operation: Elrood*]]

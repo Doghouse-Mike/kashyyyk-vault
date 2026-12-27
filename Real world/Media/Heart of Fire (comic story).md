@@ -3,8 +3,8 @@ title: "Heart of Fire (comic story)"
 aliases:
   - "Heart of Fire (comic)"
 source: "https://starwars.fandom.com/wiki/Heart_of_Fire_(comic_story)"
-revision: 14828385
-archived: 2026-12-02
+revision: 15909710
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 articles and stories]]"
   - "[[Category - Dark Horse Extra stories]]"
@@ -51,6 +51,7 @@ After the events of [[Star Wars - The Hunt for Aurra Sing|*Star Wars: Republic: 
 
 - *[[Star Wars Omnibus - Menace Revealed|Star Wars Omnibus: Menace Revealed]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 - *[[Dark Horse Extra]]*
 
 ## Appearances

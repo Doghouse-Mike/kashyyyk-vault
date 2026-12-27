@@ -1,11 +1,11 @@
 ---
 title: "Door scanner"
 source: "https://starwars.fandom.com/wiki/Door_scanner"
-revision: 15908986
-archived: 2026-12-25
+revision: 15909611
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Technology]]"
+  - "[[Category - Visual sensors]]"
 continuity: "Canon"
 kind: "Technology"
 tags:

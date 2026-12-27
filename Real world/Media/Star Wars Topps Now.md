@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Topps Now"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Topps_Now"
-revision: 15256862
-archived: 2026-12-03
+revision: 15910810
+archived: 2026-12-27
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - 2023 releases]]"
@@ -30,3 +30,7 @@ tags:
 ## External links
 
 - [Star Wars TOPPS NOW® Archive](https://www.topps.com/archive/topps-now-archive/star-wars-topps-nowr-archive.html) on [[Topps]]' [official website](https://www.topps.com) ([backup link](https://web.archive.org/web/20230405125612/https://www.topps.com/archive/topps-now-archive/star-wars-topps-nowr-archive.html))
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_Topps_Now)

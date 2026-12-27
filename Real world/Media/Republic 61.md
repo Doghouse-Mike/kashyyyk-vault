@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 61: Dead Ends"
   - "Star Wars: Republic 61: Dead Ends"
 source: "https://starwars.fandom.com/wiki/Republic_61"
-revision: 15887997
-archived: 2026-12-21
+revision: 15910043
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -73,6 +73,7 @@ Full cover art
 - *[[Star Wars - Clone Wars Volume 5 - The Best Blades|Star Wars: Clone Wars Volume 5: The Best Blades]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 2|Star Wars Legends Epic Collection: The Clone Wars Vol. 2]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

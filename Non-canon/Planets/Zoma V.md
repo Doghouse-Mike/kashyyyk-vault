@@ -1,13 +1,13 @@
 ---
 title: "Zoma V"
 source: "https://starwars.fandom.com/wiki/Zoma_V"
-revision: 15781819
-archived: 2026-12-02
+revision: 15910105
+archived: 2026-12-27
 categories:
   - "[[Category - Hunnoverrs sector locations]]"
   - "[[Category - Jungle planets]]"
-  - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square S-17]]"
+  - "[[Category - Non-canon Legends articles]]"
   - "[[Category - Planets in the Outer Rim Territories]]"
   - "[[Category - Planets in the Slice]]"
 region:
@@ -23,7 +23,7 @@ terrain:
   - "Jungle"
 native_species:
   - "Felinian"
-continuity: "Legends"
+continuity: "Non-canon"
 kind: "Planets"
 tags:
   - fandom/starwars
@@ -46,15 +46,9 @@ tags:
 
 ## Appearances
 
-### Non-canon appearances
-
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
-
-## Sources
-
-- *[[The Essential Atlas]]*
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First appearance)
 
 ## Notes and references
 

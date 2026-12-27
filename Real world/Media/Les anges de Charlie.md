@@ -1,8 +1,8 @@
 ---
 title: "Les anges de Charlie"
 source: "https://starwars.fandom.com/wiki/Les_anges_de_Charlie"
-revision: 15809271
-archived: 2026-12-02
+revision: 15910666
+archived: 2026-12-27
 categories:
   - "[[Category - 1997 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -82,5 +82,7 @@ Miscellanea
 
 | - [[Disease - Legends\|Disease]]   - [[Paluthyphonidrome]] (First mentioned) - [[Golf]] - Hydrocortile - Bismuth nitrate - Woka-loka |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[Casus Belli 107|*Casus Belli* 107]]

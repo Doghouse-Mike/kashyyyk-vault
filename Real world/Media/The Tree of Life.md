@@ -3,13 +3,12 @@ title: "The Tree of Life"
 aliases:
   - "Untitled Kashyyyk short story"
 source: "https://starwars.fandom.com/wiki/The_Tree_of_Life"
-revision: 15886482
-archived: 2026-12-21
+revision: 15909784
+archived: 2026-12-27
 categories:
   - "[[Category - 2021 articles and stories]]"
   - "[[Category - Canon media]]"
   - "[[Category - Life Day Treasury]]"
-  - "[[Category - Short stories that need plot summary]]"
 kind: "Media"
 tags:
   - fandom/starwars
@@ -37,6 +36,12 @@ tags:
 "**The Tree of Life**" is a short story from the *[[Life Day Treasury]]* short story collection. The story was illustrated by [[Grant Griffin]], published on [[September 7]], [[2021]], and revolves around [[Chewbacca]] and his [[Chewbacca's family|family]] on [[Kashyyyk]] as they celebrate [[Life Day]].
 
 ## Plot summary
+
+On Kashyyyk, Attichitcuk (Itchy) reminisces about past Life Day celebrations, when his grandson Lumpawarrump eagerly anticipated the festivities and his father's return. Now older and preferring to be called Waroo, the young Wookiee has become withdrawn following his family's separation during the Imperial occupation. As his mother, Mallatobuck, prepares their treasured ancestral ornaments for the celebration, Waroo struggles with Chewbacca's prolonged absence and his inability to recapture the happiness of his childhood.
+
+During the Life Day ceremony at the Sacred Grove, Waroo becomes overwhelmed by painful memories of the war and his family's separation. Retreating from the crowd, he discovers his family's precious ancestral orb hanging from the Tree of Life. Hoping to reconnect with his childhood memories, he takes hold of it but accidentally drops and shatters it. Devastated, Waroo is unexpectedly reunited with Chewbacca, who, rather than reprimanding his son, takes him aboard the Millennium Falcon, where they repurpose an old luma-bulb to house the surviving light.
+
+Returning to the Sacred Grove with Chewbacca and Han Solo, Waroo discovers that his mother was far more concerned about his safety than the destruction of the irreplaceable heirloom. With his family's encouragement, he hangs the new ornament upon the Tree of Life, creating a symbol of their shared past and future. Embraced by his reunited family, Waroo finally rediscovers the true meaning of Life Day: that love, togetherness, and the memories created with those we cherish are more precious than any material possession.
 
 ## Media
 

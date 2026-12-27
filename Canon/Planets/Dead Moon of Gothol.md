@@ -1,8 +1,8 @@
 ---
 title: "Dead Moon of Gothol"
 source: "https://starwars.fandom.com/wiki/Dead_Moon_of_Gothol"
-revision: 15256590
-archived: 2026-12-02
+revision: 15911060
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Moons]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Dead Moon of Gothol
-> ![Dead-Moon-of-Gothol|250](https://static.wikia.nocookie.net/starwars/images/b/b1/Dead-Moon-of-Gothol.jpg/revision/latest/scale-to-width-down/800)
+> ![DeadMoonOfGothol-THRAEchoesFear1|250](https://static.wikia.nocookie.net/starwars/images/f/f3/DeadMoonOfGothol-THRAEchoesFear1.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

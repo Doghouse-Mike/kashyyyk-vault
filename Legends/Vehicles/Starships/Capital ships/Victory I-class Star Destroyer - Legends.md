@@ -7,8 +7,8 @@ aliases:
   - "Victory I Star Destroyer"
   - "Victory-I"
 source: "https://starwars.fandom.com/wiki/Victory_I-class_Star_Destroyer/Legends"
-revision: 15809027
-archived: 2026-12-03
+revision: 15910603
+archived: 2026-12-27
 categories:
   - "[[Category - Kuat Drive Yards products]]"
   - "[[Category - Legends articles]]"
@@ -34,7 +34,7 @@ type: "Star Destroyer"
 manufacturer:
   - "[[Rendili StarDrive - Legends]]"
   - "[[Kuat Drive Yards - Legends]]"
-cost: "57,000,000 credits"
+cost: "57,000,000 credits; 50,000,000 credits"
 length: "900 meters"
 hyperdrive: "Class 1.0; Class 15 (backup)"
 shielding:
@@ -62,8 +62,8 @@ armament:
   - "Assault concussion missile tubes (20)"
   - "80 heavy concussion missiles total"
   - "Tractor beam projectors (10)"
-crew: "Crew (4,798); Gunners (402)"
-passengers: "2,040 (troops)"
+crew: "Crew (4,798-6,107); Gunners (402)"
+passengers: "1,600-2,040 (troops)"
 complement:
   - "TIE Series starfighters (24)"
   - "Dropships"
@@ -71,8 +71,11 @@ complement:
   - "AT-AT walkers"
   - "Juggernauts"
   - "HAVr A9 Floating Fortresses"
+  - "Shuttles"
+  - "Landing crafts"
+  - "Utility vehicles"
 cargo: "8,100 metric tons"
-consumables: "4 years"
+consumables: "1-4 years"
 roles:
   - "Planetary defense"
   - "Planetary assault"
@@ -97,28 +100,29 @@ tags:
 > | Line | [[Star Destroyer - Legends\|Star Destroyers]][^SOTG01-4] |
 > | Model | *Victory I*-class Star Destroyer[^SOTG01-4] |
 > | Type | Star Destroyer[^SOTG01-4] |
-> | Cost | 57,000,000 [[Galactic Credit Standard - Legends\|credits]][^SOTG01-4] |
+> | Cost | • 57,000,000 [[Galactic Credit Standard - Legends\|credits]][^SOTG01-4]<br>• 50,000,000 credits[^FDCR-5] |
 > | **Technical specifications** | |
 > | Length | 900 [[Meter - Legends\|meters]][^SOTG01-4] |
-> | Engine unit(s) | • [[Alderaan Royal Engineers]] [[LF9 ion engine\|LF9 ion engines]][^SWSB2-5] |
+> | Engine unit(s) | • [[Alderaan Royal Engineers]] [[LF9 ion engine\|LF9 ion engines]][^SWSB2-6] |
 > | Hyperdrive rating | • Class 1.0[^SOTG01-4]<br>• Class 15 ([[Backup hyperdrive\|backup]])[^SOTG01-4] |
 > | Hyperdrive system | [[Hyperdrive - Legends\|Equipped]][^SOTG01-4] |
-> | Shielding | [[Deflector shield generator - Legends\|Rated]] 3200 [[SBD - Legends\|SBD]][^XWA-6] |
-> | Hull | [[Hull - Legends\|Rated]] 1520 [[RU - Legends\|RU]][^XWA-6] |
-> | Armament | • [[Quad turbolaser cannon - Legends\|Quad turbolaser batteries]] (10)[^ImperialSourcebook2-7][^TEGTVAV-3][^TCSWE-8]<br>• 5 port[^ImperialSourcebook2-7]<br>• 5 starboard[^ImperialSourcebook2-7]<br>• Double [[Turbolaser - Legends\|turbolaser]] batteries (40)[^ImperialSourcebook2-7][^TEGTVAV-3][^TCSWE-8]<br>• 10 fore[^ImperialSourcebook2-7]<br>• 15 port[^ImperialSourcebook2-7]<br>• 15 starboard[^ImperialSourcebook2-7]<br>• [[Concussion missile - Legends\|Concussion missile]] tube launchers (80)[^ImperialSourcebook2-7][^TEGTVAV-3][^TCSWE-8]<br>• 20 fore[^ImperialSourcebook2-7]<br>• 20 port[^ImperialSourcebook2-7]<br>• 20 starboard[^ImperialSourcebook2-7]<br>• 20 aft[^ImperialSourcebook2-7]<br>• [[Tractor beam - Legends\|Tractor beam]] projectors (10)[^ImperialSourcebook2-7][^TCSWE-8]<br>• 6 fore[^ImperialSourcebook2-7]<br>• 2 port[^ImperialSourcebook2-7]<br>• 2 starboard[^ImperialSourcebook2-7]<br>Alternate configuration<br>• Light Turbo Quadlasers (10)[^SOTG01-4]<br>• Heavy Double Turbolaser Cannons (20)[^SOTG01-4]<br>• [[Assault concussion missile]] tubes (20)<br>• 80 heavy concussion missiles total[^SOTG01-4]<br>• [[Tractor beam - Legends\|Tractor beam]] projectors (10)[^SOTG01-4] |
-> | Complement | • [[TIE series - Legends\|TIE Series]] starfighters (24)[^SWSB2-5][^TEGTVAV-3][^TCSWE-8]<br>• [[Dropship - Legends\|Dropships]][^TEGTVAV-3][^TCSWE-8]<br>• [[Troop transport - Legends\|Troop transports]][^TEGTVAV-3][^TCSWE-8]<br>• [[All Terrain Armored Transport - Legends\|AT-AT walkers]][^TEGTVAV-3][^TCSWE-8]<br>• [[HAVw A5 Juggernaut\|Juggernauts]][^TEGTVAV-3][^TCSWE-8]<br>• [[HAVr A9 Floating Fortress - Legends\|HAVr A9 Floating Fortresses]][^TEGTVAV-3][^TCSWE-8] |
-> | Crew | • Crew (4,798)[^SWSB2-5]<br>• [[Gunner - Legends\|Gunners]] (402)[^SWSB2-5] |
-> | Minimum crew | 1,785[^SWSB2-5] |
-> | Passengers | 2,040 (troops)[^SWSB2-5] |
-> | Cargo capacity | 8,100 [[Metric ton - Legends\|metric tons]][^SWSB2-5] |
-> | Consumables | 4 [[Standard year - Legends\|years]][^SWSB2-5] |
+> | Shielding | [[Deflector shield generator - Legends\|Rated]] 3200 [[SBD - Legends\|SBD]][^XWA-7] |
+> | Hull | [[Hull - Legends\|Rated]] 1520 [[RU - Legends\|RU]][^XWA-7] |
+> | Navigation system | Equipped[^FDCR-5] |
+> | Armament | • [[Quad turbolaser cannon - Legends\|Quad turbolaser batteries]] (10)[^ImperialSourcebook2-8][^TEGTVAV-3][^TCSWE-9]<br>• 5 port[^ImperialSourcebook2-8]<br>• 5 starboard[^ImperialSourcebook2-8]<br>• Double [[Turbolaser - Legends\|turbolaser]] batteries (40)[^ImperialSourcebook2-8][^TEGTVAV-3][^TCSWE-9]<br>• 10 fore[^ImperialSourcebook2-8]<br>• 15 port[^ImperialSourcebook2-8]<br>• 15 starboard[^ImperialSourcebook2-8]<br>• [[Concussion missile - Legends\|Concussion missile]] tube launchers (80)[^ImperialSourcebook2-8][^TEGTVAV-3][^TCSWE-9]<br>• 20 fore[^ImperialSourcebook2-8]<br>• 20 port[^ImperialSourcebook2-8]<br>• 20 starboard[^ImperialSourcebook2-8]<br>• 20 aft[^ImperialSourcebook2-8]<br>• [[Tractor beam - Legends\|Tractor beam]] projectors (10)[^ImperialSourcebook2-8][^TCSWE-9]<br>• 6 fore[^ImperialSourcebook2-8]<br>• 2 port[^ImperialSourcebook2-8]<br>• 2 starboard[^ImperialSourcebook2-8]<br>Alternate configuration<br>• Light Turbo Quadlasers (10)[^SOTG01-4]<br>• Heavy Double Turbolaser Cannons (20)[^SOTG01-4]<br>• [[Assault concussion missile]] tubes (20)<br>• 80 heavy concussion missiles total[^SOTG01-4]<br>• [[Tractor beam - Legends\|Tractor beam]] projectors (10)[^SOTG01-4] |
+> | Complement | • [[TIE series - Legends\|TIE Series]] starfighters (24)[^SWSB2-6][^TEGTVAV-3][^TCSWE-9]<br>• [[Dropship - Legends\|Dropships]][^TEGTVAV-3][^TCSWE-9]<br>• [[Troop transport - Legends\|Troop transports]][^TEGTVAV-3][^TCSWE-9]<br>• [[All Terrain Armored Transport - Legends\|AT-AT walkers]][^TEGTVAV-3][^TCSWE-9]<br>• [[HAVw A5 Juggernaut\|Juggernauts]][^TEGTVAV-3][^TCSWE-9]<br>• [[HAVr A9 Floating Fortress - Legends\|HAVr A9 Floating Fortresses]][^TEGTVAV-3][^TCSWE-9]<br>• [[Shuttle - Legends\|Shuttles]][^FDCR-5]<br>• [[Landing craft - Legends\|Landing crafts]][^FDCR-5]<br>• Utility vehicles[^FDCR-5] |
+> | Crew | • Crew (4,798[^SWSB2-6]-6,107[^FDCR-5])<br>• [[Gunner - Legends\|Gunners]] (402)[^SWSB2-6] |
+> | Minimum crew | 1,785[^SWSB2-6] |
+> | Passengers | 1,600[^FDCR-5]-2,040[^SWSB2-6] (troops) |
+> | Cargo capacity | 8,100 [[Metric ton - Legends\|metric tons]][^SWSB2-6] |
+> | Consumables | 1[^FDCR-5]-4 [[Standard year - Legends\|years]][^SWSB2-6] |
 > | **Usage** | |
 > | Availability | Restricted to military |
-> | Role(s) | • Planetary defense[^TEGTVAV-3][^TCSWE-8]<br>• Planetary assault[^TEGTVAV-3][^TCSWE-8]<br>• Ground-troop support[^TEGTVAV-3][^TCSWE-8]<br>• Ship-to-ship combat[^TEGTVAV-3][^TCSWE-8] |
+> | Role(s) | • Planetary defense[^TEGTVAV-3][^TCSWE-9]<br>• Planetary assault[^TEGTVAV-3][^TCSWE-9]<br>• Ground-troop support[^TEGTVAV-3][^TCSWE-9]<br>• Ship-to-ship combat[^TEGTVAV-3][^TCSWE-9] |
 > | Year introduced | [[20 BBY - Legends\|20 BBY]][^TNEC-1] |
-> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^TNEC-1]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^SWSB2-5]<br>• [[Corporate Sector Authority - Legends\|Corporate Sector Authority]][^HSATCCSB-9]<br>• [[New Republic - Legends\|New Republic]]<br>• [[Galactic Federation of Free Alliances]]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]]<br>• [[Confederation]] |
+> | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]][^TNEC-1]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^SWSB2-6]<br>• [[Corporate Sector Authority - Legends\|Corporate Sector Authority]][^HSATCCSB-10]<br>• [[New Republic - Legends\|New Republic]]<br>• [[Galactic Federation of Free Alliances]]<br>• [[Imperial Remnant - Legends\|Imperial Remnant]]<br>• [[Confederation]] |
 
-The ***Victory I*-class Star Destroyer**, also known as the ***Victory I*-class Destroyer** and ***Victoria I*-class Star Destroyer**, was a [[Warship - Legends|warship]] designed for [[Planet - Legends|planetary]] defense, planetary assault, ground troop support, and ship-to-ship combat. It was used by the [[Galactic Republic - Legends|Galactic Republic]] during the mid-[[Clone Wars - Legends|Clone Wars]],[^TNEC-1] the [[Galactic Empire - Legends|Galactic Empire]] and the [[Corporate Sector - Legends|Corporate Sector]] during the [[Galactic Civil War - Legends|Galactic Civil War]][^ISB-10] and the [[Confederation]] during the [[Second Galactic Civil War]].[^LOTF-11]
+The ***Victory I*-class Star Destroyer**, also known as the ***Victory I*-class Destroyer** and ***Victoria I*-class Star Destroyer**, was a [[Warship - Legends|warship]] designed for [[Planet - Legends|planetary]] defense, planetary assault, ground troop support, and ship-to-ship combat. It was used by the [[Galactic Republic - Legends|Galactic Republic]] during the mid-[[Clone Wars - Legends|Clone Wars]],[^TNEC-1] the [[Galactic Empire - Legends|Galactic Empire]] and the [[Corporate Sector - Legends|Corporate Sector]] during the [[Galactic Civil War - Legends|Galactic Civil War]][^ISB-11] and the [[Confederation]] during the [[Second Galactic Civil War]].[^LOTF-12]
 
 ## Characteristics
 
@@ -126,18 +130,17 @@ The ***Victory I*-class Star Destroyer**, also known as the ***Victory I*-class 
 
 ![Victory I-class .|180](https://static.wikia.nocookie.net/starwars/images/d/de/VSD_egvv.jpg/revision/latest/scale-to-width-down/800)
 
-*Victory I*-class [[Star Destroyer - Legends|Star Destroyer]] schematics.
+*Victory I*-class [[Star Destroyer - Legends|Star Destroyer]] [[Category - Technical drawing images|schematics]].
 
-*Victory I*-class [[Star Destroyer - Legends|Star Destroyers]] were 900 [[Meter - Legends|meters]] long, just over half the size of the later [[Imperial I-class Star Destroyer - Legends|*Imperial*-class Star Destroyer]]. Like later Star Destroyer designs, the Victory possessed the ability to enter the upper levels of a planetary atmosphere. This gave the ship a decided advantage of added precision when engaging in the ground attack operations the class was designed to carry out. In addition, the Victory could also pursue other vessels hoping to escape by diving towards a planet.[^ISB-10] A set of atmospheric maneuvering surfaces were located along the ship's flanks as well.[^TEGTVAV-3] Some Victory variants dispensed with the atmospheric maneuvering surfaces altogether. Star Destroyers of this kind fought in the [[Operation Shadow Hand]], notably in the [[Battle of Balmorra]].[^DEII-12]
+*Victory I*-class [[Star Destroyer - Legends|Star Destroyers]] were 900 [[Meter - Legends|meters]] long, just over half the size of the later [[Imperial I-class Star Destroyer - Legends|*Imperial*-class Star Destroyer]]. Like later Star Destroyer designs, the Victory possessed the ability to enter the upper levels of a planetary [[Atmosphere - Legends|atmosphere]]. This gave the ship a decided advantage of added precision when engaging in the ground attack operations the class was designed to carry out. In addition, the Victory could also pursue other vessels hoping to escape by diving towards a planet.[^ISB-11] A set of atmospheric maneuvering surfaces were located along the ship's flanks as well.[^TEGTVAV-3] Some Victory variants dispensed with the atmospheric maneuvering surfaces altogether. Star Destroyers of this kind fought in the [[Operation Shadow Hand]], notably in the [[Battle of Balmorra]].[^DEII-13]
 
 ### Offensive and defensive systems
 
-Despite being several decades old at the time, the [[Deflector shield - Legends|shields]] and [[Hull - Legends|hull]] armor of *Victory I*-class ships were still quite heavy compared to the other vessels used during the Galactic Civil War. They were equipped with 10 [[Quad turbolaser cannon - Legends|quad turbolaser batteries]], 40 double [[Turbolaser - Legends|turbolaser]] batteries, 80 [[Assault concussion missile|concussion missiles]] tubes, and 10 [[Tractor beam - Legends|tractor beam]] projectors.
-Ships of the class were clad in [[9095-T8511]] grade durasteel.[^TEGTVAV-3]
+Despite being several [[Standard decade - Legends|decades]] old at the [[Time - Legends|time]], the [[Deflector shield - Legends|shields]] and [[Hull - Legends|hull]] [[Armor - Legends|armor]] of *Victory I*-class ships were still quite heavy compared to the other vessels used during the Galactic Civil War. They were equipped with 10 [[Quad turbolaser cannon - Legends|quad turbolaser batteries]], 40 double [[Turbolaser - Legends|turbolaser]] batteries, 80 [[Assault concussion missile|concussion missiles]] tubes, and 10 [[Tractor beam - Legends|tractor beam]] projectors. Ships of the class were clad in [[9095-T8511]] grade [[Durasteel - Legends|durasteel]].[^TEGTVAV-3]
 
 ### Complement
 
-A single *Victory I*-class Star Destroyer required 4,798 crew members and 402 [[Gunner - Legends|gunners]] for optimal operation and could transport up to 2,040 troops, 8,100 metric tons of cargo, several ground vehicles like the [[All Terrain Armored Transport - Legends|AT-AT]], and two [[Squadron - Legends|squadrons]] of [[Starfighter - Legends|starfighters]].
+A single *Victory I*-class Star Destroyer required 4,798 crew members and 402 [[Gunner - Legends|gunners]] for optimal operation and could transport up to 2,040 troops, 8,100 [[Metric ton - Legends|metric tons]] of cargo, several ground vehicles like the [[All Terrain Armored Transport - Legends|AT-AT]], and two [[Squadron - Legends|squadrons]] of [[Starfighter - Legends|starfighters]].
 
 ![A pair of Victory I Destroyers battling Rebellion forces|200](https://static.wikia.nocookie.net/starwars/images/4/41/SWArmandaCoverArt.png/revision/latest/scale-to-width-down/800)
 
@@ -150,9 +153,9 @@ A pair of *Victory I* Destroyers battling Rebellion forces
 
 The *Victory I*-class Star Destroyer's biggest disadvantage was its underpowered [[LF9 ion engine|LF9 ion engines]], which could not produce sufficient acceleration to pursue newer and faster ships, allowing them to escape ship-to-ship combat. This flaw was rectified in the limited [[Victory II-class Star Destroyer - Legends|*Victory II*-class]], produced shortly before the advent of the Empire.[^TEGTVAV-3]
 
-Some variants of the *Victory*-class were designed with three main thrusters and four auxiliary thrusters, like the larger *Imperial*-class. Others, like the [[Harrow - Legends|*Harrow*]] and the [[Protector (Victory I-class)|*Protector*]], had two main thrusters and two auxiliary thrusters wedged in-between.[^XwRS-B-T-13][^SW-TF-14]
+Some variants of the *Victory*-class were designed with three main thrusters and four auxiliary thrusters, like the larger *Imperial*-class. Others, like the [[Harrow - Legends|*Harrow*]] and the [[Protector (Victory I-class)|*Protector*]], had two main thrusters and two auxiliary thrusters wedged in-between.[^XwRS-B-T-14][^SW-TF-15]
 
-The *Victory* Star Destroyer's Class 1.0 hyperdrive was superior to that of the *Imperial*-class Star Destroyer, allowing *Victory* ships to reach their destinations in half the time.[^ISB-10]
+The *Victory* Star Destroyer's Class 1.0 [[Hyperdrive - Legends|hyperdrive]] was superior to that of the *Imperial*-class Star Destroyer, allowing *Victory* ships to reach their destinations in half the time.[^ISB-11] This made them well suited to answering distant emergencies on short notice.[^FDCR-5]
 
 ## History
 
@@ -162,20 +165,19 @@ The *Victory* Star Destroyer's Class 1.0 hyperdrive was superior to that of the 
 
 *Victory I* cross-section.
 
-At the start of the Clone Wars and the introduction of the [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ship]], the [[Arch-Provost - Legends|Arch-Provost]] of [[Rendili - Legends|Rendili]] ordered industrial spies and ship-designers to come up with a way to curb [[Kuat - Legends|Kuat's]] lead on new contracts with the Galactic Republic.[^AOTC-ICS-15]
+At the start of the Clone Wars and the introduction of the [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ship]], the [[Arch-Provost - Legends|Arch-Provost]] of [[Rendili - Legends|Rendili]] ordered industrial [[Spy - Legends|spies]] and ship-designers to come up with a way to curb [[Kuat - Legends|Kuat's]] lead on new contracts with the Galactic Republic.[^AOTC-ICS-16]
 
-The two rival shipbuilders, [[Rendili StarDrive - Legends|Rendili StarDrive]] and [[Kuat Drive Yards - Legends|Kuat Drive Yards]], later embarked on a collaborative design-project while the war was still in its early phases.[^TCSWE-8] This was called the "[[Victor Initiative Project]]," which resulted in the *Victory*-class. This design by [[Walex Blissex - Legends|Walex Blissex]] became a direct challenge to Kuat's [[Venator-class Star Destroyer - Legends|*Venator*-class]].[^TNEC-1]
+The two rival shipbuilders, [[Rendili StarDrive - Legends|Rendili StarDrive]] and [[Kuat Drive Yards - Legends|Kuat Drive Yards]], later embarked on a collaborative design-project while the war was still in its early phases.[^TCSWE-9] This was called the "[[Victor Initiative Project]]," which resulted in the *Victory*-class. This design by [[Walex Blissex - Legends|Walex Blissex]] became a direct challenge to Kuat's [[Venator-class Star Destroyer - Legends|*Venator*-class]].[^TNEC-1]
 
-While considered fine ships at the time, they were rushed to production after many delays and political wrangling within the Republic Navy and Kuat Drive Yards. The resulting vessels required more maintenance and drydock time than was considered acceptable, even by the bureaucratic standards of the Republic. The class became infamous for a range of issues, from malfunctioning hyperdrive couplings to faulty onboard systems that occasionally electrocuted sleeping crew members. These problems gave the Victory I-class a grim reputation as "spacegoing coffins."[^Star-Wars-Force-and-Destiny-Core-Rulebook-16]
+Although the design was initially well regarded, infighting at Kuat Drive Yards and in the Republic's [[Fleet - Legends|fleet]] repeatedly stalled the project before construction was hurried through. The finished warships demanded upkeep and time in dock well beyond what even the Republic's bureaucracy tolerated. Recurring faults, from failing hyperdrive couplings to shocks that struck crewmen in their beds, soon earned the class a name for bad [[Luck|luck]] and the label "spacegoing coffins."[^FDCR-5]
 
-An early batch of *Victory I*-class Star Destroyers were deployed to defend [[Imperial Center Oversector|Sector 0]] against the [[Techno Union - Legends|Techno Union's]] [[Bulwark Fleet|fleet]] of [[Bulwark Mark I]] [[Battlecruiser - Legends|battlecruisers]], which had escaped [[Battle of Foerost (Clone Wars)|the blockade]] of [[Foerost - Legends|Foerost]].[^TNEC-1]
-This resulted in the deployment of the "[[Victory Fleet]]" six months ahead of schedule. Despite this, the majority of the initial commission group was not deployed until [[Palpatine - Legends|Palpatine]] had already dissolved the Galactic Republic and established his Imperial rule.[^TNEC-1]
+An early batch of *Victory I*-class Star Destroyers were deployed to defend [[Imperial Center Oversector|Sector 0]] against the [[Techno Union - Legends|Techno Union's]] [[Bulwark Fleet|fleet]] of [[Bulwark Mark I]] [[Battlecruiser - Legends|battlecruisers]], which had escaped [[Battle of Foerost (Clone Wars)|the blockade]] of [[Foerost - Legends|Foerost]].[^TNEC-1] This resulted in the deployment of the "[[Victory Fleet]]" six [[Standard month - Legends|months]] ahead of schedule. Despite this, the majority of the initial commission group was not deployed until [[Palpatine - Legends|Palpatine]] had already dissolved the Galactic Republic and established his Imperial rule.[^TNEC-1]
 
-A subclass known as the [[Victory II-class Star Destroyer - Legends|*Victory II*]] was introduced later in the [[Clone Wars - Legends|Clone Wars]].[^TCWCG-17] Refitted with new ion engines by [[Hoersch-Kessel Drive, Inc. - Legends|Hoersch-Kessel Drive]] to replace the underpowered LF9s, and trading the concussion missiles for [[Ion cannon - Legends|ion cannons]] and extra turbolasers; this variant was designed with an emphasis on space combat. This newer class was externally very similar to its predecessor. Very few *Victory II's* were built, as they were introduced not long before the *Imperial*-class, which essentially supplanted it in the space combat role.
+A subclass known as the [[Victory II-class Star Destroyer - Legends|*Victory II*]] was introduced later in the Clone Wars.[^TCWCG-17] Refitted with new [[Ion engine - Legends|ion engines]] by [[Hoersch-Kessel Drive, Inc. - Legends|Hoersch-Kessel Drive]] to replace the underpowered LF9s, and trading the [[Concussion missile - Legends|concussion missiles]] for [[Ion cannon - Legends|ion cannons]] and extra turbolasers; this variant was designed with an emphasis on space combat. This newer class was externally very similar to its predecessor. Very few *Victory II's* were built, as they were introduced not long before the *Imperial*-class, which essentially supplanted it in the space combat role.
 
 ### Imperial service
 
-The abundant number of *Imperial*-class Star Destroyers, and the growing popularity of the *Imperial*-series amongst the Imperial Starfleet, led to many *Victory*-class Star Destroyers being decommissioned or sold to groups like the [[Corporate Sector Authority - Legends|Corporate Sector Authority]], which purchased 520.[^HSATCCSB-9] Most of the *Victory*-series Star Destroyers still in Imperial service near the height of the Empire were often assigned to planetary defense roles. Command of or assignment to one of the old Victory-class Star Destroyers was seen as a dead end for a Navy officer’s career.[^Star-Wars-Force-and-Destiny-Core-Rulebook-16]
+The abundant number of *Imperial*-class Star Destroyers, and the growing popularity of the *Imperial*-series amongst the Imperial Starfleet, led to many *Victory*-class Star Destroyers being decommissioned or sold to groups like the [[Corporate Sector Authority - Legends|Corporate Sector Authority]], which purchased 520.[^HSATCCSB-10] Refits also failed to keep the aging design relevant once newer heavy [[Cruiser - Legends|cruisers]] and both *Imperial* models appeared. Widely disliked, most of those the Empire retained near its height were confined to guarding worlds or to minor patrols on [[The galaxy - Legends|the galaxy]]'s remote fringes.[^FDCR-5]
 
 ![A Victory-class Star Destroyer in an attack formation with an and .|180](https://static.wikia.nocookie.net/starwars/images/2/2c/Vsd1-eaw.jpg/revision/latest/scale-to-width-down/800)
 
@@ -184,11 +186,11 @@ The abundant number of *Imperial*-class Star Destroyers, and the growing popular
 
 A *Victory*-class Star Destroyer in an attack formation with an [[Imperial I-class Star Destroyer - Legends|*Imperial*-class Star Destroyer]] and [[TIE series - Legends|TIE Series]] [[Starfighter - Legends|starfighters]].
 
-Within the [[Imperial Navy - Legends|Imperial Navy]], *Victory*-class Star Destroyers were considered second only to [[Imperial I-class Star Destroyer - Legends|*Imperial*-class Star Destroyers]] for most operations in the [[Outer Rim Territories - Legends|Outer Rim Territories]] against pirates and [[Alliance to Restore the Republic - Legends|Rebels]]. The [[Order of Battle - Legends|order of battle]] considered one *Victory*-class Star Destroyer the equivalent of two [[Strike-class medium cruiser|*Strike*-class cruisers]].
+Within the [[Imperial Navy - Legends|Imperial Navy]], *Victory*-class Star Destroyers were considered second only to [[Imperial I-class Star Destroyer - Legends|*Imperial*-class Star Destroyers]] for most operations in the [[Outer Rim Territories - Legends|Outer Rim Territories]] against [[Pirate - Legends|pirates]] and [[Alliance to Restore the Republic - Legends|Rebels]]. Though often derided, they remained formidably armed, and the mere appearance of one out in those territories could scare off pirates and [[Smuggler - Legends|smugglers]].[^FDCR-5] The [[Order of Battle - Legends|order of battle]] considered one *Victory*-class Star Destroyer the equivalent of two [[Strike-class medium cruiser|*Strike*-class cruisers]].
 
-Heavy squadrons often featured *Victory*-class Star Destroyers; at the systems force level and above, they accompanied larger Star Destroyers, [[Star Cruiser - Legends|Star Cruisers]], and [[Star Dreadnought - Legends|Star Dreadnoughts]] in major assaults. An example of this was the [[Battle of Ciutric]], where other Star Destroyers used their turbolasers to strip the shields and armor of enemy capital ships, allowing *Victory* Destroyers to deliver devastating barrages of concussion missiles against their now-unprotected hulls. The ability to pursue enemies into planetary atmospheres also made *Victorys* an invaluable part of many Imperial squadrons.
+Heavy squadrons often featured *Victory*-class Star Destroyers; at the systems force level and above, they accompanied larger Star Destroyers, [[Star Cruiser - Legends|Star Cruisers]], and [[Star Dreadnought - Legends|Star Dreadnoughts]] in major assaults. An example of this was the [[Battle of Ciutric]], where other Star Destroyers used their turbolasers to strip the shields and armor of enemy [[Capital ship - Legends|capital ships]], allowing *Victory* Destroyers to deliver devastating barrages of concussion missiles against their now-unprotected hulls. The ability to pursue enemies into planetary atmospheres also made *Victorys* an invaluable part of many Imperial squadrons.
 
-A key disadvantage of the *Victory I* was its low speed, which made its deployment difficult and allowed quicker foes to escape pursuit. During the [[Battle of Denab]], the Rebel commander was able to defeat each Imperial squadron separately before they could come to each others' aid, preventing the Imperials from combining their forces and use the greater firepower of the *Victory* ships to devastate the Rebels. After these deficiencies became apparent, Imperial tacticians necessitated assigning support ships, such as [[Immobilizer 418 Interdictor-class Heavy Cruiser|Interdictors]], [[Strike-class medium cruiser|*Strike* cruisers]], and [[Carrack-class light cruiser - Legends|*Carrack* cruisers]], to make up for the shortcomings.[^SWS-18]
+A key disadvantage of the *Victory I* was its low speed, which made its deployment difficult and allowed quicker foes to escape pursuit. During the [[Battle of Denab]], the Rebel [[Commander - Legends|commander]] was able to defeat each Imperial squadron separately before they could come to each others' aid, preventing the Imperials from combining their forces and use the greater firepower of the *Victory* ships to devastate the Rebels. After these deficiencies became apparent, Imperial [[Tactician|tacticians]] necessitated assigning support ships, such as [[Immobilizer 418 Interdictor-class Heavy Cruiser|Interdictors]], [[Strike-class medium cruiser|*Strike* cruisers]], and [[Carrack-class light cruiser - Legends|*Carrack* cruisers]], to make up for the shortcomings.[^SWS-18]
 
 ![A third Victory Star Destroyer variant at the .|180](https://static.wikia.nocookie.net/starwars/images/5/5c/Avenger_Victory_Balmorra.jpg/revision/latest/scale-to-width-down/800)
 
@@ -197,15 +199,15 @@ A key disadvantage of the *Victory I* was its low speed, which made its deployme
 
 A third *Victory* Star Destroyer variant at the [[Battle of Balmorra]].
 
-While [[Mitth'raw'nuruodo - Legends|Thrawn]] was a Vice Admiral, he had flown his flag on *Victory* ships such as the [[Stalwart (Victory-class)|*Stalwart*]] and the *[[Sceltor]]*, as did Admiral [[Harkov]] with the *Protector*. Most notably, the *[[Bombard]]* and the [[Crusader (Victory-class)|*Crusader*]] all but wiped out the notorious [[Eyttyrmin Batiiv]] pirates during the [[Battle of Khuiumin]]; the pirates were aware of the impending Imperial attack but were overconfident in their ability to defeat a pair of "antiquated" *Victory* Star Destroyers.
+While [[Mitth'raw'nuruodo - Legends|Thrawn]] was a [[Vice Admiral - Legends|Vice Admiral]], he had flown his flag on *Victory* ships such as the [[Stalwart (Victory-class)|*Stalwart*]] and the *[[Sceltor]]*, as did Admiral [[Harkov]] with the *Protector*. Most notably, the *[[Bombard]]* and the [[Crusader (Victory-class)|*Crusader*]] all but wiped out the notorious [[Eyttyrmin Batiiv]] pirates during the [[Battle of Khuiumin]]; the pirates were aware of the impending Imperial attack but were overconfident in their ability to defeat a pair of "antiquated" *Victory* Star Destroyers.
 
 When [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] took control of the [[Thrawn's confederation|Empire]], this saw a return of the *Victory*-class to frontline duties, because of a lack of larger and more powerful ships such as the *Imperial*-class.
 
 ### Galactic Alliance service
 
-Following the [[Yuuzhan Vong War]], the [[Galactic Federation of Free Alliances]] commissioned an updated version of the *Victory* for use as pirate hunters across its territories. Some of these new vessels were fitted with large turrets on the upper hull, each housing a huge asteroid-tug [[Tractor beam - Legends|tractor beam]] sold to the [[Galactic Alliance Defense Force]] by [[Lando Calrissian - Legends|Lando Calrissian]].
+Following the [[Yuuzhan Vong War]], the [[Galactic Federation of Free Alliances]] commissioned an updated version of the *Victory* for use as pirate hunters across its territories. Some of these new vessels were fitted with large [[Turret - Legends|turrets]] on the upper hull, each housing a huge [[Asteroid - Legends|asteroid]]-tug [[Tractor beam - Legends|tractor beam]] sold to the [[Galactic Alliance Defense Force]] by [[Lando Calrissian - Legends|Lando Calrissian]].
 
-Prior to the [[Swarm War]], the [[Killik - Legends|Killiks]] hijacked a Galactic Alliance *Victory*-class Star Destroyer called the [[Admiral Ackbar (Victory-class)|*Admiral Ackbar*]], which had been used by the Alliance for the blockade of the [[Utegetu Nebula - Legends|Utegetu Nebula]], for the Killiks' invasion of the [[Chiss Ascendancy - Legends|Chiss Ascendancy]].
+Prior to the [[Swarm War]], the [[Killik - Legends|Killiks]] hijacked a Galactic Alliance *Victory*-class Star Destroyer called the [[Admiral Ackbar (Victory-class)|*Admiral Ackbar*]], which had been used by the Alliance for the [[Blockade - Legends|blockade]] of the [[Utegetu Nebula - Legends|Utegetu Nebula]], for the Killiks' invasion of the [[Chiss Ascendancy - Legends|Chiss Ascendancy]].
 
 ## Behind the scenes
 
@@ -242,18 +244,18 @@ Roleplaying game statistics published by [[West End Games]] originally gave the 
 [^EGTW-2]: *[[The Essential Guide to Warfare]]*
 [^TEGTVAV-3]: *[[The Essential Guide to Vehicles and Vessels]]*
 [^SOTG01-4]: *[[Starships of the Galaxy]]*
-[^SWSB2-5]: [[The Star Wars Sourcebook (Second Edition)|*The Star Wars Sourcebook*, Second Edition]]
-[^XWA-6]: *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
-[^ImperialSourcebook2-7]: [[Imperial Sourcebook (Second Edition)|*Imperial Sourcebook*, Second Edition]]
-[^TCSWE-8]: *[[The Complete Star Wars Encyclopedia]]*
-[^HSATCCSB-9]: *[[Han Solo and the Corporate Sector Sourcebook]]*
-[^ISB-10]: *[[Imperial Sourcebook]]*
-[^LOTF-11]: ° *[[Star Wars - Legacy of the Force|Star Wars: Legacy of the Force]]*
-[^DEII-12]: ° *[[Star Wars - Dark Empire II|Star Wars: Dark Empire II]]*
-[^XwRS-B-T-13]: ° *[[Star Wars - X-Wing Rogue Squadron - Battleground - Tatooine|Star Wars: X-Wing Rogue Squadron: Battleground: Tatooine]]*
-[^SW-TF-14]: [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]]
-[^AOTC-ICS-15]: *[[Star Wars - Attack of the Clones Incredible Cross-Sections|Star Wars: Attack of the Clones Incredible Cross-Sections]]*
-[^Star-Wars-Force-and-Destiny-Core-Rulebook-16]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+[^FDCR-5]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+[^SWSB2-6]: [[The Star Wars Sourcebook (Second Edition)|*The Star Wars Sourcebook*, Second Edition]]
+[^XWA-7]: *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+[^ImperialSourcebook2-8]: [[Imperial Sourcebook (Second Edition)|*Imperial Sourcebook*, Second Edition]]
+[^TCSWE-9]: *[[The Complete Star Wars Encyclopedia]]*
+[^HSATCCSB-10]: *[[Han Solo and the Corporate Sector Sourcebook]]*
+[^ISB-11]: *[[Imperial Sourcebook]]*
+[^LOTF-12]: ° *[[Star Wars - Legacy of the Force|Star Wars: Legacy of the Force]]*
+[^DEII-13]: ° *[[Star Wars - Dark Empire II|Star Wars: Dark Empire II]]*
+[^XwRS-B-T-14]: ° *[[Star Wars - X-Wing Rogue Squadron - Battleground - Tatooine|Star Wars: X-Wing Rogue Squadron: Battleground: Tatooine]]*
+[^SW-TF-15]: [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]]
+[^AOTC-ICS-16]: *[[Star Wars - Attack of the Clones Incredible Cross-Sections|Star Wars: Attack of the Clones Incredible Cross-Sections]]*
 [^TCWCG-17]: *[[The Clone Wars Campaign Guide]]*
 [^SWS-18]: *[[The Star Wars Sourcebook]]*
 [^Chronicles-19]: *[[Star Wars Chronicles]]*
@@ -271,4 +273,4 @@ In other languages
 - [svenska](https://starwars.fandom.com/sv/wiki/Victory_I-klass_stj%C3%A4rnjagare)
 
 - Related categories:
-- Victory I-class Star Destroyers
+- [[Category - Victory I-class Star Destroyers|Victory I-class Star Destroyers]]

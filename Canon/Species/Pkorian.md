@@ -1,8 +1,8 @@
 ---
 title: "Pkorian"
 source: "https://starwars.fandom.com/wiki/Pkorian"
-revision: 15901012
-archived: 2026-12-21
+revision: 15909962
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Wild Space sentient species]]"
@@ -44,7 +44,7 @@ According to one [[Unidentified Pkorian shepherd|Pkorian shepherd]], only two Pk
 
 On the planet Pkori, Pkorians lived in clans across one large settlement on a single continent completely cut off from the technological advancements beyond their world. They were uninterested in owning [[Starship|starships]] or [[Droid|droids]] and were often baffled by them when they encountered visitors with such technology, referring to them as being *'from the stars'.[^Date-2]*
 
-Pkorians spoke a unique [[Pkorian (language)|language]] known to [[RA-7 protocol droid|RA-7 protocol droids]]. Their [[Language|language]] featured clicking sounds and rolled r's, lending it a music like quality to the ears of Iskat Akaris.[^Inquisitor-1] Due to their isolated nature, this language was presumably not known to many in the wider galaxy.
+Pkorians spoke a unique [[Pkorian (language)|language]] known to [[RA-7 protocol droid|RA-7 protocol droids]]. Their [[Language|language]] featured clicking sounds and rolled r's, lending it a music like quality to the ears of Iskat Akaris.[^Inquisitor-1]
 
 Members of the species lived simple lives and hand-made many of their tools and structures. Work was known to consist of simple activities such as farming animals like [[Cochukka|cochukka]] [[Sheep|sheep]], [[Bird|birds]] or red [[Ox (creature)|oxen]], cheesemaking, art, cooking, book-keeping and jewelry making. They were known to prepare and eat sheep's [[Cheese|cheese]], [[Seedcake|seedcakes]] and [[Umbikki stew|umbikki stew]].[^Inquisitor-1]
 

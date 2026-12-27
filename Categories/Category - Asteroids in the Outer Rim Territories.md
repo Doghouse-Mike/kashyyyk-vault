@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (67)
 
 - [['Woern's Asteroid'|"Woern's Asteroid"]]
 - [[24 Tredway]]
@@ -46,7 +46,6 @@ In other languages
 - [[Cantrosian asteroid base]]
 - [[Category - Lake asteroids|Category:Lake asteroids]]
 - [[Cavrilhu's Kauron base]]
-- [[Crseih Station]]
 - [[Deva's asteroid]]
 - [[Devil's Asteroid]]
 - [[Escarte - Legends|Escarte/Legends]]

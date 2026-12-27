@@ -13,8 +13,8 @@ aliases:
   - "Sith Medcenter"
   - "Sith Medical Center"
 source: "https://starwars.fandom.com/wiki/Emperor_Palpatine_Surgical_Reconstruction_Center"
-revision: 15683742
-archived: 2026-12-02
+revision: 15909808
+archived: 2026-12-27
 categories:
   - "[[Category - Coruscant medical facilities]]"
   - "[[Category - Galactic Empire locations]]"
@@ -96,6 +96,7 @@ Later in the reign of the Empire, the EmPal SuRecon Center became known to citiz
 - [[Dark Times 1|*Dark Times* 1]]
 - *[[Dark Lord - The Rise of Darth Vader|Dark Lord: The Rise of Darth Vader]]* (and [[Dark Lord - The Rise of Darth Vader (unabridged audiobook)|unabridged audiobook]])
 - [[Dark Times 12|*Dark Times* 12]] (Vision)
+- [[Dark Times 13|*Dark Times* 13]]
 - *[[The Last of the Jedi - Against the Empire|The Last of the Jedi: Against the Empire]]*
 - *[[The Last of the Jedi - Master of Deception|The Last of the Jedi: Master of Deception]]* (Mentioned only)
 - *[[Star Wars Galaxies]]* (post-[[Star Wars Galaxies#New Game Enhancements|NGE]]) (Mentioned only)

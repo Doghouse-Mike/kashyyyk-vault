@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (45)
+## Pages in this category (46)
 
 - [[Camera]]
 - [[Camera - Legends|Camera/Legends]]
@@ -28,6 +28,7 @@ In other languages
 - [[Category - Optical sensors|Category:Optical sensors]]
 - [[Category - Scopes|Category:Scopes]]
 - [[Combat Visor]]
+- [[Door scanner]]
 - [[Droid micro-optics]]
 - [[Droid perception sensors]]
 - [[Electro photo receptor]]

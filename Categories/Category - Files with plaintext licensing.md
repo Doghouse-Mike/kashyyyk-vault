@@ -3,8 +3,8 @@ title: "Category:Files with plaintext licensing"
 aliases:
   - "Category:Files with plaintext licensing"
 source: "https://starwars.fandom.com/wiki/Category:Files_with_plaintext_licensing"
-revision: 15899312
-archived: 2026-12-21
+revision: 15910784
+archived: 2026-12-27
 categories:
   - "[[Category - File maintenance - Empty]]"
 tags:

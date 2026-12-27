@@ -1,8 +1,8 @@
 ---
 title: "Taggart (Senate Guard)"
 source: "https://starwars.fandom.com/wiki/Taggart_(Senate_Guard)"
-revision: 15883374
-archived: 2026-12-03
+revision: 15909755
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captains]]"
@@ -86,7 +86,7 @@ Taggart first appeared in "[[A Friend in Need]],"[^FiN-2] the fourteenth episode
 [^Date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of  *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]" to [[20 BBY]].
 [^DB-GX1-6]: [GX1 Short Hauler](https://www.starwars.com/databank/gx1-short-hauler) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201124043147/https://www.starwars.com/databank/gx1-short-hauler))
 [^Join-the-Battle-7]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* — Based on corresponding data for [[Senate Guard|Senate Guards]]
-[^EpGuide-8]: ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
+[^EpGuide-8]: ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
 [^Insider-130-Launch-Pad-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
 
 In other languages

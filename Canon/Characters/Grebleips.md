@@ -1,8 +1,8 @@
 ---
 title: "Grebleips"
 source: "https://starwars.fandom.com/wiki/Grebleips"
-revision: 15897818
-archived: 2026-12-21
+revision: 15909965
+archived: 2026-12-27
 categories:
   - "[[Category - Asogians]]"
   - "[[Category - Canon articles]]"
@@ -36,7 +36,7 @@ After Senators [[Lott Dod]] and [[Aks Moe]] stalled Amidala's request, she calle
 
 ## Behind the scenes
 
-Senator Grebleips first appeared as a computer generated character in the [[1999]] [[Prequel trilogy|prequel trilogy]] film, [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]].[^TPM-2] The character was included by [[George Lucas]] as a reference to the [[1982]] film [*E.T. the Extra-Terrestrial*](https://ettheextraterrestrial.fandom.com/wiki/E.T._the_Extra-Terrestrial_(film%29), which had been made by his friend [[Steven Spielberg]] and included a child dressed as [[Yoda]] for Halloween as a reference to [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]].[^Jedi-Challenge-1] In *E.T.*, the title character, an alien from an unidentified planet, sees the face of Yoda and says "Home!" This led to a popular speculation that E.T. was a resident of the Star Wars galaxy and had met Yoda or another member of his species.
+Senator Grebleips first appeared as a computer generated character in the [[1999]] [[Prequel trilogy|prequel trilogy]] film, [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]].[^TPM-2] The character was included by [[George Lucas]] as a reference to the [[1982]] film [*E.T. the Extra-Terrestrial*](https://ettheextraterrestrial.fandom.com/wiki/E.T._the_Extra-Terrestrial_(film%29), which had been made by his friend [[Steven Spielberg]] and included a child dressed as [[Yoda]] for Halloween as a reference to [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]].[^Jedi-Challenge-1]
 
 In the new *[[Star Wars]]* [[Canon|canon]], Grebleips' name was first used in a [[2019]] episode of *[[The Star Wars Show]]*.[^SWShow-3] It originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it was created by author [[James Luceno]] for the [[2001]] novel *[[Cloak of Deception]]* as a further reference to Spielberg, as the name is Spielberg backwards.[^CoD-5]
 

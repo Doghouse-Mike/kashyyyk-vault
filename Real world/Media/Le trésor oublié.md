@@ -4,8 +4,8 @@ aliases:
   - "Trois mini scenarios: Le Tresor oublie"
   - "Trois mini scénarios: Le Trésor oublié"
 source: "https://starwars.fandom.com/wiki/Le_trésor_oublié"
-revision: 15809292
-archived: 2026-12-02
+revision: 15910653
+archived: 2026-12-27
 categories:
   - "[[Category - 1991 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -71,5 +71,7 @@ Miscellanea
 
 | - [[Galactic Basic Standard - Legends\|Basic]] - [[Ore - Legends\|Ore]]   - [[Cabirium]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 66|*Casus Belli* 66]]

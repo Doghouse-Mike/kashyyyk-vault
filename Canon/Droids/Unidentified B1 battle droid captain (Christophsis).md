@@ -1,8 +1,8 @@
 ---
 title: "Unidentified B1 battle droid captain (Christophsis)"
 source: "https://starwars.fandom.com/wiki/Unidentified_B1_battle_droid_captain_(Christophsis)"
-revision: 15505750
-archived: 2026-12-03
+revision: 15910733
+archived: 2026-12-27
 categories:
   - "[[Category - B1-series battle droids]]"
   - "[[Category - Canon articles]]"
@@ -58,3 +58,7 @@ The battle droid captain first appeared in the film [[Star Wars - The Clone Wars
 
 [^TCW-1]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^Databank-2]: [Battle Droid](https://www.starwars.com/databank/battle-droid) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032550/https://www.starwars.com/databank/battle-droid)) establishes that [[B1-series battle droid|B1-series battle droids]] stand at a height of 1.93 [[Meter|meters]], meaning that must be the height of the [[Battle droid|battle droid]] [[Captain|captain]] seen in the [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]].
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/B1_%E1%83%A1%E1%83%90%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%9D_%E1%83%93%E1%83%A0%E1%83%9D%E1%83%98%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%99%E1%83%90%E1%83%9E%E1%83%98%E1%83%A2%E1%83%90%E1%83%9C%E1%83%98_(%E1%83%A5%E1%83%A0%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%A4%E1%83%A1%E1%83%98%E1%83%A1%E1%83%98%29)

@@ -1,8 +1,8 @@
 ---
 title: "Digital Chameleon"
 source: "https://starwars.fandom.com/wiki/Digital_Chameleon"
-revision: 15875175
-archived: 2026-12-02
+revision: 15910121
+archived: 2026-12-27
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book letterers]]"
@@ -14,7 +14,7 @@ tags:
 
 ## Works
 
-### Other works
+### Bibliography
 
 | Year | Title |
 | --- | --- |

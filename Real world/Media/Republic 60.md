@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 60: Hate and Fear"
   - "Star Wars: Republic 60: Hate and Fear"
 source: "https://starwars.fandom.com/wiki/Republic_60"
-revision: 15593300
-archived: 2026-12-03
+revision: 15910042
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -64,6 +64,7 @@ Cover art
 - *[[Star Wars - Clone Wars Volume 5 - The Best Blades|Star Wars: Clone Wars Volume 5: The Best Blades]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 2 - The Enemy on All Sides|Star Wars Omnibus: Clone Wars Volume 2: The Enemy on All Sides]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 2|Star Wars Legends Epic Collection: The Clone Wars Vol. 2]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

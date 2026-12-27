@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Republic: Double Blind"
   - "Star Wars: Republic 54: Double Blind"
 source: "https://starwars.fandom.com/wiki/Republic_54"
-revision: 14740411
-archived: 2026-12-03
+revision: 15910036
+archived: 2026-12-27
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -73,6 +73,7 @@ Cover art
 - *[[Star Wars - 30th Anniversary Collection Volume 5 - Light and Dark|Star Wars: 30th Anniversary Collection Volume 5: Light and Dark]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

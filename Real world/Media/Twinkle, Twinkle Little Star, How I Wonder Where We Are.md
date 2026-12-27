@@ -1,8 +1,8 @@
 ---
 title: "Twinkle, Twinkle Little Star, How I Wonder Where We Are"
 source: "https://starwars.fandom.com/wiki/Twinkle,_Twinkle_Little_Star,_How_I_Wonder_Where_We_Are"
-revision: 15835196
-archived: 2026-12-03
+revision: 15910651
+archived: 2026-12-27
 categories:
   - "[[Category - 1990 articles and stories]]"
   - "[[Category - Unlicensed media and sources]]"
@@ -45,5 +45,7 @@ Locations
 ### Collected in
 
 - [[Voyages SF 13|*Voyages SF* 13]]
+
+## Notes and references
 
 [^Voyages-1]: *[[Voyages SF]]* was published quarterly in [[January]], [[April]], [[July]], and [[October]] of each year.

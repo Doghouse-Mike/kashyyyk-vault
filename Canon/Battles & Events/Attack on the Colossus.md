@@ -1,8 +1,8 @@
 ---
 title: "Attack on the Colossus"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_Colossus"
-revision: 15291336
-archived: 2026-12-02
+revision: 15910917
+archived: 2026-12-27
 categories:
   - "[[Category - Battles in 34 ABY]]"
   - "[[Category - Battles of the Mission on the Colossus platform]]"
@@ -13,7 +13,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|battle300] Attack on the Colossus
-> ![ColossusAttack-TheTripleDark|250](https://static.wikia.nocookie.net/starwars/images/b/b1/ColossusAttack-TheTripleDark.png/revision/latest/scale-to-width-down/800)
+> ![TripleDarkRaid-SotG|250](https://static.wikia.nocookie.net/starwars/images/b/b6/TripleDarkRaid-SotG.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -47,6 +47,13 @@ The repair job was slower than Nark would have liked, as Xiono took longer than 
 >
 > ―Synara San to the other pirates
 >
+
+![The Aces fought admirably against the pirate forces.|300](https://static.wikia.nocookie.net/starwars/images/b/b1/ColossusAttack-TheTripleDark.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Aces fought admirably against the pirate forces.
+
+The Aces fought admirably against the pirate forces.
 
 After Nark had left, Xiono was sitting outside on one end of the *Colossus* with [[BB-8]] when he was advised by a station worker to get inside because of the approaching triple dark, and upon being told what the phrase meant and that pirates liked to use such storms as cover, realized that Nark had been working with pirates and there was going to be an attack. He attempted to head for Yeager's shop and warn everyone, but was accosted by Grevel, who wanted Xiono's valuable [[Aurodium|aurodium]] [[Kaz's lucky trophy|trophy]] as payment for the amount of credits Xiono supposedly owed him, just as the attack began.[^The-Triple-Dark-3]
 

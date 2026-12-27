@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Republic 67: Forever Young"
   - "Star Wars: Republic 67: Forever Young"
 source: "https://starwars.fandom.com/wiki/Republic_67"
-revision: 15738457
-archived: 2026-12-03
+revision: 15910049
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -71,6 +71,7 @@ Polish - *Star Wars Republika*.
 - *[[Star Wars - Clone Wars Volume 6 - On the Fields of Battle|Star Wars: Clone Wars Volume 6: On the Fields of Battle]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 2|Star Wars Legends Epic Collection: The Clone Wars Vol. 2]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

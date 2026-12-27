@@ -1,8 +1,8 @@
 ---
 title: "The Nuns of G'aav'aar'oon"
 source: "https://starwars.fandom.com/wiki/The_Nuns_of_G'aav'aar'oon"
-revision: 15809349
-archived: 2026-12-03
+revision: 15910646
+archived: 2026-12-27
 categories:
   - "[[Category - 1990 miscellaneous releases]]"
   - "[[Category - Challenge adventures]]"
@@ -62,5 +62,7 @@ Sentient species
 
 | - [[Gamorrean - Legends\|Gamorrean]] - [[Human - Legends\|Human]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Challenge 43|*Challenge* 43]]

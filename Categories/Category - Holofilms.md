@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (68)
+## Pages in this category (67)
 
 - [[A Google of Gornts]]
 - [[A New Order]]
@@ -50,7 +50,6 @@ In other languages
 - [[Gar-Jen vs. Gargantua]]
 - [[Han Solo and the Pirates of Kessel]]
 - [[Han Solo in the Lair of the Space Slugs]]
-- [[Holo-documentary]]
 - [[Holoadventure]]
 - [[Hyperdrive (song)]]
 - [[Jedi Action genre]]

@@ -1,8 +1,8 @@
 ---
 title: "Abron Mar's species"
 source: "https://starwars.fandom.com/wiki/Abron_Mar's_species"
-revision: 15908367
-archived: 2026-12-25
+revision: 15910696
+archived: 2026-12-27
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Legends articles]]"
@@ -35,9 +35,9 @@ tags:
 > ―Abron Mar, a member of the species, to an unconscious Mara Jade
 >
 
-The **species** was a [[Sentience - Legends|sentient]] and existed in [[The galaxy - Legends|the galaxy]]. Their [[Color - Legends|dark green]] skin, tiered [[Nose - Legends|nose]], and three fingers distinguished them from other [[Humanoid - Legends|humanoids]]. To communicate, the [[Species - Legends|species]] was capable of speaking [[Galactic Basic Standard - Legends|Basic]].[^Sith-1]
+A [[Sentience - Legends|sentient]] **species** included [[Abron Mar]]. The [[Species - Legends|species']] [[Color - Legends|dark green]] skin, tiered [[Nose - Legends|nose]], and three fingers on each of two [[Limb - Legends|arms]] distinguished them from other [[Humanoid - Legends|humanoids]]. To communicate, the species was capable of speaking [[Galactic Basic Standard - Legends|Basic]].[^Sith-1]
 
-One member of this species, [[Abron Mar]], served as a [[Lieutenant - Legends|lieutenant]] to the [[Crime lord - Legends|crime boss]] [[Takara]] in his [[Takara's organization|criminal empire]].[^Sith-1] In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] Mar encountered the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] while drinking in a [[Unidentified Katraasii cantina|cantina]] at the [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. Mar's boss had stolen a [[Global Communications Transponder|listening device]] from [[Ka'Pa]] the [[Hutt - Legends|Hutt]], who sent Jade to retrieve it in [[Mission to negotiate supplies from Ka'Pa the Hutt|exchange]] for supplies needed by the [[New Republic - Legends|New Republic]], and Jade intended to capture Mar to gain entrance to [[Takara's stronghold]]. The [[Gangster - Legends|gangster]] led Jade on a chase across the [[Spaceport - Legends|spaceport]] before capturing her instead.[^Sith-1]
+A member of this species, Abron Mar, served as a [[Lieutenant - Legends|lieutenant]] to the [[Crime lord - Legends|crime boss]] [[Takara]] in his [[Takara's organization|criminal empire]].[^Sith-1] In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] Mar encountered the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] while drinking in a [[Unidentified Katraasii cantina|cantina]] at the [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. Mar's boss had stolen a [[Global Communications Transponder|listening device]] from [[Ka'Pa]] the [[Hutt - Legends|Hutt]], who sent Jade to retrieve it in [[Mission to negotiate supplies from Ka'Pa the Hutt|exchange]] for supplies needed by the [[New Republic - Legends|New Republic]], and Jade intended to capture Mar to gain entrance to [[Takara's stronghold]]. The [[Gangster - Legends|gangster]] led Jade on a chase across the [[Spaceport - Legends|spaceport]] before capturing her instead.[^Sith-1]
 
 ## Behind the scenes
 

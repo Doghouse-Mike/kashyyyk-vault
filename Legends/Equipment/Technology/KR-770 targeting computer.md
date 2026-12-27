@@ -1,8 +1,8 @@
 ---
 title: "KR-770 targeting computer"
 source: "https://starwars.fandom.com/wiki/KR-770_targeting_computer"
-revision: 14189466
-archived: 2026-12-02
+revision: 15910615
+archived: 2026-12-27
 categories:
   - "[[Category - Fabritech products]]"
   - "[[Category - Legends articles]]"
@@ -28,9 +28,10 @@ tags:
 > | **Usage and history** | |
 > | Purpose | Improved version of the [[Targeting computer - Legends\|targeting computer]] |
 
-The **KR-770 targeting computer** was a model of [[Advanced targeting computer - Legends|advanced targeting computer]] available in the period after the [[Battle of Yavin - Legends|Battle of Yavin]] during the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] and the [[Galactic Empire - Legends|Galactic Empire]]. It was produced by the company [[Fabritech - Legends|Fabritech]] and cost 4000 [[Galactic Credit Standard - Legends|credits]], improving the accuracy of the [[Targeting computer - Legends|targeting computer]].
+The **KR-770 "Sharpshooter" targeting computer** was a model of [[Advanced targeting computer - Legends|advanced targeting computer]] available in the period after the [[Battle of Yavin - Legends|Battle of Yavin]] during the [[Galactic Civil War - Legends|Galactic Civil War]] between the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]] and the [[Galactic Empire - Legends|Galactic Empire]]. It was produced by the company [[Fabritech - Legends|Fabritech]] and cost 4000 [[Galactic Credit Standard - Legends|credits]], improving the accuracy of the [[Targeting computer - Legends|targeting computer]].
 
 ## Sources
 
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]] (First mentioned)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]

@@ -3,8 +3,8 @@ title: "Bon'nyuw-Luq sector"
 aliases:
   - "Bon'nyuw-Luq"
 source: "https://starwars.fandom.com/wiki/Bon'nyuw-Luq_sector"
-revision: 15704608
-archived: 2026-12-02
+revision: 15910220
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square N-17]]"
@@ -105,6 +105,7 @@ In the current *[[Star Wars]]* [[Canon|canon]], the Bon'nyuw-Luq sector was firs
 - *[[Leia, Princess of Alderaan]]* (and [[Leia, Princess of Alderaan (audiobook)|audiobook]]) (First appearance)
 - *[[Leia Organa - Ordeal of the Princess|Leia Organa: Ordeal of the Princess]]*
 - [[The Last Jedi – The Storms of Crait 1|*The Last Jedi – The Storms of Crait* 1]]
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 - [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 - *[[Star Wars - The Last Jedi - Expanded Edition|Star Wars: The Last Jedi: Expanded Edition]]* (and [[Star Wars - The Last Jedi - Expanded Edition (audiobook)|audiobook]])
 - *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]* (and [[Star Wars - The Last Jedi - A Junior Novel (audiobook)|audiobook]])
@@ -138,4 +139,4 @@ In the current *[[Star Wars]]* [[Canon|canon]], the Bon'nyuw-Luq sector was firs
 [^LPoA-12]: *[[Leia, Princess of Alderaan]]*
 
 - Related categories:
-- Bon'nyuw-Luq sector locations
+- [[Category - Bon'nyuw-Luq sector locations|Bon'nyuw-Luq sector locations]]

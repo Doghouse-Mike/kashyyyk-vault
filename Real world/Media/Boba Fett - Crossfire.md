@@ -4,8 +4,8 @@ aliases:
   - "Boba Fett: Crossfire"
   - "Boba Fett 2: Crossfire"
 source: "https://starwars.fandom.com/wiki/Boba_Fett:_Crossfire"
-revision: 15578725
-archived: 2026-12-02
+revision: 15909758
+archived: 2026-12-27
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends media]]"
@@ -125,7 +125,7 @@ Locations
 
 Organizations and titles
 
-| - [[Bounty hunter - Legends\|Bounty hunter]] - [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] - [[Dark Jedi - Legends\|Dark Jedi]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Grand Army of the Republic - Legends\|Grand Army of the Republic]]     - [[Clone trooper - Legends\|Clone trooper]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi General - Legends\|Jedi General]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Padawan - Legends\|Padawan]] - [[Order of the Sith Lords]]   - [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]] |
+| - [[Bounty hunter - Legends\|Bounty hunter]] - [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] - [[Dark Jedi - Legends\|Dark Jedi]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Grand Army of the Republic - Legends\|Grand Army of the Republic]]     - [[Captain - Legends\|Captain]]     - [[Clone trooper - Legends\|Clone trooper]]     - [[Executive officer - Legends\|First officer]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi General - Legends\|Jedi General]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Padawan - Legends\|Padawan]] - [[Order of the Sith Lords]]   - [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]] |
 | --- |
 
 Sentient species
@@ -140,13 +140,13 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Bacta tank - Legends\|Bacta tank]] - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]]     - [[DX-13 blaster pistol - Legends\|DX-13 blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]] - [[Clone trooper armor - Legends\|Clone trooper armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Comlink - Legends\|Comlink]] - [[Comm unit - Legends\|Comm unit]] - [[Datapad - Legends\|Datapad]] - [[Durasteel - Legends\|Durasteel]] - [[Force Harvester]] - [[Geonosian sonic blaster - Legends\|Geonosian sonic blaster]] - [[Holographic comm unit]] - [[Holomap - Legends\|Holomap]] - [[Holopad - Legends\|Holopad]] - [[Holoprojector - Legends\|Holoprojector]] - [[Ion engine - Legends\|Ion engine]] - [[Jetpack - Legends\|Jetpack]] (Mentioned only) - [[Laser - Legends\|Laser]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Curved-hilt lightsaber - Legends\|Curved-hilt lightsaber]]     - [[Dooku's lightsaber - Legends\|Dooku's lightsaber]] - [[Mandalorian armor - Legends\|Mandalorian armor]] - [[Null quantum field generator - Legends\|Null quantum field generator]] - Plasma engine - [[Environment suit - Legends\|Space suit]] - [[Transparisteel - Legends\|Transparisteel]] - [[Turbolaser - Legends\|Turbolaser]] |
+| - [[Air tank]] - [[Bacta tank - Legends\|Bacta tank]] - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]]     - [[DX-13 blaster pistol - Legends\|DX-13 blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]] - [[Clone trooper armor - Legends\|Clone trooper armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Comlink - Legends\|Comlink]] - [[Comm unit - Legends\|Comm unit]] - [[Datapad - Legends\|Datapad]] - [[Durasteel - Legends\|Durasteel]] - [[Force Harvester]] - [[Geonosian sonic blaster - Legends\|Geonosian sonic blaster]] - [[Holographic comm unit]] - [[Holomap - Legends\|Holomap]] - [[Holopad - Legends\|Holopad]] - [[Holoprojector - Legends\|Holoprojector]] - [[Hydroponics - Legends\|Hydroponics]] - [[Ion engine - Legends\|Ion engine]] - [[Jetpack - Legends\|Jetpack]] (Mentioned only) - [[Laser - Legends\|Laser]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Curved-hilt lightsaber - Legends\|Curved-hilt lightsaber]]     - [[Dooku's lightsaber - Legends\|Dooku's lightsaber]] - [[Mandalorian armor - Legends\|Mandalorian armor]] - [[Null quantum field generator - Legends\|Null quantum field generator]] - Plasma engine - [[Repulsorlift - Legends\|Repulsorlift]] - [[Retinal scan - Legends\|Retinal scan]] (Mentioned only) - [[Environment suit - Legends\|Space suit]] - [[Transparisteel - Legends\|Transparisteel]] - [[Turbolaser - Legends\|Turbolaser]] |
 | --- |
 
 Miscellanea
 
-| - [[Air scrubber - Legends\|Air scrubber]] - [[Airlock - Legends\|Airlock]] - [[Galactic Credit Standard - Legends\|Credit]] - [[DNA - Legends\|DNA]] - [[The Force - Legends\|The Force]]   - [[Force sense - Legends\|Force sense]]   - [[Force-sensitive - Legends\|Force-sensitive]] (Mentioned only) - [[Hyperspace - Legends\|Hyperspace]] - [[Jango Fett's code]] - *[[Operational Starfighters]]* (book) - [[Plexi]] - [[Radni]] root - [[Rikknit egg]] (Mentioned only) - [[Sabacc - Legends\|Sabacc]] - [[Shuura - Legends\|Shuura]] (Mentioned only) - [[Tibanna - Legends\|Tibanna]] (Mentioned only) |
-| --- |
+| - [[Air scrubber - Legends\|Air scrubber]] - [[Airlock - Legends\|Airlock]] - [[Blanket - Legends\|Blanket]] - [[Galactic Credit Standard - Legends\|Credit]] - [[DNA - Legends\|DNA]] - [[Environment suit - Legends\|Environment suit]] - [[The Force - Legends\|The Force]]   - [[Force sense - Legends\|Force sense]]   - [[Force-sensitive - Legends\|Force-sensitive]] (Mentioned only) - [[Hyperspace - Legends\|Hyperspace]] - [[Jango Fett's code]] - Kohl (First appearance) - *[[Operational Starfighters]]* (book) - [[Plexi]] - [[Sabacc - Legends\|Sabacc]] - [[Shuura - Legends\|Shuura]] (Mentioned only) - [[Stomach - Legends\|Stomach]] (Mentioned only) - [[Tibanna - Legends\|Tibanna]] (Mentioned only) - [[Vacuum - Legends\|Vacuum]] | **Food and beverages**   - [[Algae - Legends\|Algae]] - [[Egg - Legends\|Egg]] (Mentioned only)   - [[Rikknit egg]] (Mentioned only) - [[Radni]] root - [[Spice - Legends\|Spice]] (Mentioned only) |
+| --- | --- |
 
 ## Sources
 

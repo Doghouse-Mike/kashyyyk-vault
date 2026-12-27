@@ -12,7 +12,6 @@ terrain:
   - "Ice"
 exports:
   - "Crystalline ore"
-  - "Haysian smelt"
 affiliation:
   - "[[First Order]]"
 species_names:
@@ -25,7 +24,6 @@ ruler_names:
   - "First Order"
 trade_goods:
   - "Crystalline ore"
-  - "Haysian smelt"
 eras_covered: 0
 generated_by: "cheatsheets.py"
 tags:
@@ -49,7 +47,7 @@ tags:
 > **Affiliation:** [[First Order]]  
 
 > [!tip] Trade & places
-> **Exports:** Crystalline ore, Haysian smelt  
+> **Exports:** Crystalline ore  
 > **Major cities:** [[Orwan Port]], [[Sebris Alpha]], [[Sebris Beta]], [[Sebris Gamma]]  
 > **Points of interest:** [[Planum Sebris]], [[Regio Calder]], [[Tre-Sebris]]  
 

@@ -1,8 +1,8 @@
 ---
 title: "Lomin ale"
 source: "https://starwars.fandom.com/wiki/Lomin_ale"
-revision: 15831950
-archived: 2026-12-02
+revision: 15911124
+archived: 2026-12-27
 categories:
   - "[[Category - Ales]]"
   - "[[Category - Canon articles]]"
@@ -18,6 +18,8 @@ tags:
 > [!infobox|food] Lomin ale
 > | | |
 > |---|---|
+> | **Historical information** | |
+> | Found | [[Ryloth]][^Pilots-1] |
 > | **Food specifications** | |
 > | Type | [[Ale]][^Pilots-1] |
 
@@ -27,9 +29,9 @@ tags:
 > ―Lasen Jorpal and Tivon Krew
 >
 
-**Lomin ale** was a type of [[Ale|ale]]. During the [[Imperial Era|reign]] of the [[Galactic Empire]], the [[Rebel pilot|rebel pilot]] [[Tivon Krew]] shot down an Imperial [[TIE - sa tactical bomber|TIE bomber]] over the [[Planet|planet]] [[Ryloth]]. By the time Krew landed, the [[Bomber|bomber]]'s [[Imperial Starfighter Pilot|pilot]] had been captured by members of a [[Free Ryloth Movement|rebel cell]] led by the [[Twi'lek]] [[Cham Syndulla]] and was soon [[Death|executed]]. Krew did nothing to stop the Twi'leks and instead drank a lomin ale.[^Pilots-1]
+**Lomin ale** was a type of [[Ale|ale]]. During the [[Imperial Era|reign]] of the [[Galactic Empire]], the [[Rebel pilot|rebel pilot]] [[Tivon Krew]] shot down an Imperial [[TIE - sa tactical bomber|TIE bomber]] over the [[Planet|planet]] [[Ryloth]]. By the time Krew landed, the [[Bomber|bomber]]'s [[Imperial Starfighter Pilot|pilot]] had been captured by members of a [[Free Ryloth Movement|rebel cell]] led by the [[Twi'lek]] [[Cham Syndulla]] and was soon [[Death penalty|executed]]. Krew did nothing to stop the Twi'leks and instead drank a lomin ale.[^Pilots-1]
 
-Following the end of the [[Galactic Civil War]][^Pilots-1] in [[5 ABY]],[^Timelines-2] Krew was interviewed by [[New Republic Senate]] [[Aide|aide]] [[Lasen Jorpal]] and mentioned drinking lomin ale when asked what they had done in response to the [[Pilot|pilot]]'s execution. The interview, which was originally intended to be used in the canceled exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict]] on the planet [[Coruscant]], was later published[^Pilots-1] around [[35 ABY]][^ReleaseDate-3] in former [[Alliance to Restore the Republic|Rebel Alliance]] pilot [[Wedge Antilles]]' [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]].[^Pilots-1]
+Following the end of the [[Galactic Civil War]][^Pilots-1] in [[5 ABY]],[^Timelines-2] Krew was interviewed by [[New Republic Senate]] [[Aide|aide]] [[Lasen Jorpal]] and mentioned drinking lomin ale when asked what they had done in response to the [[Pilot|pilot]]'s execution. The interview, which was originally intended to be used in the canceled exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]] at the [[Museum for Galactic Conflict]] on the planet [[Coruscant]], was later published after the [[Battle of Exegol]][^Pilots-1] of [[35 ABY]][^Timelines-2] in former [[Alliance to Restore the Republic|Rebel Alliance]] pilot [[Wedge Antilles]]' [[Book|book]], also titled [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]], which was written with assistance from the [[Protocol droid|protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^Pilots-1]
 
 ## Behind the scenes
 
@@ -43,4 +45,3 @@ In the current *[[Star Wars]]* [[Canon|canon]], lomin ale was mentioned in *[[St
 
 [^Pilots-1]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 [^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^ReleaseDate-3]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* states that the [[In-universe|in-universe]] [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] was written shortly after the [[Battle of Exegol]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[35 ABY]].

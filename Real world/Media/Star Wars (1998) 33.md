@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 33: Darkness, Part 2"
   - "Star Wars: Republic 33: Darkness, Part 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_33"
-revision: 14961898
-archived: 2026-12-03
+revision: 15909712
+archived: 2026-12-27
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -70,6 +70,7 @@ Full cover art
 - [[Star Wars - Darkness (trade paperback)|*Star Wars: Darkness* trade paperback]]
 - *[[Star Wars Omnibus - Quinlan Vos - Jedi in Darkness|Star Wars Omnibus: Quinlan Vos: Jedi in Darkness]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

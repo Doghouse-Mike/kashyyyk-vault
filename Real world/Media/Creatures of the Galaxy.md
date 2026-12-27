@@ -1,8 +1,8 @@
 ---
 title: "Creatures of the Galaxy"
 source: "https://starwars.fandom.com/wiki/Creatures_of_the_Galaxy"
-revision: 15264186
-archived: 2026-12-02
+revision: 15909923
+archived: 2026-12-27
 categories:
   - "[[Category - 1994 releases]]"
   - "[[Category - Legends media]]"
@@ -114,6 +114,7 @@ Miscellanea
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Creatures_of_the_Galaxy)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%90%E1%83%A0%E1%83%A1%E1%83%94%E1%83%91%E1%83%94%E1%83%91%E1%83%98)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Creatures_of_the_Galaxy)
 - [polski](https://www.ossus.pl/biblioteka/Creatures_of_the_Galaxy)
 

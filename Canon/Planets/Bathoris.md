@@ -1,8 +1,8 @@
 ---
 title: "Bathoris"
 source: "https://starwars.fandom.com/wiki/Bathoris"
-revision: 15770612
-archived: 2026-12-02
+revision: 15911028
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ice moons]]"
@@ -25,7 +25,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Bathoris
-> ![Bathoris|250](https://static.wikia.nocookie.net/starwars/images/2/26/Bathoris.jpg/revision/latest/scale-to-width-down/800)
+> ![Bathoris-THRAPathfinders3|250](https://static.wikia.nocookie.net/starwars/images/4/43/Bathoris-THRAPathfinders3.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

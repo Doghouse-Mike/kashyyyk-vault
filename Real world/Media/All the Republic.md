@@ -1,8 +1,8 @@
 ---
 title: "All the Republic"
 source: "https://starwars.fandom.com/wiki/All_the_Republic"
-revision: 15649570
-archived: 2026-12-02
+revision: 15910643
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -22,7 +22,7 @@ tags:
 > | Colorist | [[Chris Sotomayor]][^Reveal-1] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Reveal-1] |
-> | Publication date | [[December 20]] [[2023]][^Reveal-1] |
+> | Publication date | [[December 20]], [[2023]][^Reveal-1] |
 > | Published in | [[Revelations (2023) 1\|*Revelations* 1]][^Reveal-1] |
 > | **General information** | |
 > | Timeline | [[229 BBY]][^Date-2] |

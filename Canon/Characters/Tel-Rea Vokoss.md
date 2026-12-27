@@ -4,8 +4,8 @@ aliases:
   - "Tel"
   - "Tel (Zero Company)"
 source: "https://starwars.fandom.com/wiki/Tel-Rea_Vokoss"
-revision: 15884848
-archived: 2026-12-03
+revision: 15910779
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -35,7 +35,7 @@ tags:
 
 > "*No one can walk your path for you, Tel. No matter what your teachers and masters say.*"
 >
-> ―[[Anakin Skywalker]]
+> ―Anakin Skywalker, on Tel-Rea Vokoss
 >
 
 **Tel-Rea Vokoss** was a [[Force-sensitive]] [[Tognath]] [[Jedi]] [[Padawan]] who was active during the [[Clone Wars]] between the [[Galactic Republic]] and [[Confederacy of Independent Systems]], during which she was apprenticed to [[Jedi Knight]] [[Salveren Hadrix]]. During the war, the two worked together to investigate the Confederate-aligned [[Infinite Coil]] [[Religion|cult]] and its [[Shadow Plague]], which appeared to strengthen the cult's followers if they did not die from the initial infection. In secret, however, Hadrix decided it would be best for his apprentice to leave his service and find a new master, feeling as though she was overly dependent on his approval. Before she could be reassigned, however, the two made their way to the planet [[Anaxes]], where Hadrix was infected by the Shadow Plague and died. Wanting to uphold his example and refusing to let the Coil grow in power while she trained under some other Jedi, Vokoss fled from the Order to continue her investigation.[^SWZC-2]
@@ -81,7 +81,7 @@ After Hadrix's death, Vokoss spent some time investigating the Coil-allied [[Slu
 > ―Anakin Skywalker and Tel-Rea Vokoss
 >
 
-In [[19 BBY]],[^Date-5] roughly one year after her master's death, Vokoss first encountered [[Tesh Keff Hawks|Tesh Hawks]] and [[Zero Company]] while reconnoitering a Coil initiation ceremony on Courtilius. She revealed herself as a Force-wielder before Hawks and, as [[Kundri Fathom]] left the ceremony along with [[Typhon]] and [[Visser]], she liberated the Coil's trapped civilians out of the caves while Hawks' team kept their forces busy. After the fight she returned and told Hawks what she knew of the Coil. Though Vokoss initially remained independent from Zero Company, she and Hawks remained in contact to collaborate against the Coil menace.[^SWZC-2]
+In [[19 BBY]],[^Date-5] roughly one year after her master's death, Vokoss first encountered [[Tesh Keff Hawks|Tesh Hawks]] and [[Zero Company]] while [[Mission to the Takali Canal|reconnoitering a Coil initiation ceremony]] on Courtilius. She revealed herself as a Force-wielder before Hawks and, as [[Kundri Fathom]] left the ceremony along with [[Typhon]] and [[Visser]], she liberated the Coil's trapped civilians out of the caves while Hawks' team kept their forces busy. After the fight she returned and told Hawks what she knew of the Coil. Though Vokoss initially remained independent from Zero Company, she and Hawks remained in contact to collaborate against the Coil menace.[^SWZC-2]
 
 Zero Company would go on to aid Vokoss in storming the main distribution center of the Slugrats. Though Vokoss' clumsy attempt at stealth alerted the Slugrat guards, she and Zero Company were able to defeat them and discover the Coil's planned invasion of Courtsilius. The incident proved to Vokoss the value of working with a team, and she became an official member of Zero Company, beginning to live in their headquarters, a permanently docked ship in the [[Ring of Kafrene]] called [[The Den|the Den]].[^SWZC-2]
 
@@ -98,7 +98,7 @@ At some point, Tel-Rea requested Hawks to be able to meditate on her past and pr
 > "*Sounds like the Jedi revolted.*"\
 > "*No- No, that's impossible.*"
 >
-> ―[[Neesh]] and Tel-Rea Vokoss
+> ―Neesh and Tel-Rea Vokoss
 >
 
 In preparation for what was to be the final mission of Zero Company's campaign against the Coil, the Republic [[Clone trooper|clone trooper]] unit [[Stillwatch Battalion]] took residence in the Den. On the mission's eve, [[Order 66]] was initiated. Rather than immediately firing on Vokoss, Stillwatch Battalion informed Zero Company's clone operator, [[Trick]], that Order 66 was in effect—activating his [[Behavioral modification biochip|Inhibitor chip]]—but to wait until a signal was given to act on it, and waited until Zero Company began to leave for the mission. As they were leaving, Stillwatch Battalion activated a holographic broadcast of the [[Proclamation of the New Order]]. As the broadcast was ending, Zero Company's Republic intelligence advisor [[Bennic Halloren]] attempted to persuade Hawks to willingly submit to arrest with Stillwatch Battalion's commanding officer [[Captain]] [[Corvo]] stating that Zero Company would be arrested, with particular attention to "Jedi traitor" Vokoss. When Halloren failed, Corvo ordered his battalion to arrest all of Zero Company and struck its leader, Hawks, with his rifle. At this point, Zero Company members [[M-3VO]] and [[Neesh Renark]] used the controls of Zero Company's ships, the *[[Caisson]]* and the Den respectively, to force Stillwatch Battalion back and place obstacles between them and the present Zero Company personnel.[^SWZC-2]
@@ -125,7 +125,7 @@ Tel-Rea Vokoss duels the Second Sister
 
 [[18 BBY|A year after]] Order 66 and the rise of the [[Galactic Empire]], Tel-Rea received a message from her old friend Trilla Suduri on her communicator, transmitted with Jedi codes. Trilla invited Tel-Rea to a small gathering of Jedi on [[Dantooine]], which Tel attended. Unbeknownst to Tel, Trilla had fallen to the [[Dark side of the Force|dark side]] and become a Jedi-hunting [[Inquisitor]] known as the Second Sister.[^SWZC-2]
 
-[[Ambush on Dantooine|Upon arriving]] at the meeting site, Tel-Rea discovered evidence of a struggle. Crashed civilian transports and Imperial vehicles bearing saber marks, as well as the corpse of Rawn Shonson, hinted that the meeting was a trap. The Second Sister then revealed her newfound allegiance to the Empire and offered Tel-Rea a chance to willingly join the [[Inquisitorius]], which she refused. Still, Tel-Rea later admitted to Hawks that she briefly felt validated at the Inquisitor telling her how the Jedi Order had wronged her. Admitting that she hoped she would refuse her offer, the Second Sister engaged Tel-Rea and her companions in Zero Company alongside several clone stormtroopers, which emerged from hiding at her command. Although outmatched, Zero Company managed to defeat the clones while Tel-Rea used the Force to [[Force push|push]] the Second Sister off a ledge and make her escape,[^SWZC-2] though the Second Sister survived her fall.[^JFO-6] Shaken by the horror of the encounter, Vokoss dedicated herself to finding other surviving Jedi and aiding them, beginning by retracing Shonson's steps to his last known location on [[Manaan]], hoping to discover the fates of the other Jedi who attended the meeting on Dantooine.[^SWZC-2]
+[[Ambush on Dantooine|Upon arriving]] at the meeting site, Tel-Rea discovered evidence of a struggle. Crashed civilian transports and Imperial vehicles bearing saber marks, as well as the corpse of Rawn Shonson, hinted that the meeting was a trap. The Second Sister then revealed her newfound allegiance to the Empire and offered Tel-Rea a chance to willingly join the [[Inquisitorius]], which she refused. Still, Tel-Rea later admitted to Hawks that she briefly felt validated at the Inquisitor telling her how the Jedi Order had wronged her. Admitting that she hoped she would refuse her offer, the Second Sister engaged Tel-Rea and her companions in Zero Company alongside several clone stormtroopers, which emerged from hiding at her command. Although outmatched, Zero Company managed to defeat the clones while Tel-Rea used the Force to [[Force push|push]] the Second Sister off a ledge and make her escape.[^SWZC-2] Though the Second Sister survived her fall.[^JFO-6] Shaken by the horror of the encounter, Vokoss dedicated herself to finding other surviving Jedi and aiding them, beginning by retracing Shonson's steps to his last known location on [[Manaan]], hoping to discover the fates of the other Jedi who attended the meeting on Dantooine.[^SWZC-2]
 
 #### Defeating Fathom
 
@@ -138,16 +138,23 @@ She later discovered Shonson's old apartment on [[Boz Pity]] where she found an 
 
 ## Personality and traits
 
-As a Tognath, Tel-Rea had[^SWZC-2] both [[Insectoid|insectoid]] and [[Mammal|mammalian]] characteristics and compound [[Eye|eyes]].[^Dawn-of-Rebellion-7] She had a pale, fleshy white exoskeleton and silvery cybernetic enhancements. These enhancements gave her a human-sounding but slightly mechanical voice. She was bookish and hardworking.[^SWZC-2]
+> "*Good luck, Hawks.*"\
+> "*I thought Jedi don't believe in luck.*"\
+> "*Never hurts.*"
+>
+> ―Tel-Rea after agreeing to stay in contact with Zero Company
+>
+
+As a Tognath, Tel-Rea had[^SWZC-2] both [[Insectoid|insectoid]] and [[Mammal|mammalian]] characteristics, and compound [[Eye|eyes]].[^Dawn-of-Rebellion-7] She had a pale, fleshy white exoskeleton and silvery cybernetic enhancements. These enhancements gave her a human-sounding but slightly mechanical voice. She was bookish and hardworking.[^SWZC-2]
 
 ## Equipment
 
 > "*Yes. After my master fell, I integrated his saber into my form.*"
 >
-> ―Tel-Rea to [[Mandalorian]] Zero Company member [[Clytemnestra Kullervo|Cly Kullervo]]
+> ―Tel-Rea to Mandalorian Zero Company member [[Clytemnestra Kullervo|Cly Kullervo]]
 >
 
-Tel-Rea wore cream and dark-brown [[Jedi apparel|Jedi robes]] and black [[Boot|boots]], and carried a colorful [[Padawan braid]] chain connected to the cybernetic enhancement at the right side of her head. After Master Hadrix' death, Tel-Rea integrated his [[Lightsaber|lightsaber]] into her combat form, now wielding two sabers, one blue and one green. However, most of the times in combat, she only utilized her green lightsaber, while she held the other one deactivated in her left hand, only using it in direct attacks or while focusing on deflecting incoming [[Blaster|blaster]] fire.[^SWZC-2]
+Tel-Rea wore cream and dark-brown [[Jedi apparel|Jedi robes]] and black [[Boot|boots]], and carried a colorful [[Padawan braid]] chain connected to the cybernetic enhancement at the right side of her head. After Master Hadrix' death, Tel-Rea integrated his [[Lightsaber|lightsaber]] into her combat form, now wielding two sabers, one blue and one green. However, most of the time in combat, she only utilized her green lightsaber, while she held the other one deactivated in her left hand, only using it in direct attacks or while focusing on deflecting incoming [[Blaster|blaster]] fire.[^SWZC-2]
 
 ## Behind the scenes
 

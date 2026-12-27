@@ -3,8 +3,8 @@ title: "Aspyr Media"
 aliases:
   - "Aspyr"
 source: "https://starwars.fandom.com/wiki/Aspyr_Media"
-revision: 15909487
-archived: 2026-12-25
+revision: 15909638
+archived: 2026-12-27
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"
@@ -50,7 +50,7 @@ tags:
 | [[2024]] | *[[Star Wars Battlefront Classic Collection]]* | Windows, PS4, PS5, Nintendo Switch, Xbox One, Xbox Series X/S | Remaster with all DLC maps and characters included.[^SW-BF-11] |
 | *[[Star Wars - Bounty Hunter\|Star Wars: Bounty Hunter]]* | Remaster with updated graphics and controls. Flashlight ability and unlockable Boba Fett skin added.[^PS-BH-12] |
 | [[2025]] | *[[Star Wars - Episode I Jedi Power Battles\|Star Wars: Episode I Jedi Power Battles]]* | Remaster with added characters and togglable lightsaber colors for [[Mace Windu]], [[Adi Gallia]], and [[Plo Koon]].[^SW-JPB-13] |
-| TBD | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* |  | Development taken over by [[Saber Interactive]].[^Xbox-Store-14] |
+| N/A | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* |  | Development taken over by [[Saber Interactive]].[^Xbox-Store-14] |
 
 ## Sources
 

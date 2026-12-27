@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (85)
+## Pages in this category (83)
 
 - [[Category - 1st usages with audiobook in parameter|Category:1st usages with audiobook in parameter]]
 - [[Category - 1stID usages without parameters|Category:1stID usages without parameters]]
@@ -56,7 +56,6 @@ In other languages
 - [[Category - Infoboxes with scrollboxes|Category:Infoboxes with scrollboxes]]
 - [[Category - Infoboxes with unnamed parameters|Category:Infoboxes with unnamed parameters]]
 - [[Category - Infoboxes with unrecognized parameters|Category:Infoboxes with unrecognized parameters]]
-- [[Category - Infoboxes without name or title value|Category:Infoboxes without name or title value]]
 - [[Category - Infoboxes without preloads|Category:Infoboxes without preloads]]
 - [[Category - Invalid ProjectStatusCounter values|Category:Invalid ProjectStatusCounter values]]
 - [[Category - Invalid reprint parameters in game citation templates|Category:Invalid reprint parameters in game citation templates]]
@@ -74,7 +73,6 @@ In other languages
 - [[Category - Pages with incorrect protection icons|Category:Pages with incorrect protection icons]]
 - [[Category - Pages with invalid special characters in title|Category:Pages with invalid special characters in title]]
 - [[Category - Pages with math render errors|Category:Pages with math render errors]]
-- [[Category - Pages with missing permanent archival links|Category:Pages with missing permanent archival links]]
 - [[Category - Pages with non-numeric formatnum arguments|Category:Pages with non-numeric formatnum arguments]]
 - [[Category - Pages with repeated references|Category:Pages with repeated references]]
 - [[Category - Pages with script errors|Category:Pages with script errors]]

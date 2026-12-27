@@ -4,8 +4,8 @@ aliases:
   - "The High Republic: A Test of Courage"
   - "A Test of Courage"
 source: "https://starwars.fandom.com/wiki/The_High_Republic:_A_Test_of_Courage"
-revision: 15908326
-archived: 2026-12-25
+revision: 15910815
+archived: 2026-12-27
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -109,7 +109,7 @@ While J-6 and Avon secure the Nihil prisoners, Vernestra confronts Imri, who act
 
 After the Jedi return to the ship, Avon and Honesty inform them that they have dispatched distress messages to the Republic, Jedi and Dalnan capital. Vernestra interrogates the Aqualish Gwishi who identifies himself as the leader of the [[Strike]] that claimed the *Steady Wing*. The human Nihil woman Klinith tells her captors that the Nihil destroyed the *Steady Wing* in order to prevent Dalna from joining the Republic since the Nihil regard the [[Dalnan sector]] as part of their domain. She adds that the Nihil have declared war on the Jedi and the Republic, whom she says will feel their wrath.
 
-Honesty seeks Avon's help in getting her mother, Senator Starros, to grant him an audience with the Senate so that he can inform them about the crimes of the Nihil against his father and friends. The two comfort each other with Honesty realizing that he has found a friend.
+Honesty seeks Avon's help in getting her mother, Senator Starros, to grant him an audience with the Senate so that he can inform them about the crimes of the Nihil against his father and friends. The two comfort each other with Avon realizing that she has found a friend.
 
 ### Back with the Jedi
 
@@ -200,7 +200,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - Ambivalent voltage connector (First mentioned) - [[Antigrav]] - [[Barrel]] - [[Battery]] - [[Blade emitter]] - [[Blaster]] - [[Bomb]] - [[Breath mask]] - [[Cannon]] - [[Comlink]] - [[Cycling field energizer]] (First appearance) - [[Datapad]] (Mentioned only) - [[Deflector shield]] (Mentioned only) - [[Droid]] - [[Distress beacon\|Emergency beacon]] (Mentioned only) - [[Flight simulator]] (Mentioned only) - [[Focusing lens]] - [[Force field]] - [[Hammer (tool)\|Hammer]] (Mentioned only)   - [[Gravity hammer]] (Mentioned only) - [[Hologram]] - [[Hydrospanner]] - [[Hyperdrive]] - [[Lamp]] (Mentioned only) - [[Lantern]] (Mentioned only) - [[Turbolift\|Lift]] (Mentioned only) - [[Lightsaber]]   - [[Imri's lightsaber]] (First appearance)   - [[Lightwhip]] (First appearance)     - [[Vernestra Rwoh's purple-bladed lightsaber\|Vernestra Rwoh's lightsaber]] (First appearance) - [[Linking hose]] (First mentioned) - [[Magnet]] (Mentioned only) - [[Magnetic grip boot\|Magboot]] - [[Melee weapon]]   - [[Knife]] - [[Photoreceptor]] - [[Rescue beacon]] (First mentioned) - [[Self-actualization programming]] (First appearance) - [[Sensor]]   - [[Proximity sensor]] - [[Tool kit]] (First appearance) - [[Welding torch]] (Mentioned only) |
+| - [[Ambivalent voltage connector]] (First mentioned) - [[Antigrav]] - [[Barrel]] - [[Battery]] - [[Blade emitter]] - [[Blaster]] - [[Bomb]] - [[Breath mask]] - [[Cannon]] - [[Comlink]] - [[Cycling field energizer]] (First appearance) - [[Datapad]] (Mentioned only) - [[Deflector shield]] (Mentioned only) - [[Droid]] - [[Distress beacon\|Emergency beacon]] (Mentioned only) - [[Flight simulator]] (Mentioned only) - [[Focusing lens]] - [[Force field]] - [[Hammer (tool)\|Hammer]] (Mentioned only)   - [[Gravity hammer]] (Mentioned only) - [[Hologram]] - [[Hydrospanner]] - [[Hyperdrive]] - [[Lamp]] (Mentioned only) - [[Lantern]] (Mentioned only) - [[Turbolift\|Lift]] (Mentioned only) - [[Lightsaber]]   - [[Imri's lightsaber]] (First appearance)   - [[Lightwhip]] (First appearance)     - [[Vernestra Rwoh's purple-bladed lightsaber\|Vernestra Rwoh's lightsaber]] (First appearance) - [[Linking hose]] (First mentioned) - [[Magnet]] (Mentioned only) - [[Magnetic grip boot\|Magboot]] - [[Melee weapon]]   - [[Knife]] - [[Photoreceptor]] - [[Rescue beacon]] (First mentioned) - [[Self-actualization programming]] (First appearance) - [[Sensor]]   - [[Proximity sensor]] - [[Tool kit]] (First appearance) - [[Welding torch]] (Mentioned only) |
 | --- |
 
 Miscellanea

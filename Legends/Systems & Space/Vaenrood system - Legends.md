@@ -3,8 +3,8 @@ title: "Vaenrood system/Legends"
 aliases:
   - "Vaenrood system/Legends"
 source: "https://starwars.fandom.com/wiki/Vaenrood_system/Legends"
-revision: 15111907
-archived: 2026-12-03
+revision: 15910248
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
@@ -38,7 +38,7 @@ The **Vaenrood system** was a [[Star system - Legends|star system]] that was loc
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[The Essential Atlas]]* (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

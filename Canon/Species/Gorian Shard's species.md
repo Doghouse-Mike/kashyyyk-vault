@@ -1,8 +1,8 @@
 ---
 title: "Gorian Shard's species"
 source: "https://starwars.fandom.com/wiki/Gorian_Shard's_species"
-revision: 15812865
-archived: 2026-12-02
+revision: 15909828
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -25,7 +25,12 @@ tags:
 > | Skin color | [[Color\|Green]][^Apostate-1] |
 > | Hair color | Green[^Apostate-1] |
 
-A sentient plant-like **species** was active in [[The galaxy|the galaxy]]. The [[Pirate King]] [[Gorian Shard]] was a member of this species.[^Arrr-2]
+> "*So when some heirloom kelp came in from a market on Trask, I put together this beautiful seaweed salad. Everyone who tried it loved it—except Din Djarin. He said it tasted nice, but it looked too much like the Pirate King Gorian Shard.*"
+>
+> ―[[Hugo Durant]], on his Trask Market Salad
+>
+
+A sentient plant-like **species** was active in [[The galaxy|the galaxy]]. The [[Pirate King]] [[Gorian Shard]] was a member of this species.[^Arrr-3]
 
 ## Behind the scenes
 
@@ -35,7 +40,7 @@ A sentient plant-like **species** was active in [[The galaxy|the galaxy]]. The [
 > ―[[Migs Mayfeld]] and Dorian Shard
 >
 
-In *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]*, Gorian Shard's nephew [[Dorian Shard]] is also a member of this species.[^Lego-The-Mandalorian-3]
+In *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]*, Gorian Shard's nephew [[Dorian Shard]] is also a member of this species.[^Lego-The-Mandalorian-4]
 
 ## Appearances
 
@@ -54,12 +59,14 @@ In *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]*, Goria
 ## Sources
 
 - [Who Arrrrr the Pirates in the New Republic?](https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241125142720/https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic))
+- *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
 
 ## Notes and references
 
 [^Apostate-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 17 - The Apostate|Chapter 17: The Apostate]]"
-[^Arrr-2]: [Who Arrrrr the Pirates in the New Republic?](https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241125142720/https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic))
-[^Lego-The-Mandalorian-3]: *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]*
+[^Mando-Cookbook-2]: *[[Star Wars - The Mandalorian Cookbook|Star Wars: The Mandalorian Cookbook]]*
+[^Arrr-3]: [Who Arrrrr the Pirates in the New Republic?](https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241125142720/https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic))
+[^Lego-The-Mandalorian-4]: *[[LEGO Star Wars - The Mandalorian|LEGO Star Wars: The Mandalorian]]*
 
 In other languages
 

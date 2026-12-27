@@ -3,8 +3,8 @@ title: "Crait system"
 aliases:
   - "System PZ-43 Gamma"
 source: "https://starwars.fandom.com/wiki/Crait_system"
-revision: 15706641
-archived: 2026-12-02
+revision: 15910221
+archived: 2026-12-27
 categories:
   - "[[Category - Bon'nyuw-Luq sector locations]]"
   - "[[Category - Canon articles]]"
@@ -56,6 +56,7 @@ The **Crait system**, also known as **System PZ-43 Gamma** was a [[Star system|s
 - *[[Leia, Princess of Alderaan]]* (and [[Leia, Princess of Alderaan (audiobook)|audiobook]]) (First appearance)
 - *[[Leia Organa - Ordeal of the Princess|Leia Organa: Ordeal of the Princess]]*
 - [[The Last Jedi – The Storms of Crait 1|*The Last Jedi – The Storms of Crait* 1]]
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 - [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
 - *[[Star Wars - The Last Jedi - Expanded Edition|Star Wars: The Last Jedi: Expanded Edition]]* (and [[Star Wars - The Last Jedi - Expanded Edition (audiobook)|audiobook]])
 - *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]* (and [[Star Wars - The Last Jedi - A Junior Novel (audiobook)|audiobook]])

@@ -14,10 +14,11 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (21)
+## Pages in this category (22)
 
 - [[Assault drone]]
 - [[Bot-drone]]
+- [[Data-drone]]
 - [[Defense drone]]
 - [[Defense Drone (Sprocket)]]
 - [[Drone duracrete tanker]]

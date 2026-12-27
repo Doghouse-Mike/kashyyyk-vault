@@ -3,8 +3,8 @@ title: "Interdictor-class heavy cruiser"
 aliases:
   - "Interdictor heavy cruiser"
 source: "https://starwars.fandom.com/wiki/Interdictor-class_heavy_cruiser"
-revision: 15813564
-archived: 2026-12-02
+revision: 15910532
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Heavy cruiser classes]]"
@@ -117,7 +117,7 @@ At the [[5 ABY|time]] of the [[Battle of Jakku]], one of the last *Interdictor*-
 
 ## Behind the scenes
 
-The *Interdictor*-class heavy cruiser first appeared in "[[Stealth Strike]]," an episode of the [[Star Wars Rebels Season Two|second season]] of *[[Star Wars Rebels]]*.[^Stealth-Strike-9] The ship originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity as the [[Immobilizer 418 Interdictor-class Heavy Cruiser|Immobilizer 418 cruiser]].[^TIS-18]
+The *Interdictor*-class heavy cruiser first appeared in "[[Stealth Strike]]," an episode of the [[Star Wars Rebels Season Two|second season]] of *[[Star Wars Rebels]]*.[^Stealth-Strike-9] The vessel originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where it was first mentioned in the *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* supplement *[[The Star Wars Rules Companion]]*, which was written by [[Greg Gorden]], edited by [[Bill Slavicsek]], and published by [[West End Games]][^Rules-Companion-18] in [[January]] [[1989]].[^Cargo-19] Referred to only as an [[Interdictor - Legends|Interdictor]] in *The Star Wars Rules Companion*,[^Rules-Companion-18] Slaviscek and Gorden's [[October]] 1989 *Star Wars: The Roleplaying Game* supplement *[[Imperial Sourcebook]]* first pictured the vessel and identified it by multiple names: Interdictor Cruiser, Immobilizer 418, *Interdictor*-class Heavy Cruiser, and Immobilizer 418 *Interdictor*-class Heavy Cruiser as the caption of the picture. Yet, it is implied that Interdictor Cruiser and *Interdictor*-class Heavy Cruiser are general names or names used by the military, while Immobilizer 418 was the name used by it's manufacturer Sienar.[^Imperial-Sourcebook-20] The Immobilizer then made its first appearance in the [[1991]] novel *[[Heir to the Empire]]*, the first book of author [[Timothy Zahn]]'s *[[Star Wars - The Thrawn Trilogy|Star Wars: The Thrawn Trilogy]]*.[^Heir-to-the-Empire-21] [[Bill Smith]]'s [[1996]] reference book *[[The Essential Guide to Vehicles and Vessels]]* then identified the vessel as an "Immobilizer 418 cruiser."[^EGTVV-22] The canon *Interdictor*-class heavy cruiser, which was an [[In-universe|in-universe]] successor to the Immobilizer 418 cruiser,[^BMF-87-2] was based on the design of the Legends Immobilizer from the *Imperial Sourcebook*.[^Rebels-Recon-23]
 
 The [[2018]] reference book *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]* states that the *Interdictor*-class heavy cruiser had a complement of 24 TIE fighters,[^Encyclopedia-of-Starfighters-and-Other-Vehicles-1] while the [[2019]] reference book *[[Ultimate Star Wars, New Edition]]* establishes that *Interdictor*-class heavy cruisers possess a complement of 20 TIE fighters,[^USWNE-11] As the [[2020]] sourcebook *[[Starships and Speeders]]* establishes that they had a complement of 24 TIE series fighters of mixed designation, and *Starships and Speeders* is the most recently published source,[^Starships-and-Speeders-3] this article assumes *Starships and Speeders* is correct.
 
@@ -163,7 +163,12 @@ The [[2018]] reference book *[[Star Wars Encyclopedia of Starfighters and Other 
 [^Rebellion-in-the-Rim-15]: ![Armada|45](https://static.wikia.nocookie.net/starwars/images/b/b9/Armada.png/revision/latest/scale-to-width-down/800) [[Star Wars - Armada|*Star Wars*: Armada]] — *[[Rebellion in the Rim]]*
 [^SWE-16]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^The-Ghost-Ship-17]: "[[The Ghost Ship]]" — *[[Star Wars Adventures - Destroyer Down|Star Wars Adventures: Destroyer Down]]*
-[^TIS-18]: *[[Imperial Sourcebook]]*
+[^Rules-Companion-18]: *[[The Star Wars Rules Companion]]*
+[^Cargo-19]: ![Cargo Bay|90](https://static.wikia.nocookie.net/starwars/images/6/6f/CargoBay.svg/revision/latest) [Sourcebooks](https://web.archive.org/web/20041110011436/https://cargobay.starwars.com/webapps/cargobay/browse/305/70-10) in the [[StarWars.com]] [Cargo Bay](https://web.archive.org/web/20040822011049/http://cargobay.starwars.com)  ([original site](https://cargobay.starwars.com/webapps/cargobay/browse/305/70-10) is defunct)
+[^Imperial-Sourcebook-20]: *[[Imperial Sourcebook]]*
+[^Heir-to-the-Empire-21]: *[[Heir to the Empire]]*
+[^EGTVV-22]: *[[The Essential Guide to Vehicles and Vessels]]*
+[^Rebels-Recon-23]: ![Recon|45](https://static.wikia.nocookie.net/starwars/images/4/45/Recon.png/revision/latest/scale-to-width-down/800) [[Rebels Recon]] [#2.08: Inside "Stealth Strike" | Star Wars Rebels](https://www.youtube.com/watch?v=bnHGyCQbF4g) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200402073630/https://www.youtube.com/watch?v=bnHGyCQbF4g)) ([Posted on StarWars.com](https://web.archive.org/web/20200424221612/https://www.starwars.com/video/rebels-recon-inside-stealth-strike))
 
 - Related categories:
-- Interdictor-class heavy cruisers
+- [[Category - Interdictor-class heavy cruisers|Interdictor-class heavy cruisers]]

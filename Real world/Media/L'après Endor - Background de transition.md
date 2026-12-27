@@ -4,8 +4,8 @@ aliases:
   - "L'après Endor: Background de transition"
   - "Pour Star Wars: L'après Endor, background de transition"
 source: "https://starwars.fandom.com/wiki/L'après_Endor:_Background_de_transition"
-revision: 15809322
-archived: 2026-12-02
+revision: 15910665
+archived: 2026-12-27
 categories:
   - "[[Category - 1997 miscellaneous releases]]"
   - "[[Category - Casus Belli articles]]"
@@ -41,5 +41,7 @@ tags:
 
 |  |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 106|*Casus Belli* 106]]

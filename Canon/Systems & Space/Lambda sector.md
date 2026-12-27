@@ -3,8 +3,8 @@ title: "Lambda sector"
 aliases:
   - "Lambda Sector"
 source: "https://starwars.fandom.com/wiki/Lambda_sector"
-revision: 15460651
-archived: 2026-12-02
+revision: 15910154
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square P-15]]"
@@ -80,6 +80,7 @@ The Lambda sector was first mentioned in the new *[[Star Wars]]* [[Canon|canon]]
 - [[Obi-Wan 4|*Obi-Wan* 4]] (In flashback(s))
 - *[[Choose Your Destiny - An Escape Mission|Choose Your Destiny: An Escape Mission]]* (Mentioned only)
 - *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* (and [[Shadow Fall - An Alphabet Squadron Novel (audiobook)|audiobook]]) (First appearance)
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]*
 
 ## Sources
 
@@ -113,4 +114,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Secteur_Lambda)
 
 - Related categories:
-- Lambda sector locations
+- [[Category - Lambda sector locations|Lambda sector locations]]

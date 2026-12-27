@@ -3,8 +3,8 @@ title: "Category:Images of Atticus Cale"
 aliases:
   - "Category:Images of Atticus Cale"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Atticus_Cale"
-revision: 13975012
-archived: 2026-12-21
+revision: 15910913
+archived: 2026-12-27
 tags:
   - fandom/starwars
 ---

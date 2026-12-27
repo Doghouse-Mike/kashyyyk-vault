@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Legends Epic Collection: The Menace Revealed Vol. 1"
   - "Star Wars Legends Epic Collection: The Menace Revealed Volume 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Legends_Epic_Collection:_The_Menace_Revealed_Vol._1"
-revision: 15878626
-archived: 2026-12-03
+revision: 15909723
+archived: 2026-12-27
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Epic Collection]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
-> | Colorist(s) | • [[Brad Anderson]]<br>• [[David McCaig]]<br>• [[Dan Jackson]]<br>• [[Dave Nestelle\|David Nestelle]] |
+> | Colorist(s) | • [[Brad Anderson]]<br>• [[David McCaig]]<br>• [[Dan Jackson]]<br>• [[Dave Nestelle]] |
 > | Cover artist(s) | • Ramón F. Bachs<br>• Raul Fernandez<br>• [[Edgar Delgado]]<br>• [[Raúl Treviño]] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]] |

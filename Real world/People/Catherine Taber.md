@@ -3,8 +3,8 @@ title: "Catherine Taber"
 aliases:
   - "Cat Taber"
 source: "https://starwars.fandom.com/wiki/Catherine_Taber"
-revision: 15894679
-archived: 2026-12-21
+revision: 15910919
+archived: 2026-12-27
 categories:
   - "[[Category - Actors who have portrayed Leia Skywalker Organa Solo]]"
   - "[[Category - Actors who have portrayed Padmé Amidala]]"
@@ -35,15 +35,11 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Nationality | [American](https://en.wikipedia.org/wiki/Americans) |
 > | **Career** | |
 > | Occupation | [Actress](https://en.wikipedia.org/wiki/Actress) |
 > | Official website | [catherinetaber.com](http://www.catherinetaber.com) |
 
-**Catherine Anne "Cat" Taber** is an American actress appearing in films, television and video games.
-
-She has done voice work since 2003, participating in several *[[Star Wars]]* projects. Her main works included voicing [[Mission Vao]] in *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*[^KotOR-1], [[Padmé Amidala Naberrie|Padmé Amidala]] in the [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] and [[Star Wars - The Clone Wars|series]],[^Clone-Wars-Film-2] and *[[Star Wars Forces of Destiny]]* (a role she reprised in [[LEGO Star Wars - The Skywalker Saga|Lego *Star Wars*: The Skywalker Saga]][^LEGO-Skywalker-Saga-3]), [[Vette]] in *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*[^The-Old-Republic-4], and [[Numa]] in *[[Star Wars Rebels]]*. She also voiced a [[Unidentified First Order officer (Starkiller Base)|First Order officer]] in [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].[^Episode-VII-5]
+**Catherine Taber** is an actress. Her main works included voicing [[Mission Vao]] in *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*[^KotOR-1], [[Padmé Amidala Naberrie|Padmé Amidala]] in the [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]] and [[Star Wars - The Clone Wars|series]],[^Clone-Wars-Film-2] and *[[Star Wars Forces of Destiny]]* (a role she reprised in [[LEGO Star Wars - The Skywalker Saga|Lego *Star Wars*: The Skywalker Saga]][^LEGO-Skywalker-Saga-3]), [[Vette]] in *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*[^The-Old-Republic-4], and [[Numa]] in *[[Star Wars Rebels]]*. She also voiced a [[Unidentified First Order officer (Starkiller Base)|First Order officer]] in [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].[^Episode-VII-5]
 
 ## Works
 

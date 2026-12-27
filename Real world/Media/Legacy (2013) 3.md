@@ -3,8 +3,8 @@ title: "Legacy (2013) 3"
 aliases:
   - "Star Wars: Legacy Volume 2 3"
 source: "https://starwars.fandom.com/wiki/Legacy_(2013)_3"
-revision: 15831177
-archived: 2026-12-02
+revision: 15910080
+archived: 2026-12-27
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends media]]"
@@ -66,6 +66,7 @@ Cover art
 
 - *[[Star Wars - Legacy Volume II Book 1—Prisoner of the Floating World|Star Wars: Legacy Volume II Book 1—Prisoner of the Floating World]]*
 - *[[Star Wars Legends Epic Collection - Legacy Vol. 4|Star Wars Legends Epic Collection: Legacy Vol. 4]]*
+- *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]*
 
 ## Appearances
 

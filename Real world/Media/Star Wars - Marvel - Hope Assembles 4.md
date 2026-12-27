@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 4"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 4"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_4"
-revision: 15908415
-archived: 2026-12-25
+revision: 15909951
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -25,7 +25,7 @@ tags:
 > | Publication date | [[2027]][^Announcement-1] |
 > | **Chronological information** | |
 > | Series | *[[Star Wars - Marvel - Hope Assembles\|Star Wars/Marvel: Hope Assembles]]*[^Announcement-1] |
-> | Issue number | 4 |
+> | Issue number | 4[^Announcement-1] |
 > | Preceded by | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] |
 > | Followed by | [[Star Wars - Marvel - Hope Assembles 5\|*Star Wars/Marvel: Hope Assembles* 5]] |
 

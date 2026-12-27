@@ -1,8 +1,8 @@
 ---
 title: "Blue-white supergiant"
 source: "https://starwars.fandom.com/wiki/Blue-white_supergiant"
-revision: 15887646
-archived: 2026-12-21
+revision: 15909571
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Supergiant types]]"
@@ -25,7 +25,13 @@ A **blue-white supergiant** was a type of [[Supergiant|supergiant]] [[Star - Leg
 ## Appearances
 
 - *[[Luke Skywalker and the Shadows of Mindor]]* (Mentioned only)
-- *[[The Crystal Star]]* (First mentioned)
+- *[[The Crystal Star]]* (Mentioned only)
+
+## Sources
+
+- ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
+
+   "[[A Book Excerpt|A Book Excerpt: *The Crystal Star*]]" — [[Star Wars Galaxy Magazine 1|*Star Wars Galaxy Magazine* 1]] (First mentioned)
 
 ## Notes and references
 

@@ -1,10 +1,11 @@
 ---
 title: "G-1FY"
 source: "https://starwars.fandom.com/wiki/G-1FY"
-revision: 15878910
-archived: 2026-12-02
+revision: 15909972
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Protocol droids]]"
 class:
@@ -22,7 +23,6 @@ tags:
 > | **Production information** | |
 > | Class | [[Protocol droid]][^Queen-s-Hope-1] |
 > | **Technical specifications** | |
-> | Gender | [[Gender\|Masculine programming]] |
 > | Pronouns | He/him[^Queen-s-Hope-1] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Naijoh]][^Queen-s-Hope-1] |

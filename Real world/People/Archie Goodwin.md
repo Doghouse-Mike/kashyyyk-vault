@@ -1,8 +1,8 @@
 ---
 title: "Archie Goodwin"
 source: "https://starwars.fandom.com/wiki/Archie_Goodwin"
-revision: 15891306
-archived: 2026-12-21
+revision: 15910899
+archived: 2026-12-27
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Editors]]"
@@ -23,8 +23,6 @@ tags:
 > | Companies | [[Marvel Comics]] |
 
 **Archie Goodwin** ([[September 8]], [[1930s#1937|1937]][^John-Jackson-Miller-1]—[[March 1]], [[1998]][^SWGC2-2]) was a [[Star Wars comic books|comic-book]] writer and editor for nearly forty years. Goodwin was one of the first to contribute to the [[Star Wars Legends|Expanded Universe]] and created many characters for its rich history. Among the more notable characters and concepts Goodwin created were [[Beilert Valance - Legends|Beilert Valance]], the [[House of Tagge - Legends|House of Tagge]] and [[The Wheel - Legends|The Wheel]].
-
-Goodwin begin in the comics industry in the early 1960s writing stories for [Harvey Comics](https://en.wikipedia.org/wiki/Harvey_Comics) and [Warren Publishing](https://en.wikipedia.org/wiki/Warren_Publishing). He then started writing scripts on the [*Secret Agent X-9*](https://en.wikipedia.org/wiki/Secret_Agent_X-9) syndicated strip drawn by [[Al Williamson]], as well as projects at [[Marvel Comics]] and [DC Comics](https://en.wikipedia.org/wiki/DC_Comics). In [[1975]] he became the editor-in-chief at Marvel, a position he held at the time that they acquired the comic-book rights to *Star Wars*.
 
 ## Biography
 

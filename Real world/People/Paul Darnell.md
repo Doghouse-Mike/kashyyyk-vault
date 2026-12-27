@@ -1,8 +1,8 @@
 ---
 title: "Paul Darnell"
 source: "https://starwars.fandom.com/wiki/Paul_Darnell"
-revision: 15876566
-archived: 2026-12-02
+revision: 15911083
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - The Book of Boba Fett actors]]"
   - "[[Category - Star Wars - The Mandalorian actors]]"
@@ -71,3 +71,4 @@ tags:
 
 - Paul Darnell ([@pauljdarnell](https://instagram.com/pauljdarnell)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1110-0107-19/https://www.instagram.com:443/pauljdarnell))
 - [Paul Darnell](https://www.imdb.com/name/nm2315708) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
+- [Inquisitor Marrok UNMASKED with Actor & Stunt Performer PAUL DARNELL (Skywalking Ep 555)](https://www.youtube.com/watch?v=KhXKYq6utjU) on the [Skywalking Through Neverland](https://www.youtube.com/@SkywalkingThroughNeverland) [YouTube channel](https://www.youtube.com/@SkywalkingThroughNeverland) (*[backup link](https://web.archive.org/web/20261227021940/https://www.youtube.com/watch?v=KhXKYq6utjU)*)

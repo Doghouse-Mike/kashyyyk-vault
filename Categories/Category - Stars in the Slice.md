@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (143)
+## Pages in this category (144)
 
 - [[Abrion Major's sun]]
 - [[Abyss - Legends|Abyss/Legends]]
@@ -106,6 +106,7 @@ In other languages
 - [[Neri]]
 - [[Novolek Beacon - Legends|Novolek Beacon/Legends]]
 - [[Novor Major]]
+- [[Omiddelon system's star]]
 - [[Opoku]]
 - [[Orelon (star)]]
 - [[Oseon sun]]

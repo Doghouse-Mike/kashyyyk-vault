@@ -1,8 +1,8 @@
 ---
 title: "La somme de toutes les peurs"
 source: "https://starwars.fandom.com/wiki/La_somme_de_toutes_les_peurs"
-revision: 15809288
-archived: 2026-12-02
+revision: 15910662
+archived: 2026-12-27
 categories:
   - "[[Category - 1996 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -78,5 +78,7 @@ Miscellanea
 
 | - [[Berry - Legends\|Berry]]   - [[Gorooves]] (First appearance) - [[Contingency sphere]] - Krill liqueur |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 99|*Casus Belli* 99]]

@@ -3,8 +3,8 @@ title: "« Elle »"
 aliases:
   - "Elle (Casus Belli)"
 source: "https://starwars.fandom.com/wiki/«_Elle_»"
-revision: 15809276
-archived: 2026-12-03
+revision: 15910667
+archived: 2026-12-27
 categories:
   - "[[Category - 1997 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -73,5 +73,7 @@ Miscellanea
 
 | - [[Detonite - Legends\|Detonite]] - [[The Force - Legends\|The Force]]   - [[Force lightning - Legends\|Force lightning]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 109|*Casus Belli* 109]]

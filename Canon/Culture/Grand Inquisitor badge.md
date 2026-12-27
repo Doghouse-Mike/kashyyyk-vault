@@ -1,8 +1,8 @@
 ---
 title: "Grand Inquisitor badge"
 source: "https://starwars.fandom.com/wiki/Grand_Inquisitor_badge"
-revision: 15908516
-archived: 2026-12-25
+revision: 15910689
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Symbols]]"
@@ -46,7 +46,7 @@ The **Grand Inquisitor badge**,[^Dawn-1] or **Grand Inquisitor pin**,[^DV27-2] w
 - [[Star Wars - Darth Vader 27 (magazine)|*Star Wars: Darth Vader* 27]] [[The Dark Side (department)|The Dark Side: Grand Inquisitor]] (First identified as Grand Inquisitor pin)
 - [Behind Unlimited: Designing Legends of the Force](https://www.starwarsunlimited.com/articles/behind-unlimited-designing-legends-of-the-force) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20250717154946/https://www.starwarsunlimited.com/articles/behind-unlimited-designing-legends-of-the-force)) (Picture only)
 - [Behind Unlimited: On Character Selection](https://www.starwarsunlimited.com/articles/behind-unlimited-on-character-selection) on [[Star Wars - Unlimited|*Star Wars*: Unlimited's]] [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20251204185600/https://www.starwarsunlimited.com/articles/behind-unlimited-on-character-selection)) (Picture only)
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Icons 2027 Edition]]* Card: [Third Sister: Reckless (Hpyerspace)](https://starwarsunlimited.com/card/6b070f0ae43167f267a31026?printing=6b08306d6685a37424506018)  (**[backup link](https://ghostarchive.org/archive/bcKwk)**) (Picture only)
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Icons 2027 Edition]]* Card: [Third Sister: Reckless (Hpyerspace)](https://starwarsunlimited.com/card/6b070f0ae43167f267a31026?printing=6b0830686685a374245058c8)  ([backup link](https://ghostarchive.org/archive/9Eo4e)) (Picture only)
 
 ## Notes and references
 

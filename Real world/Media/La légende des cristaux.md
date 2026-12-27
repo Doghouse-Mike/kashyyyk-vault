@@ -4,8 +4,8 @@ aliases:
   - "La Legende des Cristaux"
   - "La Légende des Cristaux"
 source: "https://starwars.fandom.com/wiki/La_légende_des_cristaux"
-revision: 15809284
-archived: 2026-12-02
+revision: 15910657
+archived: 2026-12-27
 categories:
   - "[[Category - 1993 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -92,5 +92,7 @@ Miscellanea
 
 | - [[Cocktail - Legends\|Cocktail]]   - [[Roaring Rancor]] - [[Color - Legends\|Color]] - [[Crystal - Legends\|Crystal]]   - [[Korendum]] (First appearance) - [[Dance of the Worm]] (First appearance) - [[Stone - Legends\|Stone]]   - [[Anti Korendum]] (First appearance) |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 76|*Casus Belli* 76]]

@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Valentine's Day Anthology"
   - "Valentine's Day Special"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Valentine's_Day_Special"
-revision: 15879532
-archived: 2026-12-03
+revision: 15909718
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -48,7 +48,10 @@ Sentient species
 | - [[Human]][^FriendsOTF-1]   - [[Alderaanian]][^FriendsOTF-1]   - [[Corellian]][^FriendsOTF-1] |
 | --- |
 
-\
+Miscellanea
+
+| - [[Clothing]] - [[Foodstuff]] |
+| --- |
 
 ## Sources
 

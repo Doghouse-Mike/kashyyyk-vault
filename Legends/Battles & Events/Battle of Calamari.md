@@ -4,8 +4,8 @@ aliases:
   - "First Battle of Mon Calamari (Galactic Civil War)"
   - "Second Battle of Calamari"
 source: "https://starwars.fandom.com/wiki/Battle_of_Calamari"
-revision: 15892141
-archived: 2026-12-21
+revision: 15910354
+archived: 2026-12-27
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Dac]]"
@@ -35,13 +35,13 @@ tags:
 > ―Admiral Ackbar
 >
 
-The **Battle of Calamari**, also known as the **Battle of Mon Calamari** or the **Second Battle of Calamari**, occurred in [[10 ABY - Legends|10 ABY]], when the reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] forces attacked the temporary [[New Republic - Legends|New Republic]] capital [[Dac - Legends|Dac]].
+The **Battle of Calamari**, also known as the **Battle of Mon Calamari** or the **Second Battle of Calamari**, occurred in [[10 ABY - Legends|10 ABY]], when the reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] forces attacked the [[Mon Calamari - Legends|Mon Calamari]] homeworld [[Dac - Legends|Calamari]].
 
 ## Prelude
 
 Six years after his original death at the [[Battle of Endor - Legends|Battle of Endor]],[^TEC-2] Emperor Palpatine returned in a clone body. He retook control of the [[Galactic Empire - Legends|Imperial]] forces and, striking from [[Byss - Legends|Byss]],[^DE-2-6] retook the [[New Republic - Legends|New Republic]] capital world [[Coruscant - Legends|Coruscant]].[^DE-1-14]
 
-To punish the [[Mon Calamari - Legends|Mon Calamari]] for supporting the New Republic, he unleashed his new [[Superweapon - Legends|superweapons]]—the [[World Devastator|World Devastators]]. These deadly machines were able to recycle an entire world's surface to create weapons of war.[^DE-2-6] Palpatine planned to lead the final attack on the world personally from the [[Eclipse (Eclipse-class)|*Eclipse*]], but never had the chance.[^DES-11]
+To punish the [[Mon Calamari - Legends|Mon Calamari]] for supporting the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], he unleashed his new [[Superweapon - Legends|superweapons]]—the [[World Devastator|World Devastators]] on their homeworld, [[Dac - Legends|Calamari]]. These deadly machines were able to recycle an entire world's surface to create weapons of war.[^DE-2-6] Palpatine planned to lead the final attack on the world personally from the [[Eclipse (Eclipse-class)|*Eclipse*]], but never had the chance.[^DES-11]
 
 ## The battle
 
@@ -53,9 +53,9 @@ To punish the [[Mon Calamari - Legends|Mon Calamari]] for supporting the New Rep
 > ―An Imperial Officer and Admiral Klev, aboard the World Devastator *Silencer-7*
 >
 
-The Imperial forces attacked Mon Calamari from [[Byss - Legends|Byss]], which was the Emperor's capital world in the Deep Core. World Devastators descended to the planet's surface and began devouring shipyards, floating cities and its defenses. The Mon Calamari defenders fought back, but they were hopelessly outnumbered and outgunned.[^DE-3-7]
+The Imperial forces attacked Calamari from [[Byss - Legends|Byss]], which was the Emperor's capital world in the Deep Core. World Devastators descended to the planet's surface and began devouring shipyards, floating cities and its defenses. The Mon Calamari defenders fought back, but they were hopelessly outnumbered and outgunned.[^DE-3-7]
 
-In one sector, only the [[Third Battalion (Calamari Defense Force)|Third Battalion]] under [[Captain - Legends|Captain]] [[Gammack]] was left alive, and losing soldiers by the minute.[^SW-DEA-8] They sent an emergency message to the New Republic High Command, which had reformed at [[Pinnacle Base]]. [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Gial Ackbar]] immediately ordered forces to head to Mon Calamari and aid the evacuation of the world. Blue and Green squadrons were dispatched to escort several [[MC80 evacuation cruiser|MC80 evacuation cruisers]] to [[Da Soocha V]].[^DE-2-6]
+In one sector, only the [[Third Battalion (Calamari Defense Force)|Third Battalion]] under [[Captain - Legends|Captain]] [[Gammack]] was left alive, and losing soldiers by the minute.[^SW-DEA-8] They sent an emergency message to the New Republic High Command, which had reformed at [[Pinnacle Base]]. [[Admiral - Legends|Admiral]] [[Gial Ackbar - Legends|Gial Ackbar]] immediately ordered forces to head to Calamari and aid the evacuation of the world. Blue and Green squadrons were dispatched to escort several [[MC80 evacuation cruiser|MC80 evacuation cruisers]] to [[Da Soocha V]].[^DE-2-6]
 
 New Republic reinforcements arrived quickly and were lead by [[Wedge Antilles - Legends|Wedge Antilles]] and [[Lando Calrissian - Legends|Lando Calrissian]]. Commanding the fleet from the captured [[Imperial-class Star Destroyer - Legends|*Imperial*-class Star Destroyer]] *[[Emancipator]]*, the duo directed a formidable array of warships, including the *[[Mon Remonda - Legends|Mon Remonda]]*, a few of the new [[MC90 Star Cruiser|MC90 Star Cruisers]], several escort frigates, and some small support vessels.[^DE-3-7]
 
@@ -66,7 +66,7 @@ New Republic reinforcements arrived quickly and were lead by [[Wedge Antilles - 
 
 V-wing airspeeders attack a World Devastator.
 
-However, there was an Imperial blockade at Mon Calamari to ensure that the World Devastators went unhindered. The New Republic fleet that arrived from hyperspace had to fight through the blockade. Catching the Imperial communications ship [[Allegiance-class battlecruiser|Super Star Destroyer]] [[Allegiance (Allegiance-class)|*Allegiance*]] and its escorting Star Destroyers with their shields down, the New Republic forces managed to shatter the blockade with minimal losses.[^DE-3-7]
+However, there was an Imperial blockade at Calamari to ensure that the World Devastators went unhindered. The New Republic fleet that arrived from hyperspace had to fight through the blockade. Catching the Imperial communications ship [[Allegiance-class battlecruiser|Super Star Destroyer]] [[Allegiance (Allegiance-class)|*Allegiance*]] and its escorting Star Destroyers with their shields down, the New Republic forces managed to shatter the blockade with minimal losses.[^DE-3-7]
 
 The *Emancipator* then launched its [[T-65 X-wing starfighter - Legends|T-65 X-wing starfighter]] and [[V-wing airspeeder]] squadrons to head down to the surface. The squadrons fought hard, ready to battle the World Devastators.[^DE-3-7]
 
@@ -107,7 +107,7 @@ The World Devastators still churned out deadly AQ-5 Waveskimmers, which streamed
 
 Meanwhile, R2-D2 used the codes stored in his systems to create a virus, intended to interfere with the Devastator's central computers. This code started up the Devastators again, this time tasked with devouring each other.[^DE-6-5]
 
-The mighty World Devastators began devouring each other, accompanied by the cheers of New Republic and local Mon Calamari forces. The defense of Mon Calamari was an important victory against the reborn Palpatine's forces.[^DE-6-5]
+The mighty World Devastators began devouring each other, accompanied by the cheers of New Republic and local Mon Calamari forces. The defense of Calamari was an important victory against the reborn Palpatine's forces.[^DE-6-5]
 
 ## Aftermath
 
@@ -120,7 +120,7 @@ The New Republic had ensured that their Mon Calamari members were safe, though t
 
 The [[Quarren - Legends|Quarren]] blamed the Mon Calamari for the attack and threatened to move off-world en masse. Several Mon Calamari, including Admiral Ackbar, believed that might be for the best; however, few if any Quarren actually carried out their threat. Ackbar himself, although worn out by the experience of the attack to the point of considering retirement, helped lead the reconstruction effort.[^DES-11]
 
-A number of Mon Calamari refugees were relocated to Da Soocha by the New Republic during and after the battle.[^DE-9]
+A number of Mon Calamari refugees were relocated to Da Soocha by the New Republic during and after the battle.[^DE-2-6]
 
 [[World Devastator (New Republic)|One]] of the World Devastators ended up surviving the battle, to which New Republic Forces captured it and used it as a method of disposing of derelict vessels at their base at Pinnacle Moon.[^DEII-1-18]
 

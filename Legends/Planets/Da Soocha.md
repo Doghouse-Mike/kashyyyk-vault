@@ -5,8 +5,8 @@ aliases:
   - "Gla Soocha"
   - "Waking Planet"
 source: "https://starwars.fandom.com/wiki/Da_Soocha"
-revision: 15909433
-archived: 2026-12-25
+revision: 15910362
+archived: 2026-12-27
 categories:
   - "[[Category - Confederation planets]]"
   - "[[Category - Devastated planets]]"
@@ -55,9 +55,9 @@ tags:
 > | **Astrographical information** | |
 > | Region | [[Hutt Space - Legends\|Hutt Space]][^DES-1] |
 > | System | [[Cyax system - Legends\|Cyax system]][^DES-1] |
-> | Grid square | S-11 |
+> | Grid square | S-11[^EAOC-2] |
 > | Suns | 1: [[Cyax]][^DES-1] |
-> | Moons | At least 5, including:<br>• [[Da Soocha III]][^True-Colors-2]<br>• [[Da Soocha V]][^DES-1]<br>• [[Napdu]][^True-Colors-2] |
+> | Moons | At least 5, including:<br>• [[Da Soocha III]][^True-Colors-3]<br>• [[Da Soocha V]][^DES-1]<br>• [[Napdu]][^True-Colors-3] |
 > | **Physical information** | |
 > | Gravity | [[Gravity - Legends\|Heavy]] |
 > | Terrain | [[Ocean - Legends\|Oceans]],[^DES-1] small islands |
@@ -72,11 +72,11 @@ tags:
 
 The [[Hutt - Legends|Hutts]] held the [[Star - Legends|star]] [[Cyax]] in high esteem, though they never explored the [[Star system - Legends|system]] it was located in. Despite this, they spread many legends of a [[Planet - Legends|planet]] covered with an intelligent, living [[Ocean - Legends|ocean]] that was warmed by Cyax's rays. Da Soocha's name translated from [[Huttese - Legends|Huttese]] as literally "**Waking Planet**".[^DES-1]
 
-During the [[Galactic War]], the [[Slavery - Legends|slaves]] on Da Soocha were planning a slave rebellion.[^Mission-3]
+During the [[Galactic War]], the [[Slavery - Legends|slaves]] on Da Soocha were planning a slave rebellion.[^Mission-4]
 
 [[Jabba Desilijic Tiure - Legends|Jabba the Hutt]] had the coordinates for the world in [[Jabba's Palace - Legends|his palace]], and they were stolen by [[R2-D2 - Legends|R2-D2]]. At the time of the [[Battle of Endor - Legends|Battle of Endor]], the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] explored the Cyax system and were rather surprised to find the Hutt legend to be partially truthful: it was indeed a large, ocean-covered planet. In honor of the Hutt legend, the planet was dubbed Da Soocha.[^DES-1]
 
-During the Reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] [[Operation Shadow Hand|campaign]] from [[10 ABY - Legends|10 ABY]] to [[11 ABY - Legends|11 ABY]], the planet was colonized by [[Mon Calamari - Legends|Mon Calamari]] refugees fleeing from the [[World Devastator]] [[Battle of Calamari|attack]] on their [[Homeworld - Legends|homeworld]] of [[Dac - Legends|Dac]]. The [[New Republic - Legends|New Republic]] also established a [[Pinnacle Base|base]] on its uncharted [[Moon - Legends|moon]],[^DE-2-4] [[Da Soocha V]],[^DES-1] although they were forced to evacuate when Palpatine used the [[Galaxy Gun]] to destroy the moon.[^DEII-5]
+In [[10 ABY - Legends|10 ABY]],[^NEC-5] during the Reborn [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine's]] [[Operation Shadow Hand|campaign]], the planet was colonized by [[Mon Calamari - Legends|Mon Calamari]] refugees fleeing from the [[World Devastator]] [[Battle of Calamari|attack]] on their [[Homeworld - Legends|homeworld]] of [[Dac - Legends|Dac]]. The [[New Republic - Legends|New Republic]] also established a [[Pinnacle Base|base]] on its uncharted [[Moon - Legends|moon]],[^DE-2-6] [[Da Soocha V]],[^DES-1] although they were forced to evacuate[^DEII-6-7] when Palpatine used the [[Galaxy Gun]] to destroy the moon.[^DEII-8]
 
 ![The .|150](https://static.wikia.nocookie.net/starwars/images/6/69/Viral_spores.jpg/revision/latest/scale-to-width-down/800)
 
@@ -131,10 +131,13 @@ Additionally, *Rebellion's* in-game encyclopedia entry for Da Soocha claims the 
 ## Notes and references
 
 [^DES-1]: *[[Dark Empire Sourcebook]]*
-[^True-Colors-2]: *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
-[^Mission-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Underworld Trading Crew Skill mission: "Shattering Their Chains"
-[^DE-2-4]: [[Dark Empire 2|*Dark Empire* 2]]
-[^DEII-5]: [[Dark Empire II 5|*Dark Empire II* 5]]
+[^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^True-Colors-3]: *[[Republic Commando - True Colors|Republic Commando: True Colors]]*
+[^Mission-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Underworld Trading Crew Skill mission: "Shattering Their Chains"
+[^NEC-5]: *[[The New Essential Chronology]]*
+[^DE-2-6]: [[Dark Empire 2|*Dark Empire* 2]]
+[^DEII-6-7]: [[Dark Empire II 6|*Dark Empire II* 6]]
+[^DEII-8]: [[Dark Empire II 5|*Dark Empire II* 5]]
 
 In other languages
 

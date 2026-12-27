@@ -6,8 +6,8 @@ aliases:
   - "Teras kasi"
   - "Teräs käsi"
 source: "https://starwars.fandom.com/wiki/Teräs_Käsi/Legends"
-revision: 15909537
-archived: 2026-12-25
+revision: 15909613
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Martial arts]]"
@@ -39,7 +39,7 @@ tags:
 
 ## History
 
-Teräs Käsi originated in the remote star cluster of the [[Pacanth Reach - Legends|Pacanth Reach]] on the world of [[Bunduki - Legends|Bunduki]], which was populated by the near-human species known as the [[Epicanthix]].[^HEROGUIDE-4] On Bunduki, the secretive [[Followers of Palawa]] developed Teräs Käsi to fight the [[Jedi - Legends|Jedi]] after their homeworld of [[Palawa]] was destroyed in a war involving the [[Jedi Order - Legends|Jedi Order]].[^JvS-1] The knowledge of Teräs Käsi resulted in many Followers of Palawa falling to the [[Dark side of the Force - Legends|Dark side of the Force]].[^tep-5]
+Teräs Käsi originated in the remote star cluster of the [[Pacanth Reach - Legends|Pacanth Reach]] on the world of [[Bunduki - Legends|Bunduki]], which was populated by the near-human species known as the [[Epicanthix]].[^HEROGUIDE-4] On Bunduki, the secretive [[Followers of Palawa]] developed Teräs Käsi to fight the [[Jedi - Legends|Jedi]] after their homeworld of [[Palawa]] was destroyed in a war involving the [[Jedi Order - Legends|Jedi Order]].[^JvS-1] The knowledge of Teräs Käsi resulted in many Followers of Palawa falling to the [[Dark side of the Force - Legends|dark side of the Force]].[^tep-5]
 
 To learn Teräs Käsi, students were often sent to learn directly from the Followers, where students were taught about history, literature, metaphysics, and the philosophies of the Pacanth Reach cultures, with the Followers encouraging students to use the art for the good and betterment of society.[^SHADOWS-6] Many who learned the secrets of Teräs Käsi brought the knowledge to other corners of the galaxy - though it remained rare enough that to learn Teräs Käsi off of Bunduki, one had to seek out one of these graduate masters.[^POWER-2]
 
@@ -53,7 +53,7 @@ Teräs Käsi practitioners were the undisputed masters of melee combat, their sk
 
 A deadly and exceedingly lethal martial art, Teräs Käsi actually meant "steel hands" in Basic, referring to the extreme toughness of a practitioner's fists and the heavy piston-like blows they could produce.[^HEROGUIDE-4] This reputation was well deserved; masters of Teräs Käsi were known to deliver strikes that rivaled [[Slugthrower - Legends|slugthrowers]] and [[Blaster pistol - Legends|blaster pistols]] in terms of power,[^THREATS-9] easily punching through body armor, with even novitiates capable of surprising damage - though to a somewhat lesser degree.[^HEROGUIDE-damage-10] Further, intense training in Teräs Käsi could develop a blinding speed and tune the senses so accurately that a practitioner could anticipate strikes with an uncanny ease, being able to dodge so quickly that they appeared as a blur.[^EP3PRIMA-11][^CWCG-12] As a result, practitioners also had a high degree of acrobatics; a falling practitioner could use midair acrobatics to direct their fall and avoid striking ledges and other potentially lethal obstructions.[^Shadow-Hunter-13]
 
-These feats of strength, speed, and acrobatics were made possible due to the central tenets of Teräs Käsi, mainly control and mastery of one's self,[^HolonetNews-3] to the point that a practitioner had complete control over their body.[^Shadow-Hunter-13] Teräs Käsi also incorporated meditative arts, turning a Teräs Käsi artist's mental control inwards rather than outwards; practitioners could enter an immobile meditative trance-like state and stop bleeding, as well as slow poisons and diseases - master meditation artists were even able to slowly heal their own wounds by channeling their mental energies back into themselves.[^GALAXPRIMA-14] As a martial art, Teräs Käsi was patterned after the movements and hunting characteristics of various beasts throughout the galaxy, with many moves being named after these movements - such as [[Charging Wampa]], [[Rancor Rising]], and [[Dancing Dragonsnake]] to name a few.[^Shadow-Hunter-13][^POWER-2] Teräs Käsi emphasized close work, utilizing hands, feet, elbows, blades, and sticks, with half a dozen basic stances that relied on four ranges of engagement; kicking, punching, elbowing, and grappling range.[^DEATHSTAR-15]
+These feats of strength, speed, and acrobatics were made possible due to the central tenets of Teräs Käsi, mainly control and mastery of one's self,[^HolonetNews-3] to the point that a practitioner had complete control over their body.[^Shadow-Hunter-13] Teräs Käsi also incorporated meditative arts, turning a Teräs Käsi artist's mental control inwards rather than outwards; practitioners could enter an immobile meditative trance-like state and stop bleeding, as well as slow poisons and diseases - master meditation artists were even able to slowly heal their own wounds by channeling their mental energies back into themselves.[^GALAXPRIMA-14] As a martial art, Teräs Käsi was patterned after the movements and hunting characteristics of various beasts throughout the galaxy, with many moves being named after these movements - such as [[Charging Wampa]], [[Rancor Rising]], and [[Dancing Dragonsnake]] to name a few.[^POWER-2][^Shadow-Hunter-13] Teräs Käsi emphasized close work, utilizing hands, feet, elbows, blades, and sticks, with half a dozen basic stances that relied on four ranges of engagement; kicking, punching, elbowing, and grappling range.[^DEATHSTAR-15]
 
 ## Notable Practitioners
 
@@ -101,27 +101,27 @@ Some [[Lightsaber - Legends|lightsaber]] duelists used Teräs Käsi techniques i
 - [[Joclad Danva - Legends|Joclad Danva]][^HolonetNews-3]
 - [[Chaq-Quaj Ee]][^HolonetNews-3]
 - [[Darth Krayt|A'Sharad Hett / Darth Krayt]][^BT-AHotE-2-20]
-- [[KkH'Oar'Rrhr]][^BT-AHotE-2-20][^Masters-21]
+- [[KkH'Oar'Rrhr]][^BT-AHotE-2-20]
 - [[Phow Ji]][^HolonetNews-3]
-- [[Arden Lyn]][^Masters-21]
+- [[Arden Lyn]][^JvS-1]
 - [[Darth Maul - Legends|Darth Maul]][^Shadow-Hunter-13]
 - [[Celjo Mi]][^HolonetNews-3]
-- [[Zan Pike]][^SOTE-22]
-- [[Zu Pike]][^SOTE-22]
+- [[Zan Pike]][^SOTE-21]
+- [[Zu Pike]][^SOTE-21]
 - [[Rodo]]
 - [[Beru Slee]][^HolonetNews-3]
 - [[Nova Stihl]][^DEATHSTAR-15]
 - [[Bultar Swan - Legends|Bultar Swan]][^ballgame-18]
 - [[Kar Vastor]]
-- [[Eaden Vrill]][^SG-23]
-- [[Neaed Fisto]][^SG-23]
-- [[Xizor - Legends|Xizor]][^SOTEt-24]
-- [[Thok (Gamorrean guard) - Legends|Thok]][^Masters-21]
-- [[Stormtrooper - Legends|Stormtrooper]] [[17786]][^Masters-21]
+- [[Eaden Vrill]][^SG-22]
+- [[Neaed Fisto]][^SG-22]
+- [[Xizor - Legends|Xizor]][^SOTEt-23]
+- [[Thok (Gamorrean guard) - Legends|Thok]][^BT-AHotE-2-20]
+- [[Stormtrooper - Legends|Stormtrooper]] [[17786]][^BT-AHotE-2-20]
 
 ## Behind the scenes
 
-Teräs Käsi is inspired by a real-life fighting style called [pencak silat](https://en.wikipedia.org/wiki/Pencak_silat),[^SP-interview-25] with the word Teräs Käsi coming from the real world [Finnish](https://en.wikipedia.org/wiki/Finnish_language) language. Translated word for word in Finnish, Teräs Käsi means "steel hand" as opposed to the plural "steel hands" - this has been retconned in canon somewhat by having sources say both "hand" or "hands". The name Teräs Käsi meaning "steel hand" is an allusion to the video game series *[Tekken](https://tekken.fandom.com/wiki/Tekken_(series%29)* by [[Namco]], which was a direct source of inspiration for the [[Star Wars video games|video game]] *[[Star Wars - Masters of Teräs Käsi|Star Wars: Masters of Teräs Käsi]]*. In [[Steve Perry]]'s novel *The Musashi Flex*, a prequel to his Matador book series, Teräs Käsi is briefly mentioned as one of the fighting styles practiced by the novel's main character.
+Teräs Käsi is inspired by a real-life fighting style called [pencak silat](https://en.wikipedia.org/wiki/Pencak_silat),[^SP-interview-24] with the word Teräs Käsi coming from the real world [Finnish](https://en.wikipedia.org/wiki/Finnish_language) language. Translated word for word in Finnish, Teräs Käsi means "steel hand" as opposed to the plural "steel hands" - this has been retconned in canon somewhat by having sources say both "hand" or "hands". The name Teräs Käsi meaning "steel hand" is an allusion to the video game series *[Tekken](https://tekken.fandom.com/wiki/Tekken_(series%29)* by [[Namco]], which was a direct source of inspiration for the [[Star Wars video games|video game]] *[[Star Wars - Masters of Teräs Käsi|Star Wars: Masters of Teräs Käsi]]*. In [[Steve Perry]]'s novel *The Musashi Flex*, a prequel to his Matador book series, Teräs Käsi is briefly mentioned as one of the fighting styles practiced by the novel's main character.
 
 ## Appearances
 
@@ -177,11 +177,10 @@ Teräs Käsi is inspired by a real-life fighting style called [pencak silat](htt
 [^ballgame-18]: [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 2: Take Me Out to the Ball Game](https://web.archive.org/web/20170625005330/https://www.starwars.com/news/take-me-out-to-the-ballgame-sports-in-the-star-wars-galaxy-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/take-me-out-to-the-ballgame-sports-in-the-star-wars-galaxy-part-2) is obsolete)
 [^ROTSvg-19]: [[Star Wars - Episode III Revenge of the Sith (video game)|*Star Wars*: Episode III *Revenge of the Sith* video game]]
 [^BT-AHotE-2-20]: [[Barely Tolerable - Alien Henchmen of the Empire|Barely Tolerable: Alien Henchmen of the Empire]]: [Part 2](https://web.archive.org/web/20170129091354/https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/barely-tolerable-alien-henchmen-of-the-empire-part-2) is obsolete)
-[^Masters-21]: *[[Star Wars - Masters of Teräs Käsi|Star Wars: Masters of Teräs Käsi]]*
-[^SOTE-22]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
-[^SG-23]: *[[Shadow Games]]*
-[^SOTEt-24]: ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest) [[Star Wars - Shadows of the Empire (toy line)|*Star Wars: Shadows of the Empire* toy line]] (Pack: [Prince Xizor](https://www.rebelscum.com/soteKxizor.asp))  ([backup link](https://web.archive.org/web/20180221181539/https://www.rebelscum.com/soteKxizor.asp))
-[^SP-interview-25]: [Steve Perry Talks Teräs Käsi, Walks Silat Serak](http://www.teraskasi.net/sperry_051706_01.htm) by Taigei on teraskasi.net ([[June 17]], [[2005]]) ([backup link](https://web.archive.org/web/20080211224053/http://www.teraskasi.net/sperry_051706_01.htm))
+[^SOTE-21]: [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]]
+[^SG-22]: *[[Shadow Games]]*
+[^SOTEt-23]: ![Kenner-Template|60](https://static.wikia.nocookie.net/starwars/images/3/35/Kenner-Template.svg/revision/latest) [[Star Wars - Shadows of the Empire (toy line)|*Star Wars: Shadows of the Empire* toy line]] (Pack: [Prince Xizor](https://www.rebelscum.com/soteKxizor.asp))  ([backup link](https://web.archive.org/web/20180221181539/https://www.rebelscum.com/soteKxizor.asp))
+[^SP-interview-24]: [Steve Perry Talks Teräs Käsi, Walks Silat Serak](http://www.teraskasi.net/sperry_051706_01.htm) by Taigei on teraskasi.net ([[June 17]], [[2005]]) ([backup link](https://web.archive.org/web/20080211224053/http://www.teraskasi.net/sperry_051706_01.htm))
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Star Wars: The Mandalorian Cookbook"
 aliases:
   - "Star Wars: The Mandalorian Cookbook"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook"
-revision: 15901517
-archived: 2026-12-21
+revision: 15909843
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -27,7 +27,7 @@ tags:
 > | Pages | 176[^Insight-2] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9798337402505 |
 
-***Star Wars: The Mandalorian Cookbook: Official Recipes From the Outer Reaches of the Galaxy*** is a real-world cookbook written by [[Jenn Fujikawa]] and [[Marc Sumerak]] that was published by [[Insight Editions]] on [[October 27]], [[2026]]. It was first announced on [[StarWars.com]] on [[February 12]] as part of the "Most Wanted" promotional campaign for the forthcoming film [[Star Wars - The Mandalorian and Grogu|*The Mandalorian and Grogu*]].
+***Star Wars: The Mandalorian Cookbook: Official Recipes From the Outer Reaches of the Galaxy*** is a real-world cookbook written by [[Jenn Fujikawa]] and [[Marc Sumerak]] that was published by [[Insight Editions]] on [[October 27]], [[2026]]. It was first announced on [[StarWars.com]] on [[February 12]] as part of the "Most Wanted" promotional campaign for the then-forthcoming film [[Star Wars - The Mandalorian and Grogu|*The Mandalorian and Grogu*]].
 
 ## Publisher's summary
 
@@ -100,7 +100,7 @@ Sentient species
 
 Miscellanea
 
-| - Hugo Durant's cookbook (First mentioned) |
+| - [[Hugo Durant's cookbook]] (First mentioned) |
 | --- |
 
 ## Sources

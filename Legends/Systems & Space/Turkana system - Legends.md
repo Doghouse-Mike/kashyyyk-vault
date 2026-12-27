@@ -3,8 +3,8 @@ title: "Turkana system/Legends"
 aliases:
   - "Turkana system/Legends"
 source: "https://starwars.fandom.com/wiki/Turkana_system/Legends"
-revision: 15111891
-archived: 2026-12-03
+revision: 15910236
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Overic Griplink]]"
@@ -45,12 +45,16 @@ The **Turkana system** was a [[Star system - Legends|star system]] located withi
 ## Appearances
 
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (First appearance, simultaneous with [[Star Wars - X-Wing (video game)|*Star Wars: X-Wing*]])
-- [[Star Wars - X-Wing (video game)|*Star Wars: X-Wing*]]
+- [[Star Wars - X-Wing (video game)|*Star Wars: X-Wing*]] (First appearance, simultaneous with "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]*)
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[X-Wing - The Official Strategy Guide|X-Wing: The Official Strategy Guide]]* (Picture only)
+- *[[X-Wing Collector's CD-ROM - The Official Strategy Guide|X-Wing Collector's CD-ROM: The Official Strategy Guide]]* (Picture only)
+- *[[The Essential Atlas]]* (First identified as Turkana system)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
+- *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]* (Picture only)
 
 ## Notes and references
 

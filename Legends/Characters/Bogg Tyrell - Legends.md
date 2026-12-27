@@ -7,8 +7,8 @@ aliases:
   - "Bogs Tyrell"
   - "Tyrell"
 source: "https://starwars.fandom.com/wiki/Bogg_Tyrell/Legends"
-revision: 15909449
-archived: 2026-12-25
+revision: 15910014
+archived: 2026-12-27
 categories:
   - "[[Category - Aleena]]"
   - "[[Category - Females]]"
@@ -116,7 +116,7 @@ According to [[Holocron continuity database]] manager [[Leland Chee]], unused te
    "[[Star Wars Q&A|*Star Wars* Q&A]]" — [[Star Wars Insider 66|*Star Wars Insider* 66]]
 - *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] TYR 1-2: Bogg Tyrell
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 - *[[The Official Star Wars Fact File Index]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*

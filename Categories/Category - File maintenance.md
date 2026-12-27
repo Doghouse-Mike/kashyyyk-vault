@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (22)
 
 - [[Category - Audio files of poor quality|Category:Audio files of poor quality]]
 - [[Category - Filenames with spaces|Category:Filenames with spaces]]
@@ -37,7 +37,6 @@ In other languages
 - [[Category - Files with skipped subject category field|Category:Files with skipped subject category field]]
 - [[Category - Files without artist categorization|Category:Files without artist categorization]]
 - [[Category - Files without licensing categorization|Category:Files without licensing categorization]]
-- [[Category - Files without subject categorization|Category:Files without subject categorization]]
 - [[Category - Images of poor quality|Category:Images of poor quality]]
 - [[Category - Images that require cropping|Category:Images that require cropping]]
 - [[Category - Images which should be in SVG format|Category:Images which should be in SVG format]]

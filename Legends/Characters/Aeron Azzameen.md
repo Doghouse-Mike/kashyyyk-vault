@@ -1,8 +1,8 @@
 ---
 title: "Aeron Azzameen"
 source: "https://starwars.fandom.com/wiki/Aeron_Azzameen"
-revision: 15905081
-archived: 2026-12-21
+revision: 15910469
+archived: 2026-12-27
 categories:
   - "[[Category - Azzameen family]]"
   - "[[Category - Females]]"

@@ -3,8 +3,8 @@ title: "Logal Ri"
 aliases:
   - "Moon of Logal Ri"
 source: "https://starwars.fandom.com/wiki/Logal_Ri"
-revision: 15465460
-archived: 2026-12-02
+revision: 15910991
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chaama sector locations]]"

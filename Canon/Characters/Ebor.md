@@ -1,8 +1,8 @@
 ---
 title: "Ebor"
 source: "https://starwars.fandom.com/wiki/Ebor"
-revision: 15383935
-archived: 2026-12-02
+revision: 15910410
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
@@ -64,5 +64,6 @@ Ebor was first mentioned in "[[Hunt for Ziro]],"[^HFZ-2] the ninth episode of th
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Ebor)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%91%E1%83%9D%E1%83%A0%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A8%E3%83%9C%E3%83%AB)
 - [polski](https://www.ossus.pl/biblioteka/Ebor)

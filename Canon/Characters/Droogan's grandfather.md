@@ -1,8 +1,8 @@
 ---
 title: "Droogan's grandfather"
 source: "https://starwars.fandom.com/wiki/Droogan's_grandfather"
-revision: 15459930
-archived: 2026-12-02
+revision: 15910407
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -41,4 +41,5 @@ tags:
 
 In other languages
 
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%A0%E1%83%A3%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%91%E1%83%90%E1%83%91%E1%83%A3%E1%83%90)
 - [polski](https://www.ossus.pl/biblioteka/Dziadek_Droogana)

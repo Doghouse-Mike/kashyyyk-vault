@@ -4,8 +4,8 @@ aliases:
   - "Iskat"
   - "Iskat Akaris"
 source: "https://starwars.fandom.com/wiki/Thirteenth_Sister"
-revision: 15901015
-archived: 2026-12-21
+revision: 15909961
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -70,7 +70,7 @@ Vader's discovery of her relationship with Yaluna led him to attempt to kill her
 > ―Klefan Opus and Iskat Akaris
 >
 
-[[Reproduction|Born]] around [[40 BBY]],[^Birthyear-2] Iskat Akaris served the Jedi Order during the [[Republic Era|waning years]] of the [[Galactic Republic]]. Akaris was taken in early as a child to the Jedi Order. Her birth species and origin planet were both unknown to the Jedi, a topic that would spark many awkward conversations when asked about her unique species.
+[[Reproduction|Born]] around [[40 BBY]],[^Birthyear-2] Iskat Akaris served the Jedi Order during the [[Republic Era|waning years]] of the [[Galactic Republic]]. Akaris was taken in early as a child to the Jedi Order. Her birth species and origin planet were both unknown to the Jedi, a topic that would spark many awkward conversations when asked about her unique species.[^Inquisitor-Rise-of-the-Red-Blade-1]
 
 She was taken as an Apprentice to Master [[Sember Vey]], one of the order’s most prominent collectors of Jedi texts and scrolls found throughout the [[The galaxy|Galaxy]]. Akaris enjoyed her [[Lightsaber|lightsaber]] training the most and dreaded [[Meditation|meditation]], but she did notice that it did improve her focus and emotional control. She relished training with [[Grandmaster]] [[Yoda]] and exploring with younger and more energetic Jedi Knights.[^Inquisitor-Rise-of-the-Red-Blade-1]
 
@@ -117,7 +117,7 @@ The next day she trained with Yaluna and his Master, Ansho. Suddenly, the alarms
 
 The librarian offered her a vocation in the archives, but Akaris refused and said that the Force called her elsewhere. She then sought out Kell and asked about her homeworld and species. However, Nu stepped in and curtly stated that attachment was forbidden. Akaris walked into a garden to clear her mind. A [[Selonian]] technician and a [[MSE-series|mouse droid]] came in shortly after. They had a quick discussion about the hidden areas of the [[Library]] before he left suddenly.[^Inquisitor-Rise-of-the-Red-Blade-1]
 
-The next morning, she reported to [[Outfitting]] to gather her new robes and equipment. She then returned to the courtyard and once again talked with the technician, this time about [[Dark side of the Force|dark side]] objects. He introduced himself as [[Heezo]] as her commlink ordered her to report to the Jellani Garden. Masters Yoda and [[Adi Gallia|Adi Gallia,]] and the knight [[Josk Nivar]] stood there waiting. Yaluna also came to the garden. The masters explained how a [[Thule droid factory]] needed to be shut down and a [[Mission to Thule|mission]] was to be planned by the three knights and a [[Company|company]] of clone troopers.
+The next morning, she reported to [[Outfitting]] to gather her new robes and equipment. She then returned to the courtyard and once again talked with the technician, this time about [[Dark side of the Force|dark side]] objects. He introduced himself as [[Heezo]] as her commlink ordered her to report to the Jellani Garden. Masters Yoda and [[Adi Gallia|Adi Gallia,]] and the knight [[Josk Nivar]] stood there waiting. Yaluna also came to the garden. The masters explained how a [[Thule droid factory]] needed to be shut down and a [[Mission to Thule|mission]] was to be planned by the three knights and a [[Company|company]] of clone troopers.[^Inquisitor-Rise-of-the-Red-Blade-1]
 
 #### Mission to Thule
 
@@ -141,7 +141,7 @@ Two years after the mission to Thule, she was summoned to the High Council chamb
 
 However, the voice agreed to meet them at a set coordinate point. A [[Plasma shield|plasma shield]] trapped the team as they landed, but a four-armed [[B1-series battle droid|B-1 battle droid]] with an [[Anzellan|Anzellian]] inside. Ginntho then told them of her story of running from the [[Hutt Clan|Hutts]] and [[InterGalactic Banking Clan|the Banking Clan]] and agreed to move, warning them of the planet, as a massive beast soon attacked. Akaris quickly sliced open its stomach before it could cause harm. The Anzellan soon returned with her supplies and spoke of Akaris’ species. Shocked, she inquired into these Pkiorians and their planet [[Pkori]]. Ginntho said she has visited once and recalled how it was a clannish society out in [[Wild Space]] that rejected space travel and technology. Akaris quickly looked up the planet on her data pad, finding the same info.[^Inquisitor-Rise-of-the-Red-Blade-1]
 
-Yaluna and Akaris reported the mission’s success to the Council, who were glad to hear of her success in the field. While Master Windu was sipping tea and reading something, Akaris asked if she could be allowed to have to some personal time off to visit an old trader that her master had wished to purchase a collection from. Windu declined, saying her skills were needed in the war effort. Akrais inquired into a possible Feyra that had been at the Temple, and Windu once again declined to answer. Akaris once again went to vent to Heezo about the mission and her reaction to the Masters. He claimed that since she had such strong abilities, she should be able to thrive anywhere.
+Yaluna and Akaris reported the mission’s success to the Council, who were glad to hear of her success in the field. While Master Windu was sipping tea and reading something, Akaris asked if she could be allowed to have to some personal time off to visit an old trader that her master had wished to purchase a collection from. Windu declined, saying her skills were needed in the war effort. Akrais inquired into a possible Feyra that had been at the Temple, and Windu once again declined to answer. Akaris once again went to vent to Heezo about the mission and her reaction to the Masters. He claimed that since she had such strong abilities, she should be able to thrive anywhere.[^Inquisitor-Rise-of-the-Red-Blade-1]
 
 #### Mission to Frong
 

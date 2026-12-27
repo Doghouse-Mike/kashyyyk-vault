@@ -1,8 +1,8 @@
 ---
 title: "KSE-H44 A-wing pilot helmet"
 source: "https://starwars.fandom.com/wiki/KSE-H44_A-wing_pilot_helmet"
-revision: 15900262
-archived: 2026-12-21
+revision: 15910002
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Flight helmets]]"

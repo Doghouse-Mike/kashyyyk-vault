@@ -19,8 +19,8 @@ aliases:
   - "Senator Padme Amidala"
   - "Senator Padmé Amidala"
 source: "https://starwars.fandom.com/wiki/Padmé_Amidala_Naberrie"
-revision: 15898801
-archived: 2026-12-21
+revision: 15910811
+archived: 2026-12-27
 categories:
   - "[[Category - Apprentice Legislators]]"
   - "[[Category - Canon articles]]"
@@ -324,6 +324,13 @@ In the aftermath of continued attacks, Amidala was convinced to leave Coruscant 
 >
 > ―Anakin Skywalker and Padmé Amidala
 >
+
+![With Skywalker, Amidala watched Kenobi's recorded warning from Geonosis.|250](https://static.wikia.nocookie.net/starwars/images/1/1c/UrgentMission-2026TS.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> With Skywalker, Amidala watched Kenobi's recorded warning from Geonosis.
+
+With Skywalker, Amidala watched Kenobi's recorded warning from Geonosis.
 
 Meanwhile, Kenobi had traced Jango Fett to the planet [[Geonosis]] and discovered that Count Dooku was behind the assassination attempts. He also learned that the Separatists had built a droid army to attack the Republic and that the Republic had at its disposal an army of [[Clone trooper|clone troopers]] supposedly commissioned by the long-deceased [[Jedi Master]] [[Sifo-Dyas]]. Requesting that Skywalker relay his message to Coruscant, Kenobi informed the Jedi and the Senate what he had discovered, just before he was [[Prisoner|captured]]. The Jedi decided to send an [[Jedi assault team|assault team]], while Skywalker was ordered to stay with Amidala. Skywalker was torn over the desire to rescue his master yet also protect the senator, but Amidala decided to help Skywalker by traveling to Geonosis, forcing Skywalker to accompany her. However, their rescue was a failure and they were captured. Before they were led to the [[Petranaki Arena|arena]] to be executed, Amidala confessed her love for Skywalker, reasoning that there was no point in denying it before they died.[^Episode-II-7]
 

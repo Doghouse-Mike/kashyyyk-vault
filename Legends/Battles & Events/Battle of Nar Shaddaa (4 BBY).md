@@ -3,8 +3,8 @@ title: "Battle of Nar Shaddaa (4 BBY)"
 aliases:
   - "Battle of Nar Shaddaa (3 BBY)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Nar_Shaddaa_(4_BBY)"
-revision: 15795443
-archived: 2026-12-02
+revision: 15911029
+archived: 2026-12-27
 categories:
   - "[[Category - Battles during the Imperial Period]]"
   - "[[Category - Battles in 4 BBY]]"
@@ -92,7 +92,7 @@ In large part because of the events of this battle, the official field manual fo
 
 The Battle of Nar Shaddaa first appeared in *[[The Hutt Gambit]]*, a novel written by [[A. C. Crispin]] and published in [[1997]].[^thg-1] The battle would later be shown from Soontir Fel's viewpoint in [[X-Wing Rogue Squadron 25|*X-Wing Rogue Squadron* 25]], published three months later.[^tmobf-8]
 
-Chapter 9 of *The Hutt Gambit* indicated that the end the novel of took place after six years after *[[The Paradise Snare]]*[^thg-1] (set in [[10 BBY - Legends|10 BBY]][^TNEC-2][^TERC-5]), placing the Battle of Nar Shaddaa in 4 BBY. However, some references books later placed the battle in [[3 BBY - Legends|3 BBY]].[^TNEC-2][^FF130-11] Eventually, the most recent sources books corrected this discrepancy by clearly situating the Battle of Nar Shadda in 4 BBY.[^TERC-5][^FF30-6][^LoNH-7]
+Chapter 9 of *The Hutt Gambit* indicated that the end of the novel took place after six years after *[[The Paradise Snare]]*[^thg-1] (set in [[10 BBY - Legends|10 BBY]][^TNEC-2][^TERC-5]), placing the Battle of Nar Shaddaa in 4 BBY. However, some references books later placed the battle in [[3 BBY - Legends|3 BBY]].[^TNEC-2][^FF130-11] Eventually, the most recent sources books corrected this discrepancy by clearly situating the Battle of Nar Shadda in 4 BBY.[^TERC-5][^FF30-6][^LoNH-7]
 
 ## Appearances
 

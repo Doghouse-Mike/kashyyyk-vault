@@ -3,8 +3,8 @@ title: "Melee/Legends"
 aliases:
   - "Melee/Legends"
 source: "https://starwars.fandom.com/wiki/Melee/Legends"
-revision: 15909470
-archived: 2026-12-25
+revision: 15910005
+archived: 2026-12-27
 categories:
   - "[[Category - Besadii servants]]"
   - "[[Category - Females]]"
@@ -101,7 +101,7 @@ The character of Melee first appeared in [[George Lucas]]'s [[Star Wars - Episod
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Tatooine Limited]]* Card: [Podrace Prep](https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Light/large/podraceprep.gif) ([backup link](https://web.archive.org/web/20210826001920/https://res.starwarsccg.org/cardlists/images/starwars/Tatooine-Light/large/podraceprep.gif))
 - *[[Young Jedi Collectible Card Game]]* — *[[Boonta Eve Podrace (YJCCG)|Boonta Eve Podrace]]* Card: [Melee](https://web.archive.org/web/http://decipher.com/youngjedi/cardlists/boontaevepodrace/light/large/9meleeanakinsfriend.html)
 - [[The Official Star Wars Fact File 9|*The Official Star Wars Fact File* 9]] POD 1-4: Boonta Eve Classic Podrace (Indirect mention only)
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 - [What's the Story, Round 3](https://web.archive.org/web/20080409103808/https://www.starwars.com/databank/updates/news20051118.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20051118.html) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)

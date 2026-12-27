@@ -4,8 +4,8 @@ aliases:
   - "Monarch of Naboo/Legends"
   - "King of Naboo"
 source: "https://starwars.fandom.com/wiki/Monarch_of_Naboo/Legends"
-revision: 15907090
-archived: 2026-12-25
+revision: 15910494
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -69,6 +69,7 @@ Upon ending the [[Time of Suffering - Legends|Time of Suffering]], Jafan establi
    "[[A Summer's Dream]]" — [[Star Wars Tales 5|*Star Wars Tales* 5]]
 - [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] (First appearance)
 - *[[Watch Out, Jar Jar!]]*
+- [[Battle in the Streets!]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090603072450/http://www.wizards.com/default.asp?x=starwars/article/sw20001120battle)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20001120battle) is defunct) (Mentioned only)
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*

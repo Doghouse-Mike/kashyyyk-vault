@@ -5,11 +5,11 @@ aliases:
   - "Unidentified tri-bladed lightsaber"
   - "Unidentified triple-bladed lightsaber"
 source: "https://starwars.fandom.com/wiki/Lokan's_lightsaber"
-revision: 15909457
-archived: 2026-12-25
+revision: 15909945
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Green lightsabers]]"
+  - "[[Category - Turquoise lightsabers]]"
 affiliation:
   - "[[Jedi]]"
 owners:
@@ -30,12 +30,12 @@ tags:
 > | Owners | [[Lokan]][^Special-Look-1] |
 > | **Physical and technical specifications** | |
 > | Hilt material | [[Kyber crystal]][^Kyber-Databank-2] |
-> | Blade color | [[Color\|Green]][^Special-Look-AD-3] |
+> | Blade color | [[Color\|Cyan]][^Special-Look-1] |
 > | **Usage and history** | |
 > | Purpose | [[Lightsaber combat]][^Special-Look-1] |
 > | Affiliation | [[Jedi]][^Special-Look-1] |
 
-The [[Jedi]] [[Lokan]], while wielding the[^Special-Look-1] [[Color|green]][^Special-Look-AD-3] [[Lightsaber|lightsaber]], was confronted by the [[Jedi Knight]] [[Anakin Skywalker]], and his [[Padawan]], [[Ahsoka Tano]] at some point during the [[Clone Wars]]. The individual unsheathed the third blade of their lightsaber.[^Special-Look-1]
+The [[Jedi]] [[Lokan]] wielded a [[Color|cyan]] '**lightsaber**. At some point during the [[Clone Wars]], Lokan was confronted by the [[Jedi Knight]] [[Anakin Skywalker]], and his [[Padawan]], [[Ahsoka Tano]]. During the incident, Lokan unsheathed the third blade of[^Special-Look-1] his[^Special-Look-AD-3] lightsaber.[^Special-Look-1]
 
 ## Behind the scenes
 
@@ -47,6 +47,8 @@ The [[Jedi]] [[Lokan]], while wielding the[^Special-Look-1] [[Color|green]][^Spe
 The Ubese Thorn-Back War Dragon, by Mark Rehkopf.
 
 The lightsaber is set to appear in [[Ahsoka Season 2|Season Two]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, which will premiere on [[January 20]], [[2027]]. The lightsaber was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, a similar [[Lightsaber - Legends|lightsaber]] appeared in the [[Star Wars Galaxy Magazine 3|third issue]] of *[[Star Wars Galaxy Magazine]]*, published in [[1995]]. The weapon was created by [[Mark Rehkopf]] as part of their entry in the magazine's "[[Design An Alien]]" competion, which invited fans to submit their original creature designs, based on the [[Original trilogy|original]] *[[Star Wars]]* trilogy.[^Design-an-Alien-5]
+
+The audio description for *[[Ahsoka Season 2 - A Special Look|Ahsoka Season 2: A Special Look]]* in [[Disney+]] states that the lightsaber is green.[^Special-Look-AD-3] However, in the teaser trailer and in the special look itself, the lightsaber is visually depicted to be cyan.[^Special-Look-1][^Teaser-4] This article assumes the visual depiction to be correct.
 
 ## Appearances
 

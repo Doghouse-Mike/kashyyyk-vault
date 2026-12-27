@@ -4,8 +4,8 @@ aliases:
   - "T-65C-A2 X-wing starfighter/Legends"
   - "T-65C-A2 X-wing Space Superiority Fighter"
 source: "https://starwars.fandom.com/wiki/T-65C-A2_X-wing_starfighter/Legends"
-revision: 15806681
-archived: 2026-12-03
+revision: 15910476
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship classes of the Alliance to Restore the Republic]]"
@@ -85,6 +85,7 @@ The **T-65C-A2 X-wing starfighter** was a [[Starfighter - Legends|starfighter]] 
 ## Sources
 
 - *[[The Star Wars Sourcebook]]*
+- *[[Starfighter Battle Book - X-wing vs TIE Interceptor|Starfighter Battle Book: X-wing vs TIE Interceptor]]*
 - *[[The Rebel Alliance Sourcebook]]*
 - [[The Rebel Alliance Sourcebook (Second Edition)|*The Rebel Alliance Sourcebook*, Second Edition]]
 - [[The Star Wars Sourcebook (Second Edition)|*The Star Wars Sourcebook*, Second Edition]]

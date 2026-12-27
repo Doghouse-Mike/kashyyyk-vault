@@ -1,8 +1,8 @@
 ---
 title: "Spice dealer"
 source: "https://starwars.fandom.com/wiki/Spice_dealer"
-revision: 15819912
-archived: 2026-12-03
+revision: 15910436
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal occupations]]"
@@ -48,5 +48,9 @@ A **spice dealer**, also called a **pusher**, was one who sold or distributed [[
 [^Date-5]: The events of "[[One Thousand Levels Down]]" take place several [[Standard day|days]] after [[Destruction of Alderaan|The Disaster]], which corresponds to around [[0 ABY]] per *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]*.
 [^1000-Levels-Down-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[One Thousand Levels Down]]" — [[Star Wars Insider 151|*Star Wars Insider* 151]]
 
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%9E%E1%83%90%E1%83%98%E1%83%A1%E1%83%98%E1%83%97_%E1%83%9B%E1%83%9D%E1%83%95%E1%83%90%E1%83%AD%E1%83%A0%E1%83%94)
+
 - Related categories:
-- Spice dealers
+- [[Category - Spice dealers|Spice dealers]]

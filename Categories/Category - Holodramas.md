@@ -13,11 +13,12 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24)
+## Pages in this category (25)
 
 - [[Baradium Dynasty]]
 - [[Episode XXIV - Death on the Rim|Episode XXIV: Death on the Rim]]
 - [[Family of the Frontier Worlds]]
+- [[Frontier's Peril]]
 - [[Galactic Bandits]]
 - [[Glarnok & Yabassi]]
 - [[High Winds]]

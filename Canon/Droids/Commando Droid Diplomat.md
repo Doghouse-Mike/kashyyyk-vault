@@ -1,8 +1,8 @@
 ---
 title: "Commando Droid Diplomat"
 source: "https://starwars.fandom.com/wiki/Commando_Droid_Diplomat"
-revision: 15909300
-archived: 2026-12-25
+revision: 15909756
+archived: 2026-12-27
 categories:
   - "[[Category - B-series battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -98,5 +98,5 @@ Commando Droid Diplomats fighting Senate Guards.
 [^DDDate-8]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* dates the events of *[[Dark Disciple]]* to nineteen [[Standard year|years]] before the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to [[19 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^Dark-Disciple-9]: *[[Dark Disciple]]*
 [^Legacyvideo-10]: [Star Wars: The Clone Wars Legacy](https://www.youtube.com/watch?v=vnH1JKr4o_8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201218083309/https://www.youtube.com/watch?v=vnH1JKr4o_8)) ([Posted on StarWars.com](https://web.archive.org/web/20200109165723/https://www.starwars.com/video/the-clone-wars-legacy))
-[^EpGuide-11]: ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
+[^EpGuide-11]: ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
 [^Insider-130-Launch-Pad-12]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]

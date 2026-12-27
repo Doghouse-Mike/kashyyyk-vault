@@ -17,7 +17,7 @@ Locations in the [[Halla sector - Legends|Halla sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (46)
+## Pages in this category (47)
 
 - [[Ardroxia system - Legends|Ardroxia system/Legends]]
 - [[Bimmisaari]]
@@ -45,6 +45,7 @@ Locations in the [[Halla sector - Legends|Halla sector]].
 - [[Nativum system - Legends|Nativum system/Legends]]
 - [[Omiddelon III]]
 - [[Omiddelon system]]
+- [[Omiddelon system's star]]
 - [[Omiddelon system - Legends|Omiddelon system/Legends]]
 - [[Ord Thabl]]
 - [[Ord Thabl system - Legends|Ord Thabl system/Legends]]

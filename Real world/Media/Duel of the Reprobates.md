@@ -1,8 +1,8 @@
 ---
 title: "Duel of the Reprobates"
 source: "https://starwars.fandom.com/wiki/Duel_of_the_Reprobates"
-revision: 15649571
-archived: 2026-12-02
+revision: 15910644
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -22,7 +22,7 @@ tags:
 > | Colorist | [[Israel Silva]][^Reveal-1] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Reveal-1] |
-> | Publication date | [[December 20]] [[2023]][^Marvel-2] |
+> | Publication date | [[December 20]], [[2023]][^Marvel-2] |
 > | Published in | [[Revelations (2023) 1\|*Revelations* 1]][^Reveal-1] |
 > | **General information** | |
 > | Timeline | By [[4 ABY]][^Date-3] |

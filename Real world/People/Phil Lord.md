@@ -1,8 +1,8 @@
 ---
 title: "Phil Lord"
 source: "https://starwars.fandom.com/wiki/Phil_Lord"
-revision: 15891233
-archived: 2026-12-21
+revision: 15909731
+archived: 2026-12-27
 categories:
   - "[[Category - Directors]]"
   - "[[Category - Producers]]"
@@ -38,7 +38,7 @@ In [[2018]], in response to the suggestion that the concept of the [[Cloud-Rider
 
 ## Notes and references
 
-[^Tribute-Mag-1]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951/))
+[^Tribute-Mag-1]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951) on [*Tribute*](https://en.wikipedia.org/wiki/Tribute_(magazine%29) ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951))
 [^Directors-2]: [A Message From Lucasfilm Regarding the Untitled Han Solo Film](https://www.starwars.com/news/a-message-from-lucasfilm-regarding-the-untitled-han-solo-film) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200108023125/https://www.starwars.com/news/a-message-from-lucasfilm-regarding-the-untitled-han-solo-film))
 [^Ron-Howard-3]: [Ron Howard to Assume Directorial Duties on the Untitled Han Solo Film](https://www.starwars.com/news/ron-howard-to-assume-directorial-duties-on-the-untitled-han-solo-film) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190909190614/https://www.starwars.com/news/ron-howard-to-assume-directorial-duties-on-the-untitled-han-solo-film))
 [^Twitter-4]: Jon Kasdan ([@JonKasdan](https://twitter.com/JonKasdan)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/JonKasdan/status/995504590337466368)): "Not a coincidence at all. In the earliest drafts of the script Enfys Marauders attacked the Conveyex on Bantha II skiffs. When Chris & Phil decided they wanted to do swoop bikes instead, we found the Cloud Riders on Wookieepedia, from above Marvel comic, and it STUCK." (screenshot)

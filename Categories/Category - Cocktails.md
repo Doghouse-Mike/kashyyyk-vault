@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (76)
 
 - [[A Walk in the Phelopean Forest]]
 - [[Alderaanian Fizz]]
@@ -28,6 +28,7 @@ In other languages
 - [[Broadberry Meadow (beverage)]]
 - [[Cassandra Sunrise]]
 - [[Cassandra Sunrise - Legends|Cassandra Sunrise/Legends]]
+- [[Chandrilan cocktail]]
 - [[Chandrilan Squig]]
 - [[Cloud of Bespin]]
 - [[Clouds of Bespin]]

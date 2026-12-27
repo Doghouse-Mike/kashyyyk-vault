@@ -1,8 +1,8 @@
 ---
 title: "Rory McCann"
 source: "https://starwars.fandom.com/wiki/Rory_McCann"
-revision: 15873631
-archived: 2026-12-03
+revision: 15909870
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - Ahsoka actors]]"
 kind: "People"
@@ -17,7 +17,7 @@ tags:
 > | **Career** | |
 > | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor)[^SWCJ-Announcement-1] |
 
-**Rory McCann** is an [actor](https://en.wikipedia.org/wiki/Actor) who is set to appear as [[Baylan Skoll]], previously portrayed by the late [[Ray Stevenson]], in the [[Ahsoka Season 2|second season]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.[^SWCJ-Announcement-1] He is to date best known for portraying Sandor Clegane on *Game of Thrones*.
+**Rory McCann** is an [actor](https://en.wikipedia.org/wiki/Actor) who is set to appear as [[Baylan Skoll]], previously portrayed by the late [[Ray Stevenson]], in the [[Ahsoka Season 2|second season]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.[^SWCJ-Announcement-1]
 
 McCann also portrayed [[Brasso]] in some scenes of the [[Andor Season 1|first season]] of *[[Star Wars - Andor|Star Wars: Andor]]*, before he had to leave the production following an injury during filming. He was replaced with [[Joplin Sibtain]] for the rest of the show, and CGI was used to superimpose Sibtain's face on scenes already filmed.[^brasso-replacement-2]
 

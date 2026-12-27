@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,089)
+## Pages in this category (6,090)
 
 - [[1.4 FD Laser Cannon Team Unit Expansion]]
 - [[10 Star Wars Greatest Tabletop Games]]
@@ -1025,4 +1025,4 @@ In other languages
 - [[Doctor Aphra (2016) 8]]
 - [[Doctor Aphra (2016) 9]]
 
-*…and 5,089 more — see this note's backlinks.*
+*…and 5,090 more — see this note's backlinks.*

@@ -3,8 +3,8 @@ title: "Category:Broken category links"
 aliases:
   - "Category:Broken category links"
 source: "https://starwars.fandom.com/wiki/Category:Broken_category_links"
-revision: 15906425
-archived: 2026-12-21
+revision: 15910581
+archived: 2026-12-27
 categories:
   - "[[Category - High-priority template and page issues - Empty]]"
   - "[[Category - Template usages with invalid parameter values]]"

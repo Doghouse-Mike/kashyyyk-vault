@@ -19,9 +19,8 @@ Status articles currently affected = 1
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (5)
 
-- [[Category - Articles with expired spoiler notices|Category:Articles with expired spoiler notices]]
 - [[Category - C usages to be converted to other templates|Category:C usages to be converted to other templates]]
 - [[Category - Infoboxes with deep-nested affiliation fields|Category:Infoboxes with deep-nested affiliation fields]]
 - [[Category - Real-world Legends articles missing eras parameters|Category:Real-world Legends articles missing eras parameters]]

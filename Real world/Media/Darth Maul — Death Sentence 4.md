@@ -5,8 +5,8 @@ aliases:
   - "Darth Maul—Death Sentence 4"
   - "Star Wars: Darth Maul—Death Sentence 4"
 source: "https://starwars.fandom.com/wiki/Darth_Maul_—_Death_Sentence_4"
-revision: 15238807
-archived: 2026-12-02
+revision: 15910058
+archived: 2026-12-27
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -63,6 +63,7 @@ Full cover art
 
 - [[Star Wars - Darth Maul — Death Sentence (trade paperback)|*Star Wars: Darth Maul — Death Sentence* trade paperback]]
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 2|Star Wars Legends Epic Collection: The Clone Wars Vol. 2]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Mad Cave Studios"
 source: "https://starwars.fandom.com/wiki/Mad_Cave_Studios"
-revision: 15869904
-archived: 2026-12-02
+revision: 15909721
+archived: 2026-12-27
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -43,8 +43,8 @@ tags:
 
 ### Graphic novels
 
-- *[[Tales from the Outer Rim - The Legend of Beggar's Canyon|Tales from the Outer Rim: The Legend of Beggar's Canyon]]* (January [[2027]])
-- *[[Star Wars - A New Hope - Triple Take|Star Wars: A New Hope - Triple Take]]* (April 2027)
+- *[[Tales from the Outer Rim - The Legend of Beggar's Canyon|Tales from the Outer Rim: The Legend of Beggar's Canyon]]* (March [[2027]])
+- *[[Star Wars - A New Hope - Triple Take|Star Wars: A New Hope: Triple Take]]* (April 2027)
 - *[[Smugglers and Scoundrels - The Black Sun Eclipse|Smugglers and Scoundrels: The Black Sun Eclipse]]* (Fall 2027)
 
 ## Sources

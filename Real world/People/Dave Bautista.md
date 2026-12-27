@@ -4,8 +4,8 @@ aliases:
   - "Batista"
   - "The Animal"
 source: "https://starwars.fandom.com/wiki/Dave_Bautista"
-revision: 15901803
-archived: 2026-12-21
+revision: 15909940
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars voice actors]]"
 kind: "People"

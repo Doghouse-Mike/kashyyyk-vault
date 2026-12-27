@@ -7,8 +7,8 @@ aliases:
   - "Senator Mon Mothma"
   - "Senator Mothma"
 source: "https://starwars.fandom.com/wiki/Mon_Mothma"
-revision: 15908622
-archived: 2026-12-25
+revision: 15910555
+archived: 2026-12-27
 categories:
   - "[[Category - Alliance High Command personnel]]"
   - "[[Category - Canon articles]]"

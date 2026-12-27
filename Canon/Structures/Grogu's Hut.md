@@ -1,8 +1,8 @@
 ---
 title: "Grogu's Hut"
 source: "https://starwars.fandom.com/wiki/Grogu's_Hut"
-revision: 15909423
-archived: 2026-12-25
+revision: 15909614
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nal Hutta locations]]"
@@ -52,7 +52,3 @@ The hut appeared in the [[2026]] film *[[Star Wars - The Mandalorian and Grogu|S
 
 [^TMAG-1]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
 [^MandoDate-2]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
-
-In other languages
-
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%A2%E1%83%9D%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%9D%E1%83%AE%E1%83%98)

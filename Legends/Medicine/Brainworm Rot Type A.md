@@ -1,8 +1,8 @@
 ---
 title: "Brainworm Rot Type A"
 source: "https://starwars.fandom.com/wiki/Brainworm_Rot_Type_A"
-revision: 15354985
-archived: 2026-12-02
+revision: 15910837
+archived: 2026-12-27
 categories:
   - "[[Category - Diseases and maladies]]"
   - "[[Category - Legends articles]]"
@@ -38,6 +38,7 @@ The disease could be evolved from [[Brainworm Rot Type B]] if left unchecked. Li
 
 ## Sources
 
+- [[The Official Star Wars Fact File 36|*The Official Star Wars Fact File* 36]] FRE 1-4: Freighter Trampers
 - *[[The Complete Star Wars Encyclopedia]]* (See *Brainrot Plague*)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

@@ -1,8 +1,8 @@
 ---
 title: "Brissa"
 source: "https://starwars.fandom.com/wiki/Brissa"
-revision: 15704800
-archived: 2026-12-02
+revision: 15911064
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ikkrukkians]]"
@@ -38,7 +38,7 @@ tags:
 
 **Brissa** was an [[Ikkrukkian]] who was a member of the [[Alliance to Restore the Republic|Rebel Alliance]] as part of the [[Magna Tolvan's crew|crew]] led by [[Captain]] [[Magna Tolvan]]. The crew was called by [[General]] [[Leia Skywalker Organa Solo|Leia Organa]] to an undisclosed [[Rebel Base (Leia Organa)|rebel base]] after taking down an [[Galactic Empire|Imperial]] outpost. They were tasked with [[Search for the Silver Arrow|searching]] for the missing Rebellion [[Starship|ship]], the *[[Silver Arrow]]*, which the entity known as the [[Scourge]] [[Scourge crisis|took over]].
 
-When the team eventually found the lost vessel, it was still intact and showed no sign of damage. However, once Brissa and the rest entered the ship, they discovered the corpses of all crewmembers. They questioned the whereabouts of the ship's [[Droid|droids]], though it did not take long for the crew to get their answer. The missing droids, taken over by the Scourge, acted in unison and fought to capture the crew. They put up a fight against the droids, though the crew was overwhelmed by the sheer quantity of them. Having no use for pure organics, the Scourge [[Death|disposed]] of Brissa, the [[Devaronian]] [[Sheyo]], and the [[Caamasi]] [[Pilok]], while Tolvan and Kelb were taken for further experimentation due to their [[Cybernetics|cybernetics]].
+When the team eventually found the lost vessel, it was still intact and showed no sign of damage. However, once Brissa and the rest entered the ship, they discovered the corpses of all crewmembers. They questioned the whereabouts of the ship's [[Droid|droids]], though it did not take long for the crew to get their answer. The missing droids, taken over by the Scourge, acted in unison and fought to capture the crew. They put up a fight against the droids, though the crew was overwhelmed by the sheer quantity of them. Having no use for pure organics, the Scourge [[Death|disposed]] of Brissa, the [[Devaronian]] [[Sheyo]], and the [[Caamasi]] [[Pilok]], while Tolvan and [[Kelb]] were taken for further experimentation due to their [[Cybernetics|cybernetics]].
 
 ## Biography
 
@@ -103,7 +103,7 @@ Brissa wore a green [[Clothing|shirt]] with a brown sleeveless vest over. During
 
 ## Behind the scenes
 
-Brissa first appeared, albeit unidentified, in the [[Doctor Aphra (2020) 36|thirty-sixth issue]] of the [[Star Wars comic books|comic-book]] series [[Star Wars - Doctor Aphra (2020)|*Star Wars: Doctor Aphra* (2020)]], which was written by [[Alyssa Wong]], illustrated by [[Jethro Morales]], and published by [[Marvel Comics]][^Aphra-36-3] on [[September 27]], [[2023]].[^Aphra-36-Release-7] They were then identified by name in the series' [[Doctor Aphra (2020) 37|thirty-seventh issue]],[^Aphra-37-4] also written by Wong and published by Marvel on [[October 25]], 2023.[^Aphra-37-Release-8] On [Twitter](https://en.wikipedia.org/wiki/Twitter), Wong confirmed Brissa to be the Ikkrukkian in the issues.[^Name-ID-9] Additionally, Wong also confirmed that Brissa died after their encounter with the Scourge, which the comic issue did not show.[^Death-Twitter-2]
+Brissa first appeared, albeit unidentified, in the [[Doctor Aphra (2020) 36|thirty-sixth issue]] of the [[Star Wars comic books|comic book]] series [[Star Wars - Doctor Aphra (2020)|*Star Wars: Doctor Aphra* (2020)]], which was written by [[Alyssa Wong]], illustrated by [[Jethro Morales]], and published by [[Marvel Comics]][^Aphra-36-3] on [[September 27]], [[2023]].[^Aphra-36-Release-7] They were then identified by name in the series' [[Doctor Aphra (2020) 37|thirty-seventh issue]],[^Aphra-37-4] also written by Wong and published by Marvel on [[October 25]], 2023.[^Aphra-37-Release-8] On [Twitter](https://en.wikipedia.org/wiki/Twitter), Wong confirmed Brissa to be the Ikkrukkian in the issues.[^Name-ID-9] Additionally, Wong also confirmed that Brissa died after their encounter with the Scourge, which the comic issue did not show.[^Death-Twitter-2]
 
 ## Appearances
 

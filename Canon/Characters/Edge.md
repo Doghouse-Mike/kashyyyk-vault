@@ -1,8 +1,8 @@
 ---
 title: "Edge"
 source: "https://starwars.fandom.com/wiki/Edge"
-revision: 15632649
-archived: 2026-12-02
+revision: 15910457
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone troopers]]"
@@ -77,4 +77,5 @@ Edge first appeared in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wa
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Edge)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%AF%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A8%E3%83%83%E3%82%B8)

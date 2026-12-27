@@ -1,13 +1,12 @@
 ---
 title: "Pashma"
 source: "https://starwars.fandom.com/wiki/Pashma"
-revision: 15828066
-archived: 2026-12-02
+revision: 15910296
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
-  - "[[Category - LGBTQIA+ individuals]]"
   - "[[Category - Mon Calamari]]"
 continuity: "Canon"
 kind: "Characters"

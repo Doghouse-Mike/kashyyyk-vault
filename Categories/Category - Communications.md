@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (261)
+## Pages in this category (262)
 
 - [['StaticShadow' generator|"StaticShadow" generator]]
 - [[Annunciator]]
@@ -36,6 +36,7 @@ In other languages
 - [[Beckon call - Legends|Beckon call/Legends]]
 - [[Broadband transceiver]]
 - [[Broadcast relay]]
+- [[Broadcasting dish]]
 - [[Bubble machine]]
 - [[Burst transmission]]
 - [[Carreras G51 communications array]]

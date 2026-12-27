@@ -16,12 +16,11 @@ This category is for [[Asteroid|asteroids]] located in [[The Slice|the Slice]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (22)
+## Pages in this category (21)
 
 - [[Asteroid base (Kashyyyk system)]]
 - [[AX-456]]
 - [[Bandin Dobah's asteroid base]]
-- [[Crseih Station]]
 - [[Epsom Asteroid Belt]]
 - [[Escarte - Legends|Escarte/Legends]]
 - [[Hanoon]]

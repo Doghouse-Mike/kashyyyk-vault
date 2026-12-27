@@ -3,8 +3,8 @@ title: "Vader's lightsaber"
 aliases:
   - "Kirak Infil'a's lightsaber"
 source: "https://starwars.fandom.com/wiki/Vader's_lightsaber"
-revision: 15887726
-archived: 2026-12-21
+revision: 15910989
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Green lightsabers]]"

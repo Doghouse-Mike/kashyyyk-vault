@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - theory11 Online Challenge"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_theory11_Online_Challenge"
-revision: 15732240
-archived: 2026-12-03
+revision: 15910275
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -18,13 +18,13 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Developer(s) | Blue Wizard[^DOM-1] |
-> | Publisher(s) | [theory11](https://en.wikipedia.org/wiki/Theory11)[^Theory11-2] |
+> | Publisher(s) | theory11[^Theory11-2] |
 > | Release date | [[April 14]], [[2026]][^Date-3] |
 > | Game engine | [Scirra Construct](https://en.wikipedia.org/wiki/Construct_(game_engine%29)[^DOM-1] |
 > | Genre | Puzzle[^Theory11-2] |
 > | Platform(s) | • PC[^Theory11-2]<br>• Mobile[^Theory11-2] |
 
-***Star Wars - theory11 Online Challenge*** is an online puzzle game published by the playing card, magic, and puzzle company [theory11](https://en.wikipedia.org/wiki/Theory11). The game is a secret prize for completing a physical *[[Star Wars]]*-themed jigsaw puzzle, the web address revealed by taking a flash photo of the completed puzzle to display the hidden phrase used as the URL.[^Theory11-2] The web game was developed by Blue Wizard using the [Scirra Construct](https://en.wikipedia.org/wiki/Construct_(game_engine%29) engine.[^DOM-1] As a surprise for finishing the puzzle, the game was not independently advertised,[^Theory11-2] though no proof of purchase is necessary to access the game.[^DOM-1]
+***Star Wars - theory11 Online Challenge*** is an online puzzle game published by the playing card, magic, and puzzle company theory11. The game is a secret prize for completing a physical *[[Star Wars]]*-themed jigsaw puzzle, the web address revealed by taking a flash photo of the completed puzzle to display the hidden phrase used as the URL.[^Theory11-2] The web game was developed by Blue Wizard using the [Scirra Construct](https://en.wikipedia.org/wiki/Construct_(game_engine%29) engine.[^DOM-1] As a surprise for finishing the puzzle, the game was not independently advertised,[^Theory11-2] though no proof of purchase is necessary to access the game.[^DOM-1]
 
 The game consists of a series of puzzles including a [matching game](https://en.wikipedia.org/wiki/Matching_game) based around *Star Wars*-themed playing cards, trivia questions posed by [[Jedi Master]] [[Yoda]], decoding an [[Aurebesh]] message for the [[Alliance to Restore the Republic|Rebel Alliance]], and assembling the *[[Millennium Falcon]]* out of colorful shapes.[^DOM-1]
 

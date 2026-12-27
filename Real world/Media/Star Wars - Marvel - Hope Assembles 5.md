@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 5"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 5"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_5"
-revision: 15908411
-archived: 2026-12-25
+revision: 15909950
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -25,8 +25,9 @@ tags:
 > | Publication date | [[May]] [[2027]][^EW-2] |
 > | **Chronological information** | |
 > | Series | *[[Star Wars - Marvel - Hope Assembles\|Star Wars/Marvel: Hope Assembles]]*[^Announcement-1] |
-> | Issue number | 5 |
+> | Issue number | 5[^Announcement-1] |
 > | Preceded by | [[Star Wars - Marvel - Hope Assembles 4\|*Star Wars/Marvel: Hope Assembles* 4]] |
+> | Followed by | [[Star Wars - Marvel - Hope Assembles 6\|*Star Wars/Marvel: Hope Assembles* 6]] |
 
 ***Star Wars/Marvel: Hope Assembles* 5** is the fifth issue of the Marvel/*Star Wars* crossover comic book miniseries *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. It will be written by [[Kevin Smith]] and illustrated by [[David Marquez]][^Announcement-1] and published in [[May]] [[2027]].[^EW-2]
 

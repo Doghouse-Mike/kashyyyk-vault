@@ -1,12 +1,12 @@
 ---
 title: "Chando pepper"
 source: "https://starwars.fandom.com/wiki/Chando_pepper"
-revision: 14946732
-archived: 2026-12-02
+revision: 15909823
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Peppers]]"
-type: "Fruit"
+type: "Pepper"
 continuity: "Canon"
 kind: "Food & Drink"
 tags:
@@ -20,10 +20,10 @@ tags:
 > | **Historical information** | |
 > | Place of origin | [[Chandrila]][^Cookbook-1] |
 > | **Food specifications** | |
-> | Type | [[Fruit]][^SWTVE-2] |
+> | Type | [[Pepper]][^SWTVE-2] |
 > | Dishes | [[Roasted Chando Peppers]][^Cookbook-1] |
 
-**Chando pepper** was a type of [[Fruit|fruit]] sold by food vendors in [[Hanna City]].[^Aftermath-3] They were also used for [[Fruit jelly|fruit jelly]][^SWTVE-2] served in [[Takodana Castle]].[^Visual-Dictionary-4]
+**Chando pepper** was a type of [[Pepper|pepper]] sold by food vendors in [[Hanna City]].[^Aftermath-3] They were also used for [[Fruit jelly|fruit jelly]][^SWTVE-2] served in [[Takodana Castle]].[^Visual-Dictionary-4]
 
 ## Appearances
 

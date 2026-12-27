@@ -3,8 +3,8 @@ title: "Shar Dakhan"
 aliases:
   - "Shar Dakhon"
 source: "https://starwars.fandom.com/wiki/Shar_Dakhan"
-revision: 15785571
-archived: 2026-12-03
+revision: 15909573
+archived: 2026-12-27
 categories:
   - "[[Category - Dark Lords of the Sith]]"
   - "[[Category - Legends articles]]"
@@ -82,7 +82,7 @@ The character of Shar Dakhan first appeared in [[Star Wars - Tales of the Jedi �
 [^GH30-8]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Galactic History 30: Rise of the Sith Emperor"
 [^GH31-9]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex: "Galactic History 31: The Ritual of Nathema"
 [^TOR-Revan-10]: *[[The Old Republic - Revan|The Old Republic: Revan]]*
-[^cswe-11]: *[[The Complete Star Wars Encyclopedia]]*
+[^cswe-11]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 162 ("Dakhan, Shar")
 [^crosscurrent-12]: *[[Crosscurrent]]*
 
 In other languages

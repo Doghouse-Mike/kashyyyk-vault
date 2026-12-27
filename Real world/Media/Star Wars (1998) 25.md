@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 25: Infinity's End, Part 3"
   - "Star Wars: Republic 25: Infinity's End, Part 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_25"
-revision: 15143291
-archived: 2026-12-03
+revision: 15909703
+archived: 2026-12-27
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -66,6 +66,7 @@ Cover art
 
 - *[[Star Wars Omnibus - Quinlan Vos - Jedi in Darkness|Star Wars Omnibus: Quinlan Vos: Jedi in Darkness]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

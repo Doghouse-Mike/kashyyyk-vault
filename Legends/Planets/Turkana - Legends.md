@@ -4,8 +4,8 @@ aliases:
   - "Turkana/Legends"
   - "Turkhana"
 source: "https://starwars.fandom.com/wiki/Turkana/Legends"
-revision: 15774863
-archived: 2026-12-02
+revision: 15910234
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
@@ -67,11 +67,13 @@ It was the homeworld of [[Koffi Arana]]. For some time before the [[Battle of Ya
 - *[[Star Wars Encyclopedia]]*
 - *[[The New Essential Guide to Characters]]*
 - *[[The New Essential Chronology]]*
+- [Endnotes for *The New Essential Chronology* Part Five: The Galactic Civil War](https://web.archive.org/web/20110629081439/https://www.starwars.com/eu/lit/ref/f20051025/index.html?page=6) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/f20051025/index.html?page=6) is defunct)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
+   "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]] (as Turkhana)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
+- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
 - [[The Official Star Wars Fact File Part 9|*The Official Star Wars Fact File Part* 9]] ACK 1-4: Admiral Ackbar
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
 

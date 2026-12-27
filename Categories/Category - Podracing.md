@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[29th Annual Bricklayers' Classic]]
 - [[Athio Seven Hundred]]
@@ -37,6 +37,7 @@ In other languages
 - [[Podracer (profession) - Legends|Podracer (profession)/Legends]]
 - [[Podracing Quarterly]]
 - [[Podracing Quarterly - Legends|Podracing Quarterly/Legends]]
+- [[Podracing - Legends|Podracing/Legends]]
 - [[The Rawani Cup]]
 - [[Varl Tournament]]
 - [[Zugga Entertainment]]

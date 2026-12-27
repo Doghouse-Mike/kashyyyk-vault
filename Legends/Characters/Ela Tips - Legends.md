@@ -3,8 +3,8 @@ title: "Ela Tips/Legends"
 aliases:
   - "Ela Tips/Legends"
 source: "https://starwars.fandom.com/wiki/Ela_Tips/Legends"
-revision: 15909482
-archived: 2026-12-25
+revision: 15910866
+archived: 2026-12-27
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Humanoids]]"
@@ -26,13 +26,13 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Humanoid - Legends\|Humanoid]][^Chronicles-1] |
-> | Skin color | [[Color\|Light]][^Calendar-2] |
+> | Skin color | Light[^Calendar-2] |
 
-**Ela Tips** was a reactor tender. When off-duty, Tips, still clad in their lead-impregnated protective gear, would go to the [[Outlander Club - Legends|Outlander Club]],[^FF96-3] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of[^CSWE-4] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-5] [[Coruscant - Legends|Coruscant]].[^CSWE-4]
+**Ela Tips**[^Calendar-2] was a [[Humanoid - Legends|humanoid]][^Chronicles-1] [[Reactor tender|reactor tender]][^FF96-3] residing on[^Calendar-2] the [[Core Worlds - Legends|Core Worlds]] [[Planet - Legends|planet]][^Complete-Locations-4] [[Coruscant - Legends|Coruscant]].[^CSWE-5] Tips spent their [[Time - Legends|time]] in [[Cantina - Legends|bars]][^Calendar-2] and when off-duty, visited the [[Outlander Club - Legends|Outlander Club]],[^FF96-3] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]] of Coruscant,[^CSWE-5] still clad in their gear.[^FF96-3] Tips had light skin.[^Calendar-2]
 
 ## Behind the scenes
 
-The name "Ela Tips" was first used in the [[The Official Star Wars Fact File 96|ninety-sixth]] issue of *[[The Official Star Wars Fact File]]*,[^FF96-3] authored by [[Iain Lowson]][^FF-Author-6] and published around [[October 29]], [[2003]].[^Date-7] [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]], a calendar published that year as well, linked the name with a character appearing in [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^Calendar-2]
+The name "Ela Tips" was first used in the [[The Official Star Wars Fact File 96|ninety-sixth]] issue of *[[The Official Star Wars Fact File]]*,[^FF96-3] authored by [[Iain Lowson]][^FF-Author-6] and published around [[October 29]], [[2003]].[^Date-7] [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]], a calendar published by Cedco that year, linked the name with a character appearing in the [[2002]] [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^Calendar-2]
 
 ## Appearances
 
@@ -46,16 +46,16 @@ The name "Ela Tips" was first used in the [[The Official Star Wars Fact File 96|
 - [[The Official Star Wars Fact File 36|*The Official Star Wars Fact File* 36]] FRE 1-4: Freighter Trampers (Picture only)
 - *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]* (Picture only)
 - [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons (First mentioned)
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]] (First identified as Ela Tips)
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]] (First identified as Ela Tips)
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* (Picture only)
 
 ## Notes and references
 
 [^Chronicles-1]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
-[^Calendar-2]: [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+[^Calendar-2]: [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 [^FF96-3]: [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] OUT 1-2: Outlander Nightclub Patrons
-[^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
-[^Complete-Locations-5]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+[^Complete-Locations-4]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+[^CSWE-5]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
 [^FF-Author-6]: [Iain Lowson](https://www.linkedin.com/in/iainlowson) on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) (screenshot)
 [^Date-7]: The [[The Official Star Wars Fact File 2|second issue]] of the [[DeAgostini]] magazine *[[The Official Star Wars Fact File]]* was set to be published on [[January 9]], [[2002]], according to  [Star Wars Fact Files Available in UK](http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp) by Thomas on [[TheForce.net]] ([[December 27]], [[2001]]) ([backup link](https://web.archive.org/web/20220604071457/http://www.theforce.net/collecting/story/Star_Wars_Fact_Files_Available_in_UK_69616.asp)). Additionally, the series announcement on  [First Look: DeAgostini *Star Wars* Fact Files](https://web.archive.org/web/20050209010448/https://www.starwars.com/eu/lit/ref/news20010317.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20010317.html) is defunct) states that the magazine was to be published weekly. Therefore, it can be calculated that [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] was published around [[October 29]], [[2003]].
 

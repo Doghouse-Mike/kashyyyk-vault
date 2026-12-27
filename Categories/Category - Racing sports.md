@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (45)
+## Pages in this category (44)
 
 - [[All Aces Battle Royale]]
 - [[Asteroid slalom]]
@@ -49,7 +49,6 @@ In other languages
 - [[Otoh Gunga Challenge]]
 - [[Pit racing]]
 - [[Podracing]]
-- [[Podracing - Legends|Podracing/Legends]]
 - [[Racetrack]]
 - [[Rally 1300]]
 - [[Riot Racing]]

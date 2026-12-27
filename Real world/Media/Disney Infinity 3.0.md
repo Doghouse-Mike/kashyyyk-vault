@@ -1,8 +1,8 @@
 ---
 title: "Disney Infinity 3.0"
 source: "https://starwars.fandom.com/wiki/Disney_Infinity_3.0"
-revision: 15880230
-archived: 2026-12-02
+revision: 15910224
+archived: 2026-12-27
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Non-canon media]]"
@@ -201,42 +201,6 @@ They attack enemy ships and Star Destroyers above the planet before making the [
 
 Once the charges go off, Finn and Rey are locked in a final battle with Ren still inside the base for the first time, and then out in the forest for the second and last time. Ren then advances towards Finn and Rey. Finn tries to fight back but is knocked unconscious by Ren. Rey picks up the lightsaber, fights Ren one last time, defeats him, and climbs aboard the *Millennium Falcon*, taking Finn with her. Once Starkiller Base is destroyed, the *Falcon* is in space away from the explosion. Leia congratulates Rey on returning the information of Skywalker from BB-8 to the Resistance with the help of R2-D2. Leia states that the battle may be over, but the war rages on and that she needs help and hope, but Rey reassures Leia that if Skywalker is out there, they will find him. The *Millennium Falcon* jumps to lightspeed, ending the story. After completing the playset, the player will have a free chance of free roaming the planets and completing side missions and favors.
 
-## Playable Characters
-
-### Prequel Trilogy
-
-- [[Anakin Skywalker]]
-- [[Obi-Wan Kenobi]]
-- [[Yoda]]
-- [[Maul|Darth Maul]]
-
-#### Star Wars: The Clone Wars
-
-- [[Ahsoka Tano]]
-
-### Original Trilogy
-
-- [[Luke Skywalker]]
-- [[Leia Skywalker Organa Solo|Leia Organa]]
-- [[Han Solo]]
-- [[Chewbacca]]
-- [[Anakin Skywalker|Darth Vader]]
-- [[Boba Fett]]
-
-#### Star Wars Rebels
-
-- [[Ezra Bridger]]
-- [[Kanan Jarrus]]
-- [[Garazeb Orrelios|Zeb Orellios]]
-- [[Sabine Wren]]
-
-### Sequel Trilogy
-
-- [[Rey Skywalker|Rey]]
-- [[Finn]]
-- [[Poe Dameron]]
-- [[Ben Solo|Kylo Ren]]
-
 ## Development
 
 In a [[2023]] AMA, the former story lead, [[Adrian Ropp]] revealed that he fought for the inclusion of Ahsoka Tano, along with the needed support from [[Lucasfilm Story Group]]; in an effort to diversify the game.[^Ahsoka-AMA-1-3][^Ahsoka-AMA-2-4] Other characters such as [[Captain]] [[Rex]], [[Jyn Erso]], and [[K-2SO]] were designed but never went further into development.[^Character-AMA-5] He later revealed that in *Star Wars: The Force Awakens* playset, Maz Kanata was nowhere to be seen due to the model of the character being unfinished by the time of release; she was then replaced by a [[Droid|droid]] as the guide throughout [[Takodana]] instead.[^Maz-Kanata-AMA-6]
@@ -278,7 +242,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R4 astromech droid]]     - [[R5 series astromech droid]]     - [[R6 astromech droid]] - [[Battle droid]]   - [[B-series battle droid]]     - [[B1-series battle droid]]     - [[B2-series super battle droid]]   - [[BX-series droid commando]]   - [[Droideka]]   - [[IG-series]]     - [[IG-100 MagnaGuard]]   - [[OOM command battle droid]] - [[BD-3000 luxury droid]] - [[KT power droid]] - [[Medical droid]]   - [[2-1B surgical droid]] - [[Probe droid]]   - [[DRK-1 Dark Eye probe droid]]   - [[Viper probe droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]] - Stalker droid (First appearance) - [[Vulture-class starfighter\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
+| - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]]     - [[R5 series astromech droid]]     - [[R6 astromech droid]] - [[Battle droid]]   - [[B-series battle droid]]     - [[B1-series battle droid]]     - [[B2-series super battle droid]]   - [[BX-series droid commando]]   - [[Droideka]]   - [[IG-series]]     - [[IG-100 MagnaGuard]]   - [[OOM command battle droid]] - [[BD-3000 luxury droid]] - [[KT power droid]] - [[Medical droid]]   - [[2-1B surgical droid]] - [[Probe droid]]   - [[DRK-1 Dark Eye probe droid]]   - [[Viper probe droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]] - Stalker droid (First appearance) - [[Vulture-class starfighter\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
 | --- |
 
 Events

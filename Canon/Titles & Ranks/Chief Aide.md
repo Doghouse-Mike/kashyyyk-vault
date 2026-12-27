@@ -1,15 +1,15 @@
 ---
 title: "Chief Aide"
 source: "https://starwars.fandom.com/wiki/Chief_Aide"
-revision: 15705432
-archived: 2026-12-02
+revision: 15911013
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
   - "[[Category - Titles]]"
 counterpart: "[[Chief Aide - Legends]]"
 government:
-  - "Jagoth Dominion"
+  - "Jagothian Dominion"
   - "Corporate Alliance"
 continuity: "Canon"
 kind: "Titles & Ranks"
@@ -24,10 +24,10 @@ tags:
 > | | |
 > |---|---|
 > | **Organizational information** | |
-> | Government | • Jagoth Dominion[^Pathfinders-1-1]<br>• [[Corporate Alliance]][^SWFC-2] |
+> | Government | • Jagothian Dominion[^Pathfinders-1-1]<br>• [[Corporate Alliance]][^SWFC-2] |
 > | Position type | [[Aide]][^SWFC-2] |
 
-**Chief Aide** was a title that could be held by [[Aide|aides]].[^SWFC-2] During the [[High Republic Era]], [[Septimo Lek]] of the Jagoth Dominion possessed the title while serving under [[General]] [[Petro Arglass]].[^Pathfinders-1-1] The [[Koorivar]] [[Denaria Kee]] held the title while working under [[Magistrate]] [[Passel Argente]] of the [[Corporate Alliance]].[^SWFC-2]
+**Chief Aide** was a title that could be held by [[Aide|aides]].[^SWFC-2] During the [[High Republic Era]], [[Septimo Lek]] of the Jagothian Dominion possessed the title while serving under [[General]] [[Petro Arglass]].[^Pathfinders-1-1] The [[Koorivar]] [[Denaria Kee]] held the title while working under [[Magistrate]] [[Passel Argente]] of the [[Corporate Alliance]].[^SWFC-2]
 
 ## Appearances
 

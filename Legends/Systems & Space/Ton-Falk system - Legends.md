@@ -3,8 +3,8 @@ title: "Ton-Falk system/Legends"
 aliases:
   - "Ton-Falk system/Legends"
 source: "https://starwars.fandom.com/wiki/Ton-Falk_system/Legends"
-revision: 15194321
-archived: 2026-12-03
+revision: 15910200
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Overic Griplink]]"
@@ -29,6 +29,8 @@ tags:
 **Other version:** [[Ton-Falk system|Canon]]
 
 > [!infobox|astro] Ton-Falk system
+> ![TonFalk-TheHistoryOfXimAndTheTionCluster|250](https://static.wikia.nocookie.net/starwars/images/a/ae/TonFalk-TheHistoryOfXimAndTheTionCluster.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -42,7 +44,7 @@ The **Ton-Falk system** was a [[Star system - Legends|star system]] located with
 
 ## Sources
 
-- *[[The Essential Atlas]]* (First mentioned)
+- *[[The Essential Atlas]]* (First [[Canon|canonically]] mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 - [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
 
@@ -50,7 +52,7 @@ The **Ton-Falk system** was a [[Star system - Legends|star system]] located with
 
 - ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800)
 
-   "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]] ([[List of unlicensed sources|Unlicensed]])
+   "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]] ([[List of unlicensed sources|Unlicensed]]) (First mentioned)
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "La loi de l'Entropy"
 aliases:
   - "La Loi de l'Entropy"
 source: "https://starwars.fandom.com/wiki/La_loi_de_l'Entropy"
-revision: 15809285
-archived: 2026-12-02
+revision: 15910660
+archived: 2026-12-27
 categories:
   - "[[Category - 1994 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -77,5 +77,7 @@ Miscellanea
 
 | - [[Water - Legends\|Water]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 83|*Casus Belli* 83]]

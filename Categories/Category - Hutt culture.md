@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (71)
 
 - [[Alay Makcheesas]]
 - [[Alpha Point Zero]]
@@ -69,6 +69,7 @@ In other languages
 - [[Huttball - Legends|Huttball/Legends]]
 - [[Huttese]]
 - [[Huttese (alternative writing system) - Legends|Huttese (alternative writing system)/Legends]]
+- [[Huttese phrase book]]
 - [[Huttese slave-girl costume]]
 - [[Huttese - Legends|Huttese/Legends]]
 - [[Hutt–Neimoidian Peace Conference]]

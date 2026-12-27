@@ -1,8 +1,8 @@
 ---
 title: "Forbidden Fruit"
 source: "https://starwars.fandom.com/wiki/Forbidden_Fruit"
-revision: 15835215
-archived: 2026-12-02
+revision: 15910645
+archived: 2026-12-27
 categories:
   - "[[Category - 1995 miscellaneous releases]]"
   - "[[Category - Adventures Unlimited adventures]]"
@@ -86,5 +86,7 @@ Miscellanea
 
 | - [[Hyperbaride - Legends\|Hyperbaride]] |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[Adventures Unlimited 2|*Adventures Unlimited* 2]]

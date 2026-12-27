@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Dark Times 13: Blue Harvest, Part 1"
   - "Star Wars: Dark Times 13: Blue Harvest, Part 1"
 source: "https://starwars.fandom.com/wiki/Dark_Times_13"
-revision: 15663462
-archived: 2026-12-02
+revision: 15909807
+archived: 2026-12-27
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -98,12 +98,12 @@ Events
 
 Locations
 
-| - [[The galaxy - Legends\|The galaxy]]   - [[Colonies - Legends\|Colonies]] (Mentioned only)   - [[Core Worlds - Legends\|Core Worlds]]     - [[Corusca sector - Legends\|Corusca sector]]       - [[Coruscant system - Legends\|Coruscant system]]         - [[Coruscant - Legends\|Coruscant]]   - [[Inner Rim - Legends\|Inner Rim]]     - [[Telerath system - Legends\|Telerath system]]       - [[Telerath - Legends\|Telerath]]         - [[Noua]] (First appearance)           - Noua main square (First appearance)   - [[Outer Rim Territories - Legends\|Outer Rim Territories]]     - [[Meerian sector - Legends\|Meerian sector]]       - [[Bandomeer system - Legends\|Bandomeer system]]         - [[Bandomeer - Legends\|Bandomeer]]   - [[Cato Neimoidia - Legends\|Cato Neimoidia]] (In flashback(s)) |
+| - [[The galaxy - Legends\|The galaxy]]   - [[Colonies - Legends\|Colonies]] (Mentioned only)   - [[Core Worlds - Legends\|Core Worlds]]     - [[Corusca sector - Legends\|Corusca sector]]       - [[Coruscant system - Legends\|Coruscant system]]         - [[Coruscant - Legends\|Coruscant]]           - [[Emperor Palpatine Surgical Reconstruction Center]]             - [[Imperial throne room (Emperor Palpatine Surgical Reconstruction Center)\|Imperial throne room]]   - [[Inner Rim - Legends\|Inner Rim]]     - [[Telerath system - Legends\|Telerath system]]       - [[Telerath - Legends\|Telerath]]         - [[Noua]] (First appearance)           - Noua main square (First appearance)   - [[Outer Rim Territories - Legends\|Outer Rim Territories]]     - [[Meerian sector - Legends\|Meerian sector]]       - [[Bandomeer system - Legends\|Bandomeer system]]         - [[Bandomeer - Legends\|Bandomeer]]   - [[Cato Neimoidia - Legends\|Cato Neimoidia]] (In flashback(s)) |
 | --- |
 
 Organizations and titles
 
-| - [[Fisher - Legends\|Fisherman]] (Mentioned only) - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Commander - Legends\|Commander]]   - [[Galactic Emperor - Legends\|Galactic Emperor]]   - [[Emperor's Royal Guard - Legends\|Emperor's Royal Guard]]   - [[Imperial Military - Legends\|Imperial Military]]     - [[Imperial Army - Legends\|Imperial Army]]       - [[501st Legion - Legends\|501st Legion]]         - [[Stormtrooper - Legends\|Stormtrooper]]           - [[Clone stormtrooper]] - [[Jedi Order - Legends\|Jedi Order]] (Mentioned only) - [[Ken-Kiba's spice runner gang]] (First mentioned) - [[Order of the Sith Lords]]   - [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]]   - [[Darth - Legends\|Darth]]   - [[Sith Lord - Legends\|Sith Lord]] - [[Miner - Legends\|Miner]] (Mentioned only) - [[Musori's gang]] (First appearance) - [[Sith - Legends\|Sith]] - [[Slaver - Legends\|Slaver]] |
+| - [[Fisher - Legends\|Fisherman]] (Mentioned only) - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Galactic Emperor - Legends\|Galactic Emperor]]   - [[Emperor's Royal Guard - Legends\|Emperor's Royal Guard]]   - [[Imperial Military - Legends\|Imperial Military]]     - [[Commander - Legends\|Commander]]     - [[Imperial Army - Legends\|Imperial Army]]       - [[501st Legion - Legends\|501st Legion]]         - [[Stormtrooper - Legends\|Stormtrooper]]           - [[Clone stormtrooper]] - [[Jedi Order - Legends\|Jedi Order]] (Mentioned only) - [[Ken-Kiba's spice runner gang]] (First mentioned) - [[Order of the Sith Lords]]   - [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]]   - [[Darth - Legends\|Darth]]   - [[Sith Lord - Legends\|Sith Lord]] - [[Miner - Legends\|Miner]] (Mentioned only) - [[Musori's gang]] (First appearance) - [[Sith - Legends\|Sith]] - [[Slaver - Legends\|Slaver]] |
 | --- |
 
 Sentient species
@@ -123,7 +123,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]] - [[Cloud - Legends\|Cloud]] - [[Galactic Credit Standard - Legends\|Credits]] - [[Ionite]] (Mentioned only) - [[Limb - Legends\|Limb]] - [[Mining - Legends\|Mining]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Spice - Legends\|Spice]] (Mentioned only) - [[Steel - Legends\|Steel]] (Mentioned only) - [[Sword law (2)\|Sword law]] (First appearance) |
+| - [[Clothing - Legends\|Clothing]]   - [[Hat - Legends\|Hat]] - [[Cloud - Legends\|Cloud]] - [[Galactic Credit Standard - Legends\|Credits]] - [[Ionite]] (Mentioned only) - [[Limb - Legends\|Limb]] - [[Mining - Legends\|Mining]] - [[Plasma - Legends\|Plasma]] - [[Plastoid - Legends\|Plastoid]] - [[Skylane - Legends\|Skylane]] - [[Spice - Legends\|Spice]] (Mentioned only) - [[Steel - Legends\|Steel]] (Mentioned only) - [[Sword law (2)\|Sword law]] (First appearance) |
 | --- |
 
 ## Notes and references

@@ -3,8 +3,8 @@ title: "List of future products"
 aliases:
   - "Release Dates"
 source: "https://starwars.fandom.com/wiki/List_of_future_products"
-revision: 15909125
-archived: 2026-12-25
+revision: 15910473
+archived: 2026-12-27
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -49,8 +49,8 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | 2027-03-23 | Book | *[[Ahsoka - A Novelization of Season One\|Ahsoka: A Novelization of Season One]]* |
 | 2027-03-23 | Audiobook | [[Ahsoka - A Novelization of Season One (audiobook)\|*Ahsoka: A Novelization of Season One* audiobook]] |
 | 2027-03-23 | Activity Book | *[[Art of Coloring - Star Wars - Starfighter\|Art of Coloring: Star Wars: Starfighter]]* |
-| 2027-03-XX | Comic Book | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] |
-| 2027-03-XX | Comic Book | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] |
+| 2027-03-24 | Comic Book | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] |
+| 2027-03-31 | Comic Book | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] |
 | 2027-04-06 | Book | *[[Twin Crossroads]]* |
 | 2027-04-06 | Audiobook | [[Twin Crossroads (audiobook)\|*Twin Crossroads* audiobook]] |
 | 2027-04-06 | Activity Book | *[[ColorWorld - Star Wars\|ColorWorld: Star Wars]]* |

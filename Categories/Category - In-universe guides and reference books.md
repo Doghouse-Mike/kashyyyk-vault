@@ -14,7 +14,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (47)
+## Pages in this category (48)
 
 - [[A Language Guide to the Galaxy]]
 - [[A Student's History of the Jedi Temple]]
@@ -25,6 +25,7 @@ tags:
 - [[Baobab Archives Compendiums]]
 - [[Basic Dictionary]]
 - [[Catalog of Intelligent Life in the Galaxy]]
+- [[Category - Manuals and instruction guides|Category:Manuals and instruction guides]]
 - [[Easy Ubese Phrase Book]]
 - [[Encyclical on Historical Greatness]]
 - [[Encyclopedia Galactica]]

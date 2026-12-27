@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 7: Outlander, Part 1"
   - "Star Wars: Republic 7: Outlander, Part 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_7"
-revision: 15909435
-archived: 2026-12-25
+revision: 15909683
+archived: 2026-12-27
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"

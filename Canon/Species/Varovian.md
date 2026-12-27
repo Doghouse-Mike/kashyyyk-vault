@@ -1,8 +1,8 @@
 ---
 title: "Varovian"
 source: "https://starwars.fandom.com/wiki/Varovian"
-revision: 15585494
-archived: 2026-12-03
+revision: 15911053
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|species] Varovian
-> ![Varovian-EchosOfFear3|250](https://static.wikia.nocookie.net/starwars/images/8/8d/Varovian-EchosOfFear3.png/revision/latest/scale-to-width-down/800)
+> ![Varovian-THRAEchoesFear3|250](https://static.wikia.nocookie.net/starwars/images/5/50/Varovian-THRAEchoesFear3.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

@@ -1,8 +1,8 @@
 ---
 title: "Lightbringer"
 source: "https://starwars.fandom.com/wiki/Lightbringer"
-revision: 15909027
-archived: 2026-12-25
+revision: 15909653
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pathfinder ships]]"
@@ -19,7 +19,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|starship] Lightbringer
-> ![Lightbringer-SWTHRA-Pathfinders3|250](https://static.wikia.nocookie.net/starwars/images/5/51/Lightbringer-SWTHRA-Pathfinders3.png/revision/latest/scale-to-width-down/800)
+> ![Lightbringer-THRAPathfinders2|250](https://static.wikia.nocookie.net/starwars/images/2/2a/Lightbringer-THRAPathfinders2.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

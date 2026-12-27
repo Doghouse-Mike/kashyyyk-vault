@@ -1,11 +1,12 @@
 ---
 title: "Love on the Rift"
 source: "https://starwars.fandom.com/wiki/Love_on_the_Rift"
-revision: 15537903
-archived: 2026-12-02
+revision: 15910574
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Holodramas]]"
+  - "[[Category - Media]]"
   - "[[Category - Stubs]]"
 type: "Holodrama"
 continuity: "Canon"
@@ -22,7 +23,7 @@ tags:
 > | **General information** | |
 > | Genre | Romance[^OotS-2] |
 
-***Love on the Rift*** was a [[Holodrama]]-series that ran during the [[High Republic Era]]. [[Sylvestri Yarrow]] used to watch it.[^OotS-2]
+***Love on the Rift*** was a [[Holodrama|holodrama]]-series that ran during the [[High Republic Era]]. [[Sylvestri Yarrow]] used to watch it.[^OotS-2]
 
 ## Appearances
 

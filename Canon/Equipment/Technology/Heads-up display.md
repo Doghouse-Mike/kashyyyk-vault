@@ -1,8 +1,8 @@
 ---
 title: "Heads-up display"
 source: "https://starwars.fandom.com/wiki/Heads-up_display"
-revision: 15710153
-archived: 2026-12-02
+revision: 15910533
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications]]"
@@ -61,3 +61,4 @@ The helmets of [[First Order stormtrooper|stormtroopers]] of the [[First Order]]
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%97%E1%83%90%E1%83%95%E1%83%96%E1%83%94_%E1%83%93%E1%83%90%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%92%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_%E1%83%94%E1%83%99%E1%83%A0%E1%83%90%E1%83%9C%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%98%E3%83%83%E3%83%89%EF%BC%9D%E3%82%A2%E3%83%83%E3%83%97%E3%83%BB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%97%E3%83%AC%E3%82%A4)

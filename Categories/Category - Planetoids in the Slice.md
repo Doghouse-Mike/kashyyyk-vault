@@ -16,9 +16,10 @@ This category is for [[Planetoid|planetoids]] located in [[The Slice|the Slice]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (13)
+## Pages in this category (14)
 
 - [[Acilaris]]
+- [[Crseih Station]]
 - [[Iceberg One]]
 - [[Mika (planetoid)]]
 - [[Mol Luxu]]

@@ -1,8 +1,8 @@
 ---
 title: "DX-300 traffic package"
 source: "https://starwars.fandom.com/wiki/DX-300_traffic_package"
-revision: 15908974
-archived: 2026-12-25
+revision: 15910566
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Technology]]"
@@ -30,7 +30,7 @@ The **DX-300 traffic package** was a traffic regulation device that could sugges
 
 ## Behind the scenes
 
-The DX-300 package was mentioned in the [[Knights of the Old Republic 2|second issue]] of the [[Star Wars - Knights of the Old Republic (comic series)|*Knights of the Old Republic*]] [[Star Wars comic books|comic series]][^Knights-2-1] released on [[February 22]], [[2006]].[^DH-5] The author of the comic, [[John Jackson Miller]],[^Knights-2-1] commented on his website that he found it ironic for a traffic accident to occur in the middle of a lecture about a device that handled traffic flow.[^Faraway-Knights-2-4]
+The DX-300 package was mentioned in the [[Knights of the Old Republic 2|second issue]] of the [[Star Wars - Knights of the Old Republic (comic series)|*Knights of the Old Republic*]] [[Star Wars comic books|comic series]][^Knights-2-1] published by [[Dark Horse Comics]] on [[February 22]], [[2006]].[^DH-5] The author of the comic, [[John Jackson Miller]],[^Knights-2-1] commented on his website that he found it ironic for a traffic accident to occur in the middle of a lecture about a device that handled traffic flow.[^Faraway-Knights-2-4]
 
 ## Appearances
 

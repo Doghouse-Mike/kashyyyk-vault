@@ -1,8 +1,8 @@
 ---
 title: "Skavak"
 source: "https://starwars.fandom.com/wiki/Skavak"
-revision: 15908756
-archived: 2026-12-25
+revision: 15910708
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Con artists]]"

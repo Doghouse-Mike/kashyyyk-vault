@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Jedi (Batuu)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Jedi_(Batuu)"
-revision: 15884130
-archived: 2026-12-03
+revision: 15911044
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Unidentified Jedi
-> ![UnidentifiedJedi-THRAP-6|250](https://static.wikia.nocookie.net/starwars/images/e/e0/UnidentifiedJedi-THRAP-6.png/revision/latest/scale-to-width-down/800)
+> ![BatuuJedi-THRAPathfinders6|250](https://static.wikia.nocookie.net/starwars/images/5/56/BatuuJedi-THRAPathfinders6.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

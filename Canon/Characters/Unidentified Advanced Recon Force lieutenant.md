@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Advanced Recon Force lieutenant"
 source: "https://starwars.fandom.com/wiki/Unidentified_Advanced_Recon_Force_lieutenant"
-revision: 15807733
-archived: 2026-12-03
+revision: 15910722
+archived: 2026-12-27
 categories:
   - "[[Category - Advanced Recon Force Scout Troopers]]"
   - "[[Category - Canon articles]]"
@@ -97,3 +97,7 @@ This trooper first appeared in the [[2008]] theatrical animated film, [[Star War
 [^Clone-Troopers-1]: [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers))
 [^TCW-film-2]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
 [^Episode-II-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%9E%E1%83%94%E1%83%AA%E1%83%98%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%AC%E1%83%98%E1%83%9C%E1%83%90%E1%83%95%E1%83%94_%E1%83%AB%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%96%E1%83%95%E1%83%94%E1%83%A0%E1%83%90%E1%83%95_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%AE%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D%E1%83%97%E1%83%90_%E1%83%A3%E1%83%AA%E1%83%9C%E1%83%9D%E1%83%91%E1%83%98_%E1%83%9A%E1%83%94%E1%83%98%E1%83%A2%E1%83%94%E1%83%9C%E1%83%90%E1%83%9C%E1%83%A2%E1%83%98)

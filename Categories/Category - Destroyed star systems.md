@@ -16,11 +16,12 @@ This category is for [[Star system|star systems]] that were destroyed.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (24)
 
 - [[Ariarch system]]
 - [[Carida system - Legends|Carida system/Legends]]
 - [[Cron system]]
+- [[Crseih system - Legends|Crseih system/Legends]]
 - [[Demophon system - Legends|Demophon system/Legends]]
 - [[Denarii system]]
 - [[Din system]]

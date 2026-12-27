@@ -3,8 +3,8 @@ title: "Star Wars Legends Epic Collection: The Menace Revealed Vol. 2"
 aliases:
   - "Star Wars Legends Epic Collection: The Menace Revealed Vol. 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Legends_Epic_Collection:_The_Menace_Revealed_Vol._2"
-revision: 15470047
-archived: 2026-12-03
+revision: 15909724
+archived: 2026-12-27
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Epic Collection]]"
@@ -19,7 +19,7 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
-> | Colorist(s) | • [[David McCaig]]<br>• [[Dan Jackson]]<br>• [[Dave Nestelle\|David Nestelle]]<br>• [[Ronda Pattison]] |
+> | Colorist(s) | • [[David McCaig]]<br>• [[Dan Jackson]]<br>• [[Dave Nestelle]]<br>• [[Ronda Pattison]] |
 > | Cover artist(s) | • Jan Duursema<br>• Dan Jackson |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]] |

@@ -1,8 +1,8 @@
 ---
 title: "Pol"
 source: "https://starwars.fandom.com/wiki/Pol"
-revision: 15770609
-archived: 2026-12-02
+revision: 15909663
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Pol
-> ![Pol-THRAP-1|250](https://static.wikia.nocookie.net/starwars/images/3/34/Pol-THRAP-1.png/revision/latest/scale-to-width-down/800)
+> ![Pol-THRAPathfinders4|250](https://static.wikia.nocookie.net/starwars/images/7/71/Pol-THRAPathfinders4.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

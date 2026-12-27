@@ -1,8 +1,8 @@
 ---
 title: "Temesh"
 source: "https://starwars.fandom.com/wiki/Temesh"
-revision: 15769741
-archived: 2026-12-03
+revision: 15911047
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Temesh
-> ![Temesh-THRAP-1|250](https://static.wikia.nocookie.net/starwars/images/2/2d/Temesh-THRAP-1.png/revision/latest/scale-to-width-down/800)
+> ![Temesh-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/9/9c/Temesh-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

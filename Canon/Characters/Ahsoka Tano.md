@@ -14,8 +14,8 @@ aliases:
   - "Snips"
   - "Sudoku"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Tano"
-revision: 15908584
-archived: 2026-12-25
+revision: 15910597
+archived: 2026-12-27
 categories:
   - "[[Category - Blue Squadron (Galactic Republic) personnel]]"
   - "[[Category - Canon articles]]"
@@ -895,9 +895,18 @@ Skywalker was able to escape the guards with the help of R2 and then freed Tano.
 
 Tano accompanied Amidala to the first ever sanctioned [[Confederate–Republic peace conference|peace conference]] between the Republic and Confederacy. However, the negotiations were interrupted by [[Junior senator]] Lux Bonteri,[^A-Friend-in-Need-78] who Tano had befriended earlier in the war during Amidala and Mina Bonteri's failed peace initiative.[^Heroes-on-Both-Sides-63] Bonteri accused Count Dooku of being responsible for his mother's death, and Tano left the meeting to protect Bonteri from possible retribution. Sneaking aboard a Separatist landing craft, Tano intervened when Dooku ordered Bonteri's execution via hologram. Tano was intent on bringing Bonteri to Coruscant to be granted amnesty, but Bonteri had other plans. Bonteri shocked Tano with a small device, knocking her out and bringing their ship to [[Carlac]] to meet with a group Bonteri promised would help him get his revenge on Dooku.[^A-Friend-in-Need-78]
 
+![Tano battled Death Watch while on Carlac.|300](https://static.wikia.nocookie.net/starwars/images/a/a3/AhsokaTano-Icons2027.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Tano battled Death Watch while on Carlac.
+
+Tano battled Death Watch while on Carlac.
+
 Bonteri made Tano leave her lightsabers on the ship to meet with the group. Tano quickly realized that the group was Death Watch, and told Mandalorian [[Nite Owls|Nite Owl]] [[Bo-Katan Kryze]] that she was Bonteri's betrothed to keep her identity as a Jedi a secret. When Kryze left them both alone before their meeting with Pre Vizsla, Tano learned of Bonteri's plan to convince Death Watch, who recently had a falling out with the Sith Lord, to assassinate Dooku. Tano warned Bonteri that Death Watch still had their own agenda and could not trusted, but Bonteri kissed her to interrupt her as Vizsla arrived. Vizsla forced Tano to work alongside natives that Death Watch used as slave labor. Later, when Death Watch began to pillage and burn a [[Ming Po Town|village]], Tano attempted to fight back but was imprisoned. However, when Vizsla drew the Darksaber, intent on killing Tano, R2, who had been forced to repair Death Watch droids they used for entertainment in a fighting ring, uses a smoke screen as a diversion and slips Tano her lightsabers that he recovered from the ship. Tano acrobatically freed herself and beheaded a group of Mandalorians approaching her before dueling Vizsla. When R2 set the droids on their masters, the three escaped from Vizsla. When Bonteri piloted a speeder back to their ship, Tano defended him from Kryze and the other Mandalorians. After successfully escaping Carlac, Bonteri used an escape pod to avoid being brought to Coruscant, leaving Tano behind.[^A-Friend-in-Need-78]
 
 #### Training Onderon's Rebels
+
+Tano, along with Masters Skywalker, Kenobi, and Captain Rex, was ordered by the Jedi Council to train and assist the [[Onderon rebels|rebels]] of Onderon in their [[Onderonian Civil War|fight]] against the newly installed King [[Sanjay Rash]] and his Confederate occupation forces. There, she met up with rebels' leaders, [[Steela Gerrera]], her brother [[Saw Gerrera|Saw]], and former junior senator Lux Bonteri. Tano, her fellow Jedi, and Rex were successful in teaching the rebels how to fight the battle droids.[^A-War-on-Two-Fronts-79]
 
 ![Ahsoka, Lux, and Steela scouting the Separatist forces.|250](https://static.wikia.nocookie.net/starwars/images/5/58/RebelsInspectGenerator-FR.png/revision/latest/scale-to-width-down/800)
 
@@ -905,8 +914,6 @@ Bonteri made Tano leave her lightsabers on the ship to meet with the group. Tano
 > Ahsoka, Lux, and Steela scouting the Separatist forces.
 
 Ahsoka, Lux, and Steela scouting the Separatist forces.
-
-Tano, along with Masters Skywalker, Kenobi, and Captain Rex was ordered by the Jedi Council to train and assist the [[Onderon rebels|rebels]] of Onderon in their [[Onderonian Civil War|fight]] against the newly installed King [[Sanjay Rash]] and his Confederate occupation forces. There, she met up with rebels' leaders, [[Steela Gerrera]], her brother [[Saw Gerrera|Saw]], and former junior senator Lux Bonteri. Tano, her fellow Jedi, and Rex were successful in teaching the rebels how to fight the battle droids.[^A-War-on-Two-Fronts-79]
 
 After infiltrating [[Iziz]], Tano was left behind to continue acting as liaison between the Rebels and the Jedi while Skywalker, Kenobi, and Rex returned to Republic lines.[^A-War-on-Two-Fronts-79] Even as the Rebels had continued success, public opinion did not think very highly of them. Hoping to change public opinion, the Rebels, Tano, Bonteri and the Gerreras destroyed the power generator to disrupt the battle droid patrols throughout Iziz, and after their victory, Steela was given the title of leader of the Rebels.[^Front-Runners-80] However, the Separatist response to the growing resistance was swift. Dooku sent General Kalani to reinforce their grip on the planet and ordered the former King, [[Ramsis Dendup]], to be executed. Saw went in to attempt to save the King himself, was captured. Tano then assisted Steela in planning a breakout of the two during the public execution. They rescued King Dendup and Saw and fled the city. However, she exposed the Jedi's presence when she had to use the Force during the rescue.[^The-Soft-War-81]
 

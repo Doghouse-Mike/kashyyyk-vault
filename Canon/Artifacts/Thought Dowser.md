@@ -3,8 +3,8 @@ title: "Thought Dowser"
 aliases:
   - "Thought dowser"
 source: "https://starwars.fandom.com/wiki/Thought_Dowser"
-revision: 15066011
-archived: 2026-12-03
+revision: 15911002
+archived: 2026-12-27
 categories:
   - "[[Category - Ascendant]]"
   - "[[Category - Canon articles]]"

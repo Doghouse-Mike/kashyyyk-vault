@@ -1,16 +1,24 @@
 ---
 title: "Optimization Strand"
 source: "https://starwars.fandom.com/wiki/Optimization_Strand"
-revision: 15908922
-archived: 2026-12-25
+revision: 15909825
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Intelligence organizations]]"
+affiliation:
+  - "[[Whisper Network]]"
 continuity: "Canon"
 kind: "Organizations"
 tags:
   - fandom/starwars
 ---
+> [!infobox|group] Optimization Strand
+> | | |
+> |---|---|
+> | **Other information** | |
+> | Affiliation | [[Whisper Network]][^Smugglers-Guide-1] |
+
 The **Optimization Strand** was a group within the [[Whisper Network]]. [[Prima Wessex]] was one member.[^Smugglers-Guide-1]
 
 ## Behind the scenes

@@ -1,8 +1,8 @@
 ---
 title: "TB-2"
 source: "https://starwars.fandom.com/wiki/TB-2"
-revision: 15720749
-archived: 2026-12-03
+revision: 15910691
+archived: 2026-12-27
 categories:
   - "[[Category - 2-1B surgical droids]]"
   - "[[Category - Canon articles]]"
@@ -84,4 +84,5 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/TB-2)
 - [français](https://starwars.fandom.com/fr/wiki/TB-2)
+- [ქართული](https://starwars.fandom.com/ka/wiki/TB-2)
 - [日本語](https://starwars.fandom.com/ja/wiki/TB-2)

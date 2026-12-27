@@ -1,8 +1,8 @@
 ---
 title: "Iza"
 source: "https://starwars.fandom.com/wiki/Iza"
-revision: 15813655
-archived: 2026-12-02
+revision: 15911038
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications engineers]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Iza
-> ![Pathfinders4Pantoran|250](https://static.wikia.nocookie.net/starwars/images/6/65/Pathfinders4Pantoran.png/revision/latest/scale-to-width-down/800)
+> ![Iza-THRAPathfinders4|250](https://static.wikia.nocookie.net/starwars/images/3/38/Iza-THRAPathfinders4.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

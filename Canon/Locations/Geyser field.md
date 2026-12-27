@@ -1,8 +1,8 @@
 ---
 title: "Geyser field"
 source: "https://starwars.fandom.com/wiki/Geyser_field"
-revision: 15709430
-archived: 2026-12-02
+revision: 15909761
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Tenoo locations]]"
@@ -21,7 +21,7 @@ tags:
 > | Type | [[Geyser]] field[^Nash-s-Race-Day-1] |
 > | Location | A [[Unidentified river (Tenoo)\|river]], [[Tenoo]][^Nash-s-Race-Day-1] |
 
-The **Geyser field** was a location in the [[Unidentified river (Tenoo)|river]] around the town of [[Kublop Springs]], on the [[Planet|planet]] [[Tenoo]], filled with [[Geyser|geysers]]. The [[Kublop Classic]]'s final stage took place in the Geyser field.[^Nash-s-Race-Day-1]
+The **geyser field** was a location in the [[Unidentified river (Tenoo)|river]] around the town of [[Kublop Springs]], on the [[Planet|planet]] [[Tenoo]], filled with [[Geyser|geysers]]. The [[Kublop Classic]]'s final stage took place in the Geyser field.[^Nash-s-Race-Day-1]
 
 ## Appearances
 

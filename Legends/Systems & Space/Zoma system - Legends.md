@@ -3,8 +3,8 @@ title: "Zoma system/Legends"
 aliases:
   - "Zoma system/Legends"
 source: "https://starwars.fandom.com/wiki/Zoma_system/Legends"
-revision: 15781816
-archived: 2026-12-03
+revision: 15910109
+archived: 2026-12-27
 categories:
   - "[[Category - Hunnoverrs sector locations]]"
   - "[[Category - Legends articles]]"
@@ -43,13 +43,13 @@ The **Zoma system** was a [[Star system - Legends|star system]] in the [[Outer R
 
 ## Appearances
 
-- *[[Rebel Force - Renegade|Rebel Force: Renegade]]* (First appearance)
+- *[[Rebel Force - Renegade|Rebel Force: Renegade]]* (First [[Canon|canonical]] appearance)
 
 ### Non-canon appearances
 
 - ![ChallengeLogo|52](https://static.wikia.nocookie.net/starwars/images/a/aa/ChallengeLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] (First mentioned) ([[List of unlicensed sources|Unlicensed]])
+   "[[Limping Lady (article)|Limping Lady]]" — [[Challenge 64|*Challenge* 64]] ([[List of unlicensed sources|Unlicensed]]) (First appearance)
 
 ## Sources
 

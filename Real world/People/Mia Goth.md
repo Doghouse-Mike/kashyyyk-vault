@@ -1,8 +1,8 @@
 ---
 title: "Mia Goth"
 source: "https://starwars.fandom.com/wiki/Mia_Goth"
-revision: 15884122
-archived: 2026-12-02
+revision: 15910629
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - Starfighter actors]]"
 kind: "People"
@@ -37,7 +37,7 @@ tags:
 
 ## Notes and references
 
-[^Fangoria-1]: [Mia Goth Biography](https://www.fangoria.com/people/mia-goth/) on *[Fangoria](https://en.wikipedia.org/wiki/Fangoria)* ([backup link](https://web.archive.org/web/20241123090217/https://www.fangoria.com/people/mia-goth/))
+[^Fangoria-1]: [Mia Goth Biography](https://www.fangoria.com/people/mia-goth/) on [*Fangoria*](https://en.wikipedia.org/wiki/Fangoria) ([backup link](https://web.archive.org/web/20241123090217/https://www.fangoria.com/people/mia-goth/))
 [^Announcement-2]: [Lucasfilm Announces Casting for *Star Wars: Starfighter*](https://www.starwars.com/news/star-wars-starfighter-cast) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250828172827/https://www.starwars.com/news/star-wars-starfighter-cast))
 
 ## External links

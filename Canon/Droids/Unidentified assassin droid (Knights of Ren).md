@@ -1,8 +1,8 @@
 ---
 title: "Unidentified assassin droid (Knights of Ren)"
 source: "https://starwars.fandom.com/wiki/Unidentified_assassin_droid_(Knights_of_Ren)"
-revision: 15884880
-archived: 2026-12-03
+revision: 15909949
+archived: 2026-12-27
 categories:
   - "[[Category - Assassin droids]]"
   - "[[Category - Canon articles]]"

@@ -19,8 +19,8 @@ aliases:
   - "Sidious"
   - "Supreme Chancellor Palpatine"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious"
-revision: 15906293
-archived: 2026-12-21
+revision: 15910262
+archived: 2026-12-27
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Blind individuals]]"
@@ -714,6 +714,13 @@ The trio, however, crash-landed onto Christophsis under Republic pursuit, with t
 ### Subverting the Republic
 
 #### Most powerful chancellor in centuries
+
+![Palpatine manipulated people and situations to consolidate his power.|300](https://static.wikia.nocookie.net/starwars/images/4/45/ChancellorPalpatineShowcase-SoP.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Palpatine manipulated people and situations to consolidate his power.
+
+Palpatine manipulated people and situations to consolidate his power.
 
 As per his plans to use the Clone Wars as an excuse to consolidate[^The-End-of-the-Beginning-133] and centralize[^CotR-134] his political power[^The-End-of-the-Beginning-133] to make way for his reign as Emperor,[^Episode-III-12] Palpatine had become the most powerful Supreme Chancellor since the days of the [[Ruusan Reformations]] by the end of the conflict.[^CotR-134] Using the war effort as his excuse, Palpatine had the [[Galactic Constitution]] amended multiple times during the conflict.[^The-Rebel-Files-135] One constitutional amendment known as the [[Reflex Amendment]] granted him near-absolute power over military affairs, thereby allowing him to bypass the Senate in such decisions.[^CotR-134] Towards the end of the war,[^OF84-136] Palpatine passed[^The-Rebel-Files-135] a constitutional amendment[^OF84-136] known as the [[Sector Governance Decree]].[^The-Rebel-Files-135]
 

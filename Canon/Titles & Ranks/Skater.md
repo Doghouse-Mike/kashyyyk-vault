@@ -1,8 +1,8 @@
 ---
 title: "Skater"
 source: "https://starwars.fandom.com/wiki/Skater"
-revision: 15898926
-archived: 2026-12-21
+revision: 15910822
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -16,7 +16,7 @@ A **skater** was a descriptor that could be used to refer to certain people. [[B
 
 ## Behind the scenes
 
-Skaters were mentioned in *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*, written by [[Daniel Wallace]] and published in [[2018]].[^Smugglers-Guide-1]
+Skaters were mentioned in *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*, a reference book written by [[Daniel Wallace]] and published in [[2018]].[^Smugglers-Guide-1]
 
 ## Sources
 

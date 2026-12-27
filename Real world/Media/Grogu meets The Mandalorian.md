@@ -4,8 +4,8 @@ aliases:
   - "Episode 15"
   - "Episode 15 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_meets_The_Mandalorian"
-revision: 15909212
-archived: 2026-12-25
+revision: 15909618
+archived: 2026-12-27
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -33,6 +33,10 @@ tags:
 ## Official description
 
 *It's the beginning of a wonderful friendship! When Mando received his mission to capture a mysterious target, he never expected it to be the adorable Grogu.*[^YouTube-3]
+
+## Plot summary
+
+[[Din Djarin]] opens [[Din Grogu]]'s [[Hover pram|hover pram]], finding the baby [[Alien|alien]] to be under a blanket. Grogu pulls the blanket down, and looks at Djarin. The [[Mandalorian]] then reaches his index finger out, and Grogu reciprocates the gesture.
 
 ## Appearances
 

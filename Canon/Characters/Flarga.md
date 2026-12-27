@@ -3,8 +3,8 @@ title: "Flarga"
 aliases:
   - "Flarga the Flatulent"
 source: "https://starwars.fandom.com/wiki/Flarga"
-revision: 15909297
-archived: 2026-12-25
+revision: 15909935
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"

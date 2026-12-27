@@ -3,10 +3,10 @@ title: "To-Ba"
 aliases:
   - "Que-Dama's gambling hall"
 source: "https://starwars.fandom.com/wiki/To-Ba"
-revision: 15687169
-archived: 2026-12-03
+revision: 15910286
+archived: 2026-12-27
 categories:
-  - "[[Category - Gaming]]"
+  - "[[Category - Casinos]]"
   - "[[Category - Non-canon articles]]"
   - "[[Category - Stubs]]"
 affiliation:

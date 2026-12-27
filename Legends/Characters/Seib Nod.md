@@ -4,8 +4,8 @@ aliases:
   - "Nob Seib"
   - "Seib Nob"
 source: "https://starwars.fandom.com/wiki/Seib_Nod"
-revision: 15909447
-archived: 2026-12-25
+revision: 15910030
+archived: 2026-12-27
 categories:
   - "[[Category - Females]]"
   - "[[Category - Gamblers]]"
@@ -92,7 +92,7 @@ The character's story was later fleshed out by [[Captain Yossarian|Benjamin Chri
 - [[Image Attack]]: [Ladies of the Outlander](https://web.archive.org/web/20080223074225/https://www.starwars.com/episode-ii/explore/attack/2002/06/imageattack20020621.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/explore/attack/2002/06/imageattack20020621.html) is defunct)
 - [[The Official Star Wars Fact File 44|*The Official Star Wars Fact File* 44]] COR 21-22: Coruscant – Outlander Club (Picture only)
 - [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette (First identified as Seib Nod)
-- [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
@@ -116,7 +116,7 @@ The character's story was later fleshed out by [[Captain Yossarian|Benjamin Chri
 
 [^db-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Nod, Seib](https://web.archive.org/web/20110410123215/http://starwars.com/databank/character/seibnod/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/seibnod/index.html) is defunct)
 [^TEA-2]: *[[The Essential Atlas]]*
-[^Calendar-3]: [[Star Wars - Characters, Creatures, and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+[^Calendar-3]: [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 [^Rogues-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Rogues Gallery (department)|Rogues Gallery: A Night at the Outlander Club]]" — [[Star Wars Insider 136|*Star Wars Insider* 136]]
 [^aotc-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^date-6]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] to [[22 BBY - Legends|22 BBY]].

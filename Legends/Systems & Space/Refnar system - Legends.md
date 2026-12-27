@@ -3,8 +3,8 @@ title: "Refnar system/Legends"
 aliases:
   - "Refnar system/Legends"
 source: "https://starwars.fandom.com/wiki/Refnar_system/Legends"
-revision: 15111821
-archived: 2026-12-02
+revision: 15910028
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-6]]"
@@ -26,6 +26,8 @@ tags:
 **Other version:** [[Refnar system|Canon]]
 
 > [!infobox|astro] Refnar system
+> ![Refnar-TEA|250](https://static.wikia.nocookie.net/starwars/images/0/0e/Refnar-TEA.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -38,8 +40,9 @@ The **Refnar system** was a [[Star system - Legends|system]] in the [[Pakuuni se
 
 ## Sources
 
-- *[[The Essential Atlas]]*
+- *[[The Essential Atlas]]* (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
 
 ## Notes and references
 

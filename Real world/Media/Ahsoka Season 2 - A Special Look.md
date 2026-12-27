@@ -3,8 +3,8 @@ title: "Ahsoka Season 2: A Special Look"
 aliases:
   - "Ahsoka Season 2: A Special Look"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Season_2:_A_Special_Look"
-revision: 15907935
-archived: 2026-12-25
+revision: 15910605
+archived: 2026-12-27
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -21,10 +21,10 @@ tags:
 > |---|---|
 > | **Publication information** | |
 > | Network(s) | [[Disney+]][^Disney--1] |
-> | Release date | [[December 21]], [[2026]][^Fantha-Tracks-2] |
+> | Release date | [[December 21]], [[2026]][^SW-2] |
 > | Run time | 5 minutes |
 
-***Ahsoka Season 2: A Special Look*** is a special documentary for the [[Ahsoka Season 2|second season]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.[^Disney--1] It released on [[Disney+]] on [[December 21]], [[2026]].[^Fantha-Tracks-2]
+***Ahsoka Season 2: A Special Look*** is a special documentary for the [[Ahsoka Season 2|second season]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*.[^Disney--1] It released on [[Disney+]] on [[December 21]], [[2026]].[^SW-2]
 
 ## Official description
 
@@ -43,10 +43,14 @@ Characters
 | - [[Lokan]] - [[Lokan's apprentice]] (First mentioned) - [[Anakin Skywalker]] - [[Ahsoka Tano]] |
 | --- |
 
+## Sources
+
+- [More Ways to Watch *Star Wars: Ahsoka* Season 1](https://www.starwars.com/news/ahsoka-special-look) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261223113815/https://www.starwars.com/news/ahsoka-special-look))
+
 ## Notes and references
 
 [^Disney--1]: [Ahsoka Season 2 | A Special Look](https://www.disneyplus.com/browse/entity-c3f39d3a-5116-469d-8dee-660b305e6d57) on [[Disney+]] ([backup link](https://web.archive.org/web/20261221170112/https://www.disneyplus.com/browse/entity-c3f39d3a-5116-469d-8dee-660b305e6d57))
-[^Fantha-Tracks-2]: [Ahsoka Season 2 | A Special Look: Sneak peek now on Disney Plus](https://www.fanthatracks.com/news/film-music-tv/ahsoka-season-2-a-special-look-sneak-peek-now-on-disney-plus) on [Fantha Tracks](https://fanthatracks.com) ([backup link](https://web.archive.org/web/20261221165711/https://www.fanthatracks.com/news/film-music-tv/ahsoka-season-2-a-special-look-sneak-peek-now-on-disney-plus))
+[^SW-2]: [More Ways to Watch *Star Wars: Ahsoka* Season 1](https://www.starwars.com/news/ahsoka-special-look) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261223113815/https://www.starwars.com/news/ahsoka-special-look))
 
 ## External links
 

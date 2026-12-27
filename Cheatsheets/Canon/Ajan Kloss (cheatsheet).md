@@ -54,6 +54,7 @@ tags:
 > **Sector:** [[Cademimu sector]]  
 > **System:** [[Ajara system]]  
 > **Orbits:** [[Ajara]]  
+> **Moons:** 2  
 
 > [!note] World
 > **Class:** Terrestrial  

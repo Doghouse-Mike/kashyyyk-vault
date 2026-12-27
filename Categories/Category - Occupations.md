@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (154)
+## Pages in this category (155)
 
 - [[Adjunct]]
 - [[Advisor - Legends|Advisor/Legends]]
@@ -145,6 +145,7 @@ In other languages
 - [[Quarantine inspector]]
 - [[Quartz philosopher]]
 - [[Rainman]]
+- [[Reactor tender]]
 - [[Roustabout]]
 - [[Sabersmith]]
 - [[Scantech]]

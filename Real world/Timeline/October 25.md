@@ -3,8 +3,8 @@ title: "October 25"
 aliases:
   - "Oct 25"
 source: "https://starwars.fandom.com/wiki/October_25"
-revision: 15884125
-archived: 2026-12-02
+revision: 15910631
+archived: 2026-12-27
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -41,7 +41,7 @@ tags:
 
 ## Notes and references
 
-[^Mia-Goth-1]: [Mia Goth Biography](https://www.fangoria.com/people/mia-goth/) on *[Fangoria](https://en.wikipedia.org/wiki/Fangoria)* ([backup link](https://web.archive.org/web/20241123090217/https://www.fangoria.com/people/mia-goth/))
+[^Mia-Goth-1]: [Mia Goth Biography](https://www.fangoria.com/people/mia-goth/) on [*Fangoria*](https://en.wikipedia.org/wiki/Fangoria) ([backup link](https://web.archive.org/web/20241123090217/https://www.fangoria.com/people/mia-goth/))
 [^Eric-Bauza-2]: [Eric Bauza, Emmy Award-Winning Looney Tunes Voice Actor, Dies at 46](https://variety.com/2026/film/people-news/eric-bauza-dead-looney-tunes-voice-actor-1236930931) by Payton Turkeltaub on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) (**October 25**, [[2026]]) ([backup link](https://web.archive.org/web/20261026070225/https://variety.com/2026/film/people-news/eric-bauza-dead-looney-tunes-voice-actor-1236930931))
 
 ## External links

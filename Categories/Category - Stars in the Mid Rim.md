@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (70)
+## Pages in this category (71)
 
 - [[Al'Har]]
 - [[Aleen (star)]]
@@ -68,6 +68,7 @@ In other languages
 - [[Naboo (star)]]
 - [[Naboo (star) - Legends|Naboo (star)/Legends]]
 - [[Noveron]]
+- [[Omiddelon system's star]]
 - [[Opiteihr]]
 - [[Orell]]
 - [[Ottega (star)]]

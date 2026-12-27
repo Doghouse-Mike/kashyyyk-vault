@@ -1,8 +1,8 @@
 ---
 title: "Fulcrum"
 source: "https://starwars.fandom.com/wiki/Fulcrum"
-revision: 15709099
-archived: 2026-12-02
+revision: 15910922
+archived: 2026-12-27
 categories:
   - "[[Category - Aliases, nicknames, and pseudonyms]]"
   - "[[Category - Alliance to Restore the Republic ranks]]"
@@ -118,6 +118,13 @@ Kallus later used his Fulcrum pseudonym to aid the Phoenix rebels by leaking int
 
 Afterwards, Thrawn and [[Governor]] [[Arihnda Pryce]] intercepted one of Kallus' Fulcrum transmissions and realized that Fulcrum was the code name of the mole in the [[Lothal sector]] command staff. They monitored his next transmission to learn his identity. Because only a highly-ranked Imperial could access the classified information Kallus sent in the transmission, they realized that the Fulcrum in the Lothal [[Sector|sector]] was not only a spy for the rebel network, but also a traitor to the Empire as well, and solicited the help of the head of the ISB [[Colonel]] [[Wullf Yularen]] in hunting down and identifying Fulcrum by screening staff from [[Imperial Sector Command|Sector Command]]. Thrawn and Yularen believed that the spy was an [[Imperial officer]] who was highly placed enough to have had access to classified information, and low enough to send his transmissions to the rebel network without the Empire's knowledge. After learning that Thrawn was monitoring Fulcrum's transmissions, the Spectres mounted a [[Rescue of Alexsandr Kallus|mission]] to rescue Kallus. During the course of the mission, the rebels also deleted [[Atollon]] from Thrawn's star chart. Kallus managed to stall the investigation by implicating [[Lieutenant]] [[Yogar Lyste]] as Fulcrum. However, Thrawn privately deduced that Kallus was actually Fulcrum because he had concealed the arrest of Bridger. The Grand Admiral decided to keep this secret, as he felt that Kallus would be more useful as a spy than he ever was when he was still loyal.[^TIE-21]
 
+![Thrawn catches Kallus in the act of warning the Rebellion.|250](https://static.wikia.nocookie.net/starwars/images/b/b3/TransmissionJamming-ALT.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Thrawn catches Kallus in the act of warning the Rebellion.
+
+Thrawn catches Kallus in the act of warning the Rebellion.
+
 On the eve of Phoenix Cell's long-planned attack on Lothal's Imperial [[Factory|factories]], Thrawn arrived on the planet to warn Pryce of the impending attack. Kallus, who was not invited to the meeting, used a [[MSE-6 series repair droid|mouse droid]] to spy on Thrawn from the ventilation system. At the meeting, Thrawn informed Pryce, [[Admiral]] [[Kassius Konstantine]] and Tarkin, who was attending by hologram, of the impending attack and that Phoenix Squadron was being reinforced by the [[Massassi Group|fleet]] of [[General]] [[Jan Dodonna]]. Via the [[Mouse|mouse]] droid, Kallus overheard everything, and set out for an [[LothalNet comm tower E-272|old communications tower]] outside of [[Capital City|Lothal City]]. When he tried to transmit a message, he found that his signal was being blocked, and was shortly ambushed by Thrawn. Kallus managed to destroy the Grand Admiral's jammer, letting the partial message be sent, before Thrawn and his [[Death trooper|death troopers]] arrested him. Thrawn explained to Kallus that the rogue agent's message was the final piece of the puzzle he needed to locate the rebel base, as its trajectory intersected with that of Dodonna's [[Fleet|fleet]]. The art of the ancient people of the Lothal sector showed a star system at those coordinates, which was not on Imperial charts.[^Zero-Hour-22]
 
 ![Kallus was held captive by Thrawn during the assault on Atollon.|250](https://static.wikia.nocookie.net/starwars/images/a/a6/KallusCaptured-ZHp1.png/revision/latest/scale-to-width-down/800)
@@ -185,4 +192,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Fulcrum)
 
 - Related categories:
-- Fulcrum
+- [[Category - Fulcrum|Fulcrum]]

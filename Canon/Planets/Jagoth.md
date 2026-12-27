@@ -1,8 +1,8 @@
 ---
 title: "Jagoth"
 source: "https://starwars.fandom.com/wiki/Jagoth"
-revision: 15692204
-archived: 2026-12-02
+revision: 15911049
+archived: 2026-12-27
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Canon articles]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Jagoth
-> ![Jagoth|250](https://static.wikia.nocookie.net/starwars/images/5/56/Jagoth.png/revision/latest/scale-to-width-down/800)
+> ![Jagoth-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/0/0e/Jagoth-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -27,9 +27,9 @@ tags:
 > | System | [[Jagoth system]][^Pathfinders-1-1] |
 > | **Societal information** | |
 > | Major cities | A city[^Pathfinders-1-1] |
-> | Affiliation | Jagoth Dominion[^Pathfinders-1-1] |
+> | Affiliation | Jagothian Dominion[^Pathfinders-1-1] |
 
-**Jagoth** was an astronomical object located far from the borders of the [[Galactic Republic]], in the [[Outer Rim Territories]].[^Pathfinders-1-1] Around [[362 BBY]],[^Date-2] a team of [[Republic Pathfinder|Republic Pathfinders]] led by [[Jedi Master]] [[Temesh]] traveled to Jagoth to investigate the death of [[Jedi Master]] [[Atticus Cale]]. It was governed by the Jagoth Dominion.[^Pathfinders-1-1]
+**Jagoth** was an astronomical object located far from the borders of the [[Galactic Republic]], in the [[Outer Rim Territories]].[^Pathfinders-1-1] Around [[362 BBY]],[^Date-2] a team of [[Republic Pathfinder|Republic Pathfinders]] led by [[Jedi Master]] [[Temesh]] traveled to Jagoth to investigate the death of [[Jedi Master]] [[Atticus Cale]]. It was governed by the Jagothian Dominion.[^Pathfinders-1-1]
 
 ## Appearances
 

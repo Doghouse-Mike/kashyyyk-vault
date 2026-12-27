@@ -13,8 +13,8 @@ aliases:
   - "Transfer essence"
   - "Transfer life"
 source: "https://starwars.fandom.com/wiki/Essence_transfer"
-revision: 15828030
-archived: 2026-12-02
+revision: 15910838
+archived: 2026-12-27
 categories:
   - "[[Category - Alter powers]]"
   - "[[Category - Control powers]]"
@@ -24,6 +24,9 @@ categories:
 counterpart: "[[Transference]]"
 affiliation:
   - "[[Sith - Legends]]"
+  - "[[Order of the Sith Lords]]"
+  - "[[Galactic Empire - Legends]]"
+  - "[[Dark Empire]]"
 purpose:
   - "Moving one’s spirit into another living person or an inert clone to cheat death"
 continuity: "Legends"
@@ -44,7 +47,7 @@ tags:
 > | Area | [[Force power - Legends#Control\|Control]], [[Force power - Legends#Sense\|Sense]], and [[Force power - Legends#Alter\|Alter]][^DESB-2] |
 > | Purpose | Moving one’s spirit into another living person[^DOE-7] or an inert[^DESB-2] clone to cheat death[^DE2-6] |
 > | **Historical information** | |
-> | Affiliation | [[Sith - Legends\|Sith]][^DOE-7] |
+> | Affiliation | • [[Sith - Legends\|Sith]][^DOE-7]<br>• [[Order of the Sith Lords]][^DE2-6]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^DE2-6]<br>• [[Dark Empire]][^DE2-6] |
 
 > "*Essence transfer is the secret of eternal life. The physical body will always weaken and fail, yet it is nothing but a shell or vessel. When it is time, it is possible to transfer your consciousness—your spirit—into a new vessel…*"
 >

@@ -3,8 +3,8 @@ title: "Evader-GT ion drive"
 aliases:
   - "Evader-GT ion drive"
 source: "https://starwars.fandom.com/wiki/Evader-GT_ion_drive"
-revision: 15035749
-archived: 2026-12-02
+revision: 15910534
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"
@@ -47,3 +47,7 @@ The Evader-GT ion drive was first mentioned in the new *[[Star Wars]]* [[Canon|c
 [^NoDisintegrations-1]: [[No Disintegrations (Fantasy Flight Games)|*No Disintegrations*]]
 [^A-Fistful-of-Credits-2]: [A Fistful of Credits](https://web.archive.org/web/20180828203010/https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) is obsolete)
 [^GG6-3]: [[Galaxy Guide 6 - Tramp Freighters (Second Edition)|*Galaxy Guide 6: Tramp Freighters*, Second Edition]]
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A4%E3%83%B4%E3%82%A7%E3%82%A4%E3%83%80%E3%83%BCGT%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%BB%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96)

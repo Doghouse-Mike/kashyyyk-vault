@@ -1,8 +1,8 @@
 ---
 title: "Yoda 3"
 source: "https://starwars.fandom.com/wiki/Yoda_3"
-revision: 15805073
-archived: 2026-12-03
+revision: 15910760
+archived: 2026-12-27
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -116,7 +116,7 @@ Locations
 
 Organizations and titles
 
-| - [[Galactic Empire]] (Mentioned only; in the opening crawl) - [[Galactic Republic]] (Indirect mention only) (In flashback(s))   - [[Environmental team]] (First mentioned) (In flashback(s))   - [[Supreme Chancellor]] (Mentioned only) (In flashback(s)) - [[Jedi Order]]   - [[Grand Master]] (In flashback(s))   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only; in the opening crawl)   - [[Jedi Master]] |
+| - [[Galactic Empire]] (Mentioned only; in the opening crawl) - [[Galactic Republic]] (Indirect mention only) (In flashback(s))   - [[Environmental science team\|Environmental team]] (First mentioned) (In flashback(s))   - [[Supreme Chancellor]] (Mentioned only) (In flashback(s)) - [[Jedi Order]]   - [[Grand Master]] (In flashback(s))   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only; in the opening crawl)   - [[Jedi Master]] |
 | --- |
 
 Sentient species

@@ -1,8 +1,8 @@
 ---
 title: "The Nova Crystal"
 source: "https://starwars.fandom.com/wiki/The_Nova_Crystal"
-revision: 15835234
-archived: 2026-12-03
+revision: 15910647
+archived: 2026-12-27
 categories:
   - "[[Category - 2000 miscellaneous releases]]"
   - "[[Category - Game Trade Magazine adventures]]"
@@ -87,5 +87,7 @@ Miscellanea
 
 | - [[Nova Crystal]] |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[Game Trade Magazine 10|*Game Trade Magazine* 10]]

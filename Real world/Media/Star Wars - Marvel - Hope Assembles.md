@@ -4,8 +4,8 @@ aliases:
   - "Star Wars/Marvel: Hope Assembles"
   - "Hope Assembles"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles"
-revision: 15908410
-archived: 2026-12-25
+revision: 15909916
+archived: 2026-12-27
 categories:
   - "[[Category - Future comics]]"
   - "[[Category - Marvel Comics comic miniseries]]"
@@ -47,7 +47,7 @@ Full five-part connecting cover
 | --- | --- | --- | --- |
 | 1 | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | [[January 13]], [[2027]][^Issue-1-3] |
 | 2 | [[Star Wars - Marvel - Hope Assembles 2\|*Star Wars/Marvel: Hope Assembles* 2]] | [[February 17]], 2027[^Issue-2-6] |
-| 3 | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] | [[March]] 2027[^EW-4] |
+| 3 | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] | [[March 24]], 2027[^Issue-3-7] |
 | 4 | [[Star Wars - Marvel - Hope Assembles 4\|*Star Wars/Marvel: Hope Assembles* 4]] | [[April]] 2027[^EW-4] |
 | 5 | [[Star Wars - Marvel - Hope Assembles 5\|*Star Wars/Marvel: Hope Assembles* 5]] | [[May]] 2027[^EW-4] |
 | 6 | [[Star Wars - Marvel - Hope Assembles 6\|*Star Wars/Marvel: Hope Assembles* 6]] | [[June]] 2027[^Announcement-1] |
@@ -68,6 +68,7 @@ Full five-part connecting cover
 [^EW-4]: [Star Wars and Marvel set first-ever crossover with Kevin Smith-penned comic event: See the cover (exclusive)](https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318) by Nick Romano on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[August 11]], [[2026]]) ([backup link](https://web.archive.org/web/20260811162856/https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318))
 [^SW-2015-5]: [Disney's Lucasfilm and Marvel Entertainment Join Forces to Publish *Star Wars* Comics and Graphic Novels](https://www.starwars.com/news/lucasfilm-and-marvel-join-forces-to-publish-star-wars-comics-and-graphic-novels) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910031541/https://www.starwars.com/news/lucasfilm-and-marvel-join-forces-to-publish-star-wars-comics-and-graphic-novels))
 [^Issue-2-6]: [Full February 2027 Marvel Comics solicitations: Magneto's end, Hulk's infernal war, and Avengers vs. Darth Vader](https://aiptcomics.com/2026/11/19/full-february-2027-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20261120013608/https://aiptcomics.com/2026/11/19/full-february-2027-marvel-comics-solicitations/))
+[^Issue-3-7]: [Full March 2027 Marvel Comics solicitations: Daredevil #700, Indiana Jones returns, and more](https://aiptcomics.com/2026/12/23/full-march-2027-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20261225192459/https://aiptcomics.com/2026/12/23/full-march-2027-marvel-comics-solicitations/))
 
 ## External links
 

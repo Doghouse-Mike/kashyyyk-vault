@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (360)
+## Pages in this category (361)
 
 - [[2021 Topps Star Wars Bounty Hunters]]
 - [[2021 Topps Star Wars Masterwork]]
@@ -249,6 +249,7 @@ In other languages
 - [[Star Wars Pinball]]
 - [[Star Wars Rebels (trade paperback)]]
 - [[Star Wars Villainous - Power of the Dark Side|Star Wars Villainous: Power of the Dark Side]]
+- [[Star Wars Villainous - Scum and Villainy|Star Wars Villainous: Scum and Villainy]]
 - [[Star Wars Vol. 4 - Crimson Reign|Star Wars Vol. 4: Crimson Reign]]
 - [[Star Wars - Batuu Bounty Hunters|Star Wars: Batuu Bounty Hunters]]
 - [[Star Wars - Be More Obi-Wan|Star Wars: Be More Obi-Wan]]

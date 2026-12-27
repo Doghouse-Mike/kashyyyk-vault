@@ -8,8 +8,8 @@ aliases:
   - "Munto Cordu"
   - "Muntro Codur"
 source: "https://starwars.fandom.com/wiki/Munto_Codru/Legends"
-revision: 15780953
-archived: 2026-12-02
+revision: 15909814
+archived: 2026-12-27
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Darth Krayt's Galactic Empire planets]]"
@@ -83,7 +83,7 @@ tags:
 > | Sector | [[Pakuuni sector - Legends\|Pakuuni sector]][^Star-Wars-The-Essential-Atlas-Online-Companion-2] |
 > | System | [[Codru system\|Munto Codru system]] |
 > | Grid square | T-6[^TEA-3] |
-> | Suns | 1: Codru |
+> | Suns | 1 |
 > | Moons | 1[^LECG-1] |
 > | Trade routes | [[Overic Griplink - Legends\|Overic Griplink]][^TEA-3] |
 > | Rotation period | 26 [[Standard hour - Legends\|standard hours]][^LECG-1] |
@@ -137,10 +137,6 @@ The *[[Star Wars Roleplaying Game Revised Core Rulebook]]* mistakenly refers to 
 
 ## Appearances
 
-![A female Codru-Ji|180](https://static.wikia.nocookie.net/starwars/images/8/84/Codru-Ji_female_LECG.jpg/revision/latest/scale-to-width-down/800)
-
-A female Codru-Ji
-
 - *[[The Clone Wars - Wild Space|The Clone Wars: Wild Space]]* (and [[The Clone Wars - Wild Space (audiobook)|audiobook]])
 - [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
 - *[[The Crystal Star]]* (First appearance)
@@ -148,22 +144,8 @@ A female Codru-Ji
 
 ## Sources
 
-- *[[The Essential Guide to Characters]]* (as Muntro Codur)
-- *[[Star Wars Gamemaster Screen, Revised]]*
-- [[Star Wars - Rebellion - Prima's Official Strategy Guide|*Star Wars: Rebellion*: Prima's Official Strategy Guide]] (as Munto Codro)
-- *[[Star Wars Encyclopedia]]*
-- *[[The Essential Guide to Planets and Moons]]*
-- [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
-- [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
-- *[[The New Essential Guide to Characters]]*
-- *[[Star Wars Roleplaying Game Revised Core Rulebook]]* (as Montu Cordu)
-- *[[Ultimate Alien Anthology]]*
-- *[[The Complete Star Wars Encyclopedia]]*
-- *[[Legacy Era Campaign Guide]]*
-- *[[The Essential Atlas]]*
-- *[[The Essential Reader's Companion]]*
-- [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+| ![A female Codru-Ji|180](https://static.wikia.nocookie.net/starwars/images/8/84/Codru-Ji_female_LECG.jpg/revision/latest/scale-to-width-down/800)   A female Codru-Ji   - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)     "[[A Book Excerpt\|A Book Excerpt: *The Crystal Star*]]" — [[Star Wars Galaxy Magazine 1\|*Star Wars Galaxy Magazine* 1]] (First mentioned) - *[[The Essential Guide to Characters]]* (as Muntro Codur) - *[[Star Wars Gamemaster Screen, Revised]]* - [[Star Wars - Rebellion - Prima's Official Strategy Guide\|*Star Wars: Rebellion*: Prima's Official Strategy Guide]] (as Munto Codro) - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* - [[The Essential Chronology (real-world book)\|*The Essential Chronology*]] - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* - [[The Essential Guide to Alien Species (real-world book)\|*The Essential Guide to Alien Species*]] - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     Galaxy Map Poster — [[Star Wars Gamer 5\|*Star Wars Gamer* 5]] - [[The Official Star Wars Fact File 1\|*The Official Star Wars Fact File* 1]] Galaxy Map Poster - *[[Star Wars - Attack of the Clones - The Illustrated Companion\|Star Wars: Attack of the Clones: The Illustrated Companion]]* - *[[The New Essential Guide to Characters]]* - *[[Star Wars Roleplaying Game Revised Core Rulebook]]* (as Montu Cordu) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Making the Map]]" — [[Star Wars Insider 65\|*Star Wars Insider* 65]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     Galaxy Map Poster — [[Star Wars Insider 65\|*Star Wars Insider* 65]] - [[The Official Star Wars Fact File 56\|*The Official Star Wars Fact File* 56]] OUT 1-2: Outer Rim Worlds - *[[Ultimate Alien Anthology]]* - "[[I, Jensaarai]]" — [[Polyhedron 157\|*Polyhedron* 157]] - [[The Official Star Wars Fact File 139\|*The Official Star Wars Fact File* 139]] WOR 1-2: Worlds of the Clone Wars - *[[The New Essential Chronology]]* - *[[Star Wars - Panel to Panel Volume 2 - Expanding the Universe\|Star Wars: Panel to Panel Volume 2: Expanding the Universe]]* (as Munto Cordru) - *[[The Complete Star Wars Encyclopedia]]* - *[[Legacy Era Campaign Guide]]* - *[[The Essential Atlas]]* - [[Star Wars - The Essential Atlas Online Companion\|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) - [The Secret History and Continuing Adventures of *Star Wars: The Essential Atlas*](https://web.archive.org/web/20090902035640/https://www.starwars.com/vault/books/atlasbts20080831/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/atlasbts20080831/index.html) is defunct) - *[[The Essential Guide to Warfare]]* - *[[The Essential Reader's Companion]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]* - [[Sports in the Star Wars Galaxy\|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete) - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - [[Star Wars - Force and Destiny Core Rulebook\|*Star Wars: Force and Destiny* Core Rulebook]] |
+| --- |
 
 ## Notes and references
 

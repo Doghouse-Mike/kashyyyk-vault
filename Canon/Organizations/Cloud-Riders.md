@@ -5,8 +5,8 @@ aliases:
   - "Cloud-riders"
   - "Enfys Nest's marauders"
 source: "https://starwars.fandom.com/wiki/Cloud-Riders"
-revision: 15866864
-archived: 2026-12-02
+revision: 15910388
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pirate organizations]]"
@@ -45,6 +45,13 @@ The **Cloud-Riders**, also known as **Enfys Nest's marauders**,[^Choose-Your-Des
 
 The Cloud-Riders were a group of pirates led by a [[Enfys Nest's mother|woman]] who fought reprisal against the [[Galactic Empire]] and the [[Five Crime Syndicates]],[^Solo-1] such as [[Crimson Dawn]].[^Star-Wars-Women-of-the-Galaxy-2] Following the exploitation of his people by the Empire[^R1-VD-8] and Crimson Dawn, [[Benthic]] joined the Cloud-Riders.[^TOG-9] Around [[12 BBY]],[^Mother-Date-10] the Cloud-Riders' leader perished and leadership of the Cloud-Riders fell to her 16-year-old daughter, [[Enfys Nest]], who took up her mother's mantle, mask, and armor. The Cloud-Riders carried on with their [[Campaigns of the Cloud-Riders|mission]] of fighting back against the threats to the galaxy's safety under their new leadership.[^Star-Wars-Women-of-the-Galaxy-2]
 
+![The Cloud-Riders regularly clashed with Crimson Dawn.|300](https://static.wikia.nocookie.net/starwars/images/a/a2/AttackFromAllSides-ALTArtFeature.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Cloud-Riders regularly clashed with Crimson Dawn.
+
+The Cloud-Riders regularly clashed with Crimson Dawn.
+
 As nomads, the crew based themselves out of the [[Carrier|carrier]] *[[Aerie (carrier)|Aerie]]*.[^Tales-from-Vandor-3] In [[11 BBY]],[^Date-Explanation-11] six of the Cloud-Riders under Nest raided an [[Imperial medical spice cache]] on [[Gargon]]. They stole emergency packs and medical spice before they made their escape, leaving behind the valuable unprocessed spice.[^Star-Wars-Scum-and-Villainy-4]
 
 ### Run-ins with Beckett
@@ -72,7 +79,7 @@ Fortunately for the Cloud-Riders, Solo knew Beckett would betray them. Nest and 
 > ―Han Solo and Benthic
 >
 
-In the face of a changing galaxy, Benthic decided his time would be better spent with the Partisans instead of the Cloud-Riders.[^Star-Wars-67-13] [[Standard year|Years]] later, whilst undertaking a job for [[Jabba Desilijic Tiure]], Solo saw a [[Caelli-Merced]] [[Skyblade-330]] and noted that he hadn't seen one since his run-in with Nest's marauders.[^Choose-Your-Destiny-7] During the [[Galactic Civil War]], Solo reunited with Benthic and talked to him about his change in allegiance, advising him that he could change his ways once more.[^Star-Wars-67-13]
+In the face of a changing galaxy, Benthic decided his time would be better spent with the Partisans instead of the Cloud-Riders.[^Star-Wars-67-13] [[Standard year|Years]] later, whilst undertaking a job for [[Jabba Desilijic Tiure]], Solo saw a [[Caelli-Merced Repulsorcraft|Caelli-Merced]] [[Skyblade-330]] and noted that he hadn't seen one since his run-in with Nest's marauders.[^Choose-Your-Destiny-7] During the [[Galactic Civil War]], Solo reunited with Benthic and talked to him about his change in allegiance, advising him that he could change his ways once more.[^Star-Wars-67-13]
 
 ## Membership
 
@@ -136,4 +143,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E9%9B%B2%E9%A8%8E%E5%A3%AB%E5%9C%98)
 
 - Related categories:
-- Cloud-Riders members
+- [[Category - Cloud-Riders members|Cloud-Riders members]]

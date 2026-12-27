@@ -16,9 +16,10 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
 - [[Category - Holofilms|Category:Holofilms]]
+- [[Holo-documentary]]
 - [[Holo-serial]]
 - [[Holo-thriller]]
 - [[Holobio]]

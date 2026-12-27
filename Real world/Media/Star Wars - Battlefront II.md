@@ -26,8 +26,8 @@ aliases:
   - "Swbf2"
   - "Swbfii"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Battlefront_II"
-revision: 15873740
-archived: 2026-12-03
+revision: 15909890
+archived: 2026-12-27
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Battlefront series]]"
@@ -56,7 +56,7 @@ tags:
 > | Platform(s) | [PC](https://en.wikipedia.org/wiki/Personal_computer), [PlayStation 2](https://en.wikipedia.org/wiki/PlayStation_2), [Xbox](https://en.wikipedia.org/wiki/Xbox_(console%29), [PlayStation Portable](https://en.wikipedia.org/wiki/PlayStation_Portable), Mobile phone |
 > | **Chronological information** | |
 > | Previous | [[Star Wars - Battlefront\|*Battlefront*]] |
-> | Next | [[Star Wars - Battlefront III\|*Battlefront III*]] |
+> | Next | [[Star Wars - Battlefront III\|*Battlefront III*]] (cancelled) |
 
 > "*Watch those wrist rockets!*"
 >
@@ -1031,7 +1031,7 @@ Organisms
 
 Droid models
 
-| - [[Analysis droid - Legends\|Analysis droid]]   - [[SP-4 analysis droid - Legends\|SP-4 analysis droid]] - [[B-series battle droid - Legends\|B-series battle droid]]   - [[B1-series battle droid - Legends\|B1-series battle droid]]   - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Confederate infantry prototype]] (First appearance) (Appears in hologram) - [[Droideka - Legends\|Droideka]] - [[Droid tri-fighter - Legends\|Droid tri-fighter]] - [[OOM-series battle droid - Legends\|OOM-series battle droid]] - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]] - [[GNK power droid - Legends\|GNK power droid]] - [[HMP droid gunship - Legends\|Heavy Missile Platform]] - [[IG-100 MagnaGuard - Legends\|IG-100 MagnaGuard]] - [[IG-227 Hailfire-class droid tank - Legends\|IG-227 *Hailfire*-class droid tank]] - [[Mark IV recon droid]] - [[NR-N99 Persuader-class droid enforcer - Legends\|NR-N99 *Persuader*-class droid enforcer]] - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] - [[R4 astromech droid - Legends\|R4 astromech droid]] (possible appearance) - [[R2-series astromech droid - Legends\|R2-series astromech droid]] (possible appearance) - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
+| - [[Analysis droid - Legends\|Analysis droid]]   - [[SP-4 analysis droid - Legends\|SP-4 analysis droid]] - [[B-series battle droid - Legends\|B-series battle droid]]   - [[B1-series battle droid - Legends\|B1-series battle droid]]   - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Confederate infantry prototype]] (First appearance) (Appears in hologram) - [[Droideka - Legends\|Droideka]] - [[Droid tri-fighter - Legends\|Droid tri-fighter]] - [[OOM-series battle droid - Legends\|OOM-series battle droid]] - [[FX-series medical assistant droid - Legends\|FX-series medical assistant droid]] - [[GNK power droid - Legends\|GNK power droid]] - [[HMP droid gunship - Legends\|Heavy Missile Platform]] - [[IG-100 MagnaGuard - Legends\|IG-100 MagnaGuard]] - [[IG-227 Hailfire-class droid tank - Legends\|IG-227 *Hailfire*-class droid tank]] - [[Mark IV recon droid]] - [[NR-N99 Persuader-class droid enforcer - Legends\|NR-N99 *Persuader*-class droid enforcer]] - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] - [[R4-series astromech droid - Legends\|R4 astromech droid]] (possible appearance) - [[R2-series astromech droid - Legends\|R2-series astromech droid]] (possible appearance) - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
 | --- |
 
 Events

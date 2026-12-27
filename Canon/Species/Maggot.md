@@ -1,8 +1,8 @@
 ---
 title: "Maggot"
 source: "https://starwars.fandom.com/wiki/Maggot"
-revision: 15044065
-archived: 2026-12-02
+revision: 15909673
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Insects]]"
@@ -48,6 +48,10 @@ tags:
 
    *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Bandits of Golak]]" (Mentioned only)
 
+## Sources
+
+- *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
 ## Notes and references
 
 [^The-Legends-of-Luke-Skywalker-1]: *[[The Legends of Luke Skywalker]]*
@@ -58,4 +62,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A6%E3%82%B8)
 
 - Related categories:
-- Maggots
+- [[Category - Maggots|Maggots]]

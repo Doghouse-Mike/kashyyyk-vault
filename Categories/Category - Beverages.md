@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (244)
+## Pages in this category (245)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [[A 'Jar Jar' of Drinks|A "Jar Jar" of Drinks]]
@@ -34,6 +34,7 @@ In other languages
 - [[Alphaberry Sap-Shake]]
 - [[Ando Ice]]
 - [[Anoat malted]]
+- [[Aquae infurnus]]
 - [[Asdac]]
 - [[Azuran steam spirit]]
 - [[Bacta Slush]]

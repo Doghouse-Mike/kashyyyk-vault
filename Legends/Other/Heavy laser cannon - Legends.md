@@ -3,8 +3,8 @@ title: "Heavy laser cannon/Legends"
 aliases:
   - "Heavy laser cannon/Legends"
 source: "https://starwars.fandom.com/wiki/Heavy_laser_cannon/Legends"
-revision: 15769557
-archived: 2026-12-02
+revision: 15911104
+archived: 2026-12-27
 categories:
   - "[[Category - Laser cannons]]"
   - "[[Category - Legends articles]]"

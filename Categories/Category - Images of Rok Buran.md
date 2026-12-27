@@ -3,9 +3,9 @@ title: "Category:Images of Rok Buran"
 aliases:
   - "Category:Images of Rok Buran"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Rok_Buran"
-revision: 12123640
-archived: 2026-12-22
+revision: 15909867
+archived: 2026-12-27
 tags:
   - fandom/starwars
 ---
-Images of [[Rok Buran]].
+This category is for images of [[Rok Buran]].

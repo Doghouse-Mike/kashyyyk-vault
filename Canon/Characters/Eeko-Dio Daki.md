@@ -5,8 +5,8 @@ aliases:
   - "Eeko-Dio-Daki"
   - "Uncle Daki"
 source: "https://starwars.fandom.com/wiki/Eeko-Dio_Daki"
-revision: 15901882
-archived: 2026-12-21
+revision: 15911112
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -49,7 +49,7 @@ tags:
 
 As they tried to leave the planet, [[Rylee Lawson]] invited Izara and Daki to stay at his [[Lawson's apartment home|apartments]]. When the [[Marrok|First Brother]] tracked them down with [[The Force|the Force]], the Jedi fought the [[Inquisitor]] and got separated, with Lawson and Daki searching through the city for Izara and Rylee. Izara, unbeknownst to Daki, was saved from the First Brother by Maul, who brought them to his new safe house, which was tracked down by the Empire soon after. Maul and his Shadow Collective faced the Imperial Forces while Devon lost Rylee to Imperials and ran back into the subway and reunited with her Master and Lawson. After Two-Boots rescued Rylee, they evaded Rheena Sul's imperial trap while Maul accepted an offer from [[Dryden Vos]] to provide him safe passage off Janix. Reaching out to Izara through the Force, Maul proposed a temporary alliance, and the group traveled together through the city's underground passages while pursued by the Inquisitors. After fighting through Imperial forcesand escaping the sewers, they entered the swamps beyond the city, where [[Anakin Skywalker|Darth Vader]] intercepted them.
 
-Maul, Daki and Izara confronted Vader to allow the others to continue toward Vos' rendezvous point. During the fighting, Maul urged Daki and Izara to use [[Dark side of the Force|the Dark Side of the Force]] to stand a chance against the Sith Lord, while Izara dueled the First and [[Eleventh Brother|Eleventh Brothers]]. Daki defeated the First Brother by knocking him off the bridge, before joining Maul against Vader. Realizing he could not win, Maul pushed Daki into Vader's path and fled to aid Izara. Left to face Vader alone, Daki fought desperately and even managed to wound Vader's shoulder before being killed. Witnessing her master's death, an enraged Izara attacked the Eleventh Brother but was disarmed until Maul arrived, gave her half of his [[Darth Maul's double-bladed lightsaber|saber]] and helped drive the Inquisitor away. After Brander Lawson sacrificed himself to ensure the others escaped aboard Vos' shuttle, Maul, Izara, Rylee Lawson, Looti Vario and 2B0T fled Janix, with Izara becoming Maul's apprentice.
+Maul, Daki and Izara confronted Vader to allow the others to continue toward Vos' rendezvous point. During the fighting, Maul urged Daki and Izara to use the [[Dark side of the Force|dark side of the Force]] to stand a chance against the Sith Lord, while Izara dueled the First and [[Eleventh Brother|Eleventh Brothers]]. Daki defeated the First Brother by knocking him off the bridge, before joining Maul against Vader. Realizing he could not win, Maul pushed Daki into Vader's path and fled to aid Izara. Left to face Vader alone, Daki fought desperately and even managed to wound Vader's shoulder before being killed. Witnessing her master's death, an enraged Izara attacked the Eleventh Brother but was disarmed until Maul arrived, gave her half of his [[Darth Maul's double-bladed lightsaber|saber]] and helped drive the Inquisitor away. After Brander Lawson sacrificed himself to ensure the others escaped aboard Vos' shuttle, Maul, Izara, Rylee Lawson, Looti Vario and 2B0T fled Janix, with Izara becoming Maul's apprentice.
 
 ## Biography
 

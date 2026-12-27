@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 5"
 aliases:
   - "Ahsoka - Escape from Thrawn 5"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_5"
-revision: 15908438
-archived: 2026-12-25
+revision: 15909955
+archived: 2026-12-27
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Future comics]]"

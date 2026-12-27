@@ -9,8 +9,8 @@ aliases:
   - "Ex-droid"
   - "Pathfinder droid"
 source: "https://starwars.fandom.com/wiki/EX_communication_droid"
-revision: 15906427
-archived: 2026-12-21
+revision: 15910998
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications droid models]]"

@@ -3,8 +3,8 @@ title: "Freighter tramper/Legends"
 aliases:
   - "Freighter tramper/Legends"
 source: "https://starwars.fandom.com/wiki/Freighter_tramper/Legends"
-revision: 15888024
-archived: 2026-12-21
+revision: 15911078
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"

@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (170)
+## Pages in this category (171)
 
 - [[Alask Vrei]]
 - [[Alroy Kever]]
@@ -176,6 +176,7 @@ In other languages
 - [[Unidentified Gall sergeant]]
 - [[Unidentified Gran officer]]
 - [[Unidentified military commander]]
+- [[Unidentified New Republic commander (Corvette)]]
 - [[Unidentified portmaster's deputy]]
 - [[Unidentified security officer]]
 - [[Unidentified sensor officer (Fury Station)]]

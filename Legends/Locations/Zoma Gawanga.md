@@ -1,10 +1,12 @@
 ---
 title: "Zoma Gawanga"
 aliases:
+  - "Zoma Cawonga"
   - "Zoma Gawonga"
+  - "Zoma Guwanga"
 source: "https://starwars.fandom.com/wiki/Zoma_Gawanga"
-revision: 15655812
-archived: 2026-12-03
+revision: 15910157
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Seas and oceans]]"
@@ -36,12 +38,12 @@ tags:
 ## Appearances
 
 - *[[The Paradise Snare]]* (First appearance)
-- *[[Rebel Dawn]]*
+- *[[Rebel Dawn]]* (as Zoma Cawonga)
 
 ## Sources
 
-- *[[The Essential Guide to Planets and Moons]]*
-- *[[Lords of Nal Hutta]]*
+- *[[The Essential Guide to Planets and Moons]]* (First pictured)
+- *[[Lords of Nal Hutta]]* (as Zoma Guwanga)
 
 ## Notes and references
 

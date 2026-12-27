@@ -3,8 +3,8 @@ title: "Omiddelon system/Legends"
 aliases:
   - "Omiddelon system/Legends"
 source: "https://starwars.fandom.com/wiki/Omiddelon_system/Legends"
-revision: 15909409
-archived: 2026-12-25
+revision: 15909565
+archived: 2026-12-27
 categories:
   - "[[Category - Halla sector locations]]"
   - "[[Category - Legends articles]]"
@@ -18,6 +18,8 @@ region:
 sector:
   - "[[Halla sector - Legends]]"
 grid_square: "S-9"
+suns:
+  - "[[Omiddelon system's star]]"
 continuity: "Legends"
 kind: "Systems & Space"
 tags:
@@ -32,7 +34,7 @@ tags:
 > | Region | • [[Mid Rim - Legends\|Mid Rim]][^EAOC-1]<br>• [[The Slice - Legends\|The Slice]][^Region-2] |
 > | Sector | [[Halla sector - Legends\|Halla sector]][^EAOC-1] |
 > | Grid square | S-9[^EAOC-1] |
-> | Suns | 1[^CG-3][^CE-4] |
+> | Suns | [[Omiddelon system's star\|1]][^CG-3][^CE-4] |
 > | Orbiting bodies | [[Omiddelon III]] |
 
 The **Omiddelon system** was a [[Star system - Legends|star system]] located in the [[Halla sector - Legends|Halla sector]] in the [[Mid Rim - Legends|Mid Rim]] region of [[The galaxy - Legends|the galaxy]]. The system contained the [[Planet - Legends|planet]] of [[Omiddelon III]].

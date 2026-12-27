@@ -5,8 +5,8 @@ aliases:
   - "Tam (Colossus)"
   - "Tam Ryvora"
 source: "https://starwars.fandom.com/wiki/Tamara_Ryvora"
-revision: 15720624
-archived: 2026-12-03
+revision: 15909801
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Colossus resistance members]]"
@@ -341,7 +341,7 @@ Horrified by the First Order's actions on Aeos Prime, Tam decided to defect the 
 
 Under the pretext of leading her TIE fighter squadron on a training exercise to the [[Tashtor sector]], Tam traveled to Castilon. Tam flew in a [[TIE - sf space superiority fighter|TIE/sf space superiority fighter]] with Rucklin serving as rear gunner. However, Pyre and Tierny discovered Tam's true destination and that Tam's comlink was missing, confirming that she had renounced the First Order.[^The-Escape-8]
 
-Flying over the ocean of Castilon, Rucklin recognized Kaz, Yeager, and [[CB-23]] on an old racing ring and told the other TIEs to fire. Tam knocked him out and ordered the squadron to stand down, but they ignored her, forcing her to shoot them down. Following the dogfight, Ryvora exited her fighter and experienced an emotional reunion with Kaz and Yeager. While Kaz and Yeager were still hurt about her initial decision to join the First Order, they were delighted that she had decided to renounce the First Order and return home.[^The-Escape-8]
+Flying over the ocean of Castilon, Rucklin recognized Kaz, Yeager, and [[CB-23]] on an old racing ring and told the other TIEs to fire. Tam knocked him out and ordered the squadron to stand down, but they ignored her, forcing her to shoot them down. Following the dogfight, Ryvora exited her fighter and experienced an emotional reunion with Kaz and Yeager. After hugging Kaz, she nearly got into an argument with Yeager over his decision to conceal Kaz's ties to the Resistance, only for Kaz to interrupt them, reasoning they should continue the argument aboard the *Colossus*.[^The-Escape-8]
 
 #### Behind enemy lines
 

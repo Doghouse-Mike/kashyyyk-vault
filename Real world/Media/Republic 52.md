@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 52: The New Face of War, Part 2"
   - "Star Wars: Republic 52: The New Face of War, Part 2"
 source: "https://starwars.fandom.com/wiki/Republic_52"
-revision: 15544136
-archived: 2026-12-03
+revision: 15910034
+archived: 2026-12-27
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends media]]"
@@ -76,6 +76,7 @@ Full cover art
 - *[[Star Wars - Clone Wars Volume 2 - Victories and Sacrifices|Star Wars: Clone Wars Volume 2: Victories and Sacrifices]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 1 - The Republic Goes to War|Star Wars Omnibus: Clone Wars Volume 1: The Republic Goes to War]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

@@ -3,8 +3,8 @@ title: "October 28"
 aliases:
   - "Oct 28"
 source: "https://starwars.fandom.com/wiki/October_28"
-revision: 15801688
-archived: 2026-12-02
+revision: 15909729
+archived: 2026-12-27
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,7 +15,6 @@ tags:
 
 - [[1978]] – [[Gwendoline Christie]] is born.
 - [[1980]] – [[Star Wars (1977) 43|*Star Wars* (1977) 43]] published.
-- [[1982]] – [[Matt Smith]] is born.
 - [[1998]] – *[[Jedi Academy - Leviathan 1|Jedi Academy: Leviathan 1]]* published.
 - 1998 – [[Tales of the Jedi – Redemption 4|*Tales of the Jedi – Redemption* 4]] published.
 - 1998 – [[X-Wing Rogue Squadron 34|*X-Wing Rogue Squadron* 34]] published.

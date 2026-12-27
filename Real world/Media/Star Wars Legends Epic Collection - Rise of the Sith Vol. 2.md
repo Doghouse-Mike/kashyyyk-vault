@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Legends Epic Collection: Rise of the Sith Vol. 2"
   - "Star Wars Legends Epic Collection: Rise of the Sith Volume 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Legends_Epic_Collection:_Rise_of_the_Sith_Vol._2"
-revision: 15184156
-archived: 2026-12-03
+revision: 15909725
+archived: 2026-12-27
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Epic Collection]]"
@@ -20,7 +20,7 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
-> | Colorist(s) | • [[Dave Nestelle\|David Nestelle]]<br>• [[Guy Major]]<br>• [[David McCaig]]<br>• [[Harold MacKinnon]]<br>• Lisa Stamp<br>• Christopher Chuckry<br>• [[Matt Hollingsworth]]<br>• [[Jim Campbell]]<br>• [[Tom Luth]]<br>• [[Michelle Madsen]] |
+> | Colorist(s) | • [[Dave Nestelle]]<br>• [[Guy Major]]<br>• [[David McCaig]]<br>• [[Harold MacKinnon]]<br>• Lisa Stamp<br>• Christopher Chuckry<br>• [[Matt Hollingsworth]]<br>• [[Jim Campbell]]<br>• [[Tom Luth]]<br>• [[Michelle Madsen]] |
 > | Cover artist(s) | [[Drew Struzan]] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]] |

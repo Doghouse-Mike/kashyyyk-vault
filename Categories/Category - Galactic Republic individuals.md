@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (592)
+## Pages in this category (593)
 
 - [[1729's co-pilot]]
 - [[Aarsix]]
@@ -95,6 +95,7 @@ In other languages
 - [[Carsiri]]
 - [[Category - Communications engineers|Category:Communications engineers]]
 - [[Category - Coruscant Rescue Ops personnel|Category:Coruscant Rescue Ops personnel]]
+- [[Category - Environmental science team members|Category:Environmental science team members]]
 - [[Category - Four Sages of Dwartii|Category:Four Sages of Dwartii]]
 - [[Category - Galactic Agricultural Alliance|Category:Galactic Agricultural Alliance]]
 - [[Category - Galactic Republic bureaucrats|Category:Galactic Republic bureaucrats]]

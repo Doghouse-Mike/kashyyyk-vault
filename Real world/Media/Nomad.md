@@ -6,8 +6,8 @@ aliases:
   - "Nomad, Part 3"
   - "Nomad, Part 4"
 source: "https://starwars.fandom.com/wiki/Nomad"
-revision: 15611534
-archived: 2026-12-02
+revision: 15909696
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -69,6 +69,7 @@ Almost a week later, Darca comes across Lycan in the desert and engages him in a
 - [[Star Wars Tales 24|*Star Wars Tales* 24]]
 - *[[Star Wars Tales Volume 6]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 1|Star Wars Legends Epic Collection: The Menace Revealed Vol. 1]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

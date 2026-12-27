@@ -1,8 +1,8 @@
 ---
 title: "Ajan Kloss"
 source: "https://starwars.fandom.com/wiki/Ajan_Kloss"
-revision: 15880932
-archived: 2026-12-02
+revision: 15910227
+archived: 2026-12-27
 categories:
   - "[[Category - Cademimu sector locations]]"
   - "[[Category - Canon articles]]"
@@ -20,6 +20,8 @@ sector:
 system:
   - "[[Ajara system]]"
 grid_square: "L-5"
+moons:
+  - "2"
 orbits:
   - "[[Ajara]]"
 class:
@@ -77,6 +79,7 @@ tags:
 > | System | [[Ajara system]][^Encyclopedia-3] |
 > | Grid square | [[Standard Galactic Grid\|L-5]][^Coordinates-4] |
 > | Orbited body | [[Ajara]][^TROS-VD-1] |
+> | Moons | 2[^TROS-VD-1] |
 > | **Physical information** | |
 > | Class | Terrestrial[^Episode-IX-5] |
 > | Diameter | 11,353 [[Kilometer\|kilometers]][^TROS-VD-1] |
@@ -124,7 +127,7 @@ Prior to the [[Battle of Scarif|outbreak]] of the [[Galactic Civil War]], [[Alde
 
 After the Battle of Endor, Organa undertook Jedi training from her brother.
 
-Yet it served as a training ground for [[Luke Skywalker]] and his sister, [[Leia Skywalker Organa Solo|Leia Organa]] at the latter's suggestion sometime after the [[Battle of Endor]], where Skywalker trained Organa in the ways of the [[Jedi]] as his first [[Padawan|student]].[^TROS-VD-1] She utilized her [[Leia's lightsaber|lightsaber]] for [[Lightsaber combat|sparring sessions]] during her time as her [[Twin|twin]] brother's first Padawan,[^Episode-IX-5] and became immensely skilled with the blade.[^TROSEE-6] Organa discontinued her training after she told Skywalker that she had sensed the [[Death|death]] of [[Ben Solo|her son]] at the end of her path.[^Episode-IX-5]
+Yet it served as a training ground for [[Luke Skywalker]] and his sister, [[Leia Skywalker Organa Solo|Leia Organa]] at the latter's suggestion sometime after the [[Battle of Endor]], where Skywalker trained Organa in the ways of the [[Jedi]] as his first [[Padawan|student]].[^TROS-VD-1] She utilized her [[Leia's lightsaber (2)|lightsaber]] for [[Lightsaber combat|sparring sessions]] during her time as her [[Twin|twin]] brother's first Padawan,[^Episode-IX-5] and became immensely skilled with the blade.[^TROSEE-6] Organa discontinued her training after she told Skywalker that she had sensed the [[Death|death]] of [[Ben Solo|her son]] at the end of her path.[^Episode-IX-5]
 
 After the formation of the [[New Republic]], Ajan Kloss served as a quiet waypoint between Republic outposts.[^Squadrons-7]
 
@@ -216,4 +219,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Ajan_Kloss)
 
 - Related categories:
-- Ajan Kloss locations
+- [[Category - Ajan Kloss locations|Ajan Kloss locations]]

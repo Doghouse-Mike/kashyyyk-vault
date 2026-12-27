@@ -15,7 +15,7 @@ Droids used in an official capacity by the [[Galactic Republic]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (268)
+## Pages in this category (267)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[05-D6]]
@@ -90,7 +90,6 @@ Droids used in an official capacity by the [[Galactic Republic]]
 - [[EX-78]]
 - [[EX-8C]]
 - [[EX-9B]]
-- [[Exoh]]
 - [[F3-T2]]
 - [[For-Eighteen]]
 - [[G-5KN]]

@@ -1,8 +1,8 @@
 ---
 title: "Oruba"
 source: "https://starwars.fandom.com/wiki/Oruba"
-revision: 15909393
-archived: 2026-12-25
+revision: 15909958
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -13,7 +13,7 @@ counterpart: "[[Oruba - Legends]]"
 homeworld:
   - "[[Nal Hutta]]"
 skin_color:
-  - "Pale (Albino)"
+  - "Pale"
 continuity: "Canon"
 kind: "Characters"
 tags:
@@ -35,7 +35,7 @@ tags:
 > | Pronouns | He/him[^Join-the-Battle-5] |
 > | Height | 2.01 [[Meter\|meters]][^Databank-4] |
 > | Eye color | [[Color\|Blue]][^Hunt-for-Ziro-6] |
-> | Skin color | Pale[^Databank-4] ([[Albinism\|Albino]]) |
+> | Skin color | Pale[^Databank-4] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Hutt Clan]][^Evil-Plans-3]<br>• [[Grand Hutt Council]][^Hunt-for-Ziro-6] |
 

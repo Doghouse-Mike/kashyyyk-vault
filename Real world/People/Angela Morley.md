@@ -1,8 +1,8 @@
 ---
 title: "Angela Morley"
 source: "https://starwars.fandom.com/wiki/Angela_Morley"
-revision: 15882853
-archived: 2026-12-02
+revision: 15910470
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - Episode IV A New Hope production staff]]"
   - "[[Category - Star Wars - Episode V The Empire Strikes Back production staff]]"
@@ -80,11 +80,11 @@ Spencer and Morley went on to collaborate throughout the production of *A New Ho
 [^Episode-IV-7]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^Angela-Morley-jwfan-8]: [Angela Morley about Arranging for John Williams on Star Wars](https://www.jwfan.com/forums/index.php?/topic/21632-angela-morley-about-arranging-for-john-williams-on-star-wars) by Augie on [John Williams Fan Network](https://www.jwfan.com) ([[April 17]], [[2012]]) ([backup link](https://web.archive.org/web/20201112011706/https://www.jwfan.com/forums/index.php?/topic/21632-angela-morley-about-arranging-for-john-williams-on-star-wars))
 [^Episode-V-9]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-[^IV-Vinyl-Release-10]: [John Williams, The London Symphony Orchestra – Star Wars](https://www.discogs.com/release/528627-John-Williams-4London-Symphony-Orchestra-Star-Wars) on [Discogs](https://en.wikipedia.org/wiki/Discogs) ([backup link](https://archive.vn/qyvGF))
+[^IV-Vinyl-Release-10]: [John Williams, The London Symphony Orchestra – Star Wars](https://www.discogs.com/release/528627-John-Williams-4London-Symphony-Orchestra-Star-Wars) on [Discogs](https://en.wikipedia.org/wiki/Discogs) ([backup link](https://web.archive.org/web/20260719191350/https://www.discogs.com/release/528627-John-Williams-4London-Symphony-Orchestra-Star-Wars))
 [^Episode-IV-soundtrack-11]: *[[Star Wars Episode IV - A New Hope Original Soundtrack|Star Wars Episode IV: A New Hope Original Soundtrack]]*
-[^V-Vinyl-Release-12]: [John Williams, The London Symphony Orchestra – Star Wars / The Empire Strikes Back](https://www.discogs.com/release/8729469-John-Williams-4London-Symphony-Orchestra-Star-Wars-The-Empire-Strikes-Back) on [Discogs](https://en.wikipedia.org/wiki/Discogs) ([backup link](https://archive.vn/zUHjO))
+[^V-Vinyl-Release-12]: [John Williams, The London Symphony Orchestra – Star Wars / The Empire Strikes Back](https://www.discogs.com/release/8729469-John-Williams-4London-Symphony-Orchestra-Star-Wars-The-Empire-Strikes-Back) on [Discogs](https://en.wikipedia.org/wiki/Discogs) ([backup link](https://web.archive.org/web/20260728163930/https://www.discogs.com/release/8729469-John-Williams-4London-Symphony-Orchestra-Star-Wars-The-Empire-Strikes-Back))
 [^Episode-V-soundtrack-13]: [[Star Wars - Episode V The Empire Strikes Back Original Soundtrack|*Star Wars: Episode V The Empire Strikes Back* Original Soundtrack]]
-[^Anthology-Release-14]: [John Williams, The London Symphony Orchestra – Star Wars Trilogy (The Original Soundtrack Anthology)](https://www.discogs.com/release/660972-John-Williams-4London-Symphony-Orchestra-Star-Wars-Trilogy-The-Original-Soundtrack-Anthology) on [Discogs](https://en.wikipedia.org/wiki/Discogs) ([backup link](https://archive.vn/xE71H))
+[^Anthology-Release-14]: [John Williams, The London Symphony Orchestra – Star Wars Trilogy (The Original Soundtrack Anthology)](https://www.discogs.com/release/660972-John-Williams-4London-Symphony-Orchestra-Star-Wars-Trilogy-The-Original-Soundtrack-Anthology) on [Discogs](https://en.wikipedia.org/wiki/Discogs) ([backup link](https://web.archive.org/web/20230414014837/https://www.discogs.com/release/660972-John-Williams-4London-Symphony-Orchestra-Star-Wars-Trilogy-The-Original-Soundtrack-Anthology))
 [^Anthology-15]: *[[Star Wars Trilogy - The Original Soundtrack Anthology|Star Wars Trilogy: The Original Soundtrack Anthology]]*
 [^Ultimate-Announce-16]: [Sony Classical to Release Ultimate Editions of Original *Star Wars* Soundtracks](https://www.starwars.com/news/sony-classical-to-release-ultimate-editions-of-original-star-wars-soundtracks) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191230232827/https://www.starwars.com/news/sony-classical-to-release-ultimate-editions-of-original-star-wars-soundtracks))
 [^Ultimate-Digital-17]: *[[Star Wars - The Ultimate Digital Collection|Star Wars: The Ultimate Digital Collection]]*

@@ -4,8 +4,8 @@ aliases:
   - "Port Town (Cloud City)/Legends"
   - "Port City"
 source: "https://starwars.fandom.com/wiki/Port_Town_(Cloud_City)/Legends"
-revision: 15787677
-archived: 2026-12-02
+revision: 15909748
+archived: 2026-12-27
 categories:
   - "[[Category - Cloud City districts]]"
   - "[[Category - Legends articles]]"
@@ -49,6 +49,7 @@ Port Town was the site of illegal trafficking and gambling rings, which were dif
 
 ## Appearances
 
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]* (as Portside)
 - [[Crisis on Cloud City (adventure book)|*Crisis on Cloud City*]]
 - *[[Imperial Double-Cross]]*
 - *[[The Jewel of Yavin]]*

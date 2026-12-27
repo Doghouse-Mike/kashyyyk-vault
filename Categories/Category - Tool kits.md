@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (59)
+## Pages in this category (60)
 
 - [['My First Blaster' Safety Kit|"My First Blaster" Safety Kit]]
 - [[60-Piece Ship's Engineering tool kit]]
@@ -70,6 +70,7 @@ In other languages
 - [[Security Systems Tool Kit]]
 - [[Security - droid tool kit|Security/droid tool kit]]
 - [[Shipjacking kit]]
+- [[Spice purity testing kit]]
 - [[Starfighter tool kit]]
 - [[Starship tool kit]]
 - [[Starship weapon repair kit]]

@@ -18,13 +18,14 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12)
+## Pages in this category (13)
 
 - [[Bunk]]
 - [[Bunk 23]]
 - [[Bunk - Legends|Bunk/Legends]]
 - [[Conform-foam roll]]
 - [[Formcot]]
+- [[K26957]]
 - [[Medibed]]
 - [[Puff-cot]]
 - [[Relaxa-bed]]

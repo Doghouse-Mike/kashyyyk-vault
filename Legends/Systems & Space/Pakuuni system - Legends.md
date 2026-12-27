@@ -3,8 +3,8 @@ title: "Pakuuni system/Legends"
 aliases:
   - "Pakuuni system/Legends"
 source: "https://starwars.fandom.com/wiki/Pakuuni_system/Legends"
-revision: 15791880
-archived: 2026-12-02
+revision: 15910017
+archived: 2026-12-27
 categories:
   - "[[Category - Hyperlane nexuses]]"
   - "[[Category - Legends articles]]"
@@ -59,17 +59,26 @@ The Pakuuni system was a major haven for both [[Pirate - Legends|pirates]] and [
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[The Clone Wars - Act on Instinct|The Clone Wars: Act on Instinct]]* (Appears on screen only)
 - [[Star Wars - TIE Fighter (video game)|*Star Wars: TIE Fighter*]] (First appearance)
 
 ## Sources
 
 - *[[TIE Fighter - The Official Strategy Guide|TIE Fighter: The Official Strategy Guide]]*
 - *[[TIE Fighter Collector's CD-ROM - The Official Strategy Guide|TIE Fighter Collector's CD-ROM: The Official Strategy Guide]]*
+- *[[Star Wars Encyclopedia]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
+- *[[The New Essential Chronology]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- [The Secret History and Continuing Adventures of *Star Wars: The Essential Atlas*](https://web.archive.org/web/20090902035640/https://www.starwars.com/vault/books/atlasbts20080831/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/atlasbts20080831/index.html) is defunct)
 - [[Xim Week - The History of Xim and the Tion Cluster|Essential Atlas Extra: The History of Xim and the Tion Cluster]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster)) ([backup link](https://web.archive.org/web/20190909195702/https://www.starwars.com/news/essential-atlas-extra-the-history-of-xim-and-the-tion-cluster))
+- [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
+- *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]*
+- [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete)
+- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 ## Notes and references
 

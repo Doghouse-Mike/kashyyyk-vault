@@ -1,8 +1,8 @@
 ---
 title: "Wroshyr tree"
 source: "https://starwars.fandom.com/wiki/Wroshyr_tree"
-revision: 15725082
-archived: 2026-12-03
+revision: 15910823
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Conifers]]"
@@ -52,22 +52,29 @@ The wroshyr dominated the landscape and environment of Kashyyyk. In fact, they f
 
 ### Overview
 
-Wroshyr trees were an integral part of the lives of Kashyyyk's native sentients, the Wookiees, who referred to themselves as "The People of the Trees."[^CL-1]
+![Some Wookiees were tasked with tending to the health of the wroshyr trees.|300](https://static.wikia.nocookie.net/starwars/images/3/39/WroshyrTreeTender-SotG.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Some Wookiees were tasked with tending to the health of the wroshyr trees.
+
+Some Wookiees were tasked with tending to the health of the wroshyr trees.
+
+Wroshyr trees were an integral part of the lives of Kashyyyk's native sentients, the Wookiees, who referred to themselves as "The People of the Trees."[^CL-1] The role of wroshyr tree tender existed on Kashyyyk and fell to Wookiees who were tasked with taking care of the wroshyr trees.[^TreeTender-6]
 
 ### Habitation
 
-Wroshyr trees were so immense that entire communities could live within their trunks. In the deep forests, Wookiee towns and [[City|cities]] expanded outside the wroshyr trunks by building platforms resting upon the interlocked branches of close-growing trees.[^CL-1] One such city was [[Rwookrrorro]], the birthplace of [[Chewbacca]].[^CVD-6] In coastal regions where the wroshyrs were smaller and did not grow so thickly together, like that of the town of [[Kachirho]], Wookiee settlements consisted of individual tree communities.[^CL-1]
+Wroshyr trees were so immense that entire communities could live within their trunks. In the deep forests, Wookiee towns and [[City|cities]] expanded outside the wroshyr trunks by building platforms resting upon the interlocked branches of close-growing trees.[^CL-1] One such city was [[Rwookrrorro]], the birthplace of [[Chewbacca]].[^CVD-7] In coastal regions where the wroshyrs were smaller and did not grow so thickly together, like that of the town of [[Kachirho]], Wookiee settlements consisted of individual tree communities.[^CL-1]
 
 ### Timber
 
-![Maz Kanata owned a chest made of wroshyr wood.|250](https://static.wikia.nocookie.net/starwars/images/b/b7/MazsCurioBox-SW100Objects.png/revision/latest/scale-to-width-down/800)
+![Maz Kanata owned a chest made of wroshyr wood.|300](https://static.wikia.nocookie.net/starwars/images/b/b7/MazsCurioBox-SW100Objects.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Maz Kanata owned a chest made of wroshyr wood.
 
 Maz Kanata owned a chest made of wroshyr wood.
 
-[[Wroshyr wood]] had extraordinary qualities. It was slow to burn, capable of taking hits from a [[Turbolaser|turbolaser]] and suffering only a little charring and splintering. On the downside, cutting it required proton-teeth saw blades, and even those sometimes broke in mid-spin, leading to [[Death|lethal]] injuries to their operators.[^Life-Debt-5] Nevertheless, uninhabited wroshyrs were exploited for timber, for both domestic uses and offworld export. Examples of domestic uses included the platforms and balconies of Wookiee settlements,[^CL-1] as well as certain weapons and [[Starship|starship]] interiors.[^TRB-4] The [[Pirate|pirate]] queen [[Maz Kanata]] owned a [[Maz's Curio Box|chest]][^100-Objects-7] made of wroshyr wood[^TVD-8] that was [[Millennium|thousands]] of [[Standard year|years]] old.[^Halcyon-Legacy-4-9]
+[[Wroshyr wood]] had extraordinary qualities. It was slow to burn, capable of taking hits from a [[Turbolaser|turbolaser]] and suffering only a little charring and splintering. On the downside, cutting it required proton-teeth saw blades, and even those sometimes broke in mid-spin, leading to [[Death|lethal]] injuries to their operators.[^Life-Debt-5] Nevertheless, uninhabited wroshyrs were exploited for timber, for both domestic uses and offworld export. Examples of domestic uses included the platforms and balconies of Wookiee settlements,[^CL-1] as well as certain weapons and [[Starship|starship]] interiors.[^TRB-4] The [[Pirate|pirate]] queen [[Maz Kanata]] owned a [[Maz's Curio Box|chest]][^100-Objects-8] made of wroshyr wood[^TVD-9] that was [[Millennium|thousands]] of [[Standard year|years]] old.[^Halcyon-Legacy-4-10]
 
 ### Sap
 
@@ -108,10 +115,11 @@ The leaves and bark of wroshyrs were also used in the manufacture of textiles, w
 [^Master-Apprentice-3]: *[[Master & Apprentice]]*
 [^TRB-4]: *[[The Rebellion Begins]]*
 [^Life-Debt-5]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
-[^CVD-6]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^100-Objects-7]: *[[Star Wars 100 Objects]]*
-[^TVD-8]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
-[^Halcyon-Legacy-4-9]: [[Halcyon Legacy 4|*Halcyon Legacy* 4]]
+[^TreeTender-6]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Shadows of the Galaxy]]* Card: [Wroshyr tree tender](https://starwarsunlimited.com/card/6abb8db168ad15774f2a2748?printing=6abba596474972482d4e4ad2)  (**[backup link](https://ghostarchive.org/archive/rKAkp)**)
+[^CVD-7]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^100-Objects-8]: *[[Star Wars 100 Objects]]*
+[^TVD-9]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
+[^Halcyon-Legacy-4-10]: [[Halcyon Legacy 4|*Halcyon Legacy* 4]]
 
 In other languages
 

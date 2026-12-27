@@ -14,6 +14,8 @@ This category is for apparel with a protective component or aspect to it.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1)
+## Pages in this category (3)
 
 - [[Adverse environment gear]]
+- [[Hullepi-culture tongue sheath]]
+- [[Tongue sheath]]

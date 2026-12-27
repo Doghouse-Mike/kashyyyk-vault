@@ -3,8 +3,8 @@ title: "Le faucon mandalais"
 aliases:
   - "Faucon mandalais"
 source: "https://starwars.fandom.com/wiki/Le_faucon_mandalais"
-revision: 15809277
-archived: 2026-12-02
+revision: 15910656
+archived: 2026-12-27
 categories:
   - "[[Category - 1993 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -90,5 +90,7 @@ Miscellanea
 
 | - [[Detonite - Legends\|Detonite]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli HS6|*Casus Belli* HS6]]

@@ -5,8 +5,8 @@ aliases:
   - "Trade Federation Army"
   - "Trade Federation Battle Droids"
 source: "https://starwars.fandom.com/wiki/Trade_Federation_Droid_Army/Legends"
-revision: 15901124
-archived: 2026-12-21
+revision: 15910504
+archived: 2026-12-27
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Legends articles]]"
@@ -160,6 +160,7 @@ Deployment of B1 battle droids during the [[Clone Wars - Legends|Clone Wars]]
 - [[Star Wars - Episode I — The Phantom Menace 3|*Star Wars: Episode I — The Phantom Menace* 3]]
 - [[Star Wars - Episode I — The Phantom Menace 4|*Star Wars: Episode I — The Phantom Menace* 4]]
 - *[[Star Wars - Battlefront|Star Wars: Battlefront]]*
+- [[Battle in the Streets!]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090603072450/http://www.wizards.com/default.asp?x=starwars/article/sw20001120battle)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20001120battle) is defunct)
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
 - [[Outbound Flight (novel)|*Outbound Flight*]] (and [[Outbound Flight (unabridged audiobook)|unabridged audiobook]])
 - *[[Star Wars - Jedi Starfighter|Star Wars: Jedi Starfighter]]*

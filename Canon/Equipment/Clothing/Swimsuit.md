@@ -1,8 +1,8 @@
 ---
 title: "Swimsuit"
 source: "https://starwars.fandom.com/wiki/Swimsuit"
-revision: 15820223
-archived: 2026-12-03
+revision: 15910565
+archived: 2026-12-27
 categories:
   - "[[Category - Aquatic clothing]]"
   - "[[Category - Canon articles]]"
@@ -16,7 +16,7 @@ tags:
 
 ![and wore swimsuits on Irff.|200](https://static.wikia.nocookie.net/starwars/images/f/f3/BiggsAndPorkinsOnIrff-StolenValor.jpg/revision/latest/scale-to-width-down/800)
 
-[[Biggs Darklighter]] and [[Jek Tono Porkins|Jek Porkins]] wore swimsuits on Irff.
+[[Biggs Darklighter]] and [[Jek Tono Porkins]] wore swimsuits on Irff.
 
 **Swimsuits** were garments intended to be worn while swimming. [[Padmé Amidala Naberrie|Padmé Amidala]] and her [[Naboo Royal Handmaidens|handmaidens]] wore them while swimming in the [[Water|waters]] of [[Naboo]]'s [[Lake Country]].[^Queen-s-Shadow-1]
 

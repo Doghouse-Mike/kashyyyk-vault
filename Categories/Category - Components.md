@@ -20,12 +20,13 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (194)
+## Pages in this category (195)
 
 - [[Accelerator gate]]
 - [[Actuator]]
 - [[Air-recycler tube]]
 - [[Airscoop]]
+- [[Ambivalent voltage connector]]
 - [[Amplification Projector]]
 - [[Anchoring rod]]
 - [[Atmospheric controls]]

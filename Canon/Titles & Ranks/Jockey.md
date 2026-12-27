@@ -1,8 +1,8 @@
 ---
 title: "Jockey"
 source: "https://starwars.fandom.com/wiki/Jockey"
-revision: 15711918
-archived: 2026-12-02
+revision: 15910876
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Occupations]]"
@@ -27,6 +27,7 @@ The jockeys on [[Canto Bight]], who included [[Shuma Kalamo]], [[Pinrado Noza]],
 - [[Doctor Aphra (2020) 8|*Doctor Aphra* (2020) 8]]
 - *[[Star Wars Outlaws]]*
 - "[[Gone to the Winner's Circle]]" — *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]* (and [[From a Certain Point of View - Return of the Jedi (audiobook)|audiobook]]) (Mentioned only)
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* (Mentioned only)
 - [[Age of Resistance - Rose Tico 1|*Age of Resistance - Rose Tico* 1]] (Appears in hologram)
 - *[[The Legends of Luke Skywalker]]* (and [[The Legends of Luke Skywalker (audiobook)|audiobook]]) (First mentioned)
 - *[[Eyes Like Stars]]* (and [[Eyes Like Stars (audiobook)|audiobook]]) (Indirect mention only)
@@ -64,4 +65,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%A7%E3%83%83%E3%82%AD%E3%83%BC)
 
 - Related categories:
-- Racers
+- [[Category - Racers|Racers]]

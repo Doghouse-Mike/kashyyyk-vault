@@ -8,8 +8,8 @@ aliases:
   - "Lord Tarkin"
   - "Tarkan"
 source: "https://starwars.fandom.com/wiki/Wilhuff_Tarkin/Legends"
-revision: 15907826
-archived: 2026-12-25
+revision: 15910912
+archived: 2026-12-27
 categories:
   - "[[Category - Biologists]]"
   - "[[Category - Coruscanti]]"
@@ -67,7 +67,7 @@ tags:
 > | Sibling(s) | [[Gideon Tarkin]][^Cracken-s-Rebel-Operatives-7] |
 > | Children | [[Garoche Tarkin]][^DVLC1-8] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Tarkin family - Legends\|Tarkin family]][^The-New-Essential-Chronology-9]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^Rogue-Planet-2]<br>• [[Judicial Forces - Legends\|Judicial Forces]][^Warfare-10]<br>• [[Outland Regions Security Force - Legends\|Outland Regions Security Force]][^Rogue-Planet-2]<br>• [[Republic Navy - Legends\|Republic Navy]][^The-Citadel-11]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^A-New-Hope-4]<br>• [[Imperial Navy - Legends\|Imperial Navy]][^Death-Star-12]<br>• [[Battle Station Command - Legends\|Battle Station Command]]<br>• [[Imperial Department of Military Research - Legends\|Imperial Department of Military Research]]<br>• [[Imperial High Command - Legends\|Imperial High Command]] |
+> | Affiliation(s) | • [[Tarkin family - Legends\|Tarkin family]][^The-New-Essential-Chronology-9]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^Rogue-Planet-2]<br>• [[Judicial Forces - Legends\|Judicial Forces]][^Warfare-10]<br>• [[Outland Regions Security Force - Legends\|Outland Regions Security Force]][^Rogue-Planet-2]<br>• [[Republic Navy - Legends\|Republic Navy]][^The-Citadel-11]<br>• [[Order of the Sith Lords]][^The-New-Essential-Chronology-9]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^A-New-Hope-4]<br>• [[Imperial Navy - Legends\|Imperial Navy]][^Death-Star-12]<br>• [[Battle Station Command - Legends\|Battle Station Command]]<br>• [[Imperial Department of Military Research - Legends\|Imperial Department of Military Research]]<br>• [[Imperial High Command - Legends\|Imperial High Command]] |
 > | Apprentices | • [[Natasi Daala]] (Protégé)[^Jedi-Search-13]<br>• [[Gaen Drommel]] (Protégé)[^Wanted-by-Cracken-14] |
 
 > "*The more you tighten your grip, Tarkin, the more star systems will slip through your fingers.*"

@@ -4,8 +4,8 @@ aliases:
   - "Starros clan"
   - "Starros family"
 source: "https://starwars.fandom.com/wiki/Starros_Clan"
-revision: 15669451
-archived: 2026-12-03
+revision: 15909739
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clans]]"
@@ -40,8 +40,12 @@ By the [[Imperial Era|time]] of the [[Galactic Empire]], the clan had fallen int
 
 ## Family tree
 
+| [[Caden Starros]][^A-Test-of-Courage-1] (Avon's great-grandfather)[^A-Test-of-Courage-1] ♂ | | | | | |  | | [[Eldie Starros]][^A-Test-of-Courage-1] (Avon's great-grandmother)[^A-Test-of-Courage-1] ♀ | | | | | |  | |  | |  | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|
+|  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |
+|
 | [[Ghirra Starros]][^A-Test-of-Courage-1] ♀ | | | | | |  | | [[Avon Starros' father]][^A-Test-of-Courage-1] ♂ | | | | | |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |
 |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |
 |
@@ -121,4 +125,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%A2%E1%83%90%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%99%E1%83%9A%E1%83%90%E1%83%9C%E1%83%98)
 
 - Related categories:
-- Starros Clan
+- [[Category - Starros Clan|Starros Clan]]

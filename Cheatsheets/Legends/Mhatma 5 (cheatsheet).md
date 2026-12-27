@@ -26,7 +26,6 @@ tags:
 > **Region:** [[Mid Rim - Legends]]  
 > **Sector:** [[Freestanding subsectors - Legends]]  
 > **System:** [[Mhatma system - Legends]]  
-> **Orbital position:** 5  
 
 > [!note] World
 > **Class:** Terrestrial  

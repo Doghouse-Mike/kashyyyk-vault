@@ -1,8 +1,8 @@
 ---
 title: "Anula"
 source: "https://starwars.fandom.com/wiki/Anula"
-revision: 15769723
-archived: 2026-12-02
+revision: 15911035
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Anula
-> ![Anula-THRAP-4|250](https://static.wikia.nocookie.net/starwars/images/b/b2/Anula-THRAP-4.png/revision/latest/scale-to-width-down/800)
+> ![Anula-THRAPathfinders4|250](https://static.wikia.nocookie.net/starwars/images/d/dd/Anula-THRAPathfinders4.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

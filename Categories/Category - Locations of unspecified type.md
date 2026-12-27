@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (215)
+## Pages in this category (216)
 
 - [[Abar-12]]
 - [[Aduba-4]]
@@ -123,6 +123,7 @@ In other languages
 - [[Krodos 4]]
 - [[Kyrimorut]]
 - [[Laakonis]]
+- [[Laman]]
 - [[Lamaredd]]
 - [[Lanos]]
 - [[Laveria]]

@@ -3,8 +3,8 @@ title: "February 16"
 aliases:
   - "Feb 16"
 source: "https://starwars.fandom.com/wiki/February_16"
-revision: 15882850
-archived: 2026-12-02
+revision: 15910474
+archived: 2026-12-27
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,7 +16,6 @@ tags:
 - [[1940s#1945|1945]] – [[Jeremy Bulloch]] is born.[^Jeremy-Bulloch-1]
 - [[1982]] – [[Star Wars (1977) 59|*Star Wars* (1977) 59]] released.
 - [[1985]] – [[Return of the Jedi Weekly 87|*Return of the Jedi Weekly* 87]] published.
-- [[1990]] – *[[Entertainment Weekly Books]]* is founded.[^2]
 - [[1999]] – *[[The Essential Guide to Droids]]* published.
 - [[2000]] – *[[Sergio Aragonés Stomps Star Wars]]* published.
 - 2000 – [[Union 4|*Union* 4]] published.
@@ -37,7 +36,6 @@ tags:
 ## Notes and references
 
 [^Jeremy-Bulloch-1]: *[[This Week! in Star Wars]]* [Star Wars: The Rise of Skywalker Comes Home, the Child Lands at New York Toy Fair, and More!](https://www.youtube.com/watch?v=6_nqmjRUuMo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235130/https://www.youtube.com/watch?v=6_nqmjRUuMo)) ([Posted on StarWars.com](https://web.archive.org/web/20200221131935/https://www.starwars.com/video/disneyxd-star-wars-the-rise-of-skywalker-comes-home-the-child-lands-at-new-york-toy-fair-and-more))
-[^2]: [Critic on the loose: EW's first issue](https://ew.com/article/1990/02/16/critic-loose-ews-first-issue/) on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) (**February 16**, [[1990]]) ([backup link](https://web.archive.org/web/20160808045933/https://ew.com/article/1990/02/16/critic-loose-ews-first-issue/))
 
 ## External links
 

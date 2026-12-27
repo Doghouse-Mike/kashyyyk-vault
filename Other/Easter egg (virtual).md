@@ -3,8 +3,8 @@ title: "Easter egg (virtual)"
 aliases:
   - "List of Easter Eggs"
 source: "https://starwars.fandom.com/wiki/Easter_egg_(virtual)"
-revision: 15892285
-archived: 2026-12-21
+revision: 15910905
+archived: 2026-12-27
 categories:
   - "[[Category - Behind the scenes]]"
 tags:
@@ -14,9 +14,7 @@ tags:
 
 [[Santa Claus - Legends|Santa Claus]], an Easter egg in the *[[LEGO Star Wars]]* games
 
-A virtual **Easter egg** is a hidden message or feature in an object such as a movie, book, CD, DVD, or computer program. The term draws a parallel with the custom of the Easter egg hunt observed in Western nations and many parts of Europe. Its usage in contexts other than literal Easter eggs is believed to originate in the movie [*The Return of the Living Dead*](https://en.wikipedia.org/wiki/The_Return_of_the_Living_Dead), where a military officer uses it as a code word for lost U.S. government containers of zombies created by a chemical spill.
-
-Sometimes, an Easter egg can be an inconspicuous cameo, like the appearance of the [[Asogian|Children of the Green Planet]] and the *[[Millennium Falcon]]* in the [[Prequel trilogy|prequel trilogy]]. Some, like the former, are considered non-[[Canon|canon]] because they violate many aspects of *Star Wars* history. The numbers [[1138 (easter egg)|1138]] and [[327 (disambiguation)|327]], the phrase "[[I have a bad feeling about this]]," and name [[Tuckerization|Tuckerizations]] can also be considered Easter eggs.
+A virtual **Easter egg** is a hidden message or feature in an object such as a movie, book, CD, DVD, or computer program. Sometimes, an Easter egg can be an inconspicuous cameo, like the appearance of the [[Asogian|Children of the Green Planet]] and the *[[Millennium Falcon]]* in the [[Prequel trilogy|prequel trilogy]]. Some, like the former, are considered non-[[Canon|canon]] because they violate many aspects of *Star Wars* history. The numbers [[1138 (easter egg)|1138]] and [[327 (disambiguation)|327]], the phrase "[[I have a bad feeling about this]]," and name [[Tuckerization|Tuckerizations]] can also be considered Easter eggs.
 
 ## Easter eggs in *Star Wars* movies and TV shows
 

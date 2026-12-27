@@ -3,8 +3,8 @@ title: "Jouer au temps de l'Ancienne République"
 aliases:
   - "Star Wars: Jouer au temps de l'Ancienne République"
 source: "https://starwars.fandom.com/wiki/Jouer_au_temps_de_l'Ancienne_République"
-revision: 15835216
-archived: 2026-12-02
+revision: 15910668
+archived: 2026-12-27
 categories:
   - "[[Category - 1998 miscellaneous releases]]"
   - "[[Category - Casus Belli articles]]"
@@ -40,5 +40,7 @@ tags:
 
 |  |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[Casus Belli 115|*Casus Belli* 115]]

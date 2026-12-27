@@ -1,10 +1,11 @@
 ---
 title: "Valia"
 source: "https://starwars.fandom.com/wiki/Valia"
-revision: 15642721
-archived: 2026-12-03
+revision: 15910635
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Environmental science team (Bathoris)]]"
   - "[[Category - Galactic Republic individuals]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -26,7 +27,7 @@ tags:
 > | Eye color | Orange[^Pathfinders-3-1] |
 > | Skin color | Purple[^Pathfinders-3-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Galactic Republic]][^Pathfinders-3-1] |
+> | Affiliation(s) | • [[Galactic Republic]][^Pathfinders-3-1]<br>• [[Environmental science team (Bathoris)\|Environmental science team]][^Pathfinders-3-1] |
 
 **Valia** was a [[Lasat]] who was stationed at the Bathoris Environmental Research Station on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Bathoris]] during the [[High Republic Era]].[^Pathfinders-3-1]
 

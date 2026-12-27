@@ -3,8 +3,8 @@ title: "Jedi: Yoda"
 aliases:
   - "Jedi: Yoda"
 source: "https://starwars.fandom.com/wiki/Jedi:_Yoda"
-revision: 15605620
-archived: 2026-12-02
+revision: 15910054
+archived: 2026-12-27
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Comics that need plot summary]]"
@@ -61,6 +61,7 @@ Full cover art
 - *[[Star Wars - Clone Wars Volume 5 - The Best Blades|Star Wars: Clone Wars Volume 5: The Best Blades]]*
 - *[[Star Wars Omnibus - Clone Wars Volume 2 - The Enemy on All Sides|Star Wars Omnibus: Clone Wars Volume 2: The Enemy on All Sides]]*
 - *[[Star Wars Legends Epic Collection - The Clone Wars Vol. 1|Star Wars Legends Epic Collection: The Clone Wars Vol. 1]]*
+- *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]*
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Peekoine Opera Blues"
 source: "https://starwars.fandom.com/wiki/Peekoine_Opera_Blues"
-revision: 15835240
-archived: 2026-12-02
+revision: 15910649
+archived: 2026-12-27
 categories:
   - "[[Category - 1990 miscellaneous releases]]"
   - "[[Category - Space Gamer - Fantasy Gamer adventures]]"
@@ -70,5 +70,7 @@ Miscellanea
 
 | - [[Jediboh Opera]] - [[Jedi Men From Baronis]] - [[Two Jedi Men From Baronis]] |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[Space Gamer - Fantasy Gamer 88|*Space Gamer/Fantasy Gamer* 88]]

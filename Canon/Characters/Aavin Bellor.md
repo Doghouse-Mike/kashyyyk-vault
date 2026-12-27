@@ -1,8 +1,8 @@
 ---
 title: "Aavin Bellor"
 source: "https://starwars.fandom.com/wiki/Aavin_Bellor"
-revision: 15886350
-archived: 2026-12-21
+revision: 15909937
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Duros]]"

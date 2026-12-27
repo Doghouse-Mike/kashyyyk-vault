@@ -3,8 +3,8 @@ title: "JumpMaster 5000"
 aliases:
   - "Jumpmaster 5000"
 source: "https://starwars.fandom.com/wiki/JumpMaster_5000"
-revision: 15813995
-archived: 2026-12-02
+revision: 15910531
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"
@@ -87,5 +87,9 @@ The **JumpMaster 5000** was a model of lightly-armed [[Starship|starship]] desig
 [^SWZ-2]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Scum and Villainy Conversion Kit]] Card: [Contracted Scout — JumpMaster 5000](https://xwing-miniatures-second-edition.fandom.com/wiki/Contracted_Scout)
 [^Allies-3]: *[[Allies and Adversaries]]*
 
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC5000)
+
 - Related categories:
-- JumpMaster 5000 starships
+- [[Category - JumpMaster 5000 starships|JumpMaster 5000 starships]]

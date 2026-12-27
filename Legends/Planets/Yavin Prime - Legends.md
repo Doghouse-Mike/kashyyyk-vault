@@ -3,8 +3,8 @@ title: "Yavin Prime/Legends"
 aliases:
   - "Yavin Prime/Legends"
 source: "https://starwars.fandom.com/wiki/Yavin_Prime/Legends"
-revision: 15902101
-archived: 2026-12-21
+revision: 15910086
+archived: 2026-12-27
 categories:
   - "[[Category - Gas giants]]"
   - "[[Category - High-gravity planets]]"
@@ -124,9 +124,14 @@ tags:
 
 The [[Millennium Falcon - Legends|*Millennium Falcon*]] approaches Yavin
 
-Situated in the [[Gordian Reach - Legends|Gordian Reach]],[^TEA-2] Yavin was a huge, uninhabitable gas giant. Its [[Atmosphere - Legends|atmosphere]] was pattered with high-altitude cloud formations, molded by cyclonic storms of 600 [[Kilometer - Legends|kilometer]][[Kilometer per hour - Legends|-per-hour]] winds which boiled gases up from the troposphere. In comparison, the planetary core was a relatively small collection of frozen liquids.[^ANH-novel-6]
+> "*We're drifting into Yavin's gravitational field! The gases it's made of create constant storms and atmospheric tricks! This close—it's like one huge, natural jamming device!*"
+>
+> ―Leia Organa
+>
 
-The gas giant had numerous [[Moon - Legends|moons]], several of which were [[Planet - Legends|planet]]-sized and three capable of supporting [[Humanoid - Legends|humanoid]] life:[^ANH-novel-6] These three were [[Yavin 4 - Legends|Yavin 4]], which was the location of the [[Alliance to Restore the Republic - Legends|Rebel Alliance's]] base prior to its discovery and near destruction in the [[Battle of Yavin - Legends|Battle of Yavin]];[^ANH-3] [[Yavin 8 - Legends|Yavin 8]]; and [[Yavin 13 - Legends|Yavin 13]].[^BigRedOne-5]
+Situated in the [[Gordian Reach - Legends|Gordian Reach]],[^TEA-2] Yavin was a huge, uninhabitable gas giant. Its [[Atmosphere - Legends|atmosphere]] was pattered with high-altitude cloud formations, molded by cyclonic storms of 600 [[Kilometer - Legends|kilometer]][[Kilometer per hour - Legends|-per-hour]] winds which boiled gases up from the troposphere. In comparison, the planetary core was a relatively small collection of frozen liquids.[^ANH-novel-7]
+
+The gas giant had numerous [[Moon - Legends|moons]], several of which were [[Planet - Legends|planet]]-sized and three capable of supporting [[Humanoid - Legends|humanoid]] life:[^ANH-novel-7] These three were [[Yavin 4 - Legends|Yavin 4]], which was the location of the [[Alliance to Restore the Republic - Legends|Rebel Alliance's]] base prior to its discovery and near destruction in the [[Battle of Yavin - Legends|Battle of Yavin]];[^ANH-3] [[Yavin 8 - Legends|Yavin 8]]; and [[Yavin 13 - Legends|Yavin 13]].[^BigRedOne-5]
 
 Any craft that entered the atmosphere without the benefit of a tracking beacon would quickly become lost, its pilot disoriented by the buffeting winds. It was believed these storms lasted all the way to the surface without letting up. The immense atmospheric pressure was also something to contend with, and could easily crush an unprotected ship. It was for these reasons that Yavin was chosen as the initial location for disposing of the [[Galactic Empire - Legends|Imperial]] [[Sun Crusher]] superweapon. However, the Sun Crusher's superstrong hull proved resistant to Yavin's dense atmosphere and was quite space-worthy when later recovered by [[Kyp Durron]].
 
@@ -180,7 +185,8 @@ The PC game [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] mistak
 [^ANH-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^SWAM9-4]: ![SWAdvMagcite|109](https://static.wikia.nocookie.net/starwars/images/4/44/SWAdvMagcite.png/revision/latest/scale-to-width-down/800) "[[Quiz Attack!]]" — [[Star Wars Adventures Magazine 9|*Star Wars Adventures Magazine* 9]]
 [^BigRedOne-5]: [[Yavin - The Big Red One|Yavin: The Big Red One]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20100116175923/http://www.wizards.com/default.asp?x=starwars/article/sw20040722yavin)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20040722yavin) is defunct)
-[^ANH-novel-6]: [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization]]
+[^SW25-6]: [[Star Wars (1977) 25|*Star Wars* (1977) 25]]
+[^ANH-novel-7]: [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization]]
 
 In other languages
 

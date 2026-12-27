@@ -1,8 +1,8 @@
 ---
 title: "Puzzle Peace"
 source: "https://starwars.fandom.com/wiki/Puzzle_Peace"
-revision: 14757092
-archived: 2026-12-02
+revision: 15909715
+archived: 2026-12-27
 categories:
   - "[[Category - 2002 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -50,6 +50,7 @@ Seeing that he cannot end the conflict by negotiation, Windu carved up the statu
 - [[Star Wars Tales 13|*Star Wars Tales* 13]]
 - *[[Star Wars Tales Volume 4]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

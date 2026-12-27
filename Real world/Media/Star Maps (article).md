@@ -1,8 +1,8 @@
 ---
 title: "Star Maps (article)"
 source: "https://starwars.fandom.com/wiki/Star_Maps_(article)"
-revision: 15835192
-archived: 2026-12-03
+revision: 15910650
+archived: 2026-12-27
 categories:
   - "[[Category - 1989 miscellaneous releases]]"
   - "[[Category - Non-canon Legends media]]"
@@ -56,5 +56,7 @@ Miscellanea
 
 | - [[Asteroid field - Legends\|Asteroid field]] - [[Astrogation gazetteer]] - [[Nebula - Legends\|Gas cloud]] - [[May the Force be with you - Legends\|May the Force be with you]] - [[Planet - Legends\|Planet]] - [[Realspace - Legends\|Realspace]] - [[Hyperspace route - Legends\|Route]] - [[Star - Legends\|Star]] - [[Star cluster - Legends\|Star cluster]] - [[Star map - Legends\|Star map]] - [[Star system - Legends\|Star system]] - [[Time - Legends\|Time]]   - [[Standard day - Legends\|Standard day]] |
 | --- |
+
+## Notes and references
 
 [^Voyages-1]: *[[Voyages SF]]* was published quarterly in [[January]], [[April]], [[July]], and [[October]] of each year.

@@ -4,8 +4,8 @@ aliases:
   - "Marauder"
   - "Marauders"
 source: "https://starwars.fandom.com/wiki/Marauder_(disambiguation)"
-revision: 15496603
-archived: 2026-12-02
+revision: 15910821
+archived: 2026-12-27
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -63,6 +63,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Marauder)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Marauder)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC%EF%BC%88%E6%9B%96%E6%98%A7%E3%81%95%E5%9B%9E%E9%81%BF%EF%BC%89)
 
 \

@@ -1,8 +1,8 @@
 ---
 title: "Zoma Station"
 source: "https://starwars.fandom.com/wiki/Zoma_Station"
-revision: 15306187
-archived: 2026-12-03
+revision: 15910106
+archived: 2026-12-27
 categories:
   - "[[Category - Galactic Empire space stations]]"
   - "[[Category - Hunnoverrs sector locations]]"
@@ -17,7 +17,7 @@ tags:
 
 ## Appearances
 
-- *[[Rebel Force - Renegade|Rebel Force: Renegade]]*
+- *[[Rebel Force - Renegade|Rebel Force: Renegade]]* (First appearance)
 
 ## Notes and references
 

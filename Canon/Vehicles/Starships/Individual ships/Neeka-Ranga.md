@@ -1,8 +1,8 @@
 ---
 title: "Neeka-Ranga"
 source: "https://starwars.fandom.com/wiki/Neeka-Ranga"
-revision: 15714639
-archived: 2026-12-02
+revision: 15910739
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cruisers]]"
@@ -22,6 +22,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|starship] Neeka-Ranga
+> ![NeekaRanga-2021THR4|250](https://static.wikia.nocookie.net/starwars/images/8/87/NeekaRanga-2021THR4.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

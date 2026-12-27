@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Legacy 1: Prisoner of the Floating World, Part 1"
   - "Star Wars: Legacy 51: Prisoner of the Floating World, Part 1"
 source: "https://starwars.fandom.com/wiki/Legacy_(2013)_1"
-revision: 15831168
-archived: 2026-12-02
+revision: 15910078
+archived: 2026-12-27
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends media]]"
@@ -101,6 +101,7 @@ Exclusive Wondercon 2013 variant cover, by [[Dan Panosian]].
 
 - *[[Star Wars - Legacy Volume II Book 1—Prisoner of the Floating World|Star Wars: Legacy Volume II Book 1—Prisoner of the Floating World]]*
 - *[[Star Wars Legends Epic Collection - Legacy Vol. 4|Star Wars Legends Epic Collection: Legacy Vol. 4]]*
+- *[[Star Wars Legends - Legacy Omnibus Vol. 2|Star Wars Legends: Legacy Omnibus Vol. 2]]*
 
 ## Appearances
 

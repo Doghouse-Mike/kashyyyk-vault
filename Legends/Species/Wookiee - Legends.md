@@ -9,8 +9,8 @@ aliases:
   - "Wookies"
   - "Wooky"
 source: "https://starwars.fandom.com/wiki/Wookiee/Legends"
-revision: 15907314
-archived: 2026-12-25
+revision: 15910923
+archived: 2026-12-27
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mammalian sentient species]]"

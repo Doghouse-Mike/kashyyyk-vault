@@ -5,8 +5,8 @@ aliases:
   - "La Nouvelle République: Une autre époque pour Star Wars"
   - "Le Nouvelle République: Une autre époque pour Star Wars"
 source: "https://starwars.fandom.com/wiki/La_Nouvelle_République_:_Une_autre_époque_pour_Star_Wars"
-revision: 15809330
-archived: 2026-12-02
+revision: 15910661
+archived: 2026-12-27
 categories:
   - "[[Category - 1995 miscellaneous releases]]"
   - "[[Category - Casus Belli articles]]"
@@ -33,5 +33,7 @@ tags:
 ### Collected in
 
 - [[Casus Belli 89|*Casus Belli* 89]]
+
+## Notes and references
 
 [^1]: [[Casus Belli 89|*Casus Belli* 89]]

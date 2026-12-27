@@ -4,8 +4,8 @@ aliases:
   - "Episode 14"
   - "Episode 14 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Hey_there_Grogu"
-revision: 15909206
-archived: 2026-12-25
+revision: 15909620
+archived: 2026-12-27
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -68,5 +68,5 @@ Vehicles and vessels
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%9E%E1%83%98%E1%83%96%E1%83%9D%E1%83%93%E1%83%98_14_(%E1%83%92%E1%83%A0%E1%83%9D%E1%83%92%E1%83%A3:_%E1%83%A7%E1%83%95%E1%83%94%E1%83%9A%E1%83%90%E1%83%96%E1%83%94_%E1%83%A1%E1%83%90%E1%83%A7%E1%83%95%E1%83%90%E1%83%A0%E1%83%94%E1%83%9A%E1%83%98_%E1%83%92%E1%83%90%E1%83%9A%E1%83%90%E1%83%A5%E1%83%A2%E1%83%98%E1%83%99%E1%83%90%E1%83%A8%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%90%E1%83%9A%E1%83%90%E1%83%9B%E1%83%98,_%E1%83%92%E1%83%A0%E1%83%9D%E1%83%92%E1%83%A3)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E7%AC%AC14%E8%A9%B1%EF%BC%88%E3%82%B0%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%BC%E3%83%BB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%86%E3%82%B9%E3%83%88%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%BB%E3%82%B6%E3%83%BB%E3%82%AE%E3%83%A3%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%BC%EF%BC%89)

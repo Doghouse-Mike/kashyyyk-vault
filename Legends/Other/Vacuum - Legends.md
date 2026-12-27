@@ -3,8 +3,8 @@ title: "Vacuum/Legends"
 aliases:
   - "Vacuum/Legends"
 source: "https://starwars.fandom.com/wiki/Vacuum/Legends"
-revision: 15900242
-archived: 2026-12-21
+revision: 15909749
+archived: 2026-12-27
 categories:
   - "[[Category - Astrophysics]]"
   - "[[Category - Legends articles]]"
@@ -45,6 +45,7 @@ While sound can be heard from spaceships in many Star Wars works, in reality, so
 - "[[Young Love... Such a Pain!]]" — *[[Secrets of Naboo]]*
 - [[Operation - Clodhopper|Operation: Clodhopper Part I: Rendezvous at Frundle's]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223021528/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part1) is defunct) (Mentioned only)
 - [[Operation - Clodhopper|Operation: Clodhopper Part III: Accelerated Departure]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20040223014641/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part3) is defunct) (Mentioned only)
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Rising Malevolence|Rising *Malevolence*]]"
 - "[[The Heart of the Universe]]" — *[[Star Wars Gamemaster Screen]]*
 - "[[Perlemian Haul (adventure)|Perlemian Haul]]" — [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (Mentioned only)

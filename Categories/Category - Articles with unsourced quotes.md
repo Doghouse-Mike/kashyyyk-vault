@@ -4,8 +4,8 @@ aliases:
   - "Category:Articles with unsourced quotes"
   - "Category:Unsourced quotes"
 source: "https://starwars.fandom.com/wiki/Category:Articles_with_unsourced_quotes"
-revision: 15901339
-archived: 2026-12-21
+revision: 15910783
+archived: 2026-12-27
 categories:
   - "[[Category - Hidden categories]]"
   - "[[Category - High-priority template and page issues - Empty]]"

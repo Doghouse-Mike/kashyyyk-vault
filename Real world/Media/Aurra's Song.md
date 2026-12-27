@@ -1,8 +1,8 @@
 ---
 title: "Aurra's Song"
 source: "https://starwars.fandom.com/wiki/Aurra's_Song"
-revision: 15463830
-archived: 2026-12-02
+revision: 15909717
+archived: 2026-12-27
 categories:
   - "[[Category - 2000 articles and stories]]"
   - "[[Category - Dark Horse Comics comic stories]]"
@@ -44,9 +44,10 @@ Originally black-and-white, the story was printed in color in *[[Star Wars Omnib
 
 ### Collected in
 
-- *[[Dark Horse Presents Annual 2000|Dark Horse Presents Annual 2000: Girls Rule!]]*
+- *[[Dark Horse Presents Annual 2000]]*
 - *[[Star Wars Omnibus - Rise of the Sith|Star Wars Omnibus: Rise of the Sith]]*
 - *[[Star Wars Legends Epic Collection - The Menace Revealed Vol. 2|Star Wars Legends Epic Collection: The Menace Revealed Vol. 2]]*
+- *[[Star Wars Legends - The Menace Revealed Omnibus Vol. 1|Star Wars Legends: The Menace Revealed Omnibus Vol. 1]]*
 
 ## Appearances
 

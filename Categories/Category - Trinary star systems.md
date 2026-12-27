@@ -19,12 +19,13 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
 - [[Amaltanna system - Legends|Amaltanna system/Legends]]
 - [[Batuu system]]
 - [[Boro-borosa system - Legends|Boro-borosa system/Legends]]
 - [[Cerean system]]
+- [[Crseih system - Legends|Crseih system/Legends]]
 - [[Gepparin system - Legends|Gepparin system/Legends]]
 - [[Hali system - Legends|Hali system/Legends]]
 - [[Hetzal system]]

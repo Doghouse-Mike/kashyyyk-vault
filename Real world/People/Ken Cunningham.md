@@ -1,8 +1,8 @@
 ---
 title: "Ken Cunningham"
 source: "https://starwars.fandom.com/wiki/Ken_Cunningham"
-revision: 15876538
-archived: 2026-12-02
+revision: 15910149
+archived: 2026-12-27
 categories:
   - "[[Category - Directors]]"
   - "[[Category - LEGO employees]]"
@@ -18,7 +18,9 @@ tags:
 
 **Ken Cunningham** is a director who directed [[Disney+]]'s *[[The LEGO Star Wars Holiday Special]]*.[^SW-com-1]
 
-## Filmography
+## Works
+
+### Filmography
 
 - *[[The LEGO Star Wars Holiday Special]]* (Director)
 - *[[LEGO Star Wars Terrifying Tales]]* (Director)

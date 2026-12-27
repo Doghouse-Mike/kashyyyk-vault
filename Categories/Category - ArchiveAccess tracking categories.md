@@ -38,7 +38,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (48)
+## Pages in this category (51)
 
 - [[Category - Acme usages with the same archivedate value|Category:Acme usages with the same archivedate value]]
 - [[Category - Amazon usages with the same archivedate value|Category:Amazon usages with the same archivedate value]]
@@ -76,12 +76,15 @@ In other languages
 - [[Category - SWArchive usages with archived URLs not in Archive|Category:SWArchive usages with archived URLs not in Archive]]
 - [[Category - SWArchive usages with the same archivedate value|Category:SWArchive usages with the same archivedate value]]
 - [[Category - SWMusicWeb usages with the same archivedate value|Category:SWMusicWeb usages with the same archivedate value]]
+- [[Category - SWU usages with archived URLs not in Archive|Category:SWU usages with archived URLs not in Archive]]
+- [[Category - SWU usages with custom archivedate|Category:SWU usages with custom archivedate]]
 - [[Category - SWU usages with the same archivedate value|Category:SWU usages with the same archivedate value]]
 - [[Category - Topps usages with the same archivedate value|Category:Topps usages with the same archivedate value]]
 - [[Category - TORweb usages with the same archivedate value|Category:TORweb usages with the same archivedate value]]
 - [[Category - Twitter usages with archived URLs not in Archive|Category:Twitter usages with archived URLs not in Archive]]
 - [[Category - Twitter usages with custom archivedate|Category:Twitter usages with custom archivedate]]
 - [[Category - Twitter usages with the same archivedate value|Category:Twitter usages with the same archivedate value]]
+- [[Category - UnlimitedWeb usages with custom archivedate|Category:UnlimitedWeb usages with custom archivedate]]
 - [[Category - UnlimitedWeb usages with the same archivedate value|Category:UnlimitedWeb usages with the same archivedate value]]
 - [[Category - XboxWeb usages with archived URLs not in Archive|Category:XboxWeb usages with archived URLs not in Archive]]
 - [[Category - XboxWeb usages with the same archivedate value|Category:XboxWeb usages with the same archivedate value]]

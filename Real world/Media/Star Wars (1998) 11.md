@@ -6,8 +6,8 @@ aliases:
   - "Star Wars Republic 11: Outlander, Part 5"
   - "Star Wars: Republic 11: Outlander, Part 5"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1998)_11"
-revision: 15909441
-archived: 2026-12-25
+revision: 15909687
+archived: 2026-12-27
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends media]]"

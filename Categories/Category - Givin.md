@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [[Chrag'mak'al]]
 - [[Daggibus Scoritoles]]
@@ -47,6 +47,7 @@ In other languages
 - [[Unidentified Givin 1]]
 - [[Unidentified Givin 2]]
 - [[Unidentified Givin codebreaker]]
+- [[Unidentified Givin driver]]
 - [[Unidentified Givin Jedi]]
 - [[Unidentified Givin Sith]]
 - [[Vul Isen]]

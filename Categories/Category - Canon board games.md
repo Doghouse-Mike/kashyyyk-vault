@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (35)
+## Pages in this category (36)
 
 - [[Carcassonne - Star Wars|Carcassonne: Star Wars]]
 - [[Carcassonne - Star Wars – Erweiterung 1|Carcassonne: Star Wars – Erweiterung 1]]
@@ -44,6 +44,7 @@ In other languages
 - [[Star Wars Sorry!]]
 - [[Star Wars Trivia Game]]
 - [[Star Wars Villainous - Power of the Dark Side|Star Wars Villainous: Power of the Dark Side]]
+- [[Star Wars Villainous - Scum and Villainy|Star Wars Villainous: Scum and Villainy]]
 - [[Star Wars - Battle of Hoth|Star Wars: Battle of Hoth]]
 - [[Star Wars - Dark Side Rising|Star Wars: Dark Side Rising]]
 - [[Star Wars - Outer Rim|Star Wars: Outer Rim]]

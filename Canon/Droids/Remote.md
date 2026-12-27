@@ -8,8 +8,8 @@ aliases:
   - "Target-remote"
   - "Training Remote"
 source: "https://starwars.fandom.com/wiki/Remote"
-revision: 15900570
-archived: 2026-12-21
+revision: 15910398
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid classifications]]"
@@ -40,7 +40,7 @@ During the [[Imperial Era]], the [[Galactic Empire]] used remotes such as the Ma
 
 By [[34 ABY]], remotes had also been repurposed for combat purposes by the [[First Order]], a successor state to the Galactic Empire. A [[Spider probe droid|spider probe droid]] in the [[Dassal system]] was equipped with at least three remotes. These remotes were equipped with blasters and saw action against the [[Resistance]] [[Pilot|pilots]] [[Poe Dameron]] and [[Kazuda Xiono]] who were [[Mission to the Dassal system|investigating]] First Order activities in that system.[^The-Core-Problem-6]
 
-[[Rey Skywalker|Rey]] used red versions of them while training on [[Ajan Kloss]].[^EP9-7]
+[[Rey Skywalker|Rey]] used them while training on [[Ajan Kloss]].[^EP9-7]
 
 ## Appearances
 

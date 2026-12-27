@@ -1,8 +1,8 @@
 ---
 title: "Derek Holt"
 source: "https://starwars.fandom.com/wiki/Derek_Holt"
-revision: 15895392
-archived: 2026-12-21
+revision: 15910921
+archived: 2026-12-27
 categories:
   - "[[Category - Star Wars - Droids - The Adventures of R2-D2 and C-3PO production staff]]"
 kind: "People"
@@ -30,14 +30,14 @@ tags:
 
 - [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars: Droids: The Adventures of R2-D2 and C-3PO*]]
 
-## External links
-
-- Derek HOLT ([@derekholtmusic](https://www.facebook.com/derekholtmusic)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) (screenshot)
-- Derek Holt ([@derekholtofficial](https://instagram.com/derekholtofficial)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1212-2334-08/https://www.instagram.com:443/derekholtofficial)) (screenshot)
-- [Derek Holt](https://www.linkedin.com/in/derek-holt-93204319) on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) (screenshot)
-
 ## Notes and references
 
 [^Trading-Card-Back-1]: [2018-20 J2 Cards Classic Rock #909 Derek Holt](https://www.tcdb.com/ViewCard.cfm/sid/195449/cid/14676204/2018-20-J2-Cards-Classic-Rock-909-Derek-Holt) on the [Trading Card Database](https://tcdb.com) ([backup link](https://web.archive.org/web/20261211154046/https://www.tcdb.com/ViewCard.cfm/sid/195449/cid/14676204/2018-20-J2-Cards-Classic-Rock-909-Derek-Holt))
 [^Interview-2]: [Interview with Derek Holt, formerly of The Climax Blues Band](https://www.rediscoverthe80s.com/2017/09/interview-with-derek-holt-climax-blues-band.html) by OldSchool80s on [Rediscover the 80s](https://www.rediscoverthe80s.com/) ([[September 15]], [[2017]]) ([backup link](https://web.archive.org/web/20260717145307/https://www.rediscoverthe80s.com/2017/09/interview-with-derek-holt-climax-blues-band.html))
 [^Droids-3]: [[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|*Star Wars: Droids: The Adventures of R2-D2 and C-3PO*]]
+
+## External links
+
+- Derek HOLT ([@derekholtmusic](https://www.facebook.com/derekholtmusic)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) (screenshot)
+- Derek Holt ([@derekholtofficial](https://instagram.com/derekholtofficial)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1212-2334-08/https://www.instagram.com:443/derekholtofficial)) (screenshot)
+- [Derek Holt](https://www.linkedin.com/in/derek-holt-93204319) on [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) (screenshot)

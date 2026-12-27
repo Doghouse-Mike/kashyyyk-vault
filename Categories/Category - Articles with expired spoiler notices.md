@@ -3,11 +3,11 @@ title: "Category:Articles with expired spoiler notices"
 aliases:
   - "Category:Articles with expired spoiler notices"
 source: "https://starwars.fandom.com/wiki/Category:Articles_with_expired_spoiler_notices"
-revision: 15909317
-archived: 2026-12-25
+revision: 15909994
+archived: 2026-12-27
 categories:
   - "[[Category - Hidden categories]]"
-  - "[[Category - Low-priority template and page issues]]"
+  - "[[Category - Low-priority template and page issues - Empty]]"
 tags:
   - fandom/starwars
 ---

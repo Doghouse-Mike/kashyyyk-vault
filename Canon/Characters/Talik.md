@@ -1,8 +1,8 @@
 ---
 title: "Talik"
 source: "https://starwars.fandom.com/wiki/Talik"
-revision: 15769739
-archived: 2026-12-03
+revision: 15909741
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications engineers]]"
@@ -18,7 +18,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Talik
-> ![Talik-THRAP-1|250](https://static.wikia.nocookie.net/starwars/images/3/3c/Talik-THRAP-1.png/revision/latest/scale-to-width-down/800)
+> ![Talik-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/5/5a/Talik-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

@@ -3,8 +3,8 @@ title: "Katja Mox"
 aliases:
   - "Unidentified Pantoran racer"
 source: "https://starwars.fandom.com/wiki/Katja_Mox"
-revision: 15828062
-archived: 2026-12-02
+revision: 15910824
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"
@@ -12,6 +12,7 @@ categories:
   - "[[Category - Galactic League racers]]"
   - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Pantorans]]"
+  - "[[Category - Personnel of the Galactic Empire]]"
 homeworld:
   - "[[Coruscant]]"
 skin_color:
@@ -36,12 +37,12 @@ tags:
 > | Eye color | Yellow [^Galactic-Racer-1] |
 > | Skin color | [[Color\|Blue]][^Galactic-Racer-1] |
 > | **Family information** | |
-> | Family | Mox family[^Galactic-Racer-1] |
-> | Parent(s) | A [[Katja Mox's mother\|mother]][^Galactic-Racer-1] |
+> | Family | [[Mox family]][^Galactic-Racer-1] |
+> | Parent(s) | [[Katja Mox's mother]][^Galactic-Racer-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • MoxCorp[^Galactic-Racer-1]<br>• [[Galactic League]][^Galactic-Racer-1] |
+> | Affiliation(s) | • [[MoxCorp]][^Galactic-Racer-1]<br>• [[Galactic Empire]][^Galactic-Racer-1]<br>• [[Galactic League]][^Galactic-Racer-1] |
 
-**Katja Mox** was a [[Pantoran]] [[Gender|female]] who was a member of her family's [[Galactic Empire|Imperial]]-loyal shipping company MoxCorp. When MoxCorp was shut down by the [[New Republic]] due to Imperial ties and her [[Katja Mox's mother|mother]] was imprisoned, Katja reignited her love for racing and joined the [[Galactic League]] to operate as a [[Racer|racer]] [[Pilot|pilot]].[^Galactic-Racer-1]
+**Katja Mox** was a [[Pantoran]] [[Gender|female]] who was a member of her [[Mox family|family's]] [[Galactic Empire|Imperial]]-loyal shipping company [[MoxCorp]]. When MoxCorp was shut down by the [[New Republic]] due to Imperial ties and her [[Katja Mox's mother|mother]] was imprisoned, Katja reignited her love for racing and joined the [[Galactic League]] to operate as a [[Racer|racer]] [[Pilot|pilot]].[^Galactic-Racer-1]
 
 ## Behind the scenes
 

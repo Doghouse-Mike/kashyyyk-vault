@@ -7,8 +7,8 @@ aliases:
   - "Untitled Star Wars film (2027)"
   - "Untitled Star Wars film (Shawn Levy)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Starfighter"
-revision: 15908495
-archived: 2026-12-25
+revision: 15911050
+archived: 2026-12-27
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon films]]"

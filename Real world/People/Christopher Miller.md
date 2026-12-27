@@ -3,8 +3,8 @@ title: "Christopher Miller"
 aliases:
   - "Chris Miller"
 source: "https://starwars.fandom.com/wiki/Christopher_Miller"
-revision: 15891234
-archived: 2026-12-21
+revision: 15909730
+archived: 2026-12-27
 categories:
   - "[[Category - Directors]]"
   - "[[Category - Producers]]"
@@ -43,7 +43,7 @@ In [[2018]], in response to if the concept of the [[Cloud-Riders]] from *[[Solo 
 
 ## Notes and references
 
-[^Tribute-Mag-1]: [Christopher Miller Biography](https://www.tribute.ca/people/biography/christopher-miller/39320/) on *[Tribute](https://en.wikipedia.org/wiki/Tribute_(magazine%29)* ([backup link](https://web.archive.org/web/20261208101512/https://www.tribute.ca/people/biography/christopher-miller/39320/))
+[^Tribute-Mag-1]: [Christopher Miller Biography](https://www.tribute.ca/people/biography/christopher-miller/39320/) on [*Tribute*](https://en.wikipedia.org/wiki/Tribute_(magazine%29) ([backup link](https://web.archive.org/web/20261208101512/https://www.tribute.ca/people/biography/christopher-miller/39320/))
 [^Directors-2]: [A Message From Lucasfilm Regarding the Untitled Han Solo Film](https://www.starwars.com/news/a-message-from-lucasfilm-regarding-the-untitled-han-solo-film) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200108023125/https://www.starwars.com/news/a-message-from-lucasfilm-regarding-the-untitled-han-solo-film))
 [^Ron-Howard-3]: [Ron Howard to Assume Directorial Duties on the Untitled Han Solo Film](https://www.starwars.com/news/ron-howard-to-assume-directorial-duties-on-the-untitled-han-solo-film) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190909190614/https://www.starwars.com/news/ron-howard-to-assume-directorial-duties-on-the-untitled-han-solo-film))
 [^Twitter-4]: Jon Kasdan ([@JonKasdan](https://twitter.com/JonKasdan)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/JonKasdan/status/995504590337466368)): "Not a coincidence at all. In the earliest drafts of the script Enfys Marauders attacked the Conveyex on Bantha II skiffs. When Chris & Phil decided they wanted to do swoop bikes instead, we found the Cloud Riders on Wookieepedia, from above Marvel comic, and it STUCK." (screenshot)

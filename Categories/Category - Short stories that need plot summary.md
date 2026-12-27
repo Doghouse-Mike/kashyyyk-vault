@@ -11,7 +11,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (408)
+## Pages in this category (407)
 
 - [[A Bad Feeling About This]]
 - [[A Coruscant Solstice]]
@@ -372,7 +372,6 @@ tags:
 - [[The Spirit of Life Day]]
 - [[The Steadfast Soldier]]
 - [[The Syrox Redemption]]
-- [[The Tree of Life]]
 - [[The Truest Duty]]
 - [[The Veteran]]
 - [[The Weekly Luncheon]]

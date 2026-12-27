@@ -1,8 +1,8 @@
 ---
 title: "Hoverbike"
 source: "https://starwars.fandom.com/wiki/Hoverbike"
-revision: 15710451
-archived: 2026-12-02
+revision: 15910304
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Speeder bike models]]"
@@ -36,6 +36,7 @@ The human boy [[Wim]] rode [[Wim's hoverbike|his bike]] in an effort to make it 
 
 ## Appearances
 
+- *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* (Mentioned only)
 - ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* — "[[This Could Be a Real Adventure]]" (First appearance)
@@ -71,5 +72,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9B%E3%83%90%E3%83%BC%E3%83%90%E3%82%A4%E3%82%AF)
 
 - Related categories:
-- Hoverbike models
-- Hoverbikes
+- [[Category - Hoverbike models|Hoverbike models]]
+- [[Category - Hoverbikes|Hoverbikes]]

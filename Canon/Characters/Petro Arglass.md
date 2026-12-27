@@ -1,8 +1,8 @@
 ---
 title: "Petro Arglass"
 source: "https://starwars.fandom.com/wiki/Petro_Arglass"
-revision: 15908213
-archived: 2026-12-25
+revision: 15911011
+archived: 2026-12-27
 categories:
   - "[[Category - Admirals and generals]]"
   - "[[Category - Canon articles]]"
@@ -26,14 +26,14 @@ tags:
 > | Hair color | [[Color\|Black]][^Pathfinders-1-1] |
 > | Skin color | Green[^Pathfinders-1-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | Jagoth Dominion[^Pathfinders-1-1] |
+> | Affiliation(s) | Jagothian Dominion[^Pathfinders-1-1] |
 
 > "*Greetings, people of the Republic! I am General* Petro Arglass *of the* Jagoth Dominion, *and I bid you accompany me to our reception facility, where your case may be heard.*"
 >
 > ―Petro Arglass, to a Pathfinder team
 >
 
-[[General]] **Petro Arglass** was an individual who served the Jagoth Dominion on the [[Planet|planet]] [[Jagoth]] during the [[High Republic Era]].[^Pathfinders-1-1]
+[[General]] **Petro Arglass** was an individual who served the Jagothian Dominion on the [[Planet|planet]] [[Jagoth]] during the [[High Republic Era]].[^Pathfinders-1-1]
 
 ## Appearances
 

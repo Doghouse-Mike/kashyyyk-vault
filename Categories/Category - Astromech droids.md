@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (191)
+## Pages in this category (192)
 
 - [[08-RD]]
 - [[2J-4DPR]]
@@ -91,6 +91,7 @@ In other languages
 - [[Dorotsech's astromech droid]]
 - [[E5-D5]]
 - [[Ee-Seventeen]]
+- [[Exoh]]
 - [[F3-T2]]
 - [[Friendly (droid)]]
 - [[G1-G1]]

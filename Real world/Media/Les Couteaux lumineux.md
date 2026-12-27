@@ -3,8 +3,8 @@ title: "Les Couteaux lumineux"
 aliases:
   - "Les couteaux lumineux"
 source: "https://starwars.fandom.com/wiki/Les_Couteaux_lumineux"
-revision: 15809270
-archived: 2026-12-02
+revision: 15910655
+archived: 2026-12-27
 categories:
   - "[[Category - 1992 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -82,5 +82,7 @@ Miscellanea
 
 | - [[Colonel - Legends\|Colonel]] - [[Pirate - Legends\|Pirate]] |
 | --- |
+
+## Notes and references
 
 [^1]: [[Casus Belli 70|*Casus Belli* 70]]

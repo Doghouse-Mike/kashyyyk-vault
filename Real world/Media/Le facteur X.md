@@ -4,8 +4,8 @@ aliases:
   - "The X Factor"
   - "X Factor"
 source: "https://starwars.fandom.com/wiki/Le_facteur_X"
-revision: 15835218
-archived: 2026-12-02
+revision: 15910669
+archived: 2026-12-27
 categories:
   - "[[Category - 1998 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -94,5 +94,7 @@ Miscellanea
 
 | - [[Time travel - Legends\|Time travel]] |
 | --- |
+
+## Notes and references
 
 [^Date-1]: [[Casus Belli 115|*Casus Belli* 115]]

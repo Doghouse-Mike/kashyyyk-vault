@@ -1,8 +1,8 @@
 ---
 title: "Harby"
 source: "https://starwars.fandom.com/wiki/Harby"
-revision: 15769577
-archived: 2026-12-02
+revision: 15909760
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Duros]]"
@@ -17,7 +17,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Harby
-> ![Harby-THRAP-1|250](https://static.wikia.nocookie.net/starwars/images/c/cf/Harby-THRAP-1.png/revision/latest/scale-to-width-down/800)
+> ![Harby-THRAPathfinders1|250](https://static.wikia.nocookie.net/starwars/images/9/9b/Harby-THRAPathfinders1.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

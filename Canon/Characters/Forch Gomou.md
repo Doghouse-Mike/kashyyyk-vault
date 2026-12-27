@@ -1,8 +1,8 @@
 ---
 title: "Forch Gomou"
 source: "https://starwars.fandom.com/wiki/Forch_Gomou"
-revision: 15812523
-archived: 2026-12-02
+revision: 15910884
+archived: 2026-12-27
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"
@@ -27,7 +27,7 @@ tags:
 > | Hair color | [[Color\|Black]][^SWVE-1] |
 > | Eye color | Brown[^SWVE-1] |
 
-**Forch Gomou** was a reactor tender working in [[22 BBY]] on [[Coruscant]]. He wore a Burgundy Bodysuit.[^SWVE-1] Gomou was a patron in the [[Outlander Club]], in the [[Uscru Entertainment District]], in the last years of the [[Galactic Republic]].[^AotC-2] Gomou had [[Color|black]] [[Hair|hair]] and brown [[Eye|eyes]].[^SWVE-1]
+**Forch Gomou**[^SWVE-1] was a reactor tender working in [[22 BBY]] on [[Coruscant]]. He wore burgundy coveralls.[^SWVE-1] Gomou was a patron in the [[Outlander Club]], in the [[Uscru Entertainment District]], in the last years of the [[Galactic Republic]]. Gomou had [[Color|black]] [[Hair|hair]] and brown [[Eye|eyes]].[^SWVE-1]
 
 ## Behind the scenes
 
@@ -45,7 +45,6 @@ Gomou's name is already known from the original [[The Official Star Wars Fact Fi
 ## Notes and references
 
 [^SWVE-1]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^AotC-2]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 
 In other languages
 
