@@ -3,8 +3,8 @@ title: "Jumpstar hyperdrive generator"
 aliases:
   - "Jumpstar hyperdrive generator"
 source: "https://starwars.fandom.com/wiki/Jumpstar_hyperdrive_generator"
-revision: 14189228
-archived: 2026-12-02
+revision: 15912375
+archived: 2026-12-29
 categories:
   - "[[Category - Hyperdrive units]]"
   - "[[Category - Kuat Drive Yards products]]"
@@ -32,6 +32,7 @@ The **Jumpstar hyperdrive generator** was a model of [[Hyperdrive - Legends|Hype
 
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]] (First mentioned)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 ## Notes and references
 

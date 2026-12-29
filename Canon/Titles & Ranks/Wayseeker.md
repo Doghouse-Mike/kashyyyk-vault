@@ -1,8 +1,8 @@
 ---
 title: "Wayseeker"
 source: "https://starwars.fandom.com/wiki/Wayseeker"
-revision: 15724797
-archived: 2026-12-03
+revision: 15911633
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi ranks]]"
@@ -85,6 +85,7 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the term [[Gray Jed
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Buscador_de_caminos)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%96%E1%83%98%E1%83%A1%E1%83%9B%E1%83%90%E1%83%AB%E1%83%98%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98)
 
 - Related categories:
-- Wayseekers
+- [[Category - Wayseekers|Wayseekers]]

@@ -21,8 +21,9 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (20)
+## Pages in this category (21)
 
+- [[Cassian's supercar]]
 - [[Category - Crane transport models|Category:Crane transport models]]
 - [[Category - Crawlers|Category:Crawlers]]
 - [[Category - Tanks|Category:Tanks]]

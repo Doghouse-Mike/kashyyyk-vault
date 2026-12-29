@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (153)
+## Pages in this category (154)
 
 - [[032944]]
 - [[035762]]
@@ -141,6 +141,7 @@ In other languages
 - [[S-04-12]]
 - [[S-04-18]]
 - [[Sacred Scroll of Gurrisalia]]
+- [[Saltbite's Racing Form]]
 - [[Sayings]]
 - [[Sebulba's secret note to Jabba]]
 - [[Shipment log 459]]

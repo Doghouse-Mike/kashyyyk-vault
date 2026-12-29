@@ -1,8 +1,8 @@
 ---
 title: "Nim'Ri"
 source: "https://starwars.fandom.com/wiki/Nim'Ri"
-revision: 15015144
-archived: 2026-12-02
+revision: 15912755
+archived: 2026-12-29
 categories:
   - "[[Category - Cularin residents]]"
   - "[[Category - Guards]]"
@@ -21,12 +21,13 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Cularin - Legends\|Cularin]] |
+> | Homeworld | [[Cularin - Legends\|Cularin]][^CAN-1] |
 > | **Descriptive information** | |
-> | Species | [[Trandoshan - Legends\|Trandoshan]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Trandoshan - Legends\|Trandoshan]][^ACP-2] |
+> | Gender | [[Gender - Legends\|Male]][^ACP-2] |
+> | Pronouns | He/him[^ACP-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[House Hirskaala]]<br>• [[Cularin resistance]] |
+> | Affiliation(s) | • [[House Hirskaala]][^ACP-2]<br>• [[Cularin resistance]] |
 
 **Nim'Ri** was a [[Cularin - Legends|Cularin]]-born[^CAN-1] [[Trandoshan - Legends|Trandoshan]] [[Gender - Legends|male]] security manager[^ACP-2] and a resistance fighter in the years before the [[Clone Wars - Legends|Clone Wars]].[^TRW-3] Unlike most Trandoshans, Nim'Ri did not have a problem with [[Wookiee - Legends|Wookiees]].[^ACP-2]
 

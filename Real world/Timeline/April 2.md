@@ -3,8 +3,8 @@ title: "April 2"
 aliases:
   - "Apr 2"
 source: "https://starwars.fandom.com/wiki/April_2"
-revision: 15750296
-archived: 2026-12-02
+revision: 15911432
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -32,6 +32,7 @@ tags:
 - 2005 – *[[The Last of the Jedi - The Desperate Mission|The Last of the Jedi: The Desperate Mission]]* published.
 - 2005 – *[[Ultimate Sticker Book - Star Wars - Revenge of the Sith|Ultimate Sticker Book: Star Wars: Revenge of the Sith]]* published.
 - 2005 – [[Star Wars - Visionaries|Visionaries]] published.
+- [[2008]] – [[Star Wars - Das offizielle Magazin 49|*Star Wars - Das offizielle Magazin* 49]] published.[^Date-2]
 - [[2009]] – *[[Star Wars Battlefront - Mobile Squadrons|Star Wars Battlefront: Mobile Squadrons]]* released.
 - 2009 – [[Frank Springer]] dies.
 - [[2010]] – "[[Bounty Hunters (episode)|Bounty Hunters]]" airs on Cartoon Network.
@@ -50,11 +51,10 @@ tags:
 - [[2026]] – *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]* published in the UK.
 - 2026 – [[Journey to Star Wars - The Rise of Skywalker - Resistance Heroes (audiobook)|*Journey to Star Wars: The Rise of Skywalker: Resistance Heroes* audiobook]] released.
 
-\
-
 ## Notes and references
 
 [^Alec-Guinness-1]: *[[This Week! in Star Wars]]* [Star Wars: The High Republic Characters Revealed, Your Cute Pets, and more!](https://www.youtube.com/watch?v=1sxFUHcLRxw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200618055733/https://www.youtube.com/watch?v=1sxFUHcLRxw)) ([Posted on StarWars.com](https://web.archive.org/web/20200506211416/https://www.starwars.com/video/get-a-first-look-at-star-wars-the-high-republic-jedi-concept-art))
+[^Date-2]: [Das Offizielle Magazin #49](https://web.archive.org/web/20080611110044/https://www.starwars.com/community/fanclub/mag/news20080402.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20080402.html) is defunct)
 
 ## External links
 

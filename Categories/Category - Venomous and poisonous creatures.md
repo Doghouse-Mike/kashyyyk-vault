@@ -39,7 +39,7 @@ In other languages
 - [[Cuttle-tick]]
 - [[Dalyrake]]
 - [[Devaronian fur-spider]]
-- [[Dinko (creature)]]
+- [[Dinko (creature) - Legends|Dinko (creature)/Legends]]
 - [[Divvik]]
 - [[Draagax]]
 - [[Dragonsnake]]

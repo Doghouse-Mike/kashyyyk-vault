@@ -1,12 +1,12 @@
 ---
 title: "Disorders of Magnitude"
 source: "https://starwars.fandom.com/wiki/Disorders_of_Magnitude"
-revision: 15034706
-archived: 2026-12-02
+revision: 15911716
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire propaganda]]"
-  - "[[Category - Holofilms]]"
+  - "[[Category - Holodramas]]"
 type: "Holodrama"
 continuity: "Canon"
 kind: "Media"

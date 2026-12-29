@@ -3,8 +3,8 @@ title: "Orinda system/Legends"
 aliases:
   - "Orinda system/Legends"
 source: "https://starwars.fandom.com/wiki/Orinda_system/Legends"
-revision: 15631446
-archived: 2026-12-02
+revision: 15911701
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Empire star systems]]"
   - "[[Category - Galactic Republic star systems]]"
@@ -85,4 +85,4 @@ The **Orinda system** was located in the [[Mid Rim - Legends|Mid Rim]] and conta
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Orinda-System)
-- [español](https://starwars.fandom.com/es/wiki/Sistema_Orinda)
+- [español](https://starwars.fandom.com/es/wiki/Sistema_Orinda/Leyendas)

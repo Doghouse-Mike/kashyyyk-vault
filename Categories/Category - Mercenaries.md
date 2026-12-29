@@ -27,7 +27,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (608)
+## Pages in this category (609)
 
 - [[8t88]]
 - [[Abediah Viess]]
@@ -207,6 +207,7 @@ In other languages
 - [[Feskitt Bobb]]
 - [[Fido Blick]]
 - [[Forig Thull]]
+- [[Gabral Rust]]
 - [[Galiir Ac Yandar]]
 - [[Gallandro]]
 - [[Gallandro - Legends|Gallandro/Legends]]

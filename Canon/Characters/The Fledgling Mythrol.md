@@ -3,8 +3,8 @@ title: "The Fledgling Mythrol"
 aliases:
   - "The Mythrol"
 source: "https://starwars.fandom.com/wiki/The_Fledgling_Mythrol"
-revision: 15902751
-archived: 2026-12-21
+revision: 15912130
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Financial professionals]]"
@@ -130,6 +130,7 @@ The Mythrol wore a brown [[Jacket|jacket]], as well as a pair of brown [[Glove|g
 - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]" (First appearance)
+- [[The Mandalorian Junior Novel|*The Mandalorian* Junior Novel]] ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
 - *[[The Mandalorian - Season 1 - Volume 1|The Mandalorian: Season 1: Volume 1]]*
 - [[The Mandalorian – The Graphic Novel of Season 1|*The Mandalorian* – The Graphic Novel of Season 1]]
 - [[The Mandalorian 1|*The Mandalorian* 1]]

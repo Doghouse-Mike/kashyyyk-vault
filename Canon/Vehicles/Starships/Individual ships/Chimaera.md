@@ -4,8 +4,8 @@ aliases:
   - "Chimera"
   - "Thrawn's Star Destroyer"
 source: "https://starwars.fandom.com/wiki/Chimaera"
-revision: 15894330
-archived: 2026-12-21
+revision: 15911722
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chimaera locations]]"
@@ -36,7 +36,7 @@ armament:
   - "Ion cannons"
   - "Proton torpedo launchers"
   - "Phylon Q7 tractor beam projectors"
-crew: "37,085 officers pilots and enlisted crew; Imperial officers; Chimaera's bridge officer corps; Junior officers; Senior officers; Imperial Navy Troopers; Imperial weapons technicians; Imperial Starfighter Pilots; Thrawn's guard; Stormtroopers (9,700 troops); Thrawn's Night Trooper legion; Night Troopers; IMG-099 Imperial Mark IV patrol droid; DT-series sentry droids; R4 astromech droids; MSE-6 series repair droids"
+crew: "37,085 officers pilots and enlisted crew; Imperial officers; Chimaera's bridge officer corps; Junior officers; Senior officers; Imperial Navy Troopers; Imperial weapons technicians; Imperial Starfighter Pilots; Thrawn's guard; Stormtroopers (9,700 troops); Thrawn's Night Trooper legion; Night Troopers; IMG-099 Imperial Mark IV patrol droid; DT-series sentry droids; R4-series astromech droids; MSE-6 series repair droids"
 passengers: "Great Mothers"
 complement:
   - "TIE/ln space superiority starfighters"
@@ -94,7 +94,7 @@ tags:
 > | Complement | • [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighters]][^Through-Imperial-Eyes-10]<br>• [[TIE - d 'Defender' Multi-Role Starfighter\|TIE/d "Defender" Multi-Role Starfighters]][^Thrawn-Alliances-11]<br>• At least 1 [[TIE - D Defender Elite\|TIE/D Defender Elite]][^Rebel-Assault-12]<br>• [[Shuttle\|Shuttles]][^Thrawn-Alliances-11][^Thrawn-Treason-8][^Part-Eight-13]<br>• [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttles]][^Thrawn-Alliances-11]<br>• [[Eta-class shuttle\|*Eta*-class shuttle]][^Part-Eight-13]<br>• [[Chiss shuttle]][^Thrawn-Treason-8]<br>• [[Sentinel-class landing craft\|*Sentinel*-class landing crafts]][^Through-Imperial-Eyes-10]<br>• [[LAAT - le patrol gunship\|LAAT/le patrol gunships]] (8)[^Part-Six-14]<br>• At least 2 [[Freighter\|freighters]][^Thrawn-Alliances-11] |
 > | Docking bays | [[Hangar\|Hangars]][^Starships-and-Speeders-1] (3)[^Part-Six-14] |
 > | Escape craft | [[Escape pod\|Escape pods]][^Zero-Hour-15] |
-> | Crew | • 37,085 [[Officer\|officers]] [[Pilot\|pilots]] and enlisted crew[^Starships-and-Speeders-1]<br>• [[Imperial officer\|Imperial officers]][^Iron-Squadron-4]<br>• [[Chimaera's bridge officer corps\|*Chimaera*'s bridge officer corps]][^Iron-Squadron-4]<br>• [[Junior officer\|Junior officers]][^Thrawn-Treason-8]<br>• [[Senior officer\|Senior officers]][^Thrawn-Treason-8]<br>• [[Imperial Navy Trooper\|Imperial Navy Troopers]][^Thrawn-Treason-8]<br>• [[Imperial weapons technician\|Imperial weapons technicians]][^Family-Farewell-16]<br>• [[Imperial Starfighter Pilot\|Imperial Starfighter Pilots]][^Zero-Hour-15]<br>• [[Thrawn's guard]][^Zero-Hour-15]<br>• [[Stormtrooper\|Stormtroopers]][^Iron-Squadron-4] (9,700 [[Troop\|troops]])[^Starships-and-Speeders-1]<br>• [[Thrawn's Night Trooper legion]][^Part-Six-14]<br>• [[Night Trooper\|Night Troopers]][^Part-Six-14]<br>• [[IMG-099 Imperial Mark IV patrol droid]][^Part-Seven-17]<br>• [[DT-series sentry droid\|DT-series sentry droids]][^Through-Imperial-Eyes-10]<br>• [[R4-series astromech droid\|R4 astromech droids]][^Rebel-Assault-12]<br>• [[MSE-6 series repair droid\|MSE-6 series repair droids]][^Thrawn-18] |
+> | Crew | • 37,085 [[Officer\|officers]] [[Pilot\|pilots]] and enlisted crew[^Starships-and-Speeders-1]<br>• [[Imperial officer\|Imperial officers]][^Iron-Squadron-4]<br>• [[Chimaera's bridge officer corps\|*Chimaera*'s bridge officer corps]][^Iron-Squadron-4]<br>• [[Junior officer\|Junior officers]][^Thrawn-Treason-8]<br>• [[Senior officer\|Senior officers]][^Thrawn-Treason-8]<br>• [[Imperial Navy Trooper\|Imperial Navy Troopers]][^Thrawn-Treason-8]<br>• [[Imperial weapons technician\|Imperial weapons technicians]][^Family-Farewell-16]<br>• [[Imperial Starfighter Pilot\|Imperial Starfighter Pilots]][^Zero-Hour-15]<br>• [[Thrawn's guard]][^Zero-Hour-15]<br>• [[Stormtrooper\|Stormtroopers]][^Iron-Squadron-4] (9,700 [[Troop\|troops]])[^Starships-and-Speeders-1]<br>• [[Thrawn's Night Trooper legion]][^Part-Six-14]<br>• [[Night Trooper\|Night Troopers]][^Part-Six-14]<br>• [[IMG-099 Imperial Mark IV patrol droid]][^Part-Seven-17]<br>• [[DT-series sentry droid\|DT-series sentry droids]][^Through-Imperial-Eyes-10]<br>• [[R4-series astromech droid\|R4-series astromech droids]][^Rebel-Assault-12]<br>• [[MSE-6 series repair droid\|MSE-6 series repair droids]][^Thrawn-18] |
 > | Passengers | [[Great Mothers]][^Part-Eight-13] |
 > | Cargo capacity | • Dathomiri coffins[^Part-Eight-13]<br>• Cargo crates[^Part-Eight-13] |
 > | Communication systems | • [[Holotable]][^Iron-Squadron-4]<br>• [[Holoprojector\|Holoprojectors]][^Zero-Hour-15] |
@@ -115,7 +115,7 @@ tags:
 
 The ***Chimaera*** was a modified [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Captain|captained]] by [[Imperial officer]] [[Mitth'raw'nuruodo|Thrawn]] during the [[Galactic Civil War]]. It served as his [[Flagship|flagship]] following his promotions to [[Commodore|commodore]] and later [[Admiral|admiral]] of the [[96th Task Force]], and transferred commands with him from the task force to flagship of the [[Seventh Fleet (Galactic Empire)|Seventh Fleet]] upon his promotion to [[Grand Admiral]]. During the [[Liberation of Lothal]], the *Chimaera* was pulled into [[Hyperspace|hyperspace]] by [[Purrgil|purrgil]] summoned by the young [[Alliance to Restore the Republic|rebel]] [[Padawan]] [[Ezra Bridger]] with Thrawn, Bridger, and most of its crew aboard.
 
-The *Chimaera* travelled to a [[Far galaxy|far galaxy]] and settled on [[Peridea]] where it waited for [[Standard year|years]]. Upon the arrival of [[Imperial Remnant]] [[Morgan Elsbeth's forces|forces]] under the [[Witch|witch]] [[Morgan Elsbeth]], the *Chimaera* returned to [[The galaxy|the galaxy]] docked to the *[[Eye of Sion]]*, a massive extragalactic [[Hyperspace transport ring|hyperspace transport ring]] above [[Dathomir]]. The *Chimaera* was unique in that it had a stylized depiction of a [[Chimaera (symbol)|chimaera]] engraved on the ventral side of its [[Hull|hull]].
+The *Chimaera* was dragged all the way to a [[Far galaxy|far galaxy]] and settled on [[Peridea]] where it waited for [[Standard year|years]]. Upon the arrival of [[Imperial Remnant]] [[Morgan Elsbeth's forces|forces]] under the [[Witch|witch]] [[Morgan Elsbeth]], the *Chimaera* returned to [[The galaxy|the galaxy]] docked to the *[[Eye of Sion]]*, a massive extragalactic [[Hyperspace transport ring|hyperspace transport ring]] above [[Dathomir]]. The *Chimaera* was unique in that it had a stylized depiction of a [[Chimaera (symbol)|chimaera]] engraved on the ventral side of its [[Hull|hull]].
 
 ## Description
 
@@ -288,16 +288,16 @@ The other Rebels managed to activate the Imperial Complex's shield to protect th
 
 ### Exile on Peridea
 
-#### Stranded on Peridea
-
-![The Chimaera orbiting the Dathomiri fortress of Peridea|350](https://static.wikia.nocookie.net/starwars/images/a/ab/Chimaera-PartSix.jpg/revision/latest/scale-to-width-down/800)
+![The Chimaera was heavily damaged being dragged through hyperspace to Peridea.|250](https://static.wikia.nocookie.net/starwars/images/5/5f/BattleScarredDestroyer-HomeworldsPrestige.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The Chimaera orbiting the Dathomiri fortress of Peridea
+> The Chimaera was heavily damaged being dragged through hyperspace to Peridea.
 
-The *Chimaera* orbiting the Dathomiri fortress of Peridea
+The *Chimaera* was heavily damaged being dragged through hyperspace to Peridea.
 
-The *Chimaera* survived its trip between galaxies, being taken by the purrgil along their ancient migration routes to the world of Peridea, located in a [[Far galaxy|distant galaxy]], leaving the Star Destroyer battered and severely crippled. Here it stayed in forced exile until the arrival of his old servant [[Morgan Elsbeth]].[^Part-Six-14] During this time Thrawn began to rebuild the *Chimaera*.[^Part-Eight-13] Around [[9 ABY]],[^Ahsoka-Date-36] the ship was operational, but in poor condition: large sections of the superstructure of both the bridge and the right side lost their armored outer layers, a huge chunk got torn from the Star Destroyer's left side, and two of the three Destroyer-I Ion engines were severely damaged. The *Chimaera* was kept aloft by its four Gemon-4 Ion engines which were still functioning.[^Part-Six-14]
+#### Stranded on Peridea
+
+The *Chimaera* survived its trip between galaxies, being taken by the purrgil along their ancient migration routes to the world of [[Peridea]], located in a [[Far galaxy|distant galaxy]], leaving the Star Destroyer battered and severely crippled. Here it stayed in forced exile until the arrival of his old servant [[Morgan Elsbeth]].[^Part-Six-14] During this time Thrawn began to rebuild the *Chimaera*.[^Part-Eight-13] Around [[9 ABY]],[^Ahsoka-Date-36] the ship was operational, but in poor condition: large sections of the superstructure of both the bridge and the right side lost their armored outer layers, a huge chunk got torn from the Star Destroyer's left side, and two of the three Destroyer-I Ion engines were severely damaged. The *Chimaera* was kept aloft by its four Gemon-4 Ion engines which were still functioning.[^Part-Six-14]
 
 #### Escape from Peridea
 

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (402)
+## Pages in this category (403)
 
 - [[A'Shar Farless]]
 - [[Alala Ninbiri]]
@@ -179,6 +179,7 @@ In other languages
 - [[Kosh]]
 - [[Koth Vortena]]
 - [[Krag (Zorbian)]]
+- [[Kronst]]
 - [[Kurjak]]
 - [[Kyle Katarn]]
 - [[Lagret]]

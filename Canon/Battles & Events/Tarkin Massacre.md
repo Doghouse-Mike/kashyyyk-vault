@@ -1,8 +1,8 @@
 ---
 title: "Tarkin Massacre"
 source: "https://starwars.fandom.com/wiki/Tarkin_Massacre"
-revision: 15878824
-archived: 2026-12-03
+revision: 15912213
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Ghorman]]"
@@ -40,18 +40,25 @@ The **Tarkin Massacre** was a violent incident shortly after the [[Proclamation 
 > ―Thela
 >
 
+![Moff Wilhuff Tarkin (pictured) ordered his cruiser to land on protesters in Palmo|300](https://static.wikia.nocookie.net/starwars/images/a/a6/TheSummit-TBB215.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Moff Wilhuff Tarkin (pictured) ordered his cruiser to land on protesters in Palmo
+
+Moff Wilhuff Tarkin (pictured) ordered his cruiser to land on protesters in Palmo
+
 In [[19 BBY]],[^19BBY-3] the same [[Standard year|year]] as the end of the [[Clone Wars]] and the [[Proclamation of the New Order|creation]] of the [[Galactic Empire]],[^Timelines-7] protests broke out in [[Palmo]], the [[Capital|capital]] [[City|city]] of the [[Colonies]] [[Planet|planet]] [[Ghorman]], with the [[Ghorman (people)|Ghor]] protesters gathering in the city's [[Palmo Plaza|central plaza]]. During these protests, Imperial [[Moff]] [[Wilhuff Tarkin]] arrived to Ghorman aboard a [[Wilhuff Tarkin's cruiser|cruiser]] with the intent to land in the plaza. However, the protesters did not clear from the square, and soon, more protesters joined in, thinking there was safety in numbers and that Tarkin would not dare land the [[Cruiser|cruiser]] on a crowd of unarmed civilians.[^IHFE-6] Tarkin however, was undeterred by the crowd of protesters in the plaza, and had the cruiser land regardless, crushing[^Declassified-4] five hundred[^Ever-Been-to-Ghorman-1] unarmed civilians to [[Death|death]] in the process. Among the dead was the [[Thela's father|father]] of [[Thela]], who died saving his twelve-year-old son,[^IHFE-6] as well as the entirety of a [[Unidentified family (Ghorman)|family]], save for a single [[Unidentified old woman|woman]] in the family who lived to remember them.[^Ever-Been-to-Ghorman-1]
 
 ## Aftermath
 
 ### Public outcry
 
-![Moff Wilhuff Tarkin (pictured) faced public outcry for his role in the massacre|300](https://static.wikia.nocookie.net/starwars/images/a/a6/TheSummit-TBB215.png/revision/latest/scale-to-width-down/800)
+![Despite public outcry against his role in the massacre, Tarkin (pictured) was eventually promoted to the rank of Grand Moff.|250](https://static.wikia.nocookie.net/starwars/images/0/0f/Tarkin-Grand_Moff_SWDL.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Moff Wilhuff Tarkin (pictured) faced public outcry for his role in the massacre
+> Despite public outcry against his role in the massacre, Tarkin (pictured) was eventually promoted to the rank of Grand Moff.
 
-Moff Wilhuff Tarkin (pictured) faced public outcry for his role in the massacre
+Despite public outcry against his role in the massacre, Tarkin (pictured) was eventually promoted to the rank of Grand Moff.
 
 In the aftermath of the Tarkin Massacre, the Ghor erected the [[Monument to the Fallen]] in the center of Palmo Plaza to remember the innocent who had lost their lives in the massacre.[^IHFE-6] While the massacre remained an unhealed wound in Ghorman's history,[^Andor-Explained-8] the Galactic Empire did not maintain a large presence on Ghorman on the [[Politics|politically]] influential and prominent world following the massacre.[^OYL-9] Between [[6 BBY]] and [[5 BBY]],[^Date-10] undercover [[Imperial Security Bureau]] [[Spy|spy]] [[Chemish Runazha]] visited Palmo Plaza shortly after their deployment to Palmo and admired the Monument to the Fallen.[^EdgeOfTheAbyss-11]
 
@@ -66,14 +73,14 @@ Meanwhile, Moff Tarkin himself faced public outcry for the massacre, adding to c
 > ―An [[Unidentified old woman|old woman]] who lost her family in the Tarkin Massacre
 >
 
-By 5 BBY, [[Scientist|scientists]] working on [[Project Celestial Power]],[^OYL-9] a subproject of [[Project Stardust]] dedicated to creating the [[DS-1 Orbital Battle Station]]'s [[Mk I Superlaser|superweapon]],[^Catalyst-14] discovered [[Kalkite|kalkite]], a [[Mineral|mineral]] found only on Ghorman, was needed for the weapon's construction. As such, [[Orson Callan Krennic]],[^OYL-9] the [[Director|director]] for the project under the oversight of Tarkin,[^ROF-15] arranged for the [[Suppression of Ghorman|suppression of Ghorman]] under [[ISB Supervisor]] [[Dedra Meero]], the plans of which included the construction of a large [[Palmo armory|armory]] in Palmo starting the [[Standard day|day]] after a [[Maltheen Divide conference|full briefing]] of the related high-ranking personnel.[^OYL-9] Publicly, the Imperial [[Bureaucrat|officials]] claimed the armory was a new office building, and that the building would not cast a shadow on the Monument to the Fallen.[^Ever-Been-to-Ghorman-1]
-
 ![Ghorman protesters gathered at the Monument to the Fallen to protest the new Imperial construction.|250](https://static.wikia.nocookie.net/starwars/images/5/5e/MonumentOfTheFallen-EverBeenToGorman.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Ghorman protesters gathered at the Monument to the Fallen to protest the new Imperial construction.
 
 Ghorman protesters gathered at the Monument to the Fallen to protest the new Imperial construction.
+
+By 5 BBY, [[Scientist|scientists]] working on [[Project Celestial Power]],[^OYL-9] a subproject of [[Project Stardust]] dedicated to creating the [[DS-1 Orbital Battle Station]]'s [[Mk I Superlaser|superweapon]],[^Catalyst-14] discovered [[Kalkite|kalkite]], a [[Mineral|mineral]] found only on Ghorman, was needed for the weapon's construction. As such, [[Orson Callan Krennic]],[^OYL-9] the [[Director|director]] for the project under the oversight of Tarkin,[^ROF-15] arranged for the [[Suppression of Ghorman|suppression of Ghorman]] under [[ISB Supervisor]] [[Dedra Meero]], the plans of which included the construction of a large [[Palmo armory|armory]] in Palmo starting the [[Standard day|day]] after a [[Maltheen Divide conference|full briefing]] of the related high-ranking personnel.[^OYL-9] Publicly, the Imperial [[Bureaucrat|officials]] claimed the armory was a new office building, and that the building would not cast a shadow on the Monument to the Fallen.[^Ever-Been-to-Ghorman-1]
 
 However, by [[3 BBY]], the partially-complete Palmo armory already cast a shadow on the monument, breaking the Imperial officials' previous promise[^Ever-Been-to-Ghorman-1] and the [[Imperial Charter]].[^IHFE-6] As a result, that year, Ghor protesters gathered in front of the Monument to the Fallen, where they chanted in protest of the Empire's construction of the building. As they did so, [[Imperial Bureau of Standards]] [[Division Chief]] [[Syril Karn]], who was secretly an Imperial Security Bureau spy looking to infiltrate the [[Ghorman Front]][^Ever-Been-to-Ghorman-1] as part of the ISB supervisor Meero's plan to radicalize the rebel cell and justify a large Imperial presence,[^OYL-9] walked past.[^Ever-Been-to-Ghorman-1]
 
@@ -115,9 +122,9 @@ Eventually, the suppression of Ghorman boiled over into mass social unrest in [[
 
 The Tarkin massacre can trace back its roots to the real world Jallianwala Bagh massacre in 1919.
 
-The Tarkin Massacre was first mentioned in current *[[Star Wars]]* [[Canon|canon]] in the [[2024]] reference book *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*[^Encyclopedia-2] and later identified by the live action [[Disney+]] series *[[Star Wars - Andor|Star Wars: Andor]]*'s episode "[[Ever Been to Ghorman_|Ever Been to Ghorman?]],"[^Ever-Been-to-Ghorman-1] the fourth episode of show's [[Andor Season 2|second season]] which debuted on [[April 29]], [[2025]].[^Trailer-News-20] In [[Star Wars Legends|*Star Wars* Legends]], the [[Ghorman Massacre - Legends|Ghorman Massacre]], the Tarkin Massacre's equivalent, was created by writer [[Paul Murphy]] for *[[The Rebel Alliance Sourcebook]]*, a supplement for [[West End Games]] *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* published in [[1990]].[^RAS-21] Murphy's creation of the Ghorman Massacre was inspired by the real-world [Jallianwala Bagh massacre](https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre) of [[1910s|1919]], in which the [British Indian Army](https://en.wikipedia.org/wiki/British_Indian_Army) surrounded hundreds of peaceful protestors at the [Jallianwala Bagh](https://en.wikipedia.org/wiki/Jallianwala_Bagh) in [Amritsar](https://en.wikipedia.org/wiki/Amritsar) in [Punjab, India](https://en.wikipedia.org/wiki/Punjab,_India) and fired on them, killing hundreds.[^Murphy-interview-22]
+The Tarkin Massacre was first mentioned in current *[[Star Wars]]* [[Canon|canon]] in the [[2024]] reference book *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*.[^Encyclopedia-2] It was later identified in the live action [[Disney+]] series *[[Star Wars - Andor|Star Wars: Andor]]*'s episode "[[Ever Been to Ghorman_|Ever Been to Ghorman?]],"[^Ever-Been-to-Ghorman-1] the fourth episode of show's [[Andor Season 2|second season]] which debuted on [[April 29]], [[2025]].[^Trailer-News-20] In [[Star Wars Legends|*Star Wars* Legends]], the [[Ghorman Massacre - Legends|Ghorman Massacre]], the Tarkin Massacre's equivalent, was created by writer [[Paul Murphy]] for *[[The Rebel Alliance Sourcebook]]*, a supplement for [[West End Games]] *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* published in [[1990]].[^RAS-21] Murphy's creation of the Ghorman Massacre was inspired by the real-world [Jallianwala Bagh massacre](https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre) of [[1910s|1919]], in which the [British Indian Army](https://en.wikipedia.org/wiki/British_Indian_Army) surrounded hundreds of peaceful protestors at the [Jallianwala Bagh](https://en.wikipedia.org/wiki/Jallianwala_Bagh) in [Amritsar](https://en.wikipedia.org/wiki/Amritsar) in [Punjab, India](https://en.wikipedia.org/wiki/Punjab,_India) and fired on them, killing hundreds.[^Murphy-interview-22]
 
-Prior to the introduction of the Tarkin Masaacre in current *Star Wars* canon, the Ghorman Massacre had been introduced to the current canon by [[Fantasy Flight Games]]' [[Star Wars - Age of Rebellion (roleplaying game)|*Star Wars: Age of Rebellion*]] [[Roleplaying game|roleplaying game]] sourcebook *[[Forged in Battle]]*,[^ForgedIB-23] which was released on [[August 18]], [[2016]].[^Soldier-On--24] However, the *[[Star Wars Rebels]]* [[Star Wars Rebels Season Three|Season Three]] episode "[[Secret Cargo]]," which first premiered on [[Disney XD]] on [[March 4]], [[2017]], established that the Ghorman Massacre was an atrocity carried out by the Galactic Empire[^Secret-Cargo-25] in the [[In-universe|in-universe]] year 2 [['ABY-BBY' dating system|BBY]],[^Timelines-7] the resulting events of which served as a catalyst for the [[Declaration of the Rebel Alliance|creation]] of the Alliance to Restore the Republic.[^Secret-Cargo-25]
+Prior to the introduction of the Tarkin Masaacre in current *Star Wars* canon, the Ghorman Massacre had been introduced to the current canon by [[Fantasy Flight Games]]' [[Star Wars - Age of Rebellion (roleplaying game)|*Star Wars: Age of Rebellion*]] [[Roleplaying game|roleplaying game]] sourcebook *[[Forged in Battle]]*,[^ForgedIB-23] which was released in [[2016]].[^Soldier-On--24] However, the *[[Star Wars Rebels]]* episode "[[Secret Cargo]]," the eighteenth episode of the show's [[Star Wars Rebels Season Three|third season]] which released on [[March 4]], [[2017]], established that the Ghorman Massacre was an atrocity carried out by the Galactic Empire[^Secret-Cargo-25] in the [[In-universe|in-universe]] year 2 [['ABY-BBY' dating system|BBY]],[^Timelines-7] the resulting events of which served as a catalyst for the [[Declaration of the Rebel Alliance|creation]] of the Alliance to Restore the Republic.[^Secret-Cargo-25]
 
 ### Development
 

@@ -3,8 +3,8 @@ title: "The Black Sands of Socorro"
 aliases:
   - "Black Sands of Socorro"
 source: "https://starwars.fandom.com/wiki/The_Black_Sands_of_Socorro"
-revision: 15831771
-archived: 2026-12-03
+revision: 15911980
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -70,7 +70,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] - [[Bha'lir]] (First mentioned) - [[D'oemir bear]] (First mentioned) - [[Dianoga - Legends\|Dianoga]] - [[Dinko (creature)\|Dinko]] - [[Druyza]] (First mentioned) - [[Guda fish]] (First mentioned) - [[Insect - Legends\|Insect]]   - [[Chiru]] (First mentioned) - [[M'onnok]] - [[Mariqar snow q'lk]] | - [[Modrol]] - [[Mutriok]] (First mentioned) - [[Mynock - Legends\|Mynock]] - [[Olai]] (First mentioned) - [[Rancor - Legends\|Rancor]] - [[Ronto - Legends\|Ronto]] - [[Sarlacc - Legends\|Sarlacc]] - [[Tailring]] (First mentioned) - [[Tra'cor]] (First mentioned) - [[Water beetle]] |
+| - [[Bantha - Legends\|Bantha]] - [[Bha'lir]] (First mentioned) - [[D'oemir bear]] (First mentioned) - [[Dianoga - Legends\|Dianoga]] - [[Dinko (creature) - Legends\|Dinko]] - [[Druyza]] (First mentioned) - [[Guda fish]] (First mentioned) - [[Insect - Legends\|Insect]]   - [[Chiru]] (First mentioned) - [[M'onnok]] - [[Mariqar snow q'lk]] | - [[Modrol]] - [[Mutriok]] (First mentioned) - [[Mynock - Legends\|Mynock]] - [[Olai]] (First mentioned) - [[Rancor - Legends\|Rancor]] - [[Ronto - Legends\|Ronto]] - [[Sarlacc - Legends\|Sarlacc]] - [[Tailring]] (First mentioned) - [[Tra'cor]] (First mentioned) - [[Water beetle]] |
 | --- | --- |
 
 Droid models

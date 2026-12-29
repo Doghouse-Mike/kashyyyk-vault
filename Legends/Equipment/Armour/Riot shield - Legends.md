@@ -4,8 +4,8 @@ aliases:
   - "Riot shield/Legends"
   - "Coruscant Guard riot shield"
 source: "https://starwars.fandom.com/wiki/Riot_shield/Legends"
-revision: 15468030
-archived: 2026-12-03
+revision: 15911393
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Personal energy shields]]"
@@ -38,7 +38,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | • Protection[^Threats-of-the-Galaxy-1]<br>• Melee weapon[^Threats-of-the-Galaxy-1] |
 
-The **riot shield** was a [[Personal energy shield|personal energy shield]] used by [[Law enforcement agency|law enforcement]] and [[Planetary Security Forces|planetary defense forces]]. Constructed with a metal frame, it generated an energy shield that was opaque to anyone who viewed it from the outside, thus inhibiting the opponent's view of the wielder. However, the inner side of the energy shield was transparent, allowing the wielder to have clear vision through the shield.[^Threats-of-the-Galaxy-1] Other versions were [[Shield (physical armor) - Legends|physical shields]], such as the riot shields carried by the [[Coruscant Guard - Legends|Coruscant Guard]].
+The **riot shield** was a [[Personal energy shield - Legends|personal energy shield]] used by [[Law enforcement agency|law enforcement]] and [[Planetary Security Forces|planetary defense forces]]. Constructed with a metal frame, it generated an energy shield that was opaque to anyone who viewed it from the outside, thus inhibiting the opponent's view of the wielder. However, the inner side of the energy shield was transparent, allowing the wielder to have clear vision through the shield.[^Threats-of-the-Galaxy-1] Other versions were [[Shield (physical armor) - Legends|physical shields]], such as the riot shields carried by the [[Coruscant Guard - Legends|Coruscant Guard]].
 
 The shield could also be used as a melee weapon, striking with the energy shield and dealing damage equivalent to a [[Stun baton - Legends|stun baton]].[^Threats-of-the-Galaxy-1]
 

@@ -3,8 +3,8 @@ title: "October 6"
 aliases:
   - "Oct 6"
 source: "https://starwars.fandom.com/wiki/October_6"
-revision: 15725880
-archived: 2026-12-02
+revision: 15911453
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,11 +19,13 @@ tags:
 - [[1999]] – [[Star Wars - Boba Fett - Enemy of the Empire (trade paperback)|*Boba Fett: Enemy of the Empire*]] published.
 - 1999 – [[Star Wars Manga - Return of the Jedi 4|*Star Wars Manga: Return of the Jedi* 4]] published.
 - [[2002]] – [[Republic 46|*Republic* 46]] published.
+- [[2004]] – [[Star Wars - Das offizielle Magazin 35|*Star Wars - Das offizielle Magazin* 35]] published.[^Date-1]
 - [[2008]] – *[[The Clone Wars - Procedure|The Clone Wars: Procedure]]* published [[StarWars.com|online]].
 - [[2009]] – *[[Star Wars - The Clone Wars - Republic Heroes|Star Wars: The Clone Wars: Republic Heroes]]* released.
 - 2009 – *[[Star Wars - The Clone Wars - Republic Heroes - Prima Official Game Guide|Star Wars: The Clone Wars: Republic Heroes: Prima Official Game Guide]]* published.
 - 2009 – *[[The Clone Wars - Clone Weapons Training]]* released on StarWars.com.
 - [[2010]] – *[[The Old Republic 4]]* published.
+- 2010 – [[Star Wars - Das offizielle Magazin 59|*Star Wars - Das offizielle Magazin* 59]] published.[^DOM59-2]
 - [[2012]] – "[[A War on Two Fronts]]" airs on [[Cartoon Network]].
 - [[2015]] – *[[Servants of the Empire - The Secret Academy|Servants of the Empire: The Secret Academy]]* published.
 - 2015 – [[Star Wars - Droid Factory (book)|*Droid Factory*]] published.
@@ -45,6 +47,11 @@ tags:
 - [[2026]] – *[[Star Wars - Galactic Racer|Star Wars: Galactic Racer]]* released.
 - 2026 – *[[Star Wars - Galactic Racer - The Art of Speed|Star Wars: Galactic Racer: The Art of Speed]]* published.
 - 2026 – *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* published.
+
+## Notes and references
+
+[^Date-1]: [DVD Trilogy Featured in Das Offizielle Magazin #35](https://web.archive.org/web/20050402023205/https://www.starwars.com/community/news/2004/10/news20041001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2004/10/news20041001.html) is defunct)
+[^DOM59-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 59|*Star Wars - Das offizielle Magazin* 59]] was published on **October 6**, [[2010]].
 
 ## External links
 

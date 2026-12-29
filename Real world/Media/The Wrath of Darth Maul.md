@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Wrath of Darth Maul"
   - "Wrath of Darth Maul"
 source: "https://starwars.fandom.com/wiki/The_Wrath_of_Darth_Maul"
-revision: 15762173
-archived: 2026-12-03
+revision: 15912008
+archived: 2026-12-29
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Legends media]]"
@@ -108,7 +108,7 @@ Characters
 
 Organisms
 
-| - [[Chargreck]] (First appearance) (In flashback(s)) - [[Dinko (creature)\|Dinko]] (In flashback(s)) - [[Llian]] (In flashback(s)) - [[Kaabore]] (First mentioned) (In flashback(s)) - [[Lava flea - Legends\|Lava flea]] (In flashback(s)) - [[Tulrus - Legends\|Tulrus]] (Mentioned only) (In flashback(s)) |
+| - [[Chargreck]] (First appearance) (In flashback(s)) - [[Dinko (creature) - Legends\|Dinko]] (In flashback(s)) - [[Llian]] (In flashback(s)) - [[Kaabore]] (First mentioned) (In flashback(s)) - [[Lava flea - Legends\|Lava flea]] (In flashback(s)) - [[Tulrus - Legends\|Tulrus]] (Mentioned only) (In flashback(s)) |
 | --- |
 
 Droid models

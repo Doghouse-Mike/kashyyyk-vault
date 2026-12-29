@@ -3,8 +3,8 @@ title: "Garn Stewer, Jr."
 aliases:
   - "Garn Stewer, Jr."
 source: "https://starwars.fandom.com/wiki/Garn_Stewer,_Jr."
-revision: 15611758
-archived: 2026-12-02
+revision: 15911624
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -72,6 +72,6 @@ Garn Stewer, Jr. first appeared in the [[2019]] [[Sequel trilogy|sequel trilogy]
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Garn_Stewer,_Jr.)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%A0%E1%83%9C_%E1%83%A1%E1%83%A2%E1%83%98%E1%83%A3%E1%83%94%E1%83%A0_%E1%83%A3%E1%83%9B%E1%83%AA%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%98)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%A0%E1%83%9C_%E1%83%A1%E1%83%A2%E1%83%98%E1%83%A3%E1%83%94%E1%83%A0%E1%83%98_%E1%83%A3%E1%83%9B%E1%83%AA%E1%83%A0%E1%83%9D%E1%83%A1%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AC%E3%83%BC%E3%83%B3%E3%83%BB%E3%82%B9%E3%83%81%E3%83%A5%E3%83%AF%E3%83%BC%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%8B%E3%82%A2)
 - [polski](https://www.ossus.pl/biblioteka/Garn_Stewer,_Jr.)

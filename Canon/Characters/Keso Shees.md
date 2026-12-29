@@ -1,8 +1,8 @@
 ---
 title: "Keso Shees"
 source: "https://starwars.fandom.com/wiki/Keso_Shees"
-revision: 15905257
-archived: 2026-12-21
+revision: 15911845
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -22,7 +22,7 @@ tags:
 
 ## Behind the scenes
 
-Keso Shees was mentioned in the "Wild Card" expansion for the [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*, developed by [[Massive Entertainment]], published by [[Ubisoft]][^Outlaws-1] and released on [[November 21]], [[2024]].[^Wild-Card-released-3]
+Keso Shees was mentioned in the "Wild Card" expansion for the [[Star Wars video games|video game]] *[[Star Wars Outlaws]]*, developed by [[Massive Entertainment]], published by [[Ubisoft]],[^Outlaws-1] and released on [[November 21]], [[2024]].[^Wild-Card-released-3]
 
 ## Appearances
 

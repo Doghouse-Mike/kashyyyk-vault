@@ -10,8 +10,8 @@ aliases:
   - "The Last of the Jedi 7: Secret Weapon"
   - "The Last of the Jedi VII"
 source: "https://starwars.fandom.com/wiki/The_Last_of_the_Jedi:_Secret_Weapon"
-revision: 15892983
-archived: 2026-12-21
+revision: 15911995
+archived: 2026-12-29
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"
@@ -104,7 +104,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Felinx - Legends\|Felinx]] (Mentioned only) - [[Kowakian monkey-lizard - Legends\|Kowakian monkey-lizard]] (Mentioned only) |
+| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Felinx - Legends\|Felinx]] (Mentioned only) - [[Kowakian monkey-lizard - Legends\|Kowakian monkey-lizard]] (Mentioned only) |
 | --- |
 
 Droid models

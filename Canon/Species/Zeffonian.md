@@ -1,8 +1,8 @@
 ---
 title: "Zeffonian"
 source: "https://starwars.fandom.com/wiki/Zeffonian"
-revision: 15909000
-archived: 2026-12-25
+revision: 15912810
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Extinct sentient species]]"

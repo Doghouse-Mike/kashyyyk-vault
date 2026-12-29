@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (432)
+## Pages in this category (434)
 
 - [[90A]]
 - [[Ablative foam]]
@@ -335,6 +335,7 @@ In other languages
 - [[Quartzlight]]
 - [[Quick-throw]]
 - [[Quickclay]]
+- [[Quickfire]]
 - [[Quilka-leaf]]
 - [[Rainchrome]]
 - [[Rak (substance)]]
@@ -419,6 +420,7 @@ In other languages
 - [[Thionarx]]
 - [[Thorium]]
 - [[Thorium - Legends|Thorium/Legends]]
+- [[Thread grease]]
 - [[Tibanna-six]]
 - [[TibannaX]]
 - [[Tibrin mother-of-pearl]]

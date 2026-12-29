@@ -3,8 +3,8 @@ title: "Russo-ISC/Legends"
 aliases:
   - "Russo-ISC/Legends"
 source: "https://starwars.fandom.com/wiki/Russo-ISC/Legends"
-revision: 15886603
-archived: 2026-12-21
+revision: 15912113
+archived: 2026-12-29
 categories:
   - "[[Category - Droids of the Galactic Republic]]"
   - "[[Category - Droids of the Jedi Order]]"
@@ -225,7 +225,7 @@ Russo wore a visor which he could flip up and down. He also carried a datapad an
 
 Russo-ISC concept art illustration by David Le Merrer.
 
-Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-episode--3] the seventeenth episode of the [[The Clone Wars - Season Five|fifth season]] of the animated television series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, which premiered on [[February 9]], [[2013]].[^TCW-Ep-Guide-7] He was voiced by [[Dee Bradley Baker]],[^Sabotage-episode--3] who also voiced all the clone troopers in the series.[^DBB-CtQK-13] Russo's name, speech pattern and habit of flipping his visor to punctuate his speech all allude to [David Caruso's](https://en.wikipedia.org/wiki/David_Caruso) character [Horatio Caine](https://en.wikipedia.org/wiki/Horatio_Caine) from [*CSI: Miami*](https://en.wikipedia.org/wiki/CSI:_Miami).[^Sabotage-trivia-gallery-12] A character illustration of Russo was drawn by [[David Le Merrer]] and posted in the Concept Art Gallery for "Sabotage."[^Concept-Art-14]
+Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-episode--3] the seventeenth episode of the [[The Clone Wars - Season Five|fifth season]] of the animated television series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, which premiered on [[February 9]], [[2013]].[^TCW-Ep-Guide-7] He was voiced by [[Dee Bradley Baker]],[^Sabotage-episode--3] who also voiced all the clone troopers in the series.[^Baker-13] Russo's name, speech pattern and habit of flipping his visor to punctuate his speech all allude to [David Caruso's](https://en.wikipedia.org/wiki/David_Caruso) character [Horatio Caine](https://en.wikipedia.org/wiki/Horatio_Caine) from [*CSI: Miami*](https://en.wikipedia.org/wiki/CSI:_Miami).[^Sabotage-trivia-gallery-12] A character illustration of Russo was drawn by [[David Le Merrer]] and posted in the Concept Art Gallery for "Sabotage."[^Concept-Art-14]
 
 ## Appearances
 
@@ -254,7 +254,7 @@ Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-episode
 [^The-Jedi-Who-Knew-Too-Much-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Jedi Who Knew Too Much]]"
 [^The-Wrong-Jedi-11]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Wrong Jedi]]"
 [^Sabotage-trivia-gallery-12]: ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete) (Trivia Gallery: slide 4)
-[^DBB-CtQK-13]: [Dee Bradley Baker: From Clones to Queen Karina](https://web.archive.org/web/20100211041545/https://www.starwars.com/theclonewars/news20091120.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/news20091120.html) is defunct)
+[^Baker-13]: [Dee Bradley Baker Looks Ahead to the Final Season of *Star Wars: The Bad Batch*](https://www.starwars.com/news/dee-bradley-baker-the-bad-batch-season-3-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240216162115/https://www.starwars.com/news/dee-bradley-baker-the-bad-batch-season-3-interview))
 [^Concept-Art-14]: ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete) (Concept Art Gallery: slide 6)
 
 In other languages

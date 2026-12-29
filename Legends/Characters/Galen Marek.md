@@ -15,8 +15,8 @@ aliases:
   - "Ultimate Evil"
   - "Ultimate Good"
 source: "https://starwars.fandom.com/wiki/Galen_Marek"
-revision: 15901056
-archived: 2026-12-21
+revision: 15912115
+archived: 2026-12-29
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Humans]]"
@@ -46,7 +46,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Kashyyyk - Legends\|Kashyyyk]][^Starkiller-Databank-1] |
-> | Born | Before [[19 BBY - Legends\|19 BBY]] ([[Great ReSynchronization\|16]])[^Birth-2] |
+> | Born | Between c. [[23 BBY - Legends\|23 BBY]] and [[19 BBY - Legends\|19 BBY]]<br>([[Great ReSynchronization\|16]])[^Birth-2] |
 > | Died | [[2 BBY - Legends\|2 BBY]] (33), [[DS-1 Orbital Battle Station - Legends\|DS-1 Orbital Battle Station]][^TFUvg-3] |
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^Starkiller-Databank-1] |
@@ -1108,7 +1108,7 @@ In the Japanese versions of the game, he is voiced by [Shūhei Sakaguchi](https:
 ## Notes and references
 
 | [^Starkiller-Databank-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Starkiller (Darth Vader's Secret Apprentice)](https://web.archive.org/web/20110913113406/http://starwars.com/databank/character/starkiller/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/starkiller/index.html) is defunct)
-[^Birth-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Starkiller (Darth Vader's Secret Apprentice)](https://web.archive.org/web/20110913113406/http://starwars.com/databank/character/starkiller/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/starkiller/index.html) is defunct)The Databank mentions that the [[Battle of Kashyyyk (c. 18 BBY)|Battle of Kashyyyk]], which was in [[18 BBY - Legends|18 BBY]], was a few years after the birth of Galen. This means he must've been born before [[19 BBY - Legends|19 BBY]].
+[^Birth-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Starkiller (Darth Vader's Secret Apprentice)](https://web.archive.org/web/20110913113406/http://starwars.com/databank/character/starkiller/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/starkiller/index.html) is defunct) The Databank mentions that the [[Battle of Kashyyyk (c. 18 BBY)|Battle of Kashyyyk]], which was in [[18 BBY - Legends|18 BBY]], was a few years after the birth of Galen, and was around 1-5 years old then. This means he must've been born between c. [[23 BBY - Legends|23 BBY]] and [[19 BBY - Legends|19 BBY]].
 [^TFUvg-3]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
 [^TFUn-4]: [[Star Wars - The Force Unleashed (novelization)|*Star Wars: The Force Unleashed* novelization]]
 [^TFUcb-5]: [[Star Wars - The Force Unleashed (graphic novel)|*Star Wars: The Force Unleashed* graphic novel]]

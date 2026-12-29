@@ -5,8 +5,8 @@ aliases:
   - "Unidentified tri-bladed lightsaber"
   - "Unidentified triple-bladed lightsaber"
 source: "https://starwars.fandom.com/wiki/Lokan's_lightsaber"
-revision: 15909945
-archived: 2026-12-27
+revision: 15912217
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Turquoise lightsabers]]"
@@ -35,7 +35,7 @@ tags:
 > | Purpose | [[Lightsaber combat]][^Special-Look-1] |
 > | Affiliation | [[Jedi]][^Special-Look-1] |
 
-The [[Jedi]] [[Lokan]] wielded a [[Color|cyan]] '**lightsaber**. At some point during the [[Clone Wars]], Lokan was confronted by the [[Jedi Knight]] [[Anakin Skywalker]], and his [[Padawan]], [[Ahsoka Tano]]. During the incident, Lokan unsheathed the third blade of[^Special-Look-1] his[^Special-Look-AD-3] lightsaber.[^Special-Look-1]
+The [[Jedi]] [[Lokan]] wielded a [[Color|cyan]] **lightsaber**. The weapon could be used as a [[Double-bladed lightsaber|double-bladed lightsaber]], but also had the ability to split its hilt in two to produce a third blade in between the hilts. At some point during the [[Clone Wars]], Lokan was confronted by the [[Jedi Knight]] [[Anakin Skywalker]], and his [[Padawan]], [[Ahsoka Tano]]. During the incident, Lokan unsheathed the third blade of[^Special-Look-1] his[^Special-Look-AD-3] lightsaber.[^Special-Look-1]
 
 ## Behind the scenes
 

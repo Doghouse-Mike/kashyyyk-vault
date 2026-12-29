@@ -1,8 +1,8 @@
 ---
 title: "Darth Viktus"
 source: "https://starwars.fandom.com/wiki/Darth_Viktus"
-revision: 14258821
-archived: 2026-12-02
+revision: 15911425
+archived: 2026-12-29
 categories:
   - "[[Category - Darths of the reconstituted Sith Empire]]"
   - "[[Category - Humans]]"
@@ -45,3 +45,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Dark_Viktus)
 - [polski](https://www.ossus.pl/biblioteka/Darth_Viktus)
 - [Türkçe](https://starwarsturkiye.com/wiki/Darth_Viktus)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%92%D1%96%D0%BA%D1%82%D1%83%D1%81)

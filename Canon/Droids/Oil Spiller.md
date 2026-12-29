@@ -1,8 +1,8 @@
 ---
 title: "Oil Spiller"
 source: "https://starwars.fandom.com/wiki/Oil_Spiller"
-revision: 15908372
-archived: 2026-12-25
+revision: 15911825
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with unspecified gender programming]]"

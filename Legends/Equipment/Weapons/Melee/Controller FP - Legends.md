@@ -3,8 +3,8 @@ title: "Controller FP/Legends"
 aliases:
   - "Controller FP/Legends"
 source: "https://starwars.fandom.com/wiki/Controller_FP/Legends"
-revision: 15825813
-archived: 2026-12-02
+revision: 15912017
+archived: 2026-12-29
 categories:
   - "[[Category - Force pikes]]"
   - "[[Category - Legends articles]]"
@@ -34,7 +34,7 @@ tags:
 > | Type | Personal [[Force pike - Legends\|force pike]][^ISB-1] |
 > | Cost | 500 [[Galactic Credit Standard - Legends\|credits]][^ISB2-2] |
 > | **Physical and technical specifications** | |
-> | Material(s) | [[Graphite]][^ISB-1] |
+> | Material(s) | [[Graphite - Legends\|Graphite]][^ISB-1] |
 > | Length | Two [[Meter - Legends\|meters]][^ISB-1] |
 > | Weight | Less than 7 [[Kilogram - Legends\|kilograms]][^FF-3] |
 
@@ -47,7 +47,7 @@ The **Controller FP** was a [[Force pike - Legends|force pike]] manufactured by 
 
 ## Description
 
-Built by [[SoroSuub Corporation - Legends|SoroSuub Corporation]], the Controller FP was a two-[[Meter - Legends|meter]] long [[Force pike - Legends|force pike]] made of [[Graphite|graphite]] which bent under pressure rather than breaking. It was topped with a [[Power tip|power tip]], and had two power settings; "stun" and "lethal."[^ISB-1] The entire weapon weighed less than seven [[Kilogram - Legends|kilograms]].[^FF-3]
+Built by [[SoroSuub Corporation - Legends|SoroSuub Corporation]], the Controller FP was a two-[[Meter - Legends|meter]] long [[Force pike - Legends|force pike]] made of [[Graphite - Legends|graphite]] which bent under pressure rather than breaking. It was topped with a [[Power tip|power tip]], and had two power settings; "stun" and "lethal."[^ISB-1] The entire weapon weighed less than seven [[Kilogram - Legends|kilograms]].[^FF-3]
 
 ## History
 

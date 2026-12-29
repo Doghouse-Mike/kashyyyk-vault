@@ -3,8 +3,8 @@ title: "Gume Saam/Legends"
 aliases:
   - "Gume Saam/Legends"
 source: "https://starwars.fandom.com/wiki/Gume_Saam/Legends"
-revision: 15909342
-archived: 2026-12-25
+revision: 15912609
+archived: 2026-12-29
 categories:
   - "[[Category - Confederacy of Independent Systems bureaucrats]]"
   - "[[Category - Galactic Republic senators]]"
@@ -134,6 +134,7 @@ In his appearance in the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars
 - *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
 - ["Heroes on Both Sides" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221160931/https://www.starwars.com/series/clone-wars/heroes-on-both-sides-episode-guide))
 - [[The Official Star Wars Fact File Part 56|*The Official Star Wars Fact File Part* 56]] 20 BBY 5-8: Negotiation or Militarisation?
+- [[The Official Star Wars Fact File Part 72|*The Official Star Wars Fact File Part* 72]] RYY 1-2: Horox Ryyder (Picture only)
 
 ## Notes and references
 

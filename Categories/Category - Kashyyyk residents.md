@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (188)
+## Pages in this category (189)
 
 - [['Shady' Pers|"Shady" Pers]]
 - [[Achonnko]]
@@ -188,6 +188,7 @@ In other languages
 - [[Unidentified Kashyyyk elder]]
 - [[Unidentified Wookiee (Attichitcuk's father's victim)]]
 - [[Unidentified Wookiee (Sunchoo's village)]]
+- [[Unidentified Wookiee Elder]]
 - [[Unidentified Wookiee prisoner]]
 - [[Utchakkaloch]]
 - [[Vargi]]

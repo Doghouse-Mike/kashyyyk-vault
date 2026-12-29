@@ -1,8 +1,8 @@
 ---
 title: "Jaster Mereel's sigil"
 source: "https://starwars.fandom.com/wiki/Jaster_Mereel's_sigil"
-revision: 15772585
-archived: 2026-12-02
+revision: 15912331
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"
@@ -45,6 +45,7 @@ Jaster Mereel's sigil during his time as a Journeyman Protector
 
 ## Sources
 
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Concepts — Dressed for Battle: Mandalorian Armour
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Agents of Deception]]* Card: [Mysterious Rug](https://swg.fandom.com/wiki/Special:Redirect/file/Mysterious_Rug_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Mysterious_Rug_(card%29.JPG))
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]* (First identified as Jaster Mereel's sigil)
 

@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (434)
+## Pages in this category (435)
 
 - [['Longshot' fire-control system|"Longshot" fire-control system]]
 - [['Pheromone Zone' Generator|"Pheromone Zone" Generator]]
@@ -271,6 +271,7 @@ In other languages
 - [[Lightning spire]]
 - [[Lightsaber incinerator]]
 - [[Liquidity modelling]]
+- [[Logbook]]
 - [[Lotus stage]]
 - [[Low-interference regulator]]
 - [[Luma (device)]]

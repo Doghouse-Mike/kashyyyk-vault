@@ -4,8 +4,8 @@ aliases:
   - "Galaxy of Fear: City of the Dead"
   - "City of the Dead"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_City_of_the_Dead"
-revision: 15909154
-archived: 2026-12-25
+revision: 15911970
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -115,7 +115,7 @@ Characters
 
 Organisms
 
-| - [[Boneworm]] (First appearance) - [[Nek - Legends\|Cyborrean battle dog]] (Mentioned only) - [[Dewback - Legends\|Dewback]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Eel - Legends\|Eel]] - [[Gundark - Legends\|Gundark]] - [[Krayt dragon - Legends\|Krayt dragon]] (Mentioned only) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Ranat - Legends\|Ranat]] - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Wampa - Legends\|Wampa]] - [[Zombie - Legends\|Zombie]] |
+| - [[Boneworm]] (First appearance) - [[Nek - Legends\|Cyborrean battle dog]] (Mentioned only) - [[Dewback - Legends\|Dewback]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Eel - Legends\|Eel]] - [[Gundark - Legends\|Gundark]] - [[Krayt dragon - Legends\|Krayt dragon]] (Mentioned only) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Ranat - Legends\|Ranat]] - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Wampa - Legends\|Wampa]] - [[Zombie - Legends\|Zombie]] |
 | --- |
 
 Droid models

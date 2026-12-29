@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10,161)
+## Pages in this category (10,171)
 
 - [['Deathfire'|"Deathfire"]]
 - [['Deathfire' - Legends|"Deathfire"/Legends]]
@@ -762,6 +762,7 @@ In other languages
 - [[Bevos Zorr]]
 - [[Bevven]]
 - [[Bexley]]
+- [[Bey Doma'esee]]
 - [[Beyorth Gommdora]]
 - [[Bezar One]]
 - [[Bho Vendoll]]
@@ -852,6 +853,7 @@ In other languages
 - [[BNI-393's master]]
 - [[BNI-393's master - Legends|BNI-393's master/Legends]]
 - [[Bo Vanda]]
+- [[Bo'kuz Vomro]]
 - [[Bo-Pe Sommo]]
 - [[Boab Deduun]]
 - [[Boawa]]
@@ -1020,7 +1022,5 @@ In other languages
 - [[Brot Gorrell]]
 - [[Brother Claw]]
 - [[Brotwu]]
-- [[Brotwu (Brotwu's father)]]
-- [[Brreot Roht]]
 
-*…and 9,161 more — see this note's backlinks.*
+*…and 9,171 more — see this note's backlinks.*

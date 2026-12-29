@@ -6,8 +6,8 @@ aliases:
   - "Y-Wing starfighter"
   - "Y-wing light bomber"
 source: "https://starwars.fandom.com/wiki/BTL-A4_Y-wing_assault_starfighter/bomber"
-revision: 15897127
-archived: 2026-12-21
+revision: 15912611
+archived: 2026-12-29
 categories:
   - "[[Category - Assault ship classes]]"
   - "[[Category - BTL Y-wing starfighter models]]"

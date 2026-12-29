@@ -1,8 +1,8 @@
 ---
 title: "Galena Rans"
 source: "https://starwars.fandom.com/wiki/Galena_Rans"
-revision: 15898870
-archived: 2026-12-21
+revision: 15912135
+archived: 2026-12-29
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -35,7 +35,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic - Legends\|Galactic Republic]][^Onslaught-3]<br>• [[Four-thirty-ninth bomber wing]][^Onslaught-3]<br>• [[Galactic Senate - Legends\|Galactic Senate]][^Onslaught-3] |
 
-**Galena Rans** was a [[Gender - Legends|female]] [[Mirialan - Legends|Mirialan]] who served as [[Supreme Chancellor - Legends|Supreme Chancellor]] of the [[Galactic Republic - Legends|Galactic Republic]] from [[3629 BBY]] until her death [[3621 BBY|eight years later]] during the [[Third Galactic War]] . A devoted citizen and retired decorated veteran of the [[Republic Navy - Legends|Republic Navy]] [[Four-thirty-ninth bomber wing|four-thirty-ninth bomber wing]] who [[Marriage - Legends|married]] [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Rans]]. After Chancellor [[Jebevel Madon]] resigned, she was elected as the new Supreme Chancellor and she began to strengthen the Republic's [[The galaxy - Legends|galactic]] position.
+**Galena Rans** was a [[Gender - Legends|female]] [[Mirialan - Legends|Mirialan]] who served as [[Supreme Chancellor - Legends|Supreme Chancellor]] of the [[Galactic Republic - Legends|Galactic Republic]] from [[3629 BBY]] until her death [[3622 BBY|years]] later during the [[Third Galactic War]]. A devoted citizen and retired decorated veteran of the [[Republic Navy - Legends|Republic Navy]] [[Four-thirty-ninth bomber wing|four-thirty-ninth bomber wing]] who [[Marriage - Legends|married]] [[Supreme Commander (Galactic Republic)|Supreme Commander]] [[Rans]]. After Chancellor [[Jebevel Madon]] resigned, she was elected as the new Supreme Chancellor and she began to strengthen the Republic's [[The galaxy - Legends|galactic]] position.
 
 ## Biography
 
@@ -77,7 +77,7 @@ If the player aligns with the [[Sith Empire (Post–Great Hyperspace War)|Sith E
 
 ## Notes and references
 
-[^8-0-Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
+[^8-0-Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Main story events released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
 [^Galaxy-in-Chaos-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]
 [^Onslaught-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Republic Mission: "Objective Meridian" on the *Telos*
 [^Codex-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Codex: "Supreme Chancellor Rans"

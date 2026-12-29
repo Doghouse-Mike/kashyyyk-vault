@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 5"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_5"
-revision: 15874424
-archived: 2026-12-03
+revision: 15912264
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -75,9 +75,24 @@ Variant cover by [[Luke Ross]]
 | --- | --- | --- | --- | --- |
 | Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
 
+Characters
+
+| - [[Boba Fett]] (Mentioned only) - [[Din Djarin]] |
+| --- |
+
 Events
 
 | - [[New Republic Era]] |
+| --- |
+
+Weapons and technology
+
+| - [[Lightsaber]]   - [[Darksaber]] |
+| --- |
+
+Miscellanea
+
+| - [[Plasma]] |
 | --- |
 
 ## Sources

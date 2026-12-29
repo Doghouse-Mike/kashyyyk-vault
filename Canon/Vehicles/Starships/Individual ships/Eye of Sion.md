@@ -1,8 +1,8 @@
 ---
 title: "Eye of Sion"
 source: "https://starwars.fandom.com/wiki/Eye_of_Sion"
-revision: 15708522
-archived: 2026-12-02
+revision: 15911563
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hyperdrive docking rings]]"
@@ -78,7 +78,7 @@ tags:
 > ―Morgan Elsbeth, to Baylan Skoll and Shin Hati
 >
 
-The ***Eye of Sion*** was a large [[Hyperspace transport ring|hyperspace transport ring]] built by [[Morgan Elsbeth's forces|forces]] under the supervision of the [[Witch|witch]] [[Morgan Elsbeth]], with the intent of reaching and rescuing [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]] from [[Exile (punishment)|exile]] in [[Far galaxy|another]] [[Galaxy|galaxy]].
+The ***Eye of Sion*** was an enormous [[Hyperspace transport ring|hyperspace transport ring]] built by [[Morgan Elsbeth's forces|forces]] under the supervision of the [[Witch|witch]] [[Morgan Elsbeth]], with the intent of reaching and rescuing [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]] from [[Exile (punishment)|exile]] in [[Far galaxy|another]] [[Galaxy|galaxy]].
 
 ## Characteristics
 

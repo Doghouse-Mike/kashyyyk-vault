@@ -17,8 +17,9 @@ This is a holding pen for these maintenance categories that are empty; they are 
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (11)
 
+- [[Category - Articles undergoing major edits|Category:Articles undergoing major edits]]
 - [[Category - Indexed pages|Category:Indexed pages]]
 - [[Category - Magazine citations using issue as article parameter|Category:Magazine citations using issue as article parameter]]
 - [[Category - Manual sortkey parameter in Template - Top|Category:Manual sortkey parameter in Template:Top]]

@@ -3,8 +3,8 @@ title: "January 12"
 aliases:
   - "Jan 12"
 source: "https://starwars.fandom.com/wiki/January_12"
-revision: 15689732
-archived: 2026-12-02
+revision: 15911403
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,8 @@ tags:
 - [[1997]] – *[[A New Hope (Shimmer Book)]]* published.
 - [[1998]] – *[[Galaxy of Fear - The Swarm|Galaxy of Fear: The Swarm]]* is published.
 - [[2000]] – [[Union 3|*Union* 3]] is published.
+- 2000 – [[Star Wars - Das offizielle Magazin 16|*Star Wars - Das offizielle Magazin* 16]] published.[^Date-2]
+- [[2005]] – [[Star Wars - Das offizielle Magazin 36|*Star Wars - Das offizielle Magazin* 36]] published.[^DOM36-3]
 - [[2007]] – *[[What's The Story_|What's The Story?]]* [Episode I (Round 8)](http://www.starwars.com/databank/updates/news20070112.html) published in the [[Databank (original)|Databank]].
 - [[2011]] – [[Knight Errant 4|*Knight Errant: Aflame* 4]] is published.
 - [[2013]] – "[[Point of No Return (The Clone Wars)|Point of No Return]]" airs on [[Cartoon Network]].
@@ -35,6 +37,8 @@ tags:
 ## Notes and references
 
 [^Long-John-Baldry-1]: [Long John Baldry](https://www.thecanadianencyclopedia.ca/en/article/long-john-baldry-emc) by Sarah Church on [*The Canadian Encyclopedia*](https://en.wikipedia.org/wiki/The_Canadian_Encyclopedia) ([[February 4]], [[2008]]) ([backup link](https://web.archive.org/web/20241105161651/https://www.thecanadianencyclopedia.ca/en/article/long-john-baldry-emc))
+[^Date-2]: [*Offizielles Star Wars Magazin* #16](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-16) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-16))
+[^DOM36-3]: [Das Offizielle Magazin #36](https://web.archive.org/web/20051202051406/https://www.starwars.com/community/fanclub/mag/news20050112.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20050112.html) is defunct)
 
 ## External links
 

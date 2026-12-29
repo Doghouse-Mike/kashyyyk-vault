@@ -5,8 +5,8 @@ aliases:
   - "Destroyer droid"
   - "Droidekas"
 source: "https://starwars.fandom.com/wiki/Droideka"
-revision: 15900435
-archived: 2026-12-21
+revision: 15911892
+archived: 2026-12-29
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -36,6 +36,11 @@ affiliation:
   - "[[Squad Dek-Nil]]"
   - "[[Hunters of the Outer Rim]]"
   - "[[Scarabi]]"
+model:
+  - "[[Droideka Sharpshooter]]"
+  - "[[Q-series droideka]]"
+  - "[[P-series droideka]]"
+  - "[[W-series droideka]]"
 manufacturer:
   - "[[Colicoid Creation Nest]]"
 armament:
@@ -59,22 +64,23 @@ tags:
 > | Manufacturer | [[Colicoid Creation Nest]][^Build-R2-32-1] |
 > | Designer | [[Colicoid\|Colicoids]][^OSWM-124-2] |
 > | Place of manufacture | • [[Colla IV]][^SWJTPM-3]<br>• [[Geonosis]][^Weapons-Factory-4] |
-> | Class | [[Battle droid]][^Databank-Droideka-5] |
+> | Model | • [[Droideka Sharpshooter]][^Join-the-Battle-5]<br>• [[Q-series droideka]][^War-Droids-6]<br>• [[P-series droideka]][^War-Droids-6]<br>• [[W-series droideka]][^War-Droids-6] |
+> | Class | [[Battle droid]][^Databank-Droideka-7] |
 > | **Technical specifications** | |
-> | Height | 1.83 [[Meter\|meters]] (6 [[Foot\|ft]])[^Join-the-Battle-6] |
-> | Sensor color | [[Color\|Red]][^Episode-I-7] |
-> | Plating color | Bronze[^DroidekaSWE-8] |
-> | Armament | 2 twin [[Blaster cannon (2)\|blaster cannons]][^DroidekaSWE-8] |
-> | Equipment | • [[Deflector shield generator]][^Databank-Droideka-5]<br>• Transform into ball shape for high speed rolling[^Databank-Droideka-5] |
+> | Height | 1.83 [[Meter\|meters]] (6 [[Foot\|ft]])[^Join-the-Battle-5] |
+> | Sensor color | [[Color\|Red]][^Episode-I-8] |
+> | Plating color | Bronze[^DroidekaSWE-9] |
+> | Armament | 2 twin [[Blaster cannon (2)\|blaster cannons]][^DroidekaSWE-9] |
+> | Equipment | • [[Deflector shield generator]][^Databank-Droideka-7]<br>• Transform into ball shape for high speed rolling[^Databank-Droideka-7] |
 > | **Chronological and political information** | |
-> | Affiliation | • [[Xrexus Cartel]][^Darth-Maul-II-9]<br>• [[Trade Federation]][^Databank-Droideka-5]<br>• [[Trade Federation Droid Army]][^Episode-I-7]<br>• [[Confederacy of Independent Systems]][^Databank-Droideka-5]<br>• [[Separatist Droid Army]][^Episode-II-10]<br>• [[Separatist holdouts]][^The-Last-Battle-11]<br>• [[Desix Separatist holdout]][^Solitary-12]<br>• [[Agamar garrison]][^The-Last-Battle-11]<br>• [[Infinite Coil]][^Zero-Company-13]<br>• [[Bedlam Raiders]][^Survivor-14]<br>• [[Klik-Klak's droid army]][^Ghosts-of-Geonosis-15]<br>• [[Crymorah-backed pirates]][^Darth-Vader-2-16]<br>• [[Quarantine World III]][^Vader-III-17]<br>• [[Son-tuul Pride]][^Aphra-15-18]<br>• [[Aphra's crew\|Chelli Lona Aphra's crew]][^Aphra-15-18]<br>• [[Squad Dek-Nil]][^Aphra-20-19]<br>• [[Hunters of the Outer Rim]][^Hunters-Battle-20]<br>• [[Scarabi]][^Star-Wars-46-21] |
+> | Affiliation | • [[Xrexus Cartel]][^Darth-Maul-II-10]<br>• [[Trade Federation]][^Databank-Droideka-7]<br>• [[Trade Federation Droid Army]][^Episode-I-8]<br>• [[Confederacy of Independent Systems]][^Databank-Droideka-7]<br>• [[Separatist Droid Army]][^Episode-II-11]<br>• [[Separatist holdouts]][^The-Last-Battle-12]<br>• [[Desix Separatist holdout]][^Solitary-13]<br>• [[Agamar garrison]][^The-Last-Battle-12]<br>• [[Infinite Coil]][^Zero-Company-14]<br>• [[Bedlam Raiders]][^Survivor-15]<br>• [[Klik-Klak's droid army]][^Ghosts-of-Geonosis-16]<br>• [[Crymorah-backed pirates]][^Darth-Vader-2-17]<br>• [[Quarantine World III]][^Vader-III-18]<br>• [[Son-tuul Pride]][^Aphra-15-19]<br>• [[Aphra's crew\|Chelli Lona Aphra's crew]][^Aphra-15-19]<br>• [[Squad Dek-Nil]][^Aphra-20-20]<br>• [[Hunters of the Outer Rim]][^Hunters-Battle-21]<br>• [[Scarabi]][^Star-Wars-46-22] |
 
 > "*They're no match for droidekas!*"
 >
 > ―Rune Haako
 >
 
-**Droidekas**, also known as  **destroyer droids** (**destroyers** for short),[^Ultimate-Star-Wars-22] or as **rollies** in [[Clone trooper|clone trooper]] [[List of phrases and slang|slang]],[^Ambush-23] were a type of [[Battle droid|battle droid]][^Databank-Droideka-5] used by the [[Trade Federation]] during the [[Invasion of Naboo]] and, later, by the [[Confederacy of Independent Systems]] during the [[Clone Wars]]. Manufactured by the [[Colicoid|Colicoids]][^Ultimate-Star-Wars-22] on [[Colla IV]], droidekas were dangerous and deadly, designed to exterminate their adversaries with extreme prejudice. They could transform their shape by curling into a ball and moving up to 75 [[Kilometer per hour|kilometers per hour]][^SWJTPM-3] across a surface, or stand on three legs and utilize a shield generator while firing at a target.[^Episode-I-7]
+**Droidekas**, also known as  **destroyer droids** (**destroyers** for short),[^Ultimate-Star-Wars-23] or as **rollies** in [[Clone trooper|clone trooper]] [[List of phrases and slang|slang]],[^Ambush-24] were a type of [[Battle droid|battle droid]][^Databank-Droideka-7] used by the [[Trade Federation]] during the [[Invasion of Naboo]] and, later, by the [[Confederacy of Independent Systems]] during the [[Clone Wars]]. Manufactured by the [[Colicoid|Colicoids]][^Ultimate-Star-Wars-23] on [[Colla IV]], droidekas were dangerous and deadly, designed to exterminate their adversaries with extreme prejudice. They could transform their shape by curling into a ball and moving up to 75 [[Kilometer per hour|kilometers per hour]][^SWJTPM-3] across a surface, or stand on three legs and utilize a shield generator while firing at a target.[^Episode-I-8]
 
 ## Description
 
@@ -91,9 +97,9 @@ tags:
 
 Droidekas were equipped with a shield generator.
 
-Droidekas were designed by the [[Insectoid|insectoid]] [[Colicoid]] [[Species|species]] in their own image.[^OSWM-124-2] Shelled in [[Bronzium|bronzium]][^CVD-25] armor, droidekas came equipped with numerous armaments, both defensive and offensive. In particular, they made use of twin repeating [[Blaster|blaster]] cannons and personal [[Deflector shield generator|deflector shield generators]], which meant that when clones conducted mass attacks, they were stopped or suppressed by the droideka's twin repeating blaster cannons, and nothing could be done, unless the clones could get an EMP through the shield, use anti armor weapons, ion grenades or artillery could be called in.[^A-War-on-Two-Fronts-24] The choice to use bronzium armor was believed to be because the Colicoids had a penchant for extravagance.[^OSWM-124-2] Some destroyers were referred to with he/him pronouns[^Aphra-17-26] while others were referred to with she/her. Additionally, a droideka could be referred to with it/its.[^Hunters-Battle-20]
+Droidekas were designed by the [[Insectoid|insectoid]] [[Colicoid]] [[Species|species]] in their own image.[^OSWM-124-2] Shelled in [[Bronzium|bronzium]][^CVD-26] armor, droidekas came equipped with numerous armaments, both defensive and offensive. In particular, they made use of twin repeating [[Blaster|blaster]] cannons and personal [[Deflector shield generator|deflector shield generators]], which meant that when clones conducted mass attacks, they were stopped or suppressed by the droideka's twin repeating blaster cannons, and nothing could be done, unless the clones could get an EMP through the shield, use anti armor weapons, ion grenades or artillery could be called in.[^A-War-on-Two-Fronts-25] The choice to use bronzium armor was believed to be because the Colicoids had a penchant for extravagance.[^OSWM-124-2] Some destroyers were referred to with he/him pronouns[^Aphra-17-27] while others were referred to with she/her. Additionally, a droideka could be referred to with it/its.[^Hunters-Battle-21]
 
-A droideka's [[Deflector shield|shields]] were so strong and powerful that they could easily repel or deflect short-range, high-velocity attacks; rendering sidearms or blasters ineffective. The droideka was able to fire through its shield because the shield was polarized (meaning that it was phased) to allow the droideka's blaster bolts to travel out, but would stop any projectiles from coming in. Most hand-held weapons did not have enough power to pierce it. Although powerful, they featured several flaws that could be exploited to guarantee a kill; droideka were blind from behind and their shields were ineffective against slow and stationary objects. Rear assaults, coupled with a distraction and a well-thrown [[Electromagnetic pulse grenade|Electro Magnetic Pulse grenade]], were an extremely effective combination.[^A-War-on-Two-Fronts-24] Another effective way to destroy a droideka was to crush it with a large, heavy object.[^Ambush-23] [[Blaster cannon (2)|Blaster cannons]] and weapons more powerful than them could pierce a droideka's shields,[^A-War-on-Two-Fronts-24] as seen during the [[Battle of Naboo]], where [[Anakin Skywalker]] was able to destroy three shielded droidekas in one shot each using the blaster cannons of an [[N-1 starfighter]].[^Episode-I-7] Droidekas, like other Colicoid products, had a long average lifespan in combat.[^OSWM-124-2]
+A droideka's [[Deflector shield|shields]] were so strong and powerful that they could easily repel or deflect short-range, high-velocity attacks; rendering sidearms or blasters ineffective. The droideka was able to fire through its shield because the shield was polarized (meaning that it was phased) to allow the droideka's blaster bolts to travel out, but would stop any projectiles from coming in. Most hand-held weapons did not have enough power to pierce it. Although powerful, they featured several flaws that could be exploited to guarantee a kill; droideka were blind from behind and their shields were ineffective against slow and stationary objects. Rear assaults, coupled with a distraction and a well-thrown [[Electromagnetic pulse grenade|Electro Magnetic Pulse grenade]], were an extremely effective combination.[^A-War-on-Two-Fronts-25] Another effective way to destroy a droideka was to crush it with a large, heavy object.[^Ambush-24] [[Blaster cannon (2)|Blaster cannons]] and weapons more powerful than them could pierce a droideka's shields,[^A-War-on-Two-Fronts-25] as seen during the [[Battle of Naboo]], where [[Anakin Skywalker]] was able to destroy three shielded droidekas in one shot each using the blaster cannons of an [[N-1 starfighter]].[^Episode-I-8] Droidekas, like other Colicoid products, had a long average lifespan in combat.[^OSWM-124-2]
 
 ## History
 
@@ -109,17 +115,17 @@ A droideka's [[Deflector shield|shields]] were so strong and powerful that they 
 
 Droidekas fought against the clone army during the Clone Wars.
 
-Before the [[Battle droid|battle droid]]-ground invasion of the [[Planet|planet]] [[Naboo]], [[Jedi]] [[Jedi Master|Master]] [[Qui-Gon Jinn]] and his [[Padawan|apprentice]] [[Obi-Wan Kenobi]] had to [[Escape from the Saak'ak|face]] droidekas on a [[Lucrehulk-class battleship|Droid Control Ship]]. During the [[Battle of Naboo]], droidekas cut a path through the [[Gungan]] formation with their deadly repeating blaster cannons and then shot the shield generators that the [[Fambaa]] were carrying.[^Episode-I-7] Later, they served as part of the [[Separatist Droid Army]] during the [[Clone Wars]] against the [[Galactic Republic]].[^Ambush-23] Droidekas were also the subject of an article within the [[Republic Naval Institute]]-published *[[Space Battles]]* magazine.[^ADE-28] After the [[Executive Separatist Council]] was massacred by the newly-anointed [[Sith apprentice]] [[Anakin Skywalker|Darth Vader]], the droidekas were ordered to shut down.[^Episode-III-29]
+Before the [[Battle droid|battle droid]]-ground invasion of the [[Planet|planet]] [[Naboo]], [[Jedi]] [[Jedi Master|Master]] [[Qui-Gon Jinn]] and his [[Padawan|apprentice]] [[Obi-Wan Kenobi]] had to [[Escape from the Saak'ak|face]] droidekas on a [[Lucrehulk-class battleship|Droid Control Ship]]. During the [[Battle of Naboo]], droidekas cut a path through the [[Gungan]] formation with their deadly repeating blaster cannons and then shot the shield generators that the [[Fambaa]] were carrying.[^Episode-I-8] Later, they served as part of the [[Separatist Droid Army]] during the [[Clone Wars]] against the [[Galactic Republic]].[^Ambush-24] Droidekas were also the subject of an article within the [[Republic Naval Institute]]-published *[[Space Battles]]* magazine.[^ADE-29] After the [[Executive Separatist Council]] was massacred by the newly-anointed [[Sith apprentice]] [[Anakin Skywalker|Darth Vader]], the droidekas were ordered to shut down.[^Episode-III-30]
 
-After the war, a droideka known as "[[The Unwinder]]," was champion in a [[Unidentified gladiatorial arena|gladiatorial arena]],[^Always-Bet-on-Chop-30] and another droideka was in a scrap pile operated by the [[Bidvel]] and [[Davil]], but was activated by, and was able to save, [[C1-10P]] from the two. When a [[B2-series super battle droid]] questioned what they should do now that they were safe, C1-10P suggested forming a [[Unidentified droid group|group]] to help other droids.[^EtSP-31] On the planet [[Koboh]], droidekas and other former Separatist forces were reprogrammed and used as soliders by the [[Bedlam Raiders]].[^Survivor-14]
+After the war, a droideka known as "[[The Unwinder]]," was champion in a [[Unidentified gladiatorial arena|gladiatorial arena]],[^Always-Bet-on-Chop-31] and another droideka was in a scrap pile operated by the [[Bidvel]] and [[Davil]], but was activated by, and was able to save, [[C1-10P]] from the two. When a [[B2-series super battle droid]] questioned what they should do now that they were safe, C1-10P suggested forming a [[Unidentified droid group|group]] to help other droids.[^EtSP-32] On the planet [[Koboh]], droidekas and other former Separatist forces were reprogrammed and used as soliders by the [[Bedlam Raiders]].[^Survivor-15]
 
-During the [[Galactic Civil War]], the [[Droideka Oppressor]] and [[Droideka Sentinel]] variants were used by [[Smuggler|smugglers]], and were also used by the [[Alliance to Restore the Republic]] and [[Galactic Empire]].[^Commander-32] At least one droideka was used as a [[Security droid|security droid]] by [[Quarantine World III]], and chased after [[Doctor]] [[Chelli Lona Aphra]] when she attempted to [[Theft of the Triple-Zero protocol personality matrix|steal]] the [[Triple-Zero protocol personality matrix]].[^Vader-III-17] Aphra later reprogrammed a droideka mark one, [[Dek-Nil]], making him into a [[Probability droid|probability droid]].[^Aphra-15-18] The [[Scarabi]], a [[Mercenary|mercenary]] group, used a droideka to guard one of their [[Safe House One|safe houses]].[^Star-Wars-46-21]
+During the [[Galactic Civil War]], the [[Droideka Oppressor]] and [[Droideka Sentinel]] variants were used by [[Smuggler|smugglers]], and were also used by the [[Alliance to Restore the Republic]] and [[Galactic Empire]].[^Commander-33] At least one droideka was used as a [[Security droid|security droid]] by [[Quarantine World III]], and chased after [[Doctor]] [[Chelli Lona Aphra]] when she attempted to [[Theft of the Triple-Zero protocol personality matrix|steal]] the [[Triple-Zero protocol personality matrix]].[^Vader-III-18] Aphra later reprogrammed a droideka mark one, [[Dek-Nil]], making him into a [[Probability droid|probability droid]].[^Aphra-15-19] The [[Scarabi]], a [[Mercenary|mercenary]] group, used a droideka to guard one of their [[Safe House One|safe houses]].[^Star-Wars-46-22]
 
 ## Behind the scenes
 
-When [[Doug Chiang]] designed the droideka in concept art, he did not do so with a walk cycle in mind; in his mind, the droideka was only able to move via rolling up and would stay in place when ready to fire, becoming a de facto weapons platform. However, [[George Lucas]] wanted the droideka to have the feel of a [[Gunslinger|gunslinger]] thanks to its two large blasters one each side, and, thus, it was decided that the unit could indeed walk. Figuring out how to make the droideka unfurl and walk fell to [[Hal Hickel]] of [[Industrial Light & Magic]], who had a difficult time getting a walk cycle out of a design originally not meant to move in such a way.[^Watto-Ya-Know-33]
+When [[Doug Chiang]] designed the droideka in concept art, he did not do so with a walk cycle in mind; in his mind, the droideka was only able to move via rolling up and would stay in place when ready to fire, becoming a de facto weapons platform. However, [[George Lucas]] wanted the droideka to have the feel of a [[Gunslinger|gunslinger]] thanks to its two large blasters one each side, and, thus, it was decided that the unit could indeed walk. Figuring out how to make the droideka unfurl and walk fell to [[Hal Hickel]] of [[Industrial Light & Magic]], who had a difficult time getting a walk cycle out of a design originally not meant to move in such a way.[^Watto-Ya-Know-34]
 
-A massive, [[Unidentified droideka (Zonus Corporation)|golden-plated droideka model]] was seen in the non-[[Canon|canon]] *[[Star Wars - Visions|Star Wars: Visions]]* short "[[The Bounty Hunters]]," which was produced by [[WIT Studio]][^TBH-34] and debuted on [[Disney+]] on [[October 29]], [[2025]]. The droideka is capable of being piloted by a human operator and was used as a guard by the [[Zonus Corporation]].[^Date-35]
+A massive, [[Unidentified droideka (Zonus Corporation)|golden-plated droideka model]] was seen in the non-[[Canon|canon]] *[[Star Wars - Visions|Star Wars: Visions]]* short "[[The Bounty Hunters]]," which was produced by [[WIT Studio]][^TBH-35] and debuted on [[Disney+]] on [[October 29]], [[2025]]. The droideka is capable of being piloted by a human operator and was used as a guard by the [[Zonus Corporation]].[^Date-36]
 
 ## Appearances
 
@@ -171,37 +177,38 @@ A massive, [[Unidentified droideka (Zonus Corporation)|golden-plated droideka mo
 [^OSWM-124-2]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]]
 [^SWJTPM-3]: *[[Star Wars Journeys - The Phantom Menace|Star Wars Journeys: The Phantom Menace]]*
 [^Weapons-Factory-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
-[^Databank-Droideka-5]: [Droideka](https://www.starwars.com/databank/droideka) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170706035402/https://www.starwars.com/databank/droideka))
-[^Join-the-Battle-6]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
-[^Episode-I-7]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^DroidekaSWE-8]: [droideka](https://web.archive.org/web/20131022170656/http://starwars.com/explore/encyclopedia/technology/droideka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/droideka) is defunct)
-[^Darth-Maul-II-9]: [[Darth Maul (2017) 2|*Darth Maul* (2017) 2]]
-[^Episode-II-10]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^The-Last-Battle-11]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Last Battle]]"
-[^Solitary-12]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Solitary Clone]]"
-[^Zero-Company-13]: *[[Star Wars Zero Company]]*
-[^Survivor-14]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
-[^Ghosts-of-Geonosis-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]"
-[^Darth-Vader-2-16]: [[Darth Vader (2015) 2|*Darth Vader* (2015) 2]]
-[^Vader-III-17]: [[Darth Vader (2015) 3|*Darth Vader* (2015) 3]]
-[^Aphra-15-18]: [[Doctor Aphra (2016) 15|*Doctor Aphra* (2016) 15]]
-[^Aphra-20-19]: [[Doctor Aphra (2016) 20|*Doctor Aphra* (2016) 20]]
-[^Hunters-Battle-20]: *[[Hunters - Battle for the Arena|Hunters: Battle for the Arena]]*
-[^Star-Wars-46-21]: [[Star Wars (2020) 46|*Star Wars* (2020) 46]]
-[^Ultimate-Star-Wars-22]: *[[Ultimate Star Wars]]*
-[^Ambush-23]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
-[^A-War-on-Two-Fronts-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
-[^CVD-25]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^Aphra-17-26]: [[Doctor Aphra (2016) 17|*Doctor Aphra* (2016) 17]]
-[^The-Clone-Wars-27]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^ADE-28]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Distant Echo]]"
-[^Episode-III-29]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Always-Bet-on-Chop-30]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[[Always Bet on Chop]]" — [[Star Wars Rebels Magazine 23|*Star Wars Rebels Magazine* 23]]
-[^EtSP-31]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[[Escaping the Scrap Pile]]" — [[Star Wars Rebels Magazine 19|*Star Wars Rebels Magazine* 19]]
-[^Commander-32]: *[[Star Wars - Commander|Star Wars: Commander]]*
-[^Watto-Ya-Know-33]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Hal Hickel - Well, Watto Ya' Know_|Hal Hickel: Well, Watto Ya' Know?]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
-[^TBH-34]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Bounty Hunters]]"
-[^Date-35]: [Why We Love the Unique Stories of *Star Wars: Visions*](https://www.starwars.com/news/why-we-love-star-wars-visions) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251022200434/https://www.starwars.com/news/why-we-love-star-wars-visions))
+[^Join-the-Battle-5]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
+[^War-Droids-6]: "[[Battle Droids and Other Droids of War]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Databank-Droideka-7]: [Droideka](https://www.starwars.com/databank/droideka) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170706035402/https://www.starwars.com/databank/droideka))
+[^Episode-I-8]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+[^DroidekaSWE-9]: [droideka](https://web.archive.org/web/20131022170656/http://starwars.com/explore/encyclopedia/technology/droideka) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/droideka) is defunct)
+[^Darth-Maul-II-10]: [[Darth Maul (2017) 2|*Darth Maul* (2017) 2]]
+[^Episode-II-11]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
+[^The-Last-Battle-12]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Last Battle]]"
+[^Solitary-13]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Solitary Clone]]"
+[^Zero-Company-14]: *[[Star Wars Zero Company]]*
+[^Survivor-15]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
+[^Ghosts-of-Geonosis-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Ghosts of Geonosis]]"
+[^Darth-Vader-2-17]: [[Darth Vader (2015) 2|*Darth Vader* (2015) 2]]
+[^Vader-III-18]: [[Darth Vader (2015) 3|*Darth Vader* (2015) 3]]
+[^Aphra-15-19]: [[Doctor Aphra (2016) 15|*Doctor Aphra* (2016) 15]]
+[^Aphra-20-20]: [[Doctor Aphra (2016) 20|*Doctor Aphra* (2016) 20]]
+[^Hunters-Battle-21]: *[[Hunters - Battle for the Arena|Hunters: Battle for the Arena]]*
+[^Star-Wars-46-22]: [[Star Wars (2020) 46|*Star Wars* (2020) 46]]
+[^Ultimate-Star-Wars-23]: *[[Ultimate Star Wars]]*
+[^Ambush-24]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
+[^A-War-on-Two-Fronts-25]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"
+[^CVD-26]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^Aphra-17-27]: [[Doctor Aphra (2016) 17|*Doctor Aphra* (2016) 17]]
+[^The-Clone-Wars-28]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
+[^ADE-29]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Distant Echo]]"
+[^Episode-III-30]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Always-Bet-on-Chop-31]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[[Always Bet on Chop]]" — [[Star Wars Rebels Magazine 23|*Star Wars Rebels Magazine* 23]]
+[^EtSP-32]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[[Escaping the Scrap Pile]]" — [[Star Wars Rebels Magazine 19|*Star Wars Rebels Magazine* 19]]
+[^Commander-33]: *[[Star Wars - Commander|Star Wars: Commander]]*
+[^Watto-Ya-Know-34]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Hal Hickel - Well, Watto Ya' Know_|Hal Hickel: Well, Watto Ya' Know?]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
+[^TBH-35]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Bounty Hunters]]"
+[^Date-36]: [Why We Love the Unique Stories of *Star Wars: Visions*](https://www.starwars.com/news/why-we-love-star-wars-visions) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251022200434/https://www.starwars.com/news/why-we-love-star-wars-visions))
 
 ## External links
 

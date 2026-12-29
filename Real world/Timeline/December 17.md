@@ -3,8 +3,8 @@ title: "December 17"
 aliases:
   - "Dec 17"
 source: "https://starwars.fandom.com/wiki/December_17"
-revision: 15900616
-archived: 2026-12-21
+revision: 15912146
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -30,17 +30,19 @@ tags:
 - [[2019]] – [[Star Wars Battlefront II]] [[Star Wars - Episode IX The Rise of Skywalker|*The Rise of Skywalker*]] update released.
 - 2019 – *[[The Galaxy Needs You]]* published.
 - 2019 – *[[The Moviemaking Magic of Star Wars - Ships & Battles|The Moviemaking Magic of Star Wars: Ships & Battles]]* published.
-- [[2020]] – [[Jeremy Bulloch]] died.
+- [[2020]] – [[Jeremy Bulloch]] dies.
 - 2020 – *[[The Vow of Silver Dawn]]* begins and the first, second, and third chapters are published.
 - [[2024]] – "[[Can't Say I Remember No At Attin]]" aired on Disney+.
 - 2024 – *[[Star Wars Legends Epic Collection - The Empire Vol. 2|Star Wars Legends Epic Collection: The Empire Vol. 2]]* reprinted.
 - [[2025]] – [[Jedi Knights 10|*Jedi Knights* 10]] published.
-- [[2026]] – [[Young Jedi Adventures - Yoda's Mission (audiobook)|*Young Jedi Adventures: Yoda's Mission* audiobook]] released.
+- [[2026]] – [[Lance Henriksen]] dies.[^Lance-Henriksen-3]
+- 2026 – [[Young Jedi Adventures - Yoda's Mission (audiobook)|*Young Jedi Adventures: Yoda's Mission* audiobook]] released.
 
 ## Notes and references
 
 [^Rian-Johnson-1]: *[[This Week! in Star Wars]]* [Exciting Lucasfilm Announcements, A New Story From The High Republic, and More!](https://www.youtube.com/watch?v=VSRBvBhqGVY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201217202150/https://www.youtube.com/watch?v=VSRBvBhqGVY))
 [^Jeffrey-Goldman-2]: [Raising Duff Goldman, A Mother's Perspective by Jacqueline Winch](https://web.archive.org/web/20100809232743/http://www.eatnlisten.com/2010/06/17/raisingduffgoldman-jackiewinch) by Jacqueline Winch on [www.eatnlisten.com](http://www.eatnlisten.com) ([[June 17]], [[2010]]) ([original page](http://www.eatnlisten.com/2010/06/17/raisingduffgoldman-jackiewinch) now obsolete)
+[^Lance-Henriksen-3]: [Lance Henriksen obituary](https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary) by Ryan Gilbey on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[December 27]], [[2026]]) ([backup link](https://web.archive.org/web/20261228094048/https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary))
 
 ## External links
 

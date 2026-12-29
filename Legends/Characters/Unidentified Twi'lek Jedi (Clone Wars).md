@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Twi'lek Jedi (Clone Wars)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Twi'lek_Jedi_(Clone_Wars)"
-revision: 15638933
-archived: 2026-12-03
+revision: 15911744
+archived: 2026-12-29
 categories:
   - "[[Category - Females]]"
   - "[[Category - Jedi Generals]]"
@@ -45,7 +45,7 @@ This [[Gender - Legends|female]] [[Twi'lek - Legends|Twi'lek]] [[Jedi - Legends|
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First pictured) (Picture only)
 
 ## Notes and references
 

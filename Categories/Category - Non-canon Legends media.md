@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (448)
+## Pages in this category (449)
 
 - [['Well, When I Blew Up the Death Star...' - 3 Alternative Campaigns|"Well, When I Blew Up the Death Star...": 3 Alternative Campaigns]]
 - [[101 Battle Neks]]
@@ -211,6 +211,7 @@ In other languages
 - [[LEGO Star Wars - The Yoda Chronicles (video game)|LEGO Star Wars: The Yoda Chronicles (video game)]]
 - [[LEGO Star Wars - The Yoda Chronicles Trilogy|LEGO Star Wars: The Yoda Chronicles Trilogy]]
 - [[LEGO Star Wars - Vader's Secret Missions|LEGO Star Wars: Vader's Secret Missions]]
+- [[Les Ombres de Silure]]
 - [[Les Rats de Dwitzel]]
 - [[Light and Dark (adventure)]]
 - [[Light Side Dark Side]]

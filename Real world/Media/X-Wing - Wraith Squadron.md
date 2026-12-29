@@ -4,8 +4,8 @@ aliases:
   - "X-Wing: Wraith Squadron"
   - "X-wing: Wraith Squadron"
 source: "https://starwars.fandom.com/wiki/X-Wing:_Wraith_Squadron"
-revision: 15831878
-archived: 2026-12-03
+revision: 15911968
+archived: 2026-12-29
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -84,7 +84,7 @@ Other characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Carrion bird - Legends\|Carrion bird]] - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Gurrcat]] (Mentioned only) - [[Kalidor - Legends\|Kalidor]] - [[Kowakian monkey-lizard - Legends\|Kowakian]] (Mentioned only) - [[Morrt]] (Mentioned only) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Storini Crystal Deceiver]] (Mentioned only) - [[Storini glass prowler]] - [[Womp rat - Legends\|Womp rat]] (Mentioned only) |
+| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Carrion bird - Legends\|Carrion bird]] - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Gurrcat]] (Mentioned only) - [[Kalidor - Legends\|Kalidor]] - [[Kowakian monkey-lizard - Legends\|Kowakian]] (Mentioned only) - [[Morrt]] (Mentioned only) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Storini Crystal Deceiver]] (Mentioned only) - [[Storini glass prowler]] - [[Womp rat - Legends\|Womp rat]] (Mentioned only) |
 | --- |
 
 Droid models

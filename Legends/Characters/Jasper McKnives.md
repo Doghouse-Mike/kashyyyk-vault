@@ -3,8 +3,8 @@ title: "Jasper McKnives"
 aliases:
   - "McKnives"
 source: "https://starwars.fandom.com/wiki/Jasper_McKnives"
-revision: 15772581
-archived: 2026-12-02
+revision: 15912698
+archived: 2026-12-29
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Gladiators]]"
@@ -87,6 +87,9 @@ Jasper McKnives[^DB-1] first appeared as an unnamed background character in the 
    "[[The Art of Combat]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]] (Picture only)
 - *[[The New Essential Guide to Droids]]* (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Blue, Anchor](https://web.archive.org/web/20100210020436/http://starwars.com/databank/character/anchorblue/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/anchorblue/index.html) is defunct) (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [McKnives, Jasper](https://web.archive.org/web/20100209222800/http://starwars.com/databank/character/jaspermcknives/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/jaspermcknives/index.html) is defunct)

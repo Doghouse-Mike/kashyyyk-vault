@@ -3,8 +3,8 @@ title: "Journeyman Protector/Legends"
 aliases:
   - "Journeyman Protector/Legends"
 source: "https://starwars.fandom.com/wiki/Journeyman_Protector/Legends"
-revision: 15773322
-archived: 2026-12-02
+revision: 15912296
+archived: 2026-12-29
 categories:
   - "[[Category - Law enforcement agencies]]"
   - "[[Category - Legends articles]]"
@@ -83,6 +83,12 @@ After [[Marriage - Legends|marrying]] [[Sintas Vel]], Boba Fett gave up his life
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Guide to the Grand Army of the Republic]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]
+
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]]
+
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Heroes and Villains — Bounty Hunters: Boba Fett
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Concepts — Dressed for Battle: Mandalorian Armour
+
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[So Uncivilized - Great Gunslingers in Star Wars|So Uncivilized: Great Gunslingers in *Star Wars*]] [Part 1](https://web.archive.org/web/20170908055512/https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/so-uncivilized-great-gunslingers-in-star-wars-part-1) is obsolete)
 - *[[Star Wars - The Bounty Hunter Code|Star Wars: The Bounty Hunter Code]]*

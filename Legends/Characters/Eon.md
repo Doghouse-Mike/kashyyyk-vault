@@ -1,8 +1,8 @@
 ---
 title: "Eon"
 source: "https://starwars.fandom.com/wiki/Eon"
-revision: 15766133
-archived: 2026-12-02
+revision: 15911743
+archived: 2026-12-29
 categories:
   - "[[Category - Humanoids]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -81,7 +81,7 @@ Eon was introduced in the short story "[[To the Vanishing Point]]," which was on
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First pictured) (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

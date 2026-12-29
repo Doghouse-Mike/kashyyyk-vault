@@ -1,8 +1,8 @@
 ---
 title: "Snar"
 source: "https://starwars.fandom.com/wiki/Snar"
-revision: 15908119
-archived: 2026-12-25
+revision: 15911667
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Canon articles]]"

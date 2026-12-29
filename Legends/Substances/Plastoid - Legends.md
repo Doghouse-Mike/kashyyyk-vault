@@ -4,8 +4,8 @@ aliases:
   - "Plastoid/Legends"
   - "Plasarmor"
 source: "https://starwars.fandom.com/wiki/Plastoid/Legends"
-revision: 15891988
-archived: 2026-12-21
+revision: 15911292
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"

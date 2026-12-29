@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (268)
+## Pages in this category (269)
 
 - [['Ndranth Poussan]]
 - [[Ace Merrick]]
@@ -263,6 +263,7 @@ In other languages
 - [[Unidentified rebel pilot]]
 - [[Unidentified Rebel Pilot (Advisor)]]
 - [[Unidentified Rebel pilot (Arbra)]]
+- [[Unidentified Rebel pilot (Barion Raner)]]
 - [[Unidentified rebel pilot (Carajam)]]
 - [[Unidentified Rebel pilot (Kulthis)]]
 - [[Unidentified Rebel pilot 1 (Arda II)]]

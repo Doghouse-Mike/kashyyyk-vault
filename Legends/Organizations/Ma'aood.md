@@ -1,8 +1,8 @@
 ---
 title: "Ma'aood"
 source: "https://starwars.fandom.com/wiki/Ma'aood"
-revision: 15906737
-archived: 2026-12-25
+revision: 15911861
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Undefined social groups]]"
@@ -16,7 +16,7 @@ tags:
 > ―Lobot, to Lando Calrissian
 >
 
-The **Ma'aood** were a group of beings known for building wondrous temples.[^CSWE-2] The [[Ma'aood chief designer|chief designer]] of the [[Ma'aood funerary temple|Ma'aood funerary temples]] ensured that all the obvious passages were filled with traps that appeared as inviting as possible to beings that entered the temples.[^Shield-of-Lies-1] By around [[16 ABY - Legends|16 ABY]],[^Shield-of-Lies-Date-3] [[Lobot - Legends|Lobot]], a [[Human - Legends|Human]] [[Cyborg - Legends|cyborg]], was familiar with the chief designer's directive to install traps in the Ma'aood temples.[^Shield-of-Lies-1] At somepoint between 16 [['ABY-BBY' dating system - Legends|ABY]] and [[17 ABY - Legends|17 ABY]],[^Shield-of-Lies-Date-3] while exploring the organic [[Starship - Legends|starship]] *[[Teljkon Vagabond]]*, Lobot recounted the fact to his friend [[Lando Calrissian - Legends|Lando Calrissian]].[^Shield-of-Lies-1]
+The **Ma'aood** were a group of beings known for building wondrous temples.[^CSWE-2] The [[Ma'aood chief designer|chief designer]] of the [[Ma'aood funerary temple|Ma'aood funerary temples]] ensured that all the obvious passages were filled with traps that appeared as inviting as possible to beings that entered the temples.[^Shield-of-Lies-1] By [[16 ABY - Legends|16 ABY]],[^Shield-of-Lies-Date-3] [[Lobot - Legends|Lobot]], a [[Human - Legends|Human]] [[Cyborg - Legends|cyborg]], was familiar with the chief designer's directive to install traps in the Ma'aood temples.[^Shield-of-Lies-1] At somepoint between 16 [['ABY-BBY' dating system - Legends|ABY]] and [[17 ABY - Legends|17 ABY]],[^Shield-of-Lies-Date-3] while exploring the organic [[Starship - Legends|starship]] *[[Teljkon Vagabond]]*, Lobot recounted the fact to his friend [[Lando Calrissian - Legends|Lando Calrissian]].[^Shield-of-Lies-1]
 
 ## Behind the scenes
 
@@ -34,4 +34,4 @@ The Ma'aood were first mentioned in *[[Shield of Lies]]*, the second novel in [[
 
 [^Shield-of-Lies-1]: *[[Shield of Lies]]*
 [^CSWE-2]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 272 ("Ma'aood")
-[^Shield-of-Lies-Date-3]: *[[The Essential Reader's Companion]]* dates the events of [[Star Wars - The Black Fleet Crisis|*The Black Fleet Crisis*]] series to between [[16 ABY - Legends|16 ABY]] and [[17 ABY - Legends|17 ABY]], thus [[Lobot - Legends|Lobot]] must have had knowledge of the Ma'aood by around that [[Standard year - Legends|year]].
+[^Shield-of-Lies-Date-3]: *[[The Essential Reader's Companion]]* dates the events of [[Star Wars - The Black Fleet Crisis|*The Black Fleet Crisis*]] series from [[16 ABY - Legends|16 ABY]] to [[17 ABY - Legends|17 ABY]], thus [[Lobot - Legends|Lobot]] must have had knowledge of the Ma'aood by 16 [['ABY-BBY' dating system - Legends|ABY]].

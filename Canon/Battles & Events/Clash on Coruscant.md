@@ -1,8 +1,8 @@
 ---
 title: "Clash on Coruscant"
 source: "https://starwars.fandom.com/wiki/Clash_on_Coruscant"
-revision: 15900820
-archived: 2026-12-21
+revision: 15911220
+archived: 2026-12-29
 categories:
   - "[[Category - Battles of Coruscant]]"
   - "[[Category - Battles of the Imperial Era]]"

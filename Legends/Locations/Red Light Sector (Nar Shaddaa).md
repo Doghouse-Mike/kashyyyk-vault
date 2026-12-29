@@ -3,8 +3,8 @@ title: "Red Light Sector (Nar Shaddaa)"
 aliases:
   - "Red Light District"
 source: "https://starwars.fandom.com/wiki/Red_Light_Sector_(Nar_Shaddaa)"
-revision: 15656602
-archived: 2026-12-02
+revision: 15912537
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Nar Shaddaa districts]]"
@@ -37,7 +37,7 @@ tags:
 > ―[[Atton Rand]] to [[Meetra Surik|the Exile]]
 >
 
-The **Red Light Sector** was an area of [[Nar Shaddaa - Legends|Nar Shaddaa]] known for its illicit entertainment.
+The **Red Light Sector**, also known as the **Red Sector**, was an area of [[Nar Shaddaa - Legends|Nar Shaddaa]] known for its illicit entertainment.
 
 It offered services such as bodily enhancements, implants, and other options for adrenaline junkies. Alongside the surgical and bio-enhancement shops, other shady businesses, in particular [[Slavery - Legends|slavers]] and [[Spice - Legends|spice]] dealers, offered various products. They took advantage of the wealth, desperation or moral flexibility, that visitors to the Red Light Sector brought with them.
 
@@ -55,7 +55,7 @@ Though [[Hutt Cartel - Legends|Hutt Cartel]] security did secure the central are
 ## Sources
 
 - [Mako](https://web.archive.org/web/20110307083752/http://www.swtor.com/info/holonet/biographies/mako) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](http://www.swtor.com/info/holonet/biographies/mako) is defunct)
-- [Mako](https://www.swtor.com/holonet/companions/mako) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20190922162711/https://www.swtor.com/holonet/companions/mako))
+- [Mako](https://web.archive.org/web/20190922162711/https://www.swtor.com/holonet/companions/mako) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/companions/mako) is defunct)
 - *[[The Art and Making of Star Wars - The Old Republic|The Art and Making of Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
@@ -63,6 +63,7 @@ Though [[Hutt Cartel - Legends|Hutt Cartel]] security did secure the central are
 
    [Companions 101: Mako](https://www.swtor.com/info/news/blog/20130318) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20190804143937/https://www.swtor.com/info/news/blog/20130318))
 - *[[Lords of Nal Hutta]]*
+- "[[Les Ombres de Silure]]" — [[Casus Belli Volume 4 Issue 22|*Casus Belli* Volume 4 Issue 22]] (First identified as Red Sector)
 
 ## Notes and references
 
@@ -75,4 +76,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Dzielnica_Czerwonych_Latarni)
 
 - Related categories:
-- Red Light Sector locations
+- [[Category - Red Light Sector locations|Red Light Sector locations]]

@@ -3,8 +3,8 @@ title: "Toad"
 aliases:
   - "Toad/Canon"
 source: "https://starwars.fandom.com/wiki/Toad"
-revision: 15721286
-archived: 2026-12-03
+revision: 15912745
+archived: 2026-12-29
 categories:
   - "[[Category - Amphibians]]"
   - "[[Category - Canon articles]]"
@@ -53,4 +53,4 @@ A **toad** was a creature whose body was similar to that of a [[Thunian wart-hor
 [^Lost-Stars-4]: *[[Lost Stars]]*
 
 - Related categories:
-- Toads
+- [[Category - Toads|Toads]]

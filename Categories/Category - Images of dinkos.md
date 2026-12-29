@@ -3,12 +3,12 @@ title: "Category:Images of dinkos"
 aliases:
   - "Category:Images of dinkos"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_dinkos"
-revision: 11965903
-archived: 2026-12-22
+revision: 15912004
+archived: 2026-12-29
 tags:
   - fandom/starwars
 ---
-This category is for images of [[Dinko (creature)|dinkos]].
+This category is for images of [[Dinko (creature) - Legends|dinkos]].
 
 In other languages
 

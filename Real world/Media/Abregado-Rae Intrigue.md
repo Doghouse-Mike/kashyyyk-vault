@@ -1,8 +1,8 @@
 ---
 title: "Abregado-Rae Intrigue"
 source: "https://starwars.fandom.com/wiki/Abregado-Rae_Intrigue"
-revision: 15663150
-archived: 2026-12-02
+revision: 15912001
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -45,7 +45,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Nerf - Legends\|Nerf]] (Mentioned only) |
+| - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Nerf - Legends\|Nerf]] (Mentioned only) |
 | --- |
 
 Droid models

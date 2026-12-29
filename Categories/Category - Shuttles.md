@@ -19,9 +19,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (179)
+## Pages in this category (180)
 
 - [[Amos Tillian and Kam's shuttle]]
+- [[Atticus Cale's shuttle]]
 - [[Beam Racer]]
 - [[Best Chance (shuttle)]]
 - [[Blade (shuttle)]]

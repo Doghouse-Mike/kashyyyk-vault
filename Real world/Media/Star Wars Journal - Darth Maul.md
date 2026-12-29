@@ -5,8 +5,8 @@ aliases:
   - "Episode I Journal: Darth Maul"
   - "Star Wars Episode I Journal: Darth Maul"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Journal:_Darth_Maul"
-revision: 15738745
-archived: 2026-12-03
+revision: 15911987
+archived: 2026-12-29
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -68,7 +68,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] - [[Dinko (creature)\|Dinko]] (Mentioned only) |
+| - [[Bantha - Legends\|Bantha]] - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) |
 | --- |
 
 Droid models

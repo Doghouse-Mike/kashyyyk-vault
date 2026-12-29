@@ -1,8 +1,8 @@
 ---
 title: "Bounty's Due"
 source: "https://starwars.fandom.com/wiki/Bounty's_Due"
-revision: 14753467
-archived: 2026-12-02
+revision: 15912007
+archived: 2026-12-29
 categories:
   - "[[Category - 1996 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -27,7 +27,7 @@ tags:
 
 ## Plot summary
 
-[[Guri]], a [[Black Sun - Legends|Black Sun]] lieutenant, was to meet with the [[Ubese - Legends|Ubese]] [[Bounty hunter - Legends|bounty hunter]] [[Boushh - Legends|Boushh]] on [[Gelgelar - Legends|Gelgelar]]. Boushh had captured alive a [[Nimbanel - Legends|Nimbanel]] who was the target of a [[Bounty - Legends|bounty]] issued by [[Dark Prince|Prince]] [[Xizor - Legends|Xizor]], but was holding out for extra [[Galactic Credit Standard - Legends|credits]]. While meeting with Guri, Boushh became distracted when he was bitten by a [[Dinko (creature)|dinko]]. Guri took advantage of the situation, [[Death - Legends|killed]] the bounty hunter and left with the restrained Nimbanel.
+[[Guri]], a [[Black Sun - Legends|Black Sun]] lieutenant, was to meet with the [[Ubese - Legends|Ubese]] [[Bounty hunter - Legends|bounty hunter]] [[Boushh - Legends|Boushh]] on [[Gelgelar - Legends|Gelgelar]]. Boushh had captured alive a [[Nimbanel - Legends|Nimbanel]] who was the target of a [[Bounty - Legends|bounty]] issued by [[Dark Prince|Prince]] [[Xizor - Legends|Xizor]], but was holding out for extra [[Galactic Credit Standard - Legends|credits]]. While meeting with Guri, Boushh became distracted when he was bitten by a [[Dinko (creature) - Legends|dinko]]. Guri took advantage of the situation, [[Death - Legends|killed]] the bounty hunter and left with the restrained Nimbanel.
 
 ## Media
 
@@ -50,7 +50,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] |
+| - [[Dinko (creature) - Legends\|Dinko]] |
 | --- |
 
 Droid models

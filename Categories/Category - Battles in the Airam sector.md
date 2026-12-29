@@ -16,12 +16,13 @@ Battles in the [[Airam sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16)
+## Pages in this category (17)
 
 - [[Battle near the Blair Cluster]]
 - [[Battle near the Ytha'ac Cluster]]
 - [[Battle of Aiqin 4]]
 - [[Battle of Elliirad]]
+- [[Battle of Elliirad - Canon|Battle of Elliirad/Canon]]
 - [[Battle of Mylok IV]]
 - [[Battle of Rocrin]]
 - [[Battle of Skor II]]

@@ -34,7 +34,7 @@ In other languages
 - [[Crab glider]]
 - [[Dianoga - Legends|Dianoga/Legends]]
 - [[Digworm]]
-- [[Dinko (creature)]]
+- [[Dinko (creature) - Legends|Dinko (creature)/Legends]]
 - [[Dragon beast]]
 - [[Dragonet]]
 - [[Dune biter]]

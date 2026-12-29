@@ -1,8 +1,8 @@
 ---
 title: "Gorgodon"
 source: "https://starwars.fandom.com/wiki/Gorgodon"
-revision: 14953577
-archived: 2026-12-02
+revision: 15912125
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Ilum]]"
@@ -50,7 +50,7 @@ These massive creatures had thick, [[Color|orange]] skin, covered by a shaggy co
 
 ## Behind the scenes
 
-Gorgodons appeared in the [[Fantasy Flight Games]] sourcebook [[Nexus of Power]].[^Nexus-of-Power-1]
+Gorgodons appeared in the [[Fantasy Flight Games]] sourcebook *[[Nexus of Power]]*.[^Nexus-of-Power-1]
 
 ## Sources
 

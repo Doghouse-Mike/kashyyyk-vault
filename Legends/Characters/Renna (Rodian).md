@@ -1,8 +1,8 @@
 ---
 title: "Renna (Rodian)"
 source: "https://starwars.fandom.com/wiki/Renna_(Rodian)"
-revision: 14984290
-archived: 2026-12-03
+revision: 15912764
+archived: 2026-12-29
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Cularin residents]]"
@@ -18,10 +18,11 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Rodian - Legends\|Rodian]] |
-> | Gender | [[Gender - Legends\|Female]] |
+> | Species | [[Rodian - Legends\|Rodian]][^ACP-1] |
+> | Gender | [[Gender - Legends\|Female]][^ACP-1] |
+> | Pronouns | She/her[^ACP-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Renna's Transport Service]] |
+> | Affiliation(s) | [[Renna's Transport Service]][^ACP-1] |
 
 **Renna** was a [[Gender - Legends|female]] [[Rodian - Legends|Rodian]] who was the owner of [[Renna's Transport Service]]. She was tall for a [[Rodian - Legends|Rodian]] and had a very businesslike demeanor. Renna was known to offer a job on the spot to people who impressed her.
 

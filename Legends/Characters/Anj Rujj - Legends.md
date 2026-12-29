@@ -4,8 +4,8 @@ aliases:
   - "Anj Rujj/Legends"
   - "Rujj"
 source: "https://starwars.fandom.com/wiki/Anj_Rujj/Legends"
-revision: 15871286
-archived: 2026-12-02
+revision: 15911884
+archived: 2026-12-29
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -57,6 +57,12 @@ Anj Rujj was first mentioned in the [[2003]] reference book *[[Inside the Worlds
 [^22-BBY-6]: *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]* depicts Anj Rujj visiting the [[Outlander Club - Legends|Outlander Club]] at the same [[Time - Legends|time]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] [[Plot to assassinate Senator Amidala - Legends|visited]] the establishment during the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], which *[[The New Essential Chronology]]* dates to [[22 BBY - Legends|22 BBY]].
 [^Inside-7]: *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 [^Artist-8]: [*Star Wars Locations*](https://www.hansjenssen.co.uk/star-wars-locations) by [[Hans Jenssen]] on [www.hansjenssen.co.uk](https://www.hansjenssen.co.uk) ([backup link](https://web.archive.org/web/20190517022701/https://www.hansjenssen.co.uk/star-wars-locations))
+
+## External links
+
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Outlander Patron Roster](https://web.archive.org/web/20080829002820/https://blogs.starwars.com/teekay-421/17) — [[Tim Veekhoven|Sompeetalay]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/teekay-421/17) is defunct)
 
 In other languages
 

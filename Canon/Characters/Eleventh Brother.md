@@ -4,8 +4,8 @@ aliases:
   - "11th Brother"
   - "The Crow"
 source: "https://starwars.fandom.com/wiki/Eleventh_Brother"
-revision: 15905263
-archived: 2026-12-21
+revision: 15912539
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"

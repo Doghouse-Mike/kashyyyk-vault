@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (740)
+## Pages in this category (741)
 
 - [[3-S]]
 - [[4-S]]
@@ -377,6 +377,7 @@ In other languages
 - [[Krag (Zorbian)]]
 - [[Krel Thak]]
 - [[Krezchak]]
+- [[Kronst]]
 - [[Krudar]]
 - [[Krussk (pirate)]]
 - [[Kuimi Enissa]]

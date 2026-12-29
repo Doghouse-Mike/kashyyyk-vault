@@ -3,8 +3,8 @@ title: "March 13"
 aliases:
   - "Mar 13"
 source: "https://starwars.fandom.com/wiki/March_13"
-revision: 15564016
-archived: 2026-12-02
+revision: 15911226
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,6 +15,7 @@ tags:
 
 - [[1950s#1951|1951]] – [[William F. Wu]] is born.[^William-F-Wu-1]
 - [[1990]] – [[Alec Medlock]] is born.
+- [[1996]] – [[Star Wars - Das offizielle Magazin 1|*Star Wars - Das offizielle Magazin* 1]] published.[^Date-2]
 - [[1997]] – *[[Star Wars - A Storybook|Star Wars: A Storybook]]* published.
 - 1997 – *[[The Empire Strikes Back - A Storybook|The Empire Strikes Back: A Storybook]]* published.
 - 1997 – *[[Return of the Jedi - A Storybook|Return of the Jedi: A Storybook]]* published.
@@ -42,6 +43,7 @@ tags:
 ## Notes and references
 
 [^William-F-Wu-1]: [Basics](https://www.williamfwu.com/basics) on [[William F. Wu]]'s [official website](https://williamfwu.com) ([backup link](https://web.archive.org/web/20250711023902/https://www.williamfwu.com/basics))
+[^Date-2]: [Offizielles Star Wars Magazin #1](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-1) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241223102430/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-1))
 
 ## External links
 

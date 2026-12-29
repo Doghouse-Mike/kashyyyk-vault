@@ -3,8 +3,8 @@ title: "Taborr's gang"
 aliases:
   - "Taborr Val Dorn's pirate gang"
 source: "https://starwars.fandom.com/wiki/Taborr's_gang"
-revision: 15820284
-archived: 2026-12-03
+revision: 15912070
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pirate organizations]]"
@@ -34,7 +34,7 @@ tags:
 
 In [[232 BBY]], Taborr's gang [[Raid on Hap's Sap Tap|raided]] [[Hap's Sap Tap]], a [[Cafe|café]] in [[Kublop Springs]]. However, they were interrupted by [[Jedi Initiate|Jedi younglings]] [[Kai Brightstar]], [[Lys Solay]], and [[Nubs]] and forced to leave without their loot.[^Young-Jedi-4]
 
-After numerous time of facing the younglings, Taborr then revealed his face to Pord and EB-3. After an initial shock to find out they smiled and accepted him as their friend.
+After numerous adventures facing the younglings, Taborr revealed his face to Pord and EB-3 following the [[Ganguls]] gang's [[Raid on Vuundalla|raid]] on [[Vuundalla]]. After an initial shock, they embraced him as their friend.[^Unmasked-5]
 
 ## Appearances
 
@@ -52,6 +52,7 @@ After numerous time of facing the younglings, Taborr then revealed his face to P
 [^Yoda-2]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Young Jedi - Yoda's Mission|The Young Jedi / Yoda's Mission]]"
 [^Pursuit-3]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Jellyfruit Pursuit]]"
 [^Young-Jedi-4]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Young Jedi]]"
+[^Unmasked-5]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Unmasked]]"
 
 In other languages
 

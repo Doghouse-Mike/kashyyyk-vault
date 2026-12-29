@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (513)
+## Pages in this category (516)
 
 - [['Arc of Fire' Bar & Grill|"Arc of Fire" Bar & Grill]]
 - [[7-Gee Lounge]]
@@ -33,6 +33,7 @@ In other languages
 - [[Al The Alchemist's]]
 - [[Alien Quarter Cantina]]
 - [[Anchorhead Tavern]]
+- [[Angash Cantina]]
 - [[Ankhural cantina]]
 - [[Arcade Omicron]]
 - [[Ardak Point cantina]]
@@ -63,6 +64,7 @@ In other languages
 - [[Blasted Asteroid (Trivar II)]]
 - [[Blaster's Path]]
 - [[Blood Bucket]]
+- [[Blood Moon (bar)]]
 - [[Blood Oath Spice Den]]
 - [[Blue Brubb]]
 - [[Blue Nova]]
@@ -425,6 +427,7 @@ In other languages
 - [[The Pits (cantina)]]
 - [[The Resistor]]
 - [[The Rusty Bucket]]
+- [[The Scarlet Den]]
 - [[The Smuggler's Rest]]
 - [[The Swirling Vortex]]
 - [[The Thorny Toe]]

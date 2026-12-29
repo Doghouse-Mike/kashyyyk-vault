@@ -3,8 +3,8 @@ title: "July 15"
 aliases:
   - "Jul 15"
 source: "https://starwars.fandom.com/wiki/July_15"
-revision: 15696733
-archived: 2026-12-02
+revision: 15911332
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,8 @@ tags:
 - [[1973]] – [[Hassani Shapi]] is born.
 - [[1979]] – *[[The Kashyyyk Depths]]* serial begins at the [[Los Angeles Times Syndicate]].
 - [[1981]] – [[Amanda Lucas]] is born.
+- [[1998]] – [[Star Wars Manga - A New Hope 1|*Star Wars Manga: A New Hope* 1]] published.[^manga1-2]
+- 1998 – [[Star Wars - Das offizielle Magazin 10|*Star Wars - Das offizielle Magazin* 10]][^Date-3]
 - [[2001]] – [[Tom Chantrell]] died.
 - [[2003]] – *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* released.
 - [[2007]] – [[Celebration Europe (2007)|Celebration Europe]] ends.
@@ -37,6 +39,8 @@ tags:
 ## Notes and references
 
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [The Bad Batch Returns, Your Photos of The Child, and More!](https://www.youtube.com/watch?v=EU-glArwz-U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200716192443/https://www.youtube.com/watch?v=EU-glArwz-U))
+[^manga1-2]: [Star Wars: A New Hope - Manga #1 (OF 4)](https://www.darkhorse.com/Books/97-696/Star-Wars-A-New-Hope---Manga-1-of-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20080924035311/https://www.darkhorse.com/Books/97-696/Star-Wars-A-New-Hope---Manga-1-of-4))
+[^Date-3]: [*Offizielles Star Wars Magazin* #10](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-10) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-10))
 
 ## External links
 

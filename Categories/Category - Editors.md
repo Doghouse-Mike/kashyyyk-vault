@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (195)
+## Pages in this category (196)
 
 - [[Adam MacKay]]
 - [[Alanna Smith]]
@@ -59,6 +59,7 @@ In other languages
 - [[Christine Crabb]]
 - [[Christopher Cerasi]]
 - [[Christopher Cooper]]
+- [[Christy Seifert]]
 - [[Corrine Medeiros]]
 - [[Craig Robert Carey]]
 - [[Craig Thorson]]

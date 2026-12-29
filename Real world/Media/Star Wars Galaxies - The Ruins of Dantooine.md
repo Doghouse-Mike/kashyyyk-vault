@@ -6,8 +6,8 @@ aliases:
   - "Ruins of Dantooine"
   - "The Ruins of Dantooine"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Galaxies:_The_Ruins_of_Dantooine"
-revision: 15738441
-archived: 2026-12-03
+revision: 15911966
+archived: 2026-12-29
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends media]]"
@@ -79,7 +79,7 @@ Characters
 
 Organisms
 
-| - [[Angler - Legends\|Angler]] - [[Bantha - Legends\|Bantha]] - [[Bol]] - [[Borgle bat]] - [[Combat arachnid - Legends\|Combat arachnid]] (Mentioned only) - [[Cu-pa]] - [[Dalyrake]] - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Dire-cat]] (Mentioned only) - [[Fabool - Legends\|Fabool]] (Mentioned only) - [[Falumpaset - Legends\|Falumpaset]] - [[Fambaa - Legends\|Fambaa]] (Mentioned only) - [[Flewt]] (First appearance) - [[Flit]] - [[Glow bug]] - [[Gravel-maggot]] (Mentioned only) (as insult) - [[Gurk]] - [[Gurnaset]] (Mentioned only) - [[Gurrcat]] - [[Huurton]] - [[Kimogila]] (Mentioned only) - [[Kusak]] - [[Malkloc]] - [[Peko-peko - Legends\|Peko-peko]] - [[Perlek]] - [[Pig - Legends\|Pig]] (Mentioned only) - [[Piket - Legends\|Piket]] - [[Quenker]] - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Fanned rawl\|Rawl]] (Mentioned only) - [[Sarlacc - Legends\|Sarlacc]] (Mentioned only) - [[Snorbal]] - [[Snow slug]] (Mentioned only) - [[Spined snake]] - [[Squall (species)\|Squall]] - [[Tauntaun - Legends\|Tauntaun]] (Mentioned only) - [[Thune (creature)\|Thune]] - [[Tusk cat]] - [[Voritor lizard]] - [[Womp rat - Legends\|Womp rat]] - [[Wrix]] - [[Zucca boar]] |
+| - [[Angler - Legends\|Angler]] - [[Bantha - Legends\|Bantha]] - [[Bol]] - [[Borgle bat]] - [[Combat arachnid - Legends\|Combat arachnid]] (Mentioned only) - [[Cu-pa]] - [[Dalyrake]] - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Dire-cat]] (Mentioned only) - [[Fabool - Legends\|Fabool]] (Mentioned only) - [[Falumpaset - Legends\|Falumpaset]] - [[Fambaa - Legends\|Fambaa]] (Mentioned only) - [[Flewt]] (First appearance) - [[Flit]] - [[Glow bug]] - [[Gravel-maggot]] (Mentioned only) (as insult) - [[Gurk]] - [[Gurnaset]] (Mentioned only) - [[Gurrcat]] - [[Huurton]] - [[Kimogila]] (Mentioned only) - [[Kusak]] - [[Malkloc]] - [[Peko-peko - Legends\|Peko-peko]] - [[Perlek]] - [[Pig - Legends\|Pig]] (Mentioned only) - [[Piket - Legends\|Piket]] - [[Quenker]] - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Fanned rawl\|Rawl]] (Mentioned only) - [[Sarlacc - Legends\|Sarlacc]] (Mentioned only) - [[Snorbal]] - [[Snow slug]] (Mentioned only) - [[Spined snake]] - [[Squall (species)\|Squall]] - [[Tauntaun - Legends\|Tauntaun]] (Mentioned only) - [[Thune (creature)\|Thune]] - [[Tusk cat]] - [[Voritor lizard]] - [[Womp rat - Legends\|Womp rat]] - [[Wrix]] - [[Zucca boar]] |
 | --- |
 
 Droid models

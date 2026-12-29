@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,781)
+## Pages in this category (2,783)
 
 - [[Abekdodo]]
 - [[Abektofah]]
@@ -56,6 +56,7 @@ In other languages
 - [[Andelm beetle]]
 - [[Andoan mineral-fish]]
 - [[Anemonae]]
+- [[Angash]]
 - [[Angrallian Toobir]]
 - [[Ankarax]]
 - [[Ankkox]]
@@ -555,7 +556,7 @@ In other languages
 - [[Dhuru fly]]
 - [[Didelum rodent]]
 - [[Din (lizard)]]
-- [[Dinko (creature) - Canon|Dinko (creature)/Canon]]
+- [[Dinko (creature) (2)|Dinko (creature)]]
 - [[Dinosaur - Legends|Dinosaur/Legends]]
 - [[Diplura]]
 - [[Diredeer]]
@@ -1021,6 +1022,5 @@ In other languages
 - [[Haroot]]
 - [[Harpercod]]
 - [[Harvester beetle - Legends|Harvester beetle/Legends]]
-- [[Harvorisk]]
 
-*…and 1,781 more — see this note's backlinks.*
+*…and 1,783 more — see this note's backlinks.*

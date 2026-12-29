@@ -3,8 +3,8 @@ title: "It Takes a Thief"
 aliases:
   - "It takes a thief"
 source: "https://starwars.fandom.com/wiki/It_Takes_a_Thief"
-revision: 15577102
-archived: 2026-12-02
+revision: 15911549
+archived: 2026-12-29
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -97,6 +97,12 @@ Weapons and technology
 
 | - [[Blaster - Legends\|Blaster]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[E-5 blaster rifle - Legends\|E-5 blaster rifle]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Saesee Tiin's lightsaber - Legends\|Saesee Tiin's lightsaber]] - [[R2n Agromech Head]] |
 | --- |
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 
 ## Notes and references
 

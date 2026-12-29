@@ -21,8 +21,8 @@ aliases:
   - "Rebel commando uniform"
   - "Specs"
 source: "https://starwars.fandom.com/wiki/Alliance_Special_Forces/Legends"
-revision: 15793790
-archived: 2026-12-02
+revision: 15912022
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic military units]]"
   - "[[Category - Legends articles]]"
@@ -397,7 +397,7 @@ A SpecForce Infiltrator on the mission
 - **[[Blaster - Legends|Blaster]] magnet**: An [[Galactic Empire - Legends|Imperial]] officer[^RoE-1]
 - **Cold** (also **chilly**, **frosty**): A trooper's ability to maintain calm under fire[^RoE-1]
 - **[[Commando - Legends|Commando]]**: A generic term often used by non-SpecForce personnel for SpecForce troopers[^RoE-1]
-- **Cool drop**: An insertion into a relatively safe area typically by para-sail or [[Para-wing glider|para-wing glider]][^RoE-1]
+- **Cool drop**: An insertion into a relatively safe area typically by para-sail or [[Para-wing glider - Legends|para-wing glider]][^RoE-1]
 - **Drop** (also **paradrop**): A landing by parasail. Troopers land in the DZ.[^RoE-1]
 - **Drop zone** (DZ): A pre-selected area where troopers are deployed[^RoE-1]
 - **Field promotion**: Rank advancement given to troopers in the combat arena. Also a slang term for *killed in action* often after participation in a successful mission.[^RoE-1]
@@ -519,4 +519,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Alliance_Special_Forces)
 
 - Related categories:
-- Alliance to Restore the Republic Special Forces units
+- [[Category - Alliance to Restore the Republic Special Forces units|Alliance to Restore the Republic Special Forces units]]

@@ -11,8 +11,8 @@ aliases:
   - "Guide to the Star Wars Galaxy"
   - "Guide to the Star Wars Universe"
 source: "https://starwars.fandom.com/wiki/A_Guide_to_the_Star_Wars_Universe"
-revision: 15905946
-archived: 2026-12-21
+revision: 15911994
+archived: 2026-12-29
 categories:
   - "[[Category - 1984 releases]]"
   - "[[Category - Legends media]]"
@@ -1180,7 +1180,7 @@ Characters
 
 Organisms
 
-| - [[Ball creature of Duroon]] - [[Bantha - Legends\|Bantha]] - [[Bloodsniffer]] - [[Bonegnawer - Legends\|Bonegnawer]] - [[Dewback - Legends\|Dewback]] - [[Dianoga - Legends\|Dianoga]] - [[Digworm]] - [[Dinko (creature)\|Dinko]] - [[Exogorth - Legends\|Exogorth]] (as space slug) - [[Gravel-maggot]] - [[Grazer (Ammuud)]] - [[Gundark - Legends\|Gundark]] - [[Krayt dragon - Legends\|Krayt dragon]] - [[Lake Spirit of Mimban]] - [[Mynock - Legends\|Mynock]] - [[Nashtah]] - [[Nerf - Legends\|Nerf]] - [[Pterosaur]] - [[Rancor - Legends\|Rancor]] - [[Sarlacc - Legends\|Sarlacc]] - [[Song serpent]] - [[Tauntaun - Legends\|Tauntaun]] - [[Vectinian spider]] - [[Wampa - Legends\|Wampa]] - [[Wandrella]] - [[Womp rat - Legends\|Womprat]] (Beggars Canyon) - [[Wyyyschokk - Legends\|Wyyyschokk]] (as webweaver) |
+| - [[Ball creature of Duroon]] - [[Bantha - Legends\|Bantha]] - [[Bloodsniffer]] - [[Bonegnawer - Legends\|Bonegnawer]] - [[Dewback - Legends\|Dewback]] - [[Dianoga - Legends\|Dianoga]] - [[Digworm]] - [[Dinko (creature) - Legends\|Dinko]] - [[Exogorth - Legends\|Exogorth]] (as space slug) - [[Gravel-maggot]] - [[Grazer (Ammuud)]] - [[Gundark - Legends\|Gundark]] - [[Krayt dragon - Legends\|Krayt dragon]] - [[Lake Spirit of Mimban]] - [[Mynock - Legends\|Mynock]] - [[Nashtah]] - [[Nerf - Legends\|Nerf]] - [[Pterosaur]] - [[Rancor - Legends\|Rancor]] - [[Sarlacc - Legends\|Sarlacc]] - [[Song serpent]] - [[Tauntaun - Legends\|Tauntaun]] - [[Vectinian spider]] - [[Wampa - Legends\|Wampa]] - [[Wandrella]] - [[Womp rat - Legends\|Womprat]] (Beggars Canyon) - [[Wyyyschokk - Legends\|Wyyyschokk]] (as webweaver) |
 | --- |
 
 Droid models

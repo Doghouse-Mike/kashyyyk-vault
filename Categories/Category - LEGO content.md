@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,020)
+## Pages in this category (1,021)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [[10 Ways the Corruption Will RUIN Your Life!]]
@@ -160,6 +160,7 @@ In other languages
 - [[Capture of Rowan Freemaker]]
 - [[Carnivorous plant (Felucia)]]
 - [[Carnivorous plant (Twon Ketee)]]
+- [[Cassian's supercar]]
 - [[Castaways (The Island)]]
 - [[Category - Articles with - LEGO|Category:Articles with /LEGO]]
 - [[Category - LEGO set content|Category:LEGO set content]]
@@ -1018,6 +1019,5 @@ In other languages
 - [[Yad Grelin]]
 - [[Yaun]]
 - [[Yeppau]]
-- [[Yesi Scala]]
 
-*…and 20 more — see this note's backlinks.*
+*…and 21 more — see this note's backlinks.*

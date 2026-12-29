@@ -1,14 +1,14 @@
 ---
 title: "ShadoWing-6"
 source: "https://starwars.fandom.com/wiki/ShadoWing-6"
-revision: 14990480
-archived: 2026-12-03
+revision: 15912048
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Neor-Yatten products]]"
   - "[[Category - Para-wing glider models]]"
 model:
-  - "[[Para-wing glider]]"
+  - "[[Para-wing glider - Legends]]"
 manufacturer:
   - "[[Neor-Yatten]]"
 crew: "2"
@@ -22,11 +22,11 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Neor-Yatten]][^GG2-1-1] |
-> | Model | [[Para-wing glider]][^GG2-1-1] |
+> | Model | [[Para-wing glider - Legends\|Para-wing glider]][^GG2-1-1] |
 > | **Technical specifications** | |
 > | Crew | 2[^GG2-1-1] |
 
-The **ShadoWing-6** was a two-man [[Para-wing glider|para-wing glider]] manufactured by [[Neor-Yatten]].
+The **ShadoWing-6** was a two-man [[Para-wing glider - Legends|para-wing glider]] manufactured by [[Neor-Yatten]].
 
 ## Sources
 

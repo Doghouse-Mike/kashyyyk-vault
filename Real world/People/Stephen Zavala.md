@@ -1,15 +1,15 @@
 ---
 title: "Stephen Zavala"
 source: "https://starwars.fandom.com/wiki/Stephen_Zavala"
-revision: 15722188
-archived: 2026-12-03
+revision: 15911653
+archived: 2026-12-29
 categories:
   - "[[Category - Concept artists]]"
 kind: "People"
 tags:
   - fandom/starwars
 ---
-**Stephen Zavala** was the [[Industrial Light & Magic]] senior concept artist for [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]].
+**Stephen Zavala** was the [[Industrial Light & Magic]] senior concept artist for [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]. He has also provided illustrations for the *[[Star Wars - Unlimited|Star Wars: Unlimited]]* card game by [[Fantasy Flight Games]].
 
 ## Sources
 

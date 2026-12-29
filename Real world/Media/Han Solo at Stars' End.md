@@ -4,8 +4,8 @@ aliases:
   - "Han Solo at Star's End"
   - "Han Solo at Stars End"
 source: "https://starwars.fandom.com/wiki/Han_Solo_at_Stars'_End"
-revision: 15890276
-archived: 2026-12-21
+revision: 15911965
+archived: 2026-12-29
 categories:
   - "[[Category - 1979 releases]]"
   - "[[Category - Legends media]]"
@@ -192,7 +192,7 @@ Characters
 
 Organisms
 
-| - [[Ball creature of Duroon]] (First appearance) - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Bladderbird]] (First mentioned) - [[Bloatfish]] (First mentioned) - [[Dinko (creature)\|Dinko]] (First appearance) - [[Furball (creature)\|Furball]] (First appearance) | - [[Mollusk - Legends\|Mollusk]] (Mentioned only) - [[Spidery nightglider]] (First appearance) - [[Song serpent]] (First appearance) - [[Unidentified Duroonian flyer]] (First appearance) - [[Unidentified Duroonian crawler]] (First appearance) - [[Wraith (disambiguation)\|Wraith]] (Mentioned only) |
+| - [[Ball creature of Duroon]] (First appearance) - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Bladderbird]] (First mentioned) - [[Bloatfish]] (First mentioned) - [[Dinko (creature) - Legends\|Dinko]] (First appearance) - [[Furball (creature)\|Furball]] (First appearance) | - [[Mollusk - Legends\|Mollusk]] (Mentioned only) - [[Spidery nightglider]] (First appearance) - [[Song serpent]] (First appearance) - [[Unidentified Duroonian flyer]] (First appearance) - [[Unidentified Duroonian crawler]] (First appearance) - [[Wraith (disambiguation)\|Wraith]] (Mentioned only) |
 | --- | --- |
 
 Droid models

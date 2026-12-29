@@ -1,8 +1,8 @@
 ---
 title: "Battle of the Bajic Shipyards"
 source: "https://starwars.fandom.com/wiki/Battle_of_the_Bajic_Shipyards"
-revision: 15795487
-archived: 2026-12-02
+revision: 15912638
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 3 ABY]]"
   - "[[Category - Battles of the Galactic Civil War]]"
@@ -61,12 +61,12 @@ Sometime after the battle, repairable sections of the Base were able to function
 
 ## Behind the scenes
 
-![The Executor fires upon a planet housing the Rebel shipyards in the Shadows of the Empire Model Kit Mini-Comic|100](https://static.wikia.nocookie.net/starwars/images/3/3a/ExecutorBajicShipyards-SotEMiniComic.jpg/revision/latest/scale-to-width-down/800)
+![A different depiction of the Battle of the Bajic Shipyards in the Star Wars: Shadows of the Empire Ertl minicomic|290](https://static.wikia.nocookie.net/starwars/images/3/3a/ExecutorBajicShipyards-SotEMiniComic.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The Executor fires upon a planet housing the Rebel shipyards in the Shadows of the Empire Model Kit Mini-Comic
+> A different depiction of the Battle of the Bajic Shipyards in the Star Wars: Shadows of the Empire Ertl minicomic
 
-The *Executor* fires upon a planet housing the Rebel shipyards in the *Shadows of the Empire Model Kit Mini-Comic*
+A different depiction of the Battle of the Bajic Shipyards in the *Star Wars: Shadows of the Empire* Ertl minicomic
 
 In a glaring contradiction of both the description of the battle from the [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] and the level depicting the battle in the video game *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*, the [[Star Wars - Shadows of the Empire Ertl minicomic|*Shadows of the Empire* Ertl minicomic]] depicts the Rebels' asteroid base as a verdant, inhabited planet, rather than an asteroid, which the *Executor* fires upon.
 

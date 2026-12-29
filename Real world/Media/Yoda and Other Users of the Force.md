@@ -3,8 +3,8 @@ title: "Yoda and Other Users of the Force"
 aliases:
   - "Yoda and Other Force Users"
 source: "https://starwars.fandom.com/wiki/Yoda_and_Other_Users_of_the_Force"
-revision: 15458765
-archived: 2026-12-03
+revision: 15911163
+archived: 2026-12-29
 categories:
   - "[[Category - 2021 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -19,12 +19,12 @@ tags:
 > | | |
 > |---|---|
 > | **Publication information** | |
-> | Publisher | [[De Agostini]][^De-Agostini-1] |
+> | Publisher | [[DeAgostini\|De Agostini]][^De-Agostini-1] |
 > | First released | [[March 30]], [[2021]][^De-Agostini-1] |
 > | **General information** | |
 > | Series | [[Star Wars Encyclopedia (series)\|*Star Wars Encyclopedia*]][^De-Agostini-1] |
 
-"**Yoda and Other Users of the Force**" is a book in [[De Agostini]]'s [[Canon|canon]] reference book series, [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]]. It is the twenty-second book in the series.
+"**Yoda and Other Users of the Force**" is a book in [[DeAgostini|De Agostini]]'s [[Canon|canon]] reference book series, [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]]. It is the twenty-second book in the series.
 
 ## Publisher's summary
 
@@ -76,7 +76,7 @@ tags:
 
 Characters
 
-| - [[Stass Allie]] - [[Padmé Amidala Naberrie]] - [[Cad Bane]] - [[Jar Jar Binks]] - [[Gree (clone trooper)\|CC-1004]] "Gree" (Indirect mention only) - [[Wolffe\|CC-3636]] "Wolffe" - [[Neyo\|CC-8826]] "Neyo" - [[Fives\|CT-5555]] "Fives" - [[Jesse\|CT-5597]] "Jesse" (Picture only) - [[Dogma\|CT-6922]] "Dogma" - [[Rex\|CT-7567]] "Rex" - [[Dooku]]/Darth Tyranus - [[Kit Fisto]] - [[Grievous]] - [[Nute Gunray]] - [[Qui-Gon Jinn]] - [[Katuunko]] - [[Obi-Wan Kenobi]] - [[Plo Koon]] - [[Pong Krell]] - [[Maul\|Darth Maul]] - [[Ki-Adi-Mundi]] - [[Oppo Rancisis]] - [[Rys]] (Picture only) - [[Anakin Skywalker]]/Darth Vader - [[Darth Sidious]]/Sheev Palpatine - [[Sifo-Dyas]] - [[Tera Sinube]] - [[Ahsoka Tano]] - [[Tarfful]] - [[Shaak Ti]] - [[Luminara Unduli]] - [[Unidentified Clone Commander (Geonosis)\|Unidentified Clone Commander]] - [[Unidentified clone lieutenant]] (Indirect mention only) - [[Finis Valorum]] - [[Asajj Ventress]] - [[Quinlan Vos]] - [[Watto]] - [[Mace Windu]] - [[Yoda]] |
+| - [[Stass Allie]] - [[Padmé Amidala Naberrie]] - [[Cad Bane]] - [[Jar Jar Binks]] - [[Gree (clone trooper)\|CC-1004]] "Gree" (Indirect mention only) - [[Wolffe\|CC-3636]] "Wolffe" - [[Neyo\|CC-8826]] "Neyo" - [[CT-3423 (2)\|CT-3423]] (Indirect mention only) - [[Fives\|CT-5555]] "Fives" - [[Jesse\|CT-5597]] "Jesse" (Picture only) - [[Dogma\|CT-6922]] "Dogma" - [[Rex\|CT-7567]] "Rex" - [[Dooku]]/Darth Tyranus - [[Kit Fisto]] - [[Grievous]] - [[Nute Gunray]] - [[Qui-Gon Jinn]] - [[Katuunko]] - [[Obi-Wan Kenobi]] - [[Plo Koon]] - [[Pong Krell]] - [[Maul\|Darth Maul]] - [[Ki-Adi-Mundi]] - [[Oppo Rancisis]] - [[Rys]] (Picture only) - [[Anakin Skywalker]]/Darth Vader - [[Darth Sidious]]/Sheev Palpatine - [[Sifo-Dyas]] - [[Tera Sinube]] - [[Ahsoka Tano]] - [[Tarfful]] - [[Shaak Ti]] - [[Luminara Unduli]] - [[Unidentified Clone Commander (Geonosis)\|Unidentified Clone Commander]] - [[Finis Valorum]] - [[Asajj Ventress]] - [[Quinlan Vos]] - [[Watto]] - [[Mace Windu]] - [[Yoda]] |
 | --- |
 
 Events
@@ -111,11 +111,11 @@ Miscellanea
 
 ## Notes and references
 
-[^De-Agostini-1]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-1]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 ## External links
 
-- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 \
 

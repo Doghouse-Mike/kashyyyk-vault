@@ -1,8 +1,8 @@
 ---
 title: "Benelex Marshal Service"
 source: "https://starwars.fandom.com/wiki/Benelex_Marshal_Service"
-revision: 15064448
-archived: 2026-12-02
+revision: 15911595
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Law enforcement agencies]]"
@@ -54,5 +54,9 @@ The **Benelex Marshal Service** was a [[Law enforcement agency|law enforcement a
 [^Han-Chewie-5-2]: [[Han Solo & Chewbacca 5|*Han Solo & Chewbacca* 5]]
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Star Wars - Han Solo & Chewbacca|Star Wars: Han Solo & Chewbacca]]* to between around [[8 BBY]] and [[2 BBY]].
 
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%94%E1%83%9C%E1%83%94%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A8%E1%83%90%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A1%E1%83%90%E1%83%AE%E1%83%A3%E1%83%A0%E1%83%98)
+
 - Related categories:
-- Benelex Marshal Service
+- [[Category - Benelex Marshal Service|Benelex Marshal Service]]

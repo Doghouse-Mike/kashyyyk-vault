@@ -1,8 +1,8 @@
 ---
 title: "Memorial to Star Wars creators"
 source: "https://starwars.fandom.com/wiki/Memorial_to_Star_Wars_creators"
-revision: 15894199
-archived: 2026-12-21
+revision: 15912501
+archived: 2026-12-29
 categories:
   - "[[Category - Semi-protected pages]]"
 tags:
@@ -444,8 +444,10 @@ This page is a **memorial to *Star Wars* creators**, and serves as a tribute to 
 - [[Nick Joseph]], an actor who portrayed [[Arhul Hextrophon]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], passed away on [[August 13]], 2026.[^Nick-Joseph-304]
 - [[Tim Curry]], an actor who voiced [[Darth Sidious]] in *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, passed away on [[August 26]], 2026.[^Tim-Curry-305]
 - [[Bob Mackie]], a costume designer who worked on *[[The Star Wars Holiday Special]]*, passed away on [[September 14]], 2026.[^Bob-Mackie-306]
-- [[Eric Bauza]], voice actor who portrayed [[Gorrak Wiles]] in *[[Star Wars Resistance]]* and [[EB-3]], [[CK-38]] and [[Renaad]] in *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*, passed away aged 46 on [[October 25]], 2026.[^Eric-Bauza-307]
-- [[Frank Miller]], the legendary comic book creator who drew several *Star Wars* comic covers throughout the years, passed away from atherosclerotic cardiovascular disease on [[December 6]], 2026.[^Frank-Miller-308]
+- [[Ted Grossman]], a stunt performer who appeared in [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], passed away at the age of 95 in [[October]] 2026.[^Ted-Grossman-307]
+- [[Eric Bauza]], voice actor who portrayed [[Gorrak Wiles]] in *[[Star Wars Resistance]]* and [[EB-3]], [[CK-38]] and [[Renaad]] in *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*, passed away aged 46 on [[October 25]], 2026.[^Eric-Bauza-308]
+- [[Frank Miller]], the legendary comic book creator who drew several *Star Wars* comic covers throughout the years, passed away from atherosclerotic cardiovascular disease on [[December 6]], 2026.[^Frank-Miller-309]
+- [[Lance Henriksen]], who voiced [[Gnost-Dural]] on the *[[Galactic Timeline]]* video series, passed away on [[December 17]], 2026.[^Lance-Henriksen-310]
 
 ## Notes and references
 
@@ -755,6 +757,8 @@ This page is a **memorial to *Star Wars* creators**, and serves as a tribute to 
 [^Nick-Joseph-304]: Nick Joseph ([@nick.joseph.90813](https://www.facebook.com/nick.joseph.90813)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/clemso/posts/pfbid0NvANC4cGLGmcU1QuSUaVmJ6VAE9uG7q7GJHgZgTpZihLz3YkzR5esUJnP5ttyw4Gl?comment_id=1592943725749515) on [[August 16]], [[2026]]) (screenshot)
 [^Tim-Curry-305]: [Tim Curry, Outlandish Star of 'The Rocky Horror Picture Show,' Dies at 80](https://www.hollywoodreporter.com/movies/movie-news/tim-curry-dead-rocky-horror-picture-show-1236682015) by Lisa de los Reyes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[August 26]], [[2026]]) ([backup link](https://web.archive.org/web/20260826153220/https://www.hollywoodreporter.com/movies/movie-news/tim-curry-dead-rocky-horror-picture-show-1236682015))
 [^Bob-Mackie-306]: [Legendary costume designer Bob Mackie dies aged 87](https://www.bbc.com/news/articles/cmpq04wx8l4eo) by Tiffany Wertheimer and Jack Burgess on the [BBC](https://en.wikipedia.org/wiki/BBC) ([[September 15]], [[2026]]) ([backup link](https://web.archive.org/web/20260914232340/https://www.bbc.com/news/articles/cmpq04wx8l4eo))
-[^Eric-Bauza-307]: [Eric Bauza, Emmy Award-Winning Looney Tunes Voice Actor, Dies at 46](https://variety.com/2026/film/people-news/eric-bauza-dead-looney-tunes-voice-actor-1236930931) by Payton Turkeltaub on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[October 25]], [[2026]]) ([backup link](https://web.archive.org/web/20261026070225/https://variety.com/2026/film/people-news/eric-bauza-dead-looney-tunes-voice-actor-1236930931))
-[^Frank-Miller-308]: [Frank Miller, comics visionary behind 'The Dark Knight Returns' and '300,' dies](https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec) by Radhika Marya on [CNN](https://en.wikipedia.org/wiki/CNN) ([[December 8]], [[2026]]) ([backup link](https://web.archive.org/web/20261209102847/https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec)) |
+[^Ted-Grossman-307]: [Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95](https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/) by Erik Pederson on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[December 26]], [[2026]]) ([backup link](https://web.archive.org/web/20261228213849/https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/))
+[^Eric-Bauza-308]: [Eric Bauza, Emmy Award-Winning Looney Tunes Voice Actor, Dies at 46](https://variety.com/2026/film/people-news/eric-bauza-dead-looney-tunes-voice-actor-1236930931) by Payton Turkeltaub on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[October 25]], [[2026]]) ([backup link](https://web.archive.org/web/20261026070225/https://variety.com/2026/film/people-news/eric-bauza-dead-looney-tunes-voice-actor-1236930931))
+[^Frank-Miller-309]: [Frank Miller, comics visionary behind 'The Dark Knight Returns' and '300,' dies](https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec) by Radhika Marya on [CNN](https://en.wikipedia.org/wiki/CNN) ([[December 8]], [[2026]]) ([backup link](https://web.archive.org/web/20261209102847/https://edition.cnn.com/2026/12/08/entertainment/frank-miller-death-cec))
+[^Lance-Henriksen-310]: [Lance Henriksen obituary](https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary) by Ryan Gilbey on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[December 27]], [[2026]]) ([backup link](https://web.archive.org/web/20261228094048/https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary)) |
 | --- |

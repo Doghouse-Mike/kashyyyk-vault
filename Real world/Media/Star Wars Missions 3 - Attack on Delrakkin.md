@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Missions 3: Attack on Delrakkin"
   - "Attack on Delrakkin"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Missions_3:_Attack_on_Delrakkin"
-revision: 15738537
-archived: 2026-12-03
+revision: 15912031
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -109,7 +109,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Blaster - Legends\|Blaster]] - [[Cogitative Theory Unit\|Cogitative theory unit]] - [[Comm unit - Legends\|Comm unit]] - [[Concussion missile - Legends\|Concussion missile]] - [[Deflector shield generator - Legends\|Deflector shield generator]] - [[Fusial thrust engine]] - [[Headset comlink - Legends\|Headset comlink]] - [[Holoprojector - Legends\|Holoprojector]]   - [[Hologram - Legends\|Hologram]] - [[Hologram disc - Legends\|Hologram disc]] - [[Hydrolift]] - [[Ion cannon - Legends\|Ion cannon]] - [[Laser cannon - Legends\|Laser cannon]] - [[Navigation computer - Legends\|Navigation computer]] - [[Para-wing glider]] - [[Photoreceptor - Legends\|Photoreceptor]] - [[Tractor beam - Legends\|Tractor beam]]   - [[Tractor beam - Legends\|Tractor beam]] |
+| - [[Blaster - Legends\|Blaster]] - [[Cogitative Theory Unit\|Cogitative theory unit]] - [[Comm unit - Legends\|Comm unit]] - [[Concussion missile - Legends\|Concussion missile]] - [[Deflector shield generator - Legends\|Deflector shield generator]] - [[Fusial thrust engine]] - [[Headset comlink - Legends\|Headset comlink]] - [[Holoprojector - Legends\|Holoprojector]]   - [[Hologram - Legends\|Hologram]] - [[Hologram disc - Legends\|Hologram disc]] - [[Hydrolift]] - [[Ion cannon - Legends\|Ion cannon]] - [[Laser cannon - Legends\|Laser cannon]] - [[Navigation computer - Legends\|Navigation computer]] - [[Para-wing glider - Legends\|Para-wing glider]] - [[Photoreceptor - Legends\|Photoreceptor]] - [[Tractor beam - Legends\|Tractor beam]]   - [[Tractor beam - Legends\|Tractor beam]] |
 | --- |
 
 Miscellanea

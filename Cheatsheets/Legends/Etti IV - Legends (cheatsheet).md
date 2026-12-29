@@ -52,7 +52,7 @@ tags:
 
 > [!note] World
 > **Terrain:** Plains, Shallow seas  
-> **Fauna:** [[Dinko (creature)]]  
+> **Fauna:** [[Dinko (creature) - Legends]]  
 
 > [!info] People & power
 > **Other species:** Human, Etti, Rakririan  

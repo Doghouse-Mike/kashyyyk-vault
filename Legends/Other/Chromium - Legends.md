@@ -4,8 +4,8 @@ aliases:
   - "Chromium/Legends"
   - "Chromium rush"
 source: "https://starwars.fandom.com/wiki/Chromium/Legends"
-revision: 15888372
-archived: 2026-12-21
+revision: 15912336
+archived: 2026-12-29
 categories:
   - "[[Category - Elements]]"
   - "[[Category - Legends articles]]"
@@ -84,6 +84,7 @@ The floating city [[Ipsus]], over [[Genarius]], was coated with chromium to prot
 - [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Coruscant Limited]]* Card: [Queen's Royal Starship](https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/queensroyalstarship.gif) ([backup link](https://web.archive.org/web/20220801153311/https://res.starwarsccg.org/cardlists/images/starwars/Coruscant-Light/large/queensroyalstarship.gif))
 - [[The Official Star Wars Fact File 6|*The Official Star Wars Fact File* 6]] NAB 1-2: Naboo Royal Starship
 - [[The Official Star Wars Fact File 10|*The Official Star Wars Fact File* 10]] NAB 3-4: Naboo N-1 Starfighter
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Concepts — Dressed for Battle: Mandalorian Armour
 - [[Starships of the Galaxy (Saga Edition)|*Starships of the Galaxy*, Saga Edition]]
 - *[[The Essential Atlas]]*
 - *[[Star Wars - The Clone Wars - Incredible Vehicles|Star Wars: The Clone Wars: Incredible Vehicles]]*

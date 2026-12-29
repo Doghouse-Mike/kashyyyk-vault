@@ -1,13 +1,13 @@
 ---
 title: "Mission to Ryloth (Alliance Commander)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Ryloth_(Alliance_Commander)"
-revision: 15909514
-archived: 2026-12-25
+revision: 15911202
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 3622 BBY]]"
-  - "[[Category - Battles of Ryloth]]"
-  - "[[Category - Battles of the Third Galactic War]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Missions of the Third Galactic War]]"
+  - "[[Category - Missions to Ryloth]]"
 continuity: "Legends"
 kind: "Battles & Events"
 tags:
@@ -37,7 +37,7 @@ To survive from Jadus, the Commander used the [[Enigma (research vessel)|*Enigma
 
 ### Uprising in Konanat
 
-Upon arriving on Ryloth, the [[City - Legends|city]] of [[Konanat]] was under harsh rule backed by the [[Hutt - Legends|Hutts]] and a local leader named Vuren Firith. Looking for leads on the Eye of Nul, the Commander met [[Zenith]] and was brought to [[Alemawa'ran]], leader of the [[Alemawa'ran's resistance|local resistance]], along with [[Sa'har Kateen|Sa'har]] and [[Ri'kan Kateen]]. The Commander agreed to fight Firith's enforcers in exchange for passage to Jannimak's Rest, where the Eye of Nul was kept.[^A-Stone-That-Sings-5] The Commander fought Firith's enforcers across Konanat and at the Comms Tower, where they confronted and killed [[Korta Bruk]].[^Comms-Policy-6]
+Upon arriving on Ryloth, the [[City - Legends|city]] of [[Konanat]] was under harsh rule backed by the [[Hutt - Legends|Hutts]] and a local leader named Vuren Firith. Looking for leads on the Eye of Nul, the Commander met [[Zenith]] and was brought to [[Alemawa'ran]], leader of the [[Alemawa'ran's resistance|local resistance]], along with [[Sa'har Kateen|Sa'har]] and [[Ri'kan Kateen]]. The Commander agreed to fight Firith's [[Vuren Firith's enforcers|enforcers]] in exchange for passage to Jannimak's Rest, where the Eye of Nul was kept.[^A-Stone-That-Sings-5] The Commander fought Firith's enforcers across Konanat and at the Comms Tower, where they confronted and killed [[Korta Bruk]].[^Comms-Policy-6]
 
 ### The Tra'mini Festival
 
@@ -75,7 +75,7 @@ If the player chooses to detonate the explosives instead, Zenith reaches Firith 
 
 [^Galaxy-in-Chaos-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Odessen]]
 [^Last-Place-You-Look-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Last Place You Look" on The [[Enigma (research vessel)|*Enigma*]]
-[^Date-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
+[^Date-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Main story events released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
 [^Blood-from-a-Stone-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Blood from a Stone" on [[Ryloth - Legends|Ryloth]]
 [^A-Stone-That-Sings-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "A Stone That Sings" on [[Ryloth - Legends|Ryloth]]
 [^Comms-Policy-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Comms Policy" on [[Ryloth - Legends|Ryloth]]

@@ -1,8 +1,8 @@
 ---
 title: "Nuri"
 source: "https://starwars.fandom.com/wiki/Nuri"
-revision: 14769722
-archived: 2026-12-02
+revision: 15911986
+archived: 2026-12-29
 categories:
   - "[[Category - Aargau residents]]"
   - "[[Category - Clawdites]]"
@@ -33,7 +33,7 @@ tags:
 
 In [[21 BBY - Legends|21 BBY]] [[Techno Union - Legends|Techno Union]] [[Foreman - Legends|Foreman]] [[Wat Tambor - Legends|Wat Tambor]] was [[Mission to Metalorn (Clone Wars)|captured]] and arrested by [[Anakin Skywalker - Legends|Anakin Skywalker]] on [[Metalorn - Legends|Metalorn]].[^Star-Wars-The-New-Droid-Army-1] After Tambor was relocated to the [[Prison - Legends|prison]] world [[Delrian - Legends|Delrian]], the Techno Union hired Nuri to lead a [[Mission to Delrian|rescue attempt]]. Nuri and two [[Skakoan - Legends|Skakoan]] [[Commando - Legends|Commandos]] disguised themselves as Tambor's legal deputies and were permitted to visit his cell. The two commandos killed Tambor's guards and blew open his cell by breaching their compressed [[Methane - Legends|methane]] [[Pressure suit - Legends|pressure suits]]. In the ensuing chaos, Nuri secured Tambor and used secret Techno Union devices to bypass the prison's security systems.[^shadowfeed-2] After the successful rescue mission, Nuri remained in the Techno Union's employ as a guard in Wat Tambor's [[Mazariyan|fortress]] on [[Xagobah - Legends|Xagobah]].[^Boba-Fett-A-New-Threat-3]
 
-Nuri would later confront Boba on Xagobah, turning into an [[Arrak snake]] to strangle him, and then a [[Dinko (creature)|Dinko]] to spray a foul smell in order to stun Boba before scuttling off as a [[Fefze beetle]], but Boba caught him and got his revenge by paralyzing him at least temporarily with a [[Xabar]] fungus.
+Nuri would later confront Boba on Xagobah, turning into an [[Arrak snake]] to strangle him, and then a [[Dinko (creature) - Legends|Dinko]] to spray a foul smell in order to stun Boba before scuttling off as a [[Fefze beetle]], but Boba caught him and got his revenge by paralyzing him at least temporarily with a [[Xabar]] fungus.
 
 ## Appearances
 

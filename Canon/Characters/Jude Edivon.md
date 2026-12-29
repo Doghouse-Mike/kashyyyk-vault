@@ -1,8 +1,8 @@
 ---
 title: "Jude Edivon"
 source: "https://starwars.fandom.com/wiki/Jude_Edivon"
-revision: 15335605
-archived: 2026-12-02
+revision: 15911713
+archived: 2026-12-29
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Bespinites]]"
@@ -29,7 +29,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Bespin]][^Lost-Stars-1] |
-> | Born | [[19 BBY]][^Lost-Stars-1] |
+> | Born | [[19 BBY]], Bespin[^Lost-Stars-1] |
 > | Died | During the [[Battle of Yavin]], [[DS-1 Orbital Battle Station\|Death Star]], [[Yavin system]][^Lost-Stars-1] |
 > | **Descriptive information** | |
 > | Species | [[Human]][^Lost-Stars-1] |

@@ -1,8 +1,8 @@
 ---
 title: "Omiddelon system's star"
 source: "https://starwars.fandom.com/wiki/Omiddelon_system's_star"
-revision: 15909566
-archived: 2026-12-27
+revision: 15911234
+archived: 2026-12-29
 categories:
   - "[[Category - Halla sector locations]]"
   - "[[Category - Legends articles]]"
@@ -30,6 +30,8 @@ tags:
 > | Orbiting bodies | [[Omiddelon III]][^CG-3][^CE-4] |
 
 The [[Omiddelon system - Legends|Omiddelon system]], located in the [[Mid Rim - Legends|Mid Rim Territories]],[^EAOC-1] contained a very bright and hot **[[Star - Legends|star]]**. The [[Planet - Legends|planet]] [[Omiddelon III]] orbited this star, exposing it to intense light, heat, and radiation. In addition, the planet's poles were oriented parallel to its orbital plane, making its environment extremely hostile.[^CG-3][^CE-4]
+
+During the [[Imperial Era - Legends|reign]] of the [[Galactic Empire - Legends|Galactic Empire]], this star was mentioned in an entry dedicated to Omiddelon's [[Adar|fauna]] within a [[Holo-brochure|holobrochure]] for the [[Tagge Holographic Museum]] of [[Chandrila - Legends|Chandrila]].[^CG-3]
 
 ## Behind the scenes
 

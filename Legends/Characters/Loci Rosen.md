@@ -4,8 +4,8 @@ aliases:
   - "Forest Ackbar"
   - "Forest Akbar"
 source: "https://starwars.fandom.com/wiki/Loci_Rosen"
-revision: 15776696
-archived: 2026-12-02
+revision: 15911930
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance Military officers]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -74,6 +74,7 @@ Rosen was first identified on a card for the [[2001]] *[[Tatooine Limited]]* exp
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[Star Wars - The Official Starships & Vehicles Collection 7|*Star Wars: The Official Starships & Vehicles Collection* 7]] (Picture only)
 - [[Star Wars - The Official Starships & Vehicles Collection 11|*Star Wars: The Official Starships & Vehicles Collection* 11]] (Picture only)
+- *[[Star Wars - 123|Star Wars: 123]]* (Picture only)
 - *[[The Making of Return of the Jedi]]*
 - *[[Star Wars - Jedi Battles|Star Wars: Jedi Battles]]* (Picture only)
 

@@ -94,7 +94,7 @@ In other languages
 - [[Glass]]
 - [[Glass - Legends|Glass/Legends]]
 - [[Graphene]]
-- [[Graphite]]
+- [[Graphite - Legends|Graphite/Legends]]
 - [[Greshollpolyforim]]
 - [[Haka Hai's compound]]
 - [[Hollinium chloride]]

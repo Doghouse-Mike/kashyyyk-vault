@@ -1,8 +1,8 @@
 ---
 title: "Gambler's World"
 source: "https://starwars.fandom.com/wiki/Gambler's_World"
-revision: 15759113
-archived: 2026-12-02
+revision: 15911873
+archived: 2026-12-29
 categories:
   - "[[Category - 1979 releases]]"
   - "[[Category - Legends media]]"
@@ -141,7 +141,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Cosmic Chance]] (First appearance) - [[Extinguisher foam]] (First appearance) - [[Airspeeder - Legends\|Airspeeder]] (First appearance) - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] - [[Gambling - Legends\|Gambling]] - [[Gas - Legends\|Gas]]   - [[Mirth gas]] (First mentioned) - [[Luck]] - [[Maker - Legends\|Maker]] (Mentioned only)   **Languages**   - [[Binary - Legends\|Binary]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Kubazian - Legends\|Kubazian]] |
+| - [[Cosmic Chance]] (First appearance) - [[Extinguisher foam]] (First appearance) - [[Airspeeder - Legends\|Airspeeder]] (First appearance) - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] - [[Gambling - Legends\|Gambling]] - [[Gas - Legends\|Gas]]   - [[Mirth gas]] (First mentioned)   **Languages**   - [[Binary - Legends\|Binary]] - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Kubazian - Legends\|Kubazian]] - [[Luck]] - [[Maker - Legends\|Maker]] (Mentioned only) - [[Miraponics]] |
 | --- |
 
 ## Sources

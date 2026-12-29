@@ -1,11 +1,12 @@
 ---
 title: "Mission to Mes Cavoli"
 source: "https://starwars.fandom.com/wiki/Mission_to_Mes_Cavoli"
-revision: 15906252
-archived: 2026-12-21
+revision: 15911215
+archived: 2026-12-29
 categories:
+  - "[[Category - Battles in the Venaarian sector]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Missions during the Republic Era]]"
+  - "[[Category - Missions during the Great Peace of the Republic]]"
 continuity: "Legends"
 kind: "Battles & Events"
 tags:

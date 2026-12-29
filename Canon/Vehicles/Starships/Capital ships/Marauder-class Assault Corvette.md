@@ -3,8 +3,8 @@ title: "Marauder-class Assault Corvette"
 aliases:
   - "Marauder-class Attack Corvette"
 source: "https://starwars.fandom.com/wiki/Marauder-class_Assault_Corvette"
-revision: 15816315
-archived: 2026-12-02
+revision: 15911322
+archived: 2026-12-29
 categories:
   - "[[Category - Assault ship classes]]"
   - "[[Category - Canon articles]]"
@@ -108,5 +108,9 @@ The *Marauder*-class Assault Corvette was first mentioned in the new *[[Star War
 [^Starships-and-Speeders-1]: *[[Starships and Speeders]]*
 [^Solo-2]: *[[Han Solo at Stars' End]]*
 
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%AD%E3%83%BC%E3%83%80%E3%83%BC%E7%B4%9A%E3%82%A2%E3%82%B5%E3%83%AB%E3%83%88%E3%83%BB%E3%82%B3%E3%83%AB%E3%83%99%E3%83%83%E3%83%88)
+
 - Related categories:
-- Marauder-class Assault Corvettes
+- [[Category - Marauder-class Assault Corvettes|Marauder-class Assault Corvettes]]

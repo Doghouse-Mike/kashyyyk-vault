@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 10: The Shattered Peace"
   - "The Shattered Peace"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Shattered_Peace"
-revision: 15892546
-archived: 2026-12-21
+revision: 15911976
+archived: 2026-12-29
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -117,7 +117,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Gundark - Legends\|Gundark]] (Mentioned only) - [[Kudana]] - [[Nek - Legends\|Nek]] |
+| - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Gundark - Legends\|Gundark]] (Mentioned only) - [[Kudana]] - [[Nek - Legends\|Nek]] |
 | --- |
 
 Droid models

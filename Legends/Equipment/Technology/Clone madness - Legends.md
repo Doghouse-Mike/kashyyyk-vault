@@ -4,8 +4,8 @@ aliases:
   - "Clone madness/Legends"
   - "Clone Madness"
 source: "https://starwars.fandom.com/wiki/Clone_madness/Legends"
-revision: 15905797
-archived: 2026-12-21
+revision: 15911613
+archived: 2026-12-29
 categories:
   - "[[Category - Cloning technology]]"
   - "[[Category - Legends articles]]"
@@ -53,7 +53,7 @@ Before the [[Assault on Kamino]], Darth Vader succeeded in creating the only [[D
 > ―[[Leia Organa Solo - Legends|Leia Organa Solo]] and [[Mara Jade Skywalker|Mara Jade]]
 >
 
-Later, during [[Thrawn campaign|his campaign]] against the [[New Republic - Legends|New Republic]], [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] used [[Ysalamiri - Legends|ysalamir]] to "push back" the Force around the [[Spaarti cloning cylinder|Spaarti cloning cylinders]] he was using to create an army. By doing this, Thrawn was able to grow adult Human clones in fifteen to twenty [[Standard day - Legends|days]], but with no risk of clone madness.
+Later, during [[Thrawn campaign|his campaign]] against the [[New Republic - Legends|New Republic]], [[Grand Admiral - Legends|Grand Admiral]] [[Mitth'raw'nuruodo - Legends|Thrawn]] used [[Ysalamiri - Legends|ysalamir]] to "push back" the Force around the [[Spaarti cloning cylinder|Spaarti cloning cylinders]] he was using to create an army. By doing this, Thrawn was able to grow adult Human clones in fifteen to twenty [[Standard day - Legends|days]], but with no risk of clone madness.[^The-Last-Command-1]
 
 ## Appearances
 
@@ -76,6 +76,9 @@ Later, during [[Thrawn campaign|his campaign]] against the [[New Republic - Lege
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The History of the Mandalorians - Exploring the Evolution of a Mighty Race of Warriors|The History of the Mandalorians: Exploring the Evolution of a Mighty Race of Warriors]]" — [[Star Wars Insider 80|*Star Wars Insider* 80]]
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [cloning](https://web.archive.org/web/20100927035003/http://starwars.com/databank/technology/cloning/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/technology/cloning/index.html) is defunct)
 
 ## Notes and references
 

@@ -15,7 +15,7 @@ This category is for types of organizations.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (11)
 
 - [[Category - Organizational military units|Category:Organizational military units]]
 - [[Clan]]
@@ -27,3 +27,4 @@ This category is for types of organizations.
 - [[Rebel cell - Legends|Rebel cell/Legends]]
 - [[Sith cult]]
 - [[Syndicate]]
+- [[Syndicate - Legends|Syndicate/Legends]]

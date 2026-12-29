@@ -3,8 +3,8 @@ title: "Glider (disambiguation)"
 aliases:
   - "Glider"
 source: "https://starwars.fandom.com/wiki/Glider_(disambiguation)"
-revision: 14534599
-archived: 2026-12-02
+revision: 15912038
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -32,7 +32,7 @@ The term **glider** may refer to:
 - **[[Glider-sail]]**, equipment used for parachuting pr wind-sailing
 - **[[Gossamer glider]]**, an escape vehicle used by the [[Alliance to Restore the Republic - Legends|Rebel Alliance]]
 - **[[Loth-bat glider]]**, a glider created by the [[Spectres]] that resembled [[Loth-bat|Loth-bats]].
-- **[[Para-wing glider]]**, a light, single person vehicle
+- **[[Para-wing glider - Legends|Para-wing glider]]**, a light, single person vehicle
 - **[[Pteron glider]]**, an atmospheric fighter used on [[Tython - Legends|Tython]]
 - **[[Hang-glider - Legends|Hang glider]]**, a vehicle used by [[Ewok - Legends|Ewoks]]
 - **[[Zarrak's hang glider]]**, a [[Hang-glider - Legends|hang glider]] used by the Ewok [[Zarrak]]

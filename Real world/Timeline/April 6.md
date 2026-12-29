@@ -3,8 +3,8 @@ title: "April 6"
 aliases:
   - "Apr 6"
 source: "https://starwars.fandom.com/wiki/April_6"
-revision: 15861357
-archived: 2026-12-02
+revision: 15911411
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -21,6 +21,7 @@ tags:
 - [[2004]] – "[[Chapter 18 (Star Wars - Clone Wars)|Clone Wars Chapter 18]]" airs on [[Cartoon Network]].
 - 2004 – *[[Boba Fett - A New Threat|Boba Fett: A New Threat]]* published.
 - 2004 – [[Star Wars Insider 75|*Star Wars Insider* 75]] published.
+- [[2006]] – [[Star Wars - Das offizielle Magazin 41|*Star Wars - Das offizielle Magazin* 41]] published.[^Date-2]
 - [[2016]] – *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]* teaser trailer releases on the *Star Wars* YouTube channel.
 - [[2021]] – [[Doctor Aphra (script)|*Doctor Aphra*]] published.
 - 2021 – *[[Star Wars Vol. 2 - Operation Starlight|Star Wars Vol. 2: Operation Starlight]]* published.
@@ -40,6 +41,7 @@ tags:
 ## Notes and references
 
 [^Billy-Dee-Williams-1]: *[[This Week! in Star Wars]]* [Shakespeare meets Star Wars: The Rise of Skywalker, Your Fan Art, and More!](https://www.youtube.com/watch?v=5ZzBeDtSnr0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200502000339/https://www.youtube.com/watch?v=5ZzBeDtSnr0))
+[^Date-2]: [Das Offizielle Magazin #41](https://web.archive.org/web/20080517023652/https://www.starwars.com/community/fanclub/mag/news20060404.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20060404.html) is defunct)
 
 ## External links
 

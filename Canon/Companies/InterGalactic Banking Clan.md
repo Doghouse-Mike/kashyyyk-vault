@@ -5,8 +5,8 @@ aliases:
   - "IGBC"
   - "Intergalactic Banking Clan"
 source: "https://starwars.fandom.com/wiki/InterGalactic_Banking_Clan"
-revision: 15904650
-archived: 2026-12-21
+revision: 15911146
+archived: 2026-12-29
 categories:
   - "[[Category - Banks]]"
   - "[[Category - Canon articles]]"
@@ -35,7 +35,7 @@ tags:
 > |---|---|
 > | **Organizational information** | |
 > | Leader(s) | • [[Chairman]] [[San Hill]][^Ultimate-Star-Wars-1]<br>• [[Core Five]][^An-Old-Friend-2] (arrested; reinstated in the [[Imperial Era]])[^Timelines-3][^Endless-4]<br>• [[Rush Clovis]] (briefly)[^Crisis-at-the-Heart-5]<br>• [[Supreme Chancellor]] [[Darth Sidious\|Sheev Palpatine]][^Crisis-at-the-Heart-5] |
-> | Associations | • Banking Delegation[^Senate-6]<br>• [[Collections and Security Division\|InterGalactic Banking Clan Collections and Security Division]][^Rise-7]<br>• [[Traxus Division]][^Crisis-at-the-Heart-5]<br>• [[Muunilinst Banking Clan]][^Complete-Locations-8]<br>• [[Strategic Consulting Division\|Strategic consulting division]][^OSWM-124-9] |
+> | Associations | • Banking Delegation[^Senate-6]<br>• [[Collections and Security Division\|InterGalactic Banking Clan Collections and Security Division]][^Rise-7]<br>• [[Traxus Division]][^Crisis-at-the-Heart-5]<br>• [[Muunilinst Banking Clan]][^Complete-Locations-8]<br>• [[Strategic Consulting Division]][^OSWM-124-9] |
 > | Subsidiaries | • [[Corellian Chemical Corporation]][^Episode-Guide-10]<br>• [[Dynamic Synergetics Incorporated]][^Episode-Guide-10]<br>• [[Hunvicko]][^Episode-Guide-10]<br>• [[Ryloth Vent]][^Episode-Guide-10]<br>• [[Sartran Corporation]][^Episode-Guide-10]<br>• [[Sienar Fleet Systems]][^Episode-Guide-10]<br>• [[Telex-Delcor]][^Episode-Guide-10] |
 > | Headquarters | [[Main Vault fortress]], [[Scipio]][^An-Old-Friend-2] |
 > | Location(s) | • [[Coruscant]][^Pursuit-of-Peace-11]<br>• [[Cybloc Transfer Station]][^Revival-12]<br>• [[Muunilinst]][^Complete-Locations-8]<br>• [[Mygeeto]][^Mygeeto-13]<br>• [[Vandor]][^TOG-14] |

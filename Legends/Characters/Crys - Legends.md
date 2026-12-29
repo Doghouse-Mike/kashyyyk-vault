@@ -3,8 +3,8 @@ title: "Crys/Legends"
 aliases:
   - "Crys/Legends"
 source: "https://starwars.fandom.com/wiki/Crys/Legends"
-revision: 15494116
-archived: 2026-12-02
+revision: 15911700
+archived: 2026-12-29
 categories:
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -31,11 +31,11 @@ tags:
 > | Homeworld | [[Kamino - Legends\|Kamino]][^SWE-1] |
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]] ([[Cloning - Legends\|clone]])[^TD-2] |
-> | Gender | [[Gender - Legends\|Male]][^TD-2] |
+> | Gender | [[Gender - Legends\|Male]][^SWE-1] |
 > | Pronouns | He/him[^epguide-3] |
 > | Genetic donor(s) | [[Jango Fett - Legends\|Jango Fett]][^clone-troopers-4] |
 > | Height | 1.83 [[Meter - Legends\|meters]][^SWE-1] |
-> | Hair color | [[Color - Legends\|Black]];[^AOTC-5] blond ([[Hair dye\|bleached]])[^TD-2] |
+> | Hair color | [[Color - Legends\|Blond]] ([[Hair dye - Legends\|bleached]])[^TD-2] |
 > | Eye color | Brown[^TD-2] |
 > | Skin color | Tan[^TD-2] |
 > | **Chronological & political information** | |
@@ -56,7 +56,7 @@ tags:
 > ―Crys, reporting to Obi-Wan Kenobi
 >
 
-Crys was the name[^TD-2] of one of the many [[Cloning - Legends|clones]][^SWE-1] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]],[^clone-troopers-4] [[Reproduction - Legends|created]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]][^SWE-1] to fight for the [[Galactic Republic - Legends|Republic's]] [[Grand Army of the Republic - Legends|Grand Army]].[^clone-troopers-4] Around [[21 BBY - Legends|21 BBY]],[^SWA2011-6] during the [[Clone Wars - Legends|Clone Wars]], the [[Confederacy of Independent Systems - Legends|Confederate]] [[General - Legends|General]] [[Grievous - Legends|Grievous]] escaped to the surface of the planet [[Saleucami - Legends|Saleucami]] in a [[Landing craft - Legends|landing craft]], after [[Battle of Saleucami - Legends|battling]] Republic forces in [[Orbit - Legends|orbit]] above the the world. However, the general was forced to use an [[Escape pod - Legends|escape pod]] after the craft was damaged by debris[^GI-7] and crash-landed on the surface of Saleucami.[^TD-2]
+Crys was the name[^TD-2] of one of the many [[Cloning - Legends|clones]][^SWE-1] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]],[^clone-troopers-4] [[Reproduction - Legends|created]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]][^SWE-1] to fight for the [[Galactic Republic - Legends|Republic's]] [[Grand Army of the Republic - Legends|Grand Army]].[^clone-troopers-4] Around [[21 BBY - Legends|21 BBY]],[^SWA2011-5] during the [[Clone Wars - Legends|Clone Wars]], the [[Confederacy of Independent Systems - Legends|Confederate]] [[General - Legends|General]] [[Grievous - Legends|Grievous]] escaped to the surface of the planet [[Saleucami - Legends|Saleucami]] in a [[Landing craft - Legends|landing craft]], after [[Battle of Saleucami - Legends|battling]] Republic forces in [[Orbit - Legends|orbit]] above the the world. However, the general was forced to use an [[Escape pod - Legends|escape pod]] after the craft was damaged by debris[^GI-6] and crash-landed on the surface of Saleucami.[^TD-2]
 
 ![Crys, Cody, and Kenobi examine the battle droid.|250](https://static.wikia.nocookie.net/starwars/images/0/03/Crys-Examiner.png/revision/latest/scale-to-width-down/800)
 
@@ -84,7 +84,7 @@ During his service on Saleucami, Crys wore [[Phase I clone trooper armor - Legen
 
 ## Behind the scenes
 
-Crys first appeared in "[[The Deserter]]," the tenth episode in the [[The Clone Wars - Season Two|second season]] of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television series, which aired on [[January 1]], [[2010]]. In the episode, the clone trooper was voiced by [[Dee Bradley Baker]], who voices all clone troopers in the series.[^epguide-3]
+Crys first appeared in "[[The Deserter]]," the tenth episode in the [[The Clone Wars - Season Two|second season]] of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television series, which aired on [[January 1]], [[2010]]. In the episode, the clone trooper was voiced by [[Dee Bradley Baker]],[^epguide-3] who voiced all clone troopers in the series.[^DBB-CtQK-7]
 
 ## Appearances
 
@@ -98,13 +98,13 @@ Crys first appeared in "[[The Deserter]]," the tenth episode in the [[The Clone 
 
 ## Notes and references
 
-[^SWE-1]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct)
+[^SWE-1]: [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) — Based on corresponding data for [[Cloning - Legends|clones]] of [[Jango Fett - Legends|Jango Fett]]
 [^TD-2]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Deserter]]"
 [^epguide-3]: [*The Clone Wars* Episode Guide: The Deserter](https://web.archive.org/web/20110629042704/https://www.starwars.com/theclonewars/guide/episode210.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode210.html) is defunct)
 [^clone-troopers-4]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [clone troopers](https://web.archive.org/web/20110524222439/http://starwars.com/databank/organization/clonetroopers/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/organization/clonetroopers/index.html) is defunct)
-[^AOTC-5]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^SWA2011-6]: *[[Star Wars Annual 2011]]*
-[^GI-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Grievous Intrigue]]"
+[^SWA2011-5]: *[[Star Wars Annual 2011]]*
+[^GI-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Grievous Intrigue]]"
+[^DBB-CtQK-7]: [Dee Bradley Baker: From Clones to Queen Karina](https://web.archive.org/web/20100211041545/https://www.starwars.com/theclonewars/news20091120.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/news20091120.html) is defunct)
 
 In other languages
 

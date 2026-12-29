@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (220)
+## Pages in this category (221)
 
 - [['Changeling' Mark 71NB|"Changeling" Mark 71NB]]
 - [[Abubaka II]]
@@ -47,6 +47,7 @@ In other languages
 - [[Base ship]]
 - [[Bee-Toh's starship]]
 - [[Beginner's Luck]]
+- [[Belt Runner]]
 - [[Bitemark]]
 - [[Bloodshot Rancor]]
 - [[Bok Yost's ship]]

@@ -3,8 +3,8 @@ title: "September 30"
 aliases:
   - "Sep 30"
 source: "https://starwars.fandom.com/wiki/September_30"
-revision: 15694029
-archived: 2026-12-03
+revision: 15911434
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,6 +22,7 @@ tags:
 - [[2003]] – *[[The New Essential Guide to Vehicles and Vessels]]* published.
 - 2003 – *[[The New Jedi Order - The Final Prophecy|The New Jedi Order: The Final Prophecy]]* published.
 - [[2005]] – [[What's The Story_|What's The Story?]] Round 2 published in the [[Databank (original)|Databank]].
+- [[2008]] – [[Star Wars - Das offizielle Magazin 51|*Star Wars - Das offizielle Magazin* 51]] published.[^Date-1]
 - [[2009]] – *[[The Clone Wars - Act on Instinct|The Clone Wars: Act on Instinct]]* webcomic begins.
 - 2009 – [[Legacy (2006) 40|*Legacy* (2006) 40]] published.
 - [[2011]] – "[[Shadow Warrior]]" airs on [[Cartoon Network]].
@@ -37,6 +38,10 @@ tags:
 - [[2025]] – *[[William Shakespeare's The Force Doth Awaken - Star Wars Part the Seventh|William Shakespeare's The Force Doth Awaken: Star Wars Part the Seventh]]* reprinted.
 - 2025 – *[[William Shakespeare's Jedi the Last - Star Wars Part the Eighth|William Shakespeare's Jedi the Last: Star Wars Part the Eighth]]* reprinted.
 - 2025 – *[[William Shakespeare's The Merry Rise of Skywalker - Star Wars Part the Ninth|William Shakespeare's The Merry Rise of Skywalker: Star Wars Part the Ninth]]* reprinted.
+
+## Notes and references
+
+[^Date-1]: [*Star Wars: Das Offiziel Magazin* #51](https://web.archive.org/web/20090312020704/https://www.starwars.com/vault/books/news20080930b.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20080930b.html) is defunct)
 
 ## External links
 

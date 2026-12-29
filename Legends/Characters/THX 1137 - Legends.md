@@ -3,8 +3,8 @@ title: "THX 1137/Legends"
 aliases:
   - "THX 1137/Legends"
 source: "https://starwars.fandom.com/wiki/THX_1137/Legends"
-revision: 15773508
-archived: 2026-12-03
+revision: 15911529
+archived: 2026-12-29
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Humans]]"
@@ -47,7 +47,7 @@ The [[Prisoner - Legends|prisoner]] had a fair complexion paired with light [[Co
 
 ## Behind the scenes
 
-The [[Prisoner - Legends|prisoner's]] designation, THX-1137, is a reference to[^The-Academy-1] [[George Lucas]]' first theatrical film [*THX 1138*](https://en.wikipedia.org/wiki/THX_1138). A variety of *[[Star Wars]]* titles and releases contain [[1138 (easter egg)|references]] to this film.[^SW-2]
+The [[Prisoner - Legends|prisoner's]] designation, THX 1137, is a reference to[^The-Academy-1] [[George Lucas|George Lucas']] first theatrical film [*THX 1138*](https://en.wikipedia.org/wiki/THX_1138). A variety of *[[Star Wars]]* titles and releases contain [[1138 (easter egg)|references]] to this film.[^SW-2]
 
 ## Appearances
 
@@ -56,4 +56,4 @@ The [[Prisoner - Legends|prisoner's]] designation, THX-1137, is a reference to[^
 ## Notes and references
 
 [^The-Academy-1]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Academy]]"
-[^SW-2]: [Beyond a Cell Block: References to *THX 1138* in *Star Wars*](https://web.archive.org/web/20170821032722/https://www.starwars.com/news/beyond-a-cell-block-references-to-thx-1138-in-star-wars) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/beyond-a-cell-block-references-to-thx-1138-in-star-wars) is obsolete)
+[^SW-2]: [Beyond a Cell Block: References to *THX 1138* in *Star Wars*](https://web.archive.org/web/20170821032722/https://www.starwars.com/news/beyond-a-cell-block-references-to-thx-1138-in-star-wars) on [[StarWars.com]] ([[September 15]], [[2015]])  ([original link](https://www.starwars.com/news/beyond-a-cell-block-references-to-thx-1138-in-star-wars) is obsolete)

@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (313)
+## Pages in this category (315)
 
 - [[Adesote fabric]]
 - [[Adobe]]
@@ -140,6 +140,7 @@ In other languages
 - [[Gnostra fiber]]
 - [[Goorlish light source]]
 - [[Grafiform]]
+- [[Graphite (2)|Graphite]]
 - [[Gungan weave]]
 - [[Gunmetal - Legends|Gunmetal/Legends]]
 - [[Hay]]
@@ -180,6 +181,7 @@ In other languages
 - [[Moonstone]]
 - [[Nanofoil]]
 - [[Neolene]]
+- [[Nerfwool]]
 - [[Noron]]
 - [[Nylar]]
 - [[Nylonite]]

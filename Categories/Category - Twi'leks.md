@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,063)
+## Pages in this category (1,064)
 
 - [[Abdi-Badawzi]]
 - [[Adi'son]]
@@ -714,6 +714,7 @@ In other languages
 - [[Ria (smuggler)]]
 - [[Rianna Saren]]
 - [[Rihn Utrila]]
+- [[Riklezat]]
 - [[Ril Bezant]]
 - [[Rogue Ten (Second Battle of Sernpidal)]]
 - [[Rol'Waran]]
@@ -1030,6 +1031,5 @@ In other languages
 - [[Vaik'anna Silverlight]]
 - [[Valdos Dofine]]
 - [[Valland]]
-- [[Valsil Torr]]
 
-*…and 63 more — see this note's backlinks.*
+*…and 64 more — see this note's backlinks.*

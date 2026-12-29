@@ -3,8 +3,8 @@ title: "Nouane/Legends"
 aliases:
   - "Nouane/Legends"
 source: "https://starwars.fandom.com/wiki/Nouane/Legends"
-revision: 15782975
-archived: 2026-12-02
+revision: 15911936
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Galactic Republic planets]]"

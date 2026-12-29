@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (162)
+## Pages in this category (165)
 
 - [[Abbie Bernstein]]
 - [[Abel G. Peña]]
@@ -62,6 +62,7 @@ In other languages
 - [[Chris Spitale]]
 - [[Chris Trevas]]
 - [[Craig Claiborne]]
+- [[Damien Waples]]
 - [[Dan Madsen]]
 - [[Daniel Steinholtz]]
 - [[Dave Gross]]
@@ -132,9 +133,11 @@ In other languages
 - [[Linda Quinton]]
 - [[Lisa E. Cowan]]
 - [[Lorne Peterson]]
+- [[Lukas Kendall]]
 - [[Marc Hagan-Guirey]]
 - [[Marc Winter]]
 - [[Marcus Hearn]]
+- [[Mario De Govia]]
 - [[Mark Cotta Vaz]]
 - [[Mark Wright]]
 - [[Martin Eden]]

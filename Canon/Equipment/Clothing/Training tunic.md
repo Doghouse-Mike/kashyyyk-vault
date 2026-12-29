@@ -1,8 +1,8 @@
 ---
 title: "Training tunic"
 source: "https://starwars.fandom.com/wiki/Training_tunic"
-revision: 15721502
-archived: 2026-12-03
+revision: 15912556
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi training equipment]]"
@@ -30,7 +30,7 @@ tags:
 > | Purpose | [[Lightsaber combat]] training[^OOTS-1] |
 > | Affiliation | [[Jedi Order]][^OOTS-1] |
 
-**Training tunics** were garments worn by [[Jedi Initiate|Jedi Initiates]] and [[Padawan|Padawans]] during sessions practicing [[Lightsaber combat|lightsaber combat]], along with [[Training lightsaber|training lightsabers]]. During the [[High Republic Era]], Padawans and younglings practiced [[Lightsaber duel|lightsaber duels]] with training sabers—[[Lightsaber|lightsabers]] which were low-powered so as not to be [[Death|lethal]] but which still hurt on contact—and training tunics. The tunics were made of a [[Color|snowy white]] fabric and sensitive to heat, such that a direct hit from a training saber during sparring would leave a scorch mark on the tunic.[^OOTS-1]
+**Training tunics** were garments worn by [[Jedi Initiate|Jedi Initiates]] and [[Padawan|Padawans]] during sessions practicing [[Lightsaber combat|lightsaber combat]], along with [[Training lightsaber|training lightsabers]]. During the [[High Republic Era]], Padawans and younglings practiced [[Lightsaber duel|lightsaber duels]] with training sabers—[[Lightsaber|lightsabers]] which were low-powered so as not to be [[Death|lethal]] but which still hurt on contact—and training tunics. The tunics were made of a [[Color|snowy white]] fabric and sensitive to heat, such that a direct hit from a training saber during sparring would leave a temporary scorch mark on the tunic.[^OOTS-1]
 
 ## Appearances
 

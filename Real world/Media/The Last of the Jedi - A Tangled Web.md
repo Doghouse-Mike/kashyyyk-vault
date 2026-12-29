@@ -9,8 +9,8 @@ aliases:
   - "The Last of the Jedi 5"
   - "The Last of the Jedi 5: A Tangled Web"
 source: "https://starwars.fandom.com/wiki/The_Last_of_the_Jedi:_A_Tangled_Web"
-revision: 15512909
-archived: 2026-12-03
+revision: 15911993
+archived: 2026-12-29
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Legends media]]"
@@ -118,7 +118,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Nek - Legends\|Nek]] (Mentioned only) |
+| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Nek - Legends\|Nek]] (Mentioned only) |
 | --- |
 
 Droid models

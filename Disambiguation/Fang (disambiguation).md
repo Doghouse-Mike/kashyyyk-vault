@@ -3,8 +3,8 @@ title: "Fang (disambiguation)"
 aliases:
   - "Fang"
 source: "https://starwars.fandom.com/wiki/Fang_(disambiguation)"
-revision: 14521261
-archived: 2026-12-02
+revision: 15912010
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -13,7 +13,7 @@ tags:
 **Fang** may refer to
 
 - [[Fang (assassin droid)]], an [[Assassin droid - Legends|assassin droid]]
-- [[Fang (dinko)]], a male [[Dinko (creature)|dinko]]
+- [[Fang (dinko)]], a male [[Dinko (creature) - Legends|dinko]]
 - [[Fang (rancor)]], a [[Rancor - Legends|rancor]]
 - [[Fang (corvette group)]], a group of four [[CR90 corvette - Legends|CR90 corvettes]]
 - [[Fang (EF76 Nebulon-B escort frigate)]], a [[EF76 Nebulon-B escort frigate - Legends|EF76 Nebulon-B escort frigate]]

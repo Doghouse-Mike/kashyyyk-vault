@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (103)
 
 - [[Aid mission to Langston]]
 - [[Attempted kidnapping of Roo-Roo Page]]
@@ -72,7 +72,6 @@ In other languages
 - [[Mission to Level 1325]]
 - [[Mission to Lotho Minor]]
 - [[Mission to Mathas]]
-- [[Mission to Mes Cavoli]]
 - [[Mission to Metagos]]
 - [[Mission to Moraband]]
 - [[Mission to Mortis]]

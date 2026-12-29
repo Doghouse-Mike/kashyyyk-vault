@@ -1,8 +1,8 @@
 ---
 title: "Hammer (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Hammer_(disambiguation)"
-revision: 15325755
-archived: 2026-12-02
+revision: 15911623
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -17,6 +17,7 @@ The [[Time Grappler]] holding his two hammers
 ## Canon
 
 - **[[Hammer (tool)|Hammer]]**, a tool.
+- **[[Electrohammer]]**, a [[Melee weapon|melee weapon]] used by [[Purge Trooper|Purge Troopers]].
 - "**[[Hammer (ARC trooper)|Hammer]]**," the nickname of a [[Clone trooper|clone trooper]] that served as a [[Clone Commander]].
 - [[Hammer (Kilji picket cruiser)|***Hammer***]], a [[Kilji picket cruiser]] used by the [[Kilji Illumine]] and its battle [[Fleet|fleet]], the [[Illumine Kilhorde]].
 - "**[[Hammer]]**," a [[Z-6 rotary blaster cannon]] used by [[Clone Commander]] "[[Thorn]]."

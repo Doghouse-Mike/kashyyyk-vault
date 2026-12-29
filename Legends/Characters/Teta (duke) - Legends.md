@@ -4,8 +4,8 @@ aliases:
   - "Teta (duke)/Legends"
   - "Teta (Duke)/Legends"
 source: "https://starwars.fandom.com/wiki/Teta_(duke)/Legends"
-revision: 15906230
-archived: 2026-12-21
+revision: 15912416
+archived: 2026-12-29
 categories:
   - "[[Category - Dukes]]"
   - "[[Category - Humans]]"
@@ -99,6 +99,9 @@ Male Costume 04 by Jang Sun Lee[^ArtOf-16]
 - *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]* (Picture only)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [BD-3000 luxury droid](https://web.archive.org/web/20050518005904/http://starwars.com/databank/droid/bettybot/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/bettybot/index.html) is defunct) (Picture only)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Mateil, Koyi](https://web.archive.org/web/20110524235000/http://starwars.com/databank/character/koyimateil/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/koyimateil/index.html) is defunct)

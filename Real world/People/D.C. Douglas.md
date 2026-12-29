@@ -1,8 +1,8 @@
 ---
 title: "D.C. Douglas"
 source: "https://starwars.fandom.com/wiki/D.C._Douglas"
-revision: 15878190
-archived: 2026-12-02
+revision: 15911718
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars Jedi - Survivor voice actors]]"
   - "[[Category - Star Wars Zero Company voice actors]]"
@@ -16,11 +16,50 @@ tags:
 >
 > | | |
 > |---|---|
+> | **Biographical information** | |
+> | Born | February 2, 1966, Berkeley, California, United States[^Biography-1] |
+> | Nationality | American |
 > | **Career** | |
-> | Occupation | Voice Actor[^SWZC-cast-reveal-1] |
-> | Official website | [dcdouglas.com](https://dcdouglas.com) |
+> | Occupation | Actor, voice actor |
+> | Official website | [dcdouglas.com](https://dcdouglas.com/) |
 
-**D.C. Douglas** is a voice actor who provided additional voices in the MMORPG *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. He later lent his voice to the character [[2MED2]] in the popular *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]* video game. Douglas also portrayed the character [[Rayvis]] in action-adventure game *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*.[^Credits-2]
+**D.C. Douglas** (born February 2, 1966) is an American actor and voice actor who has performed in four *[[Star Wars]]* video games. He provided the voice and performance capture for [[Rayvis]] in *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]* and [[M-3VO]], also known as Meevo, in *[[Star Wars Zero Company]]*.[^Star-Wars-performances-2][^SWZC-cast-reveal-3]
+
+His previous contributions to the franchise include additional characters in *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* and the medical droid [[2MED2]] in *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*.
+
+## Biography
+
+Born in Berkeley, California, Douglas began performing in theater in the San Francisco Bay Area before relocating to Los Angeles in 1985. His professional career encompasses film, television, animation, video games, and independent filmmaking.[^Biography-1][^4]
+
+Outside of the *Star Wars* franchise, he is known for his roles as Albert Wesker in the *Resident Evil* series, Legion in the *Mass Effect* series, and Yoshikage Kira in the English dub of *JoJo's Bizarre Adventure: Diamond Is Unbreakable*.
+
+## Star Wars career
+
+### *Star Wars: The Old Republic*
+
+Douglas began his work in the franchise with the massively multiplayer online role-playing game *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, released in [[2011]]. According to his published credits, his roles included Lekk-Ji, Kal Bedo, and additional characters.[^Official-credits-5]
+
+Douglas has recalled working with voice director Khris Brown and recording dialogue for approximately fifteen different characters during a session.[^Star-Wars-performances-2]
+
+### *LEGO Star Wars: The Force Awakens*
+
+In [[2016]], Douglas voiced the medical droid [[2MED2]] in *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*. He recorded the character's dialogue in a single session.[^Star-Wars-performances-2] The role was the first of two medical droids Douglas would portray in the franchise.
+
+### *Star Wars Jedi: Survivor*
+
+In [[2023]], Douglas portrayed [[Rayvis]], a [[Gen'Dai]] warrior and leader of the [[Bedlam Raiders]], in *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*.[^Survivor-6]
+
+Douglas provided both the character's voice and performance capture under the direction of Tom Keegan. He initially developed an unusual vocal technique for Rayvis during the audition process. Keegan subsequently encouraged him to adopt a less affected delivery, allowing Douglas to concentrate on the character's personality and emotional depth.
+
+Due to Rayvis's considerable physical size, other performers sometimes acted on their knees during performance capture sessions to establish the appropriate height difference and eyelines. Douglas has described the production as combining aspects of theatrical acting with filmmaking.[^Rayvis-interview-7][^Star-Wars-performances-2]
+
+### *Star Wars Zero Company*
+
+Douglas returned to the franchise in [[2026]] as [[M-3VO]], nicknamed Meevo, a medical droid and pilot in *[[Star Wars Zero Company]]*, developed by Bit Reactor in collaboration with Respawn Entertainment and Lucasfilm Games.[^SWZC-cast-reveal-3]
+
+Initially cast for voice-over work, Douglas subsequently provided performance capture after changes to the game's script and production. The project reunited him with narrative director Aaron Contreras, with whom he had previously worked on *Star Wars Jedi: Survivor*.[^Star-Wars-performances-2]
+
+His casting was officially announced by StarWars.com in connection with San Diego Comic-Con in July 2026.[^SWZC-cast-reveal-3]
 
 ## Works
 
@@ -28,19 +67,25 @@ tags:
 
 | Year | Title | Contribution(s) |
 | --- | --- | --- |
-| [[2011]] | *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* | Additional Voices[^SWTOR-3] |
-| [[2016]] | *[[LEGO Star Wars - The Force Awakens\|LEGO Star Wars: The Force Awakens]]* | [[2MED2]][^LEGO-tfa-4] |
-| [[2023]] | *[[Star Wars Jedi - Survivor\|Star Wars Jedi: Survivor]]* | [[Rayvis]][^Survivor-5] |
-| [[2026]] | *[[Star Wars Zero Company]]* | [[M-3VO]][^SWZC-cast-reveal-1] |
+| [[2011]] | *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* | Lekk-Ji, Kal Bedo, additional voices[^Official-credits-5][^SWTOR-8] |
+| [[2016]] | *[[LEGO Star Wars - The Force Awakens\|LEGO Star Wars: The Force Awakens]]* | [[2MED2]][^LEGO-tfa-9] |
+| [[2023]] | *[[Star Wars Jedi - Survivor\|Star Wars Jedi: Survivor]]* | [[Rayvis]] (voice and performance capture)[^Survivor-6][^Rayvis-interview-7] |
+| [[2026]] | *[[Star Wars Zero Company]]* | [[M-3VO]] (voice and performance capture), additional voices[^SWZC-cast-reveal-3][^Star-Wars-performances-2][^10] |
 
 ## Notes and references
 
-[^SWZC-cast-reveal-1]: [Meet the Cast Before *Star Wars Zero Company* Mobilizes at San Diego Comic-Con 2026](https://www.starwars.com/news/sdcc-star-wars-zero-company-cast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260723202959/https://www.starwars.com/news/sdcc-star-wars-zero-company-cast-announce))
-[^Credits-2]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
-[^SWTOR-3]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^LEGO-tfa-4]: *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
-[^Survivor-5]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
+[^Biography-1]: [Douglas, D.C. 1966–](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/douglas-dc-1966) on Encyclopedia.com.
+[^Star-Wars-performances-2]: [Rayvis, Meevo & Star Wars](https://dcdouglas.com/star-wars-rayvis-meevo/) on D.C. Douglas's official website.
+[^SWZC-cast-reveal-3]: [Meet the Cast Before *Star Wars Zero Company* Mobilizes at San Diego Comic-Con 2026](https://www.starwars.com/news/sdcc-star-wars-zero-company-cast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260723202959/https://www.starwars.com/news/sdcc-star-wars-zero-company-cast-announce))
+[^4]: [D.C. Douglas — Official Biography](https://dcdouglas.com/dc-douglas-biography-actor-voice-over/)
+[^Official-credits-5]: [D.C. Douglas — Film, Television, Voice Over and Theatre Credits](https://dcdouglas.com/actor-film-television-videos-demo-reel/credits/)
+[^Survivor-6]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]*
+[^Rayvis-interview-7]: [Star Wars Jedi: Survivor's Rayvis Interview](https://dcdouglas.com/dc-douglas-interviews/rayvis-star-wars/)
+[^SWTOR-8]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+[^LEGO-tfa-9]: *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
+[^10]: [D. C. Douglas — Video Game Credits](https://www.mobygames.com/person/404106/d-c-douglas/credits/) on MobyGames.
 
 ## External links
 
 - [D.C. Douglas](https://www.imdb.com/name/nm0235006) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
+- [Rayvis, Meevo & Star Wars](https://dcdouglas.com/star-wars-rayvis-meevo/) — Official character page featuring interviews, behind-the-scenes photographs, performance footage, and production anecdotes.

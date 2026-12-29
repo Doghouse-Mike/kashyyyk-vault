@@ -6,8 +6,8 @@ aliases:
   - "Bodyglove"
   - "Climate Control Body Glove"
 source: "https://starwars.fandom.com/wiki/Body_glove/Legends"
-revision: 15759291
-archived: 2026-12-02
+revision: 15911298
+archived: 2026-12-29
 categories:
   - "[[Category - Apparel by type]]"
   - "[[Category - Armor]]"
@@ -62,4 +62,4 @@ A **body glove** (also known as **bodyglove**) was a full-body, form-fitting gar
 [^TF-4]: ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800) "Special Ops: The Freelancer" — [[Star Wars Gamer 6|*Star Wars Gamer* 6]]
 
 - Related categories:
-- Body gloves
+- [[Category - Body gloves|Body gloves]]

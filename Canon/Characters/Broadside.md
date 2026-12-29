@@ -4,8 +4,8 @@ aliases:
   - "Broadside (clone trooper)"
   - "Broadside (clone)"
 source: "https://starwars.fandom.com/wiki/Broadside"
-revision: 15704803
-archived: 2026-12-02
+revision: 15911284
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone stormtroopers]]"
@@ -112,5 +112,5 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Broadside_(Mensch%29)
 - [español](https://starwars.fandom.com/es/wiki/Broadside)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%96%E1%83%90%E1%83%9A%E1%83%9E%E1%83%98_(%E1%83%99%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98_%E1%83%9E%E1%83%98%E1%83%9A%E1%83%9D%E1%83%A2%E1%83%98%29)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%A0%E1%83%9D%E1%83%93%E1%83%A1%E1%83%90%E1%83%98%E1%83%93%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%B5%E3%82%A4%E3%83%89)

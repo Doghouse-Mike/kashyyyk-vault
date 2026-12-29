@@ -1,8 +1,8 @@
 ---
 title: "Ganlihk"
 source: "https://starwars.fandom.com/wiki/Ganlihk"
-revision: 15114014
-archived: 2026-12-02
+revision: 15911320
+archived: 2026-12-29
 categories:
   - "[[Category - Arboreal planets]]"
   - "[[Category - Dantus sector locations]]"
@@ -22,6 +22,9 @@ class:
   - "Terrestrial"
 terrain:
   - "Forests"
+  - "Swamps"
+  - "Wetlands"
+surface_water: "Lakes and rivers"
 fauna:
   - "[[Ganlihk ripper]]"
   - "[[Ludos]]"
@@ -43,13 +46,14 @@ tags:
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[New Territories - Legends\|New Territories]][^Region-2] |
 > | Sector | [[Dantus sector - Legends\|Dantus sector]][^EAOC-1] |
-> | System | [[Ganlihk system - Legends\|Ganlihk system]][^EAOC-1] |
+> | System | [[Ganlihk system - Legends\|Ganlihk system]][^CG-3][^EAOC-1] |
 > | Grid square | J-6[^EAOC-1] |
 > | **Physical information** | |
-> | Class | Terrestrial |
-> | Terrain | [[Forest - Legends\|Forests]] |
-> | Flora | [[Ryless tree]] |
-> | Fauna | • [[Ganlihk ripper]]<br>• [[Ludos]]<br>• [[Zuxu]] |
+> | Class | Terrestrial[^CG-3] |
+> | Terrain | • [[Forest - Legends\|Forests]][^CG-3]<br>• [[Swamp - Legends\|Swamps]][^CG-3]<br>• Wetlands[^CG-3] |
+> | Surface water | Lakes and rivers[^CG-3] |
+> | Flora | [[Ryless tree]][^CG-3] |
+> | Fauna | • [[Ganlihk ripper]][^CG-3]<br>• [[Ludos]][^CG-3]<br>• [[Zuxu]][^CG-3] |
 > | **Societal information** | |
 > | Other species | [[Human - Legends\|Humans]] |
 
@@ -57,11 +61,11 @@ tags:
 
 ## History
 
-Ganlihk was a [[Human - Legends|Human]]-inhabited [[Forest - Legends|forest]] planet with lakes and rivers. It was in the [[Ganlihk system - Legends|Ganlihk system]]. It was the [[Ludos|ludos]], [[Ryless tree|ryless]], and [[Zuxu|zuxu]] [[Homeworld - Legends|homeworld]]. [[Hendrixen]] once led his friends on a fishing trip to Ganlihk.
+Ganlihk was a [[Forest - Legends|forest]] world[^CE-4] with lakes and rivers, settled by [[Human - Legends|Humans]]. It was in the [[Ganlihk system - Legends|Ganlihk system]]. It was the [[Ludos|ludos]], [[Ryless tree|ryless]], and [[Zuxu|zuxu]] [[Homeworld - Legends|homeworld]]. [[Hendrixen]] once led his friends on a fishing trip to Ganlihk.
 
 ## Sources
 
-- *[[Creatures of the Galaxy]]*
+- *[[Creatures of the Galaxy]]* (First mentioned)
 - [[No Disintegrations (West End Games)|*No Disintegrations*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 
@@ -69,6 +73,8 @@ Ganlihk was a [[Human - Legends|Human]]-inhabited [[Forest - Legends|forest]] pl
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Region-2]: [[Star Wars - The Essential Atlas Online Companion|The Essential Atlas Extra: Outer Rim Sectors]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) ([backup link](https://web.archive.org/web/20180325111127/https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) places the [[Dantus sector - Legends|Dantus sector]] in the [[New Territories - Legends|New Territories]] as defined by the Client States and Miscellaneous Regions map in *[[The Essential Atlas]]*.
+[^CG-3]: *[[Creatures of the Galaxy]]*
+[^CE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 321 ("Ganlihk")
 
 In other languages
 

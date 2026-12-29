@@ -1,8 +1,8 @@
 ---
 title: "Colla IV"
 source: "https://starwars.fandom.com/wiki/Colla_IV"
-revision: 15910168
-archived: 2026-12-27
+revision: 15911702
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square N-9]]"
@@ -53,12 +53,14 @@ tags:
 > | Major exports | • [[Droid\|Droids]][^CEUE-5]<br>• [[Starship\|Starships]][^Rise-4] |
 > | Affiliation | [[New Republic]][^MandoVG-6] |
 
-> "*While the droid tri-fighter produced by the Colicoids is modeled after the head of a predator from Colla IV,*"
+> "*While the droid tri-fighter produced by the Colicoids is modeled after the head of a predator from Colla IV, the other two Tri-Droids, the Octuptarra Tri-Combat Droid and the Octuptarra Tri-Magna Droid, are both based on a significantly less dangerous creature on Skako, one of the central mech worlds of the Techno Union.*"
 >
 > ―Tech, "Clankers from A to Z and where to find them"
 >
 
-**Colla IV** was an [[Inner Rim Territories]] [[Planet|planet]] that was [[Homeworld|home]] to the [[Sentience|sentient]] [[Insectoid|insectoid]] [[Colicoid|Colicoids]], a violent warrior [[Species|species]]. While the [[Galactic Republic]] failed to maintain a [[Diplomat|diplomatic]] relationship with the world, the [[Trade Federation]] corporation successfully negotiated with the resident [[Colicoid Creation Nest]] manufacturing company, contracting them to create [[Army|army]] [[Droid|droids]] for them. The Colicoids subsequently created the [[Droideka|droideka]] heavy duty [[Battle droid|combat droid]] in their own image and went on to make other droids and [[Starship|starships]] that would be used by the [[Confederacy of Independent Systems|Separatist Alliance]] against the Republic during the [[Clone Wars]].
+**Colla IV** was an [[Inner Rim Territories]] [[Planet|planet]] [[Homeworld|home]] to many [[Insect|insects]] and a tropical equatorial region. It was also home to the [[Sentience|sentient]] [[Insectoid|insectoid]] [[Colicoid|Colicoids]], a violent warrior [[Species|species]]. While the [[Galactic Republic]] failed to maintain a [[Diplomat|diplomatic]] relationship with the world, the [[Trade Federation]] corporation successfully negotiated with the resident [[Colicoid Creation Nest]] manufacturing company, contracting them to create [[Army|army]] [[Droid|droids]] for them.
+
+The Colicoids subsequently created the [[Droideka|droideka]] heavy duty [[Battle droid|combat droid]] in their own image and went on to make other droids and [[Starship|starships]] that would be used by the [[Confederacy of Independent Systems|Separatist Alliance]] against the Republic during the [[Clone Wars]]. One such droid was the [[Pistoeka sabotage droid]], which was repurposed from maintenance Colicoid-made maintenance droids on Colla IV. The Colicoids initially included [[Doonium]] in the buzz droid design until its price rise necessitated the need for an alternative [[Metal|metal]] choice.
 
 ## Description
 
@@ -70,6 +72,8 @@ tags:
 Colla IV,[^AEYNTK-2] was a terrestrial [[Planet|planet]][^CEUE-5] located in the fourth [[Orbit|orbital]] position[^AEYNTK-2] of the [[Colla system]] in the [[Inner Rim Territories]], situated in grid square N-9 of the [[Standard Galactic Grid]].[^Systems-1] Many [[Insect|insects]] were native to the world, including the [[Pisto (2)|Pisto]], a medium-sized [[Blood|blood]]-sucking insect [[Homeworld|native]] to Colla IV's tropical equatorial region.[^Database-124-3] The [[Toothspike raptor|toothspike raptor]] was also a creature native to the world.[^Rise-4]
 
 ## History
+
+### Uneasy negotiators
 
 > "*Buzz droids have been on Colla for a long time. Originally, they were repair droids meant to help the Colicoids in their workshops.*"
 >
@@ -84,11 +88,25 @@ The droideka was created on Colla IV.
 
 The Colicoids subsequently designed the heavy-duty destroying machine known as the [[Droideka|droideka]] in their own image, naming the model by combining the word "droid" and their [[Language|language]]'s word for "mindless drone." The Trade Federation paid them in fifty [[Transport|transports]]' worth of exotic [[Foodstuff|meats]], mostly still-living creatures. With a satisfactory arrangement for them, the Colicoids subsequently manufactured and sold the droidekas. The droideka designs were autonomous, which went against the Trade Federation's desires, as stated in their contract, for them to be controlled by a [[Central Control Computer|central computer]]. Nevertheless, the Colicoids did not expect the corporation to give much protest to that.[^Battle-droids-7]
 
+### Service to the Separatists
+
+> "*On the other hand, unlike most Colicoid contraptions, buzz droids generally have a very short lifespan in combat. So it's somewhat understandable that they don't want to waste too much money on them. In any case, the Colicoids had to resort to cheaper metals for the later mass production of the now widespread Type II—but that shouldn't be to our detriment.*"
+>
+> ―WAC-47, on the removal of Doonium from Pistoek droid designs, "Clankers from A to Z and where to find them"
+>
+
 The Trade Federation became a key part of the [[Confederacy of Independent Systems|Separatist Alliance]], which was founded following the [[Raxus Address]][^Rise-4] in [[24 BBY]].[^24-BBY-8] Beside the droidekas,[^CEUE-5] the Colicoid Creation Nest produced additional droids and vehicles for the Separatists,[^CEUE-5][^Battle-droids-7][^EOS-9] including the [[Droideka Sharpshooter]][^Battle-droids-7] and the [[Trident-class assault ship|*Trident*-class assault ships]]. The Colicoids designed the [[Droch-class boarding ship|*Droch*-class boarding ships]] with a [[Hull|hull]] loosely based on their homeworld's toothspike raptor.[^Rise-4] They additionally manufactured the [[Droid tri-fighter|droid tri-fighter]] in cooperation with [[Phlac-Arphocc Automata Industries]], with the [[Starfighter|starfighter]]'s three-armed design mimicking the [[Skeleton|skull]] features of one of Colla IV's most ferocious [[Diet|predators]].[^AEYNTK-2] Those droids and vehicles saw use by the Separatists against the Republic in the [[Clone Wars]][^CEUE-5][^AEYNTK-2][^Battle-droids-7][^EOS-9] of [[22 BBY]] to [[19 BBY]].[^Timelines-10]
 
-The Pistoeka droid was also repurposed as a [[Sabotage droid|sabotage droid]] for the Separatists. After Doonium rose in price following the [[Fall of Atraken|fall of Atraken]][^Database-124-3] around [[21 BBY]],[^Database-Date-11] a Type II Pistoeka sabotage droid was developed without the Doonium shell to make the sabotage droids cheaper.[^Database-124-3] By 19 [['ABY-BBY' dating system|BBY]],[^Database-Date-11] the Colicoids were testing a four-legged mech on Colla IV, which was eventually noted by the Republic [[Colonel]] [[Meebur Gascon]] on his [[Datapad|datapad]].[^Database-124-3]
+![The Pistoek "Buzz" droids made on Colla IV were repurposed as sabotage droids.|300](https://static.wikia.nocookie.net/starwars/images/4/4d/BuzzDroidDetail-SWE.png/revision/latest/scale-to-width-down/800)
 
-That year,[^Database-Date-11] the survival compendium "[[Clankers from A to Z and where to find them]]" was produced by [[Clone Commander]] [[Neyo]] and a number of other figures from the [[Grand Army of the Republic]]. An entry on the tri-fighter by [[Clone commando]] [[Tech]] covered the inspiration from a predator on Colla IV, while an entry by [[Corporal]] [[WAC-47]], who served under Gascon, delved into the Pistoeka sabotage droid and its origins on the planet, mentioning inspiration of creatures like Pistos on Colicoid designs as well as the mech testing mentioned before on Gascon's datapad.[^Database-124-3] In [[9 ABY]],[^MandoDate-12] Colla IV was in [[New Republic]] territory.[^MandoVG-6]
+> [!quote] Image text
+> The Pistoek "Buzz" droids made on Colla IV were repurposed as sabotage droids.
+
+The Pistoek "Buzz" droids made on Colla IV were repurposed as sabotage droids.
+
+The Colicoids also modified the Pistoeka droid as a [[Sabotage droid|sabotage droid]] to satisfy a commission for the Separatists that required a droid that could disable ships but not necessarily destroy them.. After Doonium rose in price following the [[Fall of Atraken|fall of Atraken]][^Database-124-3] around [[21 BBY]],[^Database-Date-11] a Type II Pistoeka sabotage droid was developed without the Doonium shell to make the sabotage droids cheaper.[^Database-124-3] By 19 [['ABY-BBY' dating system|BBY]],[^Database-Date-11] the Colicoids were testing a four-legged mech on Colla IV, which was eventually noted by the Republic [[Colonel]] [[Meebur Gascon]] on his [[Datapad|datapad]].[^Database-124-3]
+
+That year,[^Database-Date-11] the survival compendium "[[Clankers from A to Z and where to find them]]" was produced by [[Clone Commander]] [[Neyo]] and a number of other figures from the [[Grand Army of the Republic]]. In an entry on the [[Octuptarra tri-droid]], the [[Clone commando]] [[Tech]] compared the inspiration on the droid tri-fighter from a predator on Colla IV to the inspiration on the two Octuptarra models by a less dangerous creature from the planet [[Skako]]. Another entry by [[Corporal]] [[WAC-47]], who served under Gascon, delved into the Pistoeka sabotage droid and its origins on the planet, mentioning inspiration of creatures like Pistos on Colicoid designs as well as the mech testing mentioned before on Gascon's datapad.[^Database-124-3] In [[9 ABY]],[^MandoDate-12] Colla IV was in [[New Republic]] territory.[^MandoVG-6]
 
 ## Inhabitants
 
@@ -97,7 +115,7 @@ That year,[^Database-Date-11] the survival compendium "[[Clankers from A to Z an
 > ―WAC-47, "Clankers from A to Z and where to find them"
 >
 
-Colla IV was home to the Colicoids, a [[Sentience|sentient]] [[Insectoid|insectoid]] species[^CEUE-5] known for having a liking for extravagance[^Database-124-3] as well as completely unfeeling and murderous ways.[^CEUE-5] The two-[[Meter|meter]] warrior beings, who were covered in a dense [[Chitin|chitinous]] upper shell and had a diet that included meat, were violent among themselves but displayed particular hostility toward offworlders.[^Battle-droids-7] Although they considered Pistos to be pests, the Colicoids ate them as a delicacy, which WAC-47 considered cannibalistic.[^Database-124-3]
+Colla IV was home to the Colicoids, a [[Sentience|sentient]] [[Insectoid|insectoid]] species[^CEUE-5] known for having a liking for extravagance, a level of pragmatism,[^Database-124-3] as well as completely unfeeling and murderous ways.[^CEUE-5] The two-[[Meter|meter]] warrior beings, who were covered in a dense [[Chitin|chitinous]] upper shell and had a diet that included meat, were violent among themselves but displayed particular hostility toward offworlders.[^Battle-droids-7] Although they considered Pistos to be pests, the Colicoids ate them as a delicacy, which WAC-47 considered cannibalistic.[^Database-124-3]
 
 ## Behind the scenes
 

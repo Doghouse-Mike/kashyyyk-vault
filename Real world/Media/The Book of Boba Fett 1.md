@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 1"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_1"
-revision: 15874413
-archived: 2026-12-03
+revision: 15912248
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -117,7 +117,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid]]   - [[R-series]]     - [[R0-series astromech droid]]     - [[R4 astromech droid]] - [[Battle droid]] (Wreckage only) (In flashback(s))   - [[B-series battle droid]] (Wreckage only) (In flashback(s))     - [[B1-series battle droid]] (Wreckage only) (In flashback(s)) - [[Dressing droid]] - [[Pilot droid]]   - [[RX-series pilot droid]] - [[Smelter droid]]   - [[8D-series smelter droid]] - [[Unidentified quadrupedal droid model]] |
+| - [[Astromech droid]]   - [[R-series]]     - [[R0-series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]] - [[Battle droid]] (Wreckage only) (In flashback(s))   - [[B-series battle droid]] (Wreckage only) (In flashback(s))     - [[B1-series battle droid]] (Wreckage only) (In flashback(s)) - [[Dressing droid]] - [[Pilot droid]]   - [[RX-series pilot droid]] - [[Smelter droid]]   - [[8D-series smelter droid]] - [[Unidentified quadrupedal droid model]] |
 | --- |
 
 Events
@@ -152,7 +152,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Alien]] - [[Atmosphere]] - [[Bacta]] - [[Cantina (2)\|Cantina]] - [[Clothing]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]     - [[Gauntlet]]   - [[Hat]]   - [[Holster]]   - [[Robe]] - [[Currency]]   - [[Galactic Credit Standard]] - [[Cyborg]] - [[Death]] - [[Desert]] - [[Dream]] - [[Eye]] - [[Fire]] - [[Foodstuff]]   - [[Fruit]] (In flashback(s))     - [[Melon]] (In flashback(s))       - [[Black melon]] (In flashback(s))   - [[Milk]] (In flashback(s)) - [[Gambling]] - [[Graffiti]] (In flashback(s)) - [[Hair]] - [[Language]]   - [[Aqualish (language)\|Aqualish]]   - [[Galactic Basic Standard]]   - [[Rodian (language)\|Rodian]] (In flashback(s))   - [[Tusken]] (In flashback(s)) - [[Lekku]] - [[Music]]   - [[Red ball jett organ]] - [[Ocean]] (In flashback(s)) - [[Planet]] - [[Prisoner]] - [[Reptile]] - [[Species]] - [[Star]]   - [[Binary star system]] - [[Steel]]   - [[Beskar]] - [[Sword]] - [[Tent]] (In flashback(s))   - [[Urtya]] (In flashback(s)) - [[Throne]] - [[Time]]   - [[Standard century]] (Mentioned only; in the opening crawl) - [[Unarmed combat]] - [[Water]] (In flashback(s)) - [[Youngling]] (In flashback(s)) |
+| - [[Alien]] - [[Atmosphere]] - [[Bacta]] - [[Cantina (2)\|Cantina]] - [[Clothing]]   - [[Boot]]   - [[Cloak]]   - [[Glove]]     - [[Gauntlet]]   - [[Hat]]   - [[Holster]]   - [[Robe]] - [[Currency]]   - [[Galactic Credit Standard]] - [[Cyborg]] - [[Death]] - [[Desert]] - [[Dream]] - [[Eye]] - [[Fire]] - [[Foodstuff]]   - [[Fruit]] (In flashback(s))     - [[Melon]] (In flashback(s))       - [[Black melon]] (In flashback(s))   - [[Milk]] (In flashback(s)) - [[Gambling]] - [[Graffiti]] (In flashback(s)) - [[Hair]] - [[Language]]   - [[Aqualish (language)\|Aqualish]]   - [[Galactic Basic Standard]]   - [[Rodian (language)\|Rodian]] (In flashback(s))   - [[Tusken]] (In flashback(s)) - [[Lekku]] - [[Music]]   - [[Red ball jett organ]] - [[Ocean]] (In flashback(s)) - [[Planet]] - [[Plasma]] - [[Plastoid]] - [[Prisoner]] - [[Reptile]] - [[Species]] - [[Star]]   - [[Binary star system]] - [[Steel]]   - [[Beskar]] - [[Sword]] - [[Tent]] (In flashback(s))   - [[Urtya]] (In flashback(s)) - [[Throne]] - [[Time]]   - [[Standard century]] (Mentioned only; in the opening crawl) - [[Unarmed combat]] - [[Water]] (In flashback(s)) - [[Youngling]] (In flashback(s)) |
 | --- |
 
 ## Notes and references

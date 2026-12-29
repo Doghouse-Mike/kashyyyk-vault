@@ -11,6 +11,8 @@ system:
 grid_square: "J-6"
 terrain:
   - "Forests"
+  - "Swamps"
+  - "Wetlands"
 species_names:
   - "Human - Legends"
 place_names:
@@ -33,7 +35,8 @@ tags:
 
 > [!note] World
 > **Class:** Terrestrial  
-> **Terrain:** Forests  
+> **Terrain:** Forests, Swamps, Wetlands  
+> **Surface water:** Lakes and rivers  
 > **Fauna:** [[Ganlihk ripper]], [[Ludos]], [[Zuxu]]  
 > **Flora:** [[Ryless tree]]  
 

@@ -3,8 +3,8 @@ title: "Gavi Takitaken"
 aliases:
   - "Gavi"
 source: "https://starwars.fandom.com/wiki/Gavi_Takitaken"
-revision: 15812721
-archived: 2026-12-02
+revision: 15911605
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -123,4 +123,4 @@ Wong featured Gavi in their "Escape from Valo" countdown on series on [Twitter](
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%95%E1%83%98)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%90%E1%83%95%E1%83%98_%E1%83%A2%E1%83%90%E1%83%99%E1%83%98%E1%83%A2%E1%83%90%E1%83%99%E1%83%94%E1%83%9C%E1%83%98)

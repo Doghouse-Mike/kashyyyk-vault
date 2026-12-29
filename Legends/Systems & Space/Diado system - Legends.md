@@ -3,8 +3,8 @@ title: "Diado system/Legends"
 aliases:
   - "Diado system/Legends"
 source: "https://starwars.fandom.com/wiki/Diado_system/Legends"
-revision: 15271106
-archived: 2026-12-02
+revision: 15911745
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lifh sector locations]]"
@@ -36,9 +36,18 @@ tags:
 
 The **Diado system** was a [[Star system - Legends|star system]] in the [[Mid Rim - Legends|Mid Rim]]. It contained the planet [[Diado]].
 
+## Appearances
+
+- ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
+
+   "[[It Takes a Thief]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]] (First appearance)
+
 ## Sources
 
-- *[[The Essential Atlas]]* (First mentioned)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First pictured) (Picture only)
+- *[[The Essential Atlas]]*
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

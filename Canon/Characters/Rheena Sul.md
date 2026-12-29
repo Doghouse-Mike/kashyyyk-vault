@@ -1,8 +1,8 @@
 ---
 title: "Rheena Sul"
 source: "https://starwars.fandom.com/wiki/Rheena_Sul"
-revision: 15832041
-archived: 2026-12-03
+revision: 15912201
+archived: 2026-12-29
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Business owners and executives]]"
@@ -35,9 +35,9 @@ tags:
 > ―Rheena Sul
 >
 
-**Rheena Sul**[^SinisterSchemes-4] was a [[Padlom]][^SulDB-1] [[Gender|female]],[^SinisterSchemesAD-2] who, after a career as a [[Bounty hunter|bounty hunter]], resided on the [[Planet|planet]] [[Janix]] as the owner of the [[Casino|casino]] [[The Mark and Claim]][^SulDB-1] and became one of [[Captain]] [[Brander Lawson]]'s [[Information broker|informants]][^Chapter8-5] during the early [[Imperial Era]]. Lawson was acquainted with Sul and visited[^SinisterSchemes-4] her[^SinisterSchemesAD-2] between [[17 BBY]] and around [[13 BBY]],[^ShadowLordDate-6] for information on the [[Shadow Collective]].[^SinisterSchemes-4] Sul and Lawson undertook a mission on Catalor and ended up saving each other's life on [[Catalor]].[^SulDB-1]
+**Rheena Sul**[^SinisterSchemes-4] was a [[Padlom]][^SulDB-1] [[Gender|female]],[^SinisterSchemesAD-2] who, after a career as a [[Bounty hunter|bounty hunter]], resided on the [[Planet|planet]] [[Janix]] as the owner of the [[Casino|casino]] [[The Mark and Claim]][^SulDB-1] and became one of [[Captain]] [[Brander Lawson]]'s [[Information broker|informants]] during the early [[Imperial Era]].[^Chapter8-5] Sul and Lawson undertook a mission on Catalor and ended up saving each other's life on [[Catalor]].[^SulDB-1]
 
-Two years into the Imperial Era, Sul was visited by Lawson, who asked her about the [[Shadow Collective]], which Sul told him it was a syndicate runned by a [[Crime lord|crime lord]] named [[Maul]] who based it on [[Mandalore]] and merged the [[Pyke Syndicate]], [[Black Sun]], and [[Crimson Dawn]]. Upon Lawson questions about Maul, Sul told him that he disappeared after the Clone Wars and the syndicates disbanded, probably happy he was gone but upon looking closer at Lawson, Sul realized Maul was on Janix, which made sense to her since [[Looti Vario]] and [[Nico Deemis]] were missing, which Lawson concludes that the two made dealings with Maul that ended badly and out for revenge. Before Lawson left, Sul warned him that making deals with Maul is something to avoid, since she sleeps well knowing she never made a deal with Maul.[^SinisterSchemes-4]
+Lawson visited[^SinisterSchemes-4] her[^SinisterSchemesAD-2] between [[17 BBY]] and around [[13 BBY]],[^ShadowLordDate-6] for information on the [[Shadow Collective]].[^SinisterSchemes-4] Sul told him it was a syndicate runned by a [[Crime lord|crime lord]] named [[Maul]] who based it on [[Mandalore]] and merged the [[Pyke Syndicate]], [[Black Sun]], and [[Crimson Dawn]]. Upon Lawson questions about Maul, Sul told him that he disappeared after the Clone Wars and the syndicates disbanded, probably happy he was gone but upon looking closer at Lawson, Sul realized Maul was on Janix, which made sense to her since [[Looti Vario]] and [[Nico Deemis]] were missing, which Lawson concludes that the two made dealings with Maul that ended badly and out for revenge. Before Lawson left, Sul warned him that making deals with Maul is something to avoid, since she sleeps well knowing she never made a deal with Maul.[^SinisterSchemes-4]
 
 Brander came back to Sul's casino, with his son [[Rylee Lawson|Rylee]], along with a young [[Twi'lek]] and a elder [[Mosyk]]. Sul was helping one of her [[Protocol droid|protocol droids]] and a [[Devlikk]] customer, when the four came and and Sul excused herself giving a drink from her [[Astromech droid|astromech droid]] to the Devlikk customer. Asking what Lawson did now, he told her it was a long story before Sul took the four to [[Rheena Sul's office|her office]]. Once in her office, Sul activated her monitors of her [[Security camera|security cameras]] outside and comments of Brander bringing his kid to the casino and questioned the other two, who unknown to her were Jedi, which Brander told her she doesn't want to know. Brander tells her they need transport offworld, but when she questioned where [[Eeko-Dio Daki]] adds somewhere where the Empire isn't but Sul says that is going to be difficult due to the [[Kouhun]] nest, being the recent trouble, that has stirred up, also adding there is heat on everyone right now. Brander assured her that he wouldn't come to her unless he was desperate, and Sul tried to see what she can do.[^NightoftheHunted-7]
 

@@ -1,8 +1,8 @@
 ---
 title: "Master Codebreaker"
 source: "https://starwars.fandom.com/wiki/Master_Codebreaker"
-revision: 15831048
-archived: 2026-12-02
+revision: 15912065
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gamblers]]"
@@ -48,7 +48,7 @@ The **Master Codebreaker** was a [[Human|human]] [[Gender|male]] codebreaker who
 
 The Master Codebreaker was a [[Human|human]][^Episode-VIII-1] [[Gender|male]] who possessed many skills. Over his career, he spent time as a [[Soldier|soldier]], a freedom fighter, a [[Pilot|pilot]], in which capacity he became an [[Ace|ace]], a [[Smuggler|smuggler]], and, as befit his pseudonym, a codebreaker. He was an ally to the [[Pirate Queen]] [[Maz Kanata]], who helped bring about several of his exploits and capers.[^Episode-VIIIExpanded-4]
 
-Sometime after [[Supreme Leader]] [[Snoke]]'s assumption of leadership within the [[First Order]], Master Codebreaker stole the *[[Smuggler's Guide]]* from the [[Kanjiklub]] [[Unidentified Kanjiklub chief|chief]] in the middle of negotiations for the domination of Rim territories, and wondered if [[Maz Kanata]] intended the [[Book|book]] for him as another one of their tests of intellect. Before trying to uncover the enigma, Codebreaker visited the betting parlors of [[Cardota|Hosnian Cardota]], where he played with the [[Arms dealer|arms dealers]], steadily decreasing their money supply to their offense. Eventually, one of them tried to [[Poison|poison]] him, but the toxicity was nullified by hullepi-culture tongue sheath. He claimed to exit the parlor from the 350th-floor balcony using a para-wing glider. Master Codebreaker then returned to the enigma of the logbook and wrote an entry detailing this exploit in the *Smuggler's Guide*.[^Smuggler-s-Guide-3]
+Sometime after [[Supreme Leader]] [[Snoke]]'s assumption of leadership within the [[First Order]], Master Codebreaker stole the *[[Smuggler's Guide]]* from the [[Kanjiklub]] [[Unidentified Kanjiklub chief|chief]] in the middle of negotiations for the domination of Rim territories, and wondered if [[Maz Kanata]] intended the [[Book|book]] for him as another one of their tests of intellect. Before trying to uncover the enigma, Codebreaker visited the betting parlors of [[Cardota|Hosnian Cardota]], where he played with the [[Arms dealer|arms dealers]], steadily decreasing their money supply to their offense. Eventually, one of them tried to [[Poison|poison]] him, but the toxicity was nullified by hullepi-culture [[Tongue sheath|tongue sheath]]. He claimed to exit the parlor from the 350th-floor balcony using a [[Para-wing glider (2)|para-wing glider]]. Master Codebreaker then returned to the enigma of the logbook and wrote an entry detailing this exploit in the *Smuggler's Guide*.[^Smuggler-s-Guide-3]
 
 ### Top-flight arms dealers and syndicates
 
@@ -66,7 +66,7 @@ Following his experience in the [[Hosnian system]], Codebreaker noticed that Maz
 > ―Master Codebreaker, in the *Smuggler's Guide*
 >
 
-Taking a break from ciphers to earn [[Galactic Credit Standard|credits]], though he also said he wouldn't be against Chandrilan cocktail, Master Codebreaker paid a visit to the [[Brentaal Trading Houses]] on [[Brentaal IV]], one of the few [[Planet|worlds]] that still allow Codebreaker to play the games of odds which he recorded in the logbook.[^Smuggler-s-Guide-3]
+Taking a break from ciphers to earn [[Galactic Credit Standard|credits]], though he also said he wouldn't be against [[Chandrilan cocktail]], Master Codebreaker paid a visit to the [[Brentaal Trading Houses]] on [[Brentaal IV]], one of the few [[Planet|worlds]] that still allow Codebreaker to play the games of odds which he recorded in the logbook.[^Smuggler-s-Guide-3]
 
 After his sojourn on Brentaal and parts spinward, he continued trying to uncover the secrets of the logbook, and suggested that it could be [[Bio-hexacrypt|bio-hexacrypted]] and that he only needed to determine the biological sample Maz selected for encryption to crack this. He was also reminded that regardless of which faction holds power, [[Galactic Republic]] or [[Galactic Empire]], [[New Republic]] or [[First Order]], business interests retain their grip on manufacturing. Eventually, Master Codebreaker managed to decode the meaning of the logbook, concluding that it is an elaborate cipher that Codebreaker claimed means "Happy Fete Week," wondering if it was an elaborate way by Maz to wish him [[New Year Fete Week|New Year Fete]]. He recorded his attempts to decode the *Smuggler's Guide* in it.[^Smuggler-s-Guide-3]
 

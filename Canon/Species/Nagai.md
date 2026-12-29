@@ -1,8 +1,8 @@
 ---
 title: "Nagai"
 source: "https://starwars.fandom.com/wiki/Nagai"
-revision: 15714519
-archived: 2026-12-02
+revision: 15911617
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -112,5 +112,9 @@ Nagai, albeit unidentified, was introduced to current *[[Star Wars]]* [[Canon|ca
 [^SW-1-Release-8]: [Star Wars (2025) #1](https://www.marvel.com/comics/issue/119550/star_wars_2025_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20250507174016/https://www.marvel.com/comics/issue/119550/star_wars_2025_1))
 [^SW-1977-91-9]: [[Star Wars (1977) 91|*Star Wars* (1977) 91]]
 
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9C%E1%83%90%E1%83%92%E1%83%90%E1%83%94%E1%83%91%E1%83%98)
+
 - Related categories:
-- Nagai
+- [[Category - Nagai|Nagai]]

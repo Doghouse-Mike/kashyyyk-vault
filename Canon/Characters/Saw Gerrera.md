@@ -6,8 +6,8 @@ aliases:
   - "Saw Gerrara"
   - "Stoneface"
 source: "https://starwars.fandom.com/wiki/Saw_Gerrera"
-revision: 15908036
-archived: 2026-12-25
+revision: 15912567
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"
@@ -846,7 +846,12 @@ Saw was a longtime friend of Galen and Lyn Erso.[^TSWB-60] Gerrera also held had
 
 ##### Bail Organa
 
-Gerrera had a complicated relationship with Organa, whom he first met during the latter's secret investigation into the Jedi coup conspiracy\]and interrogated him until both realized neither supported the Empire. Their relation with one another was chilly, with Organa critical of his methods and claiming he "fumbled" in military tactics against the Separatist and Empire and questioned his ethics, both notions that annoyed Gerrera. Gerrera believed Organa, like Mothma, to be tools of Palpatine ineffective at stopping him in the Senate and placated blame for the Clone Wars and the formation of the Empire on the Galactic Senate. Despite their differences, the two came to a unofficial alliance and understanding.[^MOF3-81]
+> "*You will not judge* me*, or my actions, because you* can't*. You're not qualified to.* \[…\] *If you* politicians *don't like the taste of war in your mouth, drink from a different cup.*"
+>
+> ―Gerrera to Organa, after the latter criticized the former for causing the deaths of Imperial civilians
+>
+
+Gerrera had a complicated relationship with Organa, whom he first met during the latter's secret investigation into the Jedi coup conspiracy and interrogated him until both realized neither supported the Empire. Their relation with one another was chilly, with Organa critical of his methods and claiming he "fumbled" in military tactics against the Separatist and Empire and questioned his ethics, both notions that annoyed Gerrera. Gerrera believed Organa, like Mothma, to be tools of Palpatine ineffective at stopping him in the Senate and placated blame for the Clone Wars and the formation of the Empire on the Galactic Senate. Despite their differences, the two came to a unofficial alliance and understanding.[^MOF3-81]
 
 Nonetheless, Gerrera disliked how Organa covered his investigation, his involvement, and truth of the ordeal that took place in the attack on Eyo-Dajuritz, from which Organa portrayed himself as a supporter of the Empire to curtail Imperial espionage by framing Gerrera as an aggressive Onderonian terrorist and to push the Imperial Rebirth Act. He also disliked how Organa previously treated "him as a threat" in their initial meeting when their loyalties became known. Nonetheless, the two agreed to work together.[^MOF3-81]
 

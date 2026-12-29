@@ -3,8 +3,8 @@ title: "June 26"
 aliases:
   - "Jun 26"
 source: "https://starwars.fandom.com/wiki/June_26"
-revision: 15706387
-archived: 2026-12-02
+revision: 15911315
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,7 @@ tags:
 - [[1979]] – [[Star Wars (1977) 27|*Star Wars* (1977) 27]] published.
 - [[1987]] – [[Zoraida Córdova]] is born.
 - [[1997]] – Filming for [[Star Wars - Episode I The Phantom Menace|*The Phantom Menace*]] starts.
+- 1997 – [[Star Wars - Das offizielle Magazin 6|*Star Wars - Das offizielle Magazin* 6]] published.[^Date-2]
 - [[2000]] – Filming for [[Star Wars - Episode II Attack of the Clones|*Attack of the Clones*]] starts.
 - [[2002]] – *[[The Official Star Wars Fact File 26]]* published.
 - [[2003]] – *[[Star Wars Galaxies|Star Wars Galaxies: An Empire Divided]]* released on the PC platform.
@@ -28,6 +29,11 @@ tags:
 - 2019 – [[Age of Rebellion - Darth Vader 1|*Age of Rebellion - Darth Vader* 1]] published.
 - [[2024]] – [[Darth Maul – Black, White & Red 3|*Darth Maul – Black, White & Red* 3]] published.
 - 2024 – [[The High Republic Adventures – Saber for Hire 3|*The High Republic Adventures – Saber for Hire* 3]] published.
+
+## Notes and references
+
+[^John-Beasley-1]: [John Beasley, Actor on ‘Everwood’ and ‘The Soul Man,’ Dies at 79](https://www.hollywoodreporter.com/tv/tv-news/john-beasley-dead-everwood-soul-man-1235503894) by Mike Barnes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[May 30]], [[2023]]) ([backup link](https://web.archive.org/web/20230604151157/https://www.hollywoodreporter.com/tv/tv-news/john-beasley-dead-everwood-soul-man-1235503894))
+[^Date-2]: [*Offizielles Star Wars Magazin* #6](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-6) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-6))
 
 ## External links
 
@@ -41,5 +47,3 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/6%E6%9C%8826%E6%97%A5)
 - [suomi](https://www.jedipedia.fi/wiki/26._kes%C3%A4kuuta)
 - [Türkçe](https://starwarsturkiye.com/wiki/26_Haziran)
-
-[^John-Beasley-1]: [John Beasley, Actor on ‘Everwood’ and ‘The Soul Man,’ Dies at 79](https://www.hollywoodreporter.com/tv/tv-news/john-beasley-dead-everwood-soul-man-1235503894) by Mike Barnes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[May 30]], [[2023]]) ([backup link](https://web.archive.org/web/20230604151157/https://www.hollywoodreporter.com/tv/tv-news/john-beasley-dead-everwood-soul-man-1235503894))

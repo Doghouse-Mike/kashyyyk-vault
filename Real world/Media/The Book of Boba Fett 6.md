@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 6"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_6"
-revision: 15878609
-archived: 2026-12-03
+revision: 15912253
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -83,9 +83,19 @@ Solicit variant cover by Mike McKone
 | --- | --- | --- | --- | --- |
 | Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
 
+Characters
+
+| - [[Din Djarin]] |
+| --- |
+
 Events
 
 | - [[New Republic Era]][^Marvel-1] |
+| --- |
+
+Miscellanea
+
+| - [[Plasma]] |
 | --- |
 
 ## Sources

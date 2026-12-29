@@ -6,8 +6,8 @@ aliases:
   - "74-z Speeder bike"
   - "74-z speeder bike"
 source: "https://starwars.fandom.com/wiki/74-Z_speeder_bike"
-revision: 15909119
-archived: 2026-12-25
+revision: 15911155
+archived: 2026-12-29
 categories:
   - "[[Category - Aratech Repulsor Company products]]"
   - "[[Category - Canon articles]]"

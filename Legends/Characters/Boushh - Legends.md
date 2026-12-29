@@ -4,8 +4,8 @@ aliases:
   - "Boushh/Legends"
   - "Boussh"
 source: "https://starwars.fandom.com/wiki/Boushh/Legends"
-revision: 15890005
-archived: 2026-12-21
+revision: 15911978
+archived: 2026-12-29
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -115,7 +115,7 @@ Boushh continued to work as a freelancer for several years, though by the time o
 
 In [[3 ABY - Legends|3 ABY]], Chorh-dha hired him to capture a [[Unidentified Nimbanel|Nimbanel]] enemy of Black Sun; he succeeded, but to his usual practice, Boushh contacted Black Sun claiming that the hunt ultimately cost him greatly, for he had to use much equipment and technology to capture his quarry; he requested that he be paid 50 percent extra, to which Xizor agreed.[^bounty-13]
 
-Boushh was staying with the Nimbanel in an old [[Cargo container - Legends|cargo container]] serving as a hovel in the muddy streets of [[Gelgelar - Legends|Gelgelar]] waiting for Chorh-dha. Xizor's [[Human replica droid]], [[Guri]], showed up in the [[Rodian - Legends|Rodian]]'s place and presented him with a metal case supposedly filled with [[Galactic Credit Standard - Legends|credits]]. Ever paranoid, Boushh frisked Guri, finding no weapons, though he refused to open the case; he wanted her to open it, so that he could keep his blaster trained on her permanently. Guri obliged, and Boushh began to search through the credit chips, but he was momentarily incapacitated when a hidden [[Dinko (creature)|dinko]] bit him. Guri took this opportunity to kick Boushh in the face, snapping his neck. Boushh had crossed the line with Black Sun, with both his demands for extra payment and his blackmailing of a vigo.[^SaV-14] Guri picked up Boushh's body, and the Nimbanel captive, back to Xizor.[^bounty-13] Few knew of his death, though, which would later be used to others' advantage.[^SOTES-2]
+Boushh was staying with the Nimbanel in an old [[Cargo container - Legends|cargo container]] serving as a hovel in the muddy streets of [[Gelgelar - Legends|Gelgelar]] waiting for Chorh-dha. Xizor's [[Human replica droid]], [[Guri]], showed up in the [[Rodian - Legends|Rodian]]'s place and presented him with a metal case supposedly filled with [[Galactic Credit Standard - Legends|credits]]. Ever paranoid, Boushh frisked Guri, finding no weapons, though he refused to open the case; he wanted her to open it, so that he could keep his blaster trained on her permanently. Guri obliged, and Boushh began to search through the credit chips, but he was momentarily incapacitated when a hidden [[Dinko (creature) - Legends|dinko]] bit him. Guri took this opportunity to kick Boushh in the face, snapping his neck. Boushh had crossed the line with Black Sun, with both his demands for extra payment and his blackmailing of a vigo.[^SaV-14] Guri picked up Boushh's body, and the Nimbanel captive, back to Xizor.[^bounty-13] Few knew of his death, though, which would later be used to others' advantage.[^SOTES-2]
 
 ![Leia Organa disguised as the bounty hunter Boushh.|200](https://static.wikia.nocookie.net/starwars/images/c/c3/Leia_boush2.jpg/revision/latest/scale-to-width-down/800)
 

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (258)
+## Pages in this category (259)
 
 - [[Abrish]]
 - [[Acklay Chopper]]
@@ -221,6 +221,7 @@ In other languages
 - [[Suprema]]
 - [[Talandro Starlyte]]
 - [[Talas Piran]]
+- [[Taracar'ya's owner]]
 - [[Tarnta Bane]]
 - [[Teemo]]
 - [[Teff'ith]]

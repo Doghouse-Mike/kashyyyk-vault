@@ -3,8 +3,8 @@ title: "Matchstick/Legends"
 aliases:
   - "Matchstick/Legends"
 source: "https://starwars.fandom.com/wiki/Matchstick/Legends"
-revision: 15875821
-archived: 2026-12-02
+revision: 15911282
+archived: 2026-12-29
 categories:
   - "[[Category - Clone trooper pilots]]"
   - "[[Category - Legends articles]]"
@@ -181,5 +181,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Matchstick)
 - [español](https://starwars.fandom.com/es/wiki/Matchstick/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Matchstick)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%83%83%E3%83%81%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF)
 - [polski](https://www.ossus.pl/biblioteka/Matchstick)

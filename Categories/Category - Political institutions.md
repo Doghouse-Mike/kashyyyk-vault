@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (15)
+## Pages in this category (16)
 
 - [[Anselmi peace delegation]]
 - [[Berchestian Council]]
@@ -30,6 +30,7 @@ In other languages
 - [[Category - Political factions|Category:Political factions]]
 - [[Category - Royal Court of Virujansi|Category:Royal Court of Virujansi]]
 - [[Category - Systems of government|Category:Systems of government]]
+- [[Jagothian Dominion]]
 - [[Nautolan peace delegation]]
 - [[P'Dar'Ib]]
 - [[Port Administration]]

@@ -1,8 +1,8 @@
 ---
 title: "Fang (dinko)"
 source: "https://starwars.fandom.com/wiki/Fang_(dinko)"
-revision: 13906719
-archived: 2026-12-02
+revision: 15911991
+archived: 2026-12-29
 categories:
   - "[[Category - Athletes]]"
   - "[[Category - Legends articles]]"
@@ -12,7 +12,7 @@ kind: "Species"
 tags:
   - fandom/starwars
 ---
-**Fang** was a [[Gender - Legends|male]] [[Dinko (creature)|dinko]]. It participated in [[Dinko fighting|dinko fighting]] where [[Han Solo - Legends|Han Solo]] won some [[Galactic Credit Standard - Legends|credits]] off it in a bet.
+**Fang** was a [[Gender - Legends|male]] [[Dinko (creature) - Legends|dinko]]. It participated in [[Dinko fighting|dinko fighting]] where [[Han Solo - Legends|Han Solo]] won some [[Galactic Credit Standard - Legends|credits]] off it in a bet.
 
 ## Sources
 

@@ -31,6 +31,8 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1)
+## Pages in this category (3)
 
+- [[Kronst]]
 - [[Occo Quentto]]
+- [[Revan Adara]]

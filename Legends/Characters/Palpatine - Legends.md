@@ -23,8 +23,8 @@ aliases:
   - "The Emperor of the Dark"
   - "The emperor"
 source: "https://starwars.fandom.com/wiki/Palpatine/Legends"
-revision: 15907819
-archived: 2026-12-25
+revision: 15911903
+archived: 2026-12-29
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Banite Sith]]"
@@ -2328,7 +2328,7 @@ Palpatine was a talented racer.[^Darth-Plagueis-1]
 
 One of [[Darth Sidious' lightsabers - Legends|Palpatine's lightsabers]]
 
-Palpatine had two Sith [[Lightsaber - Legends|lightsabers]] fashioned from nigh-indestructible [[Phrik - Legends|phrik alloy]] while the flat emitter was composed of [[Aurodium - Legends|aurodium]]. The whole of the weapon possessed a refined and elegant [[Electrum - Legends|electrum]] finish. The weapon utilized a [[Synthetic lightsaber crystal - Legends|synth-crystal]] as the focusing crystal. Ever the pragmatist, Palpatine already had a backup lightsaber prepared. This weapon was initially identical to his first lightsaber with the electrum and phrik finish of his original weapon, but it was later retrofitted with an unknown black alloy. In truth, the [[Sith - Legends|Sith]] normally wielded enough powers to fight without a lightsaber, but every apprentice still learned to use one as part of his or her training. Palpatine himself felt that he and his peers had outgrown the use of lightsabers, and only continued carrying them to mock the [[Jedi - Legends|Jedi]]. He ultimately viewed his own lightsabers as little more than an affectation, and rarely wielded them in combat.
+Palpatine had two Sith [[Lightsaber - Legends|lightsabers]] fashioned from nigh-indestructible [[Phrik - Legends|phrik alloy]] while the flat emitter was composed of [[Aurodium - Legends|aurodium]]. The whole of the weapon possessed a refined and elegant [[Electrum - Legends|electrum]] finish. The weapon utilized a [[Synthetic lightsaber crystal - Legends|synth-crystal]] as the focusing crystal. Palpatine also had a backup lightsaber prepared. This weapon was identical to his first lightsaber with the electrum and phrik finish of his original weapon. In truth, the [[Sith - Legends|Sith]] normally wielded enough powers to fight without a lightsaber, but every apprentice still learned to use one as part of his or her training. Palpatine himself felt that he and his peers had outgrown the use of lightsabers, and only continued carrying them to mock the [[Jedi - Legends|Jedi]]. He ultimately viewed his own lightsabers as little more than an affectation, and rarely wielded them in combat.
 
 ![|205](https://static.wikia.nocookie.net/starwars/images/3/3e/L_versus_s.jpg/revision/latest/scale-to-width-down/800)
 

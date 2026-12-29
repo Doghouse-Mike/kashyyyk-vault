@@ -3,8 +3,8 @@ title: "Plot to assassinate Senator Amidala/Legends"
 aliases:
   - "Plot to assassinate Senator Amidala/Legends"
 source: "https://starwars.fandom.com/wiki/Plot_to_assassinate_Senator_Amidala/Legends"
-revision: 15787418
-archived: 2026-12-02
+revision: 15912356
+archived: 2026-12-29
 categories:
   - "[[Category - Assassination attempts]]"
   - "[[Category - Battles in 22 BBY]]"
@@ -98,6 +98,7 @@ According to a [[HoloNet News - Legends|HoloNet News]] poll, 55% of its readers 
 
 - *[[Star Wars - Attack of the Clones - The Illustrated Companion|Star Wars: Attack of the Clones: The Illustrated Companion]]*
 - [Soldiers of Fortune](https://web.archive.org/web/20091016032904/http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050303a) is defunct) (Indirect mention only)
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Droids — Assassin Droid: ASN-121
 - [Friday Feature – Game Update 12 -- Engineering Trader](https://web.archive.org/web/20111124005742/http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=68375&month=072009) on the official *[[Star Wars Galaxies]]* website  ([original site](http://starwarsgalaxies.station.sony.com/players/news_archive.vm?id=68375&month=072009) is defunct)
 - *[[The Essential Atlas]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*

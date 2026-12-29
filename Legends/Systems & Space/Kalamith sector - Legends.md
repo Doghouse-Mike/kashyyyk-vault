@@ -3,8 +3,8 @@ title: "Kalamith sector/Legends"
 aliases:
   - "Kalamith sector/Legends"
 source: "https://starwars.fandom.com/wiki/Kalamith_sector/Legends"
-revision: 15204794
-archived: 2026-12-02
+revision: 15911557
+archived: 2026-12-29
 categories:
   - "[[Category - Bright Jewel Oversector]]"
   - "[[Category - Legends articles]]"
@@ -64,6 +64,9 @@ Following the [[Battle of Endor - Legends|Battle of Endor]], the Kalamith sector
 
 ## Appearances
 
+- ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
+
+   "[[Means and Ends]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]]
 - [[The Last Jedi (novel)|*The Last Jedi*]]
 - [[Death Star (novel)|*Death Star*]]
 - *[[Jedi Dawn]]*
@@ -72,6 +75,9 @@ Following the [[Battle of Endor - Legends|Battle of Endor]], the Kalamith sector
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
 - *[[Rebellion Era Campaign Guide]]*
 - *[[The Essential Atlas]]*
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
@@ -92,4 +98,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Secteur_Kalamith)
 
 - Related categories:
-- Kalamith sector locations
+- [[Category - Kalamith sector locations|Kalamith sector locations]]

@@ -3,8 +3,8 @@ title: "April 12"
 aliases:
   - "Apr 12"
 source: "https://starwars.fandom.com/wiki/April_12"
-revision: 15750307
-archived: 2026-12-02
+revision: 15912230
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -23,6 +23,7 @@ tags:
 - [[1984]] – *[[The Adventures of Teebo - A Tale of Magic and Suspense|The Adventures of Teebo: A Tale of Magic and Suspense]]* is published.
 - [[1986]] – [[Return of the Jedi Weekly 147|*Return of the Jedi Weekly* 147]] published.
 - [[1992]] – [[Star Tours (real-world)|*Star Tours*]] opens at [[Disneyland Paris|Euro Disneyland Park]] in [Paris](https://en.wikipedia.org/wiki/Paris).
+- [[2000]] – [[Star Wars - Das offizielle Magazin 17|*Star Wars - Das offizielle Magazin* 17]] published.[^Date-1]
 - [[2006]] – *[[Boba Fett - Overkill|Boba Fett: Overkill]]* published.
 - 2006 – [[Star Wars - Clone Wars Adventures Volume 5|*Clone Wars Adventures Volume 5*]] published.
 - 2006 – [[Rebellion 1|*Rebellion* 1]] published.
@@ -40,6 +41,10 @@ tags:
 - 2023 – [[Doctor Aphra (2020) 30|*Doctor Aphra* (2020) 30]] published.
 - 2023 – [[Return of the Jedi – Ewoks 1|*Return of the Jedi – Ewoks* 1]] published.
 - 2023 – [[The High Republic (2022) 8|*The High Republic* (2022) 8]] published.
+
+## Notes and references
+
+[^Date-1]: [*Offizielles Star Wars Magazin* #17](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-17) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-17))
 
 ## External links
 

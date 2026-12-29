@@ -1,8 +1,8 @@
 ---
 title: "Riot at the M'Bardi Prison"
 source: "https://starwars.fandom.com/wiki/Riot_at_the_M'Bardi_Prison"
-revision: 15602465
-archived: 2026-12-03
+revision: 15911552
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 20 BBY]]"
   - "[[Category - Battles of M'Bardi]]"
@@ -45,6 +45,9 @@ During the [[Clone Wars - Legends|Clone Wars]], the [[Bounty hunter - Legends|bo
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 - *[[The Clone Wars Campaign Guide]]* (Indirect mention only)
 
 ## Notes and references

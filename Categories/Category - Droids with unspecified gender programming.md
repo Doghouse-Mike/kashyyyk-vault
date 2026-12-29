@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (862)
+## Pages in this category (861)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[0-1B]]
@@ -391,7 +391,6 @@ In other languages
 - [[Lump]]
 - [[M-3PO (Emtrey)]]
 - [[M-3VO]]
-- [[M1-DY]]
 - [[M2-M5]]
 - [[M3-LOD]]
 - [[M4-Y10]]

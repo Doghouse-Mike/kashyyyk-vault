@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Corellian corvette (Jedi holocron)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Corellian_corvette_(Jedi_holocron)"
-revision: 15900567
-archived: 2026-12-21
+revision: 15912738
+archived: 2026-12-29
 categories:
   - "[[Category - CR90 corvettes]]"
   - "[[Category - Legends articles]]"
@@ -22,6 +22,8 @@ roles:
   - "Transport"
 navy:
   - "[[New Republic Defense Fleet - Legends]]"
+commanders:
+  - "[[Unidentified New Republic commander (Corvette)]]"
 continuity: "Legends"
 kind: "Starships"
 ship_class: "Individual ships"
@@ -49,6 +51,7 @@ tags:
 > | Role(s) | Transport[^MOTS-1] |
 > | Affiliation | [[New Republic - Legends\|New Republic]][^MOTS-1] |
 > | Navy | [[New Republic Defense Fleet - Legends\|New Republic navy]][^MOTS-1] |
+> | Commander(s) | A [[Unidentified New Republic commander (Corvette)\|New Republic commander]] |
 
 > "*We've got a full squadron for escort. No one would be stupid enough to--"* \
 >  *"What the-- we're dropping out of hyperspace.*"
@@ -74,7 +77,7 @@ The [[Corellian - Legends|Corellian]] [[Corvette - Legends|corvette]] featured [
 > ―A Lumini pirate aboard their Interdictor cruiser, to a New Republic corvette
 >
 
-The [[CR90 corvette - Legends|CR90 corvette]] flew as a part of the [[New Republic Defense Fleet - Legends|New Republic navy]].[^MOTS-1] In [[10 ABY - Legends|10 ABY]],[^TNEC-2] it transported a [[Jedi holocron - Legends|Jedi holocron]] in one of its cargoholds as it traveled through dangerous [[Hyperspace - Legends|hyperspace]] routes. Along with their [[New Republic - Legends|New Republic]] [[Commander - Legends|commander]] leading the corvette and its crew, [[Mara Jade Skywalker|Mara Jade]],[^MOTS-1] a [[Jedi - Legends|Jedi]] [[Reciprocal apprenticeship|training]] with [[Kyle Katarn]],[^Reciprocal-3] and the former [[Unidentified New Republic commander|commander]] of [[Altyr V base]] also accompanied the flight, monitoring their Corellian corvette's journey.[^MOTS-1]
+The [[CR90 corvette - Legends|CR90 corvette]] flew as a part of the [[New Republic Defense Fleet - Legends|New Republic navy]].[^MOTS-1] In [[10 ABY - Legends|10 ABY]],[^TNEC-2] it transported a [[Jedi holocron - Legends|Jedi holocron]] in one of its cargoholds as it traveled through dangerous [[Hyperspace - Legends|hyperspace]] routes. Along with their [[New Republic - Legends|New Republic]] [[Unidentified New Republic commander (Corvette)|commander]] leading the corvette and its crew, [[Mara Jade Skywalker|Mara Jade]],[^MOTS-1] a [[Jedi - Legends|Jedi]] [[Reciprocal apprenticeship|training]] with [[Kyle Katarn]],[^Reciprocal-3] and the former [[Unidentified New Republic commander|commander]] of [[Altyr V base]] also accompanied the flight, monitoring their Corellian corvette's journey.[^MOTS-1]
 
 ![Lumini pirates attack the corvette.|200](https://static.wikia.nocookie.net/starwars/images/d/d3/HolocronSeizureMara.png/revision/latest/scale-to-width-down/800)
 
@@ -86,7 +89,7 @@ Jade manned a blaster cannon and witnessed an [[X-wing starfighter - Legends|X-w
 
 Assumption ends here.
 
-Unfortunately, Jade's efforts were not enough as the pirates [[Death - Legends|killed]] much of the crew, including the ship's commander, and stole their cargo as well as the [[Kaerobani's holocron|holocron]]. To retrieve the [[Holocron - Legends|holocron]], Jade sneaked aboard the [[EF76 Nebulon-B escort frigate - Legends|Nebulon-B frigate]] through the docking tube and stowed away with the pirates to their [[Orbiting Ship Yards|orbiting shipyards]] over their [[Kaerobani's base|base]] on the planet [[Rathalay]]. The corvette was left damaged in realspace after the pirates' ships jumped away, however Jade later recovered the artifact and returned it to the New Republic.[^MOTS-1]
+Unfortunately, Jade's efforts were not enough as the pirates [[Death - Legends|killed]] much of the crew, including the ship's [[Commander - Legends|commander]], and stole their cargo as well as the [[Kaerobani's holocron|holocron]]. To retrieve the [[Holocron - Legends|holocron]], Jade sneaked aboard the [[EF76 Nebulon-B escort frigate - Legends|Nebulon-B frigate]] through the docking tube and stowed away with the pirates to their [[Orbiting Ship Yards|orbiting shipyards]] over their [[Kaerobani's base|base]] on the planet [[Rathalay]]. The corvette was left damaged in realspace after the pirates' ships jumped away, however Jade later recovered the artifact and returned it to the New Republic.[^MOTS-1]
 
 ## Commanders and crew
 
@@ -95,7 +98,7 @@ Unfortunately, Jade's efforts were not enough as the pirates [[Death - Legends|k
 > ―Mara Jade, to the corvette's deceased commander
 >
 
-The corvette was helmed by a New Republic commander. They led its onboard [[Officer - Legends|officers]], [[New Republic soldier - Legends|soldiers]], and escort [[New Republic pilot - Legends|pilots]].[^MOTS-1]
+The corvette was helmed by a New Republic commander. They led its onboard [[Officer - Legends|officers]], [[New Republic soldier - Legends|soldiers]], and escort [[New Republic pilot - Legends|pilots]]. Additionally, [[Astromech droid - Legends|astromechs]] and a [[Medical droid - Legends|medical droid]] supported the other personnel.[^MOTS-1]
 
 ## Behind the scenes
 

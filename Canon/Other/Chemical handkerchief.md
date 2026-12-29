@@ -1,11 +1,12 @@
 ---
 title: "Chemical handkerchief"
 source: "https://starwars.fandom.com/wiki/Chemical_handkerchief"
-revision: 15910846
-archived: 2026-12-27
+revision: 15911430
+archived: 2026-12-29
 categories:
   - "[[Category - Apparel and fashion]]"
   - "[[Category - Canon articles]]"
+  - "[[Category - Chemical weaponry]]"
 continuity: "Canon"
 tags:
   - fandom/starwars

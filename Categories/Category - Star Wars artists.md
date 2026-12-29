@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (197)
+## Pages in this category (199)
 
 - [[A. J. Kimball]]
 - [[Adam Devaney]]
@@ -89,6 +89,7 @@ In other languages
 - [[David Nguyen]]
 - [[David Roark]]
 - [[Deborah Colvin Borgo]]
+- [[Derek Hocking]]
 - [[Dominic Tuohy]]
 - [[Dorthea Taylor]]
 - [[Douglas Chaffee]]
@@ -202,6 +203,7 @@ In other languages
 - [[Shane Clester]]
 - [[Shane Molina]]
 - [[Shiori Tani]]
+- [[Simon Olney]]
 - [[Sonja Morris]]
 - [[Spyros Tsiounis]]
 - [[Stan Shaw]]

@@ -27,7 +27,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (437)
+## Pages in this category (438)
 
 - [[Achonnko]]
 - [[Anarra]]
@@ -398,6 +398,7 @@ In other languages
 - [[Unidentified Wookiee bartender]]
 - [[Unidentified Wookiee bounty hunter (Jabba's Palace)]]
 - [[Unidentified Wookiee Citizen Guard]]
+- [[Unidentified Wookiee Elder]]
 - [[Unidentified Wookiee guard (Zaalbar)]]
 - [[Unidentified Wookiee Jedi]]
 - [[Unidentified Wookiee mercenary]]

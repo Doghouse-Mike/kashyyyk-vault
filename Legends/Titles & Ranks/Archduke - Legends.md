@@ -3,8 +3,8 @@ title: "Archduke/Legends"
 aliases:
   - "Archduke/Legends"
 source: "https://starwars.fandom.com/wiki/Archduke/Legends"
-revision: 15756282
-archived: 2026-12-02
+revision: 15912318
+archived: 2026-12-29
 categories:
   - "[[Category - Geonosian culture]]"
   - "[[Category - Legends articles]]"
@@ -37,7 +37,7 @@ Archduke Poggle the Lesser during the [[Clone Wars - Legends|Clone Wars]]
 - *[[Alien Encounters]]*
 - *[[Geonosis and the Outer Rim Worlds]]*
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
-- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]]
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] A Galaxy Far, Far Away — Geonosian Combat Zone: Execution Arena
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Unknown Soldier - The Story of General Grievous|Unknown Soldier: The Story of General Grievous]]" — [[Star Wars Insider 86|*Star Wars Insider* 86]]
@@ -69,4 +69,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Arkkiherttua/Legends)
 
 - Related categories:
-- Nobility
+- [[Category - Nobility|Nobility]]

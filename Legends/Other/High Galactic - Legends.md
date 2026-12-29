@@ -9,8 +9,8 @@ aliases:
   - "Latin alphabet"
   - "Roman alphabet"
 source: "https://starwars.fandom.com/wiki/High_Galactic/Legends"
-revision: 15905370
-archived: 2026-12-21
+revision: 15911832
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Scripts of Galactic Basic Standard]]"
@@ -150,6 +150,7 @@ A [[Sienar Fleet Systems - Legends|Sienar Fleet Systems]] transport decorated wi
 - The [[Imperial I-class Star Destroyer - Legends|*Imperial I*-class Star Destroyer]] *[[Gnisnal]]* had corridors named Q and R.[^BTS-30]
 - [[C-beam|C-beams]]
 - The display in a [[Unidentified Flarestar-class attack shuttle (Barb Mentir) - Legends|*Flarestar*-class attack shuttle]] flown by [[Barb Mentir - Legends|Barb Mentir]] contained High Galactic letters.
+- A Sith master recorded a message to acolytes instructing them that to activate an ancient sequencer in the [[Temple of the Ancients]] one should walk over its panels in an "H" shape. [^KOTOR-31]
 
 ## Behind the scenes
 
@@ -175,11 +176,11 @@ The Latin alphabet has appeared in several instances of the [[Original trilogy|o
 
 However, in the way that Galactic Basic *is* English, Roman letters were seen in some in-universe inscriptions (such as the Jedi Code) or emblems, like that of the [[Jedi Order - Legends|Jedi Order]]. The text seen on [[Viewscreen - Legends|viewscreens]] in *[[The Star Wars Holiday Special]]* is in Roman, rather than Aurebesh, due to the fact that Aurebesh had yet to be invented at the time in the real world. Aurebesh was introduced later, in [[Star Wars - Episode V The Empire Strikes Back|*The Empire Strikes Back*]] (when R2-D2's conversation with Luke Skywalker in the [[T-65 X-wing starfighter - Legends|X-wing]] on the way to [[Dagobah - Legends|Dagobah]] is translated on the ship's dashboard readout).
 
-In [[Star Wars - The Clone Wars|*The Clone Wars*]] episode "[[The Gungan General]]," a display in [[Barb Mentir - Legends|Barb Mentir's]] [[Flarestar-class attack shuttle - Legends|*Flarestar*-class attack shuttle]] shows High Galactic letters; it says "WHATEVER 123467-RR."[^The-Gungan-General-32]
+In [[Star Wars - The Clone Wars|*The Clone Wars*]] episode "[[The Gungan General]]," a display in [[Barb Mentir - Legends|Barb Mentir's]] [[Flarestar-class attack shuttle - Legends|*Flarestar*-class attack shuttle]] shows High Galactic letters; it says "WHATEVER 123467-RR."[^The-Gungan-General-33]
 
-A [[Datapad - Legends|datapad]] utilized by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] in *The Clone Wars* episode "[[Voyage of Temptation]]" says "ATTE RULEZ SOME TEXT" in mirrored Aurebesh; however, the second E is written in High Galactic and is *not* mirrored.[^Voyage-of-Temptation-33]
+A [[Datapad - Legends|datapad]] utilized by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] in *The Clone Wars* episode "[[Voyage of Temptation]]" says "ATTE RULEZ SOME TEXT" in mirrored Aurebesh; however, the second E is written in High Galactic and is *not* mirrored.[^Voyage-of-Temptation-34]
 
-According to the episode guide for *The Clone Wars* episode "[[Senate Murders]]," the label on the bottle of [[Wine - Legends|wine]] from [[Naboo - Legends|Naboo]] features High Galactic characters on the label. It read "[[Domaine de la Maison sur le Lac - Legends|Domaine de la Maison sur le Lac]]: Produce of Naboo." However, the writing is too small to be read in the final episode.[^Senate-Murders-Guide-34]
+According to the episode guide for *The Clone Wars* episode "[[Senate Murders]]," the label on the bottle of [[Wine - Legends|wine]] from [[Naboo - Legends|Naboo]] features High Galactic characters on the label. It read "[[Domaine de la Maison sur le Lac - Legends|Domaine de la Maison sur le Lac]]: Produce of Naboo." However, the writing is too small to be read in the final episode.[^Senate-Murders-Guide-35]
 
 Some instances show both Roman and Aurebesh alongside each other (such as the [[Corporate Sector Authority - Legends|Corporate Sector Authority]] logo), showing that the two coexisted. Various starfighters (X-wing, [[BTL Y-wing starfighter - Legends|Y-wing]], [[RZ-1 A-wing interceptor - Legends|A-wing]], etc.) were named for characters from the Roman alphabet, as the shapes of these craft do not match the shapes of the corresponding letters in Aurebesh. Other craft were named after letters in the Aurebesh alphabet ([[Aurek-class tactical strikefighter|*Aurek*-class tactical strikefighter]]) or [[Tionese - Legends|Tionese]] (which corresponds to the real-world [Greek alphabet](https://en.wikipedia.org/wiki/Greek_alphabet) ) ([[Lambda-class T-4a shuttle - Legends|*Lambda*-class T-4a shuttle]]).
 
@@ -191,7 +192,7 @@ The [[Tokyo Disneyland]] queue videos for both [[Star Tours - Legends|Star Tours
 
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
-- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]" (Too small to be read in the final episode)[^Senate-Murders-Guide-34]
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]" (Too small to be read in the final episode)[^Senate-Murders-Guide-35]
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Swoop Gangs]]" — [[Star Wars Adventure Journal 6|*Star Wars Adventure Journal* 6]] (reprinted in *[[Classic Adventures - Volume Four — The Best of the Journal|Classic Adventures: Volume Four — The Best of the Journal]]*)
@@ -244,10 +245,11 @@ The [[Tokyo Disneyland]] queue videos for both [[Star Tours - Legends|Star Tours
 [^JRN12-28]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[Shape-shifters]]" — [[Star Wars Adventure Journal 12|*Star Wars Adventure Journal* 12]]
 [^JRN3-29]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[The Pentastar Alignment]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]]
 [^BTS-30]: *[[Before the Storm]]*
-[^SWI90-31]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars Q&A|Ask the Master]]" — [[Star Wars Insider 90|*Star Wars Insider* 90]]
-[^The-Gungan-General-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"
-[^Voyage-of-Temptation-33]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
-[^Senate-Murders-Guide-34]: [*The Clone Wars* Episode Guide: Senate Murders](https://web.archive.org/web/20110621111732/https://www.starwars.com/theclonewars/guide/episode215.html) on [[StarWars.com]]: "Though too small to read, the bottle that the Senators drink from has a label that reads "Domaine de la Maison sur le Lac: Produce of Naboo.""  ([original site](https://www.starwars.com/theclonewars/guide/episode215.html) is defunct) |
+[^KOTOR-31]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
+[^SWI90-32]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars Q&A|Ask the Master]]" — [[Star Wars Insider 90|*Star Wars Insider* 90]]
+[^The-Gungan-General-33]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Gungan General]]"
+[^Voyage-of-Temptation-34]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Voyage of Temptation]]"
+[^Senate-Murders-Guide-35]: [*The Clone Wars* Episode Guide: Senate Murders](https://web.archive.org/web/20110621111732/https://www.starwars.com/theclonewars/guide/episode215.html) on [[StarWars.com]]: "Though too small to read, the bottle that the Senators drink from has a label that reads "Domaine de la Maison sur le Lac: Produce of Naboo.""  ([original site](https://www.starwars.com/theclonewars/guide/episode215.html) is defunct) |
 | --- |
 
 In other languages

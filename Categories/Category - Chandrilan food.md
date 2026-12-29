@@ -20,13 +20,14 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[Balmgruyt]]
 - [[Chandrilan Blue '439]]
 - [[Chandrilan brandy]]
 - [[Chandrilan brandy - Legends|Chandrilan brandy/Legends]]
 - [[Chandrilan Cheese Board]]
+- [[Chandrilan cocktail]]
 - [[Chandrilan grappaberry]]
 - [[Chandrilan hors d'oeuvres]]
 - [[Chandrilan raava]]

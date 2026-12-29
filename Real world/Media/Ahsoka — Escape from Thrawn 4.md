@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 4"
 aliases:
   - "Ahsoka - Escape from Thrawn 4"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_4"
-revision: 15909953
-archived: 2026-12-27
+revision: 15912779
+archived: 2026-12-29
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Future comics]]"
@@ -25,7 +25,7 @@ tags:
 > | **Chronological information** | |
 > | Timeline | [[9 ABY]][^Date-2] |
 > | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]*[^SW-com-1] |
-> | Issue number | 4[^SW-com-1] |
+> | Issue number | 4 of 5[^SW-com-1] |
 > | Preceded by | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] |
 > | Followed by | [[Ahsoka — Escape from Thrawn 5\|*Ahsoka — Escape from Thrawn* 5]] |
 

@@ -5,8 +5,8 @@ aliases:
   - "Lambda-class"
   - "Lambda-class shuttle"
 source: "https://starwars.fandom.com/wiki/Lambda-class_T-4a_shuttle"
-revision: 15891574
-archived: 2026-12-21
+revision: 15911217
+archived: 2026-12-29
 categories:
   - "[[Category - Abecederian line]]"
   - "[[Category - Canon articles]]"

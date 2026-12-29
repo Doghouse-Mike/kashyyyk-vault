@@ -1,8 +1,8 @@
 ---
 title: "Grand Galactic Tour"
 source: "https://starwars.fandom.com/wiki/Grand_Galactic_Tour"
-revision: 15825829
-archived: 2026-12-02
+revision: 15912046
+archived: 2026-12-29
 categories:
   - "[[Category - Galaxy Tours]]"
   - "[[Category - Legends articles]]"
@@ -30,7 +30,7 @@ The second stop was at [[Endor - Legends|Endor]]. The guests were given the opti
 
 ## Bespin
 
-The third stop was at [[Bespin - Legends|Bespin]] and [[Cloud City - Legends|Cloud City]]. Guests had a private suite awaiting them in the cityscape. Activities during this time included evenings of gourmet dining, dancing, and games of chance at Cloud City's various nightspots, as well as [[Para-wing glider|para-wing gliding]] or skysailing the [[Tibanna - Legends|Tibanna]] gas thermals. In additon, guests could also take a [[Cloud car - Legends|Cloud City car]] to observe the gas clouds directly, and even watch the Bespin sunset.[^RPG-1]
+The third stop was at [[Bespin - Legends|Bespin]] and [[Cloud City - Legends|Cloud City]]. Guests had a private suite awaiting them in the cityscape. Activities during this time included evenings of gourmet dining, dancing, and games of chance at Cloud City's various nightspots, as well as [[Para-wing glider - Legends|para-wing gliding]] or skysailing the [[Tibanna - Legends|Tibanna]] gas thermals. In additon, guests could also take a [[Cloud car - Legends|Cloud City car]] to observe the gas clouds directly, and even watch the Bespin sunset.[^RPG-1]
 
 ## Imperial City
 

@@ -3,8 +3,8 @@ title: "IG-series"
 aliases:
   - "IG"
 source: "https://starwars.fandom.com/wiki/IG-series"
-revision: 15906297
-archived: 2026-12-21
+revision: 15911883
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid lines]]"
@@ -27,6 +27,7 @@ affiliation:
   - "[[Mandalorian]]"
   - "[[Clan Mudhorn]]"
 model:
+  - "[[IG-series assassin droid]]"
   - "[[IG-86 sentinel droid]]"
   - "[[IG-88 assassin droid]]"
   - "[[IG-100 MagnaGuard]]"
@@ -49,7 +50,7 @@ tags:
 > | **Production information** | |
 > | Creator | [[Project Phlutdroid]][^MandoVG-1] |
 > | Manufacturer | [[Holowan Laboratories]][^Ultimate-Star-Wars-2] |
-> | Model | • [[IG-86 sentinel droid]][^Build-R2-D2-57-3]<br>• [[IG-88 assassin droid]][^Character-enyclopedia-4]<br>• [[IG-100 MagnaGuard]][^Character-enyclopedia-4]<br>• [[IG-RM bodyguard and enforcer droid]][^Build-R2-D2-57-3]<br>• [[IG lancer droid]][^Rise-5] |
+> | Model | • [[IG-series assassin droid]]<br>• [[IG-86 sentinel droid]][^Build-R2-D2-57-3]<br>• [[IG-88 assassin droid]][^Character-enyclopedia-4]<br>• [[IG-100 MagnaGuard]][^Character-enyclopedia-4]<br>• [[IG-RM bodyguard and enforcer droid]][^Build-R2-D2-57-3]<br>• [[IG lancer droid]][^Rise-5] |
 > | Class | • [[Assassin droid]][^IG-11-DB-6]<br>• [[Security droid\|Bodyguard droid]][^Character-enyclopedia-4] |
 > | Degree | [[Class four droid\|Fourth]][^Visual-Encyclopedia-7] |
 > | **Chronological and political information** | |

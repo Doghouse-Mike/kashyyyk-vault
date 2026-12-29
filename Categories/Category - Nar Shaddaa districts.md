@@ -15,7 +15,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (32)
 
 - [[Champio Muni]]
 - [[Corellian Sector (Nar Shaddaa)]]
@@ -43,6 +43,7 @@ tags:
 - [[Refugee Sector]]
 - [[Sector 340-NJ]]
 - [[Shadow Town]]
+- [[Silure Sector]]
 - [[Systech Quarter]]
 - [[Ulwan Bacheetska]]
 - [[Upper Industrial Sector]]

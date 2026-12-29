@@ -7,8 +7,8 @@ aliases:
   - "Miracle of Yavin"
   - "The Battle of Yavin"
 source: "https://starwars.fandom.com/wiki/Battle_of_Yavin"
-revision: 15885450
-archived: 2026-12-21
+revision: 15911289
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in the Yavin system]]"
   - "[[Category - Battles of the Galactic Civil War]]"

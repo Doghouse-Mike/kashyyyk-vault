@@ -15,11 +15,12 @@ This category is for battles of [[Operation - Quick Strike|Operation: Quick Stri
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8)
+## Pages in this category (9)
 
 - [[Battle near Athega]]
 - [[Battle near the Ytha'ac Cluster]]
 - [[Battle of Elliirad]]
+- [[Battle of Elliirad - Canon|Battle of Elliirad/Canon]]
 - [[Battle of Gaerboud IV]]
 - [[Battle of the Obran Cluster]]
 - [[Battle of Tortali IV]]

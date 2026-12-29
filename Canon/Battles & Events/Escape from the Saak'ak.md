@@ -1,8 +1,8 @@
 ---
 title: "Escape from the Saak'ak"
 source: "https://starwars.fandom.com/wiki/Escape_from_the_Saak'ak"
-revision: 15708428
-archived: 2026-12-02
+revision: 15911191
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 32 BBY]]"
   - "[[Category - Battles of the Invasion of Naboo]]"
@@ -39,13 +39,19 @@ Gunray was terrified and contact Sidious in response. The Sith Lord ordered Gunr
 
 ## Prelude
 
+### A crisis unfolds
+
+To fulfill the [[Standard century|centuries]]-old [[Sith]] [[Grand Plan]], the [[Sith Lord]] [[Darth Sidious]] gained the influence of the leadership of the [[Trade Federation]], which included the [[Neimoidian]] [[Viceroy of the Trade Federation|Viceroy]] [[Nute Gunray]].[^TPM-2] Following the passage in the [[Galactic Senate|Congress of the Republic]] of [[Prop 31-814D]], which made [[Free Trade Zone|Free Trade Zones]] eligible for taxation, the Trade Federation began a [[Blockade|blockade]] of the [[Planet|planet]] [[Naboo]] at Sidious's behest.[^Card-5] Naboo was the [[Homeworld|homeworld]] of Sidious, who represented it as a [[Senator|senator]] in his public persona of Sheev Palpatine.[^Tarkin-6] The blockade involved a series of [[Lucrehulk-class battleship|*Lucrehulk*-class Battleships]] positioned in [[Orbit|orbit]] around the planet[^Everything-4] for a [[Standard week|week]],[^Battles-that-Changed-the-Galaxy-7] including the *[[Saak'ak]]*.[^Everything-4] The blockade caused the [[Naboo (people)|Naboo]] people to starve.[^Daultay-8]
+
+While the Senate endlessly debated on the alarming issue, [[Supreme Chancellor]] of the [[Galactic Republic]] [[Finis Valorum]] secretly sent two [[Jedi]], [[Jedi Master]] [[Qui-Gon Jinn]] and his [[Padawan]] [[Obi-Wan Kenobi]] as [[Ambassador|ambassadors]] to resolve the blockade.[^TPM-2] The Jedi Order's decision to investigate was informed by the warnings raised by [[Jedi Master]] [[Adi Gallia]], an astute observer and member of the [[Jedi High Council]] who had noticed the Federation's enterprises in the [[Naboo system]]. Gallia considered these enterprises to be suspicious[^WomenNew-9] and had been the first to notice the situation on Naboo itself.[^Pocket-10] The Federation was not made aware that the ambassadors coming to Naboo would be [[Jedi Knight|Jedi Knights]].[^TPM-2]
+
+### Arrival over Naboo
+
 > "*With all due respect, the ambassadors of the Supreme Chancellor wish to board immediately."\
 > "Yes, of course. As you know our blockade is perfectly legal, and we'd be happy to receive the ambassadors.*"
 >
 > ―Captain Maoi Madakor transmitting to Viceroy Nute Gunray
 >
-
-To fulfill the [[Standard century|centuries]]-old [[Sith]] [[Grand Plan]], the [[Sith Lord]] [[Darth Sidious]] gained the influence of the leadership of the [[Trade Federation]], which included the [[Neimoidian]] [[Viceroy of the Trade Federation|Viceroy]] [[Nute Gunray]].[^TPM-2] Following the passage in the [[Galactic Senate|Congress of the Republic]] of [[Prop 31-814D]], which made [[Free Trade Zone|Free Trade Zones]] eligible for taxation, the Trade Federation began a [[Blockade|blockade]] of the [[Planet|planet]] [[Naboo]] at Sidious's behest.[^Card-5] Naboo was the [[Homeworld|homeworld]] of Sidious, who represented it as a [[Senator|senator]] in his public persona of Sheev Palpatine.[^Tarkin-6] The blockade involved a series of [[Lucrehulk-class battleship|*Lucrehulk*-class Battleships]] positioned in [[Orbit|orbit]] around the planet[^Everything-4] for a [[Standard week|week]],[^Battles-that-Changed-the-Galaxy-7] including the *[[Saak'ak]]*.[^Everything-4] The blockade caused the [[Naboo (people)|Naboo]] people to starve.[^Daultay-8] While the Senate endlessly debated on the alarming issue, [[Supreme Chancellor]] of the [[Galactic Republic]] [[Finis Valorum]] secretly sent two [[Jedi]], [[Jedi Master]] [[Qui-Gon Jinn]] and his [[Padawan]] [[Obi-Wan Kenobi]] as [[Ambassador|ambassadors]] to resolve the blockade.[^TPM-2]
 
 ![The Radiant VII docked inside the Saak'ak|300](https://static.wikia.nocookie.net/starwars/images/8/8e/Radiant_VII_docked.png/revision/latest/scale-to-width-down/800)
 
@@ -54,7 +60,7 @@ To fulfill the [[Standard century|centuries]]-old [[Sith]] [[Grand Plan]], the [
 
 The *Radiant VII* docked inside the *Saak'ak*
 
-Jinn and Kenobi traveled to the [[Naboo system]][^TPM-2] aboard the *[[Radiant VII]]*, a [[Consular-class light cruiser|*Consular*-class space cruiser]],[^Star-Wars-Complete-Vehicles-2018--9] which was [[Pilot|piloted]] by [[Judicial Forces]] [[Captain]] [[Maoi Madakor]][^Everything-4] and [[Antidar Williams]].[^Antidar-10] Once in the system, Jinn asked Madakor to inform Gunray that they wished to board immediately, which Gunray agreed to over a transmission, in which he also claimed that the blockade was legal and that the Trade Federation was willing to negotiate. Jinn and Kenobi disembarked the *Radiant VII* and where greeted by the [[Protocol droid|protocol droid]] [[TC-14]], who led the Jedi to a meeting room. The droid instructed them to wait and make themselves comfortable before leaving to retrieve her masters. Now alone, Kenobi discussed an unpleasant feeling he had, an elusive feeling unrelated to their mission. Jinn asked his Padawan to focus on the present and avoid focusing on his anxieties. They also discussed how Gunray would respond to Valorum's demands for peace, with Jinn assuming that the cowardly nature of the Trade Federation would lead to short negotiations.[^TPM-2]
+Jinn and Kenobi traveled to the Naboo system[^TPM-2] aboard the *[[Radiant VII]]*, a [[Consular-class light cruiser|*Consular*-class space cruiser]],[^Star-Wars-Complete-Vehicles-2018--11] which was [[Pilot|piloted]] by [[Judicial Forces]] [[Captain]] [[Maoi Madakor]][^Everything-4] and [[Antidar Williams]].[^Antidar-12] Once in the system, Jinn asked Madakor to inform Gunray that they wished to board immediately, which Gunray agreed to over a transmission, in which he also claimed that the blockade was legal and that the Trade Federation was willing to negotiate. Jinn and Kenobi disembarked the *Radiant VII* and where greeted by the [[Protocol droid|protocol droid]] [[TC-14]], who led the Jedi to a meeting room. The droid instructed them to wait and make themselves comfortable before leaving to retrieve her masters. Now alone, Kenobi discussed an unpleasant feeling he had, an elusive feeling unrelated to their mission. Jinn asked his Padawan to focus on the present and avoid focusing on his anxieties. They also discussed how Gunray would respond to Valorum's demands for peace, with Jinn assuming that the cowardly nature of the Trade Federation would lead to short negotiations.[^TPM-2]
 
 Meanwhile, TC-14 informed Gunray and Trade Federation captain [[Daultay Dofine]] that the Republic's ambassadors were [[Jedi Knight|Jedi Knights]]. Dofine was terrified and refused Gunray's instruction to distract them, sending TC-14 back to the meeting room instead. The protocol droid provided refreshments to the Jedi, at which point Jinn sensed through [[The Force|the Force]] that there was an unusual amount of fear present for a small trade dispute. Gunray contacted Sidious via [[Hologram|hologram]], where Dofine immediately claimed that the plan had failed due to the involvement of the Jedi. Sidious ordered Gunray to keep the "stunted slime" out of his sight, and stated that the Jedi's involvement meant they had to accelerate their plans and begin the [[Invasion of Naboo|landing]] on Naboo. The Sith also assured Gunray that he would make alterations to ensure the invasion was legal. Gunray inquired what was to be done with the Jedi, and Sidious ordered their [[Death|execution]].[^TPM-2]
 
@@ -121,8 +127,7 @@ The escape from the *Saak'ak* first appeared as the opening action scene in the 
 ## Sources
 
 - *[[Star Wars - A Galaxy at War|Star Wars: A Galaxy at War]]*
-
-   [Supreme Chancellor Valorum](https://web.archive.org/web/20140112073558/http://starwars.com/explore/encyclopedia/characters/valorum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/valorum) is defunct)
+- [Supreme Chancellor Valorum](https://web.archive.org/web/20140112073558/http://starwars.com/explore/encyclopedia/characters/valorum) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/valorum) is defunct)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 - *[[Star Wars By the Numbers]]*: [Every Droid in Star Wars](https://web.archive.org/web/20191003221920/https://www.youtube.com/watch?v=UQg6aX7lqTA) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=UQg6aX7lqTA) is obsolete) (Picture only)
@@ -145,9 +150,11 @@ The escape from the *Saak'ak* first appeared as the opening action scene in the 
 [^Card-5]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Lott Dod - Senator](https://starwarscardtrader.fandom.com/wiki/Lott_Dod_-_Senator_-_Base_Series_1)
 [^Tarkin-6]: [[Tarkin (novel)|*Tarkin*]]
 [^Battles-that-Changed-the-Galaxy-7]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
-[^Daultay-8]:  [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
-[^Star-Wars-Complete-Vehicles-2018--9]: [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
-[^Antidar-10]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Antidar Williams](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★))
+[^Daultay-8]: [Daultay Dofine](https://web.archive.org/web/20131223012132/http://starwars.com/explore/encyclopedia/characters/daultaydofine) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/daultaydofine) is defunct)
+[^WomenNew-9]: *[[Star Wars - Women of the Galaxy - Updated and Expanded|Star Wars: Women of the Galaxy: Updated and Expanded]]*
+[^Pocket-10]: *[[Star Wars - Jedi Pocket Expert|Star Wars: Jedi Pocket Expert]]*
+[^Star-Wars-Complete-Vehicles-2018--11]: [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
+[^Antidar-12]: *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: [Antidar Williams](https://starwars-force-collection.fandom.com/wiki/Complete_List_of_Cards#.E2.9C.AE_Cards) (★))
 
 | Invasion of Naboo · Galactic timeline · Previous: · Skirmish on the moon of Drazkel · Concurrent: · Open-Closed War · Next: · Separatist Crisis · Conflicts of the Naboo Crisis · Saak'ak · · · Theed · · · Tatooine · · · Otoh Langua · · · Otoh Gunga · · · Naboo · Related topics and articles · Boss Meetup · · · Eriadu Conference · · · Galactic Republic · · · Jedi Order · · · Judicial Forces · · · Prop 31-814D · · · Sith · · · Supreme Chancellor election · · · Trade Federation | | |
 | --- | --- | --- |

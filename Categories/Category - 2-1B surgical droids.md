@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (33)
 
 - [[2-1B]]
 - [[2-1B Delta]]
@@ -39,6 +39,7 @@ In other languages
 - [[G12-4J]]
 - [[G2-1B7]]
 - [[J-45]]
+- [[M1-DY]]
 - [[MHD-19]]
 - [[MHD-19 - Legends|MHD-19/Legends]]
 - [[TB-2]]

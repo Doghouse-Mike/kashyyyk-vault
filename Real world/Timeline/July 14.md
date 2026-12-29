@@ -3,8 +3,8 @@ title: "July 14"
 aliases:
   - "Jul 14"
 source: "https://starwars.fandom.com/wiki/July_14"
-revision: 15611509
-archived: 2026-12-02
+revision: 15912232
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,6 +16,7 @@ tags:
 - [[1978]] – [[Kristy Wright]] is born.
 - [[1985]] – [[Phoebe Waller-Bridge]] is born.
 - [[1997]] – *[[Secrets of the Sisar Run]]* published.
+- [[1999]] – [[Star Wars - Das offizielle Magazin 14|*Star Wars - Das offizielle Magazin* 14]] published.[^Date-1]
 - [[2000]] – [[Star Wars Insider 50|*Star Wars Insider* 50]] released for subscribers.
 - [[2004]] – [[Empire 22|*Empire* 22]] published.
 - [[2010]] – [[Alan Hume]] dies.
@@ -24,6 +25,10 @@ tags:
 - [[2022]] – [[Star Wars - Hyperspace Lounge|*Star Wars*: Hyperspace Lounge]] opened.
 - [[2026]] – *[[Star Wars - The High Republic Adventures — The Complete Phase III Part 2|Star Wars: The High Republic Adventures — The Complete Phase III Part 2]]* published.
 - 2026 – *[[Star Wars Visions - Tsukumo|Star Wars Visions: Tsukumo]]* published.
+
+## Notes and references
+
+[^Date-1]: [*Offizielles Star Wars Magazin* #14](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-14) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-14))
 
 ## External links
 

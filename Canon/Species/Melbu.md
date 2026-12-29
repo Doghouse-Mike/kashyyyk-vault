@@ -1,8 +1,8 @@
 ---
 title: "Melbu"
 source: "https://starwars.fandom.com/wiki/Melbu"
-revision: 15713802
-archived: 2026-12-02
+revision: 15912287
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -26,7 +26,7 @@ tags:
 > | Eye color | Orange[^The-Official-Guide-1] |
 > | Distinctions | Respirator horns[^The-Official-Guide-1] connected to [[Breath mask\|breathing mask]][^Solo-2] |
 
-The **Melbu** were a [[Sentience|sentient]] [[Species|species]] that existed in [[The galaxy|the galaxy]]. They were distinguished by their respirator horns, which were connected to a [[Breath mask|breathing mask]] worn on the mouth and their bright orange eyes. [[Auromae Iselo]], a member of the [[Cloud-Riders]], was a Melbu.
+The **Melbu** were a [[Sentience|sentient]] [[Species|species]] that existed in [[The galaxy|the galaxy]]. They were distinguished by their respirator horns, which were often connected to a [[Breath mask|breathing mask]] worn on the mouth and their bright orange eyes. [[Auromae Iselo]], a member of the [[Cloud-Riders]], was a Melbu.
 
 ## Biology and appearance
 
@@ -139,4 +139,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Melbu)
 
 - Related categories:
-- Melbu
+- [[Category - Melbu|Melbu]]

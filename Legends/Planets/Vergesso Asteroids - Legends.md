@@ -4,8 +4,8 @@ aliases:
   - "Vergesso Asteroids/Legends"
   - "Vergesso Asteroid Field"
 source: "https://starwars.fandom.com/wiki/Vergesso_Asteroids/Legends"
-revision: 15778745
-archived: 2026-12-02
+revision: 15912620
+archived: 2026-12-29
 categories:
   - "[[Category - Asteroid fields in the Outer Rim Territories]]"
   - "[[Category - Legends articles]]"
@@ -61,7 +61,7 @@ tags:
 **Other version:** [[Vergesso Asteroids|Canon]]
 
 > [!infobox|planet] Vergesso Asteroids
-> ![Vergesso-ast|250](https://static.wikia.nocookie.net/starwars/images/f/f7/Vergesso-ast.jpg/revision/latest/scale-to-width-down/800)
+> ![Vergesso Asteroids|250](https://static.wikia.nocookie.net/starwars/images/c/cd/Vergesso_Asteroids.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -105,28 +105,17 @@ Some time before the [[Battle of Endor - Legends|Battle of Endor]] the [[Galacti
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
 - *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+- "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]*
 - [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- [[Star Wars - Shadows of the Empire Ertl minicomic|*Star Wars: Shadows of the Empire* Ertl minicomic]]
+- [[Shadows of the Empire 3|*Shadows of the Empire* 3]]
+- "[[Will the Last Person Leaving Vergesso Turn Off the Lights_|Will the Last Person Leaving Vergesso Turn Off the Lights?]]" — *[[Shadows of the Empire Planets Guide]]*
+- [[Shadows of the Empire 4|*Shadows of the Empire* 4]]
 
 ## Sources
 
-- *[[The Secrets of Star Wars - Shadows of the Empire|The Secrets of Star Wars: Shadows of the Empire]]*
-- *[[Shadows of the Empire Sourcebook]]*
-- [[1996 Topps Star Wars - Shadows of the Empire|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Vader Destroys the Rebel Base](https://www.rebelscum.com/photo.asp?image=/sote/soteTC029.jpg)  ([backup link](https://web.archive.org/web/20161010083954/https://www.rebelscum.com/photo.asp?image=/sote/soteTC029.jpg))
-- *[[Shadows of the Empire Planets Guide]]*
-- *[[Star Wars - The Art of the Brothers Hildebrandt|Star Wars: The Art of the Brothers Hildebrandt]]*
-- *[[Platt's Smugglers Guide]]*
-- *[[The Essential Guide to Planets and Moons]]*
-- *[[Anakin Skywalker - The Story of Darth Vader|Anakin Skywalker: The Story of Darth Vader]]*
-- [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
-- [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
-- *[[Ultimate Adversaries]]*
-- [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
-- [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
-- *[[The Complete Star Wars Encyclopedia]]*
-- *[[The Essential Reader's Companion]]*
-- [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
-- *[[Strongholds of Resistance]]*
+| - *[[The Secrets of Star Wars - Shadows of the Empire\|The Secrets of Star Wars: Shadows of the Empire]]* - *[[Shadows of the Empire Sourcebook]]* (First pictured) (First identified as Vergesso Asteroid Field) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Vader Destroys the Rebel Base](https://www.rebelscum.com/photo.asp?image=/sote/soteTC029.jpg)  ([backup link](https://web.archive.org/web/20161010083954/https://www.rebelscum.com/photo.asp?image=/sote/soteTC029.jpg)) - *[[Shadows of the Empire Planets Guide]]* - *[[Star Wars - The Art of the Brothers Hildebrandt\|Star Wars: The Art of the Brothers Hildebrandt]]* - *[[Platt's Smugglers Guide]]* - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* - *[[Anakin Skywalker - The Story of Darth Vader\|Anakin Skywalker: The Story of Darth Vader]]* - [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide\|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]] - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* (First identified as Vergesso belt) - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     Galaxy Map Poster — [[Star Wars Gamer 5\|*Star Wars Gamer* 5]] - [[The Official Star Wars Fact File 1\|*The Official Star Wars Fact File* 1]] Galaxy Map Poster - *[[Star Wars - Attack of the Clones - The Illustrated Companion\|Star Wars: Attack of the Clones: The Illustrated Companion]]* - *[[Star Wars Roleplaying Game Revised Core Rulebook]]* - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Making the Map]]" — [[Star Wars Insider 65\|*Star Wars Insider* 65]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     Galaxy Map Poster — [[Star Wars Insider 65\|*Star Wars Insider* 65]] - [[The Official Star Wars Fact File 56\|*The Official Star Wars Fact File* 56]] OUT 1-2: Outer Rim Worlds - [[The Official Star Wars Fact File 70\|*The Official Star Wars Fact File* 70]] XIZ 1-4: The Rise of Prince Xizor and Black Sun - "[[I, Jensaarai]]" — [[Polyhedron 157\|*Polyhedron* 157]] - [[The Official Star Wars Fact File 82\|*The Official Star Wars Fact File* 82]] XIZ 5-6: Prince Xizor - [[The Official Star Wars Fact File 125\|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field - *[[Ultimate Adversaries]]* - [[The Official Star Wars Fact File 139\|*The Official Star Wars Fact File* 139]] WOR 1-2: Worlds of the Clone Wars - [[Star Wars - Empire at War - Prima Official Game Guide\|*Star Wars: Empire at War*: Prima Official Game Guide]] - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide\|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]] - *[[The Complete Star Wars Encyclopedia]]* - *[[The Essential Atlas]]* - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)     [Endnotes for Star Wars: The Essential Atlas (part 5 of 5)](https://web.archive.org/web/20090902081545/https://blogs.starwars.com/danwallace/147) — [[Daniel Wallace]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs\|StarWars.com]]  ([original site](https://blogs.starwars.com/danwallace/147) is defunct) - [The Secret History and Continuing Adventures of *Star Wars: The Essential Atlas*](https://web.archive.org/web/20090902035640/https://www.starwars.com/vault/books/atlasbts20080831/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/atlasbts20080831/index.html) is defunct) - *[[The Essential Reader's Companion]]* - [[The Official Star Wars Fact File Part 21\|*The Official Star Wars Fact File Part* 21]] 3 ABY 37-40: The Rise of Prince Xizor - *[[Strongholds of Resistance]]* |
+| --- |
 
 ## Notes and references
 

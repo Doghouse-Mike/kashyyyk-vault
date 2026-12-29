@@ -3,11 +3,12 @@ title: "Vanster Enan"
 aliases:
   - "Vanster"
 source: "https://starwars.fandom.com/wiki/Vanster_Enan"
-revision: 15585640
-archived: 2026-12-03
+revision: 15912730
+archived: 2026-12-29
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Business owners and executives]]"
+  - "[[Category - Cularin residents]]"
   - "[[Category - Ithorians]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -20,12 +21,13 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Ithorian - Legends\|Ithorian]] |
+> | Species | [[Ithorian - Legends\|Ithorian]][^ACP-1] |
 > | Gender | [[Gender - Legends\|Male]] |
+> | Pronouns | He/him[^ACP-1] |
 > | **Family information** | |
 > | Sibling(s) | [[Belabeau Enan]] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Vanster Enan's Sop House]] |
+> | Affiliation(s) | [[Vanster Enan's Sop House]][^ACP-1] |
 
 > "*Folk drink more when they're happy than when they're worried. Tip better too.*"
 >

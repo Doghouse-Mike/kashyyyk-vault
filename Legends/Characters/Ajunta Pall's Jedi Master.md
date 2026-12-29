@@ -1,8 +1,8 @@
 ---
 title: "Ajunta Pall's Jedi Master"
 source: "https://starwars.fandom.com/wiki/Ajunta_Pall's_Jedi_Master"
-revision: 15501826
-archived: 2026-12-02
+revision: 15911729
+archived: 2026-12-29
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"
@@ -16,8 +16,8 @@ tags:
 > | | |
 > |---|---|
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Jedi Order - Legends\|Jedi Order]]<br>• [[Galactic Republic - Legends\|Galactic Republic]] |
-> | Apprentices | [[Ajunta Pall]] |
+> | Affiliation(s) | • [[Jedi Order - Legends\|Jedi Order]][^Star-Wars-Knights-of-the-Old-Republic-1]<br>• [[Galactic Republic - Legends\|Galactic Republic]][^Star-Wars-Knights-of-the-Old-Republic-1] |
+> | Apprentices | [[Ajunta Pall]][^Star-Wars-Knights-of-the-Old-Republic-1] |
 
 > "*If… if I could return. Oh, my Master… it has been… so long… and I regret so much…*"
 >

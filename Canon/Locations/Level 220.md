@@ -1,8 +1,8 @@
 ---
 title: "Level 220"
 source: "https://starwars.fandom.com/wiki/Level_220"
-revision: 15713023
-archived: 2026-12-02
+revision: 15912740
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nar Shaddaa locations]]"
@@ -18,7 +18,7 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Location | [[Nar Shaddaa]][^Smuggler-s-Guide-1] |
-> | Points of interest | [[Unidentified animal emporium\|unidentified animal emporium]][^Smuggler-s-Guide-1] |
+> | Points of interest | An [[Unidentified animal emporium\|animal emporium]][^Smuggler-s-Guide-1] |
 
 > "*Kicked around some old guy today and grabbed his stuff. He wasn't carrying much, bur got a little hard currency and a couple free-trade ingots, this logbook, and a customercard for that animal emporium on Level 220*"
 >

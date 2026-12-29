@@ -1,8 +1,8 @@
 ---
 title: "Cracken's Rebel Field Guide (sourcebook)"
 source: "https://starwars.fandom.com/wiki/Cracken's_Rebel_Field_Guide_(sourcebook)"
-revision: 15814946
-archived: 2026-12-02
+revision: 15912024
+archived: 2026-12-29
 categories:
   - "[[Category - 1991 releases]]"
   - "[[Category - Legends media]]"
@@ -149,7 +149,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Airspeeder - Legends\|Airspeeder]]   - [[Snowspeeder - Legends\|Snowspeeder]]   - [[T-16 skyhopper - Legends\|T-16 skyhopper]] (as T-16 Skyhopper) - [[Cloud car - Legends\|Cloud car]]   - [[Storm IV Twin-Pod cloud car - Legends\|Storm IV Twin-Pod cloud car]] (as Storm IV cloud car) - [[Death Star - Legends\|Death Star]] - [[Escape pod - Legends\|Escape pod]] - [[Explorer Submergible]] - [[Landspeeder - Legends\|Landspeeder]]   - [[XP-38 sport landspeeder]] (as XP-38 Landspeeder Ground Vehicle) - [[Para-wing glider]] (as Para-Wing Glider)   - [[R-444 Imperial Sky Swooper]] - Repulsorlift disk   - [[A14 Repulsorlift Disk]] - [[Boat - Legends\|Ship (aquatic)]] - [[Skiff - Legends\|Skiff]]   - [[Bantha-II cargo skiff - Legends\|Bantha-II cargo skiff]] (as Bantha II Cargo Skiff) - [[Speeder bike - Legends\|Speeder bike]]   - [[74-Z speeder bike - Legends\|74-Z speeder bike]] (as 74-Z Military Speeder Bike) - [[Starfighter - Legends\|Starfighter]]   - [[T-65 X-wing starfighter - Legends\|T-65 X-wing starfighter]]   - [[TIE - IN interceptor - Legends\|TIE/IN interceptor]]   - [[TIE - ln space superiority starfighter - Legends\|TIE/LN starfighter]] - [[Starship - Legends\|Starship]]   - [[Freighter - Legends\|Freighter]]   - [[Frigate - Legends\|Frigate]]   - [[Luxury liner - Legends\|Luxury liner]]   - [[Star Destroyer - Legends\|Star Destroyer]]   - [[Star Galleon-class frigate\|*Star Galleon*-class frigate]] (as Star Galleon)   - [[Strike-class medium cruiser\|*Strike*-class medium cruiser]] (as Strike-Class Medium Cruiser)   - [[Ton-Falk-class escort carrier\|*Ton-Falk*-class escort carrier]] (as Escort Carrier) |
+| - [[Airspeeder - Legends\|Airspeeder]]   - [[Snowspeeder - Legends\|Snowspeeder]]   - [[T-16 skyhopper - Legends\|T-16 skyhopper]] (as T-16 Skyhopper) - [[Cloud car - Legends\|Cloud car]]   - [[Storm IV Twin-Pod cloud car - Legends\|Storm IV Twin-Pod cloud car]] (as Storm IV cloud car) - [[Death Star - Legends\|Death Star]] - [[Escape pod - Legends\|Escape pod]] - [[Explorer Submergible]] - [[Landspeeder - Legends\|Landspeeder]]   - [[XP-38 sport landspeeder]] (as XP-38 Landspeeder Ground Vehicle) - [[Para-wing glider - Legends\|Para-wing glider]] (as Para-Wing Glider)   - [[R-444 Imperial Sky Swooper]] - Repulsorlift disk   - [[A14 Repulsorlift Disk]] - [[Boat - Legends\|Ship (aquatic)]] - [[Skiff - Legends\|Skiff]]   - [[Bantha-II cargo skiff - Legends\|Bantha-II cargo skiff]] (as Bantha II Cargo Skiff) - [[Speeder bike - Legends\|Speeder bike]]   - [[74-Z speeder bike - Legends\|74-Z speeder bike]] (as 74-Z Military Speeder Bike) - [[Starfighter - Legends\|Starfighter]]   - [[T-65 X-wing starfighter - Legends\|T-65 X-wing starfighter]]   - [[TIE - IN interceptor - Legends\|TIE/IN interceptor]]   - [[TIE - ln space superiority starfighter - Legends\|TIE/LN starfighter]] - [[Starship - Legends\|Starship]]   - [[Freighter - Legends\|Freighter]]   - [[Frigate - Legends\|Frigate]]   - [[Luxury liner - Legends\|Luxury liner]]   - [[Star Destroyer - Legends\|Star Destroyer]]   - [[Star Galleon-class frigate\|*Star Galleon*-class frigate]] (as Star Galleon)   - [[Strike-class medium cruiser\|*Strike*-class medium cruiser]] (as Strike-Class Medium Cruiser)   - [[Ton-Falk-class escort carrier\|*Ton-Falk*-class escort carrier]] (as Escort Carrier) |
 | --- |
 
 Weapons and technology

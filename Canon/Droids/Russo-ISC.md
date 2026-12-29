@@ -1,8 +1,8 @@
 ---
 title: "Russo-ISC"
 source: "https://starwars.fandom.com/wiki/Russo-ISC"
-revision: 15725996
-archived: 2026-12-03
+revision: 15912111
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Galactic Republic]]"
@@ -273,7 +273,7 @@ Like all SP-4 ISC units, Russo had an optics and scanning visor, which gave him 
 
 Character illustration of Russo-ISC by David Le Merrer.
 
-Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-5] the seventeenth episode of the [[The Clone Wars - Season Five|fifth season]] of the animated television series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, which premiered on [[February 9]], [[2013]].[^TCW-Ep-Guide-23] Russo was voiced by [[Dee Bradley Baker]],[^Sabotage-5] who also voiced all the clone troopers in the show.[^DBB-FCtQK-24] Russo's speech pattern, name, and habit of flipping his visor to punctuate his speech are all nods to [David Caruso's](https://en.wikipedia.org/wiki/David_Caruso) character [Horatio Caine](https://en.wikipedia.org/wiki/Horatio_Caine) from the crime drama series *[CSI Miami](https://en.wikipedia.org/wiki/CSI:_Miami)*.[^Sabotage-trivia-gallery-22] A character illustration of Russo by [[David Le Merrer]] was posted in the Concept Art Gallery for "Sabotage."[^Concept-Art-25]
+Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-5] the seventeenth episode of the [[The Clone Wars - Season Five|fifth season]] of the animated television series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, which premiered on [[February 9]], [[2013]].[^TCW-Ep-Guide-23] Russo was voiced by [[Dee Bradley Baker]],[^Sabotage-5] who also voiced all the clone troopers in the show.[^Baker-24] Russo's speech pattern, name, and habit of flipping his visor to punctuate his speech are all nods to [David Caruso's](https://en.wikipedia.org/wiki/David_Caruso) character [Horatio Caine](https://en.wikipedia.org/wiki/Horatio_Caine) from the crime drama series *[CSI Miami](https://en.wikipedia.org/wiki/CSI:_Miami)*.[^Sabotage-trivia-gallery-22] A character illustration of Russo by [[David Le Merrer]] was posted in the Concept Art Gallery for "Sabotage."[^Concept-Art-25]
 
 ## Appearances
 
@@ -283,10 +283,8 @@ Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-5] the 
 
 - ["Sabotage" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20130211004626/https://www.starwars.com/explore/the-clone-wars/ep517) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep517) is obsolete)
 - ["Sabotage" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sabotage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143800/https://www.starwars.com/series/clone-wars/sabotage-episode-guide))
-
-   [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
-
-   [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+- [Letta Turmond](https://web.archive.org/web/20131212113316/http://starwars.com/explore/encyclopedia/characters/letta-turmond) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/letta-turmond) is defunct)
+- [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 - [[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles
 - [[Star Wars - Build Your Own R2-D2 47|*Star Wars: Build Your Own R2-D2* 47]] [[Droid Directory|Droid Directory: Jedi Droids – Data Analysis Units]]
 - *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*
@@ -298,7 +296,7 @@ Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-5] the 
 
 ## Notes and references
 
-[^SWE-1]:  [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
+[^SWE-1]: [Russo-ISC](https://web.archive.org/web/20130913012121/http://starwars.com/explore/encyclopedia/characters/russo-isc) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/russo-isc) is defunct)
 [^Join-the-Battle-2]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Russo-ISC-3]: [Russo-ISC](https://www.starwars.com/databank/russo-isc) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051813/https://www.starwars.com/databank/russo-isc))
 [^ForensicsDroid-4]: ["Sabotage" Episode Gallery](https://www.starwars.com/series/clone-wars/sabotage-episode-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200221143747/https://www.starwars.com/series/clone-wars/sabotage-episode-gallery)) (Slide 10)
@@ -321,7 +319,7 @@ Russo-ISC first appeared in "[[Sabotage (episode)|Sabotage]],"[^Sabotage-5] the 
 [^Helmet2-21]: *[[Star Wars Helmet Collection 2|*Star Wars Helmet Collection*: Boba Fett]] Databank A-Z: Alzoc III–Antilles*
 [^Sabotage-trivia-gallery-22]: ["Sabotage" Trivia Gallery](https://www.starwars.com/series/clone-wars/sabotage-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105174535/https://www.starwars.com/series/clone-wars/sabotage-trivia-gallery)) (Slide 4)
 [^TCW-Ep-Guide-23]: *[[Star Wars - The Clone Wars - Episode Guide|Star Wars: The Clone Wars: Episode Guide]]*
-[^DBB-FCtQK-24]: [Dee Bradley Baker: From Clones to Queen Karina](https://web.archive.org/web/20100211041545/https://www.starwars.com/theclonewars/news20091120.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/news20091120.html) is defunct)
+[^Baker-24]: [Dee Bradley Baker Looks Ahead to the Final Season of *Star Wars: The Bad Batch*](https://www.starwars.com/news/dee-bradley-baker-the-bad-batch-season-3-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240216162115/https://www.starwars.com/news/dee-bradley-baker-the-bad-batch-season-3-interview))
 [^Concept-Art-25]: ["Sabotage" Concept Art Gallery](https://www.starwars.com/series/clone-wars/sabotage-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418031638/https://www.starwars.com/series/clone-wars/sabotage-concept-art-gallery)) (Slide 6)
 
 In other languages

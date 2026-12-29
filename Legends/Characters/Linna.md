@@ -1,8 +1,8 @@
 ---
 title: "Linna"
 source: "https://starwars.fandom.com/wiki/Linna"
-revision: 15909061
-archived: 2026-12-25
+revision: 15911927
+archived: 2026-12-29
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -25,20 +25,20 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[New Republic - Legends\|New Republic]][^Bacta-1]<br>• [[Ace Squadron (New Republic)\|Ace Squadron]][^Bacta-1] |
 
-> "*Linna caught an unstart in one of her J-77 engines just as we swung through the fringes of Yag'Dhul's atmosphere. We called in an emergency and put into the station here.*"
+> "*If you can't handle the speed, you're not much of a pilot.*"
 >
-> ―Pash Cracken to Corran Horn
+> ―Linna, to Corran Horn
 >
 
-**Linna** was a [[Gender - Legends|female]] [[RZ-1 A-wing interceptor - Legends|A-wing]] [[Pilot - Legends|pilot]] who served in the [[New Republic - Legends|New Republic]] [[New Republic Starfighter Command|Starfighter Command]] as part of [[Captain - Legends|Captain]] [[Pash Cracken - Legends|Pash Cracken's]] [[Ace Squadron (New Republic)|Ace Squadron]]. In [[7 ABY - Legends|7 ABY]], Ace Squadron was patrolling the area around the [[Planet - Legends|planet]] [[Yag'Dhul - Legends|Yag'Dhul]] when Linna's [[Sublight engine - Legends|sublight engines]], suffered a malfunction. In need of emergency repairs, the squadron stopped at [[Yag-prime]], an [[Empress-class space station|*Empress*-class space station]] [[Orbit - Legends|orbiting]] the planet. While waiting for repairs, Linna drank [[Lomin ale - Legends|lomin ale]] at the [[Flarestar]] [[Tapcafe - Legends|tapcafe]] with Cracken and three other squadron mates.
+**Linna** was a [[Gender - Legends|female]] [[RZ-1 A-wing interceptor - Legends|A-wing]] [[Pilot - Legends|pilot]] who served in the [[New Republic - Legends|New Republic]] [[New Republic Starfighter Command|Starfighter Command]] as part of [[Captain - Legends|Captain]] [[Pash Cracken - Legends|Pash Cracken's]] [[Ace Squadron (New Republic)|Ace Squadron]]. In [[7 ABY - Legends|7 ABY]], Ace Squadron was patrolling the area around the [[Planet - Legends|planet]] [[Yag'Dhul - Legends|Yag'Dhul]] when Linna's [[Sublight engine - Legends|sublight engines]] suffered a malfunction. In need of emergency repairs, the squadron stopped at [[Yag-prime]], an [[Empress-class space station|*Empress*-class space station]] [[Orbit - Legends|orbiting]] the planet. While waiting for repairs, Linna drank [[Lomin ale - Legends|lomin ale]] at the [[Flarestar]] [[Tapcafe - Legends|tapcafe]] with Cracken and three other squadron mates.
 
 Cracken invited [[Corran Horn]], with whom he had previously served in [[Rogue Squadron]], to join them. During a discussion about Linna's engine malfunction, Horn remarked that [[X-wing starfighter - Legends|X-wing]] engines did not suffer from the same issue. Linna disparaged the X-wing as outdated and slow compared to the faster A-wing. In response, Horn recounted the [[Defense of Vladet|battle of Vladet]], an engagement that would have resulted in greater casualties had his squadron flown A-wings.
 
 ## Biography
 
-> "*Speed is what will keep a pilot safe and the A-wing has plenty of speed to burn.*"
+> "*Linna caught an unstart in one of her J-77 engines just as we swung through the fringes of Yag'Dhul's atmosphere. We called in an emergency and put into the station here.*"
 >
-> ―Linna to Corran Horn
+> ―Pash Cracken, to Corran Horn
 >
 
 ![Pash Cracken, Linna's captain in Ace Squadron|150](https://static.wikia.nocookie.net/starwars/images/4/49/Pash_cracken.jpg/revision/latest/scale-to-width-down/800)
@@ -48,7 +48,7 @@ Cracken invited [[Corran Horn]], with whom he had previously served in [[Rogue S
 
 Pash Cracken, Linna's captain in Ace Squadron
 
-Linna was a [[Gender - Legends|female]] [[Starfighter - Legends|starfighter]] [[Pilot - Legends|pilot]] who flew an [[Linna's A-wing|A-wing]] as a member of [[Ace Squadron (New Republic)|Ace Squadron]]. Under the command of [[Captain - Legends|Captain]] [[Pash Cracken - Legends|Pash Cracken]], the [[Squadron - Legends|squadron]] served as part of the [[New Republic - Legends|New Republic]] [[New Republic Starfighter Command|Starfighter Command]]. It operated during the [[Galactic Civil War - Legends|Galactic Civil War]] between the New Republic and [[Galactic Empire - Legends|Galactic Empire]].[^Bacta-1] In [[7 ABY - Legends|7 ABY]],[^TERC-2] Ace Squadron was patrolling near the [[Planet - Legends|planet]] [[Yag'Dhul - Legends|Yag'Dhul]] when one of the [[J-77 'Event Horizon' sublight engine - Legends|J-77 "Event Horizon"]] [[Sublight engine - Legends|sublight engines]] on Linna's [[Starfighter - Legends|starfighter]] suffered an upstart after a [[Meteorite - Legends|micrometeorite]] damaged its [[Alluvial compressor|alluvial compressor]] while she flew near the fringes of the planet's [[Atmosphere - Legends|atmosphere]]. Her squadron made an emergency stop at [[Yag-prime]], an [[Empress-class space station|*Empress*-class space station]] [[Orbit - Legends|orbiting]] the planet, for repairs. While she waited, Linna drank [[Lomin ale - Legends|lomin ale]] with her squadron mates at the [[Flarestar]], one of the [[Space station - Legends|station's]] [[Tapcafe - Legends|tapcafes]]. She was sitting at a table with three other pilots and Cracken when he called over former [[Rogue Squadron - Legends|Rogue Squadron]] pilot [[Corran Horn]] and invited him to join them, as the two men had previously served together in the Rogue Squadron.[^Bacta-1]
+Linna was a [[Gender - Legends|female]] [[Starfighter - Legends|starfighter]] [[Pilot - Legends|pilot]] who flew an [[Linna's A-wing|A-wing]] as a member of [[Ace Squadron (New Republic)|Ace Squadron]]. Under the command of [[Captain - Legends|Captain]] [[Pash Cracken - Legends|Pash Cracken]], the [[Squadron - Legends|squadron]] served as part of the [[New Republic - Legends|New Republic]] [[New Republic Starfighter Command|Starfighter Command]], operating during the [[Galactic Civil War - Legends|Galactic Civil War]] between the New Republic and [[Galactic Empire - Legends|Galactic Empire]].[^Bacta-1] In [[7 ABY - Legends|7 ABY]],[^TERC-2] Ace Squadron was patrolling near the [[Planet - Legends|planet]] [[Yag'Dhul - Legends|Yag'Dhul]] when one of the [[J-77 'Event Horizon' sublight engine - Legends|J-77 "Event Horizon"]] [[Sublight engine - Legends|sublight engines]] on Linna's starfighter suffered an upstart after a [[Meteorite - Legends|micrometeorite]] damaged its [[Alluvial compressor|alluvial compressor]] while she flew near the fringes of the planet's [[Atmosphere - Legends|atmosphere]]. Her squadron made an emergency stop at [[Yag-prime]], an [[Empress-class space station|*Empress*-class space station]] [[Orbit - Legends|orbiting]] the planet, for repairs. While she waited, Linna drank [[Lomin ale - Legends|lomin ale]] with her squadron mates at the [[Flarestar]], one of the [[Space station - Legends|station's]] [[Tapcafe - Legends|tapcafes]]. She was sitting at a table with three other pilots and Cracken when the latter called over former [[Rogue Squadron - Legends|Rogue Squadron]] pilot [[Corran Horn]] and invited him to join them, as the two men had previously served together in the Rogue Squadron.[^Bacta-1]
 
 During a discussion about the engine malfunction, Horn explained that the [[X-wing starfighter - Legends|X-wing's]] damper system prevented the pressure loss and engine desynchronization that had affected Linna's [[RZ-1 A-wing interceptor - Legends|A-wing]]. Linna dismissed the X-wing as a fighter that belonged in a [[Museum - Legends|museum]], arguing that speed kept a pilot safe and that the A-wing had plenty of it. After Horn responded that flying faster did not necessarily mean flying better, which Cracken agreed with, Linna and the other A-wing pilots regarded him and Cracken as though the two men had just taken public loyalty oaths to [[Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]], the former leader of the Galactic Empire. Linna insisted that a pilot who could not handle speed was not much of a pilot.[^Bacta-1]
 
@@ -59,7 +59,7 @@ During a discussion about the engine malfunction, Horn explained that the [[X-wi
 
 Corran Horn, who debated Linna over the A-wing's speed
 
-Taken aback by Linna's attitude, Horn asked Cracken if he had been waiting for him to arrive and lecture his pilots. Cracken admitted that he originally hoped veteran pilots [[Wedge Antilles - Legends|Wedge Antilles]] or [[Tycho Celchu - Legends|Tycho Celchu]] would show up, but believed Horn was up to the challenge of explaining why speed was not always advantageous. Horn agreed and recounted to Linna and her squadmates the [[Defense of Vladet|battle of Vladet]], during which a [[Lancer-class frigate - Legends|*Lancer*-class frigate]] ambushed Rogue Squadron while they were assaulting an Imperial [[Grand Isle|base]] on the planet. He explained that if he had been flying an A-wing during the encounter, Rogue Squadron would have suffered more casualties and former [[Director of Imperial Intelligence]] [[Ysanne Isard]] would still control the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]] [[Coruscant - Legends|Coruscant]].[^Bacta-1]
+Taken aback by Linna's attitude, Horn asked Cracken if he had been waiting for him to arrive and lecture his pilots. Cracken admitted that he originally hoped veteran pilots [[Wedge Antilles - Legends|Wedge Antilles]] or [[Tycho Celchu - Legends|Tycho Celchu]] would show up, but believed Horn was up to the challenge of explaining why speed was not always advantageous. Horn agreed and recounted to Linna and her squadmates the [[Defense of Vladet|battle of Vladet]], during which a [[Lancer-class frigate - Legends|*Lancer*-class frigate]] ambushed Rogue Squadron while they were assaulting an Imperial [[Grand Isle|base]] on the planet. He explained that if he had been flying an A-wing during the encounter, Rogue Squadron would have suffered more casualties and former [[Director of Imperial Intelligence]] [[Ysanne Isard]] would still be controlling the [[The galaxy - Legends|galactic]] [[Capital - Legends|capital]] [[Coruscant - Legends|Coruscant]].[^Bacta-1]
 
 ## Personality and traits
 
@@ -74,7 +74,7 @@ Linna was a [[Color - Legends|blonde]], confident, and outspoken pilot who belie
 
 ## Skills and abilities
 
-> "*If you can't handle the speed, you're not much of a pilot.*"
+> "*Speed is what will keep a pilot safe and the A-wing has plenty of speed to burn.*"
 >
 > ―Linna to Corran Horn
 >

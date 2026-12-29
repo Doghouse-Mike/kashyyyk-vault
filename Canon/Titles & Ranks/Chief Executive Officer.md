@@ -4,8 +4,8 @@ aliases:
   - "C.E.O."
   - "CEO"
 source: "https://starwars.fandom.com/wiki/Chief_Executive_Officer"
-revision: 15810681
-archived: 2026-12-02
+revision: 15912561
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stubs]]"
@@ -25,9 +25,14 @@ tags:
 > |---|---|
 > | **Organizational information** | |
 > | Government | Coronade Mining and Assembly[^The-Mask-of-Fear-1] |
-> | Organization | • [[Sienar Fleet Systems]][^TIE-Manual-2]<br>• [[Corellian Engineering Corporation]][^Han-Chewie-1-3] |
+> | Organization | • [[Barsha Corporation]][^Outlaws-2]<br>• [[Sienar Fleet Systems]][^TIE-Manual-3]<br>• [[Corellian Engineering Corporation]][^Han-Chewie-1-4] |
 
-The **Chief Executive Officer** was a position utilized by [[Sienar Fleet Systems]] and the [[Corellian Engineering Corporation]]. [[Raith Sienar]][^TIE-Manual-2] and [[Augustus Graves]] held this position.[^Han-Chewie-1-3] Various [[Megacorporation|megacorporations]] had CEOs.[^OSWM-122-4]
+> "*CEO. Chief executive officer. I fully understand the weight of that responsibility. The history behind it. Not just that of my parents, but of the generation before them, and the generation before them. Barsha is a pillar of the galaxy, from building ships that transport people across the stars to laying the infrastructure for developing worlds. Nearly two million employed, from the Core to the Outer Rim. And, as I'm sure many of you have heard by now, Barsha is the foundation of the Empire's new fleet.*"
+>
+> ―[[Jaylen Vrax]]
+>
+
+The **Chief Executive Officer** was a position utilized by corporations such as [[Sienar Fleet Systems]] and the [[Corellian Engineering Corporation]]. [[Raith Sienar]][^TIE-Manual-3] and [[Augustus Graves]] held this position.[^Han-Chewie-1-4] Various [[Megacorporation|megacorporations]] had CEOs.[^OSWM-122-5]
 
 ## Appearances
 
@@ -51,13 +56,14 @@ The **Chief Executive Officer** was a position utilized by [[Sienar Fleet System
 ## Notes and references
 
 [^The-Mask-of-Fear-1]: *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]*
-[^TIE-Manual-2]: *[[TIE Fighter Owners' Workshop Manual]]*
-[^Han-Chewie-1-3]: [[Han Solo & Chewbacca 1|*Han Solo & Chewbacca* 1]]
-[^OSWM-122-4]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
+[^Outlaws-2]: *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]*
+[^TIE-Manual-3]: *[[TIE Fighter Owners' Workshop Manual]]*
+[^Han-Chewie-1-4]: [[Han Solo & Chewbacca 1|*Han Solo & Chewbacca* 1]]
+[^OSWM-122-5]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Director_Ejecutivo)
 
 - Related categories:
-- Business owners and executives
+- [[Category - Business owners and executives|Business owners and executives]]

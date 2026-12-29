@@ -3,8 +3,8 @@ title: "Pathfinders/Legends"
 aliases:
   - "Pathfinders/Legends"
 source: "https://starwars.fandom.com/wiki/Pathfinders/Legends"
-revision: 15786427
-archived: 2026-12-02
+revision: 15912036
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic Special Forces units]]"
   - "[[Category - Legends articles]]"
@@ -45,7 +45,7 @@ The **Pathfinders** were a specialist division of the [[Alliance to Restore the 
 
 Pathfinder, [[Cael Hanarist]] on [[Onderon - Legends|Onderon]]
 
-The Pathfinders were a military speciality of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic's]] [[Alliance Special Forces - Legends|Special Forces]].[^RASB-1] The 2nd [[Regiment - Legends|Regiment]] of each individual [[Division - Legends|Division]] was designated as the Pathfinder regiment.[^RoE-2] Pathfinders were deployed as the initial wave of an assault, inserted via covert drop into enemy territory via various means including [[Parachute - Legends|parachutes]][^RASB-1] and [[Para-wing glider|para-wing gliders]][^RoE-2] to establish beachheads and hold their position until relieved by stronger forces,[^RASB-1] or to conduct reconnaissance missions.[^RoE-2] Pathfinders traveled light, relying on total surprise to overwhelm the enemy before they realized that the Pathfinders were among them. However, it was a difficult undertaking to insert large forces with sufficient heavy weapons without being detected,[^RASB-1] and were usually undertaken by small units, usually no larger than a [[Company - Legends|company]]. Relying on mobility and stealth,[^RoE-2] a small number of Pathfinders were capable of causing havoc amongst the ranks of the enemy if they achieved total surprise. However, if the enemy was able to organize and regroup, they would be able to pose a real threat to the smaller Pathfinder force, risking annihilation unless relieved.[^RASB-1] Pathfinders were also deployed in small units to act as scouts for other SpecForce units during ground operations. In these situations, the Pathfinders enjoyed the luxury of better reinforcements. Pathfinders also carried out reconnaissance and data retrieval mission at the behest of [[Alliance Intelligence - Legends|Alliance Intelligence]].[^RoE-2]
+The Pathfinders were a military speciality of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic's]] [[Alliance Special Forces - Legends|Special Forces]].[^RASB-1] The 2nd [[Regiment - Legends|Regiment]] of each individual [[Division - Legends|Division]] was designated as the Pathfinder regiment.[^RoE-2] Pathfinders were deployed as the initial wave of an assault, inserted via covert drop into enemy territory via various means including [[Parachute - Legends|parachutes]][^RASB-1] and [[Para-wing glider - Legends|para-wing gliders]][^RoE-2] to establish beachheads and hold their position until relieved by stronger forces,[^RASB-1] or to conduct reconnaissance missions.[^RoE-2] Pathfinders traveled light, relying on total surprise to overwhelm the enemy before they realized that the Pathfinders were among them. However, it was a difficult undertaking to insert large forces with sufficient heavy weapons without being detected,[^RASB-1] and were usually undertaken by small units, usually no larger than a [[Company - Legends|company]]. Relying on mobility and stealth,[^RoE-2] a small number of Pathfinders were capable of causing havoc amongst the ranks of the enemy if they achieved total surprise. However, if the enemy was able to organize and regroup, they would be able to pose a real threat to the smaller Pathfinder force, risking annihilation unless relieved.[^RASB-1] Pathfinders were also deployed in small units to act as scouts for other SpecForce units during ground operations. In these situations, the Pathfinders enjoyed the luxury of better reinforcements. Pathfinders also carried out reconnaissance and data retrieval mission at the behest of [[Alliance Intelligence - Legends|Alliance Intelligence]].[^RoE-2]
 
 ## History
 
@@ -84,7 +84,7 @@ Pathfinders were trained extensively in stealth tactics, and in survival across 
 
 Pathfinders inserting via parachute
 
-Standard equipment for Pathfinders included blaster rifles,[^RASB-1] at least two grenades,[^RASB2-7] survival gear[^RASB-1] and survival packs.[^RASB2-7] Mission specific equipment included heavy weapons,[^RASB-1] [[Flame Carbine|flame carbines]],[^RoE-2] and available [[Repulsorcraft - Legends|repulsorcraft]][^RASB-1] such as speeder bikes; Pathfinders favored modified [[Mobquet Swoops and Speeders - Legends|Mobquet]] [[Overracer]] [[Speeder bike - Legends|speeder bikes]]. Pathfinders employed [[Camouflage poncho|camouflage ponchos]] for stealth, and, on occasion, light scout [[Armor - Legends|armor]] and climbing equipment. The [[Graph 18 surface locator]] was employed during missions, along with [[Portable beacon|landing beacons]]. [[ShadoWing-4]] [[Para-wing glider|para-wing gliders]] were used for insertion,[^RoE-2] along with parachutes.[^RASB-1] Pathfinders were also known to employ native riding beasts, such as [[Cracian thumper|Cracian thumpers]]. They also rarely employed [[Comlink - Legends|comlinks]], except for when absolutely necessary.[^RoE-2]
+Standard equipment for Pathfinders included blaster rifles,[^RASB-1] at least two grenades,[^RASB2-7] survival gear[^RASB-1] and survival packs.[^RASB2-7] Mission specific equipment included heavy weapons,[^RASB-1] [[Flame Carbine|flame carbines]],[^RoE-2] and available [[Repulsorcraft - Legends|repulsorcraft]][^RASB-1] such as speeder bikes; Pathfinders favored modified [[Mobquet Swoops and Speeders - Legends|Mobquet]] [[Overracer]] [[Speeder bike - Legends|speeder bikes]]. Pathfinders employed [[Camouflage poncho|camouflage ponchos]] for stealth, and, on occasion, light scout [[Armor - Legends|armor]] and climbing equipment. The [[Graph 18 surface locator]] was employed during missions, along with [[Portable beacon|landing beacons]]. [[ShadoWing-4]] [[Para-wing glider - Legends|para-wing gliders]] were used for insertion,[^RoE-2] along with parachutes.[^RASB-1] Pathfinders were also known to employ native riding beasts, such as [[Cracian thumper|Cracian thumpers]]. They also rarely employed [[Comlink - Legends|comlinks]], except for when absolutely necessary.[^RoE-2]
 
 ## Appearances
 
@@ -116,4 +116,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Rastreadores)
 
 - Related categories:
-- Pathfinders
+- [[Category - Pathfinders|Pathfinders]]

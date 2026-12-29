@@ -1,10 +1,10 @@
 ---
 title: "Vergesso I"
 source: "https://starwars.fandom.com/wiki/Vergesso_I"
-revision: 15719914
-archived: 2026-12-02
+revision: 15912390
+archived: 2026-12-29
 categories:
-  - "[[Category - Asteroids in the Outer Rim Territories]]"
+  - "[[Category - Asteroid fields in the Outer Rim Territories]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-18]]"
   - "[[Category - Lybeya system locations]]"
@@ -33,7 +33,8 @@ tags:
 
 ## Sources
 
-- *[[Shadows of the Empire Planets Guide]]*
+- *[[Shadows of the Empire Sourcebook]]* (First mentioned) (Indirect mention only)
+- *[[Shadows of the Empire Planets Guide]]* (First identified as Vergesso I)
 - [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
 
 ## Notes and references

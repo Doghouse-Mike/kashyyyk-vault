@@ -5,8 +5,8 @@ aliases:
   - "Hutt Sector"
   - "Hutt space"
 source: "https://starwars.fandom.com/wiki/Hutt_Space/Legends"
-revision: 15904713
-archived: 2026-12-21
+revision: 15911502
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic regions]]"
   - "[[Category - Legends articles]]"
@@ -138,7 +138,7 @@ By [[137 ABY]], a [[Darth Krayt's Galactic Empire|New Galactic Empire]] under th
 
 ## Astrography
 
-Hutt Space changed sizies and shapes throughout the millennia. Although contact with the Galactic Republic stabilized its coreward borders through several treaties, the Hutts expanded their dubious operations rimward (with the Hutt Space as a "shield" from the Republc's eye) using the *[[Shag Pabol - Legends|Shag Pabol]]*, which, as the name indicated, was used mainly for slavery. Rich clan throneworlds comprised the *[[Pabol Hutta - Legends|Pabol Hutta]]* which linked Sleheyron with Nal Hutta. The size and shape of the Space somehow stabilized around the time after the Clone Wars.[^TEA-1]
+Hutt Space changed sizes and shapes throughout the millennia. Although contact with the Galactic Republic stabilized its coreward borders through several treaties, the Hutts expanded their dubious operations rimward (with the Hutt Space as a "shield" from the Republc's eye) using the *[[Shag Pabol - Legends|Shag Pabol]]*, which, as the name indicated, was used mainly for slavery. Rich clan throneworlds comprised the *[[Pabol Hutta - Legends|Pabol Hutta]]* which linked Sleheyron with Nal Hutta. The size and shape of the Space somehow stabilized around the time after the Clone Wars.[^TEA-1]
 
 External hyperlanes connected Hutt Space with the Tion Cluster, which brought conlfict within the two cultures, and later it was used for trade with the Republic. Upon Republic contact, the *Ootmian Pabol* connected Hutt Space with the Republic, contributing to Nar Shadaa's and Sleheyron's boom, until the cataclysm of the [[Kyyr system]].[^TEA-1]
 

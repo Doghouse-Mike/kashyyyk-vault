@@ -5,8 +5,8 @@ aliases:
   - "Clone Wars Adventures Volume 6"
   - "Clone Wars Adventures: Volume 6"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Clone_Wars_Adventures_Volume_6"
-revision: 15701557
-archived: 2026-12-03
+revision: 15911545
+archived: 2026-12-29
 categories:
   - "[[Category - 2006 releases]]"
   - "[[Category - Comic book story anthologies]]"
@@ -55,6 +55,12 @@ tags:
 ## Continuity
 
 The cover depicts [[Saesee Tiin - Legends|Saesee Tiin]] with a green [[Lightsaber - Legends|lightsaber]], but, in the story "[[It Takes a Thief]]," he has a blue one.
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 
 ## Notes and references
 

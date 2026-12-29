@@ -1,8 +1,8 @@
 ---
 title: "Duel on Belkadan"
 source: "https://starwars.fandom.com/wiki/Duel_on_Belkadan"
-revision: 15544243
-archived: 2026-12-02
+revision: 15911819
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 25 ABY]]"
   - "[[Category - Battles in the Dalonbian sector]]"
@@ -22,10 +22,10 @@ tags:
 > | Previous | [[Skirmish at Helska IV]][^Vector-1] |
 > | Concurrent | [[Destruction of Sernpidal]][^Vector-1] |
 > | Next | [[Battle of Dubrillion]][^Vector-1] |
-> | Conflict | [[Yuuzhan Vong War]] |
-> | Date | [[25 ABY - Legends\|25 ABY]] |
-> | Place | [[ExGal-4]], [[Belkadan - Legends\|Belkadan]] |
-> | Outcome | [[Jedi - Legends\|Jedi]] victory |
+> | Conflict | [[Yuuzhan Vong War]][^Vector-1] |
+> | Date | [[25 ABY - Legends\|25 ABY]][^Vector-1] |
+> | Place | [[ExGal-4]], [[Belkadan - Legends\|Belkadan]][^Vector-1] |
+> | Outcome | [[Jedi - Legends\|Jedi]] victory[^Vector-1] |
 
 > "*You are worthy. Jedi.*"
 >
@@ -36,15 +36,24 @@ In [[25 ABY - Legends|25 ABY]], a **lightsaber duel** was fought on the [[Planet
 
 ## Prelude
 
-As a prelude to their [[Yuuzhan Vong War|main invasion]] of the [[Galaxy - Legends|Galaxy]], masquerading agents of the [[Praetorite Vong]] had stirred up chaos in the far edges of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. One of these advance agents was Yomin Carr, who joined the research team at the [[ExGal-4]] station on Belkadan. Keeping his goals a secret from others, he waited for a Yuuzhan Vong [[Koros-Strohna|worldship]] that he knew would enter the galaxy at the point known as [[Vector Prime]] at a predetermined time. After it was spotted entering from the [[Intergalactic Void]], Carr convinced the others that it was likely no more than an [[Asteroid - Legends|asteroid]]. However, some scientists went to investigate the occurrence from a position on [[Helska IV]]. During their investigation, they were abducted by the Yuuzhan Vong. Meanwhile, on Belkadan, Carr utilized life-forms to convert the atmosphere to toxic gases and disabled communications. While the gases killed those who ventured outside, Carr, revealing himself as an alien enemy, slaughtered the others.
+Template:Qupte
+As a prelude to their [[Yuuzhan Vong War|main invasion]] of the [[Galaxy - Legends|Galaxy]], masquerading agents of the [[Praetorite Vong]] had stirred up chaos in the far edges of the [[Outer Rim Territories - Legends|Outer Rim Territories]]. One of these advance agents was Yomin Carr, who joined the research team at the [[ExGal-4]] station on Belkadan. Keeping his goals a secret from others, he waited for a Yuuzhan Vong [[Koros-Strohna|worldship]] that he knew would enter the galaxy at the point known as [[Vector Prime]] at a predetermined time. After it was spotted entering from the [[Intergalactic Void]], Carr convinced the others that it was likely no more than an [[Asteroid - Legends|asteroid]]. However, some scientists went to investigate the occurrence from a position on [[Helska IV]]. During their investigation, they were abducted by the Yuuzhan Vong.[^Vector-1]
+
+Meanwhile, on Belkadan, Carr utilized life-forms to convert the atmosphere to toxic gases and disabled communications. While the gases killed those who ventured outside, Carr, revealing himself as an alien enemy, slaughtered the others.[^Vector-1]
 
 ## Duel
 
-After receiving a report from [[Kyp Durron]] that Belkadan's communications were down [[Luke Skywalker - Legends|Luke]] and [[Mara Jade Skywalker]] arrived at ExGal-4 and decided to investigate. Hiding in the shadows, Carr who was responsible for sabotaging the facility and killing its personnel, observed the visitors, but jumped into action after seeing the [[Droid - Legends|droid]] [[R2-D2 - Legends|R2-D2]], which he saw as a perversion of life. Carr chased the [[Astromech droid - Legends|astromech]] until he ran into Mara Jade Skywalker. Carr mocked her, and then attacked, throwing a [[Nang hul|thud bug]] at her. Jade dodged it, and shot him with her [[Blaster - Legends|blaster]]. However, his [[Vonduun Skerr Kyrric|vonduun crab armor]] easily stopped the shot, stunning the woman. Jade then drew her [[Lightsaber - Legends|lightsaber]]. Carr responded by throwing a dozen thud bugs, all of which she blocked. Though he attempted to stop her with adhesive [[Blorash jelly|blorash jelly]], hoping to stick her feet to the ground and prevent her from moving. Jade was able to cut through it, freeing her feet. She charged towards Carr, lightsaber ready. The warrior countered with his [[Amphistaff|amphistaff]], a Yuuzhan Vong melee weapon. After a brief duel, during which Carr found her to be his equal, she killed him, stabbing the warrior in the heart.
+> "*Who are you?"*\
+> *"I am Yomin Carr, the harbinger of doom. I am the beginning of the end for your people!*"
+>
+> ―Mara Jade Skywalker and Yomin Carr
+>
+
+After receiving a report from [[Kyp Durron]] that Belkadan's communications were down [[Luke Skywalker - Legends|Luke]] and [[Mara Jade Skywalker]] arrived at ExGal-4 and decided to investigate. Hiding in the shadows, Carr who was responsible for sabotaging the facility and killing its personnel, observed the visitors, but jumped into action after seeing the [[Droid - Legends|droid]] [[R2-D2 - Legends|R2-D2]], which he saw as a perversion of life. He chased the [[Astromech droid - Legends|astromech]] until he ran into Mara Jade Skywalker. Carr mocked her, and then attacked, throwing a [[Nang hul|thud bug]] at her. Jade dodged it, and shot him with her [[Blaster - Legends|blaster]]. However, his [[Vonduun Skerr Kyrric|vonduun crab armor]] easily stopped the shot, stunning the woman. Jade then drew her [[Lightsaber - Legends|lightsaber]]. Carr responded by throwing a dozen thud bugs, all of which she blocked. Though he attempted to stop her with adhesive [[Blorash jelly|blorash jelly]], hoping to stick her feet to the ground and prevent her from moving. Jade was able to cut through it, freeing her feet. She charged towards Carr, lightsaber ready. The warrior countered with his [[Amphistaff|amphistaff]], a Yuuzhan Vong melee weapon. After a brief duel, during which Carr found her to be his equal, she [[Shiim - Legends|sliced the warrior's knees]] and then [[Shiak|impaled]] him in the heart, killing him.[^Vector-1]
 
 ## Aftermath
 
-After downloading all data from the main computer Luke and Mara set off to [[Helska system's star|Helska]] system to find out more about the extragalactic invaders. Carr's death helped show the Yuuzhan Vong the skill of the [[Jedi - Legends|Jedi]], who were able to best even elite warriors in combat. Belkadan remained under the Yuuzhan Vong control for eventual use as a shipbuilding world.
+After downloading all data from the main computer Luke and Mara set off to [[Helska system's star|Helska]] system to find out more about the extragalactic invaders. Carr's death helped show the Yuuzhan Vong the skill of the [[Jedi - Legends|Jedi]], who were able to best even elite warriors in combat.[^Vector-1] Belkadan remained under the Yuuzhan Vong control for eventual use as a shipbuilding world.
 
 ## Appearances
 

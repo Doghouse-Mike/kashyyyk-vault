@@ -16,7 +16,7 @@ This category is for organizations of [[Ryloth]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (18)
 
 - [[Alemawa'ran's resistance]]
 - [[Clan Assembly]]
@@ -35,3 +35,4 @@ This category is for organizations of [[Ryloth]].
 - [[Twi'lek Resistance]]
 - [[Twi'lek Ruling Council]]
 - [[Twi'lek security forces]]
+- [[Vuren Firith's enforcers]]

@@ -1,8 +1,8 @@
 ---
 title: "Hard Luck"
 source: "https://starwars.fandom.com/wiki/Hard_Luck"
-revision: 15910579
-archived: 2026-12-27
+revision: 15912175
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fathiers]]"
@@ -31,9 +31,9 @@ tags:
 > ―Lula Sooger, to Lexo Sooger
 >
 
-**Hard Luck**, or simply **Luck** for short, was [[Fathier racing|raching]] [[Fathier|fathier]] who completed at the [[Canto Casino and Racetrack]] on the [[Casino|casino]] [[Planet|planet]] [[Cantonica]]. Luck was considered an excellent sprinter and was often [[Gambling|bet]] on by [[Countess]] [[Alissyndrex delga Cantonica Provincion]]. Owned by the [[Defancio Storsilt's species|alien]] [[Defancio Storsilt]], Hard Luck's [[Foodstuff|feed]] was switched in [[34 ABY]] as part of a plan by [[Gangster|gangster]] Big [[Sturg Ganna]] to sabotage all of Storsilt's racing fathiers.
+**Hard Luck**, or **Luck** for short, was a [[Fathier racing|racing]] [[Fathier|fathier]] who competed at the [[Canto Casino and Racetrack]] on the [[Casino|casino]] [[Planet|planet]] [[Cantonica]]. Owned by the [[Defancio Storsilt's species|alien]] [[Defancio Storsilt]], Luck was considered an excellent sprinter and was stable hand [[Lula Sooger]]'s favorite fathier. [[Countess]] [[Alissyndrex delga Cantonica Provincion]] often [[Gambling|bet]] on the fathier, who never won but often finished second or third.
 
-Hard Luck received a bad rail burn after being pushed during a race by [[Jockey|jockey]] [[Pinrado Jozo]] while riding [[Casual Retort]]. Being her favorite fathier, stable hand [[Lula Sooger]] asked her adopted [[Parent|father]] [[Lexo Sooger]] if she could bring some expensive [[Corwindyl paste|corwindyl paste]] to the stable to heal Luck's injury. Lexo and Lula later learned about Ganna's sabotage of Storsilt's fathiers and were able to use the information as leverage to force Ganna to stop.
+Hard Luck's [[Foodstuff|feed]] was switched in [[34 ABY]] as part of a plan by [[Gangster|gangster]] Big [[Sturg Ganna]] to sabotage Storsilt's racing fathiers. During one race, Hard Luck received a bad rail burn after being pushed during a race by [[Jockey|jockey]] [[Pinrado Jozo]] while riding the fathier [[Casual Retort]]. Lula's adopted [[Parent|father]], [[Lexo Sooger]], learned of Ganna's sabotage and passed the information on to the Countess, who switched her bet from Luck to fellow fathier [[Shifting Sands]] in the next race. This move earned her a significant payout, with the fathiers finishing in sixth and second place, respectively. Following the race, Lexo and Lula acquired more information on Ganna's sabotage and used it as leverage to force the gangster to stop.
 
 ## Biography
 
@@ -44,16 +44,16 @@ Hard Luck received a bad rail burn after being pushed during a race by [[Jockey|
 > ―Joris, to Lexo Sooger
 >
 
-![Hard Luck raced in the city Canto Bight (pictured).|300](https://static.wikia.nocookie.net/starwars/images/8/8c/CantoCasino-CGSWG.png/revision/latest/scale-to-width-down/800)
+![Hard Luck raced in the city of Canto Bight (pictured).|300](https://static.wikia.nocookie.net/starwars/images/8/8c/CantoCasino-CGSWG.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Hard Luck raced in the city Canto Bight (pictured).
+> Hard Luck raced in the city of Canto Bight (pictured).
 
-Hard Luck raced in the city Canto Bight (pictured).
+Hard Luck raced in the city of Canto Bight (pictured).
 
-Hard Luck was a [[Fathier|fathier]] that participated in [[Fathier racing|fathier racing]] at the [[Canto Casino and Racetrack]] on the [[Casino|casino]] [[Planet|planet]] [[Cantonica]].[^Hear-Nothing-1] By [[34 ABY]],[^Date-2] Luck was owned by the [[Defancio Storsilt's species|alien]] [[Defancio Storsilt]] and was considered to be one of Storsilt best sprinters. While he never won, Hard Luck often came in second or third. Hard Luck was the favorite fathier of the stable hand [[Lula Sooger]], who took care of him, and of [[Countess]] [[Alissyndrex delga Cantonica Provincion]], who always [[Gambling|bet]] on the fathier.[^Hear-Nothing-1]
+Hard Luck was a [[Fathier|fathier]] that participated in [[Fathier racing|fathier racing]] at the [[Canto Casino and Racetrack]] on the [[Casino|casino]] [[Planet|planet]] [[Cantonica]].[^Hear-Nothing-1] By [[34 ABY]],[^Date-2] Luck was owned by the [[Defancio Storsilt's species|alien]] [[Defancio Storsilt]] and was considered to be one of Storsilt's best sprinters. While he never won, Hard Luck often came in second or third place. Hard Luck was the favorite fathier of stable hand [[Lula Sooger]], who took care of him, and of [[Countess]] [[Alissyndrex delga Cantonica Provincion]], who always [[Gambling|bet]] on the fathier.[^Hear-Nothing-1]
 
-That [[Standard year|year]],[^Date-2] the [[Gangster|gangster]] Big [[Sturg Ganna]] arranged to have the [[Foodstuff|feed]] switched for all the fathiers owned by Storsilt. The switch left Hard Luck in a weakened state and his performance during the races began to suffer. During one race, Hard Luck, was pushed into a side rail by the fathier [[Casual Retort]] by Retort's [[Jockey|jockey]], [[Pinrado Jozo]]. The incident left Hard Luck with a bad rail burn. The following [[Standard day|day]], Lula told her adopted [[Parent|father]] [[Lexo Sooger]] about the incident. Afterwards, Lexo allowed Lula to take some healing [[Corwindyl paste|corwindyl paste]] to the stables to treat Hard Luck's rail burn. Later that [[Local day|day]], while working as a masseur, Lexo learned of the plot to sabotage Hard Luck and Storsilt's other fathiers from one of his clients, [[Joris (Heptooinian)|Joris]], though she was unaware of the details.[^Hear-Nothing-1]
+That [[Standard year|year]],[^Date-2] the [[Gangster|gangster]] Big [[Sturg Ganna]] arranged to have the [[Foodstuff|feed]] switched for all fathiers owned by Storsilt. The switch left Hard Luck in a weakened state and his race performance began to suffer. During one race, Hard Luck was pushed into a side rail by fellow fathier [[Casual Retort]] and their [[Jockey|jockey]] [[Pinrado Jozo]], leaving Hard Luck with a bad rail burn. The following [[Standard day|day]], Lula told her adopted [[Parent|father]] [[Lexo Sooger]] about the incident, and Lexo allowed Lula to take some expensive [[Corwindyl paste|corwindyl paste]] to the stables to treat Hard Luck's rail burn. Later that [[Local day|day]], while working as a masseur, Lexo learned of the plot to sabotage Hard Luck and Storsilt's other fathiers from one of his clients, [[Joris (Heptooinian)|Joris]]. While Joris was unaware of the details, she shared her suspicion that a type of [[Poison - Legends|poison]] was being used on the fathiers.[^Hear-Nothing-1]
 
 ### Plot revealed
 
@@ -69,9 +69,9 @@ That [[Standard year|year]],[^Date-2] the [[Gangster|gangster]] Big [[Sturg Gann
 
 Lexo Sooger (pictured) was able to force Big Sturg Ganna to stop sabotaging Hard Luck.
 
-While working on his next client, Ganna himself, Lexo learned that the gangster had kidnapped Lula. During a later meeting Lexi has with the Countess about rescuing his daughter, he shared the information he had on the plot to sabotage Hard Luck and the rest of Storsilt's fathiers. Using the information, the Countess broke her tradition of betting on Hard Luck in the next race and instead bet on one of his competitors, [[Shifting Sands]]. With Sands finishing in second and Luck finishing in sixth, the Countess won a significant payout from the race.[^Hear-Nothing-1]
+While working on his next client, Ganna himself, Lexo learned that the gangster had kidnapped Lula. Meeting with the Countess about rescuing his daughter, Lexi shared with her his knowledge about the plot to sabotage Hard Luck and the rest of Storsilt's fathiers. Using the information, the Countess broke her tradition of betting on Hard Luck in the next race and instead bet on one of his competitors, [[Shifting Sands]]. With Sands finishing in second and Luck finishing in sixth, the Countess received a significant payout from the race.[^Hear-Nothing-1]
 
-Later that night, with the help of the Countess, Lexo was able to break into [[Sturg Ganna's private suite|Ganna's private suite]] at the [[Canto Casino Hotel]], rescue Lula, and discover a [[Datapad|datapad]] that detailed Ganna's sabotage of Hard Luck and Storsilt's other fathiers. The pair were able to use the information as protection and leverage to force Ganna to end his sabotage of Hard Luck's feed. As they were walking home, Lula asked about Hard Luck's performance that night, before going to the stables to finally apply the corwindyl.[^Hear-Nothing-1]
+Later that night, with the help of the Countess, Lexo broke into [[Sturg Ganna's private suite|Ganna's private suite]] at the [[Canto Casino Hotel]], rescuing Lula and discovering a [[Datapad|datapad]] that detailed Ganna's sabotage of Hard Luck and Storsilt's other fathiers. The pair used the information as protection and leverage to force Ganna to end his sabotage of Hard Luck's feed. As they were walking home, Lula asked about Hard Luck's performance that night, before going to the stables to finally apply the corwindyl paste.[^Hear-Nothing-1]
 
 ## Personality and traits
 
@@ -93,4 +93,4 @@ Hard Luck was mentioned in the novella "[[Hear Nothing, See Nothing, Say Nothing
 ## Notes and references
 
 [^Hear-Nothing-1]: "[[Hear Nothing, See Nothing, Say Nothing]]" — *[[Canto Bight (novella collection)|Canto Bight]]*
-[^Date-2]: [4 Reasons *Canto Bight* Is an Essential Read](https://www.starwars.com/news/4-reasons-canto-bight-is-an-essential-read) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200217011936/https://www.starwars.com/news/4-reasons-canto-bight-is-an-essential-read)) states that *[[Canto Bight (novella collection)|Canto Bight]]* takes place a few [[Standard day|days]] prior to [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[34 ABY]], meaning that both *The Last Jedi* and *Canto Bight* date to 34 [['ABY-BBY' dating system|ABY]].
+[^Date-2]: [4 Reasons *Canto Bight* Is an Essential Read](https://www.starwars.com/news/4-reasons-canto-bight-is-an-essential-read) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200217011936/https://www.starwars.com/news/4-reasons-canto-bight-is-an-essential-read)) states that [[Canto Bight (novella collection)|*Canto Bight*]] takes place a few [[Standard day|days]] prior to [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[34 ABY]], meaning that both *The Last Jedi* and *Canto Bight* date to 34 [['ABY-BBY' dating system|ABY]].

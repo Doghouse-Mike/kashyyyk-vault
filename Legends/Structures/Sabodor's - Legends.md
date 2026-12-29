@@ -5,8 +5,8 @@ aliases:
   - "Sabodor's Pet Shop"
   - "Sabodor's pet shop"
 source: "https://starwars.fandom.com/wiki/Sabodor's/Legends"
-revision: 15683362
-archived: 2026-12-03
+revision: 15911998
+archived: 2026-12-29
 categories:
   - "[[Category - Etti IV locations]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ tags:
 
 **Sabodor's** was a petshop on [[Etti IV - Legends|Etti IV]]. Run by the [[Rakririan]] [[Sabodor]], it catered to the wealthy upper class of Etti, and was considered the best of the numerous petstores there.
 
-[[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]] visited Sabodor's to purchase a [[Dinko (creature)|dinko]]. At that time it also contained [[Spidery nightglider|spidery night-gliders]] of [[Altarrn]], feathered [[Song serpent|song serpents]] from the deserts of [[Proxima Dibal]]'s single planet, and the tiny [[Marsupial|marsupials]] from [[Kimanan]], commonly known as [[Furball (creature)|furballs]].
+[[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]] visited Sabodor's to purchase a [[Dinko (creature) - Legends|dinko]]. At that time it also contained [[Spidery nightglider|spidery night-gliders]] of [[Altarrn]], feathered [[Song serpent|song serpents]] from the deserts of [[Proxima Dibal]]'s single planet, and the tiny [[Marsupial|marsupials]] from [[Kimanan]], commonly known as [[Furball (creature)|furballs]].
 
 The store was equipped with an expensive muting system, but even that was not capable of masking all the scents and sounds from the stock.
 

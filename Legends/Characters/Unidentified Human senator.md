@@ -3,8 +3,8 @@ title: "Unidentified Human senator"
 aliases:
   - "HK-47's Human senator"
 source: "https://starwars.fandom.com/wiki/Unidentified_Human_senator"
-revision: 14461873
-archived: 2026-12-03
+revision: 15911444
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"
@@ -32,7 +32,7 @@ tags:
 > "*So we're not talking about a nice senator, I see."*\
 > "*Observation: Senators are not nice, master. They are either on top of the game or yesterday's news. My master told me that frequently, you see.*"
 >
-> ―HK-47 and Revan, regarding the senator
+> ―Revan and HK-47, regarding the senator
 >
 
 A **senator** was a [[Human - Legends|Human]] [[Gender - Legends|male]] who served in the [[Galactic Republic - Legends|Galactic Republic's]] [[Galactic Senate - Legends|Senate]] on the [[Planet - Legends|planet]] [[Coruscant - Legends|Coruscant]] during the [[Jedi Civil War]]. He came into possession of the [[Assassin droid - Legends|assassin droid]] [[HK-47]], and used the [[Droid - Legends|droid]] to [[Death - Legends|eliminate]] his [[Politics - Legends|political]] adversaries. The [[Senator - Legends|senator]] eventually ordered HK-47 to assassinate his [[Marriage - Legends|wife]], who was having an affair. However, he regretted his decision, and when HK-47 attempted to kill his wife, the senator shielded his wife from the droid's attack, which resulted in his death.

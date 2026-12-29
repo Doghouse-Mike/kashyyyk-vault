@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (933)
+## Pages in this category (934)
 
 - [[93D]]
 - [[Aarrba]]
@@ -155,6 +155,7 @@ In other languages
 - [[Chalmun - Legends|Chalmun/Legends]]
 - [[Chaster Fel Gaargaaz]]
 - [[Chelsey Grimes]]
+- [[Cheltan Dorn]]
 - [[Chen Yao]]
 - [[Chez O'nder]]
 - [[Chidee Na Maak]]

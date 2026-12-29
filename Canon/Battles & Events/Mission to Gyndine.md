@@ -1,8 +1,8 @@
 ---
 title: "Mission to Gyndine"
 source: "https://starwars.fandom.com/wiki/Mission_to_Gyndine"
-revision: 15811245
-archived: 2026-12-02
+revision: 15912579
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 17 BBY]]"
   - "[[Category - Battles of Gyndine]]"

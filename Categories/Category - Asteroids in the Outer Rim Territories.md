@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (62)
 
 - [['Woern's Asteroid'|"Woern's Asteroid"]]
 - [[24 Tredway]]
@@ -79,13 +79,8 @@ In other languages
 - [[Unidentified asteroid monitoring station]]
 - [[Unidentified Keldimar system asteroid]]
 - [[Unidentified Oseon system asteroid]]
-- [[Vergesso I]]
-- [[Vergesso II]]
-- [[Vergesso III]]
-- [[Vergesso IV]]
 - [[Vergesso Prime]]
 - [[Vergesso Prime - Legends|Vergesso Prime/Legends]]
-- [[Vergesso V]]
 - [[Yavin 22]]
 - [[Yen-2]]
 - [[Zirtona Listening Station]]

@@ -4,8 +4,8 @@ aliases:
   - "Daerunn"
   - "Daeruun"
 source: "https://starwars.fandom.com/wiki/Ardinondu_Dipolus_Daeruun"
-revision: 15756306
-archived: 2026-12-02
+revision: 15911917
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Republic admirals and generals]]"
   - "[[Category - Krex]]"
@@ -73,6 +73,7 @@ Republic players can flirt with Daeruun when his ships come to their rescue near
 
    [[Quite A Story To Tell|"Quite A Story To Tell"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/article/20210413)) ([backup link](https://web.archive.org/web/20210413195519/https://www.swtor.com/info/news/article/20210413)) (Mentioned only)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (32)
+## Pages in this category (33)
 
 - [[2% Bantha Milk]]
 - [[Alcoari milk]]
@@ -49,6 +49,7 @@ In other languages
 - [[Short-wavelength blue milk]]
 - [[Sow milk]]
 - [[Spiced rice milk]]
+- [[Sweet seasow milk]]
 - [[Synthmilk]]
 - [[Synthmilk - Legends|Synthmilk/Legends]]
 - [[Traladon milk]]

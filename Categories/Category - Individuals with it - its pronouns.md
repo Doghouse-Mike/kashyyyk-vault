@@ -26,7 +26,7 @@ Related categories:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (73)
+## Pages in this category (74)
 
 - [[Amanaman - Legends|Amanaman/Legends]]
 - [[Banzo]]
@@ -70,6 +70,7 @@ Related categories:
 - [[Pix]]
 - [[Purry (Corellia)]]
 - [[Qlaern Hirf]]
+- [[Revan Adara]]
 - [[Rock-Claw]]
 - [[Simpi]]
 - [[Snowball]]

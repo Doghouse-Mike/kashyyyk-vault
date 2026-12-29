@@ -1,8 +1,8 @@
 ---
 title: "To the Vanishing Point"
 source: "https://starwars.fandom.com/wiki/To_the_Vanishing_Point"
-revision: 15569381
-archived: 2026-12-03
+revision: 15911548
+archived: 2026-12-29
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -104,6 +104,12 @@ Miscellanea
 
 | - [[The Force - Legends\|The Force]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Tattoo - Legends\|Tattoo]] |
 | --- |
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 
 ## Notes and references
 

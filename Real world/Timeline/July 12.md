@@ -3,8 +3,8 @@ title: "July 12"
 aliases:
   - "Jul 12"
 source: "https://starwars.fandom.com/wiki/July_12"
-revision: 15909732
-archived: 2026-12-27
+revision: 15912227
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,6 +19,7 @@ tags:
 - [[1978]] – [[Star Wars Weekly 23|*Star Wars Weekly* 23]] published.
 - [[1979]] – [[Omid Abtahi]] is born.
 - [[1989]] – [[Star Tours (real-world)|*Star Tours*]] opens at [[Tokyo Disneyland]].
+- [[2000]] – [[Star Wars - Das offizielle Magazin 18|*Star Wars - Das offizielle Magazin* 18]] published.[^Date-3]
 - [[2006]] – [[Legacy (2006) 2|*Legacy* (2006) 2]] published.
 - [[2016]] – *[[Star Wars - I Am a Sith|Star Wars: I Am a Sith]]* published.
 - [[2017]] – [[Doctor Aphra (2016) 9|*Doctor Aphra* (2016) 9]] published.
@@ -36,6 +37,7 @@ tags:
 
 [^Ben-Burtt-1]: *[[This Week! in Star Wars]]* [The Bad Batch Returns, Your Photos of The Child, and More!](https://www.youtube.com/watch?v=EU-glArwz-U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200716192443/https://www.youtube.com/watch?v=EU-glArwz-U)) ([Posted on StarWars.com](https://web.archive.org/web/20200718152410/https://www.starwars.com/video/the-bad-batch-returns-your-photos-of-the-child-and-more))
 [^Phil-Lord-2]: [Phil Lord Biography](https://www.tribute.ca/people/biography/phil-lord/31951) on [*Tribute*](https://en.wikipedia.org/wiki/Tribute_(magazine%29) ([backup link](https://web.archive.org/web/20221228161216/https://www.tribute.ca/people/biography/phil-lord/31951))
+[^Date-3]: [Star Wars - Das Offizielle Magazin](https://web.archive.org/web/20050402022841/https://www.starwars.com/community/news/2000/07/news20000712.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2000/07/news20000712.html) is defunct)
 
 ## External links
 

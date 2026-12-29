@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (97)
+## Pages in this category (98)
 
 - [[Alderaan consular gardens]]
 - [[Alderaanian Embassy]]
@@ -91,6 +91,7 @@ In other languages
 - [[Kuat Embassy]]
 - [[Library of the Republic]]
 - [[Lothalian citizen assistance office]]
+- [[Mer-Tech headquarters]]
 - [[Minisci Arcology]]
 - [[Ministry of Justice building (2)|Ministry of Justice building]]
 - [[Ministry of Land Management]]

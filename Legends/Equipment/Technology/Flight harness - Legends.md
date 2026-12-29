@@ -4,8 +4,8 @@ aliases:
   - "Flight harness/Legends"
   - "Gear harness"
 source: "https://starwars.fandom.com/wiki/Flight_harness/Legends"
-revision: 15641507
-archived: 2026-12-02
+revision: 15911299
+archived: 2026-12-29
 categories:
   - "[[Category - Harnesses and vests]]"
   - "[[Category - Legends articles]]"

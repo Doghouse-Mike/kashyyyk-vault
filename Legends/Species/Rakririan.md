@@ -1,8 +1,8 @@
 ---
 title: "Rakririan"
 source: "https://starwars.fandom.com/wiki/Rakririan"
-revision: 15816132
-archived: 2026-12-02
+revision: 15911983
+archived: 2026-12-29
 categories:
   - "[[Category - Insectoid sentient species]]"
   - "[[Category - Legends articles]]"
@@ -57,7 +57,7 @@ Sabodor, a Rakririan pet-shop owner.
 
 While few Rakririans ventured off their homeworld,[^Han-Solo-and-the-Corporate-Sector-Sourcebook-8] there were a few notable exceptions. A famous Rakririan [[Athlete - Legends|athlete]] was [[Mogoyu]], who finished second—in a [[Holocamera - Legends|holocamera]] finish—in the "decaped-plus" category of the [[Mobquet Presents - Fastest Land Beings|Mobquet Presents: Fastest Land Beings]] event held on [[Teyr - Legends|Teyr]] in [[22 BBY - Legends|22 BBY]].[^HNN52-4] A few [[Standard year - Legends|years]] later, [[Endrigorn]], a Rakririan facilitator drone, worked as a fence in the [[Coruscant Underworld - Legends|lower levels]] of [[Coruscant - Legends|Coruscant]]. There, it dealt primarily in stolen light sculptures, [[Holographic art|holo-art]], and precious gems. It bought a [[Hypergem|hypergem]] off [[Kaird]], a [[Black Sun - Legends|Black Sun]] [[Vigo - Legends|Vigo]], who hoped Endrigorn would pass it on to his rival [[Xizor - Legends|Xizor]].[^CN-5]
 
-Another well-known Rakririan who left his homeworld was [[Sabodor]], who set up [[Sabodor's - Legends|Sabodor's]], an exotic pet-shop on [[Etti IV - Legends|Etti IV]]. One of the numerous pet-shops that catered to the whims of Etti's wealthy, Sabodor's was considered the best. There, he provided the wealthy with unique pets to flaunt their wealth. Sabodor once sold a [[Dinko (creature)|dinko]] to [[Han Solo - Legends|Han Solo]], who gave it to [[Ploovo Two-For-One - Legends|Ploovo Two-For-One]] as a "gift."[^HSASE-1]
+Another well-known Rakririan who left his homeworld was [[Sabodor]], who set up [[Sabodor's - Legends|Sabodor's]], an exotic pet-shop on [[Etti IV - Legends|Etti IV]]. One of the numerous pet-shops that catered to the whims of Etti's wealthy, Sabodor's was considered the best. There, he provided the wealthy with unique pets to flaunt their wealth. Sabodor once sold a [[Dinko (creature) - Legends|dinko]] to [[Han Solo - Legends|Han Solo]], who gave it to [[Ploovo Two-For-One - Legends|Ploovo Two-For-One]] as a "gift."[^HSASE-1]
 
 A common Rakririan export to the galaxy was their [[Rakririan Burnout Sauce|Burnout Sauce]]. Extremely [[Spice - Legends|spicy]], most sentients used it only in trace quantities to avoid potential side effects, such as burns to the mouth and throat.[^SWG-9] The [[Jedi Knight - Legends|Jedi Knight]] [[Plo Koon - Legends|Plo Koon]] was known to use Burnout Sauce.[^JC-10]
 
@@ -102,4 +102,4 @@ A common Rakririan export to the galaxy was their [[Rakririan Burnout Sauce|Burn
 [^JC-10]: ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800) "[[Jedi Chef]]" — [[Star Wars Tales 7|*Star Wars Tales* 7]]
 
 - Related categories:
-- Rakririans
+- [[Category - Rakririans|Rakririans]]

@@ -3,8 +3,8 @@ title: "Crseih black hole"
 aliases:
   - "Crseih black hole"
 source: "https://starwars.fandom.com/wiki/Crseih_black_hole"
-revision: 15909586
-archived: 2026-12-27
+revision: 15911749
+archived: 2026-12-29
 categories:
   - "[[Category - Black holes]]"
   - "[[Category - Crseih system locations]]"
@@ -55,7 +55,7 @@ A **[[Black hole - Legends|black hole]]** was located in the [[Outer Rim Territo
 
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[New Horizons]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]] (First pictured)
+   "[[New Horizons]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]] (First pictured) (Picture only)
 - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
 
    "[[A Book Excerpt|A Book Excerpt: *The Crystal Star*]]" — [[Star Wars Galaxy Magazine 1|*Star Wars Galaxy Magazine* 1]] (First mentioned)

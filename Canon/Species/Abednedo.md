@@ -1,13 +1,15 @@
 ---
 title: "Abednedo"
 source: "https://starwars.fandom.com/wiki/Abednedo"
-revision: 15910124
-archived: 2026-12-27
+revision: 15912525
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Colonies sentient species]]"
   - "[[Category - Mammalian sentient species]]"
 designation: "Sentient"
+classification:
+  - "Mammalian"
 homeworld:
   - "[[Abednedo (planet)]]"
 languages:
@@ -31,13 +33,14 @@ tags:
 > |---|---|
 > | **Biological classification** | |
 > | Designation | [[Sentience\|Sentient]][^Aftermath-1] |
+> | Classification | [[Mammal\|Mammalian]][^Aliens-of-the-Galaxy-2] |
 > | **Physical characteristics** | |
-> | Skin color | • [[Color\|Brown]][^TFA-2]<br>• Cream[^SW-U-3]<br>• Gray[^Visual-4]<br>• Orange[^Adventures-5-5]<br>• Pink[^Visual-4]<br>• Tan[^Visual-4] |
-> | Hair color | • Blond[^Poe-Dameron-2-6]<br>• Brown[^TFA-2]<br>• Gray[^Jedi-Fallen-Order-7]<br>• White[^Visual-4] |
-> | Eye color | • Black[^Moving-Target-8]<br>• Blue[^Slowen-Lo-DB-9]<br>• Brown[^Jedi-Fallen-Order-7]<br>• Green[^The-Jellyfruit-Pursuit-10] |
-> | Distinctions | Dangling mouth tendrils[^Aliens-of-the-Galaxy-11] |
+> | Skin color | • [[Color\|Brown]][^TFA-3]<br>• Cream[^SW-U-4]<br>• Gray[^Visual-5]<br>• Orange[^Adventures-5-6]<br>• Pink[^Visual-5]<br>• Tan[^Visual-5] |
+> | Hair color | • Blond[^Poe-Dameron-2-7]<br>• Brown[^TFA-3]<br>• Gray[^Jedi-Fallen-Order-8]<br>• White[^Visual-5] |
+> | Eye color | • Black[^Moving-Target-9]<br>• Blue[^Slowen-Lo-DB-10]<br>• Brown[^Jedi-Fallen-Order-8]<br>• Green[^The-Jellyfruit-Pursuit-11] |
+> | Distinctions | Dangling mouth tendrils[^Aliens-of-the-Galaxy-2] |
 > | **Sociocultural characteristics** | |
-> | Point of origin | [[Abednedo (planet)\|Abednedo]][^Aliens-of-the-Galaxy-11] |
+> | Point of origin | [[Abednedo (planet)\|Abednedo]][^Aliens-of-the-Galaxy-2] |
 > | Language | [[Abednedish]][^Databank-12] |
 
 > "*This Abednedo I worked with, Awls Ooteek, he said they caught a snippet that came from a far off system.*"
@@ -55,13 +58,13 @@ They were a common sight in the galaxy, and were found in multiple, contrasting 
 
 Abednedo senator Brasmon Kee
 
-Abednedos were a [[Humanoid|humanoid]] [[Sentience|sentient]] [[Species|species]] that were [[Homeworld|native]] to a [[Planet|planet]] also called [[Abednedo (planet)|Abednedo]], located in the [[Colonies]] region of [[The galaxy|the galaxy]]. A [[Mammal|mammalian]] species,[^Aliens-of-the-Galaxy-11] They could be [[Color|brown]],[^TFA-2] cream,[^SW-U-3] gray,[^Visual-4] orange,[^Adventures-5-5] pink, or tan[^Visual-4] in color, and those who were brown often had skin that was mottled with gray. Abednedo had fleshy, thin nostrils and black [[Eye|eyes]], which sat in sockets protruding from the side of their elongated head. Abednedo also possessed wattles, or facial tendrils, remnants of sensory organs that helped their [[Abednedo precursor species|ancestors]] to navigate underground in the dark.[^Aliens-of-the-Galaxy-11] They could grow hair above their eyes and on the side[^Visual-4] and back[^Star-Wars-Poe-Dameron-6-Lockdown-Part-III-14] of their heads, which could be blonde,[^Poe-Dameron-1-15] brown,[^TFA-2] gray,[^Jedi-Fallen-Order-7] or white[^Visual-4] in color. Abednedo had [[Limb|arms]] that terminated in five digits, and legs that ended in three.[^Aliens-of-the-Galaxy-11] At least one Abednedo, the [[Scavenger|scavenger]] [[Roodown|"Crusher" Roodown]], was significantly larger than all other known Abednedo.[^Roodown-Databank-16]
+Abednedos were a [[Humanoid|humanoid]] [[Sentience|sentient]] [[Species|species]] that were [[Homeworld|native]] to a [[Planet|planet]] also called [[Abednedo (planet)|Abednedo]], located in the [[Colonies]] region of [[The galaxy|the galaxy]]. A [[Mammal|mammalian]] species,[^Aliens-of-the-Galaxy-2] They could be [[Color|brown]],[^TFA-3] cream,[^SW-U-4] gray,[^Visual-5] orange,[^Adventures-5-6] pink, or tan[^Visual-5] in color, and those who were brown often had skin that was mottled with gray. Abednedo had fleshy, thin nostrils and black [[Eye|eyes]], which sat in sockets protruding from the side of their elongated head. Abednedo also possessed wattles, or facial tendrils, remnants of sensory organs that helped their [[Abednedo precursor species|ancestors]] to navigate underground in the dark.[^Aliens-of-the-Galaxy-2] They could grow hair above their eyes and on the side[^Visual-5] and back[^Star-Wars-Poe-Dameron-6-Lockdown-Part-III-14] of their heads, which could be blonde,[^Poe-Dameron-1-15] brown,[^TFA-3] gray,[^Jedi-Fallen-Order-8] or white[^Visual-5] in color. Abednedo had [[Limb|arms]] that terminated in five digits, and legs that ended in three.[^Aliens-of-the-Galaxy-2] At least one Abednedo, the [[Scavenger|scavenger]] [[Roodown|"Crusher" Roodown]], was significantly larger than all other known Abednedo.[^Roodown-Databank-16]
 
 ## Society and culture
 
-A gregarious and clever species, the Abednedos' curiosity and acceptance of other species, as well as their skill with languages, made them a common sight in the galaxy. Many Abednedos were able to understand and speak [[Galactic Basic Standard|Basic]].[^Aliens-of-the-Galaxy-11] Their own [[Language|language]], [[Abednedish]],[^Databank-12] had its own [[Writing|writing]] system.[^Visual-4] A colonial species, they had migrated and adapted to dominate many worlds.[^VE-17]
+A gregarious and clever species, the Abednedos' curiosity and acceptance of other species, as well as their skill with languages, made them a common sight in the galaxy. Many Abednedos were able to understand and speak [[Galactic Basic Standard|Basic]].[^Aliens-of-the-Galaxy-2] Their own [[Language|language]], [[Abednedish]],[^Databank-12] had its own [[Writing|writing]] system.[^Visual-5] A colonial species, they had migrated and adapted to dominate many worlds.[^VE-17]
 
-Abednedos were strong supporters of the [[New Republic]].[^Aliens-of-the-Galaxy-11]
+Abednedos were strong supporters of the [[New Republic]].[^Aliens-of-the-Galaxy-2]
 
 ## History
 
@@ -72,11 +75,11 @@ Abednedos were strong supporters of the [[New Republic]].[^Aliens-of-the-Galaxy-
 
 Ello Asty joined the Resistance as a pilot.
 
-Abednedos evolved from an underground [[Precursor species|precursor species]]. They carved out a series of interconnected tunnel-dens, or warrens, to create massive cathedrals, which housed tens of thousands of family units.[^Aliens-of-the-Galaxy-11]
+Abednedos evolved from an underground [[Precursor species|precursor species]]. They carved out a series of interconnected tunnel-dens, or warrens, to create massive cathedrals, which housed tens of thousands of family units.[^Aliens-of-the-Galaxy-2]
 
-At some point, the precursor species evolved into the Abednedo, and they began to start living on the surface of their planet. There, they built multiple [[City|cities]], spanning the surface of Abednedo. The cities were endless sources of amusement and interest for Abednedos, but in contrast, could strike outsiders as chaotic, due to them including many ornamental spires, flagpoles, and riotously colored carvings.[^Aliens-of-the-Galaxy-11]
+At some point, the precursor species evolved into the Abednedo, and they began to start living on the surface of their planet. There, they built multiple [[City|cities]], spanning the surface of Abednedo. The cities were endless sources of amusement and interest for Abednedos, but in contrast, could strike outsiders as chaotic, due to them including many ornamental spires, flagpoles, and riotously colored carvings.[^Aliens-of-the-Galaxy-2]
 
-Shortly after the [[Battle of Endor]],[^Aliens-of-the-Galaxy-11] due to their allegiance to the [[Alliance to Restore the Republic]],[^Battlefront-II-18] the [[Galactic Empire|Empire]] occupied Abednedo, and the planet was [[Attack on Abednedo|subject]] to a [[Climate disruption array|climate disruption array]].[^Aliens-of-the-Galaxy-11] As such, they later elected to become part of the New Republic.[^Battlefront-II-18] After the [[Resistance]] was formed by [[General]] [[Leia Skywalker Organa Solo|Leia Organa]], the Abednedo were early supporters of Organa, and eventually several Abednedo joined the Resistance.[^TROS-VD-19]
+Shortly after the [[Battle of Endor]],[^Aliens-of-the-Galaxy-2] due to their allegiance to the [[Alliance to Restore the Republic]],[^Battlefront-II-18] the [[Galactic Empire|Empire]] occupied Abednedo, and the planet was [[Attack on Abednedo|subject]] to a [[Climate disruption array|climate disruption array]].[^Aliens-of-the-Galaxy-2] As such, they later elected to become part of the New Republic.[^Battlefront-II-18] After the [[Resistance]] was formed by [[General]] [[Leia Skywalker Organa Solo|Leia Organa]], the Abednedo were early supporters of Organa, and eventually several Abednedo joined the Resistance.[^TROS-VD-19]
 
 ## Abednedo in the galaxy
 
@@ -84,15 +87,15 @@ Shortly after the [[Battle of Endor]],[^Aliens-of-the-Galaxy-11] due to their al
 
 Slowen Lo
 
-A common sight in the galaxy, Abednedos were found in multiple professions, including freight crewmembers, soldiers, bureaucrats, and slicers.[^Aliens-of-the-Galaxy-11]
+A common sight in the galaxy, Abednedos were found in multiple professions, including freight crewmembers, soldiers, bureaucrats, and slicers.[^Aliens-of-the-Galaxy-2]
 
-Some Abednedo served in the Alliance to Restore the Republic. Shortly before the Battle of [[Endor]], [[Antrot]] was a [[Gender|male]] Abednedo tech specialist who was part of [[Operation Yellow Moon]], a mission led by Leia Organa that would see the placement of [[Hyperwave transceiver|hyper-transceivers]] in the [[Corva sector]] in an attempt to distract the Galactic Empire from the [[Rebel Alliance Navy|Alliance Fleet]] gathering over [[Sullust]]. This was done in order to launch its assault on the [[DS-2 Death Star II Mobile Battle Station|second Death Star]] at Endor. During the operation, Antrot [[Death|died]] in a [[Death|suicide]] attack that heavily damaged the Imperial ship the *[[Shieldmaiden]]*.[^Moving-Target-8] Another Abednedo was known to have served in the Alliance. The individual was present at a briefing on the status of stopping [[Operation - Cinder|Operation: Cinder]], an Imperial [[Contingency|contingency]] plan devised posthumously by [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]].[^Poe-Dameron-1-15] [[Awls Ooteek]] was another rebellion member.[^Empire-s-End-13]
+Some Abednedo served in the Alliance to Restore the Republic. Shortly before the Battle of [[Endor]], [[Antrot]] was a [[Gender|male]] Abednedo tech specialist who was part of [[Operation Yellow Moon]], a mission led by Leia Organa that would see the placement of [[Hyperwave transceiver|hyper-transceivers]] in the [[Corva sector]] in an attempt to distract the Galactic Empire from the [[Rebel Alliance Navy|Alliance Fleet]] gathering over [[Sullust]]. This was done in order to launch its assault on the [[DS-2 Death Star II Mobile Battle Station|second Death Star]] at Endor. During the operation, Antrot [[Death|died]] in a [[Death|suicide]] attack that heavily damaged the Imperial ship the *[[Shieldmaiden]]*.[^Moving-Target-9] Another Abednedo was known to have served in the Alliance. The individual was present at a briefing on the status of stopping [[Operation - Cinder|Operation: Cinder]], an Imperial [[Contingency|contingency]] plan devised posthumously by [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]].[^Poe-Dameron-1-15] [[Awls Ooteek]] was another rebellion member.[^Empire-s-End-13]
 
-Similarly, at least three Abednedo joined the Resistance,[^TFA-2][^Poe-Dameron-1-15] including [[Ello Asty]], who was a member of the New Republic's [[Precision air team|precision air team]] prior to joining the Resistance.[^Bloodline-20] During the [[Battle of Starkiller Base]], Asty was killed.[^TFA-2] Other Abednedos who joined the resistance included [[Technician|technician]] [[Oddy Muva]][^Poe-Dameron-1-15] and [[Pilot|pilot]] [[C'ai Threnalli]].[^TFA-2]
+Similarly, at least three Abednedo joined the Resistance,[^TFA-3][^Poe-Dameron-1-15] including [[Ello Asty]], who was a member of the New Republic's [[Precision air team|precision air team]] prior to joining the Resistance.[^Bloodline-20] During the [[Battle of Starkiller Base]], Asty was killed.[^TFA-3] Other Abednedos who joined the resistance included [[Technician|technician]] [[Oddy Muva]][^Poe-Dameron-1-15] and [[Pilot|pilot]] [[C'ai Threnalli]].[^TFA-3]
 
-Abednedo occasionally became [[Politics|politicians]].[^Empire-s-End-13][^Visual-4] In the [[Standard year|year]] [[5 ABY]],[^SW-GA-21] [[Bushar]] was an Abednedo [[Senator|senator]] who served in the [[New Republic Senate|Galactic Senate]] of the New Republic.[^Empire-s-End-13] Twenty-nine years later,[^SW-GA-21] [[Brasmon Kee]] represented Abednedo in the New Republic. He was killed by the [[Starkiller Base]] [[Superweapon|superweapon]] in the [[Hosnian Cataclysm]].[^Visual-4]
+Abednedo occasionally became [[Politics|politicians]].[^Empire-s-End-13][^Visual-5] In the [[Standard year|year]] [[5 ABY]],[^SW-GA-21] [[Bushar]] was an Abednedo [[Senator|senator]] who served in the [[New Republic Senate|Galactic Senate]] of the New Republic.[^Empire-s-End-13] Twenty-nine years later,[^SW-GA-21] [[Brasmon Kee]] represented Abednedo in the New Republic. He was killed by the [[Starkiller Base]] [[Superweapon|superweapon]] in the [[Hosnian Cataclysm]].[^Visual-5]
 
-The species could also become thugs and criminals. [[Arno Xan]] was a [[Thief|thief]] who built a collection of stolen Imperial [[Armor|armors]], which he sometimes wore.[^SW-U-3] [[Toomata Wree]], who was also known as Tooms, was a male Abednedo who was employed by [[Surat Nuat]] on the planet [[Akiva]]. Shortly after the Battle of Endor, Wree aided his fellow henchmen, [[Makarial Gravin]] and [[Herf (Ithorian)|Herf]], and attempted to retrieve goods stolen by spare parts shop owner [[Temmin Wexley]] from Surat's transport [[Starship|ship]]. However, they were rendered unconscious by Wexley's reprogrammed [[B1-series battle droid]], [[Mister Bones]].[^Aftermath-1] [[Dazur Dar]] was a member of the [[Data Seekers]], a group of [[Spy|espionage]] experts who sought to unravel mysteries about the [[Anoat sector]]'s ancient history. [[Marn Kel]] was another member of the Data Seekers who used his expert piloting skills to extract operatives from dangerous situations.[^SW-U-3]
+The species could also become thugs and criminals. [[Arno Xan]] was a [[Thief|thief]] who built a collection of stolen Imperial [[Armor|armors]], which he sometimes wore.[^SW-U-4] [[Toomata Wree]], who was also known as Tooms, was a male Abednedo who was employed by [[Surat Nuat]] on the planet [[Akiva]]. Shortly after the Battle of Endor, Wree aided his fellow henchmen, [[Makarial Gravin]] and [[Herf (Ithorian)|Herf]], and attempted to retrieve goods stolen by spare parts shop owner [[Temmin Wexley]] from Surat's transport [[Starship|ship]]. However, they were rendered unconscious by Wexley's reprogrammed [[B1-series battle droid]], [[Mister Bones]].[^Aftermath-1] [[Dazur Dar]] was a member of the [[Data Seekers]], a group of [[Spy|espionage]] experts who sought to unravel mysteries about the [[Anoat sector]]'s ancient history. [[Marn Kel]] was another member of the Data Seekers who used his expert piloting skills to extract operatives from dangerous situations.[^SW-U-4]
 
 !["Crusher" Roodown was a scavenger on Jakku.|200](https://static.wikia.nocookie.net/starwars/images/1/1f/Crusher_Roodown.png/revision/latest/scale-to-width-down/800)
 
@@ -101,7 +104,7 @@ The species could also become thugs and criminals. [[Arno Xan]] was a [[Thief|th
 
 "Crusher" Roodown was a scavenger on Jakku.
 
-A female Abednedo, [[Sowa Chuan]] was employed by [[Agent]] [[Terex]] of the [[First Order Security Bureau]] as a servant.[^Star-Wars-Poe-Dameron-6-Lockdown-Part-III-14] [[Durm Bormo]] was a male Abednedo [[Scout|scout]]. He worked with a team of adventurers on [[Jakku]] to discover the secrets of a crashed New Republic [[Starlight Wanderer|corvette]].[^TFA-Beginner-Game-22] Roodown, nicknamed "Crusher" Roodown, was a scavenger on the planet Jakku. His employer, the [[Junk dealer|junk dealer]] [[Unkar Plutt]], suspected he was selling salvage to a different buyer, and so [[Unkar's thugs]] cut off his arms. He was significantly larger than regular Abednedos. [[Ilco Munica]] was a [[Church of the Force]] member who lived in the [[Sacred Villages|village]] of [[Tuanul]], also on Jakku. Munica was killed by the [[First Order]], after they [[Attack on Tuanul|attacked]] Tuanul, looking for former explorer [[Lor San Tekka]], and his [[Map to Skywalker|map]] to [[Luke Skywalker]].[^Visual-4] [[Slowen Lo]] was a male Abednedo who resided on [[Canto Bight]].[^Slowen-Lo-DB-9]
+A female Abednedo, [[Sowa Chuan]] was employed by [[Agent]] [[Terex]] of the [[First Order Security Bureau]] as a servant.[^Star-Wars-Poe-Dameron-6-Lockdown-Part-III-14] [[Durm Bormo]] was a male Abednedo [[Scout|scout]]. He worked with a team of adventurers on [[Jakku]] to discover the secrets of a crashed New Republic [[Starlight Wanderer|corvette]].[^TFA-Beginner-Game-22] Roodown, nicknamed "Crusher" Roodown, was a scavenger on the planet Jakku. His employer, the [[Junk dealer|junk dealer]] [[Unkar Plutt]], suspected he was selling salvage to a different buyer, and so [[Unkar's thugs]] cut off his arms. He was significantly larger than regular Abednedos. [[Ilco Munica]] was a [[Church of the Force]] member who lived in the [[Sacred Villages|village]] of [[Tuanul]], also on Jakku. Munica was killed by the [[First Order]], after they [[Attack on Tuanul|attacked]] Tuanul, looking for former explorer [[Lor San Tekka]], and his [[Map to Skywalker|map]] to [[Luke Skywalker]].[^Visual-5] [[Slowen Lo]] was a male Abednedo who resided on [[Canto Bight]].[^Slowen-Lo-DB-10]
 
 ## Behind the scenes
 
@@ -117,7 +120,7 @@ A female Abednedo, [[Sowa Chuan]] was employed by [[Agent]] [[Terex]] of the [[F
 
 Concept art for what became the Abednedo.
 
-The Abednedo species were created by creature concept designer [[Jake Lunt Davies]] for the [[2015]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], and first appeared in the *[[Journey to Star Wars - The Force Awakens|Journey to Star Wars: The Force Awakens]]* prelude series.[^Aftermath-1] Five Abednedos appeared in the film, being Ilco Munica, "Crusher" Roodown, Ello Asty, Brasmon Kee[^Visual-4] and C'ai Threnalli.[^C-ai-Threnalli-Twitter-23] All characters were played by actors in costumes and animatronic masks, apart from Roodown, who was not animatronic. Ello Asty was performed by [[Paul Kasey]][^Creatures-24] and voiced by [[Matthew Wood]].[^Voices-of-Star-Wars-25] Asty's costume was also used for C'ai Threnalli.[^Threnalli-26] Crusher Roodown was portrayed by [[Ian Whyte]].[^Ian-Whyte-27] Ilco Munica was voiced by [[Dee Bradley Baker]].[^Voices-of-Star-Wars-25]
+The Abednedo species were created by creature concept designer [[Jake Lunt Davies]] for the [[2015]] film [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]], and first appeared in the *[[Journey to Star Wars - The Force Awakens|Journey to Star Wars: The Force Awakens]]* prelude series.[^Aftermath-1] Five Abednedos appeared in the film, being Ilco Munica, "Crusher" Roodown, Ello Asty, Brasmon Kee[^Visual-5] and C'ai Threnalli.[^C-ai-Threnalli-Twitter-23] All characters were played by actors in costumes and animatronic masks, apart from Roodown, who was not animatronic. Ello Asty was performed by [[Paul Kasey]][^Creatures-24] and voiced by [[Matthew Wood]].[^Voices-of-Star-Wars-25] Asty's costume was also used for C'ai Threnalli.[^Threnalli-26] Crusher Roodown was portrayed by [[Ian Whyte]].[^Ian-Whyte-27] Ilco Munica was voiced by [[Dee Bradley Baker]].[^Voices-of-Star-Wars-25]
 
 During the production of *The Force Awakens*, Ello Asty was named as a reference to the album [*Hello Nasty*](https://en.wikipedia.org/wiki/Hello_Nasty) by the hip hop group [Beastie Boys](https://en.wikipedia.org/wiki/Beastie_Boys).[^Beasty-Boys-28] The director of the film, [[J.J. Abrams]], is a fan of the band, and said that the name was a suggestion from the creature department. The name was approved by him, due to the Beastie Boys reference, having previously featured their song "[Sabotage](https://en.wikipedia.org/wiki/Sabotage_(song%29)" in [*Star Trek*](https://en.wikipedia.org/wiki/Star_Trek_(film%29) and "[Body Movin'](https://en.wikipedia.org/wiki/Body_Movin%27)" in [*Star Trek Into Darkness*](https://en.wikipedia.org/wiki/Star_Trek_Into_Darkness). In addition, it served as a phonetic reference to his television show [*Lost*](https://en.wikipedia.org/wiki/Lost_(TV_series%29).[^JJ-s-fandom-29]
 
@@ -150,16 +153,16 @@ The name Abednedo itself is a reference to the song "Shadrach" from *Paul's Bout
 ## Notes and references
 
 | [^Aftermath-1]: [[Aftermath (novel)|*Aftermath*]]
-[^TFA-2]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^SW-U-3]: *[[Star Wars - Uprising|Star Wars: Uprising]]*
-[^Visual-4]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
-[^Adventures-5-5]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[The Incident, Part 1]]" — [[Star Wars Adventures (2020) 5|*Star Wars Adventures* (2020) 5]]
-[^Poe-Dameron-2-6]: [[Poe Dameron 2|*Poe Dameron* 2]]
-[^Jedi-Fallen-Order-7]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
-[^Moving-Target-8]: *[[Moving Target - A Princess Leia Adventure|Moving Target: A Princess Leia Adventure]]*
-[^Slowen-Lo-DB-9]: [Slowen Lo](https://www.starwars.com/databank/slowen-lo) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910170406/https://www.starwars.com/databank/slowen-lo))
-[^The-Jellyfruit-Pursuit-10]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Jellyfruit Pursuit]]"
-[^Aliens-of-the-Galaxy-11]: *[[Star Wars - Aliens of the Galaxy|Star Wars: Aliens of the Galaxy]]*
+[^Aliens-of-the-Galaxy-2]: *[[Star Wars - Aliens of the Galaxy|Star Wars: Aliens of the Galaxy]]*
+[^TFA-3]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
+[^SW-U-4]: *[[Star Wars - Uprising|Star Wars: Uprising]]*
+[^Visual-5]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
+[^Adventures-5-6]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[[The Incident, Part 1]]" — [[Star Wars Adventures (2020) 5|*Star Wars Adventures* (2020) 5]]
+[^Poe-Dameron-2-7]: [[Poe Dameron 2|*Poe Dameron* 2]]
+[^Jedi-Fallen-Order-8]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
+[^Moving-Target-9]: *[[Moving Target - A Princess Leia Adventure|Moving Target: A Princess Leia Adventure]]*
+[^Slowen-Lo-DB-10]: [Slowen Lo](https://www.starwars.com/databank/slowen-lo) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910170406/https://www.starwars.com/databank/slowen-lo))
+[^The-Jellyfruit-Pursuit-11]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Jellyfruit Pursuit]]"
 [^Databank-12]: [Abednedo](https://www.starwars.com/databank/abednedo) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714224623/https://www.starwars.com/databank/abednedo))
 [^Empire-s-End-13]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
 [^Star-Wars-Poe-Dameron-6-Lockdown-Part-III-14]: [[Poe Dameron 6|*Poe Dameron* 6]]

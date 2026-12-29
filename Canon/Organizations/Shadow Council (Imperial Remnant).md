@@ -1,8 +1,8 @@
 ---
 title: "Shadow Council (Imperial Remnant)"
 source: "https://starwars.fandom.com/wiki/Shadow_Council_(Imperial_Remnant)"
-revision: 15904862
-archived: 2026-12-21
+revision: 15912792
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Remnant organizations]]"
@@ -100,7 +100,7 @@ In the end, despite the reinforcements he secured from Hux and Pellaeon,[^Chapte
 
 ### Loss of Barro and Coin
 
-Around [[14 ABY]],[^FilmDate-17] Barro was hosting a gathering of local leaders under his oppression when his base was stormed by Din Djarin, who was hunting down Imperial warlords on behalf of the New Republic. Barro attempted to escape in an [[INT-4 Interceptor]], only for Djarin to shoot him down after hijacking his [[All Terrain Armored Transport]].[^MaG-18]
+Around [[14 ABY]],[^FilmDate-17] Barro was hosting a gathering of local leaders under his oppression when his base was stormed by Din Djarin, who was hunting down Imperial warlords on behalf of the New Republic. Barro attempted to escape in an [[INT-4 Interceptor]], only for Djarin to shoot him down after hijacking his [[All Terrain Armored Transport (Prototype)|AT-AT/P]].[^MaG-18]
 
 Djarin would later undertake a contract for [[The Twins (2)|the Twins]] to retrieve their nephew [[Rotta]] from the gladiator pits of [[Shakari]], in exchange for the identity and whereabouts of Commander Janu Coin, as New Republic intelligence only knew his surname. Djarin would unknowingly meet Coin, who was posing as a crime lord, and tried to buy Rotta's contract but was rebuffed. Djarin was later captured attempting to free Rotta and later thrown into the gladiator pit against the Hutt champion, ultimately besting him yet chose to yield. Determined to profit, Coin would then double-cross Rotta and sicced all his [[Dejarik]] gladiators against both him and Djarin. Djarin would subsequently escape and captured Rotta, from whom he learned Coin's true identity, and abducted him from his [[Janu Coin's estate|beachside estate]] with the aid of [[Garazeb Orrelios]] and delivered him to [[Adelphi Base]]. Coin would later confess under interrogation that the Twins were secretly feeding information to the Imperial remnants, leading Colonel [[Ward]] to lead the [[Adelphi Rangers]] on an [[Battle of Nal Hutta (Din Djarin)|assault]] on the Twins' palace on [[Nal Hutta]].[^MaG-18]
 

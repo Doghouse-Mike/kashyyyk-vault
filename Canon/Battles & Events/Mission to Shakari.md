@@ -1,8 +1,8 @@
 ---
 title: "Mission to Shakari"
 source: "https://starwars.fandom.com/wiki/Mission_to_Shakari"
-revision: 15820945
-archived: 2026-12-02
+revision: 15911759
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 14 ABY]]"
   - "[[Category - Battles in the Outer Rim]]"
@@ -26,7 +26,7 @@ tags:
 > | Place | [[Shakari]][^TMAG-1] |
 > | Outcome | • [[New Republic]] victory[^TMAG-1]<br>• Janu Coin is successfully captured and brought to [[Adelphi Base]][^TMAG-1]<br>• [[Din Djarin]] breaks his deal with [[The Twins (2)\|The Twins]] by not giving Rotta to them[^TMAG-1] |
 
-Sometime after [[Attack on Barro's Imperial remnant|attacking]] [[Commander]] [[Barro]]'s [[Barro's Imperial remnant|Imperial remnant]] on the [[Outer Rim Territories]], [[Mandalorian]] [[Din Djarin]] and his [[Mandalorian apprentice|apprentice]] [[Din Grogu]] started a **mission** on the [[Moon|moon]] [[Shakari]] under the orders of [[New Republic]] [[Colonel|colonel]] [[Ward]], to not only to rescue the [[Hutt]] [[Rotta]], but also find and capture the [[Imperial Warlord]] [[Janu Coin]].[^TMAG-1]
+Sometime after [[Attack on Barro's Imperial remnant|attacking]] [[Commander]] [[Barro]]'s [[Barro's Imperial remnant|Imperial remnant]] on the [[Outer Rim Territories]], [[Mandalorian]] [[Din Djarin]] and his [[Mandalorian apprentice|apprentice]] [[Din Grogu]] started a **mission** on the [[Moon|moon]] [[Shakari]] under the orders of [[New Republic]] [[Colonel]] [[Ward]], to not only to rescue the [[Hutt]] [[Rotta]], but also find and capture the [[Imperial Warlord]] [[Janu Coin]].[^TMAG-1]
 
 ## Behind the scenes
 

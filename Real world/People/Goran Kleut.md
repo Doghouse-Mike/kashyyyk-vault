@@ -1,8 +1,8 @@
 ---
 title: "Goran Kleut"
 source: "https://starwars.fandom.com/wiki/Goran_Kleut"
-revision: 15895015
-archived: 2026-12-21
+revision: 15911382
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars - Episode III Revenge of the Sith actors]]"
 kind: "People"
@@ -28,4 +28,4 @@ tags:
 ## External links
 
 - [Goran Kleut](https://www.imdb.com/name/nm2377520) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- [Goran Kleut (Lampa Fay)](https://web.archive.org/web/20220930161253/https://starwarsinterviews.com/prequel-trilogy/episode-iii-revenge-of-the-sith/goran-kleut-lampay-fay) by [[Dennis Pellegrom]] on [[Star Wars Interviews]] ([[September]], [[2010]]) ([original page](https://starwarsinterviews.com/prequel-trilogy/episode-iii-revenge-of-the-sith/goran-kleut-lampay-fay) now obsolete)
+- [Goran Kleut (Lampa Fay)](https://web.archive.org/web/20220930161253/https://starwarsinterviews.com/prequel-trilogy/episode-iii-revenge-of-the-sith/goran-kleut-lampay-fay) on [[Star Wars Interviews]] ([original page](https://starwarsinterviews.com/prequel-trilogy/episode-iii-revenge-of-the-sith/goran-kleut-lampay-fay) now obsolete)

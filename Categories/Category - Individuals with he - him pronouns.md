@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7,924)
+## Pages in this category (7,939)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Deathfire'|"Deathfire"]]
@@ -237,6 +237,7 @@ In other languages
 - [[Angel (pirate)]]
 - [[Angor]]
 - [[Angus Thermopyle]]
+- [[Anguyz Evar]]
 - [[Anib Ney]]
 - [[Anis]]
 - [[Anj Rujj - Legends|Anj Rujj/Legends]]
@@ -1031,6 +1032,5 @@ In other languages
 - [[Buzz - Legends|Buzz/Legends]]
 - [[By't Distombe]]
 - [[Byph]]
-- [[Byrco Hansid]]
 
-*…and 6,924 more — see this note's backlinks.*
+*…and 6,939 more — see this note's backlinks.*

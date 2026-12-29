@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (272)
+## Pages in this category (273)
 
 - [[Aayu]]
 - [[Abaron]]
@@ -71,6 +71,7 @@ In other languages
 - [[Cytharat]]
 - [[Dakron]]
 - [[Darrok]]
+- [[Darth Jaga]]
 - [[Darth Soverus]]
 - [[Dashar]]
 - [[Davorak]]

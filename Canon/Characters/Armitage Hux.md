@@ -6,8 +6,8 @@ aliases:
   - "Hux"
   - "Nux"
 source: "https://starwars.fandom.com/wiki/Armitage_Hux"
-revision: 15910389
-archived: 2026-12-27
+revision: 15911259
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order admirals and generals]]"

@@ -5,8 +5,8 @@ aliases:
   - "Dawn raids on Endor"
   - "Evacuation of Endor"
 source: "https://starwars.fandom.com/wiki/Battle_of_Endor"
-revision: 15886197
-archived: 2026-12-21
+revision: 15912502
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles of Endor]]"
@@ -374,7 +374,9 @@ Inferno Squad witnessed the destruction of the second Death Star
 
 Rebel Commander[^Vader-s-Castle-1-60] [[Lina Graf]] fought on the ground during the battle and watched the Death Star's explosion from Endor's surface.[^Ghosts-5-61] Upon seeing the Death Star's destruction, Inferno Squad was ordered to evacuate back to the *Corvus* by Admiral Versio. At this point, the rebel fleet had sent [[UT-60D U-wing starfighter - support craft|U-wings]] to deploy reinforcement rebel ground forces, and the remaining Imperial forces on Endor were being overrun. Iden and others quickly wiped out a rebel force that was attempting to claim heavy weaponry from a second Imperial bunker before they helped a squad of stormtroopers, who had been ambushed by rebel troops and were pinned down near a crashed *Lambda*-class shuttle. Afterward, Inferno Squad then fought their way to squad member [[Del Meeko]]'s position, where he and a squad of stormtroopers waited by a downed TIE fighter. Together, the group moved to take back [[Platform 4]] from the rebels, and after securing the base of the platform, Inferno Squad stormed the top and evacuated the moon in TIE fighters as more reinforcements arrived on U-wings.[^Battlefront-II-16]
 
-Once they had reached the wreckage of the second Death Star, the squad discovered that the *Corvus* was damaged in the explosion and had to undergo repairs to get the power back and the engine working. Three MC80 Star Cruisers cornered the *Corvus* while a fourth engaged the nearby *Eviscerator*. The cruisers deployed X-wings and [[BTL Y-wing starfighter|Y-wings]] in order to attack the corvette, but the fighters were quickly destroyed by Inferno Squad. Once the *Corvus*'s repairs were complete, Meeko boarded while Iden was summoned to the *Eviscerator*, and the two vessels departed for [[Vardos]].[^Battlefront-II-16] Maintenance technician [[Tern Koyatta]], who had been assigned to Endor during the second Death Star operation and worked to establish a secret [[Imperial weapons cache]] for the Empire in case the battle station was destroyed, stole an [[Imperial officer's uniform]] from a dead officer during the battle, using that uniform and a [[Code cylinder|code cylinder]] to present himself as a general[^Ewoks-4-62] after his escape from Endor;[^Ewoks-1-63] in his cover story,[^Ewoks-4-62] he had served as the administrator of a hidden weapons depot on Endor and attempted to escape the battle with several subordinates aboard a [[Frigate|frigate]], only for their vessel to be hit by the Death Star's debris. He continued to allege that he and those who survived the impact were left adrift for a time, with those subordinates eventually jettisoned themselves from the vessel so Koyatta, their ranking officer, could have more air.[^Ewoks-1-63]
+Once they had reached the wreckage of the second Death Star, the squad discovered that the *Corvus* was damaged in the explosion and had to undergo repairs to get the power back and the engine working. Three MC80 Star Cruisers cornered the *Corvus* while a fourth engaged the nearby *Eviscerator*. The cruisers deployed X-wings and [[BTL Y-wing starfighter|Y-wings]] in order to attack the corvette, but the fighters were quickly destroyed by Inferno Squad. Once the *Corvus*'s repairs were complete, Meeko boarded while Iden was summoned to the *Eviscerator*, and the two vessels departed for [[Vardos]].[^Battlefront-II-16]
+
+Maintenance technician [[Tern Koyatta]], who had been assigned to Endor during the second Death Star operation and worked to establish a secret [[Imperial weapons cache]] for the Empire in case the battle station was destroyed, stole an [[Imperial officer's uniform]] from a dead officer during the battle, using that uniform and a [[Code cylinder|code cylinder]] to present himself as a general[^Ewoks-4-62] after his escape from Endor;[^Ewoks-1-63] in his cover story,[^Ewoks-4-62] he had served as the administrator of a hidden weapons depot on Endor and attempted to escape the battle with several subordinates aboard a [[Frigate|frigate]], only for their vessel to be hit by the Death Star's debris. He continued to allege that he and those who survived the impact were left adrift for a time, with those subordinates eventually jettisoned themselves from the vessel so Koyatta, their ranking officer, could have more air.[^Ewoks-1-63]
 
 ## Aftermath
 
@@ -428,7 +430,7 @@ In regards to the Death Star II, its [[Death Star ruins|remains]] fell on the [[
 | Craft | Class | Crew | Status |
 | --- | --- | --- | --- |
 | *[[Home One]]*[^Episode-VI-6] | [[MC80A Home One Type Heavy Star Cruiser]][^Episode-VI-6] | [[Admiral\|Adm.]] [[Gial Ackbar]][^Episode-VI-6] | Survived[^Episode-VI-6] |
-| [[Executive officer - Legends\|1st Off.]] [[Thaneespi]][^Episode-VI-6] |
+| [[Executive officer\|1st Off.]] [[Thaneespi]][^Episode-VI-6] |
 | [[Captain\|Cpt.]] [[Nadrinakar]][^Shockwave-71] |
 | Capt. [[Verrack]][^Episode-VI-6] |
 | *[[Liberty]]*[^Episode-VI-6] | [[MC80 Liberty Type Heavy Star Cruiser]][^Episode-VI-6] |  | Destroyed (superlaser)[^Episode-VI-6] |

@@ -14,11 +14,12 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
 - [[Gank]]
 - [[Gorran]]
 - [[Graz]]
+- [[Revan Adara]]
 - [[Unidentified Gank assassin]]
 - [[Unidentified Gank bounty hunter]]
 - [[Unidentified Gank minion 1]]

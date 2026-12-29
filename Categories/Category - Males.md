@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24,904)
+## Pages in this category (24,903)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Backstabber'|"Backstabber"]]
@@ -615,6 +615,7 @@ In other languages
 - [[Angrigo]]
 - [[Angry Rodian]]
 - [[Angu Drombb]]
+- [[Anguyz Evar]]
 - [[Anhur]]
 - [[Anice's brother]]
 - [[Anis]]
@@ -1032,6 +1033,5 @@ In other languages
 - [[Attuma Duum]]
 - [[Aubin Kleej]]
 - [[Aubro Ahntanda]]
-- [[Auddo Slokay]]
 
-*…and 23,904 more — see this note's backlinks.*
+*…and 23,903 more — see this note's backlinks.*

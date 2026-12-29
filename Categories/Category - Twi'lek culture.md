@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (80)
+## Pages in this category (81)
 
 - [[Annual lylek hunt]]
 - [[Boona (mythology)]]
@@ -92,6 +92,7 @@ In other languages
 - [[Twi'janii]]
 - [[Twi'lek Culture and the History of Ryloth]]
 - [[Twi'lek healing baths]]
+- [[Twi'lek Poker]]
 - [[Twi'lek Ruling Council]]
 - [[Twi'lek Spice Conflict]]
 - [[Twi'lek story-chain]]

@@ -3,8 +3,8 @@ title: "July 3"
 aliases:
   - "Jul 3"
 source: "https://starwars.fandom.com/wiki/July_3"
-revision: 15676376
-archived: 2026-12-02
+revision: 15911433
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,6 +19,7 @@ tags:
 - [[2002]] – [[Star Wars (1998) 43|*Star Wars* (1998) 43]] published.
 - 2002 – [[Star Wars - The Hunt for Aurra Sing (trade paperback)|*Star Wars Republic: The Hunt for Aurra Sing*]] trade paperback published.
 - 2002 – *[[The Official Star Wars Fact File 27]]* published.
+- [[2008]] – [[Star Wars - Das offizielle Magazin 50|*Star Wars - Das offizielle Magazin* 50]] published.[^Date-3]
 - [[2009]] – *[[The Old Republic, Threat of Peace Act 2 - New Galactic Order|The Old Republic, Threat of Peace Act 2: New Galactic Order]]* webcomic begins publishing online.
 - 2009 – *[[Timeline 3 - The Return of the Mandalorians|Timeline 3: The Return of the Mandalorians]]* released on [StarWarsTheOldRepublic.com](http://www.swtor.com).
 - [[2017]] – *[[Star Wars Forces of Destiny]]* premieres with "[[Sands of Jakku]]" on YouTube.
@@ -35,6 +36,7 @@ tags:
 
 [^Tom-Cruise-1]: [Tom Cruise](https://www.britannica.com/biography/Tom-Cruise) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260630035521/https://www.britannica.com/biography/Tom-Cruise))
 [^Yeardley-Smith-2]: *[[This Week! in Star Wars]]* [San Diego Comic-Con Exclusives, Brand New LEGO Art, and More!](https://www.youtube.com/watch?v=-BZX-WxjhFE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200703022849/https://www.youtube.com/watch?v=-BZX-WxjhFE))
+[^Date-3]: [*Star Wars: Das Offiziel Magazin* #50](https://web.archive.org/web/20080705172347/https://www.starwars.com/vault/books/f20080703fanmag.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/f20080703fanmag.html) is defunct)
 
 ## External links
 

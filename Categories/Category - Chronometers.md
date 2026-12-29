@@ -18,10 +18,11 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (7)
 
 - [[Clockwatcher]]
 - [[Garrote chrono]]
+- [[Herglic chronometer]]
 - [[Sandpipe]]
 - [[Time Piece Model 7643]]
 - [[Vennoc-x Chronometer]]

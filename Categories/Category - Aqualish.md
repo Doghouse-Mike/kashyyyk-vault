@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (118)
+## Pages in this category (119)
 
 - [[Airba]]
 - [[Amda Wabo]]
@@ -95,6 +95,7 @@ In other languages
 - [[Parr]]
 - [[Peggin Dulin]]
 - [[Phirk]]
+- [[Poldher]]
 - [[Pune Zignat]]
 - [[Pune Zignat - Legends|Pune Zignat/Legends]]
 - [[Qual'do Herm]]

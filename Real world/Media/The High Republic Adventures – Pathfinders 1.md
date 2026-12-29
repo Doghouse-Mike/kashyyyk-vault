@@ -4,8 +4,8 @@ aliases:
   - "Pathfinders 1"
   - "The High Republic Adventures: Pathfinders 1"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_1"
-revision: 15911016
-archived: 2026-12-27
+revision: 15911381
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -21,7 +21,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Writer | [[George Mann]][^Dark-Horse-1] |
-> | Penciller | Partha Pratim[^Dark-Horse-1] |
+> | Penciller | [[Partha Pratim]][^Dark-Horse-1] |
 > | Inker | Jagdish Kumar[^Dark-Horse-1] |
 > | Letterer | [[Comicraft]][^Dark-Horse-1] |
 > | Colorist | [[Michael Atiyeh]][^Dark-Horse-1] |
@@ -35,7 +35,7 @@ tags:
 > | Issue number | 1[^Dark-Horse-1] |
 > | Followed by | [[The High Republic Adventures – Pathfinders 2\|*The High Republic Adventures – Pathfinders* 2]] |
 
-***The High Republic Adventures – Pathfinders* 1** is the first issue of the [[2026]] [[Canon|canon]] [[Star Wars comic books|comic]] book miniseries *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]*. The issue was written by [[George Mann]], illustrated by Partha Pratim, Jagdish Kumar, and [[Michael Atiyeh]], and published by [[Dark Horse Comics]] on [[March 25]], 2026.
+***The High Republic Adventures – Pathfinders* 1** is the first issue of the [[2026]] [[Canon|canon]] [[Star Wars comic books|comic]] book miniseries *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]*. The issue was written by [[George Mann]], illustrated by [[Partha Pratim]], Jagdish Kumar, and [[Michael Atiyeh]], and published by [[Dark Horse Comics]] on [[March 25]], 2026.
 
 ## Publisher's summary
 
@@ -102,7 +102,7 @@ Locations
 
 Organizations and titles
 
-| - [[Aide]]   - [[Chief Aide]] - [[Galactic Republic]]   - [[Office of the Frontier]] (Mentioned only)     - Proctor (First appearance) (Appears in hologram)   - [[Republic Pathfinder]]     - [[Communications team]]     - [[Outer Rim Exploration Team]]       - Pathfinder team (Lightbringer) (First appearance) - [[General]] - Jagothian Dominion (First appearance) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Master]]   - [[Pathfinder Jedi]] |
+| - [[Aide]]   - [[Chief Aide]] - [[Galactic Republic]]   - [[Office of the Frontier]] (Mentioned only)     - Proctor (First appearance) (Appears in hologram)   - [[Republic Pathfinder]]     - [[Communications team]]     - [[Outer Rim Exploration Team]]       - [[Pathfinder team (Lightbringer)]] (First appearance) - [[General]] - [[Jagothian Dominion]] (First appearance) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi High Council]] (Mentioned only)   - [[Jedi Master]]   - [[Pathfinder Jedi]] |
 | --- |
 
 Sentient species
@@ -112,7 +112,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Starship]]   - Atticus Cale's shuttle (First appearance)   - [[Pathfinder ship]]     - [[Lightbringer]] (First appearance) - [[Tank]] |
+| - [[Starship]]   - [[Atticus Cale's shuttle]] (First appearance)   - [[Pathfinder ship]]     - [[Lightbringer]] (First appearance) - [[Tank]] |
 | --- |
 
 Weapons and technology
@@ -122,7 +122,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Clothing]]   - [[Robe]]     - [[Jedi apparel]] - [[The Force]]   - [[Force-sensitive]] - [[Language]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you\|May the Force be with us]]" - [[Lekku]] - [[Near-human (2)\|Near-human]] |
+| - [[Clothing]]   - [[Robe]]     - [[Jedi apparel]] - [[The Force]]   - [[Force-sensitive]] - [[Language]]   - [[Binary]]   - [[Galactic Basic Standard]]     - "[[May the Force be with you\|May the Force be with us]]" - [[Lekku]] - [[Near-human (2)\|Near-human]] |
 | --- |
 
 ## Sources

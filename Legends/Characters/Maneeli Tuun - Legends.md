@@ -4,8 +4,8 @@ aliases:
   - "Maneeli Tuun/Legends"
   - "Naturian"
 source: "https://starwars.fandom.com/wiki/Maneeli_Tuun/Legends"
-revision: 15831391
-archived: 2026-12-02
+revision: 15912177
+archived: 2026-12-29
 categories:
   - "[[Category - Healers and doctors]]"
   - "[[Category - Kallidahin]]"

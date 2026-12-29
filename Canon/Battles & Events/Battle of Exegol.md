@@ -1,8 +1,8 @@
 ---
 title: "Battle of Exegol"
 source: "https://starwars.fandom.com/wiki/Battle_of_Exegol"
-revision: 15818100
-archived: 2026-12-02
+revision: 15911301
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 35 ABY]]"
   - "[[Category - Battles of Exegol]]"
@@ -130,7 +130,7 @@ The Sith Lord attacked the dyad with the dark side, draining Solo and Rey of the
 
 Blocking swings from Ushar's war club and [[Trudgen's vibrocleaver]], Solo Force pushed Ap'lek to his death, as he restrained and felled Vicrul. Trudgen attempted to attack his former leader but was effortlessly stabbed in the chest. Ushar attempted to attack too but Solo leapt over him and stabbed him from the back. After Ushar dropped dead, Solo then arrived at Sidious' lair and reunited with Rey, who had just finished off Sidious' Sovereign Protectors.[^Episode-IX-1]
 
-At first, Sidious intended to kill both of them, but realized that the duo together made a [[Force dyad]], a phenomenon that, according to Sidious, was a power like life itself and had not been seen in generations. Realizing that their powers combined would allow him to fully return to life, the Emperor used the Force to drain the life energy of both Rey and Solo to restore himself to the form he had before his first death at the hand of Solo's grandfather, during the [[Battle of Endor]]. Drained of their powers, Rey and Solo collapsed to the floor. Having no further need for Solo, Sidious used the Force to throw him into a nearby abyss, exclaiming revenge for what Darth Vader did to him and declaring the death of the [[Skywalker family]].[^Episode-IX-1]
+At first, Sidious intended to kill both of them, but realized that the duo together made a [[Force dyad]], a phenomenon that, according to Sidious, was a power like life itself and had not been seen in generations. Realizing that their powers combined would allow him to fully return to life, the Emperor used the Force to drain the life energy of both Rey and Solo to restore himself to the form he had before his first death at the hand of Solo's grandfather, during the [[Battle of Endor]]. Drained of their powers, Rey and Solo collapsed to the floor. Having no further need for Solo, Sidious used the Force to throw him into a nearby abyss, exclaiming revenge for what Darth Vader did to him on the [[DS-2 Death Star II Mobile Battle Station]] and declaring the death of the [[Skywalker family]].[^Episode-IX-1]
 
 ### The galaxy fleet arrives
 

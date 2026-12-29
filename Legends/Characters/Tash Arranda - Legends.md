@@ -5,8 +5,8 @@ aliases:
   - "Jak Arranda"
   - "Tash arranda"
 source: "https://starwars.fandom.com/wiki/Tash_Arranda/Legends"
-revision: 15618889
-archived: 2026-12-03
+revision: 15911860
+archived: 2026-12-29
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Females]]"
@@ -32,15 +32,17 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Alderaan - Legends\|Alderaan]] |
-> | Born | [[13 BBY - Legends\|13 BBY]], Alderaan |
+> | Homeworld | [[Alderaan - Legends\|Alderaan]][^GF-EA-1] |
+> | Born | [[13 BBY - Legends\|13 BBY]], Alderaan[^GF-EA-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Female]] |
-> | Hair color | Blonde |
-> | Eye color | Blue |
+> | Species | [[Human - Legends\|Human]][^GF-EA-1] |
+> | Gender | [[Gender - Legends\|Female]][^GF-EA-1] |
+> | Pronouns | She/her[^GF-EA-1] |
+> | Hair color | Blonde[^GF-EA-1] |
+> | Eye color | Blue[^GF-Clones-2] |
 > | **Family information** | |
-> | Sibling(s) | [[Zak Arranda - Legends\|Zak Arranda]] |
+> | Parent(s) | • [[Kalf Arranda]][^HDSPL-3]<br>• [[Milessa Arranda]][^HDSPL-3] |
+> | Sibling(s) | [[Zak Arranda - Legends\|Zak Arranda]][^GF-EA-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]]<br>• [[New Jedi Order]]<br>• [[New Republic - Legends\|New Republic]]<br>• [[Galactic Federation of Free Alliances]] |
 
@@ -101,6 +103,8 @@ She was determined to set herself as an example for her younger brother to follo
 ## Notes and references
 
 [^GF-EA-1]: *[[Galaxy of Fear - Eaten Alive|Galaxy of Fear: Eaten Alive]]*
+[^GF-Clones-2]: *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]*
+[^HDSPL-3]: *[[Death in the Slave Pits of Lorrd|Death in the Slave Pits of Lorrd: A Hyperspace Exclusive]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/fiction/feature20090531/index.html?page=1)) (content obsolete and backup link not available)*
 
 In other languages
 

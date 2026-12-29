@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Helmet Collection 37"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_37"
-revision: 15115366
-archived: 2026-12-03
+revision: 15911162
+archived: 2026-12-29
 categories:
   - "[[Category - 2016 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -20,7 +20,7 @@ tags:
 > | Editor(s) | [[Andrew Kemp]][^HC-Credits-1] |
 > | Contributor(s) | • [[Iain Lowson]] (author)[^HC-Credits-1]<br>• [[Graham Miller]] (designer)[^HC-Credits-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[February 9]], [[2016]] (France)[^France-2] |
 > | International releases | [[May 31]], [[2017]] (UK)[^Date-3] |
 > | Pages | 20 |
@@ -30,7 +30,7 @@ tags:
 > | Previous | [[Star Wars Helmet Collection 36\|Issue 36]] |
 > | Next | [[Star Wars Helmet Collection 38\|Issue 38]] |
 
-***Star Wars Helmet Collection* 37** is the thirty-seventh issue of *[[Star Wars Helmet Collection]]*, published by [[De Agostini]]. The issue includes a 1:5 scale replica of an [[Advanced Recon Force trooper|Advanced Recon Force Scout Trooper]] [[Helmet|helmet]]. It was published on [[February 9]], [[2016]] in France by the Altaya brand, and on [[May 31]], [[2017]] in the United Kingdom.
+***Star Wars Helmet Collection* 37** is the thirty-seventh issue of *[[Star Wars Helmet Collection]]*, published by [[DeAgostini|De Agostini]]. The issue includes a 1:5 scale replica of an [[Advanced Recon Force trooper|Advanced Recon Force Scout Trooper]] [[Helmet|helmet]]. It was published on [[February 9]], [[2016]] in France by the Altaya brand, and on [[May 31]], [[2017]] in the United Kingdom.
 
 ## Contents
 
@@ -49,7 +49,7 @@ tags:
 
 Characters
 
-| - [[Gial Ackbar]] (Picture only) - [[BB-8]] (Picture only) - [[Jar Jar Binks]] - [[Borgo]] (Indirect mention only) - [[Ezra Bridger]] - [[C-3PO]] (Picture only) - [[Gree (clone trooper)\|CC-1004]] "Gree" (Picture only) - [[Bly\|CC-5052]] "Bly" (Indirect mention only) - [[Neyo\|CC-8826]] "Neyo" (Picture only) - [[Ponds]] - [[Dooku]] - [[Eighth Brother]] (Indirect mention only) - [[Fifth Brother]] (Indirect mention only) - [[Grievous]] - [[Kanan Jarrus]] - [[Tee Watt Kaa]] (Picture only) - [[Maz Kanata]] - [[Obi-Wan Kenobi]] - [[Rish Loo]] - [[Lyonie]] - [[Yogar Lyste]] - [[Crix Madine]] - [[Shu Mai]] - [[Malakili]] - [[Maul]] - [[Droopy McCool]] - [[ME-8D9]] - [[Mon Mothma]] - [[Rugor Nass]] - [[Ten Numb]] (Picture only) - [[Issa-Or]] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Pateesa]] - [[Rey Skywalker\|Rey]] (Picture only) - [[Rex]] (Indirect mention only) - [[Gupat Roshti]] (Indirect mention only) - [[Aayla Secura]] (Indirect mention only) - [[Seventh Sister]] (Indirect mention only) - [[Darth Sidious]] - [[Anakin Skywalker]]/Darth Vader - [[Luke Skywalker]] - [[Sy Snootles]] - [[Han Solo]] - [[Cham Syndulla]] - [[Wat Tambor]] - [[Ahsoka Tano]] - [[Teedo (Niima Outpost)\|Teedo]] (Picture only) - [[Jabba Desilijic Tiure]] - [[Tub]] (Picture only) - [[Unidentified clone lieutenant]] (Picture only) - [[Cobb Vanth]] - [[Mace Windu]] - [[Yoda]] |
+| - [[Gial Ackbar]] (Picture only) - [[BB-8]] (Picture only) - [[Jar Jar Binks]] - [[Borgo]] (Indirect mention only) - [[Ezra Bridger]] - [[C-3PO]] (Picture only) - [[Gree (clone trooper)\|CC-1004]] "Gree" (Picture only) - [[Bly\|CC-5052]] "Bly" (Indirect mention only) - [[Neyo\|CC-8826]] "Neyo" (Picture only) - [[CT-3423 (2)\|CT-3423]] (Picture only) - [[Ponds]] - [[Dooku]] - [[Eighth Brother]] (Indirect mention only) - [[Fifth Brother]] (Indirect mention only) - [[Grievous]] - [[Kanan Jarrus]] - [[Tee Watt Kaa]] (Picture only) - [[Maz Kanata]] - [[Obi-Wan Kenobi]] - [[Rish Loo]] - [[Lyonie]] - [[Yogar Lyste]] - [[Crix Madine]] - [[Shu Mai]] - [[Malakili]] - [[Maul]] - [[Droopy McCool]] - [[ME-8D9]] - [[Mon Mothma]] - [[Rugor Nass]] - [[Ten Numb]] (Picture only) - [[Issa-Or]] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[Pateesa]] - [[Rey Skywalker\|Rey]] (Picture only) - [[Rex]] (Indirect mention only) - [[Gupat Roshti]] (Indirect mention only) - [[Aayla Secura]] (Indirect mention only) - [[Seventh Sister]] (Indirect mention only) - [[Darth Sidious]] - [[Anakin Skywalker]]/Darth Vader - [[Luke Skywalker]] - [[Sy Snootles]] - [[Han Solo]] - [[Cham Syndulla]] - [[Wat Tambor]] - [[Ahsoka Tano]] - [[Teedo (Niima Outpost)\|Teedo]] (Picture only) - [[Jabba Desilijic Tiure]] - [[Tub]] (Picture only) - [[Cobb Vanth]] - [[Mace Windu]] - [[Yoda]] |
 | --- |
 
 Organisms
@@ -100,8 +100,8 @@ Miscellanea
 ## Notes and references
 
 [^HC-Credits-1]: Email from on [[July 26]], [[2025]] — Used with permission
-[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160324172051/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on March 24, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956))
-[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 37** was published on [[May 31]], [[2017]].
+[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160324172051/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on March 24, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956))
+[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 37** was published on [[May 31]], [[2017]].
 
 \
 

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (65)
 
 - [[A Google of Gornts]]
 - [[A New Order]]
@@ -43,7 +43,6 @@ In other languages
 - [[Crimson Empire III]]
 - [[Dark Romance]]
 - [[Denizens of Dakaret IX]]
-- [[Disorders of Magnitude]]
 - [[Easy Spacer]]
 - [[Escape at Cloud City]]
 - [[Galactic Timeline (in-universe)]]
@@ -84,7 +83,6 @@ In other languages
 - [[Tri-dee action-adventure serials]]
 - [[Tyranny Reborn]]
 - [[Unidentified holo]]
-- [[Unidentified hologram circus]]
 - [[Unidentified hologram circus - Legends|Unidentified hologram circus/Legends]]
 - [[Untitled Baby Ludi Project]]
 - [[Vici of Alderaan]]

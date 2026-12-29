@@ -3,8 +3,8 @@ title: "Shin Hati"
 aliases:
   - "Hati"
 source: "https://starwars.fandom.com/wiki/Shin_Hati"
-revision: 15888886
-archived: 2026-12-21
+revision: 15911808
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark Jedi]]"
@@ -43,13 +43,13 @@ tags:
 > ―Shin Hati, to Baylan Skoll
 >
 
-**Shin Hati** was a [[Force-sensitive]] [[Human|human]] [[Gender|female]] who trained as the apprentice of the [[Dark Jedi]] [[Baylan Skoll]] during the [[New Republic Era]]. Alongside Skoll, she worked as a [[Mercenary|mercenary]] and was employed by [[Morgan Elsbeth]], a powerful industrialist and [[Witch|witch]], in their joint effort to locate [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]], the final missing [[Grand Admiral]] of the [[Imperial Navy|Imperial Starfleet]].
+**Shin Hati** was a [[Force-sensitive]] [[Human|human]] [[Gender|female]] who trained as the apprentice of the [[Dark Jedi]] [[Baylan Skoll]]. The two worked as [[Mercenary|mercenaries]], and [[Morgan Elsbeth]], an industrialist and [[Witch|witch]], hired them to help find [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]], the last missing [[Grand Admiral]] of the [[Imperial Navy|Imperial Starfleet]].
 
-While allied with Elsbeth, Hati and Skoll launched an [[Attack on the Vesper|attack]] on the [[New Republic]] [[Defender-class cruiser|*Defender*-class cruiser]] *[[Vesper]]*, eliminating its crew to secure Elsbeth's release from New Republic custody. Hati was subsequently assigned the task of retrieving an [[Arcana Star Map|ancient Star Map]] from [[Sabine Wren]], the [[Mandalorian]] [[Padawan|Jedi apprentice]] of [[Ahsoka Tano]], on [[Lothal]]. During a [[Duel on Lothal|brief duel]], Hati overpowered Wren, stabbing her and escaping with the map. Later, on [[Corellia]], Hati accompanied the former [[Inquisitor]] [[Marrok]] during [[Mission to Corellia (New Republic)|his duel with Tano]], while [[Morgan Elsbeth's forces|Elsbeth’s forces]] stole a [[Super Star Destroyer]] [[Hyperdrive|hyperdrive]] core.
+While allied with Elsbeth, Hati and Skoll [[Attack on the Vesper|attacked]] the [[New Republic]] [[Defender-class cruiser|*Defender*-class cruiser]] *[[Vesper]]* to free Elsbeth from New Republic custody. Hati was then sent to retrieve an [[Arcana Star Map|ancient Star Map]] from [[Sabine Wren]], the [[Mandalorian]] [[Padawan|Jedi apprentice]] of [[Ahsoka Tano]], on [[Lothal]]. After a [[Duel on Lothal|brief duel]], Hati stabbed Wren and escaped with the map. Later, on Corellia, Hati assisted [[Marrok]], a former [[Inquisitor]], in his [[Mission to Corellia (New Republic)|mission]] to steal a [[Hyperdrive|hyperdrive]] core from a [[Super Star Destroyer]].
 
-Hati engaged in a [[Dogfight in the Denab system|dogfight]] with Tano and Wren after they tracked the stolen hyperdrive core to the [[Denab system]], where Elsbeth's forces were preparing to journey to the [[Far galaxy|far galaxy]] to rescue Thrawn. On [[Seatos]], Hati dueled Wren once more but retreated after witnessing Tano defeat Marrok. Rejoining Skoll at the [[Seatos reflex point]], Hati observed Tano's defeat. When Wren threatened to destroy the [[Star map (2)|star map]], Skoll negotiated its return in exchange for safe passage to [[Peridea]] to [[Quest to find Ezra Bridger|locate]] [[Ezra Bridger]]. Hati then took Wren prisoner and transported her to the *[[Eye of Sion]]*, a massive [[Hyperspace transport ring|hyperspace transport ring]] capable of traveling to the distant [[Galaxy|galaxy]].
+Tano and Wren tracked the stolen core to the [[Denab system]], where [[Morgan Elsbeth's forces|Elsbeth’s forces]] were preparing to journey to the [[Far galaxy|far galaxy]] to rescue Thrawn. Hati led a [[Starfighter|starfighter]] [[Squadron|squadron]] in a [[Dogfight in the Denab system|dogfight]] against the [[Jedi]]. On [[Seatos]] she dueled Wren again, but retreated after seeing Tano defeat Marrok. She rejoined Skoll at the [[Seatos reflex point]] and watched as Tano was beaten. When Wren threatened to destroy the [[Star map (2)|star map]], Skoll negotiated its return in exchange for her safe passage to [[Peridea]] where she could continue her [[Quest to find Ezra Bridger|search]] for [[Ezra Bridger]]. Hati took Wren prisoner and brought aboard the *[[Eye of Sion]]*, a massive [[Hyperspace transport ring|hyperspace transport ring]] built to reach the distant [[Galaxy|galaxy]].
 
-Upon arriving at Peridea, Hati questioned Skoll about their alliance with Thrawn, revealing her ambition for power. Although Thrawn ordered the elimination of Wren and Bridger, Skoll abandoned Hati after recognizing her growing alignment with Thrawn's vision over his own. Hati later led a [[Bandits of Peridea|group of bandits]], reinforced by [[Night Trooper|Night Troopers]], in an [[Mission on Peridea|attack]] against Wren and Bridger. However, the arrival of Ahsoka Tano forced Hati to retreat. Abandoned by Thrawn, who [[Battle of Peridea|escaped Peridea]], Hati returned to the bandits, hoping to find a place among them.
+Once on Peridea, Hati and Skoll joined Thrawn's hunt for Bridger. Thrawn ordered the two to kill Wren and Bridger, but Skoll abandoned Hati after deciding she had drifted closer to Thrawn's way of thinking than to his own. She went on to lead a [[Bandits of Peridea|group of bandits]], backed by [[Night Trooper|Night Troopers]], against Wren and Bridger, but fled when Tano arrived. Thrawn [[Battle of Peridea|escaped Peridea]] without her, and Hati returned to the bandits, hoping to find a place among them.
 
 ## Biography
 
@@ -78,9 +78,9 @@ Shin Hati was a [[Force-sensitive]] [[Human|human]] [[Gender|female]] [[Reproduc
 
 Hati fought her way to the bridge.
 
-Around [[9 ABY]],[^Date-6] Skoll and Hati entered the service of [[Morgan Elsbeth]], the [[Magistrate]] of [[Calodan]]. After Elsbeth was [[Liberation of Calodan|captured]] by [[Ahsoka Tano]], she was held in [[New Republic]] custody and transported aboard the [[Defender-class cruiser|*Defender*-class cruiser]] *[[Vesper]]* to stand trial. When the [[Starship|starship]] arrived in [[Sector G-38]], it awaited rendezvous with the [[MC80A Home One Type Heavy Star Cruiser|MC80A star cruiser]] *[[Home One]]*. The Dark Jedi intercepted the vessel in [[Baylan's shuttle|their]] [[Eta-class shuttle|*Eta*-class shuttle]], using an outdated Jedi clearance code to request boarding permissions. [[Captain]] [[Hayle]], suspecting them to be [[Imperial Remnant|Imperial]] agents, permitted their entry to question them in the [[Hangar|hangar bay]].[^Part-One-3]
+Around [[9 ABY]],[^Date-6] Skoll and Hati began working for [[Morgan Elsbeth]], the [[Magistrate]] of [[Calodan]]. After [[Ahsoka Tano]] [[Liberation of Calodan|captured]] her, Elsbeth was held in [[New Republic]] [[Prisoner|custody]] aboard the [[Defender-class cruiser|*Defender*-class cruiser]] *[[Vesper]]* to await trial. The [[Starship|starship]] arrived in [[Sector G-38]], where it waited to rendezvous with the [[MC80A Home One Type Heavy Star Cruiser|MC80A star cruiser]] *[[Home One]]*, which would take Elsbeth to Coruscant. Skoll and Hati intercepted the vessel in [[Baylan's shuttle|their]] [[Eta-class shuttle|*Eta*-class shuttle]] and used an outdated Jedi clearance code to ask permission to board. [[Captain]] [[Hayle]], who suspected that they were [[Imperial Remnant|Imperial]] agents, permitted their entry so he could question them in the [[Hangar|hangar bay]].[^Part-One-3]
 
-Upon Hayle's demand for identification proving them as Jedi, Hati, following Skoll’s command, ignited [[Shin Hati's lightsaber|her]] [[Color|orange-red-bladed]] [[Lightsaber|lightsaber]] and struck down the [[Mon Calamari]] [[Security officer (2)|security officer]] [[Jakris]], then eliminated the remaining security team while Skoll taunted and [[Death|killed]] Hayle. Hati proceeded to the [[Bridge (starship)|bridge]], where she overpowered the command crew, including [[Lieutenant|lieutenant]] [[Jensen Corbyt]], while Skoll freed the [[Prisoner|imprisoned]] Elsbeth from her cell.[^Part-One-3]
+When Hayle demanded identification proving that they were Jedi, Hati ignited [[Shin Hati's lightsaber|her]] [[Color|orange-red-bladed]] [[Lightsaber|lightsaber]] at Skoll's signal and cut down the [[Mon Calamari]] [[Security officer (2)|security officer]] [[Jakris]], then finished off the rest of the security team while Skoll taunted and [[Death|killed]] Hayle. Hati went to the [[Bridge (starship)|bridge]], where she killed the command crew, including [[Lieutenant|lieutenant]] [[Jensen Corbyt]], while Skoll freed Elsbeth from her cell.[^Part-One-3]
 
 #### Search for the Star Map
 
@@ -94,9 +94,9 @@ Upon Hayle's demand for identification proving them as Jedi, Hati, following Sko
 
 Hati traveled to Arcana with her master.
 
-After freeing Elsbeth, Hati, Skoll, and [[Marrok]], another of Elsbeth's mercenaries and a former [[Inquisitor]], traveled with her to the [[Planet|planet]] [[Arcana]]. There, they sought an [[Arcana Star Map|ancient Star Map]] within a ruined [[Nightsisters' Temple|Nightsister temple]], only to find the site in [[Mission to Arcana|disarray]] after the [[Self-destruct mechanism|self-destruction]] of their [[HK-87 assassin droid|HK-87 assassin droids]], which had failed to retrieve the map before Ahsoka Tano. While Skoll and Marrok searched the ruins, Hati spoke with Elsbeth, who revealed that she was a [[Nightsisters|Nightsister]] of [[Dathomir]].[^Part-One-3]
+After freeing Elsbeth, Hati, Skoll, and [[Marrok]], another of Elsbeth's mercenaries and a former [[Inquisitor]], traveled with her to the [[Planet|planet]] [[Arcana]]. There, they searched a ruined [[Nightsisters' Temple|Nightsister temple]] for an [[Arcana Star Map|ancient Star Map]]. The group discovered that their [[HK-87 assassin droid|HK-87 assassin droids]], which were guarding the temple, had [[Self-destruct mechanism|self-destructed]] after failing to [[Mission to Arcana|get the map]] before Ahsoka Tano did. While Skoll and Marrok searched the ruins, Hati stayed with Elsbeth, who told her she was a [[Nightsisters|Nightsister]] of [[Dathomir]].[^Part-One-3]
 
-After Skoll and Marrok returned, Elsbeth ordered Hati to go to [[Lothal]]. Initially hesitant, Hati complied after Skoll insisted, revealing that [[Sabine Wren]], Ahsoka Tano’s former apprentice, was there.[^Part-One-3]
+Once Skoll and Marrok returned, Elsbeth sent Hati to [[Lothal]]. Hati was reluctant at first, but went after Skoll told her that [[Sabine Wren]], Ahsoka Tano’s former apprentice, was there.[^Part-One-3]
 
 #### Duel on Lothal
 
@@ -110,13 +110,13 @@ After Skoll and Marrok returned, Elsbeth ordered Hati to go to [[Lothal]]. Initi
 
 Shin Hati traveled to Lothal.
 
-Hati traveled to Lothal with two [[Assassin droid|assassin droids]]. Using a [[Shin Hati's probe droid|probe droid]], she located Wren at [[LothalNet comm tower E-272]] and waited until nightfall to attack. That night, Wren had deciphered the [[Star map (2)|star map]]’s puzzle in her home, revealing a [[Pathway to Peridea|pathway]] to another [[Galaxy|galaxy]]. As Wren prepared to leave, her [[Loth-cat]], [[Murley]], snarled at the assassin droids, who retrieved the map and destroyed Wren’s data. Though Wren destroyed one droid, the other escaped with the map. She called for backup from the ancient Jedi droid [[Professor|professor]] [[Huyang]] and pursued the droid with [[Sabine Wren's lightsaber|Ezra Bridger's lightsaber]].[^Part-One-3]
+Hati traveled to Lothal with two [[Assassin droid|assassin droids]]. A [[Shin Hati's probe droid|probe droid]] showed her that Wren was at [[LothalNet comm tower E-272]], and she waited until nightfall to attack. That night, Wren had unlocked the [[Star map (2)|star map]]'s puzzle in her home, which revealed a [[Pathway to Peridea|pathway]] to another [[Galaxy|galaxy]]. As she got ready to leave, her [[Loth-cat]], [[Murley]], snarled at the assassin droids, who grabbed the map and destroyed Wren's data. Wren defeated one [[Droid|droid]], but the other escaped with the map. She called for backup from the ancient Jedi droid [[Professor|professor]] [[Huyang]] and chased after the droid with [[Sabine Wren's lightsaber|Ezra Bridger's lightsaber]].[^Part-One-3]
 
 ![Shin Hati dueled Sabine Wren on Lothal.|300](https://static.wikia.nocookie.net/starwars/images/d/d0/ShinHatiSabineWren-PartOne.jpg/revision/latest/scale-to-width-down/800)
 
 Shin Hati dueled Sabine Wren on Lothal.
 
-At the tower’s base, Wren encountered the remaining [[HK-model gladiator droid|HK droid]] accompanied by Hati. After a brief exchange, Wren charged at Hati, engaging her in a fierce [[Duel on Lothal|lightsaber duel]]. Hati dominated the fight, parrying Wren’s initial strike and forcing the [[Mandalorian]] into a defensive position. Though Wren briefly held her own, Hati ultimately overpowered her, impaling Wren through the torso just as Ahsoka Tano and Huyang arrived in the [[T-6 shuttle]] [[T-6 1974|*T-6* 1974]]. With Wren incapacitated, Hati and the droid escaped with the star map.[^Part-One-3]
+At the tower's base, Wren found the remaining [[HK-model gladiator droid|HK droid]] with Hati beside it. After a brief exchange, Wren charged, and the two [[Duel on Lothal|crossed lightsabers]]. Hati parried Wren's first strike and drove the [[Mandalorian]] into a defensive position. Wren held out for a time, but Hati eventually impaled Wren through the torso just as Ahsoka Tano and Huyang arrived in the [[T-6 shuttle]] [[T-6 1974|*T-6* 1974]]. With Wren incapacitated, Hati and the droid escaped with the star map.[^Part-One-3]
 
 ### Preparing the *Eye of Sion*
 
@@ -135,9 +135,9 @@ At the tower’s base, Wren encountered the remaining [[HK-model gladiator droid
 
 Hati and Skoll witnessed Morgan Elsbeth's magick.
 
-After retrieving the star map, Hati reunited with her master and traveled to [[Seatos]], where they located an ancient Nightsister [[Seatos reflex point|reflex point]]. Skoll commanded Hati to contact Elsbeth to inform her of their discovery. Upon Elsbeth's arrival, she used Nightsister [[Magick|magick]] to activate the star map, revealing a [[Hyperspace route|hyperspace route]] to a [[Far galaxy|distant galaxy]] where Imperial [[Grand Admiral]] [[Mitth'raw'nuruodo]] had been exiled following the [[Liberation of Lothal|Battle of Lothal]]. Elsbeth then revealed that the *[[Eye of Sion]]*, a colossal [[Hyperspace transport ring|hyperspace transport ring]] capable of reaching the [[Extragalactic|extragalactic]] planet [[Peridea]], was en route to Seatos. Skoll reassured Elsbeth of their preparedness.[^Part-Two-7]
+After taking the star map, Hati reunited with her master and traveled to [[Seatos]], where they found an ancient Nightsister [[Seatos reflex point|reflex point]]. Skoll had her contact Elsbeth to report the discovery. When Elsbeth arrived, she used Nightsister [[Magick|magick]] to activate the star map, which revealed a [[Hyperspace route|hyperspace route]] to a [[Far galaxy|distant galaxy]] where Imperial [[Grand Admiral]] [[Mitth'raw'nuruodo]] had been exiled after the [[Liberation of Lothal|Battle of Lothal]]. Elsbeth then told them that the *[[Eye of Sion]]*, a colossal [[Hyperspace transport ring|hyperspace transport ring]] capable of reaching the [[Extragalactic|extragalactic]] planet [[Peridea]], was en route to Seatos.[^Part-Two-7]
 
-After Elsbeth departed, Hati questioned Skoll about their plans once Thrawn was found. Skoll replied that while it might signify war for some and a new beginning for others, for them, it would bring power beyond her imagination. He then instructed Hati to journey to [[Corellia]] to ensure Marrok fulfilled [[Mission to Corellia (New Republic)|his mission]] there.[^Part-Two-7]
+Once Elsbeth left, Hati asked Skoll what they would do once Thrawn was found. He said it might mean war for some and a new beginning for others, but for them it would bring power beyond her imagination. He then sent Hati to [[Corellia]] to assist Marrok in [[Mission to Corellia (New Republic)|his mission]] there.[^Part-Two-7]
 
 #### Mission to Corellia
 
@@ -154,15 +154,15 @@ After Elsbeth departed, Hati questioned Skoll about their plans once Thrawn was 
 
 Hati rescued Marrok on Corellia.
 
-Hati traveled to Corellia, where she aided Marrok in preparing [[Transport CT-O5]] to steal a [[Super Star Destroyer]] [[Hyperdrive|hyperdrive]] core for use in the *Eye of Sion*. Meanwhile, Ahsoka Tano and [[New Republic High Command]] [[General]] [[Hera Syndulla]] investigated [[Facility 301G]] at the [[Santhe Shipyards]], which had [[Imperial Era]] ties to Morgan Elsbeth. After discovering that Imperial loyalists comprised much of the facility's staff and detaining [[Regional Supervisor]] [[Myn Weaver]], Tano and Syndulla realized the hyperdrive was being stolen.[^Part-Two-7]
+Hati went to Corellia, where she helped Marrok ready [[Transport CT-O5]] to steal a [[Super Star Destroyer]] [[Hyperdrive|hyperdrive]] core for the *Eye of Sion*. At the same time, Ahsoka Tano and [[New Republic High Command]] [[General]] [[Hera Syndulla]] investigated [[Facility 301G]] at the [[Santhe Shipyards]], which had [[Imperial Era]] ties to Morgan Elsbeth. They found that Imperial loyalists comprised much of the facility's staff and detained [[Regional Supervisor]] [[Myn Weaver]], then realized that the hyperdrive was being stolen right then.[^Part-Two-7]
 
-Marrok engaged in a [[Lightsaber duel|lightsaber duel]] with Tano while Syndulla pursued the [[Transport|transport]] in her modified [[Sheathipede-class transport shuttle|*Sheathipede*-class transport shuttle]], the *[[Phantom II]]*. Marrok escaped after Hati arrived in her and her Skoll's *Eta*-class shuttle.[^Part-Two-7]
+Marrok [[Lightsaber duel|dueled]] Tano while Syndulla pursued the [[Transport|transport]] in her modified [[Sheathipede-class transport shuttle|*Sheathipede*-class transport shuttle]], the *[[Phantom II]]*. He escaped after Hati arrived in her *Eta*-class shuttle.[^Part-Two-7]
 
 ![Hati spoke with Elsbeth via hologram.|280](https://static.wikia.nocookie.net/starwars/images/1/1f/MarrokSkollHatiElsbethHolograms-PartTwo.jpg/revision/latest/scale-to-width-down/800)
 
 Hati spoke with Elsbeth via hologram.
 
-Later, Hati, Skoll, and Marrok communicated via [[Hologram|hologram]] with Elsbeth aboard the *Eye of Sion*. Elsbeth informed them that the installation of the final hyperdrive would soon be complete. Hati insisted their escape had gone undetected, but Skoll admitted to Elsbeth that Tano's appearance had unsettled him. Unbeknownst to Hati, General Syndulla and her [[Astromech droid|astromech droid]], [[C1-10P]], had attached a [[Homing beacon|homing beacon]] to the transport carrying the hyperdrive engine.[^Part-Two-7]
+Later, Hati, Skoll, and Marrok spoke with Elsbeth over [[Hologram|hologram]] aboard the *Eye of Sion*, where Elsbeth informed them the final hyperdrive would be installed soon. Hati said their escape had gone unnoticed, but Skoll admitted to Elsbeth that Tano's appearance had unsettled him. What Hati did not know was that Syndulla and her [[Astromech droid|astromech droid]], [[C1-10P]], had attached a [[Homing beacon|homing beacon]] to the transport carrying the hyperdrive engine.[^Part-Two-7]
 
 ### Pathway to Peridea
 
@@ -177,7 +177,7 @@ Later, Hati, Skoll, and Marrok communicated via [[Hologram|hologram]] with Elsbe
 
 Hati in her starfighter.
 
-Hati, alongside Marrok, led two [[Squadron|squadrons]] of [[RP82 Fiend fighter|RP82 Fiend fighters]] in intercepting Tano, Wren, and Huyang near Seatos after they were drawn to the [[Denab system]] by Syndulla’s tracking device. Hati [[Dogfight in the Denab system|deployed fighters]] to shadow Tano’s shuttle, but Wren’s counterfire and Tano’s evasive maneuvers disrupted their pursuit. Despite Hati’s coordination, Wren destroyed three of their [[Starfighter|starfighters]].[^Part-Three-8]
+Hati and Marrok led two [[Squadron|squadrons]] of [[RP82 Fiend fighter|RP82 Fiend fighters]] against Tano, Wren, and Huyang near Seatos, after Syndulla's tracking device brought the Jedi to the [[Denab system]]. Hati [[Dogfight in the Denab system|sent fighters]] after Tano's shuttle, but Wren's counterfire and Tano's evasive maneuvers disrupted their pursuit. Wren shot down three of their [[Starfighter|starfighters]] despite Hati's coordination.[^Part-Three-8]
 
 ![Hati pursues Tano and Wren in her starfighter.|250](https://static.wikia.nocookie.net/starwars/images/9/9a/PartThree-TimeToFly.jpg/revision/latest/scale-to-width-down/800)
 
@@ -186,9 +186,9 @@ Hati, alongside Marrok, led two [[Squadron|squadrons]] of [[RP82 Fiend fighter|R
 
 Hati pursues Tano and Wren in her starfighter.
 
-Hati reported the intruders’ approach to Elsbeth, who criticized her for allowing them to get so close. Elsbeth then ordered the *Eye of Sion's* [[Turbolaser|turbolasers]] to target Tano’s ship, disabling it. Seizing the opportunity, Hati prepared to finish them off. However, Tano exited the ship in a spacesuit, dodging enemy fire and destroying another starfighter with [[Ahsoka Tano's white lightsabers|her lightsabers]] before retreating inside.[^Part-Three-8]
+Hati reported the intruders to Elsbeth, who scolded her for letting them get so close. Elsbeth then ordered the *Eye of Sion's* [[Turbolaser|turbolasers]] to target Tano's ship, disabling it. Hati moved in to finish them off, but Tano stepped out of the ship in a spacesuit and cut down another starfighter with [[Ahsoka Tano's white lightsabers|her lightsabers]].[^Part-Three-8]
 
-Wren managed to restore the ship’s systems, and the Jedi fled into Seatos’ [[Atmosphere|atmosphere]], with Hati and Marrok in pursuit. After a chase through a pod of [[Purrgil|purrgil]], Hati lost track of the Jedi and ordered a ground search of the [[Forest|forest]].[^Part-Three-8]
+Wren restored the ship's systems, and the Jedi fled into Seatos' [[Atmosphere|atmosphere]] with Hati and Marrok behind them. After a chase through a pod of [[Purrgil|purrgil]], Hati lost track of them and ordered a ground search of the [[Forest|forest]].[^Part-Three-8]
 
 #### Locating the Jedi
 
@@ -199,9 +199,9 @@ Wren managed to restore the ship’s systems, and the Jedi fled into Seatos’ [
 > ―Shin Hati, and Baylan Skoll
 >
 
-With the arrival of the Jedi on the planet, Elsbeth determined that an immediate departure for Peridea was necessary. At the reflex point, Hati and Marrok informed Skoll and Elsbeth that their forces had located the enemy ship approximately 12 [[Kilometer|klicks]] away.[^Part-Four-9]
+With the Jedi on the planet, Elsbeth decided that her forces had to leave for Peridea right away. At the reflex point, Hati and Marrok informed Skoll and Elsbeth that their forces had found the enemy ship approximately 12 [[Kilometer|klicks]] away.[^Part-Four-9]
 
-Elsbeth remarked that their enemies would not be delayed for long, but Skoll, confident in his apprentice, assured her that Hati and Marrok would handle any obstacles. With a smile, Hati set out with Marrok to confront the intruders in the forest, while Skoll remained at the [[Henge|henge]] to oversee the transmission of the hyperspace coordinates.[^Part-Four-9]
+Elsbeth mused that their enemies would not stay delayed for long, but Skoll, confident in his apprentice, told her Hati and Marrok would deal with anything in their way. With a smile, Hati set out with Marrok to hunt the intruders in the forest.[^Part-Four-9]
 
 #### Rematch with Wren
 
@@ -214,9 +214,9 @@ Elsbeth remarked that their enemies would not be delayed for long, but Skoll, co
 
 Hati again dueled Wren on Seatos.
 
-After the Jedi defeated an initial wave of assassin droids and [[Scout guard|scout guards]], they rushed into the forest, where they encountered Hati and Marrok. Hati engaged Wren in a second duel, while Tano dueled Marrok. Wren, better prepared for the rematch in her [[Beskar|beskar]] armor, proved a greater challenge for Hati than in their previous encounter. Wren fired her [[WESTAR-35 blaster pistol|WESTAR-35 blaster pistols]] at Hati, but the Dark Jedi deflected the blasts with her lightsaber. Hati then used the Force to hurl Wren against a [[Tree|tree]], knocking off [[Sabine Wren's modified Nite Owl helmet|her helmet]], and nearly struck her down before Wren dodged and countered with her own lightsaber. Their duel continued until Marrok’s death at the hands of Tano interrupted the fight.[^Part-Four-9]
+After the Jedi defeated a first wave of assassin droids and [[Scout guard|scout guards]], they ran into the forest, where Hati and Marrok were waiting. Hati and Wren began a second duel while Tano fought Marrok. Wren, ready for the rematch this time in her [[Beskar|beskar]] armor, was a harder opponent than before. She fired her [[WESTAR-35 blaster pistol|WESTAR-35 blaster pistols]] at Hati, but the Dark Jedi deflected the blasts with her lightsaber. Hati then used the Force to hurl Wren against a [[Tree|tree]], knocking off [[Sabine Wren's modified Nite Owl helmet|her helmet]], and nearly cut her down before Wren dodged and countered with her own lightsaber. Their duel continued on until Tano killed Marrok and cut the fight short.[^Part-Four-9]
 
-Seeing Marrok’s defeat, Wren urged Tano to get to the henge and stop Skoll, leaving Hati to her. Shocked by Marrok’s defeat, Hati warned Wren that she would come to regret her decision. Though Hati managed to disarm her, Wren attempted to repel her with a [[Force push]], only for the effort to fail. Hati taunted Wren for her lack of [[Force-sensitive|Force sensitivity]] before Wren managed to blast Hati’s lightsaber from her grasp, turning the tables. Hati then deployed a [[Smoke grenade|smoke bomb]] and escaped.[^Part-Four-9]
+Seeing Marrok defeated, Wren urged Tano to run for the [[Henge|henge]] and stop Skoll, leaving Hati to her. Stunned, Hati warned Wren she would come to regret her decision. The two fought on, and Hati knocked Wren's lightsaber from her hands, but Wren tried to throw her back with a [[Force push]] and nothing happened. Hati taunted Wren for having no [[Force-sensitive|connection]] to the Force, right before Wren blasted the lightsaber out of her hand and turned the fight around. Hati dropped a [[Smoke grenade|smoke bomb]] and ran.[^Part-Four-9]
 
 #### Confrontation at the Henge
 
@@ -225,11 +225,11 @@ Seeing Marrok’s defeat, Wren urged Tano to get to the henge and stop Skoll, le
 > ―Baylan Skoll, to Shin Hati
 >
 
-Upon returning to the henge, Hati discovered her master engaged in a duel with Tano, who had already disrupted the upload of the pathway to Peridea. Skoll instructed Hati to retrieve the map, but Tano used [[The Force|the Force]] to [[Telekinesis|immobilize]] her and throw her into the henge, knocking her unconscious.[^Part-Four-9]
+Back at the henge, Hati found her master fighting Tano, who had already cut short the upload of the pathway to Peridea. Skoll told her to grab the map, but Tano [[Telekinesis|immobilized]] her with the Force and threw her into the henge, knocking her unconcious.[^Part-Four-9]
 
-When Hati awoke, she found that Skoll had defeated Tano, however, Wren had arrived and seized the map, threatening to destroy it. Skoll successfully negotiated with Wren, convincing her to surrender the map in exchange for safe passage to Peridea to [[Quest to find Ezra Bridger|find]] her lost friend, [[Ezra Bridger]]. However, Hati, frustrated by her earlier defeat, began [[Force choke|choking]] Wren. She only released her after Skoll commanded her twice, reiterating his promise to honor their agreement with Wren.[^Part-Four-9]
+Hati woke to find that Skoll had beaten Tano, but Wren had arrived and seized the map, threatening to destroy it. Skoll negotiated its return in exchange for Wren's safe passage to Peridea to [[Quest to find Ezra Bridger|find]] her lost friend, [[Ezra Bridger]]. Still frustrated over her defeat, Hati started [[Force choke|choking]] Wren, and let go only after Skoll ordered her twice, repeating that he meant to honor his agreement with Wren.[^Part-Four-9]
 
-Skoll reactivated the map, completed the upload, and then destroyed it to prevent pursuit. With Wren now their prisoner, Skoll and Hati boarded the *Eye of Sion*. Hati arrived on the [[Bridge (starship)|bridge]], holding Wren's [[Stuncuffs|shackled]] hands steady. Shortly afterward, Hera Syndulla arrived in the [[VCX-100 light freighter]] *[[Ghost]]*, accompanied by captain [[Carson Teva]] and a squadron of New Republic [[T-65C-A2 X-wing starfighter|T-65C-A2 X-wing starfighters]]. However, their arrival was too late to intercept the hyperspace jump, allowing Elsbeth, Skoll, Hati, and Wren to escape to Peridea without a trace.[^Part-Four-9]
+Skoll reactivated the map, finished the upload, and destroyed it so no one could follow them. With Wren their prisoner, Skoll and Hati boarded the *Eye of Sion*. Hati went to the bridge, holding Wren's [[Stuncuffs|shackled]] hands steady. Soon after, Hera Syndulla arrived in the [[VCX-100 light freighter]] *[[Ghost]]* with captain [[Carson Teva]] and a squadron of New Republic [[T-65C-A2 X-wing starfighter|T-65C-A2 X-wing starfighters]], but they were too late to intercept the hyperspace jump, and Elsbeth, Skoll, Hati, and Wren escaped to Peridea without a trace.[^Part-Four-9]
 
 ### Next stages
 
@@ -240,13 +240,13 @@ Skoll reactivated the map, completed the upload, and then destroyed it to preven
 > ―Shin Hati, whispered to Baylan Skoll
 >
 
-![Hati and Skoll in the bridge of the Eye.|300](https://static.wikia.nocookie.net/starwars/images/f/fb/Journey_to_Peridea.png/revision/latest/scale-to-width-down/800)
+![Hati and Skoll on the bridge of the Eye.|300](https://static.wikia.nocookie.net/starwars/images/f/fb/Journey_to_Peridea.png/revision/latest/scale-to-width-down/800)
 
-Hati and Skoll in the bridge of the *Eye*.
+Hati and Skoll on the bridge of the *Eye*.
 
-En route to Peridea, Hati stood in the bridge of the *Eye of Sion*. Skoll returned from Wren's cell, remarking to Elsbeth about Wren's impatience. When Elsbeth asked if he intended to honor his promise to Wren, Skoll simply responded that Wren's pursuit of Ezra Bridger blinded her and that she might still prove useful to them.[^Part-Six-4]
+On the way to Peridea, Hati stood on the bridge of the *Eye of Sion*. Skoll returned from Wren's cell and mentioned to Elsbeth how impatient Wren was. When Elsbeth asked if he intended to honor his promise to Wren, Skoll said only that Wren's hunt for Ezra Bridger blinded her, and that she might still be useful to them.[^Part-Six-4]
 
-As the *Eye of Sion* emerged from hyperspace at Peridea, Hati retrieved Wren from her cell. The two, along with Elsbeth and Skoll, traveled in the [[Scion shuttle]] to the planet's surface. There, they met the [[Great Mothers]] at a [[Unidentified henge (Peridea)|henge]] atop a [[Great Mothers' Fortress|large fortress]]. Hati whispered to Skoll with concern about the presence of additional witches. When the Nightsisters mentioned Grand Admiral Thrawn, Elsbeth inquired about his whereabouts, to which they replied that he was en route. One witch remarked that Wren "reeks of Jedi" and marked her as dangerous, restraining her with [[Great Mothers' orbs|three floating orbs]] and sending her away to a cell. As Wren was taken away, she reminded Skoll of their deal, demanding to know about Bridger's location.[^Part-Six-4]
+When the *Eye of Sion* dropped out of hyperspace at Peridea, Hati collected Wren from her cell, and the four of them took the [[Scion shuttle]] down to the surface, Hati and Wren exchanging looks on the way. There they met the [[Great Mothers]] at a [[Unidentified henge (Peridea)|henge]] atop a [[Great Mothers' Fortress|large fortress]]. Hati whispered to Skoll, uneasy with the presence of more witches. When the Nightsisters mentioned Grand Admiral Thrawn, Elsbeth asked where he was, and they said he was on his way. One witch, [[Aktropaw]], said Wren "reeks of Jedi" and marked her as dangerous, binding her with [[Great Mothers' orbs|three floating orbs]] and sending her away to a cell. As Wren was led away, she reminded Skoll of their deal and demanded to know where Bridger was.[^Part-Six-4]
 
 #### Wisdom from her Master
 
@@ -260,9 +260,9 @@ As the *Eye of Sion* emerged from hyperspace at Peridea, Hati retrieved Wren fro
 
 Hati and her Master.
 
-While awaiting Thrawn's arrival, Hati and Skoll remained at the stone pillars. Skoll described Peridea as a place of dreams and madness, like children's stories brought to life. Hati admitted she was unfamiliar with these tales, as she had not been raised in the Jedi Temple on Coruscant. Skoll explained that the legends of Peridea were ancient folktales long forgotten. Hati remarked that sometimes stories were merely stories.[^Part-Six-4]
+While they waited for Thrawn, Hati and Skoll stayed at the stone pillars. Skoll called Peridea a place of dreams and madness, like children's stories come to life. Hati admitted she had never heard the tales, since she had not been raised in the Jedi Temple on Coruscant. The legends of Peridea, Skoll explained, were old folktales, long forgotten. Hati said that sometimes stories were just stories.[^Part-Six-4]
 
-Skoll reflected on his past, recalling how, at an age slightly older than Hati’s, he had witnessed the [[Operation - Knightfall|burning]] of the Jedi Temple. Over time, he came to understand that history often repeated itself, with the [[Order 66|fall of the Jedi]] and the [[Declaration of a New Order|rise of the Empire]] being part of an inevitable cycle. When Hati questioned whether their alliance with Thrawn would finally bring them power, Skoll replied that such power was fleeting. Instead, he expressed his desire to find a new beginning that could break the cycle. As Hati inquired whether that beginning might be found on the desolate Peridea, Skoll responded with a knowing smile, suggesting that it could be, if the ancient stories held truth.[^Part-Six-4]
+Then Skoll spoke of his past. He was a little older than Hati when he watched the Jedi Temple [[Operation - Knightfall|burn]]. He had come to see that history repeated itself, with the [[Order 66|fall of the Jedi]] and the [[Declaration of a New Order|rise of the Empire]] as part of a cycle. When Hati asked if their alliance with Thrawn would finally bring them power, Skoll said power like that is fleeting. What he wanted was a new beginning, one that could break the cycle. Hati asked if that beginning could be found on a desolate world like Peridea, and Skoll smiled as if to say it could be, if the old stories were true.[^Part-Six-4]
 
 #### Meeting Grand Admiral Thrawn
 
@@ -275,9 +275,9 @@ Skoll reflected on his past, recalling how, at an age slightly older than Hati�
 > ―Hati is shocked at Thrawn and Skoll's betrayal of Wren.[^Part-Six-4]
 >
 
-When Thrawn finally arrived, he was surprised by the presence of Skoll and Hati, though he recognized Skoll’s name and recalled his service as a general during the [[Clone Wars]]. Thrawn honored Skoll’s deal with Wren, allowing her to leave with her armor, weapons, provisions, a [[Sabine Wren's howler|howler]] mount, and the latest intelligence on Bridger's whereabouts. However, he warned her that Bridger might already be dead and that once his [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]], the *[[Chimaera]]*, departed, she would be stranded on Peridea forever.[^Part-Six-4]
+When Thrawn arrived in his [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]], the *[[Chimaera]]*, he was surprised to find Skoll and Hati waiting, though he recocgnized Skoll as a general during the [[Clone Wars]]. Thrawn kept Skoll's deal with Wren, letting her leave with her armor, weapons, provisions, a [[Sabine Wren's howler|howler]] mount, and the latest intelligence on Bridger's whereabouts.[^Part-Six-4]
 
-Skoll, Hati, Elsbeth, and Thrawn watched Wren's departure from a balcony. Hati remarked that Wren was on a fool’s errand, a sentiment Thrawn shared. He then revealed his true plan: Skoll and Hati were to secretly track Wren to Bridger and then eliminate them both. When Skoll agreed, Hati was dismayed that he had chosen to break his word to Wren.[^Part-Six-4]
+Skoll, Hati, Elsbeth, and Thrawn watched Wren's departure from a balcony. Hati said Wren was on a fool's errand, and Thrawn agreed. Thrawn then ordered Skoll and Hati to follow Wren in secret, find Bridger, and kill them both. When Skoll agreed, Hati was dismayed that he had chosen to break his word to Wren.[^Part-Six-4]
 
 #### Tracking Sabine Wren
 
@@ -291,11 +291,13 @@ Skoll, Hati, Elsbeth, and Thrawn watched Wren's departure from a balcony. Hati r
 
 Shin Hati, traveler between galaxies.
 
-Later, Hati and Skoll departed on [[Howler|howlers]], tracking Wren. They soon discovered the aftermath of a [[Mission on Peridea|fight]] she had with [[Bandits of Peridea|bandits]], several dead bodies and weapons sliced in half by a lightsaber, confirming Wren had survived and continued her search for Bridger.[^Part-Six-4]
+Later, Hati and Skoll departed on [[Howler|howlers]] to track Wren. They soon discovered the aftermath of a [[Mission on Peridea|fight]] she had with [[Bandits of Peridea|bandits]], confirming that Wren had survived and was still searching for Bridger.[^Part-Six-4]
 
-As they examined the scene, Hati asked Skoll about Bridger. Skoll admitted he knew little of him, as Bridger had been a [[Bokken Jedi]], trained outside the formal Jedi Order, and too young to have been at the Jedi Temple. When Hati compared herself to a Bokken Jedi, Skoll corrected her, stating he had trained her to be something more than a Jedi. She then asked if he missed the Jedi Order, to which Skoll replied that he missed the idea of it but believed the Order had been weak and had no future. Hati questioned how he could see a future in the wasteland of Peridea, to which Skoll responded that he saw what once was, the great [[Witch Kingdom of the Dathmiri]], its existence supported by the presence of the Great Mothers.[^Part-Six-4]
+As they looked over the aftermath, Hati asked Skoll about Bridger. Skoll admitted he knew little of him, and described Bridger as a "[[Bokken Jedi]]", a Jedi trained after the fall of the Jedi Order. When Hati compared herself to Bridger, Skoll corrected her, reminding her that he had trained her to be something more than a Jedi.[^Part-Six-4]
 
-When Hati noted that the Great Mothers seemed eager to leave, suggesting they should do the same, Skoll theorized they were fleeing a power greater than their own. He claimed something on Peridea was stirring, [[Force call|calling to him]], and asked if she could sense it. Before she could answer, they spotted more bandits approaching. Hati reached for her lightsaber, but Skoll, preferring to avoid further bloodshed, convinced her to recruit the bandits to aid in their hunt for Wren and Bridger.[^Part-Six-4]
+Hati asked Skoll if he missed the Jedi Order, and Skoll said he missed the idea of it, but the Order had been weak and had no future. When Hati asked how he could see a future in the wasteland of Peridea, Skoll answered that he saw what once was: the great [[Witch Kingdom of the Dathmiri]], with the Great Mothers proving its existence.[^Part-Six-4]
+
+When Hati noted that the Great Mothers seemed eager to leave and suggested they do the same, Skoll guessed they were fleeing a power greater than their own. Something on Peridea was stirring, he said, [[Force call|calling to him]], and he asked if she could sense it. Before she could answer, more bandits came into view. Hati reached for her lightsaber, but Skoll, wanting no more bloodshed, talked her into recruiting the bandits to help hunt Wren and Bridger.[^Part-Six-4]
 
 #### Parting ways with her Master
 
@@ -304,9 +306,9 @@ When Hati noted that the Great Mothers seemed eager to leave, suggesting they sh
 > ―Baylan Skoll to his apprentice
 >
 
-When Hati and Skoll finally tracked down Wren, now reunited with Bridger, they found them traveling with a group of [[Noti]]. Skoll instructed Hati to contact Thrawn, eliminate Wren and Bridger, and then take her place within the [[Thrawn's forces|coming Empire]]. He also revealed that they would now part ways, a decision that caught Hati off guard. She questioned why he would not help, to which Skoll replied that her ambition drove her in a different direction than his own path.[^Part-Seven-10]
+When Hati and Skoll finally tracked down Wren, now reunited with Bridger, they found the two traveling with a band of [[Noti]]. Skoll told Hati to contact Thrawn, kill Wren and Bridger, and then take her place within the [[Thrawn's forces|coming Empire]]. She asked why he would not help, and Skoll answered that her ambition pulled her in a different direction than his own path.[^Part-Seven-10]
 
-Hati complied, contacting Thrawn and calling for reinforcements to assist in eliminating Wren and Bridger. Before he left, Skoll imparted a final lesson: "Impatience for victory will guarantee defeat." The bandits rode past the two Dark Jedi on their howlers into position to intercept the Noti caravan. With a solemn look exchanged between Hati and Skoll, they parted ways.[^Part-Seven-10]
+Hati did as he asked, contacting Thrawn and calling for reinforcements to help finish Wren and Bridger. Before he left, Skoll gave her one last lesson: "Impatience for victory will guarantee defeat." The bandits rode past the two Dark Jedi on their howlers into position to intercept the Noti caravan. Hati and Skoll exchanged a solemn look and went their separate ways.[^Part-Seven-10]
 
 #### Attacking the Jedi
 
@@ -324,18 +326,9 @@ Hati complied, contacting Thrawn and calling for reinforcements to assist in eli
 
 Shin Hati finds her strike held back by Ezra Bridger.
 
-Hati allowed the bandits to attack the Noti, who were equipped only with [[Slingshot|slingshots]] and depended on their [[Noti's Pod Mobile House|armored pods]] for defense. Eventually, Bridger instructed the Noti to form a defensive circle, allowing him and Wren to engage the bandits in close-quarters combat, where they held the advantage. Wren fought using her blasters and lightsaber, while Bridger used [[Unarmed combat|unarmed combat]] and the Force, having left his lightsaber with Wren [[Standard year|years]] earlier.[^Part-Seven-10]
+Hati let the bandits attack the Noti, who were equipped only with [[Slingshot|slingshots]] and depended on their [[Noti's Pod Mobile House|armored pods]] for defense. When the last of the bandits fell, Hati ambushed Bridger and tried to [[Dismemberment|decapitate]] him. He ducked the strike and held up a single singed tuft of his hair. The two then dueled, and Bridger used his speed and telekinesis to stay out of reach of her strikes. When Wren joined in, Bridger warned Hati that the odds had turned against her.[^Part-Seven-10]
 
-As the last of the bandits were defeated, Hati ambushed Bridger and attempted to [[Dismemberment|decapitate]] him. Bridger dodged the strike and presented Hati with a single singed tuft of his hair. Hati and Bridger then dueled, with Bridger using his speed and telekinesis to evade her strikes. When Wren joined the fight, Bridger warned Hati that the odds had turned against her.[^Part-Seven-10]
-
-![Hati and Thrawn's forces surround the Jedi.|300](https://static.wikia.nocookie.net/starwars/images/c/c0/ShinHatiandnighttroopersambushSabineandEzra-AhsokaDreamsandMadness.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Hati and Thrawn's forces surround the Jedi.
-
-Hati and Thrawn's forces surround the Jedi.
-
-Soon, [[Night Trooper]] reinforcements arrived in [[LAAT - le patrol gunship|LAAT/le patrol gunships]]. Bridger charged at Hati, but she pushed him away, and Wren continued her duel with Hati. Though Hati overpowered and threw Wren to the ground, Bridger used the Force to pull Wren to safety just as Hati was about to strike. Wren retaliated with her [[Flamethrower|flamethrower]], creating a protective barrier. The Night Troopers then surrounded Wren, Bridger, and the Noti.[^Part-Seven-10]
+Soon, [[Night Trooper]] reinforcements arrived in [[LAAT - le patrol gunship|LAAT/le patrol gunships]]. Bridger charged at Hati, but she pushed him away, and Wren took over the duel. Hati threw Wren to the ground, but Bridger pulled Wren to safety with the Force just as Hati moved in for the kill. Wren answered with her [[Flamethrower|flamethrower]], throwing up a wall of fire. The Night Troopers then surrounded Wren, Bridger, and the Noti.[^Part-Seven-10]
 
 #### Ahsoka's offer
 
@@ -344,15 +337,22 @@ Soon, [[Night Trooper]] reinforcements arrived in [[LAAT - le patrol gunship|LAA
 > ―Ahsoka Tano, to Shin Hati
 >
 
-With Wren and Bridger outnumbered and outgunned, Hati ordered the [[Trooper|troopers]] to kill them. Bridger attempted to negotiate, urging the troopers to take them prisoner instead. Frustrated by his stalling, Hati ordered the troopers to fire, but before they could, Ahsoka Tano, having arrived on Peridea via a purrgil, charged in on a [[Ahsoka Tano's howler|howler]], pushing several troopers aside.[^Part-Seven-10]
+![Hati and Thrawn's forces surround the Jedi.|300](https://static.wikia.nocookie.net/starwars/images/c/c0/ShinHatiandnighttroopersambushSabineandEzra-AhsokaDreamsandMadness.png/revision/latest/scale-to-width-down/800)
 
-Wren and Bridger seized the opportunity, attacking the troopers. Hati lunged at Tano, but Tano blocked the strike with the Force and pushed Hati away. As Wren and Bridger fought the troopers, the remaining forces withdrew on Thrawn’s orders, as he had achieved his goal: distracting the Jedi long enough for the *Chimaera* to be loaded and prepared for departure.[^Part-Seven-10]
+> [!quote] Image text
+> Hati and Thrawn's forces surround the Jedi.
 
-Realizing the Imperials were leaving her behind, Hati found herself outmatched. Tano offered Hati a chance to surrender, promising to help her, but Hati, overwhelmed, chose to flee. Wren moved to chase her, but Tano stopped her. Mounting [[Shin Hati's howler|her howler]], Hati escaped alone, having been abandoned by Skoll, Thrawn, and Elsbeth.[^Part-Seven-10]
+Hati and Thrawn's forces surround the Jedi.
+
+Hati ordered the [[Trooper|troopers]] to kill the cornered and outnumbered Jedi. Bridger tried to talk them into taking prisoners instead. Hati, fed up with his stalling, ordered the troopers to fire, but before they could, Ahsoka Tano charged in on a [[Ahsoka Tano's howler|howler]], knocking several troopers aside.[^Part-Seven-10]
+
+Wren and Bridger took the opening and attacked the troopers. Hati lunged at Tano, but Tano caught the strike with the Force and shoved her back. As Wren and Bridger fought the troopers, the remaining forces pulled out on Thrawn's orders.[^Part-Seven-10]
+
+Hati saw the Imperials were leaving her behind and knew she was beaten. Tano offered her a chance to surrender and promised to help, but Hati chose to run. Wren started after her, but Tano stopped her. Alone, abandoned by Skoll, Thrawn, and Elsbeth, Hati rode off on [[Shin Hati's howler|her howler]].[^Part-Seven-10]
 
 ### Reuniting with the Bandits
 
-Later, after the [[Battle of Peridea]], Hati approached a camp belonging to the remaining Peridea bandits. After approaching by howler, she raised her lightsaber over her head and activated the blade. The bandits turned to look at her,[^Part-Eight-5] and Hati hoped to find a place among them.[^SW-Encyclopedia-11]
+Later, after the [[Battle of Peridea]], Hati rode her howler up to a camp of the remaining Peridea bandits, raised her lightsaber over her head, and lit the blade. The bandits turned to look at her,[^Part-Eight-5] and Hati hoped to find a place among them.[^SW-Encyclopedia-11]
 
 ## Personality and traits
 
@@ -361,15 +361,15 @@ Later, after the [[Battle of Peridea]], Hati approached a camp belonging to the 
 > ―Baylan Skoll speaks to Shin Hati
 >
 
-![Hati was a skilled warrior.|220](https://static.wikia.nocookie.net/starwars/images/0/00/ShinHati-YearInReview2023.png/revision/latest/scale-to-width-down/800)
+![Hati was a skilled warrior.|200](https://static.wikia.nocookie.net/starwars/images/0/00/ShinHati-YearInReview2023.png/revision/latest/scale-to-width-down/800)
 
 Hati was a skilled warrior.
 
-Shin Hati was a human female with blonde [[Hair|hair]], light skin, and blue [[Eye|eyes]] accentuated by dark makeup. Ambitious and loyal to her master, she was eager to find her purpose and saw potential in gaining power, though she pursued a form of power different from the one Skoll sought.[^SW-Encyclopedia-11]
+Shin Hati was a human female with blonde [[Hair|hair]], light skin, and blue [[Eye|eyes]] accentuated by dark makeup. She was ambitious and loyal to her master, and she wanted to find her purpose and saw possibility through gaining power, though the kind of power she sought was not the kind Skoll wanted.[^SW-Encyclopedia-11]
 
-Hati was uncomfortable working with witches, a sentiment she shared with Skoll after their encounters with Morgan Elsbeth on Arcana[^Part-One-3] and with the Great Mothers on Peridea. She considered Sabine Wren's search for Ezra Bridger futile. When Skoll agreed with Grand Admiral Thrawn to betray Wren by tracking her with the intention of kill both her and Bridger, Hati was disappointed by her master's decision.[^Part-Six-4]
+Hati did not like working with witches, and she told Skoll as much after their run-ins with Morgan Elsbeth on Arcana[^Part-One-3] and with the Great Mothers on Peridea. When Skoll agreed with Grand Admiral Thrawn to betray Wren by tracking her in order to kill her and Bridger, Hati was disappointed in her master's decision.[^Part-Six-4]
 
-Hati saw herself as a Jedi and drew parallels between herself and Bridger, whom Skoll described as a "Bokken Jedi", a Jedi trained after the fall of the Order. Skoll, however, clarified that he had trained her to be something more than a Jedi.[^Part-Six-4] After being abandoned by both Skoll and Thrawn,[^Part-Eight-5] Hati sought a new place among the bandits of Peridea.[^SW-Encyclopedia-11]
+Hati saw herself as a Jedi and compared herself to Bridger, whom Skoll called a "Bokken Jedi," a Jedi trained after the fall of the Order. Skoll, however, said he had trained her to be something more than a Jedi.[^Part-Six-4] After being abandoned by both Skoll and Thrawn,[^Part-Eight-5] Hati went looking for a new place to belong among the bandits of Peridea.[^SW-Encyclopedia-11]
 
 ## Powers and abilities
 
@@ -378,11 +378,11 @@ Hati saw herself as a Jedi and drew parallels between herself and Bridger, whom 
 > ―Baylan Skoll, to Shin Hati
 >
 
-Shin Hati was Force-sensitive and received training in the Jedi arts from Baylan Skoll, though she was not a Jedi herself.[^Part-Six-4] She demonstrated proficiency in [[Telekinesis|telekinesis]], including the ability to push,[^Part-One-3] choke,[^Part-Four-9] and deflect using the Force.[^Part-Seven-10]
+Shin Hati was Force-sensitive and learned the Jedi arts from Baylan Skoll, though she was not a Jedi herself.[^Part-Six-4] She was skilled with [[Telekinesis|telekinesis]], being able to push,[^Part-One-3] choke,[^Part-Four-9] and deflect using the Force.[^Part-Seven-10]
 
-Hati dedicated herself to training in the Force and [[Lightsaber combat|lightsaber combat]], absorbing nearly all of Skoll's teachings.[^SW-Encyclopedia-11] Her abilities earned Skoll's confidence, and he assigned her missions to carry out on her own.[^Part-One-3]
+Hati dedicated herself to training in the Force and [[Lightsaber combat|lightsaber combat]], taking in nearly everything Skoll taught her.[^SW-Encyclopedia-11] He came to trust her abilities and gave her missions to handle on her own.[^Part-One-3]
 
-During the rescue of Morgan Elsbeth, Hati eliminated a [[New Republic Security Guard|New Republic security team]] and fought her way to the command bridge of the *Vesper*, where she killed the ship's crew.[^Part-One-3] She was also a skilled starfighter [[Pilot|pilot]].[^SW-Encyclopedia-11]
+During the rescue of Morgan Elsbeth, Hati was able to fight her way to the command bridge of the *Vesper*, where she killed the ship's crew.[^Part-One-3] She was also a skilled starfighter [[Pilot|pilot]].[^SW-Encyclopedia-11]
 
 ## Equipment
 
@@ -395,11 +395,11 @@ During the rescue of Morgan Elsbeth, Hati eliminated a [[New Republic Security G
 
 Hati on her howler.
 
-As Skoll's apprentice, Hati constructed a lightsaber with an orange-red blade. The ancient droid [[Architect|architect]] Huyang described the [[Lightsaber hilt|hilt]] as elegant, noting that its construction and design followed the methods he had taught [[Jedi Initiate|Jedi younglings]] for [[Millennium|millennia]]. While tracking Sabine Wren on Lothal, Hati used a [[Unidentified probe droid model|probe droid]].[^Part-One-3]
+As Skoll's apprentice, Hati built a lightsaber with an orange-red blade. The ancient droid [[Architect|architect]] Huyang called the [[Lightsaber hilt|hilt]] elegant, and said its construction and design followed the methods he had taught [[Jedi Initiate|Jedi younglings]] for [[Millennium|millennia]]. While tracking Sabine Wren on Lothal, Hati used a [[Unidentified probe droid model|probe droid]].[^Part-One-3]
 
-As a mercenary, Hati wore a beige tunic similar in construction to that of her master, along with [[Vambrace|vambraces]] and [[Pauldron|pauldrons]]. She also wore a brown hooded [[Cloak|cloak]], and her hair was styled with a [[Padawan braid|braid]] reminiscent of those worn by Jedi Padawans.[^Part-One-3] When she approached the bandits of Peridea to join them, she wore a tattered brown cloak draped over her left shoulder.[^Part-Eight-5]
+As a mercenary, Hati wore a beige tunic similar to her master's, along with [[Vambrace|vambraces]] and [[Pauldron|pauldrons]]. Over this she wore a brown hooded [[Cloak|cloak]], and her hair was [[Padawan braid|braided]] like a Jedi Padawan's.[^Part-One-3] When she came to the bandits of Peridea to join them, she wore a tattered brown cloak over her left shoulder.[^Part-Eight-5]
 
-While working as mercenaries, Hati and Skoll traveled aboard a Jedi *Eta*-class shuttle.[^Part-One-3] While in the employ of the witch Morgan Elsbeth, Hati piloted a [[Shin Hati's Fiend fighter|modified]] [[RP82 Fiend fighter]] distinguished by its yellow and red paint scheme and additional structures on its wings.[^Part-Three-8] Later, on Peridea, she rode a howler with light fur.[^Part-Six-4]
+While working as mercenaries, Hati and Skoll traveled in a Jedi *Eta*-class shuttle.[^Part-One-3] While working for the witch Morgan Elsbeth, Hati piloted a [[Shin Hati's Fiend fighter|modified]] [[RP82 Fiend fighter]] with a yellow and red paint scheme and extra structures on its wings.[^Part-Three-8] Later, on Peridea, she rode a howler with light fur.[^Part-Six-4]
 
 ## Behind the scenes
 

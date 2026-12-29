@@ -1,8 +1,8 @@
 ---
 title: "Gloam"
 source: "https://starwars.fandom.com/wiki/Gloam"
-revision: 15262005
-archived: 2026-12-02
+revision: 15911135
+archived: 2026-12-29
 categories:
   - "[[Category - Aubadas system locations]]"
   - "[[Category - Canon articles]]"
@@ -67,8 +67,8 @@ tags:
 - *[[The High Republic - Quest for the Hidden City|The High Republic: Quest for the Hidden City]]* (and [[The High Republic - Quest for the Hidden City (audiobook)|audiobook]]) (First appearance, in book)
 - *[[The High Republic - Quest for Planet X|The High Republic: Quest for Planet X]]* (and [[The High Republic - Quest for Planet X (audiobook)|audiobook]])
 - "[[Shield of the Jedi]]" — *[[The High Republic - Tales of Light and Life|The High Republic: Tales of Light and Life]]* (and [[The High Republic - Tales of Light and Life (audiobook)|audiobook]]) (Mentioned only)
-- [[The High Republic Adventures – The Nameless Terror 1|*The High Republic Adventures – The Nameless Terror* 1]] (Mentioned only) (In flashback(s))
-- [[The High Republic Adventures – The Nameless Terror 4|*The High Republic Adventures – The Nameless Terror* 4]] (Mentioned only) (In flashback(s))
+- [[The High Republic Adventures – The Nameless Terror 1|*The High Republic Adventures – The Nameless Terror* 1]] (Mentioned only; in flashback(s))
+- [[The High Republic Adventures – The Nameless Terror 4|*The High Republic Adventures – The Nameless Terror* 4]] (Mentioned only; in flashback(s))
 
 ## Sources
 
@@ -85,4 +85,4 @@ tags:
 [^Date-4]: *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates the events of *[[The High Republic - Quest for the Hidden City|The High Republic: Quest for the Hidden City]]* to [[382 BBY]].
 
 - Related categories:
-- Gloam locations
+- [[Category - Gloam locations|Gloam locations]]

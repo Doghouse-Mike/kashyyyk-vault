@@ -7,8 +7,8 @@ aliases:
   - "Specter-1"
   - "Spectre-1"
 source: "https://starwars.fandom.com/wiki/Kanan_Jarrus"
-revision: 15910550
-archived: 2026-12-27
+revision: 15911273
+archived: 2026-12-29
 categories:
   - "[[Category - 41st Elite Corps personnel]]"
   - "[[Category - Blind individuals]]"

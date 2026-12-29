@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (43)
 
 - [[Ancient Dantooinian fungus]]
 - [[Blood-eating fungus]]
@@ -62,6 +62,5 @@ In other languages
 - [[Unidentified fungus (Worim)]]
 - [[Unidentified orange fungus]]
 - [[Waterfungi]]
-- [[Xabar]]
 - [[Xoorzi]]
 - [[Zilbra fungus]]

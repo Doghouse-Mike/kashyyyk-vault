@@ -1,8 +1,8 @@
 ---
 title: "Lybeya"
 source: "https://starwars.fandom.com/wiki/Lybeya"
-revision: 15777183
-archived: 2026-12-02
+revision: 15912452
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-18]]"
@@ -39,12 +39,14 @@ tags:
 
 ## Appearances
 
-- [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
+- *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
+- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* (First appearance)
 
 ## Sources
 
-- *[[Shadows of the Empire Sourcebook]]* (Indirect mention only)
-- *[[Shadows of the Empire Planets Guide]]*
+- *[[Shadows of the Empire Sourcebook]]* (First mentioned) (Indirect mention only)
+- *[[Shadows of the Empire Planets Guide]]* (First identified as Lybeya)
 - *[[The Essential Guide to Planets and Moons]]*
 - [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]

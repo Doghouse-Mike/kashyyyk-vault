@@ -3,8 +3,8 @@ title: "Bajic (disambiguation)"
 aliases:
   - "Bajic"
 source: "https://starwars.fandom.com/wiki/Bajic_(disambiguation)"
-revision: 14959802
-archived: 2026-12-02
+revision: 15912481
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -14,12 +14,15 @@ tags:
 
 ## [[Canon]]
 
-- The **[[Bajic sector]]**
+- **[[Bajic sector]]**
+  - **[[Bajic system]]**
 
 ## [[Star Wars Legends|*Star Wars* Legends]]
 
-- The [[Bajic sector - Legends|**Bajic sector**]]
-- The **[[Bajic system - Legends|Bajic system]]**
+- **[[Bajic sector - Legends|Bajic sector]]**
+  - **[[Vergesso Base|Bajic Shipyards]]**, also known as **Vergesso Base**, a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] base located on [[Vergesso Prime - Legends|Vergesso Prime]] in the [[Lybeya system - Legends|Lybeya system]]
+  - **[[Bajic system - Legends|Bajic system]]**
+- **[[Battle of the Bajic Shipyards]]**
 
 ---
 

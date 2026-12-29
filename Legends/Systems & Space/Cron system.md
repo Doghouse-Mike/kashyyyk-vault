@@ -3,8 +3,8 @@ title: "Cron system"
 aliases:
   - "Kemplex system"
 source: "https://starwars.fandom.com/wiki/Cron_system"
-revision: 15888682
-archived: 2026-12-21
+revision: 15911541
+archived: 2026-12-29
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Destroyed star systems]]"
@@ -69,6 +69,9 @@ The **Cron system** was a [[Star system - Legends|star system]] located in the [
 - *[[The Dark Side Sourcebook]]* (Indirect mention only)
 - [[The Official Star Wars Fact File 20|*The Official Star Wars Fact File* 20]] WAR 1-4: The Sith War (Picture only)
 - [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Indirect mention only)
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]* (as Kemplex system)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

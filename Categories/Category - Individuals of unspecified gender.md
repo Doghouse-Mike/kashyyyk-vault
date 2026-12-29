@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12,051)
+## Pages in this category (12,072)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -813,6 +813,7 @@ In other languages
 - [[Beviin Verhayc]]
 - [[Bewil]]
 - [[Bexley]]
+- [[Bey Doma'esee]]
 - [[Beyta]]
 - [[Beytolim]]
 - [[Bezar One]]
@@ -917,6 +918,7 @@ In other languages
 - [[BNI-393's master]]
 - [[Bo Bahaahaa]]
 - [[Bo Rogiave]]
+- [[Bo'kuz Vomro]]
 - [[Bo-Attal]]
 - [[Boawa]]
 - [[Bob Hudsol - Legends|Bob Hudsol/Legends]]
@@ -1031,7 +1033,5 @@ In other languages
 - [[Brank]]
 - [[Brankton]]
 - [[Brantis Mo Fresk]]
-- [[Brantis Mo Fresk's barker]]
-- [[Brashan]]
 
-*…and 11,051 more — see this note's backlinks.*
+*…and 11,072 more — see this note's backlinks.*

@@ -14,7 +14,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (365)
+## Pages in this category (366)
 
 - [['Well, When I Blew Up the Death Star...' - 3 Alternative Campaigns|"Well, When I Blew Up the Death Star...": 3 Alternative Campaigns]]
 - [[A Family Thing]]
@@ -225,6 +225,7 @@ In other languages
 - [[Les détectives de la Guerre des Étoiles]]
 - [[Les Felags]]
 - [[Les hordes impériales]]
+- [[Les Ombres de Silure]]
 - [[Les peuples de Tschaï]]
 - [[Les Rats de Dwitzel]]
 - [[Les Éclaireurs de l'Alliance - La quête infinie|Les Éclaireurs de l'Alliance : La quête infinie]]

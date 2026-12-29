@@ -4,8 +4,8 @@ aliases:
   - "Raniah"
   - "Ranlah"
 source: "https://starwars.fandom.com/wiki/Darth_Nul"
-revision: 15899943
-archived: 2026-12-21
+revision: 15911423
+archived: 2026-12-29
 categories:
   - "[[Category - Darths of the reconstituted Sith Empire]]"
   - "[[Category - Fallen Jedi]]"
@@ -241,3 +241,4 @@ In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Dark_Nol)
 - [polski](https://www.ossus.pl/biblioteka/Darth_Nul)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%9D%D0%B0%D0%BB)

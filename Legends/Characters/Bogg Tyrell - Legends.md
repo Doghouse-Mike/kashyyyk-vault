@@ -7,8 +7,8 @@ aliases:
   - "Bogs Tyrell"
   - "Tyrell"
 source: "https://starwars.fandom.com/wiki/Bogg_Tyrell/Legends"
-revision: 15910014
-archived: 2026-12-27
+revision: 15912826
+archived: 2026-12-29
 categories:
   - "[[Category - Aleena]]"
   - "[[Category - Females]]"
@@ -17,7 +17,7 @@ categories:
   - "[[Category - Legends articles]]"
 counterpart: "[[Bogg Tyrell]]"
 homeworld:
-  - "[[Aleen - Legends]]"
+  - "[[Aleen Minor - Legends]]"
 skin_color:
   - "Blue and tan"
 continuity: "Legends"
@@ -33,7 +33,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Aleen - Legends\|Aleen]][^DB-1] |
+> | Homeworld | [[Aleen Minor - Legends\|Aleen Minor]][^DB-1] |
 > | **Descriptive information** | |
 > | Species | [[Aleena - Legends\|Aleena]][^DB-1] |
 > | Gender | [[Gender - Legends\|Female]][^DB-1] |
@@ -50,7 +50,7 @@ tags:
 (info)\
 Bogg Tyrell, Seboca, and Obi-Wan Kenobi all exclaim as they nearly collide[^aotc-3]**
 
-**Bogg Tyrell** was an [[Aleena - Legends|Aleena]] [[Gender - Legends|female]] who represented her [[Homeworld - Legends|homeworld]], the [[Planet - Legends|planet]] [[Aleen - Legends|Aleen]], in the [[Galactic Republic - Legends|Galactic Republic]]'s [[Galactic Senate - Legends|Senate]]. On the planet [[Coruscant - Legends|Coruscant]], she frequented [[Dex's Diner - Legends|Dex's Diner]] in the world's [[CoCo Town - Legends|CoCo Town]] district. The [[Senator - Legends|senator]] was also occasionally mistaken for the [[Death - Legends|deceased]] Aleena [[Podracer (profession) - Legends|podracer]] [[Ratts Tyerell - Legends|Ratts Tyerell]].
+**Bogg Tyrell** was an [[Aleena - Legends|Aleena]] [[Gender - Legends|female]] who represented her [[Homeworld - Legends|homeworld]], the [[Planet - Legends|planet]] [[Aleen Minor - Legends|Aleen Minor]], in the [[Galactic Republic - Legends|Galactic Republic]]'s [[Galactic Senate - Legends|Senate]]. On the planet [[Coruscant - Legends|Coruscant]], she frequented [[Dex's Diner - Legends|Dex's Diner]] in the world's [[CoCo Town - Legends|CoCo Town]] district. The [[Senator - Legends|senator]] was also occasionally mistaken for the [[Death - Legends|deceased]] Aleena [[Podracer (profession) - Legends|podracer]] [[Ratts Tyerell - Legends|Ratts Tyerell]].
 
 In [[22 BBY - Legends|22 BBY]], Tyrell was a guest of the [[Holovid - Legends|holovid]] star [[Seboca - Legends|Seboca]], who showed her around Coruscant's nightspots. In their [[Airspeeder - Legends|airspeeder]], the pair nearly collided with the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], hanging from the [[Droid - Legends|droid]] [[ASN-121 - Legends|ASN-121]]. Tyrell later visited Dex's Diner and left with a drink, not realizing the Jedi meeting with diner owner [[Dexter Jettster - Legends|Dexter Jettster]] there was Kenobi.
 
@@ -61,7 +61,7 @@ In [[22 BBY - Legends|22 BBY]], Tyrell was a guest of the [[Holovid - Legends|ho
 > ―Seboca curses after he and Bogg Tyrell nearly collide with Obi-Wan Kenobi
 >
 
-The [[Aleena - Legends|Aleena]] [[Gender - Legends|female]] Bogg Tyrell represented her [[Homeworld - Legends|homeworld]],[^DB-1] the [[Mid Rim - Legends|Mid Rim]][^EAOC-4] [[Planet - Legends|planet]][^FF-2] [[Aleen - Legends|Aleen]], in the [[Galactic Senate - Legends|Galactic Senate]] of the [[Galactic Republic - Legends|Galactic Republic]].[^DB-1] On the [[Core Worlds - Legends|Core Worlds]] planet [[Coruscant - Legends|Coruscant]], the [[Capital - Legends|capital]] world of the Republic,[^Complete-Locations-5] she frequented [[Dex's Diner - Legends|Dex's Diner]][^FF-2] in the planet's [[CoCo Town - Legends|CoCo Town]] district,[^Complete-Locations-5] having acquired a taste for its cuisine and atmosphere.[^FF-2] Around [[22 BBY - Legends|22 BBY]],[^NEC-6] the [[Senator - Legends|senator]] was occasionally mistaken for [[Ratts Tyerell - Legends|Ratts Tyerell]], an Aleena [[Podracer - Legends|podracer]] who had [[Death - Legends|died]] ten [[Standard year - Legends|years]] earlier.[^FF-2] On one [[Local day - Legends|night]][^aotc-3] in 22 [['ABY-BBY' dating system - Legends|BBY]],[^NEC-6] Tyrell went on a date with[^Depth-7] [[Dug - Legends|Dug]] [[Holovid - Legends|holovid]] star [[Seboca - Legends|Seboca]] and traveled the [[Skylane - Legends|skylines]] of Coruscant in an open [[Airspeeder - Legends|airspeeder]] with him as he showed her around the planet's nightspots.[^FF-2]
+The [[Aleena - Legends|Aleena]] [[Gender - Legends|female]] Bogg Tyrell represented her [[Homeworld - Legends|homeworld]],[^DB-1] the [[Inner Rim - Legends|Inner Rim]][^EAOC-4] [[Planet - Legends|planet]][^FF-2] [[Aleen Minor - Legends|Aleen Minor]], in the [[Galactic Senate - Legends|Galactic Senate]] of the [[Galactic Republic - Legends|Galactic Republic]].[^DB-1] On the [[Core Worlds - Legends|Core Worlds]] planet [[Coruscant - Legends|Coruscant]], the [[Capital - Legends|capital]] world of the Republic,[^Complete-Locations-5] she frequented [[Dex's Diner - Legends|Dex's Diner]][^FF-2] in the planet's [[CoCo Town - Legends|CoCo Town]] district,[^Complete-Locations-5] having acquired a taste for its cuisine and atmosphere.[^FF-2] Around [[22 BBY - Legends|22 BBY]],[^NEC-6] the [[Senator - Legends|senator]] was occasionally mistaken for [[Ratts Tyerell - Legends|Ratts Tyerell]], an Aleena [[Podracer - Legends|podracer]] who had [[Death - Legends|died]] ten [[Standard year - Legends|years]] earlier.[^FF-2] On one [[Local day - Legends|night]][^aotc-3] in 22 [['ABY-BBY' dating system - Legends|BBY]],[^NEC-6] Tyrell went on a date with[^Depth-7] [[Dug - Legends|Dug]] [[Holovid - Legends|holovid]] star [[Seboca - Legends|Seboca]] and traveled the [[Skylane - Legends|skylines]] of Coruscant in an open [[Airspeeder - Legends|airspeeder]] with him as he showed her around the planet's nightspots.[^FF-2]
 
 ![Tyrell and Seboca nearly collided with Obi-Wan Kenobi.|350](https://static.wikia.nocookie.net/starwars/images/f/f8/Seboca_Bogg.png/revision/latest/scale-to-width-down/800)
 
@@ -137,7 +137,7 @@ According to [[Holocron continuity database]] manager [[Leland Chee]], unused te
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Tyrell, Bogg](https://web.archive.org/web/20100202122957/http://starwars.com/databank/character/boggtyrell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/boggtyrell/index.html) is defunct)
 [^FF-2]: [[The Official Star Wars Fact File 96|*The Official Star Wars Fact File* 96]] TYR 1-2: Bogg Tyrell
 [^aotc-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^EAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Aleen system - Legends|Aleen system]]
+[^EAOC-4]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Aleen Minor system - Legends|Aleen Minor system]]
 [^Complete-Locations-5]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 [^NEC-6]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] to [[22 BBY - Legends|22 BBY]].
 [^Depth-7]: [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette

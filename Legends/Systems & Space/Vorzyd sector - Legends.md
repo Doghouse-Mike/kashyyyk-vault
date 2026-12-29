@@ -3,8 +3,8 @@ title: "Vorzyd sector/Legends"
 aliases:
   - "Vorzyd sector/Legends"
 source: "https://starwars.fandom.com/wiki/Vorzyd_sector/Legends"
-revision: 15779432
-archived: 2026-12-03
+revision: 15912339
+archived: 2026-12-29
 categories:
   - "[[Category - Commonality]]"
   - "[[Category - Legends articles]]"
@@ -83,7 +83,7 @@ During the time of the Galactic Empire, the Vorzyd sector was under Imperial con
 - [Rods & Rifles: *Coruscant and the Core Worlds* Preview #6](https://web.archive.org/web/20090603071803/http://www.wizards.com/default.asp?x=starwars/article/sw20021212caamas) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20021212caamas) is defunct)
 - *[[Coruscant and the Core Worlds]]*
 - *[[Geonosis and the Outer Rim Worlds]]*
-- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]]
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Spaceships and Vehicles — Swift and Effective: Airspeeders
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[The New Essential Guide to Droids]]*
 - [[So You Want To Be A Criminal_ An Underworld Primer|*So You Want To Be A Criminal? An Underworld Primer*]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/member/insideronline/89/indexp5.html)) (content obsolete and backup link not available)
@@ -114,4 +114,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Sector_Vorzyd/Leyendas)
 
 - Related categories:
-- Vorzyd sector locations
+- [[Category - Vorzyd sector locations|Vorzyd sector locations]]

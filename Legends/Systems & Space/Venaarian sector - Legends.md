@@ -3,8 +3,8 @@ title: "Venaarian sector/Legends"
 aliases:
   - "Venaarian sector/Legends"
 source: "https://starwars.fandom.com/wiki/Venaarian_sector/Legends"
-revision: 15141794
-archived: 2026-12-03
+revision: 15911216
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square O-7]]"
@@ -34,6 +34,8 @@ tags:
 > | Systems | • [[Angeria system - Legends\|Angeria system]][^EAOC-1]<br>• [[Biravia system - Legends\|Biravia system]][^EAOC-1]<br>• [[Fait d'Fait system - Legends\|Fait d'Fait system]][^EAOC-1]<br>• [[Kiva system - Legends\|Kiva system]][^EAOC-1]<br>• [[Mes Cavoli system - Legends\|Mes Cavoli system]][^EAOC-1]<br>• [[Vellakiya system]][^EAOC-1] |
 > | **Societal information** | |
 > | Native species | • [[Biravian\|Biravians]]<br>• [[Kivan\|Kivans]] |
+> | **Sector battles** | |
+> | Local conflict | [[Mission to Mes Cavoli\|Mes Cavoli]] |
 
 The **Venaarian sector** was a [[Sector - Legends|sector]] located in the [[Mid Rim - Legends|Mid Rim]].
 
@@ -51,4 +53,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Venaarian-Sektor)
 
 - Related categories:
-- Venaarian sector locations
+- [[Category - Venaarian sector locations|Venaarian sector locations]]

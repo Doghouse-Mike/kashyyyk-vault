@@ -5,8 +5,8 @@ aliases:
   - "Jedi Quest 3: The Dangerous Games"
   - "The Dangerous Games"
 source: "https://starwars.fandom.com/wiki/Jedi_Quest:_The_Dangerous_Games"
-revision: 15733773
-archived: 2026-12-02
+revision: 15911977
+archived: 2026-12-29
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends media]]"
@@ -104,7 +104,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Durkii]] (Mentioned only) - [[Gravel-maggot]] (As insult) (Mentioned only) - [[Humming peeper]] (Appears in hologram) - [[Kowakian monkey-lizard - Legends\|Kowakian monkey-lizard]] (Mentioned only) - [[Nek - Legends\|Nek]] (Appears in hologram) - [[Peeper]] (Appears in hologram) - [[Ravenscreecher]] (Appears in hologram) - [[Treton]] (Appears in hologram) - [[Yellow-tailed summerbird]] |
+| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Durkii]] (Mentioned only) - [[Gravel-maggot]] (As insult) (Mentioned only) - [[Humming peeper]] (Appears in hologram) - [[Kowakian monkey-lizard - Legends\|Kowakian monkey-lizard]] (Mentioned only) - [[Nek - Legends\|Nek]] (Appears in hologram) - [[Peeper]] (Appears in hologram) - [[Ravenscreecher]] (Appears in hologram) - [[Treton]] (Appears in hologram) - [[Yellow-tailed summerbird]] |
 | --- |
 
 Droid models

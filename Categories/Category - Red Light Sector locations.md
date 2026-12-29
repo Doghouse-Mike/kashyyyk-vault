@@ -15,10 +15,11 @@ Locations in the [[Red Light Sector (Nar Shaddaa)|Red Light Sector]] on [[Nar Sh
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (19)
 
 - [[Balkar Interior Refurbishments]]
 - [[Bleeder Spice Flow]]
+- [[Bombas Casino]]
 - [[Club Imperato]]
 - [[Club Ufora]]
 - [[Crimson Road]]

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3,324)
+## Pages in this category (3,327)
 
 - [[Abednedo precursor species]]
 - [[Abekdodo]]
@@ -65,6 +65,7 @@ In other languages
 - [[Anakkona - Legends|Anakkona/Legends]]
 - [[Andoan mineral-fish]]
 - [[Anemonae]]
+- [[Angash]]
 - [[Angler]]
 - [[Angrallian Toobir]]
 - [[Ankarax]]
@@ -661,7 +662,7 @@ In other languages
 - [[Digworm]]
 - [[Dimlurker]]
 - [[Din (lizard)]]
-- [[Dinko (creature) - Canon|Dinko (creature)/Canon]]
+- [[Dinko (creature) (2)|Dinko (creature)]]
 - [[Dinosaur - Legends|Dinosaur/Legends]]
 - [[Diplura]]
 - [[Diptera maggot]]
@@ -1021,6 +1022,5 @@ In other languages
 - [[Ghost spider]]
 - [[Giant dianoga]]
 - [[Giant horned hopper]]
-- [[Giant Ithorian snail]]
 
-*…and 2,324 more — see this note's backlinks.*
+*…and 2,327 more — see this note's backlinks.*

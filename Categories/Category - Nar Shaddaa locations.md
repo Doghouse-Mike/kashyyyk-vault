@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (129)
+## Pages in this category (130)
 
 - [[Anjiliac Tower]]
 - [[Arena of Death (Nar Shaddaa)]]
@@ -49,6 +49,7 @@ In other languages
 - [[Category - Promenade locations|Category:Promenade locations]]
 - [[Category - Red Light Sector locations|Category:Red Light Sector locations]]
 - [[Category - Shadow Town locations|Category:Shadow Town locations]]
+- [[Category - Silure Sector locations|Category:Silure Sector locations]]
 - [[Category - Ternion Building locations|Category:Ternion Building locations]]
 - [[Category - Upper Industrial Sector locations|Category:Upper Industrial Sector locations]]
 - [[Chance Castle]]

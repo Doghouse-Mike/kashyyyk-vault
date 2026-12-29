@@ -1,10 +1,11 @@
 ---
 title: "Vergesso Base"
 aliases:
+  - "Bajic Shipyards"
   - "Vergesso repair yards"
 source: "https://starwars.fandom.com/wiki/Vergesso_Base"
-revision: 15778746
-archived: 2026-12-03
+revision: 15912644
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic military bases]]"
   - "[[Category - Asteroid bases]]"
@@ -107,17 +108,28 @@ In the later years of the Civil War, parts of the base were repairable and event
 
 ## Appearances
 
+- *[[Star Wars - Empire at War|Star Wars: Empire at War]]* (Indirect mention only)
+- *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]* (Indirect mention only)
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
 - "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]*
 - [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
 - [[Star Wars - Shadows of the Empire (abridged audiobook)|*Star Wars: Shadows of the Empire* abridged audiobook]] (Indirect mention only)
 - [[Star Wars - Shadows of the Empire (junior novelization)|*Star Wars: Shadows of the Empire* junior novelization]] (Indirect mention only)
+- [[Star Wars - Shadows of the Empire Ertl minicomic|*Star Wars: Shadows of the Empire* Ertl minicomic]]
 - "[[Will the Last Person Leaving Vergesso Turn Off the Lights_|Will the Last Person Leaving Vergesso Turn Off the Lights?]]" — *[[Shadows of the Empire Planets Guide]]*
+- [[Return of the Jedi (radio)|*Return of the Jedi* radio drama]] — "[[Pattern and Web]]" (Mentioned only)
 
 ## Sources
 
+![A different depiction of Vergesso Base in the Star Wars: Shadows of the Empire Ertl minicomic|280](https://static.wikia.nocookie.net/starwars/images/f/f5/VergessoBase-Ertl.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A different depiction of Vergesso Base in the Star Wars: Shadows of the Empire Ertl minicomic
+
+A different depiction of Vergesso Base in the *Star Wars: Shadows of the Empire* Ertl minicomic
+
 - *[[The Secrets of Star Wars - Shadows of the Empire|The Secrets of Star Wars: Shadows of the Empire]]* (Indirect mention only)
-- *[[Shadows of the Empire Sourcebook]]*
+- *[[Shadows of the Empire Sourcebook]]* (First pictured) (First identified as Vergesso Base)
 
 - [[1996 Topps Star Wars - Shadows of the Empire|1996 Topps *Star Wars: Shadows of the Empire*]]
 
@@ -127,13 +139,28 @@ In the later years of the Civil War, parts of the base were repairable and event
 - [[1996 Topps Star Wars - Shadows of the Empire|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Xizor Wants it All](https://www.rebelscum.com/photo.asp?image=/sote/soteTC021.jpg)  ([backup link](https://web.archive.org/web/20160410203904/https://www.rebelscum.com/photo.asp?image=/sote/soteTC021.jpg)) (Indirect mention only)
 
 - *[[Shadows of the Empire Planets Guide]]*
+- [[Return of the Jedi - The National Public Radio Dramatization|*Return of the Jedi*: The National Public Radio Dramatization]] (First identified as Bajic Shipyards)
 - *[[Pirates & Privateers]]*
+- *[[Star Wars - The Art of the Brothers Hildebrandt|Star Wars: The Art of the Brothers Hildebrandt]]* (Indirect mention only)
+- *[[Star Wars Encyclopedia]]* (Indirect mention only)
 - *[[The Essential Guide to Planets and Moons]]*
-- *[[Anakin Skywalker - The Story of Darth Vader|Anakin Skywalker: The Story of Darth Vader]]*
+- *[[Anakin Skywalker - The Story of Darth Vader|Anakin Skywalker: The Story of Darth Vader]]* (Indirect mention only)
 - [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* (Indirect mention only)
+- [[The Official Star Wars Fact File 70|*The Official Star Wars Fact File* 70]] XIZ 1-4: The Rise of Prince Xizor and Black Sun
+- [[The Official Star Wars Fact File 82|*The Official Star Wars Fact File* 82]] XIZ 5-6: Prince Xizor (Indirect mention only)
+- [[The Official Star Wars Fact File 92|*The Official Star Wars Fact File* 92]] BLA 1-4: Black Sun (Indirect mention only)
 - [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
+- [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]] (Indirect mention only)
+- [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]] (Indirect mention only)
+- *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
+- [[The Official Star Wars Fact File Part 21|*The Official Star Wars Fact File Part* 21]] 3 ABY 37-40: The Rise of Prince Xizor
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
 - *[[Strongholds of Resistance]]*
+
+### Non-canon sources
+
+- "[[Prélude à un nouvel espoir]]" — [[Casus Belli 103|*Casus Belli* 103]] ([[List of unlicensed sources|Unlicensed]])
 
 ## Notes and references
 
@@ -148,4 +175,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Baza_Vergesso)
 
 - Related categories:
-- Vergesso Base locations
+- [[Category - Vergesso Base locations|Vergesso Base locations]]

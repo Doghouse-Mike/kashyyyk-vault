@@ -4,8 +4,8 @@ aliases:
   - "Individual field disruptor/Legends"
   - "Field disruptor"
 source: "https://starwars.fandom.com/wiki/Individual_field_disruptor/Legends"
-revision: 15771308
-archived: 2026-12-02
+revision: 15912361
+archived: 2026-12-29
 categories:
   - "[[Category - Countermeasures]]"
   - "[[Category - Legends articles]]"
@@ -28,4 +28,5 @@ An **individual field disruptor** was a portable energy projection system, desig
 
 - *[[The Essential Guide to Weapons and Technology]]*
 - *[[The New Essential Guide to Weapons and Technology]]*
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Droids — Assassin Droid: ASN-121 (as energy-field disruptor)
 - *[[The Complete Star Wars Encyclopedia]]*

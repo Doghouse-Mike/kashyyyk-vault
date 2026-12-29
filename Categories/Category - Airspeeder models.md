@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (140)
+## Pages in this category (141)
 
 - [['Deathhawk' combat airspeeder|"Deathhawk" combat airspeeder]]
 - [[Aerosled]]
@@ -156,6 +156,7 @@ In other languages
 - [[XJ-6 airspeeder]]
 - [[XJ-6 airspeeder - Legends|XJ-6 airspeeder/Legends]]
 - [[XJ-7 airspeeder]]
+- [[XJ7 airspeeder]]
 - [[XL-3c Guardsman Patrol Airspeeder]]
 - [[Xy-2 Aircoupe racing airspeeder]]
 - [[Zardossa airspeeder]]

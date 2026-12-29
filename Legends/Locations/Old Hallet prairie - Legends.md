@@ -3,8 +3,8 @@ title: "Old Hallet prairie/Legends"
 aliases:
   - "Old Hallet prairie/Legends"
 source: "https://starwars.fandom.com/wiki/Old_Hallet_prairie/Legends"
-revision: 15908241
-archived: 2026-12-25
+revision: 15912090
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Semagi sector locations]]"
@@ -28,7 +28,7 @@ The **Old Hallet prairie** was an area of grassland located on the [[Planet - Le
 
 ## Behind the scenes
 
-The Old Hallet prairie first appeared in *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*, a [[Star Wars comic books|graphic novella]] written by [[Jeremy Barlow]], penciled by [[Daxiong]],[^BFatSoF-1] and released by [[Dark Horse Comics]] on [[April 27]], [[2011]] as part of the [[Star Wars Adventures (graphic novels)|*Star Wars Adventures*]] series.[^Dark-Horse-2]
+The Old Hallet prairie first appeared in *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*, a [[Star Wars comic books|graphic novella]] written by [[Jeremy Barlow]], penciled by [[Daxiong]],[^BFatSoF-1] and released by [[Dark Horse Comics]] on [[April 27]], [[2011]] as part of the [[Star Wars Adventures (graphic novels)|*Star Wars Adventures*]] series.[^Dark-Horse-2] Prior to the release of the novella, the prairie was pictured in a preview for it in the "[[Blaster (department)|Blaster]]" section of the [[Star Wars Insider 123|123rd]] issue of *[[Star Wars Insider]]* magazine, which was published on [[January 25]], 2011.[^Date-3]
 
 ## Appearances
 
@@ -38,9 +38,10 @@ The Old Hallet prairie first appeared in *[[Star Wars Adventures - Boba Fett and
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First pictured)
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]] (First pictured) (Picture only)
 
 ## Notes and references
 
 [^BFatSoF-1]: *[[Star Wars Adventures - Boba Fett and the Ship of Fear|Star Wars Adventures: Boba Fett and the Ship of Fear]]*
 [^Dark-Horse-2]: [Star Wars Adventures: Boba Fett and the Ship of Fear](https://www.darkhorse.com/Books/16-619/Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20181218035419/https://www.darkhorse.com/Books/16-619/Star-Wars-Adventures-Boba-Fett-and-the-Ship-of-Fear))
+[^Date-3]: [[Star Wars Insider 122|*Star Wars Insider* 122]]

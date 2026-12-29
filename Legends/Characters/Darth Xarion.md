@@ -3,8 +3,8 @@ title: "Darth Xarion"
 aliases:
   - "Xarion"
 source: "https://starwars.fandom.com/wiki/Darth_Xarion"
-revision: 15910970
-archived: 2026-12-27
+revision: 15912221
+archived: 2026-12-29
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -40,7 +40,7 @@ Xarion was a [[Gender - Legends|male]][^Onslaught-3] [[Sith Lord - Legends|Sith 
 
 He would later rise to the position of [[Darth - Legends|Darth]] and sit on the [[Dark Council]] by [[3628 BBY]][^TOR-Dates-Forums-8] as leader of the newly-created [[Sphere of Galactic Influence|Galactic Influence]]. In this position, Darth Xarion oversaw [[Sith Intelligence]] and the former [[Sphere of Expansion and Diplomacy]]. His rival Darth Anathel would also be on the Council as Head of [[Sphere of Sith Doctrine|Sith Doctrine]].[^State-of-the-Galaxy-6]
 
-Following the [[Battle on Khar Shian]] after Malgus' speech to the galaxy, [[Darth Jadus]] dissolved the Dark Council and installed himself as the new ruler of the Empire.
+Following the [[Battle on Khar Shian]] after Malgus' speech to the galaxy, [[Darth Jadus]] dissolved the Dark Council and installed himself as the new ruler of the Empire.[^Galaxy-in-Chaos-2]
 
 ## Behind the scenes
 
@@ -76,7 +76,7 @@ In Update 8.0 *Masters of the Force*, Darth Xarion will be killed Jadus' followe
 
 ## Notes and references
 
-[^8-0-Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
+[^8-0-Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Main story events released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
 [^Galaxy-in-Chaos-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]
 [^Onslaught-3]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 [^Shinytoy-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Imperial Mission: "Shiny New Toy" on Dantooine

@@ -27,7 +27,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (168)
+## Pages in this category (172)
 
 - [[Adarian government]]
 - [[AestheTech Incorporated]]
@@ -83,6 +83,7 @@ In other languages
 - [[HealthiDrive]]
 - [[Holy Ugor Taxation Collection Agency]]
 - [[Hyrotii Assembly Services]]
+- [[Iliat]]
 - [[Jillion Bolts Company]]
 - [[Joltin's Workshop]]
 - [[Karrel Engineering]]
@@ -98,6 +99,8 @@ In other languages
 - [[Mandellian Corporation]]
 - [[Megacorporation - Legends|Megacorporation/Legends]]
 - [[Mehrak Corporation]]
+- [[Mer-K League]]
+- [[Mer-Tech]]
 - [[Merisee Prime (company)]]
 - [[Mikar Music]]
 - [[Mon Calamari Commercial Expeditionary Service]]
@@ -178,6 +181,7 @@ In other languages
 - [[Traken Industries]]
 - [[TransGalMeg Industries Inc|TransGalMeg Industries Inc.]]
 - [[TransGalMeg Industries, Incorporated]]
+- [[Troida]]
 - [[Troida Corporation]]
 - [[Twin Suns (manufacturer)]]
 - [[Ultrastellar Aesthetic Consultancy]]

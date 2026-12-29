@@ -1,8 +1,8 @@
 ---
 title: "Unidentified criminal (green coat)"
 source: "https://starwars.fandom.com/wiki/Unidentified_criminal_(green_coat)"
-revision: 15629943
-archived: 2026-12-03
+revision: 15911741
+archived: 2026-12-29
 categories:
   - "[[Category - Confederacy of Independent Systems individuals]]"
   - "[[Category - Criminals]]"
@@ -36,3 +36,9 @@ A [[Gender - Legends|male]] **individual** was a member of [[Birok's gang]] in [
 - ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
 
    "[[It Takes a Thief]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]] (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First pictured) (Picture only)

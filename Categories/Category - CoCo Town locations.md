@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (18)
 
 - [[Bithuband]]
 - [[CoCo District Theatre]]
@@ -34,6 +34,7 @@ In other languages
 - [[Kansen Entrance]]
 - [[Pets' 'N' Pieces|Pets' "N" Pieces]]
 - [[Pom Plaza]]
+- [[Seboca's flat]]
 - [[Skyroute D25D]]
 - [[Space Junk]]
 - [[Starship-themed diner]]

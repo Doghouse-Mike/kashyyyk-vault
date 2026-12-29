@@ -1,8 +1,8 @@
 ---
 title: "NJP-350 jetpack"
 source: "https://starwars.fandom.com/wiki/NJP-350_jetpack"
-revision: 15817090
-archived: 2026-12-02
+revision: 15912064
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jetpacks]]"
@@ -27,11 +27,11 @@ tags:
 > | Manufacturer | [[Nanogar Jet Products]][^MandoVG-1] |
 > | Type | [[Jetpack]][^MandoVG-1] |
 > | **Physical and technical specifications** | |
-> | Material(s) | Graphite (thruster nozzles)[^MandoVG-1] |
+> | Material(s) | [[Graphite (2)\|Graphite]] (thruster nozzles)[^MandoVG-1] |
 > | **Usage and history** | |
 > | Affiliation | • [[Imperial Remnant]][^MandoVG-1]<br>• [[Gideon's Imperial remnant]][^MandoVG-1] |
 
-The **NJP-350 jetpack** was a model of [[Jetpack|jetpack]] produced by [[Nanogar Jet Products]] that had an armored [[Fuel|fuel]] tankage and two graphite thruster nozzles. NJP-350 jetpacks were used by the [[Imperial Armored Commando|Imperial Armored Commandos]] of [[Moff]] [[Gideon]]'s [[Gideon's Imperial remnant|faction]] of the [[Imperial Remnant]].[^MandoVG-1]
+The **NJP-350 jetpack** was a model of [[Jetpack|jetpack]] produced by [[Nanogar Jet Products]] that had an armored [[Fuel|fuel]] tankage and two [[Graphite (2)|graphite]] thruster nozzles. NJP-350 jetpacks were used by the [[Imperial Armored Commando|Imperial Armored Commandos]] of [[Moff]] [[Gideon]]'s [[Gideon's Imperial remnant|faction]] of the [[Imperial Remnant]].[^MandoVG-1]
 
 ## Behind the scenes
 

@@ -1,8 +1,8 @@
 ---
 title: "A New Journey Begins"
 source: "https://starwars.fandom.com/wiki/A_New_Journey_Begins"
-revision: 15666078
-archived: 2026-12-02
+revision: 15911639
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Commercials]]"
@@ -85,11 +85,7 @@ Miscellanea
 
 - [The Mandalorian and Grogu Debuts a Big Game Spot](https://www.starwars.com/news/the-mandalorian-and-grogu-big-game-spot) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260209010332/https://www.starwars.com/news/the-mandalorian-and-grogu-big-game-spot))
 - [The Mandalorian and Grogu | A New Journey Begins | In Theaters May 22](https://www.youtube.com/watch?v=sNAYYOYar5U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([[February 8]], [[2026]]) ([backup link](https://web.archive.org/web/20260209001356/https://www.youtube.com/watch?v=sNAYYOYar5U))
-- [ILM Contributes to 2 Super Bowl Commercials – ‘The Mandalorian and Grogu’ & ‘Jurassic Park’](https://www.ilm.com/ilm-super-bowl-commercials-mandalorian-grogu-jurassic-park) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20260210005235/https://www.ilm.com/ilm-super-bowl-commercials-mandalorian-grogu-jurassic-park))
-
-## External links
-
-- [The Mandalorian and Grogu | A New Journey Begins | In Theaters May 22](https://www.youtube.com/watch?v=sNAYYOYar5U) on the [Star Wars](https://www.youtube.com/UCZGYJFUizSax-yElQaFDp5Q) [YouTube channel](https://www.youtube.com/UCZGYJFUizSax-yElQaFDp5Q) ([[February 9]], [[2026]]) ([backup link](https://web.archive.org/web/20260209001356/https://www.youtube.com/watch?v=sNAYYOYar5U))
+- [ILM Contributes to 2 Super Bowl Commercials – 'The Mandalorian and Grogu' & 'Jurassic Park’'](https://www.ilm.com/ilm-super-bowl-commercials-mandalorian-grogu-jurassic-park) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20260210005235/https://www.ilm.com/ilm-super-bowl-commercials-mandalorian-grogu-jurassic-park))
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "Dormé/Legends"
 aliases:
   - "Dormé/Legends"
 source: "https://starwars.fandom.com/wiki/Dormé/Legends"
-revision: 15899099
-archived: 2026-12-21
+revision: 15912404
+archived: 2026-12-29
 categories:
   - "[[Category - Females]]"
   - "[[Category - Galactic Republic individuals]]"
@@ -101,7 +101,7 @@ In an effort to learn her part, Byrne watched the previous entry in the *[[Star 
 > ―Rose Bryne, on if she wanted to reprise the role of Dormé
 >
 
-Byrne's casting and role as a handmaiden[^Insider-51-13] was first revealed on [[June 24]], [[2000]] with the release of the [[StarWars.com]] article "Casting Update: Local Talent."[^LocalTalent-14] The character would later be revealed and named in the "[[Prequel Update]]" section of the [[Star Wars Insider 56|fifty-sixth]] issue of the magazine[^Insider-56-15] released around [[September 11]], 2001.[^SW-com-16] Dormé then first appeared in the [[Star Wars - Episode II — Attack of the Clones 1|first]] issue of Episode II's [[Star Wars - Episode II — Attack of the Clones (comic series)|comic adaptation]][^AOTCcomic-17] on [[April 17]], [[2002]],[^ComicDate-18] ahead of the film's release on [[May 16]], 2002.[^YearbyYear-19] The issue was written by [[Henry Gilroy]] and drawn by [[Jan Duursema]].[^AOTCcomic-17]
+Byrne's casting and role as a handmaiden[^Insider-51-13] was first revealed on [[June 24]], [[2000]] with the release of the [[StarWars.com]] article "Casting Update: Local Talent."[^LocalTalent-14] The character would later be revealed and named in the "[[Prequel Update]]" section of the [[Star Wars Insider 56|fifty-sixth]] issue of the magazine[^Insider-56-15] released around [[September 11]], 2001.[^SW-com-16] Dormé then first appeared simultaneously in the film's [[Star Wars - Episode II Attack of the Clones (novelization)|novelization]] by [[R. A. Salvatore]][^Novelization-11] and in the film's [[Star Wars - Episode II Attack of the Clones (junior novelization)|junior novelization]] by [[Patricia C. Wrede]][^JNovelization-17] on [[April 23]], 2002.[^Cargo-Bay-18][^Amazon-19]
 
 When interviewed in "[[Rose Byrne - A Rose by Any Other Name|Rose Byrne: A Rose By Any Other Name,]]" an article authored by Michael G. Ryan and published in the [[Star Wars Insider 61|sixty-first]] issue of *Insider*[^Insider-61-12] on [[August 2]], 2002,[^61Release-20] Byrne revealed that she would be open to reprising the role of Dormé, though if it was to happen was out of her hands.[^Insider-61-12]
 
@@ -111,10 +111,10 @@ When interviewed in "[[Rose Byrne - A Rose by Any Other Name|Rose Byrne: A Rose 
 
    [BREAKING NEWS: Amidala Alive / BREAKING NEWS: Amidala Attacked](https://web.archive.org/web/20020526173625/http://www.holonetnews.com/56/news/13516_1.html) — [[HoloNet News Vol. 531 56|*HoloNet News Vol. 531* #56]]  ([original site](http://www.holonetnews.com/56/news/13516_1.html) is defunct) (Picture only)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-- [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]])
+- [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]]) (First appearance, simultaneous with [[Star Wars - Episode II Attack of the Clones (junior novelization)|*Star Wars*: Episode II *Attack of the Clones* junior novelization]])
 - [[Star Wars - Episode II Attack of the Clones (junior novelization)|*Star Wars*: Episode II *Attack of the Clones* junior novelization]] (and [[Star Wars - Episode II Attack of the Clones (junior novelization audiobook)|audiobook]])
 - [[Attack of the Clones (Mighty Chronicles)|*Attack of the Clones* Mighty Chronicles adaptation]] (Appears in illustration)
-- [[Star Wars - Episode II — Attack of the Clones 1|*Star Wars: Episode II — Attack of the Clones* 1]] (First appearance)
+- [[Star Wars - Episode II — Attack of the Clones 1|*Star Wars: Episode II — Attack of the Clones* 1]]
 - *[[The Rise and Fall of Darth Vader]]* (Indirect mention only)
 
 ## Sources
@@ -140,9 +140,9 @@ When interviewed in "[[Rose Byrne - A Rose by Any Other Name|Rose Byrne: A Rose 
 [^LocalTalent-14]: [Casting Update: Local Talent](https://web.archive.org/web/20050205111426/https://www.starwars.com/episode-ii/bts/production/news20000624.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/production/news20000624.html) is defunct)
 [^Insider-56-15]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Prequel Update]]" — [[Star Wars Insider 56|*Star Wars Insider* 56]]
 [^SW-com-16]: [Inside the DVD: *Insider* #56](https://web.archive.org/web/20080604033822/https://www.starwars.com/community/fanclub/mag/news20010820.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20010820.html) is defunct)
-[^AOTCcomic-17]: [[Star Wars - Episode II — Attack of the Clones 1|*Star Wars: Episode II — Attack of the Clones* 1]]
-[^ComicDate-18]: [Star Wars: Episode II -- Attack of the Clones #1](https://www.darkhorse.com/Comics/00-468/Star-Wars-Episode-II----Attack-of-the-Clones-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102182702/https://www.darkhorse.com/Comics/00-468/Star-Wars-Episode-II----Attack-of-the-Clones-1))
-[^YearbyYear-19]: *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
+[^JNovelization-17]: [[Star Wars - Episode II Attack of the Clones (junior novelization)|*Star Wars*: Episode II *Attack of the Clones* junior novelization]]
+[^Cargo-Bay-18]: [R.A. Salvatore](https://web.archive.org/web/20071212122911/https://www.randomhouse.com/author/results.pperl?authorid=26771) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=26771) is defunct)
+[^Amazon-19]: [Book Preview: Junior Novelization](https://web.archive.org/web/20050227193944/https://www.starwars.com/episode-ii/release/publish/news20020215.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/release/publish/news20020215.html) is defunct)
 [^61Release-20]: [New US, German and French Fan Magazines](https://web.archive.org/web/20080604033832/https://www.starwars.com/community/fanclub/mag/news20020710.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20020710.html) is defunct)
 
 In other languages

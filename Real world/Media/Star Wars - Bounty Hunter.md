@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Bounty Hunter"
   - "Star Wars:Bounty Hunter"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Bounty_Hunter"
-revision: 15833110
-archived: 2026-12-03
+revision: 15912244
+archived: 2026-12-29
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - 2015 releases]]"
@@ -325,6 +325,8 @@ In the Nintendo GameCube version, they took advantage of the system's fast CPU t
 
 Industrial Light & Magic and [[Skywalker Sound]] assisted in the creation of the game, which was the first collaboration between LucasArts and ILM in the field of in-game cinematics.[^The-Art-and-Making-of-Star-Wars-The-Force-Unleashed-5] Knoles said LucasArts and ILM learned a great deal from their cooperation, which allowed ILM to try new methods for creating scenes, as well as new tools and techniques. LucasArts provided ILM with models, textures, and a storyboarded script, and then applied their cinematic expertise in adapting the script into dynamic and visually stunning films. The sound designers of LucasArts and the sound designers at Skywalker Sound worked together to create the game soundtrack. Skywalker Sound made sounds directly for game animations and events, and created [Foley](https://en.wikipedia.org/wiki/Foley_(filmmaking%29) sounds.[^Gamespot-interview-6]
 
+A live-action television commerical was released to promote the game,[^Live-action-commercial-8] where Jango Fett was played by Industrial Light & Magic staff member Dan Goldman.[^Commercial-actor-9]
+
 ## Adaptations and tie-in media
 
 [[Star Wars - Jango Fett - Open Seasons|*Jango Fett: Open Seasons*]] was produced as a tie-in comic, composed of four issues released between [[May]] and [[September]] [[2002]], and compiled in a [[Star Wars comic books|trade paperback]] edition in [[January]] [[2003]]. The comic shows the origins of Jango and how he became a Mandalorian warrior. A portion of the comic was available as unlockable bonus material in the game. [[Prima Games]] also released *[[Star Wars - Bounty Hunter - Prima's Official Strategy Guide|Star Wars: Bounty Hunter: Prima's Official Strategy Guide]]*.
@@ -378,7 +380,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R4 astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[Power droid - Legends\|GNK "Gonk" Droid]] - [[Protocol droid - Legends\|Protocol Droid]] - Psych Droid (Mentioned only) - [[RC-AD Riot Control - Assault Droid\|RC-AD Riot Control/Assault Droid]] |
+| - [[Astromech droid - Legends\|Astromech droid]]   - [[R2-series astromech droid - Legends\|R2-series astromech droid]]   - [[R4-series astromech droid - Legends\|R4 astromech droid]]   - [[R5-series astromech droid]] - [[Power droid - Legends\|GNK "Gonk" Droid]] - [[Protocol droid - Legends\|Protocol Droid]] - Psych Droid (Mentioned only) - [[RC-AD Riot Control - Assault Droid\|RC-AD Riot Control/Assault Droid]] |
 | --- |
 
 Events
@@ -447,6 +449,8 @@ Miscellanea
 [^The-Art-and-Making-of-Star-Wars-The-Force-Unleashed-5]: *[[The Art and Making of Star Wars - The Force Unleashed|The Art and Making of Star Wars: The Force Unleashed]]*
 [^Gamespot-interview-6]: [Star Wars Bounty Hunter Q&A](https://www.gamespot.com/articles/star-wars-bounty-hunter-qanda/1100-2885159) on [GameSpot.com](https://en.wikipedia.org/wiki/GameSpot) ([[October 10]], [[2002]]) ([backup link](https://web.archive.org/web/20160124141953/https://www.gamespot.com/articles/star-wars-bounty-hunter-qanda/1100-2885159))
 [^Thescreensavers-Knoles-7]: [Star Wars: Bounty Hunter – TechTV "The Screen Savers"](https://www.youtube.com/watch?v=jlBD6yEtgiU) on the [Star Wars: Bounty Hunter Archive](https://www.youtube.com/channel/UCA5EzxBRfFnbjkVMF5ja-Og) [YouTube channel](https://www.youtube.com/channel/UCA5EzxBRfFnbjkVMF5ja-Og) ([backup link](https://web.archive.org/web/20200930123651/https://www.youtube.com/watch?v=jlBD6yEtgiU))
+[^Live-action-commercial-8]: ["Star Wars: Bounty Hunter" TV Spot (2002)](https://www.youtube.com/watch?v=CMED0PMRRzo) on the [Boba Fett Fan Club](https://www.youtube.com/@bobafettfanclub) [YouTube channel](https://www.youtube.com/@bobafettfanclub) ([[January 20]], [[2016]]) (**[backup link](https://web.archive.org/web/20251016082324/https://www.youtube.com/watch?v=CMED0PMRRzo)**)
+[^Commercial-actor-9]: [Star Wars Video Games: Star Wars: Bounty Hunter TV Ad](https://www.bobafettfanclub.com/multimedia/video/bounty-hunter-tv-ad/) on Boba Fett Fan Club ([[October 28]], [[2026]]) ([backup link](https://web.archive.org/web/20260423032506/https://www.bobafettfanclub.com/multimedia/video/bounty-hunter-tv-ad/))
 
 ## External links
 

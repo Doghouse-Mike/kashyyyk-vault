@@ -1,8 +1,8 @@
 ---
 title: "Capture of an Imperial commandant"
 source: "https://starwars.fandom.com/wiki/Capture_of_an_Imperial_commandant"
-revision: 15908493
-archived: 2026-12-25
+revision: 15911204
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events during the New Republic Era]]"

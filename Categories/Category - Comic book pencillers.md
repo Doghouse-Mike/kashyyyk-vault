@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (463)
+## Pages in this category (464)
 
 - [[Aaron McBride]]
 - [[Adam DeKraker]]
@@ -352,6 +352,7 @@ In other languages
 - [[Paco Medina]]
 - [[Paolo Villanelli]]
 - [[Paris Alleyne]]
+- [[Partha Pratim]]
 - [[Pat Olliffe]]
 - [[Patrick Blaine]]
 - [[Paul Chadwick]]

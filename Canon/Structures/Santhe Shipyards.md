@@ -7,8 +7,8 @@ aliases:
   - "Coronet shipyards"
   - "Santhe shipyards"
 source: "https://starwars.fandom.com/wiki/Santhe_Shipyards"
-revision: 15818641
-archived: 2026-12-03
+revision: 15912726
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coronet City locations]]"

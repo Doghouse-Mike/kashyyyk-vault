@@ -7,8 +7,8 @@ aliases:
   - "Ploovo-Two-For-One"
   - "Ploovo-two-for-one"
 source: "https://starwars.fandom.com/wiki/Ploovo_Two-For-One/Legends"
-revision: 15787412
-archived: 2026-12-02
+revision: 15911985
+archived: 2026-12-29
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Humans]]"
@@ -52,9 +52,9 @@ Ploovo used a small group of criminals to collect money from debtors; [[Ploovo's
 
 ![Ploovo is bitten by the given to him by|200](https://static.wikia.nocookie.net/starwars/images/6/67/Dinko_bite.jpg/revision/latest/scale-to-width-down/800)
 
-Ploovo is bitten by the [[Dinko (creature)|dinko]] given to him by [[Han Solo - Legends|Han Solo]]
+Ploovo is bitten by the [[Dinko (creature) - Legends|dinko]] given to him by [[Han Solo - Legends|Han Solo]]
 
-In [[2 BBY - Legends|2 BBY]], when Solo and Chewbacca required additional repairs after the [[Millennium Falcon - Legends|*Millennium Falcon*]] was improperly fixed by [[Big Bunji - Legends|Big Bunji]], they acquired a considerable debt to Ploovo, which Solo eventually paid off … on his own schedule. After a gunrunning deal on [[Duroon]] went bad for Solo due to Ploovo betraying him to the [[Corporate Sector Authority - Legends|Corporate Sector Authority]], Solo acquired a [[Dinko (creature)|dinko]] and included it with his payment to Ploovo; the dinko attacked Ploovo, biting his thumb and drenching him in the dinko's characteristically foul odor.
+In [[2 BBY - Legends|2 BBY]], when Solo and Chewbacca required additional repairs after the [[Millennium Falcon - Legends|*Millennium Falcon*]] was improperly fixed by [[Big Bunji - Legends|Big Bunji]], they acquired a considerable debt to Ploovo, which Solo eventually paid off … on his own schedule. After a gunrunning deal on [[Duroon]] went bad for Solo due to Ploovo betraying him to the [[Corporate Sector Authority - Legends|Corporate Sector Authority]], Solo acquired a [[Dinko (creature) - Legends|dinko]] and included it with his payment to Ploovo; the dinko attacked Ploovo, biting his thumb and drenching him in the dinko's characteristically foul odor.
 
 The Corporate Sector Authority Security Division preferred Ploovo's presence in the Corporate Sector to bigger, more independent operations such as those of [[Talon Karrde]] or Jigoba, and thus to a certain extent tolerated his presence. He was regarded as too subtle, even timid, to be effective in the [[Galactic Empire - Legends|Empire]], and he avoided getting his hands dirty personally, turning more unsavory work over to affiliated gangs. He was also regarded as lacking taste, despite his large collection of fake-gemstone pinky rings. However, he nonetheless had begun to use his Corporate Sector power base to expand into the rest of the Empire.
 

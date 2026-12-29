@@ -3,8 +3,8 @@ title: "Tosste/Legends"
 aliases:
   - "Tosste/Legends"
 source: "https://starwars.fandom.com/wiki/Tosste/Legends"
-revision: 15144851
-archived: 2026-12-02
+revision: 15912006
+archived: 2026-12-29
 categories:
   - "[[Category - Atravis sector locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -32,7 +32,7 @@ atmosphere:
 terrain:
   - "Rocky flat lands"
 fauna:
-  - "[[Dinko (creature)]]"
+  - "[[Dinko (creature) - Legends]]"
 population:
   - "None"
 affiliation:
@@ -58,7 +58,7 @@ tags:
 > | Class | Terrestrial[^TWoDM-3] |
 > | Atmosphere | Type I (breathable)[^TWoDM-3] |
 > | Terrain | Rocky flat lands[^TWoDM-3] |
-> | Fauna | [[Dinko (creature)\|Dinko]][^TWoDM-3] |
+> | Fauna | [[Dinko (creature) - Legends\|Dinko]][^TWoDM-3] |
 > | **Societal information** | |
 > | Population | None[^TWoDM-3] |
 > | Affiliation | • [[Separatist holdouts - Legends\|Separatist holdouts]][^TEGtW-4]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^TEGtW-4] |

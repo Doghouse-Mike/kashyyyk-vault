@@ -6,8 +6,8 @@ aliases:
   - "TX-225 GAVw \"Occupier\" assault tank"
   - "TX-225 GAVw Imperial tank"
 source: "https://starwars.fandom.com/wiki/TX-225_GAVw_\"Occupier\"_combat_assault_tank"
-revision: 15902937
-archived: 2026-12-21
+revision: 15912122
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crawler and wheeled vehicle models]]"
@@ -200,8 +200,8 @@ Concept art labeled "Imperial Trooper Carrier B" by Julian Caldow[^Julian-Caldow
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Imperial_Assault_Hovertank%23kanon)
-- [español](https://starwars.fandom.com/es/wiki/Tanque_de_asalto_de_combate_TX-225_GAVw_%22Ocupante%22)
+- [español](https://starwars.fandom.com/es/wiki/Tanque_de_asalto_de_combate_TX-225_GAVw_%C2%ABOcupante%C2%BB)
 - [한국어](https://starwars.fandom.com/ko/wiki/TX-225_GAVw_%22%EC%98%A4%ED%81%90%ED%8C%8C%EC%9D%B4%EC%96%B4%22_%EC%A0%84%ED%88%AC_%ED%83%B1%ED%81%AC)
-- [日本語](https://starwars.fandom.com/ja/wiki/TX-225_GAVw%E2%80%9C%E3%82%AA%E3%82%AD%E3%83%A5%E3%83%91%E3%82%A4%E3%82%A2%E2%80%9D%E6%AD%A6%E9%97%98%E5%BC%B7%E8%A5%B2%E7%94%A8%E6%88%A6%E8%BB%8A)
+- [日本語](https://starwars.fandom.com/ja/wiki/TX-225_GAVw%E2%80%9C%E3%82%AA%E3%82%AD%E3%83%A5%E3%83%91%E3%82%A4%E3%82%A2%E2%80%9D%E6%88%A6%E9%97%98%E5%BC%B7%E8%A5%B2%E3%82%BF%E3%83%B3%E3%82%AF)
 - [polski](https://www.ossus.pl/biblioteka/Czo%C5%82g_szturmowy_GAV_TX-225_Occupier)
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A8%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%B2%D0%B8%D0%B9_%D1%82%D0%B0%D0%BD%D0%BA_TX-225_GAVw_%C2%AB%D0%97%D0%B0%D0%B3%D0%B0%D1%80%D0%B1%D0%BD%D0%B8%D0%BA%C2%BB)

@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (160)
+## Pages in this category (161)
 
 - [[10-K8]]
 - [[2-1B33]]
@@ -118,6 +118,7 @@ In other languages
 - [[Leia Organa II]]
 - [[LIN-D2D]]
 - [[LN-26]]
+- [[M1-DY]]
 - [[Marwigo]]
 - [[Maya-12]]
 - [[Maya-14]]

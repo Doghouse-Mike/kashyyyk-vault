@@ -3,8 +3,8 @@ title: "Tyyx/Legends"
 aliases:
   - "Tyyx/Legends"
 source: "https://starwars.fandom.com/wiki/Tyyx/Legends"
-revision: 15530770
-archived: 2026-12-03
+revision: 15911885
+archived: 2026-12-29
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -49,6 +49,12 @@ Tyyx was first mentioned in the [[2003]] reference book *[[Inside the Worlds of 
 [^Date-3]: *[[The New Essential Chronology]]* dates the events of [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], as depicted in *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*, to [[22 BBY - Legends|22 BBY]].
 [^CSWE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 431 ("Outlander Club")
 [^Artist-5]: [*Star Wars Locations*](https://www.hansjenssen.co.uk/star-wars-locations) by [[Hans Jenssen]] on [www.hansjenssen.co.uk](https://www.hansjenssen.co.uk) ([backup link](https://web.archive.org/web/20190517022701/https://www.hansjenssen.co.uk/star-wars-locations))
+
+## External links
+
+- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
+
+   [Outlander Patron Roster](https://web.archive.org/web/20080829002820/https://blogs.starwars.com/teekay-421/17) — [[Tim Veekhoven|Sompeetalay]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/teekay-421/17) is defunct)
 
 In other languages
 

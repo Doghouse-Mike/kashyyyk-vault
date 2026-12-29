@@ -1,8 +1,8 @@
 ---
 title: "Guire Sleazebaggano"
 source: "https://starwars.fandom.com/wiki/Guire_Sleazebaggano"
-revision: 15896950
-archived: 2026-12-21
+revision: 15911935
+archived: 2026-12-29
 categories:
   - "[[Category - Agents]]"
   - "[[Category - Individuals of unspecified gender]]"

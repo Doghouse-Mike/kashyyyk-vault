@@ -3,8 +3,8 @@ title: "Son"
 aliases:
   - "The Son"
 source: "https://starwars.fandom.com/wiki/Son"
-revision: 15907999
-archived: 2026-12-25
+revision: 15911854
+archived: 2026-12-29
 categories:
   - "[[Category - Bioluminescence]]"
   - "[[Category - Canon articles]]"

@@ -3,8 +3,8 @@ title: "October 10"
 aliases:
   - "Oct 10"
 source: "https://starwars.fandom.com/wiki/October_10"
-revision: 15688281
-archived: 2026-12-02
+revision: 15911407
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,9 +17,13 @@ tags:
 - [[1960s#1967|1967]] – [[Michael Giacchino]] is born.[^ThisWeek-1]
 - [[1979]] – [[Star Wars Weekly 85|*Star Wars Weekly* 85]] published.
 - [[1995]] – *[[Star Wars Technical Journal]]* published in US.
+- [[1996]] – [[Star Wars - Das offizielle Magazin 3|*Star Wars - Das offizielle Magazin* 3]] published.[^DOM3-2]
+- [[1998]] – [[Star Wars - Das offizielle Magazin 11|*Star Wars - Das offizielle Magazin* 11]] published.[^DOM11-3]
 - [[2001]] – *[[Star Wars Tales 9]]* published.
 - 2001 – [[Jedi Quest 2|*Jedi Quest* 2]] published.
+- 2001 – [[Star Wars - Das offizielle Magazin 23|*Star Wars - Das offizielle Magazin* 23]] published.[^DOM23-4]
 - [[2002]] – *[[Bloodhawk Down]]* published.
+- [[2005]] – [[Star Wars - Das offizielle Magazin 39|*Star Wars - Das offizielle Magazin* 39]] published.[^DOM39-5]
 - [[2007]] – [[Dark Times 5|*Dark Times* 5]] published.
 - [[2008]] – "[[Shadow of Malevolence|Shadow of *Malevolence*]]" airs on [[Cartoon Network]].
 - [[2009]] – *[[LEGO Star Wars - The Visual Dictionary|LEGO Star Wars: The Visual Dictionary]]* published.
@@ -33,6 +37,10 @@ tags:
 ## Notes and references
 
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [Star Wars Reads Month, A Crash of Fate, and More!](https://www.youtube.com/watch?v=moxJ9PAfaC0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201008192933/https://www.youtube.com/watch?v=moxJ9PAfaC0))
+[^DOM3-2]: [*Offizielles Star Wars Magazin* #3](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-3) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241224050306/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-3))
+[^DOM11-3]: [*Offizielles Star Wars Magazin* #11](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-11) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-11))
+[^DOM23-4]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20011130045652/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on November 30, 2001; content not present on [current version](http://www.oswfc.de:80))
+[^DOM39-5]: [Das Offizielle Magazin #39](https://web.archive.org/web/20080419071619/https://www.starwars.com/community/fanclub/mag/news20051010.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20051010.html) is defunct)
 
 ## External links
 

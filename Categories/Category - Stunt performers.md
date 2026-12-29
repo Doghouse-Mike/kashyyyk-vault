@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (63)
+## Pages in this category (64)
 
 - [[Aldonio Freitas]]
 - [[Alex Krimm]]
@@ -78,6 +78,7 @@ In other languages
 - [[Shane Roberts]]
 - [[Siobhan Coughlan]]
 - [[Stephen Oyoung]]
+- [[Ted Grossman]]
 - [[Tony Smart]]
 - [[Tracey Eddon]]
 - [[Vic Armstrong]]

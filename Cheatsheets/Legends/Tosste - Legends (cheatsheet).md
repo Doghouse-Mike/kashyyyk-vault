@@ -48,7 +48,7 @@ tags:
 > **Class:** Terrestrial  
 > **Atmosphere:** Type I (breathable)  
 > **Terrain:** Rocky flat lands  
-> **Fauna:** [[Dinko (creature)]]  
+> **Fauna:** [[Dinko (creature) - Legends]]  
 
 > [!info] People & power
 > **Population:** None  

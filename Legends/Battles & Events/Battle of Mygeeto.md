@@ -1,8 +1,8 @@
 ---
 title: "Battle of Mygeeto"
 source: "https://starwars.fandom.com/wiki/Battle_of_Mygeeto"
-revision: 15758199
-archived: 2026-12-02
+revision: 15912702
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles in 21 BBY]]"
@@ -89,7 +89,7 @@ The battle intensified on a number of vast bridges, which stretched across a gre
 
 [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]], leading [[Galactic Marines - Legends|his troops]], only moments before his death.
 
-When [[Grievous - Legends|General Grievous]] was killed by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] on [[Utapau - Legends|Utapau]] and [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] issued the [[Declaration of a New Order]], General Mundi was still on Mygeeto, commanding Republic forces. As General Mundi rallied his troops on a bridge spanning a chasm between two city blocks, with enemy droids destroying several UT-ATs, Commander Bacara was contacted through a secure, holographic comlink that was frequency-locked to a channel reserved for the [[Supreme Commander (Republic)|Commander-in-Chief]]. The hologram was of a hooded and severely disfigured [[Palpatine - Legends|Darth Sidious]], [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], ordering him that it was time to execute [[Order 66 - Legends|Order 66]].[^ROTS-2]
+When [[Grievous - Legends|General Grievous]] was killed by [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] on [[Utapau - Legends|Utapau]] and [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] issued the [[Declaration of a New Order]], General Mundi was still on Mygeeto, commanding Republic forces. As General Mundi rallied his troops on a bridge spanning a chasm between two city blocks, with enemy droids destroying several UT-ATs, Commander Bacara was contacted through a secure, holographic comlink that was frequency-locked to a channel reserved for the [[Supreme Commander (Galactic Republic)|Commander-in-Chief]]. The hologram was of a hooded and severely disfigured [[Palpatine - Legends|Darth Sidious]], [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], ordering him that it was time to execute [[Order 66 - Legends|Order 66]].[^ROTS-2]
 
 Bacara complied and moments later, on his order, the clones nearest General Mundi suddenly stopped fighting. Confused, Ki-Adi-Mundi turned around and was blasted by clone fire. The surprised [[Jedi Master - Legends|Jedi Master]] managed to kill three Marines by deflecting their fire, but their onslaught of blaster bolts overwhelmed and killed him.[^ROTS-2]
 
@@ -137,7 +137,8 @@ In *[[To the Vanishing Point]]*, the battle in which [[Rivi-Anu]] perished was s
    "[[Order 66 - Destroy All Jedi|Order 66: Destroy All Jedi]]" — [[Star Wars Insider 87|*Star Wars Insider* 87]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The 100 Greatest Things About Star Wars... Ever!|The 100 Greatest Things About *Star Wars*... Ever!]]" — [[Star Wars Insider 100|*Star Wars Insider* 100]]
@@ -155,8 +156,7 @@ In *[[To the Vanishing Point]]*, the battle in which [[Rivi-Anu]] perished was s
    [Mygeeto](https://web.archive.org/web/20100329233345/http://starwars.com/databank/location/mygeeto/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/mygeeto/index.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Ki-Adi-Mundi) (Indirect mention only)
-
-   [Clone Commander Bacara](https://web.archive.org/web/20140531213531/http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) is defunct) (as "assault on Mygeeto")
+- [Clone Commander Bacara](https://web.archive.org/web/20140531213531/http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/clone-commander-bacara) is defunct) (as "assault on Mygeeto")
 - [[The Official Star Wars Fact File Part 25|*The Official Star Wars Fact File Part* 25]] 19 BBY 31-38: Fall of the Jedi
 
 ## Notes and references

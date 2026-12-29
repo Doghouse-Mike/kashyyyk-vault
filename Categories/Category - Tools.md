@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (276)
+## Pages in this category (277)
 
 - [[Adze]]
 - [[Aeromagnifier]]
@@ -292,6 +292,7 @@ In other languages
 - [[Umbrella wand]]
 - [[Vac-shovel]]
 - [[Vehicle Maintenance Energizer]]
+- [[Vibram shaker]]
 - [[Vibro-sander]]
 - [[Vibrochisel]]
 - [[Voice disguiser]]

@@ -8,18 +8,14 @@ aliases:
   - "Smuggler's Moon"
   - "Smugglers' Moon"
 source: "https://starwars.fandom.com/wiki/Nar_Shaddaa"
-revision: 15714557
-archived: 2026-12-01
+revision: 15912739
+archived: 2026-12-29
 categories:
-  - "[[Category - Articles needing illustration]]"
-  - "[[Category - Articles to be expanded]]"
-  - "[[Category - Articles with multiple issues]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Ecumenopolises]]"
   - "[[Category - Hutt Clan moons]]"
   - "[[Category - Locations in grid square S-12]]"
   - "[[Category - Moons in Hutt Space]]"
-  - "[[Category - Pages using maintenance header templates without a parameter]]"
   - "[[Category - Terrestrial moons]]"
   - "[[Category - Y'Toub system locations]]"
 counterpart: "[[Nar Shaddaa - Legends]]"
@@ -100,7 +96,7 @@ tags:
 > | Grid square | [[Standard Galactic Grid\|S-12]][^Appendix-5] |
 > | Orbited body | [[Nal Hutta]][^Aliens-of-the-Galaxy-6] |
 > | **Physical information** | |
-> | Class | Terrestrial |
+> | Class | Terrestrial[^Star-Wars-8-2] |
 > | Diameter | 4,700 [[Kilometer\|km]][^BMF-97-7] |
 > | Atmosphere | [[Atmosphere\|Breathable]][^Star-Wars-8-2] |
 > | Terrain | [[Ecumenopolis]][^Star-Wars-8-2] |
@@ -242,6 +238,6 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Nar_Shaddaa)
 
 - Related categories:
-- Nar Shaddaa locations
-- Nar Shaddaa organizations
-- Nar Shaddaa residents
+- [[Category - Nar Shaddaa locations|Nar Shaddaa locations]]
+- [[Category - Nar Shaddaa organizations|Nar Shaddaa organizations]]
+- [[Category - Nar Shaddaa residents|Nar Shaddaa residents]]

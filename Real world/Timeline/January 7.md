@@ -3,8 +3,8 @@ title: "January 7"
 aliases:
   - "Jan 7"
 source: "https://starwars.fandom.com/wiki/January_7"
-revision: 15669637
-archived: 2026-12-02
+revision: 15911446
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,9 +14,12 @@ tags:
 **January 7** is the 7th day of the year. 358 days (359 in leap years) remain in the year after this day.
 
 - [[1998]] – [[X-Wing Rogue Squadron 26|*X-Wing Rogue Squadron* 26]] released.
+- [[2004]] – [[Star Wars - Das offizielle Magazin 32|*Star Wars - Das offizielle Magazin* 32]] published.[^Date-1]
 - [[2006]] – [[Wookieepedia]] becomes Wikicities' Wiki of the Month.
 - [[2009]] – *[[Dark Times - Blue Harvest, Part 1|Dark Times: Blue Harvest, Part 1]]* released.
+- 2009 – [[Star Wars - Das offizielle Magazin 52|*Star Wars - Das offizielle Magazin* 52]] published.
 - [[2010]] – *[[The Clone Wars - Day One|The Clone Wars: Day One]]* was to be published.
+- 2010 – [[Star Wars - Das offizielle Magazin 56|*Star Wars - Das offizielle Magazin* 56]] published.[^DOM56-2]
 - [[2011]] – "[[Nightsisters (episode)|Nightsisters]]" airs on [[Cartoon Network]].
 - [[2014]] – *[[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]* Part 3 posted on [[StarWars.com]].
 - [[2017]] – "[[Ghosts of Geonosis]]" airs on [[Disney XD]].
@@ -25,6 +28,11 @@ tags:
 - 2025 – *[[Star Wars Legends - The Empire Omnibus Vol. 3|Star Wars Legends: The Empire Omnibus Vol. 3]]* published.
 - [[2026]] – [[Han Solo - Hunt for the Falcon 5|*Han Solo - Hunt for the Falcon* 5]] published.
 - 2026 – [[Hyperspace Stories—Tides of Terror 4|*Hyperspace Stories—Tides of Terror* 4]] published.
+
+## Notes and references
+
+[^Date-1]: [Ford, McGregor and More in Das Offizielle Magazin #32](https://web.archive.org/web/20070814181150/https://www.starwars.com/community/fanclub/mag/news20040106.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040106.html) is defunct)
+[^DOM56-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 56|*Star Wars - Das offizielle Magazin* 56]] was published on **January 7**, [[2010]].
 
 ## External links
 

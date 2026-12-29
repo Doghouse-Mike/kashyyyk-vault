@@ -1,8 +1,8 @@
 ---
 title: "Lucasfilm Games"
 source: "https://starwars.fandom.com/wiki/Lucasfilm_Games"
-revision: 15905504
-archived: 2026-12-21
+revision: 15911806
+archived: 2026-12-29
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"

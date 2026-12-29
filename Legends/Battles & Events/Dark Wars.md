@@ -1,8 +1,8 @@
 ---
 title: "Dark Wars"
 source: "https://starwars.fandom.com/wiki/Dark_Wars"
-revision: 15897191
-archived: 2026-12-21
+revision: 15911636
+archived: 2026-12-29
 categories:
   - "[[Category - Conflicts of the Old Sith Wars]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -50,7 +50,9 @@ The Dark Wars began after the defeat of the [[Dark Lord of the Sith - Legends|Da
 ## Sources
 
 - [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct)
+- *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[Knights of the Old Republic Campaign Guide]]* (First identified as Dark Wars)
 - *[[The Essential Atlas]]*
@@ -59,6 +61,7 @@ The Dark Wars began after the defeat of the [[Dark Lord of the Sith - Legends|Da
 - [Message to Spacers 9](https://web.archive.org/web/20100506060822/http://www.wizards.com/default.asp?x=starwars/article/Mesop9) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/Mesop9) is defunct)
 - *[[The Art and Making of Star Wars - The Old Republic|The Art and Making of Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*
+- *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 
 ## Notes and references

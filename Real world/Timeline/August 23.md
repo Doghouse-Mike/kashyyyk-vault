@@ -3,8 +3,8 @@ title: "August 23"
 aliases:
   - "Aug 23"
 source: "https://starwars.fandom.com/wiki/August_23"
-revision: 15895862
-archived: 2026-12-21
+revision: 15911475
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

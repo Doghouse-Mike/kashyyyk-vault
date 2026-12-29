@@ -1,8 +1,8 @@
 ---
 title: "Manny Jacinto"
 source: "https://starwars.fandom.com/wiki/Manny_Jacinto"
-revision: 15899742
-archived: 2026-12-21
+revision: 15911512
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars - The Acolyte actors]]"
 kind: "People"
@@ -42,7 +42,7 @@ tags:
 
 ## Notes and references
 
-[^Canadian-Encylopedia-1]: [Manny Jacinto](https://thecanadianencyclopedia.ca/en/article/manny-jacinto) by Ysh Cabana on *[The Canadian Encyclopedia](https://en.wikipedia.org/wiki/The_Canadian_Encyclopedia)* ([[August 12]], [[2024]]) ([backup link](https://web.archive.org/web/20251213144114/https://thecanadianencyclopedia.ca/en/article/manny-jacinto))
+[^Canadian-Encylopedia-1]: [Manny Jacinto](https://thecanadianencyclopedia.ca/en/article/manny-jacinto) by Ysh Cabana on [*The Canadian Encyclopedia*](https://en.wikipedia.org/wiki/The_Canadian_Encyclopedia) ([[August 12]], [[2024]]) ([backup link](https://web.archive.org/web/20251213144114/https://thecanadianencyclopedia.ca/en/article/manny-jacinto))
 [^EPN-interview-2]: [THE ACOLYTE - Amandla Stenberg & Manny Jacinto - Star Wars' Newest Stars! - Electric Playground](https://www.youtube.com/watch?v=EZMLTybn6Vo) on the [Electric Playground Network](https://www.youtube.com/EPN) [YouTube channel](https://www.youtube.com/EPN) ([[May 28]], [[2024]]) ([backup link](https://web.archive.org/web/20240528192954/https://www.youtube.com/watch?v=EZMLTybn6Vo))
 [^Announcement-3]: [*The Acolyte* Original Series Cast Revealed](https://www.starwars.com/news/the-acolyte-original-series-cast-revealed) on [[StarWars.com]] ([[November 7]], [[2022]]) ([backup link](https://web.archive.org/web/20221107142728/https://www.starwars.com/news/the-acolyte-original-series-cast-revealed))
 [^Deadline-4]: [*Good Place* NBC comedy series casts Manny Jacinto; Julie Goldman joins ABC's Weeks/Mackay Project](https://deadline.com/2016/03/good-place-nbc-comedy-series-casts-manny-jacinto-julie-goldman-weeks-mackay-1201714198) by Denie Petski on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[March 3]], [[2016]]) ([backup link](https://web.archive.org/web/20170201025207/https://deadline.com/2016/03/good-place-nbc-comedy-series-casts-manny-jacinto-julie-goldman-weeks-mackay-1201714198))

@@ -3,8 +3,8 @@ title: "519 BBY/Legends"
 aliases:
   - "519 BBY/Legends"
 source: "https://starwars.fandom.com/wiki/519_BBY/Legends"
-revision: 15740174
-archived: 2026-12-02
+revision: 15912454
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Great Peace of the Republic era]]"
@@ -28,7 +28,7 @@ tags:
 
 ## Events
 
-- All [[Kallidahin - Legends|Kallidahin]] leave their homeworld of [[Kallidah - Legends|Kallidah]] to mine at [[Polis Massa - Legends|Polis Massa]].[^de-dp-6][^TNEGD-7][^enh-i9-8]
+- All[^TNEGD-6] [[Kallidahin - Legends|Kallidahin]] leave their homeworld of [[Kallidah - Legends|Kallidah]] to mine at [[Polis Massa - Legends|Polis Massa]].[^CL-7]
 
 ## Sources
 
@@ -49,9 +49,8 @@ tags:
 [^YearTC-3]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]* places the [[Treaty of Coruscant]], which served as the zero point of a [[Unidentified calendar (Treaty of Coruscant)|calendar]] adopted by the [[Galactic Senate - Legends|Galactic Senate]] following the conclusion of the [[Great Galactic War]] per ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [[Galactic Timeline|Galactic History]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/holonet/galactic-history)) ([backup link](https://web.archive.org/web/20131223024734/https://www.swtor.com/holonet/galactic-history)), in the [[Standard year - Legends|year]] [[3653 BBY]] of the [[Galactic Standard Calendar]], which was based around the date of the [[Battle of Yavin - Legends|Battle of Yavin]]. Thus, the difference between the two dating systems is 3,653 years.
 [^YearRuu-4]: *[[The New Essential Chronology]]* establishes that the zero point of the [[Unidentified calendar (Ruusan Reformation)|calendar]] introduced by [[Tarsus Valorum - Legends|Tarsus Valorum]] was the [[Ruusan Reformations - Legends|Ruusan Reformations]]. The book places that event in the [[Standard year - Legends|year]] of [[1000 BBY - Legends|1000 BBY]] of the [[Galactic Standard Calendar]]—which was based around the date of the [[Battle of Yavin - Legends|Battle of Yavin]]—therefore establishing a difference of [[Millennium - Legends|one thousand years]] between the two dating systems.
 [^YearGrS-5]: Per the reasoning here, the [[Battle of Yavin - Legends|Battle of Yavin]], the zero point in the [[Galactic Standard Calendar]] per *[[The New Essential Chronology]]*, can be placed in 35:3:8 under the [[Great ReSynchronization]] dating system, thereby confirming the placement of the division between each Galactic Standard Calendar [[Standard year - Legends|year]] as the third [[Standard month - Legends|month]] in the Great ReSynchronization year. Thus, there is a two-month, seven day gap between the two dating systems, with the first two months of a GrS year being the last two of the preceding Galactic Standard Calendar year, and there is a total difference of 35 years and 2 months between the two systems.
-[^de-dp-6]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Polis Massan](https://web.archive.org/web/20100316192439/http://starwars.com/databank/species/polismassan/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/polismassan/index.html) is defunct), ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Polis Massan](https://web.archive.org/web/20100316192439/http://starwars.com/databank/species/polismassan/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/polismassan/index.html) is defunct)
-[^TNEGD-7]: *[[The New Essential Guide to Droids]]*
-[^enh-i9-8]: [*The Clone Wars* Web Enhancement 1: Polis Massan](https://web.archive.org/web/20100117165352/http://www.wizards.com/default.asp?x=starwars/article/CWenhancement1) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/CWenhancement1) is defunct), ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Aliens of Episode III]]" — [[Star Wars Insider 90|*Star Wars Insider* 90]]
+[^TNEGD-6]: *[[The New Essential Guide to Alien Species]]*
+[^CL-7]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
 
 ---
 

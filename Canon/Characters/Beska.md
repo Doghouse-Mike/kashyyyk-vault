@@ -1,8 +1,8 @@
 ---
 title: "Beska"
 source: "https://starwars.fandom.com/wiki/Beska"
-revision: 15809637
-archived: 2026-12-02
+revision: 15912743
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -41,9 +41,9 @@ tags:
 > ―Beska and Selko
 >
 
-**Beska** was a [[Human|human]] [[Gender|female]] who worked for the [[Imperial Security Bureau]]. She was one of [[ISB Supervisor|Supervisor]] [[Lonni Jung]]'s agents, who reported to [[Lagret]] at the [[Imperial Senate Building|Senate Building]]. [[Senator]] [[Bail Prestor Organa|Bail Organa]] had her and two other agents — [[Charval]] and [[Selko]] — perfom an extraction to safely escort [[Mon Mothma]] off [[Coruscant]]. Beska and the other agents did not know the team was under Organa's personal command. Unbeknownst to Organa, Charval and Selko, Beska was a plant with orders to prevent Mothma's escape. As one of Supervisor Jung's agents, [[Luthen Rael]] was made aware of the team's compromise and sent [[Cassian Jeron Andor|another agent]] to intercept.
+**Beska** was a [[Human|human]] [[Gender|female]] who worked for the [[Imperial Security Bureau]]. She was one of [[ISB Supervisor|Supervisor]] [[Lonni Jung]]'s agents, who reported to [[Lagret]] at the [[Imperial Senate Building|Senate Building]]. [[Senator]] [[Bail Prestor Organa|Bail Organa]] had her and two other agents — [[Charval]] and [[Selko]] — perfom an extraction to safely escort [[Mon Mothma]] off [[Coruscant]]. Beska and the other agents did not know the team was under Organa's personal command. Unbeknownst to Organa, Charval and Selko, Beska was a plant with orders to prevent Mothma's escape. As one of Supervisor Jung's agents, [[Luthen Rael]] was made aware of the team's compromise and sent [[Cassian Jeron Andor|another agent]] to intercept.[^Welcome-Rebellion-2]
 
-After Charval overheard Beska communicating with Lagret, she pretended she was just contacting "work." Charval became suspicious about Beska and requested her to hand him the communication device. She feigned a handoff, then [[Death|killed]] Charval.
+After Charval overheard Beska communicating with Lagret, she pretended she was just contacting "work." Charval became suspicious about Beska and requested her to hand him the communication device. She feigned a handoff, then [[Death|killed]] Charval.[^Welcome-Rebellion-2]
 
 After Mothma's speech about the [[Ghorman Massacre]], Beska intercepted her escort by Cassian Andor and attempted to [[Escape from the Senate|arrest]] her while drawing a [[Blaster|blaster]]. She ordered Andor, Selko and everyone else to stand down, as she was taking Mothma into custody for an ISB authorized arrest. However, Andor killed her with a shot to the temple from [[Clem's blaster pistol|his blaster]] after she was distracted by [[Erskin Semaj]] calling her a "rebel spy."[^Welcome-Rebellion-2]
 

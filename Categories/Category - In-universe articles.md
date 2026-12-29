@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (192)
+## Pages in this category (193)
 
 - [[925-H]]
 - [[Aka Du]]
@@ -44,6 +44,7 @@ In other languages
 - [[Batuuan ebony]]
 - [[Binggy]]
 - [[Blue tack]]
+- [[Boarbeetle]]
 - [[Boldavian spit-spine]]
 - [[Botiq]]
 - [[Bounty]]

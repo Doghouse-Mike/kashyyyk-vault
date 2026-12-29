@@ -5,8 +5,8 @@ aliases:
   - "Clone army"
   - "GAR"
 source: "https://starwars.fandom.com/wiki/Grand_Army_of_the_Republic"
-revision: 15907058
-archived: 2026-12-25
+revision: 15912599
+archived: 2026-12-29
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Canon articles]]"
@@ -410,7 +410,7 @@ The 212th was a battalion in the Grand Army.
 
 Battalions in the GAR included the [[302nd Battalion]], which was staffed by Commander [[Theo (clone trooper)|Theo]], Captain [[Sparks (clone trooper)|Sparks]], and Captain [[Raptor]], the [[Cyruss Okent's clone battalion|battalion]] assigned to Jedi Knight [[Cyruss Okent]],[^Brotherhood-100] the 9th Engineering Battalion,[^Friends-Like-These-71] the [[13th Battalion]][^Art-of-JFO-101] which was led by Jedi General [[Jaro Tapal]], Jedi Commander [[Cal Kestis]], and a [[Unidentified Clone Commander (13th Battalion)|Clone Commander]],[^Jedi-Fallen-Order-49] the [[41st Scout Battalion]] led by Jedi General [[Yoda]] as part of the 41st Elite Corps,[^Battlefront-II-68] the [[104th Battalion]] under the command of Jedi General [[Plo Koon]] and Clone Commander [[Wolffe]],[^Rising-Malevolence-23] the [[187th Battalion]] led by General Windu,[^Unfinished-Business-102] the [[212th Attack Battalion]] under General Kenobi and Marshal Commander Cody as part of the 7th Sky Corps,[^Episode-III-3] and the [[442nd Siege Battalion]].[^Hasbro-103] Battalions within the 501st included [[Carnivore Battalion]], [[Execute Battalion]],[^Cargo-104] and an [[Anakin's battalion|additional battalion]].[^The-General-97]
 
-Further battalions included the [[Cardiff Baye's battalion|battalion]][^SDCC-2025-105] under Jedi General [[Cardiff Baye]] and Clone Commander [[Maximus (Clone Commander)|Maximus]],[^HS-Grievous-106] the [[Jet's battalion|battalion]] led by General Ki-Adi-Mundi and Clone Commander [[Jet]],[^Ki-Adi-Mundi-107] and a [[Depa Billaba's battalion|battalion]] commanded by Jedi General [[Depa Billaba]] and Clone Commander [[Grey (clone trooper)|Grey]], as well as a [[Depa Billaba's second battalion|subsequent battalion]] under both after the first was destroyed,[^Kanan-7-108] In a vision experienced by a young Dooku before the war, the [[One-Eighty-Fourth Attack Battalion]] led by Jedi General [[Jor Aerith]] and Clone Commander [[Crane (clone trooper)|Crane]],[^Dooku-Jedi-Lost-script-109] [[Rancor Battalion]] led by Clone ARC Commanders [[Blitz]], [[Colt]], and [[Havoc (ARC trooper)|Havoc]].[^Clone-Cadets-30] Stillwatch Battalion was composed of elite clone troopers and fell under Republic Intelligence.[^Zero-20]
+Further battalions in the GAR included the [[Cardiff Baye's battalion|battalion]][^SDCC-2025-105] under Jedi General [[Cardiff Baye]] and Clone Commander [[Maximus (Clone Commander)|Maximus]],[^HS-Grievous-106] the [[Jet's battalion|battalion]] led by General Ki-Adi-Mundi and Clone Commander [[Jet]],[^Ki-Adi-Mundi-107] and a [[Depa Billaba's battalion|battalion]] commanded by Jedi General [[Depa Billaba]] and Clone Commander [[Grey (clone trooper)|Grey]], as well as a [[Depa Billaba's second battalion|subsequent battalion]] under both after the first was destroyed.[^Kanan-7-108] [[Rancor Battalion]] was led by Clone ARC Commanders [[Blitz]], [[Colt]], and [[Havoc (ARC trooper)|Havoc]].[^Clone-Cadets-30] In a vision experienced by a young Dooku before the war, the [[One-Eighty-Fourth Attack Battalion]] was led by Jedi General [[Jor Aerith]] and Clone Commander [[Crane (clone trooper)|Crane]].[^Dooku-Jedi-Lost-script-109] Stillwatch Battalion was composed of elite clone troopers and fell under Republic Intelligence.[^Zero-20] The Forty-Third Battalion was another battalion in the Republic Military.[^LowRedMoon-110]
 
 ### Garrisons, squadrons, companies, smaller divisions, and batteries
 
@@ -419,7 +419,7 @@ Further battalions included the [[Cardiff Baye's battalion|battalion]][^SDCC-202
 > ―Gree
 >
 
-A [[Garrison|garrison]] within the GAR was the [[Outer Rim garrison]] led by Jedi General [[Ima-Gun Di]] and Clone Captain [[Keeli]].[^Supply-Lines-111] Additionally, [[Squadron|squadrons]] in the Grand Army were a [[Unidentified SPHA-T squadron|SPHA-T squadron]] that served on Geonosis,[^SW-Encyclopedia-112] the [[Lightning Squadron]] under the command of Clone Commander [[Ponds]],[^Liberty-on-Ryloth-113] Anakin Skywalker's [[Bravo Squadron (Galactic Republic)|Bravo Squadron]],[^The-Separatists-114] and a [[Unidentified tank squadron|tank squadron]] that participated on [[Felucia]].[^Padawan-Lost-33] A [[Unidentified tank battery|battery]] of [[Tank|tanks]] served in the army as well.[^Battles-that-Changed-the-Galaxy-98] The [[212th Recon Division]], overall led by Cody, was part of the 212th Attack Battalion.[^Battlefront-II-68]
+A [[Garrison|garrison]] within the GAR was the [[Outer Rim garrison]] led by Jedi General [[Ima-Gun Di]] and Clone Captain [[Keeli]].[^Supply-Lines-112] Additionally, [[Squadron|squadrons]] in the Grand Army were a [[Unidentified SPHA-T squadron|SPHA-T squadron]] that served on Geonosis,[^SW-Encyclopedia-113] the [[Lightning Squadron]] under the command of Clone Commander [[Ponds]],[^Liberty-on-Ryloth-114] Anakin Skywalker's [[Bravo Squadron (Galactic Republic)|Bravo Squadron]],[^The-Separatists-115] and a [[Unidentified tank squadron|tank squadron]] that participated on [[Felucia]].[^Padawan-Lost-33] A [[Unidentified tank battery|battery]] of [[Tank|tanks]] served in the army as well.[^Battles-that-Changed-the-Galaxy-98] The [[212th Recon Division]], overall led by Cody, was part of the 212th Attack Battalion.[^Battlefront-II-68]
 
 ![Torrent Company was a sub-unit of the 501st Legion that fought on Christophsis and Teth.|250](https://static.wikia.nocookie.net/starwars/images/a/af/Captain_Rex_and_his_clone_troopers_on_Teth.png/revision/latest/scale-to-width-down/800)
 
@@ -428,7 +428,7 @@ A [[Garrison|garrison]] within the GAR was the [[Outer Rim garrison]] led by Jed
 
 Torrent Company was a sub-unit of the 501st Legion that fought on Christophsis and Teth.
 
-Companies within the ground forces of the Republic were [[Sivad's company]],[^Queen-s-Hope-37] the [[332nd Company]][^9-Best-Helmets-115] within the 501st Legion,[^Victory-and-Death-94] [[Ghost Company]] of the 7th Sky Corps,[^Innocents-of-Ryloth-116] [[Green Company]] of the 41st Elite Corps and led by [[Green Leader (clone trooper)|Green Leader]],[^Cloak-of-Darkness-110] a [[Monnk's company|company]] under Clone Commander [[Monnk]],[^Water-War-35] a [[Aayla Secura's company|company]] of the 327th Star Corps,[^Destiny-117] a [[Spider's company|company]] under Jedi General [[Josk Nivar]] and then Jedi General [[Tualon Yaluna]],[^Inquisitor-118] [[Red Company]] of the 41st Elite Corps,[^HC-60-scout-119] [[Tango Company]] led by Clone Lieutenant [[Trap]],[^Brain-Invaders-120] [[Torrent Company]] that was under the 501st Legion,[^TCWfilm-27] and the 100th Clone Company.[^Zero-20]
+Companies within the ground forces of the Republic were [[Sivad's company]],[^Queen-s-Hope-37] the [[332nd Company]][^9-Best-Helmets-116] within the 501st Legion,[^Victory-and-Death-94] [[Ghost Company]] of the 7th Sky Corps,[^Innocents-of-Ryloth-117] [[Green Company]] of the 41st Elite Corps and led by [[Green Leader (clone trooper)|Green Leader]],[^Cloak-of-Darkness-111] a [[Monnk's company|company]] under Clone Commander [[Monnk]],[^Water-War-35] a [[Aayla Secura's company|company]] of the 327th Star Corps,[^Destiny-118] a [[Spider's company|company]] under Jedi General [[Josk Nivar]] and then Jedi General [[Tualon Yaluna]],[^Inquisitor-119] [[Red Company]] of the 41st Elite Corps,[^HC-60-scout-120] [[Tango Company]] led by Clone Lieutenant [[Trap]],[^Brain-Invaders-121] [[Torrent Company]] that was under the 501st Legion,[^TCWfilm-27] and the 100th Clone Company.[^Zero-20]
 
 ### Platoons, squads, and training units
 
@@ -437,7 +437,7 @@ Companies within the ground forces of the Republic were [[Sivad's company]],[^Qu
 > ―Charlie
 >
 
-Platoons within the GAR included the [[41st Ranger Platoon]] within the 41st Elite Corps,[^Battlefront-II-68] a [[Rex's platoon|platoon]] led by Rex of the 501st Legion,[^Darkness-on-Umbara-22] a [[Unidentified platoon (Galactic Republic)|platoon]] with cold-weather gear also within the 501st,[^Trespass-122] and a [[Waxer's platoon|platoon]] led by [[Platoon leader]] [[Waxer]] from the 7th Sky Corps.[^Carnage-of-Krell-40]
+Platoons within the GAR included the [[41st Ranger Platoon]] within the 41st Elite Corps,[^Battlefront-II-68] a [[Rex's platoon|platoon]] led by Rex of the 501st Legion,[^Darkness-on-Umbara-22] a [[Unidentified platoon (Galactic Republic)|platoon]] with cold-weather gear also within the 501st,[^Trespass-123] and a [[Waxer's platoon|platoon]] led by [[Platoon leader]] [[Waxer]] from the 7th Sky Corps.[^Carnage-of-Krell-40]
 
 ![Delta Squad was a team of elite clone commandos trained for special operations.|250](https://static.wikia.nocookie.net/starwars/images/6/64/DeltaSquad-WOTM.png/revision/latest/scale-to-width-down/800)
 
@@ -446,9 +446,9 @@ Platoons within the GAR included the [[41st Ranger Platoon]] within the 41st Eli
 
 Delta Squad was a team of elite clone commandos trained for special operations.
 
-Squads within the Grand Army were a [[Charlie's squad|squad]] what included the [[Trooper|trooper]] [[Charlie]],[^Battle-Tales-4-121] a [[Fil's Squad|squad]] led by Clone Commander [[Fil]],[^Lair-123] [[First squad]] from the 501st Legion,[^Trespass-122] an over strength [[Rex's squad|501st squad]] under the command of Rex,[^Plan-124] a [[Skywalker's squad|squad]] led by Jedi General Anakin Skywalker from the 501st,[^TCWfilm-27] the [[Wolfpack]] squad of the 104th,[^Queen-s-Hope-37] a [[Heater's squad|squad]] led by the trooper [[Heater (clone trooper)|Heater]],[^Battle-Tales-4-121] a [[Ki-Adi-Mundi's squad|squad]] led by General Ki-Adi-Mundi within the 21st Nova Corps,[^Episode-III-3] and [[Rostu Squad]] from Depa Billaba's second battalion.[^K2-125] During the First Battle of Geonosis, Yoda led a [[Yoda's squad|squad]] within his larger regiment[^Episode-II-1] before commanding a [[Yoda's squad (Rugosa)|small squad]][^TCW-Official-Collector-s-Edition-126] from the [[Diplomatic service|diplomatic service]] on [[Rugosa]].[^Ambush-127] [[Cole's squad]] was a group of clone troopers who defected from the Republic.[^RogueAgents1-128]
+Squads within the Grand Army were a [[Charlie's squad|squad]] what included the [[Trooper|trooper]] [[Charlie]],[^Battle-Tales-4-122] a [[Fil's Squad|squad]] led by Clone Commander [[Fil]],[^Lair-124] [[First squad]] from the 501st Legion,[^Trespass-123] an over strength [[Rex's squad|501st squad]] under the command of Rex,[^Plan-125] a [[Skywalker's squad|squad]] led by Jedi General Anakin Skywalker from the 501st,[^TCWfilm-27] the [[Wolfpack]] squad of the 104th,[^Queen-s-Hope-37] a [[Heater's squad|squad]] led by the trooper [[Heater (clone trooper)|Heater]],[^Battle-Tales-4-122] a [[Ki-Adi-Mundi's squad|squad]] led by General Ki-Adi-Mundi within the 21st Nova Corps,[^Episode-III-3] and [[Rostu Squad]] from Depa Billaba's second battalion.[^K2-126] During the First Battle of Geonosis, Yoda led a [[Yoda's squad|squad]] within his larger regiment[^Episode-II-1] before commanding a [[Yoda's squad (Rugosa)|small squad]][^TCW-Official-Collector-s-Edition-127] from the [[Diplomatic service|diplomatic service]] on [[Rugosa]].[^Ambush-128] [[Cole's squad]] was a group of clone troopers who defected from the Republic.[^RogueAgents1-129]
 
-Squads in the 41st included [[Green Leader's squad]][^Cloak-of-Darkness-110] and [[Unidentified squad (41st Elite Corps)|Buzz's squad]].[^HC-60-41st-39] One [[Slick's squad|squad]] within the 7th Sky Corps was led by Clone Sergeant [[Slick]], who considered his troopers to be the best soldiers in the entire Grand Army.[^The-Hidden-Enemy-45] Another [[Unidentified squad (Jet's battalion)|squad]] served within Jet's battalion.[^Landing-at-Point-Rain-129] Additionally, [[Squad One (Thule)|Squad One]], [[Squad Two (Thule)|Squad Two]], [[Squad Three (Thule)|Squad Three]], and [[Squad Four (Thule)|Squad Four]] were designated squads in Spider's company.[^Inquisitor-118] A [[R2-D2's battle droid squadron|squadron]] of reprogrammed battle droids was assembled for the [[Battle of Lola Sayu]] and placed under the command of the astromech droid [[R2-D2]].[^The-Citadel-130] R2-D2 was later one of several astromechs who was assigned to [[D-Squad]], an all-droid unit commanded by [[Colonel]] [[Meebur Gascon]].[^secret-131] Training units in the GAR included the [[322nd]],[^Death-Trap-132] [[Bravo Squad (clone cadets)|Bravo Squad]],[^Clone-Cadets-30] the [[Clone Youth Brigade]],[^Death-Trap-132] and [[Domino Squad]].[^Clone-Cadets-30]
+Squads in the 41st included [[Green Leader's squad]][^Cloak-of-Darkness-111] and [[Unidentified squad (41st Elite Corps)|Buzz's squad]].[^HC-60-41st-39] One [[Slick's squad|squad]] within the 7th Sky Corps was led by Clone Sergeant [[Slick]], who considered his troopers to be the best soldiers in the entire Grand Army.[^The-Hidden-Enemy-45] Another [[Unidentified squad (Jet's battalion)|squad]] served within Jet's battalion.[^Landing-at-Point-Rain-130] Additionally, [[Squad One (Thule)|Squad One]], [[Squad Two (Thule)|Squad Two]], [[Squad Three (Thule)|Squad Three]], and [[Squad Four (Thule)|Squad Four]] were designated squads in Spider's company.[^Inquisitor-119] A [[R2-D2's battle droid squadron|squadron]] of reprogrammed battle droids was assembled for the [[Battle of Lola Sayu]] and placed under the command of the astromech droid [[R2-D2]].[^The-Citadel-131] R2-D2 was later one of several astromechs who was assigned to [[D-Squad]], an all-droid unit commanded by [[Colonel]] [[Meebur Gascon]].[^secret-132] Training units in the GAR included the [[322nd]],[^Death-Trap-133] [[Bravo Squad (clone cadets)|Bravo Squad]],[^Clone-Cadets-30] the [[Clone Youth Brigade]],[^Death-Trap-133] and [[Domino Squad]].[^Clone-Cadets-30]
 
 ### Other units
 
@@ -459,9 +459,9 @@ Squads in the 41st included [[Green Leader's squad]][^Cloak-of-Darkness-110] and
 
 Military security on the Republic capital was provided by the clone shock troopers of the Coruscant Guard.
 
-There were other units of varying formation size that were also part of the Grand Army of the Republic. These units included the [[Calm Tree]], [[Snow Wolves]], and [[Wildfire]], each of which was a team within the 501st.[^Blue-Shadow-Virus-EG-133] Another [[Skywalker's team|military team]] was formed within the 501st for the Second Battle of Geonosis, assembling within a specific gunship.[^Landing-at-Point-Rain-129] Another unit was the [[Coruscant Guard]][^Episode-III-3] and its diplomatic service subunit.[^Concept-Art-Gallery-134] Alongside the planet's [[Kamino garrison|garrison]],[^Battles-that-Changed-the-Galaxy-98] a [[Kamino security|security force]] on Kamino was led by Jedi General [[Shaak Ti]] and a [[Unidentified Clone Captain (Kamino)|Clone Captain]].[^Fugitive-59] Likewise, a [[Orto Plutonia clone security force|clone security force]] was established on the planet [[Orto Plutonia]][^Trespass-122] while a [[Rishi Station unit|small unit]] that protected the [[Rishi Station]].[^Rookies-38]
+There were other units of varying formation size that were also part of the Grand Army of the Republic. These units included the [[Calm Tree]], [[Snow Wolves]], and [[Wildfire]], each of which was a team within the 501st.[^Blue-Shadow-Virus-EG-134] Another [[Skywalker's team|military team]] was formed within the 501st for the Second Battle of Geonosis, assembling within a specific gunship.[^Landing-at-Point-Rain-130] Another unit was the [[Coruscant Guard]][^Episode-III-3] and its diplomatic service subunit.[^Concept-Art-Gallery-135] Alongside the planet's [[Kamino garrison|garrison]],[^Battles-that-Changed-the-Galaxy-98] a [[Kamino security|security force]] on Kamino was led by Jedi General [[Shaak Ti]] and a [[Unidentified Clone Captain (Kamino)|Clone Captain]].[^Fugitive-59] Likewise, a [[Orto Plutonia clone security force|clone security force]] was established on the planet [[Orto Plutonia]][^Trespass-123] while a [[Rishi Station unit|small unit]] that protected the [[Rishi Station]].[^Rookies-38]
 
-The [[Mud Jumpers]] were a unit within the 224th Division.[^TOG-96] Other units included a [[Chiata's unit|unit]] led by Jedi General [[Chiata]] and a [[Unidentified Clone Commander (Zeffo)|Clone Commander]],[^Jedi-Fallen-Order-49] the [[Doom's unit|unit]] led by Jedi Generals [[Tiplee]] and [[Tiplar]] alongside Clone Commander [[Doom]],[^The-Unknown-135] a [[Halsey's unit|unit]] led by Jedi General [[Halsey]] and Clone Commander [[Trauma]],[^Monster-136] a [[Leh'ahnyo Vas' unit|unit]] that was commanded by [[Jedi Commander]] [[Leh'ahnyo Vas]] and their [[Leh'ahnyo Vas' master|master]],[^Rise-5] and a [[Alivar and Grandea's unit|unit]] led by the Jedi [[Alivar]] and [[Grandea]].[^Legacy-7-137] Clone Sergeant [[Sawtooth (clone trooper)|Sawtooth]] took charge of a new unit after the decimation of the 100th.[^Zero-20]
+The [[Mud Jumpers]] were a unit within the 224th Division.[^TOG-96] Other units included a [[Chiata's unit|unit]] led by Jedi General [[Chiata]] and a [[Unidentified Clone Commander (Zeffo)|Clone Commander]],[^Jedi-Fallen-Order-49] the [[Doom's unit|unit]] led by Jedi Generals [[Tiplee]] and [[Tiplar]] alongside Clone Commander [[Doom]],[^The-Unknown-136] a [[Halsey's unit|unit]] led by Jedi General [[Halsey]] and Clone Commander [[Trauma]],[^Monster-137] a [[Leh'ahnyo Vas' unit|unit]] that was commanded by [[Jedi Commander]] [[Leh'ahnyo Vas]] and their [[Leh'ahnyo Vas' master|master]],[^Rise-5] and a [[Alivar and Grandea's unit|unit]] led by the Jedi [[Alivar]] and [[Grandea]].[^Legacy-7-138] Clone Sergeant [[Sawtooth (clone trooper)|Sawtooth]] took charge of a new unit after the decimation of the 100th.[^Zero-20]
 
 ## Vehicles and machinery
 
@@ -477,9 +477,9 @@ The [[Mud Jumpers]] were a unit within the 224th Division.[^TOG-96] Other units 
 
 The All Terrain Tactical Enforcer was the main battle tank of the GAR.
 
-The majority of the army's arsenal was constructed by [[Rothana Heavy Engineering]], which was a subsidiary of [[Kuat Drive Yards]], a company that had been opposed to the Confederacy for years by the start of the Clone Wars.[^Complete-Vehicles-32] As the ground forces of the Republic military, the Grand Army used a wide range of vehicles to achieve various objectives. For [[Artillery|artillery]], the Grand Army utilized the [[AV-7 Anti-vehicle Artillery Cannon]],[^AV-7-138] the [[Self-Propelled Heavy Artillery]] Turbolaser,[^Heavy-Artillery-139] and the [[Unstable Terrain Artillery Transport]].[^Episode-III-3]
+The majority of the army's arsenal was constructed by [[Rothana Heavy Engineering]], which was a subsidiary of [[Kuat Drive Yards]], a company that had been opposed to the Confederacy for years by the start of the Clone Wars.[^Complete-Vehicles-32] As the ground forces of the Republic military, the Grand Army used a wide range of vehicles to achieve various objectives. For [[Artillery|artillery]], the Grand Army utilized the [[AV-7 Anti-vehicle Artillery Cannon]],[^AV-7-139] the [[Self-Propelled Heavy Artillery]] Turbolaser,[^Heavy-Artillery-140] and the [[Unstable Terrain Artillery Transport]].[^Episode-III-3]
 
-For transportation of clone troopers and cargo, the Grand Army utilized [[AA-9 Freighter-Liner|AA-9 Freighter-Liners]] based on Coruscant.[^Starfighters-140] Indeed, Grand Army forces were also deployed into operations by vehicles like the [[Low Altitude Assault Transport|Low Altitude Assault Transports]][^Episode-III-3] and [[Nu-class attack - transport shuttle|*Nu*-class attack/transport shuttles]] of the Republic Navy.[^Lair-of-G-141] The [[Jadthu-class landing ship|*Jadthu*-class landing ship]], too, would see use as a Republic lander. Meanwhile, the [[AO-1 orbital assault pod]] was developed with the intention of being used by the GAR, but it was deemed too dangerous by Republic High Command and scrapped.[^Knights-of-Fate-142] The army also made use of several types of [[Speeder|speeders]], including the BARC speeder,[^BARC-19] the [[74-Z speeder bike]],[^Starships-and-Speeders-143] the [[CK-6 swoop bike]],[^Databank-Freeco-144] and the [[Infantry Support Platform]].[^ISP-VE-145] Underwater operations made use of the [[One Man Submersible Devilfish]].[^Water-War-35] A type of [[Clone sea ship|sea ship]] also saw use during battles on the water.[^Obi-Wan-3-70]
+For transportation of clone troopers and cargo, the Grand Army utilized [[AA-9 Freighter-Liner|AA-9 Freighter-Liners]] based on Coruscant.[^Starfighters-141] Indeed, Grand Army forces were also deployed into operations by vehicles like the [[Low Altitude Assault Transport|Low Altitude Assault Transports]][^Episode-III-3] and [[Nu-class attack - transport shuttle|*Nu*-class attack/transport shuttles]] of the Republic Navy.[^Lair-of-G-142] The [[Jadthu-class landing ship|*Jadthu*-class landing ship]], too, would see use as a Republic lander. Meanwhile, the [[AO-1 orbital assault pod]] was developed with the intention of being used by the GAR, but it was deemed too dangerous by Republic High Command and scrapped.[^Knights-of-Fate-143] The army also made use of several types of [[Speeder|speeders]], including the BARC speeder,[^BARC-19] the [[74-Z speeder bike]],[^Starships-and-Speeders-144] the [[CK-6 swoop bike]],[^Databank-Freeco-145] and the [[Infantry Support Platform]].[^ISP-VE-146] Underwater operations made use of the [[One Man Submersible Devilfish]].[^Water-War-35] A type of [[Clone sea ship|sea ship]] also saw use during battles on the water.[^Obi-Wan-3-70]
 
 ![The All Terrain Reconnaissance Transport was used for missions like scouting, securing, or patrolling territory, and frontline battles.|300](https://static.wikia.nocookie.net/starwars/images/1/1e/Cazne_ruins.png/revision/latest/scale-to-width-down/800)
 
@@ -488,7 +488,7 @@ For transportation of clone troopers and cargo, the Grand Army utilized [[AA-9 F
 
 The All Terrain Reconnaissance Transport was used for missions like scouting, securing, or patrolling territory, and frontline battles.
 
-The Republic's ground forces also used walkers, [[Repulsorcraft|repulsorcraft]], and wheeled vehicles such as the [[All Terrain Tactical Enforcer]],[^AT-TE-18] the [[All Terrain Open Transport]],[^Episode-III-3] the [[All Terrain Reconnaissance Transport]],[^AT-RT-146] the [[All Terrain Armored Transport]],[^Last-Jedi-ICS-147] the [[All Terrain Attack Pod]], the [[Juggernaut A5]][^Republic-and-Separatist-Ships-2--148], the [[HAVw A6 Juggernaut]],[^Episode-III-3] the [[TX-130 Saber-class fighter tank|TX-130 *Saber*-class fighter tank]], the [[RTT-04 armored troop transport]],[^Knights-149] and the [[RX-200 Falchion-class assault tank|RX-200 *Falchion*-class assault tank]].[^TZB-150] The [[All Terrain Force Reconnaissance Walker|AT-FRC Force Reconnaissance Walker]] was used by ARC troopers for recon.[^LbE-151]
+The Republic's ground forces also used walkers, [[Repulsorcraft|repulsorcraft]], and wheeled vehicles such as the [[All Terrain Tactical Enforcer]],[^AT-TE-18] the [[All Terrain Open Transport]],[^Episode-III-3] the [[All Terrain Reconnaissance Transport]],[^AT-RT-147] the [[All Terrain Armored Transport]],[^Last-Jedi-ICS-148] the [[All Terrain Attack Pod]], the [[Juggernaut A5]][^Republic-and-Separatist-Ships-2--149], the [[HAVw A6 Juggernaut]],[^Episode-III-3] the [[TX-130 Saber-class fighter tank|TX-130 *Saber*-class fighter tank]], the [[RTT-04 armored troop transport]],[^Knights-150] and the [[RX-200 Falchion-class assault tank|RX-200 *Falchion*-class assault tank]].[^TZB-151] The [[All Terrain Force Reconnaissance Walker|AT-FRC Force Reconnaissance Walker]] was used by ARC troopers for recon.[^LbE-152]
 
 ## Weapons and equipment
 
@@ -504,9 +504,9 @@ The Republic's ground forces also used walkers, [[Repulsorcraft|repulsorcraft]],
 
 The DC-15A blaster carbine was a standard-issue weapon that clone troopers used throughout the Clone Wars.
 
-For infantry weapons, the Grand Army of the Republic had a selection of [[Blaster|blasters]], [[Grenade|grenades]], and projectile launchers. For blasters, the army made use of the [[DC-17 repeater hand blaster|DC-17 hand blaster]],[^TCWfilm-27] the [[DC-17m Interchangeable Weapon System|DC-17m blaster rifle]], [[DC-15s side arm blaster]],[^Sideshow-Fixer-152] the [[DC-15A blaster carbine]], the [[DC-15A blaster rifle]],[^Episode-II-1] the [[DC-15LE]] blaster rifle, the [[DC-15x sniper rifle]],[^Galactic-Defense-153] the [[EE-3 carbine rifle]],[^Zero-20] the [[Z-6 rotary blaster cannon]],[^Ambush-127] the [[BT X-42 heavy flame projector]],[^Landing-at-Point-Rain-129] the [[T-7 ion disruptor rifle]],[^Battlefront-II-68] the [[DC-12U beam rifle]],[^Water-War-35][^Collapse-154] and the [[Valken-38 blaster rifle|Valken-38x]] [[Sniper|sniper]].[^Battlefront-II-68] Also in use was the [[773 Firepuncher sniper rifle|773 Firepuncher rifle]], which became a favorite of Republic snipers.[^Join-the-Battle-88]
+For infantry weapons, the Grand Army of the Republic had a selection of [[Blaster|blasters]], [[Grenade|grenades]], and projectile launchers. For blasters, the army made use of the [[DC-17 repeater hand blaster|DC-17 hand blaster]],[^TCWfilm-27] the [[DC-17m Interchangeable Weapon System|DC-17m blaster rifle]], [[DC-15s side arm blaster]],[^Sideshow-Fixer-153] the [[DC-15A blaster carbine]], the [[DC-15A blaster rifle]],[^Episode-II-1] the [[DC-15LE]] blaster rifle, the [[DC-15x sniper rifle]],[^Galactic-Defense-154] the [[EE-3 carbine rifle]],[^Zero-20] the [[Z-6 rotary blaster cannon]],[^Ambush-128] the [[BT X-42 heavy flame projector]],[^Landing-at-Point-Rain-130] the [[T-7 ion disruptor rifle]],[^Battlefront-II-68] the [[DC-12U beam rifle]],[^Water-War-35][^Collapse-155] and the [[Valken-38 blaster rifle|Valken-38x]] [[Sniper|sniper]].[^Battlefront-II-68] Also in use was the [[773 Firepuncher sniper rifle|773 Firepuncher rifle]], which became a favorite of Republic snipers.[^Join-the-Battle-88]
 
-The [[M3 Bulwark Blast Shield]] was a type of physical shield that could be worn by a clone trooper as a defensive barrier from enemy fire.[^The-Unknown-135] [[Riot clone trooper|Clone riot troopers]] stationed on Coruscant wore a type of [[Riot shield|riot shield]], which they wielded alongside a [[Baton|baton]], the [[TZ-97 'Zapper' Shock Baton|TZ-97 "Zapper" Shock Baton]], in their policing actions.[^Duchess-of-Mandalore-155]
+The [[M3 Bulwark Blast Shield]] was a type of physical shield that could be worn by a clone trooper as a defensive barrier from enemy fire.[^The-Unknown-136] [[Riot clone trooper|Clone riot troopers]] stationed on Coruscant wore a type of [[Riot shield|riot shield]], which they wielded alongside a [[Baton|baton]], the [[TZ-97 'Zapper' Shock Baton|TZ-97 "Zapper" Shock Baton]], in their policing actions.[^Duchess-of-Mandalore-156]
 
 ![A type of heavy repeating blaster cannon operated by the Republic|250](https://static.wikia.nocookie.net/starwars/images/1/1a/RepublicEWeb.png/revision/latest/scale-to-width-down/800)
 
@@ -515,11 +515,11 @@ The [[M3 Bulwark Blast Shield]] was a type of physical shield that could be worn
 
 A type of heavy repeating blaster cannon operated by the Republic
 
-The types of grenades used were the [[Class-A thermal detonator]],[^The-General-97] its [[Magnetic thermal detonator|magnetic variant]],[^Weapons-F-at-Point-Rain-156] and the [[N-20 Baradium-core thermal detonator]].[^R2CH-157] Under the command of the Jedi, the Grand Army utilized [[Electromagnetic pulse grenade|Electro Magnetic Pulse grenades]] to disable droids and other machines without risking organic collateral damage.[^Innocents-of-Ryloth-116] For melee combat, the clones within the army uses [[M8 Combat Knife|M8 combat knives]] as simple melee weapons. The army utilized [[Ascension gun|ascension guns]],[^Clone-Cadets-30] [[Clone mortar|mortars]],[^Carnage-of-Krell-40] and [[Missile launcher|missile launchers]],[^Ambush-127] such as the [[RPS-6 rocket launcher]][^The-General-97] and [[RPC-2 Rocket Launcher]].[^On-the-Move-158] By the final days of the war, the [[E-Web heavy repeating blaster cannon|E-Web heavy repeating blaster cannons]] was used by the Republic,[^Aftermath-74] with another [[Heavy repeating blaster|heavy repeating blaster]] also being used at earlier points.[^The-Unknown-135]
+The types of grenades used were the [[Class-A thermal detonator]],[^The-General-97] its [[Magnetic thermal detonator|magnetic variant]],[^Weapons-F-at-Point-Rain-157] and the [[N-20 Baradium-core thermal detonator]].[^R2CH-158] Under the command of the Jedi, the Grand Army utilized [[Electromagnetic pulse grenade|Electro Magnetic Pulse grenades]] to disable droids and other machines without risking organic collateral damage.[^Innocents-of-Ryloth-117] For melee combat, the clones within the army uses [[M8 Combat Knife|M8 combat knives]] as simple melee weapons. The army utilized [[Ascension gun|ascension guns]],[^Clone-Cadets-30] [[Clone mortar|mortars]],[^Carnage-of-Krell-40] and [[Missile launcher|missile launchers]],[^Ambush-128] such as the [[RPS-6 rocket launcher]][^The-General-97] and [[RPC-2 Rocket Launcher]].[^On-the-Move-159] By the final days of the war, the [[E-Web heavy repeating blaster cannon|E-Web heavy repeating blaster cannons]] was used by the Republic,[^Aftermath-74] with another [[Heavy repeating blaster|heavy repeating blaster]] also being used at earlier points.[^The-Unknown-136]
 
 ## Behind the scenes
 
-The Grand Army of the Republic first appeared in the [[2002]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], the second installment of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].[^Episode-II-1] [[The LEGO Group]] introduced a [[Clone speeder|clone speeder]] that has yet to appear in any [[Canon|canon]] sources.[^ShopPage-159]
+The Grand Army of the Republic first appeared in the [[2002]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]], the second installment of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].[^Episode-II-1] [[The LEGO Group]] introduced a [[Clone speeder|clone speeder]] that has yet to appear in any [[Canon|canon]] sources.[^ShopPage-160]
 
 ## Appearances
 
@@ -653,59 +653,60 @@ The Grand Army of the Republic first appeared in the [[2002]] film [[Star Wars -
 [^Ki-Adi-Mundi-107]: [Ki-Adi-Mundi Biography Gallery](https://www.starwars.com/databank/ki-adi-mundi-biography-gallery) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190923105122/https://www.starwars.com/databank/ki-adi-mundi-biography-gallery)) (Slide 6)
 [^Kanan-7-108]: [[Kanan 7|*Kanan* 7]]
 [^Dooku-Jedi-Lost-script-109]: [[Dooku - Jedi Lost (script)|*Dooku: Jedi Lost* script]]
-[^Cloak-of-Darkness-110]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cloak of Darkness]]"
-[^Supply-Lines-111]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"
-[^SW-Encyclopedia-112]: "[[Explosives, Heavy Weapons, and Power Sources]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^Liberty-on-Ryloth-113]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Liberty on Ryloth]]"
-[^The-Separatists-114]: "[[The Separatists (reference book)|The Separatists]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^9-Best-Helmets-115]: [9 of the Best Helmets in *Star Wars*](https://www.starwars.com/news/9-of-the-best-helmets-in-star-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200513234025/https://www.starwars.com/news/9-of-the-best-helmets-in-star-wars))
-[^Innocents-of-Ryloth-116]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
-[^Destiny-117]: *[[Choose Your Destiny - A Clone Trooper Mission|Choose Your Destiny: A Clone Trooper Mission]]*
-[^Inquisitor-118]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
-[^HC-60-scout-119]: [[Star Wars Helmet Collection 60|*Star Wars Helmet Collection*: Kashyyyk Clone Trooper]] Helmets: Clone Scout Trooper
-[^Brain-Invaders-120]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brain Invaders]]"
-[^Battle-Tales-4-121]: [[Star Wars Adventures - The Clone Wars – Battle Tales 4|*Star Wars Adventures: The Clone Wars – Battle Tales* 4]]
-[^Trespass-122]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
-[^Lair-123]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
-[^Plan-124]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
-[^K2-125]: [[Kanan 2|*Kanan* 2]]
-[^TCW-Official-Collector-s-Edition-126]: [[Star Wars - The Clone Wars – The Official Collector's Edition|*Star Wars: The Clone Wars* – The Official Collector's Edition]]
-[^Ambush-127]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
-[^RogueAgents1-128]: [[Hyperspace Stories - The Bad Batch—Rogue Agents 1|*Hyperspace Stories: The Bad Batch—Rogue Agents* 1]]
-[^Landing-at-Point-Rain-129]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
-[^The-Citadel-130]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
-[^secret-131]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Secret Weapons]]"
-[^Death-Trap-132]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Death Trap]]"
-[^Blue-Shadow-Virus-EG-133]: ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))
-[^Concept-Art-Gallery-134]: ["Ambush" Concept Art Gallery](https://www.starwars.com/series/clone-wars/ambush-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310021730/https://www.starwars.com/series/clone-wars/ambush-concept-art-gallery)) (Slide 3)
-[^The-Unknown-135]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Unknown]]"
-[^Monster-136]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Monster]]"
-[^Legacy-7-137]: [[Legacy of Vader 7|*Legacy of Vader* 7]]
-[^AV-7-138]: [AV-7 Anti-vehicle Artillery Cannon](https://www.starwars.com/databank/av-7-anti-vehicle-artillery-cannon) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211124230249/https://www.starwars.com/databank/av-7-anti-vehicle-artillery-cannon))
-[^Heavy-Artillery-139]: [Self-Propelled Heavy Artillery Turbolaser (SPHA-T)](https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910041518/https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t))
-[^Starfighters-140]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
-[^Lair-of-G-141]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
-[^Knights-of-Fate-142]: *[[Knights of Fate]]*
-[^Starships-and-Speeders-143]: *[[Starships and Speeders]]*
-[^Databank-Freeco-144]: [Freeco Bike](https://www.starwars.com/databank/freeco-bike) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170825165045/https://www.starwars.com/databank/freeco-bike))
-[^ISP-VE-145]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^AT-RT-146]: [AT-RT walker](https://www.starwars.com/databank/at-rt-walker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220418053932/https://www.starwars.com/databank/at-rt-walker))
-[^Last-Jedi-ICS-147]: *[[Star Wars - The Last Jedi - Incredible Cross-Sections|Star Wars: The Last Jedi: Incredible Cross-Sections]]*
-[^Republic-and-Separatist-Ships-2--148]: [[Republic and Separatist Ships (2)|Ships of the Republic and Separatists (II)]]
-[^Knights-149]: *[[Knights of Fate]]*
-[^TZB-150]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast]]"
-[^LbE-151]: *[[Lead by Example]]*
-[^Sideshow-Fixer-152]: [[Hot Toys|Hot Toys Television Masterpiece Series]] (Sixth Scale Figure: [#189: Clone Commando Fixer](https://www.sideshow.com/collectibles/star-wars-clone-commando-fixer-hot-toys-914435))  ([backup link](https://web.archive.org/web/20260525024216/https://www.sideshow.com/collectibles/star-wars-clone-commando-fixer-hot-toys-914435))
-[^Galactic-Defense-153]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
-[^Collapse-154]: *[[Collapse of the Republic]]*
-[^Duchess-of-Mandalore-155]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
-[^Weapons-F-at-Point-Rain-156]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
-[^R2CH-157]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[R2 Come Home]]"
-[^On-the-Move-158]: [On the Move](https://web.archive.org/web/20201209052602/https://www.fantasyflightgames.com/en/news/2020/3/26/on-the-move) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2020/3/26/on-the-move) is obsolete)
-[^ShopPage-159]: [Jedi™ and Clone Troopers™ Battle Pack](https://www.lego.com/en-us/product/jedi-and-clone-troopers-battle-pack-75206) on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com) ([backup link](https://web.archive.org/web/20211125013028/https://www.lego.com/en-us/product/jedi-and-clone-troopers-battle-pack-75206))
-[^Episode-I-160]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
-[^Galactic-Atlas-161]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Before-the-Awakening-162]: *[[Before the Awakening]]* |
+[^LowRedMoon-110]: *[[Star Wars Outlaws - Low Red Moon|Star Wars Outlaws: Low Red Moon]]*
+[^Cloak-of-Darkness-111]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Cloak of Darkness]]"
+[^Supply-Lines-112]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"
+[^SW-Encyclopedia-113]: "[[Explosives, Heavy Weapons, and Power Sources]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Liberty-on-Ryloth-114]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Liberty on Ryloth]]"
+[^The-Separatists-115]: "[[The Separatists (reference book)|The Separatists]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^9-Best-Helmets-116]: [9 of the Best Helmets in *Star Wars*](https://www.starwars.com/news/9-of-the-best-helmets-in-star-wars) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200513234025/https://www.starwars.com/news/9-of-the-best-helmets-in-star-wars))
+[^Innocents-of-Ryloth-117]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]"
+[^Destiny-118]: *[[Choose Your Destiny - A Clone Trooper Mission|Choose Your Destiny: A Clone Trooper Mission]]*
+[^Inquisitor-119]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
+[^HC-60-scout-120]: [[Star Wars Helmet Collection 60|*Star Wars Helmet Collection*: Kashyyyk Clone Trooper]] Helmets: Clone Scout Trooper
+[^Brain-Invaders-121]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brain Invaders]]"
+[^Battle-Tales-4-122]: [[Star Wars Adventures - The Clone Wars – Battle Tales 4|*Star Wars Adventures: The Clone Wars – Battle Tales* 4]]
+[^Trespass-123]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Trespass]]"
+[^Lair-124]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
+[^Plan-125]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
+[^K2-126]: [[Kanan 2|*Kanan* 2]]
+[^TCW-Official-Collector-s-Edition-127]: [[Star Wars - The Clone Wars – The Official Collector's Edition|*Star Wars: The Clone Wars* – The Official Collector's Edition]]
+[^Ambush-128]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ambush]]"
+[^RogueAgents1-129]: [[Hyperspace Stories - The Bad Batch—Rogue Agents 1|*Hyperspace Stories: The Bad Batch—Rogue Agents* 1]]
+[^Landing-at-Point-Rain-130]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
+[^The-Citadel-131]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Citadel (episode)|The Citadel]]"
+[^secret-132]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Secret Weapons]]"
+[^Death-Trap-133]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Death Trap]]"
+[^Blue-Shadow-Virus-EG-134]: ["Blue Shadow Virus" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310025522/https://www.starwars.com/series/clone-wars/blue-shadow-virus-episode-guide))
+[^Concept-Art-Gallery-135]: ["Ambush" Concept Art Gallery](https://www.starwars.com/series/clone-wars/ambush-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200310021730/https://www.starwars.com/series/clone-wars/ambush-concept-art-gallery)) (Slide 3)
+[^The-Unknown-136]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Unknown]]"
+[^Monster-137]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Monster]]"
+[^Legacy-7-138]: [[Legacy of Vader 7|*Legacy of Vader* 7]]
+[^AV-7-139]: [AV-7 Anti-vehicle Artillery Cannon](https://www.starwars.com/databank/av-7-anti-vehicle-artillery-cannon) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20211124230249/https://www.starwars.com/databank/av-7-anti-vehicle-artillery-cannon))
+[^Heavy-Artillery-140]: [Self-Propelled Heavy Artillery Turbolaser (SPHA-T)](https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910041518/https://www.starwars.com/databank/self-propelled-heavy-artillery-turbolaser-spha-t))
+[^Starfighters-141]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^Lair-of-G-142]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Lair of Grievous]]"
+[^Knights-of-Fate-143]: *[[Knights of Fate]]*
+[^Starships-and-Speeders-144]: *[[Starships and Speeders]]*
+[^Databank-Freeco-145]: [Freeco Bike](https://www.starwars.com/databank/freeco-bike) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170825165045/https://www.starwars.com/databank/freeco-bike))
+[^ISP-VE-146]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^AT-RT-147]: [AT-RT walker](https://www.starwars.com/databank/at-rt-walker) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220418053932/https://www.starwars.com/databank/at-rt-walker))
+[^Last-Jedi-ICS-148]: *[[Star Wars - The Last Jedi - Incredible Cross-Sections|Star Wars: The Last Jedi: Incredible Cross-Sections]]*
+[^Republic-and-Separatist-Ships-2--149]: [[Republic and Separatist Ships (2)|Ships of the Republic and Separatists (II)]]
+[^Knights-150]: *[[Knights of Fate]]*
+[^TZB-151]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast]]"
+[^LbE-152]: *[[Lead by Example]]*
+[^Sideshow-Fixer-153]: [[Hot Toys|Hot Toys Television Masterpiece Series]] (Sixth Scale Figure: [#189: Clone Commando Fixer](https://www.sideshow.com/collectibles/star-wars-clone-commando-fixer-hot-toys-914435))  ([backup link](https://web.archive.org/web/20260525024216/https://www.sideshow.com/collectibles/star-wars-clone-commando-fixer-hot-toys-914435))
+[^Galactic-Defense-154]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
+[^Collapse-155]: *[[Collapse of the Republic]]*
+[^Duchess-of-Mandalore-156]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Duchess of Mandalore]]"
+[^Weapons-F-at-Point-Rain-157]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
+[^R2CH-158]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[R2 Come Home]]"
+[^On-the-Move-159]: [On the Move](https://web.archive.org/web/20201209052602/https://www.fantasyflightgames.com/en/news/2020/3/26/on-the-move) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2020/3/26/on-the-move) is obsolete)
+[^ShopPage-160]: [Jedi™ and Clone Troopers™ Battle Pack](https://www.lego.com/en-us/product/jedi-and-clone-troopers-battle-pack-75206) on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com) ([backup link](https://web.archive.org/web/20211125013028/https://www.lego.com/en-us/product/jedi-and-clone-troopers-battle-pack-75206))
+[^Episode-I-161]: [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+[^Galactic-Atlas-162]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^Before-the-Awakening-163]: *[[Before the Awakening]]* |
 | --- |
 
 In other languages

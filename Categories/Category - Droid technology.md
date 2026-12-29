@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (20)
 
 - [[Android - Legends|Android/Legends]]
 - [[Bird droid (2)|Bird droid]]
@@ -37,6 +37,7 @@ In other languages
 - [[CNLink]]
 - [[Droid]]
 - [[Droid dispenser]]
+- [[Droid summoner]]
 - [[Droid - Legends|Droid/Legends]]
 - [[Fondor Droid Mod]]
 - [[Gyro-balance system]]

@@ -1,8 +1,8 @@
 ---
 title: "Tessa Pardax"
 source: "https://starwars.fandom.com/wiki/Tessa_Pardax"
-revision: 14567173
-archived: 2026-12-03
+revision: 15911922
+archived: 2026-12-29
 categories:
   - "[[Category - Cyborgs]]"
   - "[[Category - Eternal Alliance individuals]]"
@@ -48,7 +48,8 @@ Commodore Pardax first appears as an Alliance Specialist if the [[Alliance Comma
 
 ## Appearances
 
-- *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (First appearance) (Player-determined)
+- *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (First appearance) (player-determined)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Mentioned only) (player-determined)
 
 ## Notes and references
 

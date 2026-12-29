@@ -7,8 +7,8 @@ aliases:
   - "Star Wars: The Gungan Frontier"
   - "The Gungan Frontier"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Episode_I:_The_Gungan_Frontier"
-revision: 15688700
-archived: 2026-12-03
+revision: 15912055
+archived: 2026-12-29
 categories:
   - "[[Category - 1999 releases]]"
   - "[[Category - Legends console and computer games]]"
@@ -157,7 +157,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - Bio-scan tool - Bongo engine part (Mentioned only)   - Grank toenail (Mentioned only) - Capture tool - Compressor - Dashboard - Electrical power planet (Mentioned only) - Eternal flame orb - [[Guidance system - Legends\|Guidance system]] (First mentioned) - Gulli-ball mallet (Mentioned only) - Gungan instrument (Mentioned only) - [[Holoviewer]] - Hydrator - [[Portable shield generator]] (Mentioned only) - [[Pulverizer]] - Rotating orb - [[Sensor - Legends\|Sensor]]   - [[Sensor array - Legends\|Sensor array]] - [[Sogthane]] gas - Species indicator - Stun tool - Underwater photo-imageing device (Mentioned only) - [[Moisture vaporator - Legends\|Vaporator]]  Buildings  - [[Amusement playbubble]] - [[Ancestral archives]] - [[Bongo bay]] - [[Bubble wort processing plant]] - [[Cantina - Legends\|Cantina]] - [[Community living bubble]] - [[Factory - Legends\|Factory]] - [[Gulli-ball stadium]] - [[High Board Room - Legends\|Gungan High Council Chamber]] - Gungan outpost - [[Gunga park]] - [[Jedi monument (Ohma-D'un)]] - [[Kinder bubble]] - Large bubble dwelling - [[Main square]] - [[Mediglobe]] - [[Otoh Cathedral]] - [[Queen's Monument]] - [[Small bubble dwelling]] - [[Snack munch bubble]] |
+| - Bio-scan tool - Bongo engine part (Mentioned only)   - Grank toenail (Mentioned only) - Capture tool - Compressor - Dashboard - Electrical power planet (Mentioned only) - Eternal flame orb - [[Guidance system - Legends\|Guidance system]] (First mentioned) - Gulli-ball mallet (Mentioned only) - Gungan instrument (Mentioned only) - [[Holoviewer]] - Hydrator - [[Portable shield generator]] (Mentioned only) - [[Pulverizer - Legends\|Pulverizer]] - Rotating orb - [[Sensor - Legends\|Sensor]]   - [[Sensor array - Legends\|Sensor array]] - [[Sogthane]] gas - Species indicator - Stun tool - Underwater photo-imageing device (Mentioned only) - [[Moisture vaporator - Legends\|Vaporator]]  Buildings  - [[Amusement playbubble]] - [[Ancestral archives]] - [[Bongo bay]] - [[Bubble wort processing plant]] - [[Cantina - Legends\|Cantina]] - [[Community living bubble]] - [[Factory - Legends\|Factory]] - [[Gulli-ball stadium]] - [[High Board Room - Legends\|Gungan High Council Chamber]] - Gungan outpost - [[Gunga park]] - [[Jedi monument (Ohma-D'un)]] - [[Kinder bubble]] - Large bubble dwelling - [[Main square]] - [[Mediglobe]] - [[Otoh Cathedral]] - [[Queen's Monument]] - [[Small bubble dwelling]] - [[Snack munch bubble]] |
 | --- |
 
 Miscellanea

@@ -3,8 +3,8 @@ title: "October 3"
 aliases:
   - "Oct 3"
 source: "https://starwars.fandom.com/wiki/October_3"
-revision: 15606171
-archived: 2026-12-02
+revision: 15911420
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,6 +22,7 @@ tags:
 - [[1995]] – [[Heir to the Empire 1|*Heir to the Empire* 1]] published.
 - [[2000]] – *[[The New Jedi Order - Agents of Chaos II - Jedi Eclipse|The New Jedi Order: Agents of Chaos II: Jedi Eclipse]]* published.
 - [[2001]] – [[Tag & Bink Are Dead 1|*Tag & Bink Are Dead* 1]] published.
+- [[2007]] – [[Star Wars - Das offizielle Magazin 47|*Star Wars - Das offizielle Magazin* 47]] published.[^Date-2]
 - [[2008]] – "[[Ambush]]" and "[[Rising Malevolence|Rising *Malevolence*]]" air on [[Cartoon Network]], premiering *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*.
 - [[2011]] – *[[LEGO Star Wars Character Encyclopedia]]* published.
 - [[2012]] – *[[Star Wars Omnibus - Clone Wars Volume 2 - The Enemy on All Sides|Star Wars Omnibus: Clone Wars Volume 2: The Enemy on All Sides]]* published.
@@ -44,6 +45,7 @@ tags:
 ## Notes and references
 
 [^Greg-Proops-1]: *[[This Week! in Star Wars]]* [New Hasbro Toys, Unlimited Power in Galaxy of Heroes, and More!](https://www.youtube.com/watch?v=yGA5ueum0Mw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201001191313/https://www.youtube.com/watch?v=yGA5ueum0Mw))
+[^Date-2]: [Das Offizielle Magazin #47](https://web.archive.org/web/20071211111525/https://www.starwars.com/community/fanclub/mag/news20071003.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20071003.html) is defunct)
 
 ## External links
 

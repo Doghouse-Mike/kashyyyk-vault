@@ -1,8 +1,8 @@
 ---
 title: "Gorn"
 source: "https://starwars.fandom.com/wiki/Gorn"
-revision: 15834000
-archived: 2026-12-02
+revision: 15911695
+archived: 2026-12-29
 categories:
   - "[[Category - Aldhani Garrison personnel]]"
   - "[[Category - Aldhani rebel infiltration team members]]"
@@ -47,6 +47,13 @@ tags:
 **Gorn** was a [[Human|human]] [[Gender|male]] dissident during the [[Imperial Era]] who served the [[Galactic Empire]] as a [[Lieutenant|lieutenant]] in the [[Imperial Army]] [[Aldhani Garrison|local]] [[Garrison|garrison]] on [[Aldhani]].
 
 ## Biography
+
+![Gorn despised his superior officer Commandant Beehaz.|250](https://static.wikia.nocookie.net/starwars/images/3/3c/TheAxeForgets-ALT.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Gorn despised his superior officer Commandant Beehaz.
+
+Gorn despised his superior officer Commandant Beehaz.
 
 While stationed on [[Aldhani]], Gorn fell in love with a local woman, who was eventually [[Death|killed]] at the hands of the [[Galactic Empire]]. Following that, he lost faith in the regime[^The-Axe-Forgets-5] and became a [[Spy|spy]] and an inside man for [[Vel Sartha]], and was part of her [[Aldhani rebel infiltration team|team]] that partook in a [[Aldhani heist|mission]] on [[Aldhani]].[^Aldhani-3] He was shot and killed during the raid when the rebel team was discovered by [[Corporal]] [[Kimzi]]. Despite Gorn's death, the heist was a success and the first major blow to the Empire that he turned his back on.[^The-Eye-2]
 

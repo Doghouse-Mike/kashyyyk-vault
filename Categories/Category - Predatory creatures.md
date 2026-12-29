@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (723)
+## Pages in this category (724)
 
 - [[Accipiptero]]
 - [[Accipiptero - Legends|Accipiptero/Legends]]
@@ -652,6 +652,7 @@ In other languages
 - [[Tiger - Legends|Tiger/Legends]]
 - [[Timber render]]
 - [[Tinallian razorcat]]
+- [[Titan bufo]]
 - [[Toklar]]
 - [[Tonitran]]
 - [[Toothspike raptor - Legends|Toothspike raptor/Legends]]

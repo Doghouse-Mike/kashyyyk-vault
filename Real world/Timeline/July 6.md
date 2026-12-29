@@ -3,8 +3,8 @@ title: "July 6"
 aliases:
   - "Jul 6"
 source: "https://starwars.fandom.com/wiki/July_6"
-revision: 15682826
-archived: 2026-12-02
+revision: 15911412
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,8 @@ tags:
 - [[1985]] – [[Return of the Jedi Weekly 107|*Return of the Jedi Weekly* 107]] published.
 - [[1998]] – *[[X-Wing - Iron Fist|X-Wing: Iron Fist]]* and *[[Galaxy of Fear - Clones|Galaxy of Fear: Clones]]* published.
 - [[1999]] – *[[Hard Merchandise]]* published.
+- [[2005]] – [[Star Wars - Das offizielle Magazin 38|*Star Wars - Das offizielle Magazin* 38]] published.[^Date-1]
+- [[2006]] – [[Star Wars - Das offizielle Magazin 42|*Star Wars - Das offizielle Magazin* 42]] published.[^DOM42-2]
 - [[2010]] – *[[Clone Wars Gambit - Siege|Clone Wars Gambit: Siege]]* published.
 - [[2016]] – [[Han Solo 2|*Han Solo* 2]] published.
 - 2016 – [[Poe Dameron 4|*Poe Dameron* 4]] published.
@@ -24,6 +26,11 @@ tags:
 - [[2017]] – "[[The Padawan Path]]" airs on YouTube.
 - [[2021]] – *[[Star Wars Legends Epic Collection - The Old Republic Vol. 4|Star Wars Legends Epic Collection: The Old Republic Vol. 4]]* published.
 - [[2022]] – [[Halcyon Legacy 4|*Halcyon Legacy* 4]] published.
+
+## Notes and references
+
+[^Date-1]: *Das Offizielle Magazin* is published every three months, and the previous issues were published in [[January]] and [[April]] [[2005]], meaning that issue 38 was published in [[July]].
+[^DOM42-2]: [Das Offizielle Magazin #42](https://web.archive.org/web/20080423102632/https://www.starwars.com/community/fanclub/mag/news20060706.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20060706.html) is defunct)
 
 ## External links
 

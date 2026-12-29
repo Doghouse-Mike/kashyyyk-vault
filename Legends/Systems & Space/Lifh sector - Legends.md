@@ -3,8 +3,8 @@ title: "Lifh sector/Legends"
 aliases:
   - "Lifh sector/Legends"
 source: "https://starwars.fandom.com/wiki/Lifh_sector/Legends"
-revision: 15776391
-archived: 2026-12-02
+revision: 15911746
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square Q-8]]"
@@ -57,10 +57,16 @@ Following the [[Battle of Endor - Legends|Battle of Endor]], the Lifh sector was
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
+- ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
+
+   "[[It Takes a Thief]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]] (First appearance)
 
 ## Sources
 
 - *[[Cracken's Rebel Operatives]]* (First mentioned)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First pictured) (Picture only)
 - *[[Rebellion Era Campaign Guide]]*
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
@@ -75,4 +81,4 @@ Following the [[Battle of Endor - Legends|Battle of Endor]], the Lifh sector was
 [^TEGtW-7]: *[[The Essential Guide to Warfare]]*
 
 - Related categories:
-- Lifh sector locations
+- [[Category - Lifh sector locations|Lifh sector locations]]

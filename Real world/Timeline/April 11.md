@@ -3,8 +3,8 @@ title: "April 11"
 aliases:
   - "Apr 11"
 source: "https://starwars.fandom.com/wiki/April_11"
-revision: 15900780
-archived: 2026-12-21
+revision: 15911376
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -21,7 +21,9 @@ tags:
 - [[1984]] – [[Return of the Jedi Weekly 43|*Return of the Jedi Weekly* 43]] published.
 - [[1995]] – [[Classic Star Wars - The Early Adventures 9|*Classic Star Wars: The Early Adventures* 9]] published.
 - 1995 – [[Droids (1995) 1|*Droids* 1]] published.
-- 2002 – [[HoloNet News Vol. 531 51|*HoloNet News Vol. 531* 51]] published.
+- [[2001]] – [[Star Wars - Das offizielle Magazin 21|*Star Wars - Das offizielle Magazin* 21]] published.[^DOM21-3]
+- [[2002]] – [[HoloNet News Vol. 531 51|*HoloNet News Vol. 531* 51]] published.
+- 2002 – [[Star Wars - Das offizielle Magazin 25|*Star Wars - Das offizielle Magazin* 25]] published.[^DOM25-4]
 - [[2007]] – [[Knights of the Old Republic 15|*Knights of the Old Republic* 15]] published.
 - [[2012]] – [[Agent of the Empire – Iron Eclipse 5|*Agent of the Empire – Iron Eclipse* 5]] published.
 - 2012 – [[Knights of the Old Republic - War 4|*Knights of the Old Republic: War* 4]] published.
@@ -35,6 +37,8 @@ tags:
 
 [^Marina-Fitch-1]: "MARINA FITCH: Life As Fiction". *[*Locus*](https://en.wikipedia.org/wiki/Locus_(magazine%29)*, Locus Publications, 1999-04. ISSN 0047-4959. ([web archive](https://web.archive.org/web/20000411191143/https://www.locusmag.com/1999/Issues/04/Fitch.html))
 [^Greg-Keyes-2]: [Keyes, Greg 1963—](https://www.encyclopedia.com/arts/educational-magazines/keyes-greg-1963) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20251117162445/https://www.encyclopedia.com/arts/educational-magazines/keyes-greg-1963))
+[^DOM21-3]: [Welcome Page (May 2001)](https://web.archive.org/web/20010516004027/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website ([original page](http://www.oswfc.de:80) now obsolete)
+[^DOM25-4]: [Episode II in International Fan Magazines](https://web.archive.org/web/20050402023005/https://www.starwars.com/community/news/2002/04/news20020411.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2002/04/news20020411.html) is defunct)
 
 ## External links
 

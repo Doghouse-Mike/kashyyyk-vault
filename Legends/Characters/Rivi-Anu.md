@@ -1,8 +1,8 @@
 ---
 title: "Rivi-Anu"
 source: "https://starwars.fandom.com/wiki/Rivi-Anu"
-revision: 15413351
-archived: 2026-12-03
+revision: 15911579
+archived: 2026-12-29
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -99,7 +99,7 @@ Rivi-Anu was introduced in the short story "[[To the Vanishing Point]]," which w
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

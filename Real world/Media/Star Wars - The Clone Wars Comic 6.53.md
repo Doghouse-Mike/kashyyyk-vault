@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: The Clone Wars Comic 6.53"
   - "Star Wars: The Clone Wars Comic UK 6.53"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_Comic_6.53"
-revision: 14726228
-archived: 2026-12-03
+revision: 15911252
+archived: 2026-12-29
 categories:
   - "[[Category - 2013 miscellaneous releases]]"
   - "[[Category - Star Wars Comic issues]]"
@@ -41,4 +41,4 @@ tags:
 
 In other languages
 
-- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars:_The_Clone_Wars_Comic_UK_6.53)
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars:_The_Clone_Wars_Comic_6.53)

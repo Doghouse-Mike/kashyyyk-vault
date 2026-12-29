@@ -7,8 +7,8 @@ aliases:
   - "MM9 rocket system"
   - "MM9 wrist rocket system"
 source: "https://starwars.fandom.com/wiki/MM9_mini_concussion_rocket_launcher/Legends"
-revision: 15871216
-archived: 2026-12-02
+revision: 15912335
+archived: 2026-12-29
 categories:
   - "[[Category - Kelvarek Consolidated Arms products]]"
   - "[[Category - Legends articles]]"
@@ -92,6 +92,7 @@ This weapon was made famous by [[Boba Fett - Legends|Boba Fett]] and his father,
 - *[[Arms & Equipment Guide]]*
 - [[The Official Star Wars Fact File 72|*The Official Star Wars Fact File* 72]] FET 3-4: Jango Fett's Equipment
 - [[The Official Star Wars Fact File 91|*The Official Star Wars Fact File* 91]] FET 7-8: Boba Fett's Weapons and Equipment
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Concepts — Dressed for Battle: Mandalorian Armour (as MM9 rocket launcher)
 - *[[The Complete Star Wars Encyclopedia]]*
 - [[The Official Star Wars Fact File Part 8|*The Official Star Wars Fact File Part* 8]] FET 1-2: Boba Fett's Weapons
 

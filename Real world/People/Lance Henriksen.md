@@ -1,8 +1,8 @@
 ---
 title: "Lance Henriksen"
 source: "https://starwars.fandom.com/wiki/Lance_Henriksen"
-revision: 15906438
-archived: 2026-12-21
+revision: 15912139
+archived: 2026-12-29
 categories:
   - "[[Category - Deceased actors]]"
   - "[[Category - Star Wars voice actors]]"
@@ -16,16 +16,20 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Born | May 5, 1940 |
-> | Died | December 17, 2026 |
+> | Born | [[May 5]], [[1940s\|1940]][^Obituary-1] |
+> | Died | [[December 17]], [[2026]][^Obituary-1] |
 > | **Career** | |
 > | Occupation | Actor |
 
-**Lance Henriksen** was an actor who voiced [[Gnost-Dural]] on the *[[Galactic Timeline]]* videos.
+**Lance Henriksen** ([[May 5]], [[1940s|1940]] – [[December 17]], [[2026]])[^Obituary-1] was an actor who voiced [[Gnost-Dural]] on the *[[Galactic Timeline]]* videos.
 
 ## Sources
 
 - *[[Galactic Timeline]]* (voice of [[Gnost-Dural]])
+
+## Notes and references
+
+[^Obituary-1]: [Lance Henriksen obituary](https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary) by Ryan Gilbey on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[December 27]], [[2026]]) ([backup link](https://web.archive.org/web/20261228094048/https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary))
 
 ## External links
 

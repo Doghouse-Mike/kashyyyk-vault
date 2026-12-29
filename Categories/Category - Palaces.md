@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (236)
+## Pages in this category (237)
 
 - [[Administrator's Palace]]
 - [[Alaric's palace]]
@@ -217,6 +217,7 @@ In other languages
 - [[Tassaa Bareesh's palace]]
 - [[Teemo's palace]]
 - [[Teemo's palace - Legends|Teemo's palace/Legends]]
+- [[The Aquarium]]
 - [[The Palace]]
 - [[Theed Royal Palace]]
 - [[Theed Royal Palace - Legends|Theed Royal Palace/Legends]]

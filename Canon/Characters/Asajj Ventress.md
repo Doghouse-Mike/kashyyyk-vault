@@ -12,8 +12,8 @@ aliases:
   - "Ventres"
   - "Ventress"
 source: "https://starwars.fandom.com/wiki/Asajj_Ventress"
-revision: 15900956
-archived: 2026-12-21
+revision: 15912822
+archived: 2026-12-29
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Canon articles]]"
@@ -1016,6 +1016,67 @@ Following the Clone Wars, in the [[Klegger Corp Mining Facility|Mustafarian mini
 
 ### A new life
 
+### The clones
+
+> "*I just finished a job with some clones. They were asking about the Empire's M-count bounties. What can you tell me? I'm sure you can track them down easily enough. I'll send you what I have.*"
+>
+> ―Fennec Shand, to Ventress
+>
+
+![Ventress returned to bounty hunting and obtained a new starship.|350](https://static.wikia.nocookie.net/starwars/images/c/c1/VentressShipFront.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Ventress returned to bounty hunting and obtained a new starship.
+
+Ventress returned to bounty hunting and obtained a new starship.
+
+After her encounters with Strata,[^Who-Is-Ventress-71] Ventress covertly continued her travels on a [[Ventress' ship|personal starship]].[^The-Harbinger-72] The Separatists were defeated following the deaths of Dooku and Grievous and the victorious Republic was [[Proclamation of the New Order|transformed]] into the [[Galactic Empire]] under Palpatine as the [[Galactic Emperor|Emperor]].[^Episode-III-68] The Jedi and other Force-sensitive individuals were [[Great Jedi Purge|hunted]] down by Imperials, including clone troopers as they were obliged to be loyal to the Emperor via their [[Behavioral modification biochip|inhibitor chips]].[^TSWB-73]
+
+Around [[18 BBY]], the Empire would post bounties on individuals with high "M-counts"—a measurement of [[Midi-chlorian|midi-chlorians]] in the blood which indicated the host's potential to channel the Force.[^The-Harbinger-72] At one point, Ventress took on a M-count job. Eventually, the rogue clones of [[Clone Force 99]], also known as the Bad Batch, found that one of their members, [[Omega]], was being targeted by the Empire as an M-count target. Hoping to learn more, the clones [[Hunter]] and [[Wrecker]] thus contacted the bounty hunter [[Fennec Shand]] for information. Because Ventress had previously taken on one of the M-count bounty jobs, Shand—who was a contact of Ventress—passed on the Bad Batch's details to her, knowing that she had more information.[^Bad-Territory-70] Ventress then tracked the clones to their [[Pabu island|island shelter]] on the isolated planet [[Pabu]].[^The-Harbinger-72]
+
+#### Before sunset
+
+> "*I wasn't planning on killing you, but you're making it very tempting.*"
+>
+> ―Asajj Ventress
+>
+
+![Asajj Ventress facing the Bad Batch|290](https://static.wikia.nocookie.net/starwars/images/0/02/AsajjVentress-TBBs3trailer.png/revision/latest/scale-to-width-down/800)
+
+Asajj Ventress facing the Bad Batch
+
+After Ventress landed her ship in a [[Pabu cove|cavern]], several [[Moonyo|moon-yos]] and Omega's [[Lurca hound|lurca hound]] companion, [[Batcher]], were attracted to the cave. Omega stumbled upon Ventress, who stopped the young girl from running away while Batcher called the rest of the Batch, consisting of Hunter, Wrecker, and [[Crosshair]], to the cave. As the clones confronted her, Ventress asked why they wanted to know about the Empire's M-count bounties, cautioning them that they were "reckless" in seeking the information and should be laying low. The clones were reluctant to reveal their suspicion that Omega herself was being targeted for her M-count, but Omega wanted Ventress to test her M-count, insisting that she wanted to know who she really was. Ventress agreed, beginning to give Omega three tests with a balancing task.[^The-Harbinger-72]
+
+Standing on a slippery rock on one leg, Omega was unable to let go of her conscious mind and continued slipping. When Ventress sensed the other clones realized her identity as a former Separatist assassin, she sent Omega to retrieve a white blossom from the [[Weeping maya tree|weeping maya tree]] at the top of the island before sunset—which was quickly approaching. With Omega gone, Ventress faced the other clones, who demanded that she leave. However, Ventress was insistent on staying and warned the clones against attacking her, to no avail. After defeating the three clones, Ventress reiterated that times had changed in the new [[Imperial Era|age of the Empire]]. Omega returned with her flower to find her brothers defeated at the hands of Ventress. As the former Sith used the Force to choke Wrecker, Omega pleaded for Ventress to stop. When Hunter told Omega that Ventress was a war criminal, Ventress angrily replied that they were not enemies, as they had all been pawns during the war, regardless of which side they had served before stalking away.[^The-Harbinger-72]
+
+#### Waves
+
+> **Crosshair**: "*I still can't figure out what side you're on.*"
+>
+> **Ventress**: "*My own.*"
+>
+> **Hunter**: "*You're not worried about the Empire coming after you?*"
+>
+> **Ventress**: "*They can try. But I've got a few lives left.*"
+>
+> ―The Bad Batch questions Ventress's actions before she leaves Pabu[^The-Harbinger-72]
+>
+
+Later, Ventress and the clones parted. Hunter, Wrecker, and Crosshair warned Omega that Ventress had committed deadly acts of violence during the war, yet Omega was adamant that Ventress should be given a chance, just as how she had never given up hope on Crosshair, who previously betrayed the squad. The next day, with the Batch having promised Omega not to interfere, the young girl met Ventress at the island's sea port. Omega expressed her appreciation that Ventress wanted to help her, since she remained on the island. The pair then took a [[Boat|boat]] and went out to sea.[^The-Harbinger-72]
+
+![A vrathean surfaces while Ventress and Omega are at sea.|350](https://static.wikia.nocookie.net/starwars/images/7/75/VratheanSurfaces-Harbinger.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A vrathean surfaces while Ventress and Omega are at sea.
+
+A vrathean surfaces while Ventress and Omega are at sea.
+
+After traveling a distance from Pabu island, Ventress instructed Omega to reach out, since individuals who used the Force often had an affinity with animals. Omega thought the exercise to be meaningless, but Ventress herself reached out in the Force, [[Taming beasts|attracting]] several [[Luminescent green ray|green rays]] in the sea to their boat. Omega was amazed by Ventress' abilities until a large [[Vrathean|vrathean]] then appeared and capsized the boat. As Ventress and Omega landed in the water, the young girl was grabbed by one of the vrathean's tentacles, but Ventress quickly used her lightsaber to free her. The Batch attempted to battle the creature with their [[Marauder (Omicron-class)|starship]], but Ventress growled that they were hindering her efforts to calm the beast. Omega persuaded her companions to trust Ventress and stop firing, even as Ventress herself was being grabbed by the vrathean.[^The-Harbinger-72]
+
+Ventress reached out to the creature, who calmed as the pair formed a connection. The vrathean then gently put Ventress down and left the scene, allowing the clones' ship to lower. At the ramp, Crosshair offered a hand to pick up Omega and then Ventress as well. The group returned to the cave, where Ventress told Omega that she did not have a high midi-chlorian count before parting.[^The-Harbinger-72]
+
+With Omega gone with Batcher and Wrecker, Hunter, with [[Crosshair]] flanking him, accused Ventress of lying. She replied that if a person had high Force potential, they must be properly trained to make use of it, and that the Empire would hunt down those strong in the Force. She also advised the clones to hide elsewhere, and, upon being asked whose side she was on and whether she was afraid of the Empire, stated that she was on her own and had a few more lives. Ventress then boarded her ship and flew away.[^The-Harbinger-72]
+
 #### Peace and quiet
 
 > "*The peace and quiet appeals to me. That's why I took the job.*"\
@@ -1051,7 +1112,7 @@ Soon after, [[Lyco Strata]], a young survivor of [[Order 66]], entered Ventress'
 
 Ventress meet with Razzi and Highsinger for intel on the Hidden Path.
 
-Ventress went on to help Strata escape from the Imperials, including an [[Unidentified Inquisitor (Asajj Ventress)|Inquisitor]], whom she was bested by but saved from by Strata. The two evaded the Stormtroopers and snuck onto a Lau cargo ship. Once inside the [[Freighter|cargo ship]], Ventress revealed her identity.[^Forward-67] Searching for information on Vos, Ventress met up with her old bounty hunter acquaintances Latts Razzi and C-21 Highsinger on a terrestrial [[Unidentified world (Latts Razzi)|planet]] with a [[Unidentified bustling city|bustling city]]. The two took a [[Star Commuter 2000]] shuttle to a planet where Ventress heard her old acquaintances had information on the Path. After stopping a [[Unidentified four-armed alien|four-armed alien]], from killing Razzi, Ventress asks about the Hidden Path, and both Razzi and Highsinger agreed to trade her intel on the Path in exchange for her and Strata's help on a [[Heist at Cassaro shipyard|heist]] at an [[Cassaro shipyard|Imperial shipyard]] on the planet [[Cassaro]]. Although Highsinger was caught, forcing the group to fight off the stormtroopers, Ventress manage to help the three escape by cutting a cable holding a [[ISD-72x shield generator dome]] so the three used it to escape to [[Latts Razzi's ship|Razzi's ship]]. Because Strata lost the shield relay unit, Razzi later betrayed Ventress, having learned Strata was a Jedi and wanting to cash in on the bounty for him, Ventress defeated her old collaborator and forced her to give them the intel. Razzi did so, dropping the two off in a spaceport in the bustling city[^Friends-70] and Ventress and Strata then departed for a [[Unidentified desert world|desert world]].[^One-Warrior-27]
+Ventress went on to help Strata escape from the Imperials, including an [[Unidentified Inquisitor (Asajj Ventress)|Inquisitor]], whom she was bested by but saved from by Strata. The two evaded the Stormtroopers and snuck onto a Lau cargo ship. Once inside the [[Freighter|cargo ship]], Ventress revealed her identity.[^Forward-67] Searching for information on Vos, Ventress met up with her old bounty hunter acquaintances Latts Razzi and C-21 Highsinger on a terrestrial [[Unidentified world (Latts Razzi)|planet]] with a [[Unidentified bustling city|bustling city]]. The two took a [[Star Commuter 2000]] shuttle to a planet where Ventress heard her old acquaintances had information on the Path. After stopping a [[Unidentified four-armed alien|four-armed alien]], from killing Razzi, Ventress asks about the Hidden Path, and both Razzi and Highsinger agreed to trade her intel on the Path in exchange for her and Strata's help on a [[Heist at Cassaro shipyard|heist]] at an [[Cassaro shipyard|Imperial shipyard]] on the planet [[Cassaro]]. Although Highsinger was caught, forcing the group to fight off the stormtroopers, Ventress manage to help the three escape by cutting a cable holding a [[ISD-72x shield generator dome]] so the three used it to escape to [[Latts Razzi's ship|Razzi's ship]]. Because Strata lost the shield relay unit, Razzi later betrayed Ventress, having learned Strata was a Jedi and wanting to cash in on the bounty for him, Ventress defeated her old collaborator and forced her to give them the intel. Razzi did so, dropping the two off in a spaceport in the bustling city[^Friends-74] and Ventress and Strata then departed for a [[Unidentified desert world|desert world]].[^One-Warrior-27]
 
 #### Making peace
 
@@ -1067,67 +1128,6 @@ After arriving on the planet, the two made their way into the desert to search f
 While attempting to retrieve water along with the homesteader's granddaughter, they were attacked by a band of these raiders. Although they tried to fight them off at first, Lyco was able to understand [[Unidentified species (Cipher Canyon)|the species']] language, allowing them to come to an uneasy truce and return to the farmer's homestead, intending to make peace. When they arrived, Lyco revealed that he was a Jedi, and the old man threatened him with his blaster; however, Ventress told him that Lyco was her friend, causing him to stand down.[^One-Warrior-27]
 
 With one of the raiders leading them to Cipher Canyon, they come upon a large number of people lining up to board a starship. Though Strata tried to invite Ventress to come with him, suggesting she could reunite with Quinlan Vos, she ultimately declined, reasoning that she had moved on, and that Strata's path was as a Jedi. Though she rides away believing that Lyco has left aboard the [[GX1 short hauler]], she was soon interrupted by Lyco, who revealed that he had decided to stay with her.[^One-Warrior-27]
-
-### The clones
-
-> "*I just finished a job with some clones. They were asking about the Empire's M-count bounties. What can you tell me? I'm sure you can track them down easily enough. I'll send you what I have.*"
->
-> ―Fennec Shand, to Ventress
->
-
-![Ventress returned to bounty hunting and obtained a new starship.|350](https://static.wikia.nocookie.net/starwars/images/c/c1/VentressShipFront.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Ventress returned to bounty hunting and obtained a new starship.
-
-Ventress returned to bounty hunting and obtained a new starship.
-
-After her encounters with Strata,[^Who-Is-Ventress-72] Ventress covertly continued her travels on a [[Ventress' ship|personal starship]].[^The-Harbinger-73] The Separatists were defeated following the deaths of Dooku and Grievous and the victorious Republic was [[Proclamation of the New Order|transformed]] into the [[Galactic Empire]] under Palpatine as the [[Galactic Emperor|Emperor]].[^Episode-III-68] The Jedi and other Force-sensitive individuals were [[Great Jedi Purge|hunted]] down by Imperials, including clone troopers as they were obliged to be loyal to the Emperor via their [[Behavioral modification biochip|inhibitor chips]].[^TSWB-74]
-
-Around [[18 BBY]], the Empire would post bounties on individuals with high "M-counts"—a measurement of [[Midi-chlorian|midi-chlorians]] in the blood which indicated the host's potential to channel the Force.[^The-Harbinger-73] At one point, Ventress took on a M-count job. Eventually, the rogue clones of [[Clone Force 99]], also known as the Bad Batch, found that one of their members, [[Omega]], was being targeted by the Empire as an M-count target. Hoping to learn more, the clones [[Hunter]] and [[Wrecker]] thus contacted the bounty hunter [[Fennec Shand]] for information. Because Ventress had previously taken on one of the M-count bounty jobs, Shand—who was a contact of Ventress—passed on the Bad Batch's details to her, knowing that she had more information.[^Bad-Territory-71] Ventress then tracked the clones to their [[Pabu island|island shelter]] on the isolated planet [[Pabu]].[^The-Harbinger-73]
-
-#### Before sunset
-
-> "*I wasn't planning on killing you, but you're making it very tempting.*"
->
-> ―Asajj Ventress
->
-
-![Asajj Ventress facing the Bad Batch|290](https://static.wikia.nocookie.net/starwars/images/0/02/AsajjVentress-TBBs3trailer.png/revision/latest/scale-to-width-down/800)
-
-Asajj Ventress facing the Bad Batch
-
-After Ventress landed her ship in a [[Pabu cove|cavern]], several [[Moonyo|moon-yos]] and Omega's [[Lurca hound|lurca hound]] companion, [[Batcher]], were attracted to the cave. Omega stumbled upon Ventress, who stopped the young girl from running away while Batcher called the rest of the Batch, consisting of Hunter, Wrecker, and [[Crosshair]], to the cave. As the clones confronted her, Ventress asked why they wanted to know about the Empire's M-count bounties, cautioning them that they were "reckless" in seeking the information and should be laying low. The clones were reluctant to reveal their suspicion that Omega herself was being targeted for her M-count, but Omega wanted Ventress to test her M-count, insisting that she wanted to know who she really was. Ventress agreed, beginning to give Omega three tests with a balancing task.[^The-Harbinger-73]
-
-Standing on a slippery rock on one leg, Omega was unable to let go of her conscious mind and continued slipping. When Ventress sensed the other clones realized her identity as a former Separatist assassin, she sent Omega to retrieve a white blossom from the [[Weeping maya tree|weeping maya tree]] at the top of the island before sunset—which was quickly approaching. With Omega gone, Ventress faced the other clones, who demanded that she leave. However, Ventress was insistent on staying and warned the clones against attacking her, to no avail. After defeating the three clones, Ventress reiterated that times had changed in the new [[Imperial Era|age of the Empire]]. Omega returned with her flower to find her brothers defeated at the hands of Ventress. As the former Sith used the Force to choke Wrecker, Omega pleaded for Ventress to stop. When Hunter told Omega that Ventress was a war criminal, Ventress angrily replied that they were not enemies, as they had all been pawns during the war, regardless of which side they had served before stalking away.[^The-Harbinger-73]
-
-#### Waves
-
-> **Crosshair**: "*I still can't figure out what side you're on.*"
->
-> **Ventress**: "*My own.*"
->
-> **Hunter**: "*You're not worried about the Empire coming after you?*"
->
-> **Ventress**: "*They can try. But I've got a few lives left.*"
->
-> ―The Bad Batch questions Ventress's actions before she leaves Pabu[^The-Harbinger-73]
->
-
-Later, Ventress and the clones parted. Hunter, Wrecker, and Crosshair warned Omega that Ventress had committed deadly acts of violence during the war, yet Omega was adamant that Ventress should be given a chance, just as how she had never given up hope on Crosshair, who previously betrayed the squad. The next day, with the Batch having promised Omega not to interfere, the young girl met Ventress at the island's sea port. Omega expressed her appreciation that Ventress wanted to help her, since she remained on the island. The pair then took a [[Boat|boat]] and went out to sea.[^The-Harbinger-73]
-
-![A vrathean surfaces while Ventress and Omega are at sea.|350](https://static.wikia.nocookie.net/starwars/images/7/75/VratheanSurfaces-Harbinger.png/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> A vrathean surfaces while Ventress and Omega are at sea.
-
-A vrathean surfaces while Ventress and Omega are at sea.
-
-After traveling a distance from Pabu island, Ventress instructed Omega to reach out, since individuals who used the Force often had an affinity with animals. Omega thought the exercise to be meaningless, but Ventress herself reached out in the Force, [[Taming beasts|attracting]] several [[Luminescent green ray|green rays]] in the sea to their boat. Omega was amazed by Ventress' abilities until a large [[Vrathean|vrathean]] then appeared and capsized the boat. As Ventress and Omega landed in the water, the young girl was grabbed by one of the vrathean's tentacles, but Ventress quickly used her lightsaber to free her. The Batch attempted to battle the creature with their [[Marauder (Omicron-class)|starship]], but Ventress growled that they were hindering her efforts to calm the beast. Omega persuaded her companions to trust Ventress and stop firing, even as Ventress herself was being grabbed by the vrathean.[^The-Harbinger-73]
-
-Ventress reached out to the creature, who calmed as the pair formed a connection. The vrathean then gently put Ventress down and left the scene, allowing the clones' ship to lower. At the ramp, Crosshair offered a hand to pick up Omega and then Ventress as well. The group returned to the cave, where Ventress told Omega that she did not have a high midi-chlorian count before parting.[^The-Harbinger-73]
-
-With Omega gone with Batcher and Wrecker, Hunter, with [[Crosshair]] flanking him, accused Ventress of lying. She replied that if a person had high Force potential, they must be properly trained to make use of it, and that the Empire would hunt down those strong in the Force. She also advised the clones to hide elsewhere, and, upon being asked whose side she was on and whether she was afraid of the Empire, stated that she was on her own and had a few more lives. Ventress then boarded her ship and flew away.[^The-Harbinger-73]
 
 ### Legacy
 
@@ -1206,7 +1206,7 @@ Under the tutelage of Dooku, Ventress learned to utilize [[Form II]]. However, h
 
 Ventress proved a match for both Obi-Wan Kenobi and Anakin Skywalker in many of their encounters.[^WotG-79] On Teth, she disarmed Kenobi—a member of the Jedi Council—who later deprived her of one of her weapons in return.[^TCWFilm-9] She was able to contend with General Grievous, as she gained the upper hand and cut one of his robotic arms in a lightsaber duel.[^Massacre-48] She could throw her lightsaber and recall it back to her with the Force.[^Give-and-Take-42]
 
-In one instance, Ventress managed to wield her final lightsaber with both hands tied behind her back, all the while fighting off the Ohnaka Gang. Assisted by the Force, she detected the direction of blaster bolts and used the blade to deflect them as well as make physical contact with a few pirates.[^Kindred-Spirits-60] After being resurrected by Mother Talzin,[^Forward-67] Ventress' skills remained the same, as she was able to deflect blaster bolts from three [[Clone 99|Clone 99s]].[^The-Harbinger-73] She was also able to fight an Inquisitor but ultimately was defeated, despite having help.[^Forward-67] During a heist at the Cassaro shipyard, Ventress manage to deflect many blaster bolts from Stormtroopers and even after being betrayed by Razzi and Highsinger, she manage to defeat Highsinger by cutting him across the torso and his right arm, which had a [[Flamethrower|flamethrower]].[^Friends-70]
+In one instance, Ventress managed to wield her final lightsaber with both hands tied behind her back, all the while fighting off the Ohnaka Gang. Assisted by the Force, she detected the direction of blaster bolts and used the blade to deflect them as well as make physical contact with a few pirates.[^Kindred-Spirits-60] After being resurrected by Mother Talzin,[^Forward-67] Ventress' skills remained the same, as she was able to deflect blaster bolts from three [[Clone 99|Clone 99s]].[^The-Harbinger-72] She was also able to fight an Inquisitor but ultimately was defeated, despite having help.[^Forward-67] During a heist at the Cassaro shipyard, Ventress manage to deflect many blaster bolts from Stormtroopers and even after being betrayed by Razzi and Highsinger, she manage to defeat Highsinger by cutting him across the torso and his right arm, which had a [[Flamethrower|flamethrower]].[^Friends-74]
 
 ### Force powers
 
@@ -1228,7 +1228,7 @@ She did not often employ the taming beasts power but could successfully use it.[
 
 ### Other skills
 
-Ventress displayed skills in unarmed combat, being able to easily fight a group of Nightbrothers when she was looking for a suitable servant on Dathomir.[^Monster-11] Her [[Unarmed combat|hand-to-hand combat]] skills were later displayed when she fought Savage Opress and Maul alongside Kenobi, dodging Opress' aggressive blows and striking back with a flurry of punches and kicks until Kenobi returned her lightsaber to her.[^Revenge-52] She was able to fight Hunter, Crosshair, and Wrecker, ultimately triumphing against all three Clone 99s.[^The-Harbinger-73] While working as a security guard for Cort, she was able to disarm a Rodian customer and send him out.[^Forward-67]
+Ventress displayed skills in unarmed combat, being able to easily fight a group of Nightbrothers when she was looking for a suitable servant on Dathomir.[^Monster-11] Her [[Unarmed combat|hand-to-hand combat]] skills were later displayed when she fought Savage Opress and Maul alongside Kenobi, dodging Opress' aggressive blows and striking back with a flurry of punches and kicks until Kenobi returned her lightsaber to her.[^Revenge-52] She was able to fight Hunter, Crosshair, and Wrecker, ultimately triumphing against all three Clone 99s.[^The-Harbinger-72] While working as a security guard for Cort, she was able to disarm a Rodian customer and send him out.[^Forward-67]
 
 Ventress also demonstrated piloting skills when flying a *Ginivex*-class fanblade starfighter[^Nightsisters-6] and the *Banshee*, a [[Lancer-class pursuit craft|*Lancer*-class pursuit craft]].[^Dark-Disciple-7][^Lancer-class-80] She was also known for her superb agility which made her a dangerous duelist,[^TCW-Character-Encyclopedia-5] which came handy on many missions, such as evading Dooku's attacks when she, Karis and Naa'leth infiltrated Castle Serenno.[^Nightsisters-6]
 
@@ -1243,9 +1243,9 @@ Ventress during her time as a bounty hunter
 
 As a Jedi, Ventress used a green-bladed lightsaber during her apprenticeship under Ky Narec. After Narec was shot and killed by a Weequay pirate raider in battle, Ventress took up her master's own green-bladed lightsaber together with her own to enact her vengeance upon the raiders.[^Nightsisters-6] Dooku later gave her two red [[Curved-hilt lightsaber|curved-hilt lightsabers]] as a gift upon taking her on as his own Sith apprentice.[^LaJE-22] Ventress' twin red sabers could connect to form a saberstaff.[^TCW-Character-Encyclopedia-5] Later, when Ventress and her clan sisters attempted to assassinate Dooku for betraying and abandoning her, she wielded a Jedi lightsaber with a blue blade, one that was provided to her by Mother Talzin in order to convince Dooku that the infiltrators and would-be assassins were Jedi.[^Nightsisters-6] During her career as a bounty hunter, she used a full face mask with a voice modulator, but lost this along with her dual red lightsabers to Barriss Offee.[^The-Wrong-Jedi-56]
 
-Ventress later acquired for herself a new yellow-bladed lightsaber from the black market.[^Dark-Disciple-7] The yellow lightsaber's design provided a great deal of information about Ventress' own state of being. Ventress typically wore the weapon openly, though during the mission to infiltrate Dooku's high society gala on to Raxus she strapped the blade to her upper left thigh, concealed under her dress. Nevertheless, she continued her tradition of being nothing if not practical through its design, as she could easily reach the lightsaber hilt through a side seam.[^FactFile-2014-112-58] During the Imperial Era, she wielded a new yellow lightsaber with a curved hilt[^The-Harbinger-73] akin to her red lightsabers' hilts.[^Nightsisters-6]
+Ventress later acquired for herself a new yellow-bladed lightsaber from the black market.[^Dark-Disciple-7] The yellow lightsaber's design provided a great deal of information about Ventress' own state of being. Ventress typically wore the weapon openly, though during the mission to infiltrate Dooku's high society gala on to Raxus she strapped the blade to her upper left thigh, concealed under her dress. Nevertheless, she continued her tradition of being nothing if not practical through its design, as she could easily reach the lightsaber hilt through a side seam.[^FactFile-2014-112-58] During the Imperial Era, she wielded a new yellow lightsaber with a curved hilt[^The-Harbinger-72] akin to her red lightsabers' hilts.[^Nightsisters-6]
 
-During the Imperial Era, she also carried new gear with a [[Blaster pistol|blaster pistol]] of an unknown model with a [[Scope|scope]] mounted on the side in a [[Holster|holster]] on her right hip and small [[Backpack|backpack]]. She also kelp her [[Snake|snake]] symbol on her left shoulder.[^The-Harbinger-73]
+During the Imperial Era, she also carried new gear with a [[Blaster pistol|blaster pistol]] of an unknown model with a [[Scope|scope]] mounted on the side in a [[Holster|holster]] on her right hip and small [[Backpack|backpack]]. She also kelp her [[Snake|snake]] symbol on her left shoulder.[^The-Harbinger-72]
 
 ## Behind the scenes
 
@@ -1411,11 +1411,11 @@ The *[[Star Wars Mythos]]* [[Sideshow Collectibles|Art Print]] "Asajj Ventress: 
 [^Forward-67]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Underworld|Star Wars: Tales of the Underworld]]* — "[[A Way Forward]]"
 [^Episode-III-68]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^The-End-of-the-Clone-Wars-69]: "[[The End of the Clone Wars]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^Friends-70]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Underworld|Star Wars: Tales of the Underworld]]* — "[[Friends]]"
-[^Bad-Territory-71]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Bad Territory]]"
-[^Who-Is-Ventress-72]: [Who Is Asajj Ventress?](https://www.starwars.com/news/who-is-ventress) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250528202422/https://www.starwars.com/news/who-is-ventress)) states that the events of *[[Star Wars - Tales of the Underworld|Tales of the Underworld]]* featuring Asajj Ventress take place prior to her meeting the [[Clone Force 99|Bad Batch]].
-[^The-Harbinger-73]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Harbinger]]"
-[^TSWB-74]: *[[The Star Wars Book]]*
+[^Bad-Territory-70]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[Bad Territory]]"
+[^Who-Is-Ventress-71]: [Who Is Asajj Ventress?](https://www.starwars.com/news/who-is-ventress) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250528202422/https://www.starwars.com/news/who-is-ventress)) states that the events of *[[Star Wars - Tales of the Underworld|Tales of the Underworld]]* featuring Asajj Ventress take place prior to her meeting the [[Clone Force 99|Bad Batch]].
+[^The-Harbinger-72]: *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]* — "[[The Harbinger]]"
+[^TSWB-73]: *[[The Star Wars Book]]*
+[^Friends-74]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Underworld|Star Wars: Tales of the Underworld]]* — "[[Friends]]"
 [^Whills-75]: "[[Whills (short story)|Whills]]" — *[[From a Certain Point of View]]*
 [^Star-Wars-47-76]: [[Star Wars (2015) 47|*Star Wars* (2015) 47]]
 [^Species-From-A-to-Z-77]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 115|*Star Wars - Das offizielle Magazin* 115]]

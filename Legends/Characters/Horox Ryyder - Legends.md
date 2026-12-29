@@ -3,8 +3,8 @@ title: "Horox Ryyder/Legends"
 aliases:
   - "Horox Ryyder/Legends"
 source: "https://starwars.fandom.com/wiki/Horox_Ryyder/Legends"
-revision: 15880981
-archived: 2026-12-02
+revision: 15912606
+archived: 2026-12-29
 categories:
   - "[[Category - Anx]]"
   - "[[Category - Galactic Republic senators]]"
@@ -134,6 +134,7 @@ Horox Ryyder was portrayed by actor [[Jerome Blake]][^Talent-6] in the [[1999]] 
 
    [Ryyder, Horox](https://web.archive.org/web/20110607101521/http://starwars.com/databank/character/horoxryyder/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/horoxryyder/index.html) is defunct)
 - *[[Star Wars - Force Collection|Star Wars: Force Collection]]* (Card: Horox Ryyder)
+- [[The Official Star Wars Fact File Part 72|*The Official Star Wars Fact File Part* 72]] RYY 1-2: Horox Ryyder
 
 ## Notes and references
 

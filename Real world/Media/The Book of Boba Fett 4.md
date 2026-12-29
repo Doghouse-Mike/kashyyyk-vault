@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 4"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_4"
-revision: 15874418
-archived: 2026-12-03
+revision: 15912256
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -83,14 +83,29 @@ Solicit variant cover by Pete Woods
 | --- | --- | --- | --- | --- |
 | Organizations and titles | Sentient species | Vehicles and vessels | Weapons and technology | Miscellanea |
 
+Characters
+
+| - [[Boba Fett]] |
+| --- |
+
 Events
 
 | - [[New Republic Era]][^Marvel-1] |
 | --- |
 
+Locations
+
+| - [[Tatooine]] |
+| --- |
+
 Sentient species
 
 | - [[Unidentified enlarged-cranium purple species]] - [[Unidentified red-and-blue-faced species]] |
+| --- |
+
+Miscellanea
+
+| - [[Plasma]] |
 | --- |
 
 ## Sources

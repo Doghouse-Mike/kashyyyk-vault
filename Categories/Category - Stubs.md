@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,253)
+## Pages in this category (6,262)
 
 - [['Carrion eaters'|"Carrion eaters"]]
 - [['Feng'aa chicken'|"Feng'aa chicken"]]
@@ -700,6 +700,7 @@ In other languages
 - [[Blue tack]]
 - [[Blue's partisans]]
 - [[Blue-sand]]
+- [[Boarbeetle]]
 - [[Board game]]
 - [[Board game - Legends|Board game/Legends]]
 - [[Board-skiing]]
@@ -1024,6 +1025,5 @@ In other languages
 - [[Chief Aide]]
 - [[Chief Aide - Legends|Chief Aide/Legends]]
 - [[Chief Architect]]
-- [[Chief Architect - Legends|Chief Architect/Legends]]
 
-*…and 5,253 more — see this note's backlinks.*
+*…and 5,262 more — see this note's backlinks.*

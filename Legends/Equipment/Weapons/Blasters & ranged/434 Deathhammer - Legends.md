@@ -11,8 +11,8 @@ aliases:
   - "Model 434 DeathHammer blaster pistol"
   - "Model 434 blaster pistol"
 source: "https://starwars.fandom.com/wiki/434_Deathhammer/Legends"
-revision: 15792731
-archived: 2026-12-02
+revision: 15912120
+archived: 2026-12-29
 categories:
   - "[[Category - Heavy blaster pistols]]"
   - "[[Category - Legends articles]]"

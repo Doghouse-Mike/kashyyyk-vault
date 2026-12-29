@@ -9,13 +9,15 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (33)
 
 - [[Agrilat District]]
 - [[Augmentation shop]]
 - [[Bammy Decree's apartment]]
+- [[Black Diamond tower]]
 - [[Blood Pits]]
 - [[Blue Light]]
+- [[Category - Black Diamond tower locations|Category:Black Diamond tower locations]]
 - [[Chemical Refinement District]]
 - [[Comet Casino]]
 - [[Corellian Cafe]]

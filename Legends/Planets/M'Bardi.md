@@ -3,8 +3,8 @@ title: "M'Bardi"
 aliases:
   - "M'bardi"
 source: "https://starwars.fandom.com/wiki/M'Bardi"
-revision: 15096603
-archived: 2026-12-02
+revision: 15911554
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Republic planets]]"
   - "[[Category - Kalamith sector locations]]"
@@ -68,6 +68,9 @@ tags:
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 297 ("M'Bardl Prison")
 
 ## Notes and references

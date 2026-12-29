@@ -4,8 +4,8 @@ aliases:
   - "Pauldron/Legends"
   - "Puldron"
 source: "https://starwars.fandom.com/wiki/Pauldron/Legends"
-revision: 15786508
-archived: 2026-12-02
+revision: 15911293
+archived: 2026-12-29
 categories:
   - "[[Category - Armor]]"
   - "[[Category - Legends articles]]"

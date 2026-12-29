@@ -3,8 +3,8 @@ title: "Nee Alavar/Legends"
 aliases:
   - "Nee Alavar/Legends"
 source: "https://starwars.fandom.com/wiki/Nee_Alavar/Legends"
-revision: 15908945
-archived: 2026-12-25
+revision: 15912437
+archived: 2026-12-29
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -117,6 +117,22 @@ Owen considered the human role of Alavar boring compared to her experience as th
 
 While filming the landing platform scene, Owen asked director [[George Lucas]] if senators were allowed to smile and was told that they were;[^MakingOf-18] indeed Alavar can be seen smiling in the final cut of the film.[^ROTS-3]
 
+### Concept art gallery
+
+**[[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]**
+
+| Storyboards | Concept art | Digital renderings | In-progress artwork |
+| --- | --- | --- | --- |
+
+Concept art
+
+![Nee Alavar[1|174](https://static.wikia.nocookie.net/starwars/images/d/d6/NeeAlavarConcept-DB.jpg/revision/latest/scale-to-width-down/800)
+
+Nee Alavar[^DB-1]
+
+|  |
+| --- |
+
 ## Appearances
 
 - [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
@@ -125,40 +141,8 @@ While filming the landing platform scene, Owen asked director [[George Lucas]] i
 
 ## Sources
 
-- [[Episode III Set Diary]] - [Nothing Up This Sleeve](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030715.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (First mentioned) (Indirect mention only)
-- [[Episode III Set Diary]] - [Two Dozen's A Crowd](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030722.html) on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] (content obsolete and backup link not available) (Indirect mention only)
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Appearing Knightley (and the Women of Star Wars)|Appearing Knightley (and the Women of *Star Wars*)]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Best of Hyperspace]]" — [[Star Wars Insider 77|*Star Wars Insider* 77]] (Picture only)
-- [More Autograph Stars in the Celebration Sky!](https://web.archive.org/web/20050402023221/https://www.starwars.com/community/news/2005/02/news20050224.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2005/02/news20050224.html) is defunct)
-- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
-- *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]* (First pictured)
-- *[[The Making of Star Wars Revenge of the Sith]]*
-- *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]*
-- [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
-- [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
-- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
-- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
-- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Com-Scan]]" — [[Star Wars Insider 93|*Star Wars Insider* 93]]
-- *[[The Complete Star Wars Encyclopedia]]*
-- ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)
-
-   [Endnotes for "Death in the Slave Pits of Lorrd"](https://web.archive.org/web/20090629180129/https://blogs.starwars.com/taloncard/12) — [[Adrick Tolliver|TalonCard86]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/taloncard/12) is defunct)
-- [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
-- *[[Star Wars Annual 2010]]* (Picture only)
-- *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Alavar, Nee](https://web.archive.org/web/20100330020735/http://starwars.com/databank/character/neealavar/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/neealavar/index.html) is defunct)
+| - [[Episode III Set Diary]] - [Nothing Up This Sleeve](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030715.html) on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] (content obsolete and backup link not available) (First mentioned) (Indirect mention only) - [[Episode III Set Diary]] - [Two Dozen's A Crowd](http://www.starwars.com/hyperspace/member/episode-iii/bts/setdiary/news20030722.html) on [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] (content obsolete and backup link not available) (Indirect mention only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Appearing Knightley (and the Women of Star Wars)\|Appearing Knightley (and the Women of *Star Wars*)]]" — [[Star Wars Insider 75\|*Star Wars Insider* 75]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Best of Hyperspace]]" — [[Star Wars Insider 77\|*Star Wars Insider* 77]] (Picture only) - [More Autograph Stars in the Celebration Sky!](https://web.archive.org/web/20050402023221/https://www.starwars.com/community/news/2005/02/news20050224.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2005/02/news20050224.html) is defunct) - [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay\|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]] - *[[Star Wars - Revenge of the Sith Scrapbook\|Star Wars: Revenge of the Sith Scrapbook]]* (First pictured) - *[[The Making of Star Wars Revenge of the Sith]]* - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide\|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* - [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct) - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct) - [[Homing Beacon (newsletter)\|Homing Beacon]] [#140 - A Fan's Guide to Comic-Con](http://www.starwars.com/community/event/con/beacon140.html) on [[StarWars.com]] (content now obsolete; [backup link](https://web.archive.org/web/20051203172738/http://www.starwars.com/community/event/con/beacon140.html)) - [The Insider's Guide to Comic-Con International 2005](https://web.archive.org/web/20080419055749/https://www.starwars.com/community/event/con/news20050707.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/event/con/news20050707.html) is defunct) - [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct) - *[[Star Wars Chronicles - The Prequels\|Star Wars Chronicles: The Prequels]]* ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version) - *[[Creating the Worlds of Star Wars - 365 Days\|Creating the Worlds of Star Wars: 365 Days]]* (Picture only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85\|*Star Wars Insider* 85]] - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Com-Scan]]" — [[Star Wars Insider 93\|*Star Wars Insider* 93]] - *[[The Complete Star Wars Encyclopedia]]* - ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800)     [Endnotes for "Death in the Slave Pits of Lorrd"](https://web.archive.org/web/20090629180129/https://blogs.starwars.com/taloncard/12) — [[Adrick Tolliver\|TalonCard86]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs\|StarWars.com]]  ([original site](https://blogs.starwars.com/taloncard/12) is defunct) - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct) - *[[Star Wars Annual 2010]]* (Picture only) - *[[Star Wars - Frames\|Star Wars: Frames]]* (Picture only) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Alavar, Nee](https://web.archive.org/web/20100330020735/http://starwars.com/databank/character/neealavar/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/neealavar/index.html) is defunct) |
+| --- |
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Brett Northcutt"
 source: "https://starwars.fandom.com/wiki/Brett_Northcutt"
-revision: 15861888
-archived: 2026-12-02
+revision: 15912570
+archived: 2026-12-29
 categories:
   - "[[Category - Concept artists]]"
   - "[[Category - Industrial Light & Magic employees]]"
@@ -37,3 +37,7 @@ tags:
 ## Notes and references
 
 [^ILM-TMAG-1]: [Inside the ILM Art Department: 'The Mandalorian and Grogu'](https://www.ilm.com/inside-the-ilm-art-department-the-mandalorian-and-grogu) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20260623201317/https://www.ilm.com/inside-the-ilm-art-department-the-mandalorian-and-grogu))
+
+## External links
+
+- **Brett Northcutt** ([@bnorthcutt](https://www.artstation.com/bnorthcutt)) on [ArtStation](https://www.artstation.com) (*[backup link](https://web.archive.org/web/20210406200501/https://www.artstation.com/bnorthcutt)*)

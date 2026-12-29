@@ -16,11 +16,10 @@ This is a holding pen for these maintenance categories that are empty; they are 
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (26)
+## Pages in this category (25)
 
 - [[Category - Archivetoday links with archival screenshots already provided|Category:Archivetoday links with archival screenshots already provided]]
 - [[Category - Articles with expired spoiler notices|Category:Articles with expired spoiler notices]]
-- [[Category - Card or game citation template usages with unnamed parameters|Category:Card or game citation template usages with unnamed parameters]]
 - [[Category - DatapadCite usages without a screenshot|Category:DatapadCite usages without a screenshot]]
 - [[Category - Excerpt usages with links|Category:Excerpt usages with links]]
 - [[Category - Incorrect text parameters in citation templates|Category:Incorrect text parameters in citation templates]]

@@ -5,8 +5,8 @@ aliases:
   - "Old Galactic Republic"
   - "Old republic"
 source: "https://starwars.fandom.com/wiki/Galactic_Republic/Legends"
-revision: 15904726
-archived: 2026-12-21
+revision: 15911874
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic governments]]"
   - "[[Category - Legends articles]]"

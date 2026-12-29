@@ -3,8 +3,8 @@ title: "Charros IV/Legends"
 aliases:
   - "Charros IV/Legends"
 source: "https://starwars.fandom.com/wiki/Charros_IV/Legends"
-revision: 15760503
-archived: 2026-12-02
+revision: 15911904
+archived: 2026-12-29
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Factory worlds]]"
@@ -38,9 +38,7 @@ trade_routes:
 climate:
   - "Arid"
 terrain:
-  - "Lakes"
-  - "Mountains"
-  - "Plateaus"
+  - "Rocky surface dominated by snowcapped mountains"
 points_of_interest:
   - "[[Xi Char - Legends]]"
   - "[[Workshop Xcan]]"
@@ -75,19 +73,19 @@ tags:
 > | Grid square | R-9[^EAOC-1] |
 > | Trade routes | • [[Great Kashyyyk Branch - Legends\|Great Kashyyyk Branch]][^TEA-2]<br>• [[Lesser Lantillian Route - Legends\|Lesser Lantillian Route]][^TEA-2] |
 > | **Physical information** | |
-> | Climate | [[Water - Legends\|Arid]] |
-> | Terrain | • [[Lake\|Lakes]]<br>• [[Mountain - Legends\|Mountains]]<br>• Plateaus |
-> | Points of interest | • [[Xi Char - Legends\|Xi Char]] cathedral factories<br>• [[Workshop Xcan]][^LoE-3] |
+> | Climate | [[Water - Legends\|Arid]][^CE-3] |
+> | Terrain | Rocky surface dominated by [[Water - Legends\|snowcapped]] [[Mountain - Legends\|mountains]][^CE-3] |
+> | Points of interest | • [[Xi Char - Legends\|Xi Char]] cathedral factories<br>• [[Workshop Xcan]][^LoE-4] |
 > | **Societal information** | |
 > | Native species | [[Xi Charrian - Legends\|Xi Charrian]] |
 > | Primary language(s) | [[Xi Char (language)\|Xi Char]] |
 > | Affiliation | • [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Trade Federation - Legends\|Trade Federation]]<br>• [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]][^TEA-2]<br>• [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[Greater Maldrood]][^TEA-2]<br>• [[New Republic - Legends\|New Republic]][^TEA-2]<br>• [[Yuuzhan Vong empire]] |
 
-**Charros IV**, also referred to simply as **Charros**, was an arid [[Planet - Legends|planet]] in the [[Mid Rim - Legends|Mid Rim]] with high plateaus, snow-capped [[Mountain - Legends|mountains]], and black-[[Water - Legends|water]] [[Lake|lakes]].
+**Charros IV**, also referred to simply as **Charros**, was an arid [[Planet - Legends|planet]] in the [[Mid Rim - Legends|Mid Rim]] with high plateaus, snow-capped [[Mountain - Legends|mountains]], and black-[[Water - Legends|water]] [[Lake (disambiguation)|lakes]].
 
 ## History
 
-Around [[3643 BBY]],[^Date-4] the [[Pirate - Legends|pirate]] [[Ingor Watt]] planned to sell stolen [[Blaster - Legends|blasters]] to [[Warlord - Legends|warlords]] on Charros IV.[^TOR-5]
+Around [[3643 BBY]],[^Date-5] the [[Pirate - Legends|pirate]] [[Ingor Watt]] planned to sell stolen [[Blaster - Legends|blasters]] to [[Warlord - Legends|warlords]] on Charros IV.[^TOR-6]
 
 The Charros IV [[Xi Char - Legends|Xi Char]] cathedral factories were infiltrated by [[Raith Sienar - Legends|Raith Sienar]] in [[45 BBY - Legends|45 BBY]]; the [[Xi Charrian - Legends|Xi Charrians]] were infuriated when he was exposed as an infidel. The [[Planet - Legends|planet's]] government manufactured [[Vulture-class starfighter - Legends|Variable Geometry Self-Propelled Battle Droid, Mark Is]] for the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]]; to the Xi Charrians, these were works of art. [[Haor Chall Engineering - Legends|Haor Chall Engineering]] was headquartered on the planet, but abandoned the world after being attacked during the [[Clone Wars - Legends|Clone Wars]] by the [[Galactic Republic - Legends|Republic]].
 
@@ -112,9 +110,10 @@ The world was also conquered by the [[Yuuzhan Vong]] during their [[Yuuzhan Vong
 
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^TEA-2]: *[[The Essential Atlas]]*
-[^LoE-3]: *[[Labyrinth of Evil]]*
-[^Date-4]: Per the reasoning here, Act I of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* takes place around [[3643 BBY]]. Since players of *The Old Republic* can assign their companions on the mission "Shady Deal" independently of the main class storyline at any point during the [[Star Wars video games|game]], the mission must take place at some point around 3643 [[Galactic Standard Calendar|BBY]].
-[^TOR-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Underworld Trading Crew Skill mission: "Shady Deal"
+[^CE-3]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 120 ("Charros IV")
+[^LoE-4]: *[[Labyrinth of Evil]]*
+[^Date-5]: Per the reasoning here, Act I of *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* takes place around [[3643 BBY]]. Since players of *The Old Republic* can assign their companions on the mission "Shady Deal" independently of the main class storyline at any point during the [[Star Wars video games|game]], the mission must take place at some point around 3643 [[Galactic Standard Calendar|BBY]].
+[^TOR-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Underworld Trading Crew Skill mission: "Shady Deal"
 
 In other languages
 

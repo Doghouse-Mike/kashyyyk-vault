@@ -3,8 +3,8 @@ title: "March 31"
 aliases:
   - "Mar 31"
 source: "https://starwars.fandom.com/wiki/March_31"
-revision: 15909502
-archived: 2026-12-25
+revision: 15911442
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - 2004 – [[Star Wars Infinities - Return of the Jedi 4|*Star Wars Infinities: Return of the Jedi* 4]] published.
 - [[2005]] – "[[Everyone's a Critic (article)|Everyone's a Critic]]" article published on [[Wizards of the Coast]] website.
 - 2005 – *[[Star Wars - Revenge of the Sith - The Movie Storybook|Star Wars: Revenge of the Sith: The Movie Storybook]]* published.
+- [[2009]] – [[Star Wars - Das offizielle Magazin 53|*Star Wars - Das offizielle Magazin* 53]] published.[^Date-4]
 - [[2010]] – [[Legacy (2006) 46|*Legacy* (2006) 46]] published.
 - [[2014]] – [[Star Wars - Clone Wars Adventures (video game)|*Star Wars: Clone Wars Adventures*]] closes.
 - [[2015]] – [[A New Dawn (novel)|*A New Dawn*]] paperback published.
@@ -42,6 +43,7 @@ tags:
 [^Ewan-McGregor-1]: *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
 [^Mark-Newbold-Year-2]: [October 14, 2024 revision of the "Mark Newbold" article](https://starwars.fandom.com/wiki/Mark_Newbold?oldid=13801548) on [[Wookieepedia]] — confirmed via communications that Newbold's [[Wookieepedia]] username is FT4269, and accordingly that his contributions to the article to that point were accurate.
 [^Mark-Newbold-Birthday-3]: Mark Newbold ([@Prefect\_Timing](https://twitter.com/Prefect_Timing)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20210428153610/https://twitter.com/Prefect_Timing))
+[^Date-4]: [*Star Wars: Das Offiziel Magazin* #53](https://web.archive.org/web/20090604115010/https://www.starwars.com/vault/books/news20090331.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20090331.html) is defunct)
 
 ## External links
 

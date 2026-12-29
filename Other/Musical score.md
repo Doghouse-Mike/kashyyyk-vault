@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Music"
   - "Star Wars: Soundtracks"
 source: "https://starwars.fandom.com/wiki/Musical_score"
-revision: 15835330
-archived: 2026-12-02
+revision: 15912216
+archived: 2026-12-29
 tags:
   - fandom/starwars
 ---

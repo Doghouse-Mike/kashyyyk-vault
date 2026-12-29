@@ -1,8 +1,8 @@
 ---
 title: "Battle of Vrogas Vas"
 source: "https://starwars.fandom.com/wiki/Battle_of_Vrogas_Vas"
-revision: 15904698
-archived: 2026-12-21
+revision: 15912582
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 0 ABY]]"
   - "[[Category - Battles in the Sujimis sector]]"
@@ -173,7 +173,7 @@ Following the battle, Princess Leia transferred Dr Aphra aboard the rebel ally [
 > ―Poe Dameron, in *The Rebel Files*
 >
 
-Thanks to the damage Vader dealt to Blue Squadron during the battle, the Alliance needed to take time to build the unit back up, leading to surviving Blue Squadron pilots, such as [[Barion Raner]], making use of [[RZ-1 A-wing interceptor|RZ-1 A-wing interceptors]] until the squadron's more usual starfighters were available again. Raner, for example, normally flew an X-wing but had to make due with an A-wing for the time being as part of the rebuild. Raner himself had not been present at Vrogas Vas and believed he would not have survived if he had been. It was in the post-Vogras Vas rebuilding period that Blue Squadron carried out the attack on the Elliirad system platform.[^StarPilots-15]
+Thanks to the damage Vader dealt to Blue Squadron during the battle, the Alliance needed to take time to build the unit back up, leading to surviving Blue Squadron pilots, such as [[Barion Raner]], making use of [[RZ-1 A-wing interceptor|RZ-1 A-wing interceptors]] until the squadron's more usual starfighters were available again. Raner, for example, normally flew an X-wing but had to make due with an A-wing for the time being as part of the rebuild. Raner himself had not been present at Vrogas Vas and believed he would not have survived if he had been. It was in the post-Vogras Vas rebuilding period that Blue Squadron carried out the [[Battle of Elliirad - Canon|attack]] on the [[Elliirad system platform]].[^StarPilots-15]
 
 In [[28 ABY]],[^Bloodline-date-16] Organa's bravery at the battle was mentioned by [[New Republic]] [[Senator|senator]] [[Varish Vicly]] in a [[New Republic Senate]] session during Organa's campaign to become [[First Senator]].[^Bloodline-17] [[Resistance pilot]] [[Poe Dameron]] read reports of the battle and noted in *[[The Rebel Files]]* that no pilot, including himself, should ever be as skilled as Vader had been during the battle.[^Rebel-Files-14]
 

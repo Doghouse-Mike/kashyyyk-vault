@@ -1,11 +1,12 @@
 ---
 title: "Chettkap"
 source: "https://starwars.fandom.com/wiki/Chettkap"
-revision: 15705412
-archived: 2026-12-02
+revision: 15911937
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chiefs]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Jawas]]"
   - "[[Category - Males]]"
 homeworld:
@@ -25,9 +26,10 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Jawa]][^Chapter-2-2] |
 > | Gender | [[Gender\|Male]][^Mando-Handbook-3] |
+> | Pronouns | He/him[^SWE-1] |
 > | Eye color | [[Color\|Red]][^Chapter-2-2] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Chettkap's tribe\|Jawa tribe]][^Chapter-2-2] |
+> | Affiliation(s) | [[Chettkap's tribe]][^Chapter-2-2] |
 
 > «*They, they… belong… to me!*»\
 > «*You speak terrible Jawa. You sound like a Wookiee.*»

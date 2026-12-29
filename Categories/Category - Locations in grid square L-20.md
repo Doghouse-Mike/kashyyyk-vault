@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (117)
 
 - [[Aiqin 4]]
 - [[Aiqin system]]
@@ -47,6 +47,7 @@ In other languages
 - [[Elliirad]]
 - [[Elliirad Platform]]
 - [[Elliirad system]]
+- [[Elliirad system platform]]
 - [[Elliirad system - Legends|Elliirad system/Legends]]
 - [[Esyram]]
 - [[Esyram system]]

@@ -1,11 +1,12 @@
 ---
 title: "FF-4 medium repeating blaster"
 source: "https://starwars.fandom.com/wiki/FF-4_medium_repeating_blaster"
-revision: 15812360
-archived: 2026-12-02
+revision: 15911147
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Vehicle-mounted blaster cannons]]"
+counterpart: "[[FF-4 medium repeating blaster - Legends]]"
 type: "Blaster cannon"
 manufacturer:
   - "[[Taim & Bak]]"
@@ -15,6 +16,8 @@ weapon_class: "Heavy weapons"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[FF-4 medium repeating blaster - Legends|Legends]]
+
 > [!infobox|weapon] FF-4 medium repeating blaster
 > | | |
 > |---|---|

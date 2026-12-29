@@ -3,8 +3,8 @@ title: "Rednax/Legends"
 aliases:
   - "Rednax/Legends"
 source: "https://starwars.fandom.com/wiki/Rednax/Legends"
-revision: 15899216
-archived: 2026-12-21
+revision: 15912444
+archived: 2026-12-29
 categories:
   - "[[Category - Dugs]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -98,6 +98,9 @@ Rednax character model[^IA-8]
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Bushforb, Slyther](https://web.archive.org/web/20100731032728/http://starwars.com/databank/character/slytherbushforb/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/slytherbushforb/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [FLO (WA-7)](https://web.archive.org/web/20020807002324/http://starwars.com/databank/droid/wa7/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/wa7/index.html) is defunct) (Picture only)
 
 ## Notes and references
 

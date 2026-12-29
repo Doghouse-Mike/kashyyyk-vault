@@ -3,8 +3,8 @@ title: "Pets' \"N\" Pieces"
 aliases:
   - "Pets' \"N\" Pieces"
 source: "https://starwars.fandom.com/wiki/Pets'_\"N\"_Pieces"
-revision: 15465040
-archived: 2026-12-02
+revision: 15911979
+archived: 2026-12-29
 categories:
   - "[[Category - CoCo Town locations]]"
   - "[[Category - Coruscant commercial buildings]]"
@@ -31,7 +31,7 @@ tags:
 > ―Pets' "N" Pieces promotional advertising
 >
 
-**Pets' "N" Pieces** billed itself as the "[[CoCo Town - Legends|CoCo District's]] premier pet store!" A sampling of the pets it sold included [[Anooba - Legends|anoobas]], [[Narglatch - Legends|narglatch]], [[Veermok - Legends|veermok]], [[Bantha - Legends|bantha]], [[Eopie - Legends|eopies]], [[Womp rat - Legends|womp rats]], [[Nuna - Legends|nuna]], [[Nuna - Legends|dwarf nuna]], [[Dinko (creature)|dinkos]], [[Tooke - Legends|tookes]], and [[Sarlacc - Legends|sarlaccs]]. It specialized in dangerous and rare animals, and was located at 250 [[Pom Plaza]] on [[Coruscant - Legends|Coruscant]].
+**Pets' "N" Pieces** billed itself as the "[[CoCo Town - Legends|CoCo District's]] premier pet store!" A sampling of the pets it sold included [[Anooba - Legends|anoobas]], [[Narglatch - Legends|narglatch]], [[Veermok - Legends|veermok]], [[Bantha - Legends|bantha]], [[Eopie - Legends|eopies]], [[Womp rat - Legends|womp rats]], [[Nuna - Legends|nuna]], [[Nuna - Legends|dwarf nuna]], [[Dinko (creature) - Legends|dinkos]], [[Tooke - Legends|tookes]], and [[Sarlacc - Legends|sarlaccs]]. It specialized in dangerous and rare animals, and was located at 250 [[Pom Plaza]] on [[Coruscant - Legends|Coruscant]].
 
 ## Appearances
 

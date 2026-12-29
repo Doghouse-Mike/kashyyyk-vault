@@ -1,8 +1,8 @@
 ---
 title: "Jerry Harte"
 source: "https://starwars.fandom.com/wiki/Jerry_Harte"
-revision: 15909408
-archived: 2026-12-25
+revision: 15912208
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars - Episode V The Empire Strikes Back actors]]"
 kind: "People"
@@ -45,7 +45,7 @@ The [[Star Wars Insider 74|*Star Wars Insider* 74]] article *[[Who's Who in Echo
 ## External links
 
 - [Jerry Harte](https://www.imdb.com/name/nm0366617) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- [Jerry Harte](http://www.aveleyman.com/ActorCredit.aspx?ActorID=37407) on [Aveleyman.com](https://aveleyman.com) ([backup link](https://web.archive.org/web/20170810214825/http://www.aveleyman.com/ActorCredit.aspx?ActorID=37407))
+- [Jerry Hart](http://www.aveleyman.com/ActorCredit.aspx?ActorID=37407) on [Aveleyman.com](https://aveleyman.com) ([backup link](https://web.archive.org/web/20170810214825/http://www.aveleyman.com/ActorCredit.aspx?ActorID=37407))
 
 In other languages
 

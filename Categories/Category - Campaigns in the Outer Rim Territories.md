@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (233)
+## Pages in this category (234)
 
 - [[Aftermath of Hoth]]
 - [[Aquilaris campaign]]
@@ -187,6 +187,7 @@ In other languages
 - [[Operation - Clean Sweep|Operation: Clean Sweep]]
 - [[Operation - Counterstrike|Operation: Counterstrike]]
 - [[Operation - Quick Strike|Operation: Quick Strike]]
+- [[Operation - Quick Strike - Canon|Operation: Quick Strike/Canon]]
 - [[Operations on Tatooine]]
 - [[Order of Zildrog campaign]]
 - [[Orto Plutonia campaign]]

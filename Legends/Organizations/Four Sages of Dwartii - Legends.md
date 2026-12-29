@@ -4,8 +4,8 @@ aliases:
   - "Four Sages of Dwartii/Legends"
   - "Sages of Dwartii"
 source: "https://starwars.fandom.com/wiki/Four_Sages_of_Dwartii/Legends"
-revision: 15767383
-archived: 2026-12-02
+revision: 15911478
+archived: 2026-12-29
 categories:
   - "[[Category - Art]]"
   - "[[Category - Government figures]]"
@@ -54,8 +54,13 @@ Bronzium statues of the Four Sages of Dwartii first appeared in [[Star Wars - Ep
 
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]* (First pictured) (Statue only)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (Statue only)
+- *[[The Art of Star Wars Episode III - Revenge of the Sith|The Art of Star Wars Episode III: Revenge of the Sith]]* (Statue only)
+- *[[The Making of Star Wars Revenge of the Sith]]* (Statue only) (Picture only)
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]] (First identified as Four Sages of Dwartii)
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]* (Statue only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Set Piece|Set Piece: Supreme Chancellor Palpatine's Office]]" — [[Star Wars Insider 95|*Star Wars Insider* 95]] (Statue only)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[The Price of Victory]]* Card: [Four Sages of Dwartii](https://swg.fandom.com/wiki/Special:Redirect/file/Four_Sages_of_Dwartii_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Four_Sages_of_Dwartii_(card%29.JPG))
@@ -89,4 +94,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Quatro_Fil%C3%B3sofos_de_Dwartii)
 
 - Related categories:
-- Four Sages of Dwartii
+- [[Category - Four Sages of Dwartii|Four Sages of Dwartii]]

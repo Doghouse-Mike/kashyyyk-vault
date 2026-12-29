@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (296)
+## Pages in this category (297)
 
 - [[Aelon Reglis]]
 - [[Anni Capstan]]
@@ -266,6 +266,7 @@ In other languages
 - [[Trisht]]
 - [[Trithiannelyzaccarondoritha]]
 - [[Trix-sor]]
+- [[Tryuu]]
 - [[Tyrn Jiton]]
 - [[Udo Broxin]]
 - [[Ultus]]

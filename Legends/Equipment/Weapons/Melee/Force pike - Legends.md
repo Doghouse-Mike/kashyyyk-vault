@@ -12,8 +12,8 @@ aliases:
   - "Stun pike"
   - "Stun pole"
 source: "https://starwars.fandom.com/wiki/Force_pike/Legends"
-revision: 15800667
-archived: 2026-12-02
+revision: 15912014
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Pointed weaponry]]"
@@ -63,7 +63,7 @@ tags:
 
 Force pike schematic
 
-Force pikes were two-[[Meter - Legends|meter]] long [[Polearm - Legends|polearms]] constructed from flexible spun [[Graphite|graphite]] that allowed the weapon to bend and flex rather than break under pressure. They were lightweight weapons, weighing less than seven [[Kilogram - Legends|kilograms]], allowing a skilled wielder to move them rapidly. The long weapon was well suited to thrusting attacks, and its longer reach allowed it to be used more precisely than a standard [[Vibroblade - Legends|vibroblade]].[^EGWT-2]
+Force pikes were two-[[Meter - Legends|meter]] long [[Polearm - Legends|polearms]] constructed from flexible spun [[Graphite - Legends|graphite]] that allowed the weapon to bend and flex rather than break under pressure. They were lightweight weapons, weighing less than seven [[Kilogram - Legends|kilograms]], allowing a skilled wielder to move them rapidly. The long weapon was well suited to thrusting attacks, and its longer reach allowed it to be used more precisely than a standard [[Vibroblade - Legends|vibroblade]].[^EGWT-2]
 
 A [[Vibro-weapon - Legends|vibro-weapon]], force pikes featured an [[Ultrasonic generator - Legends|ultrasonic vibration generator]] that was energized by a [[Power cell - Legends|power cell]]. The ultrasonic charge was transmitted up the pike through [[Conductive circuit|conductive circuits]] to the [[Power tip|power tip]] at the top which emitted thousands of microscopic vibrations per [[Standard second|second]]. Force pikes could also produce a [[Stun - Legends|stun]] charge from the power tip through conductive [[Shock-filament|shock-filaments]] if moved to within four [[Centimeter - Legends|centimeters]] of a target that was capable of incapacitating a full grown-[[Wookiee - Legends|Wookiee]].[^EGWT-2]
 
@@ -119,4 +119,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0_%D0%BF%D1%96%D0%BA%D0%B0/%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B8)
 
 - Related categories:
-- Force pikes
+- [[Category - Force pikes|Force pikes]]

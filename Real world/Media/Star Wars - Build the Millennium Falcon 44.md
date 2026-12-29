@@ -3,8 +3,8 @@ title: "Star Wars: Build the Millennium Falcon 44"
 aliases:
   - "Star Wars: Build the Millennium Falcon 44"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_44"
-revision: 14724955
-archived: 2026-12-03
+revision: 15911164
+archived: 2026-12-29
 categories:
   - "[[Category - 2015 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -21,7 +21,7 @@ tags:
 > | **Attribution information** | |
 > | Editor(s) | [[Continuo Creative]] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[November 4]], [[2015]][^BMFdate-1] |
 > | Pages | 14 |
 > | **General information** | |
@@ -49,7 +49,7 @@ tags:
 
 Characters
 
-| - [[Stass Allie]] - [[Darth Bane]] - [[Neyo\|CC-8826]] - [[Grievous]] - [[Qui-Gon Jinn]] - [[Obi-Wan Kenobi]] - [[Eeth Koth]] - [[Cut Lawquane]] - [[Suu Lawquane]] - [[Maul]] - [[Darth Plagueis]] - [[Rex]] - [[Darth Sidious]] - [[Raith Sienar]] - [[Talzin]] - [[Darth Tenebrous]] (First mentioned) - [[Saesee Tiin]] - [[Unidentified clone lieutenant]] |
+| - [[Stass Allie]] - [[Darth Bane]] - [[Neyo\|CC-8826]] - [[CT-3423 (2)\|CT-3423]] - [[Grievous]] - [[Qui-Gon Jinn]] - [[Obi-Wan Kenobi]] - [[Eeth Koth]] - [[Cut Lawquane]] - [[Suu Lawquane]] - [[Maul]] - [[Darth Plagueis]] - [[Rex]] - [[Darth Sidious]] - [[Raith Sienar]] - [[Talzin]] - [[Darth Tenebrous]] (First mentioned) - [[Saesee Tiin]] |
 | --- |
 
 Droid models
@@ -94,7 +94,7 @@ Miscellanea
 
 ## Notes and references
 
-[^BMFdate-1]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, ***Star Wars: Build the Millennium Falcon* 44** was published around [[November 4]], 2015.
+[^BMFdate-1]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, ***Star Wars: Build the Millennium Falcon* 44** was published around [[November 4]], 2015.
 
 \
 

@@ -1,11 +1,12 @@
 ---
 title: "Varoca"
 source: "https://starwars.fandom.com/wiki/Varoca"
-revision: 13379508
-archived: 2026-12-03
+revision: 15912759
+archived: 2026-12-29
 categories:
+  - "[[Category - Cularin residents]]"
+  - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Males]]"
   - "[[Category - Wookiees]]"
 continuity: "Legends"
 kind: "Characters"
@@ -16,12 +17,9 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Wookiee - Legends\|Wookiee]] |
-> | Gender | [[Gender - Legends\|Male]] |
-> | **Chronological & political information** | |
-> | Affiliation(s) | [[Vanster Enan's Sop House]] |
+> | Species | [[Wookiee - Legends\|Wookiee]][^ACP-1] |
 
-**Varoca** was a patron of [[Vanster Enan's Sop House]] during [[Gadrin]]'s celebrations for the 200th anniversary of the city's founding. He spent most of the day arm-wrestling with [[Oosk]]. Despite Varoca's greater strength, he only beat the [[Trandoshan - Legends|Trandoshan]] about half the time.[^ACP-1]
+**Varoca** was a patron of [[Vanster Enan's Sop House]] during [[Gadrin]]'s celebrations for the 200th anniversary of the city's founding. They spent most of the day arm-wrestling with [[Oosk]]. Despite Varoca's greater strength, they only beat the [[Trandoshan - Legends|Trandoshan]] about half the time.[^ACP-1]
 
 ## Appearances
 

@@ -3,8 +3,8 @@ title: "Chersilk/Legends"
 aliases:
   - "Chersilk/Legends"
 source: "https://starwars.fandom.com/wiki/Chersilk/Legends"
-revision: 14974677
-archived: 2026-12-02
+revision: 15911487
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Naboo textiles]]"
@@ -32,6 +32,7 @@ Queen Amidala's Traveling Gown.
 
 - *[[Star Wars - Episode I - The Visual Dictionary|Star Wars: Episode I: The Visual Dictionary]]* (First identified as Chersilk)
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

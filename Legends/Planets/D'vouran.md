@@ -1,8 +1,8 @@
 ---
 title: "D'vouran"
 source: "https://starwars.fandom.com/wiki/D'vouran"
-revision: 15636910
-archived: 2026-12-02
+revision: 15911717
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-15]]"
@@ -99,7 +99,14 @@ It was later discovered that D'vouran was the first of the six scientific experi
 
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - *[[The Complete Star Wars Encyclopedia]]*
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[50 Facts About The Expanded Universe]]" — [[Star Wars Insider Special Edition 2010|*Star Wars Insider* Special Edition 2010]] (Indirect mention only)
+- *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]* (Indirect mention only)
 - *[[The Essential Reader's Companion]]*
+- [[Star Wars Year by Year - A Visual Chronicle (updated edition)|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]] (Indirect mention only)
+- *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]* (Indirect mention only)
+- *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]* (Indirect mention only)
 
 ## Notes and references
 
@@ -111,4 +118,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/D%27vouran)
 
 - Related categories:
-- D'vouran locations
+- [[Category - D'vouran locations|D'vouran locations]]

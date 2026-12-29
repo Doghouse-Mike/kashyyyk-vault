@@ -1,8 +1,8 @@
 ---
 title: "Saber Interactive"
 source: "https://starwars.fandom.com/wiki/Saber_Interactive"
-revision: 15894117
-archived: 2026-12-21
+revision: 15911365
+archived: 2026-12-29
 categories:
   - "[[Category - Computer and video game companies]]"
 kind: "Companies"
@@ -18,9 +18,7 @@ tags:
 
 **Saber Interactive** is a video game studio. On May 19, [[2022]], Eurogamer reported that Saber Interactive was working with [[Aspyr Media]] to create *[[Star Wars - Knights of the Old Republic Remake|Star Wars: Knights of the Old Republic Remake]]*.[^1]
 
-## Works
-
-### Gameography
+## Products
 
 | **Year** | **Title** | **Platform** |
 | --- | --- | --- |

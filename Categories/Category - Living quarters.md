@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (37)
+## Pages in this category (38)
 
 - [[Alfkenda's quarters]]
 - [[Ardent Quay's room]]
@@ -52,6 +52,7 @@ In other languages
 - [[Sturg Ganna's private suite]]
 - [[TK-423 and TK-848's quarters]]
 - [[Torra's Quarters]]
+- [[Ventuss's apartments]]
 - [[Vernestra Rwoh's quarters]]
 - [[Willrow Hood's living quarters]]
 - [[Xylan's quarters]]

@@ -1,8 +1,8 @@
 ---
 title: "Arrak snake"
 source: "https://starwars.fandom.com/wiki/Arrak_snake"
-revision: 14968660
-archived: 2026-12-02
+revision: 15911984
+archived: 2026-12-29
 categories:
   - "[[Category - Arboreal creatures]]"
   - "[[Category - Creatures of Ithor]]"
@@ -36,7 +36,7 @@ The **arrak snake** was an avian reptile native to the [[Planet - Legends|planet
 
 The arrak snake had green eyes and brightly-colored feathered scales. They had small wings, which allowed them to live among the [[Bafforr tree|Bafforr trees]] in the canopies of Ithor's jungles. Arrak snakes communicated through a complex, musical hooting call.
 
-A [[Clawdite - Legends|Clawdite]] named [[Nuri]] transformed into an arrak snake while fighting [[Boba Fett - Legends|Boba Fett]] and tried to constrict him before being struck in the chin by his [[Vibroblade - Legends|Vibroblade]] on a vulnerable area, and changing into a [[Dinko (creature)|dinko]] and a [[Fefze beetle]].[^New-Threat-2]
+A [[Clawdite - Legends|Clawdite]] named [[Nuri]] transformed into an arrak snake while fighting [[Boba Fett - Legends|Boba Fett]] and tried to constrict him before being struck in the chin by his [[Vibroblade - Legends|Vibroblade]] on a vulnerable area, and changing into a [[Dinko (creature) - Legends|dinko]] and a [[Fefze beetle]].[^New-Threat-2]
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Prishella III"
 source: "https://starwars.fandom.com/wiki/Prishella_III"
-revision: 15787981
-archived: 2026-12-02
+revision: 15912027
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Kessel sector locations]]"
@@ -80,7 +80,7 @@ Subsequently, while the [[Special forces - Legends|Special Forces]] team was pre
 
 **This section of the article assumes completion of a [[Roleplaying game|roleplaying game]] adventure seed or suggestion.**
 
-Six [[Standard hour - Legends|hours]] after their mission briefing, the Special Forces agents were transported to Prishella III, where, in order to avoid detection by the [[Imperial Military - Legends|Imperial forces]] on the planet, they were inserted via high-altitude unpowered [[Para-wing glider|para-wing glider]] drop, which was complicated by the unexpectedly bad weather. The team landed, gathered its equipment, and regrouped, after which the Rebels made a rapid yet stealthy advance toward the ambush site, which was situated north of their position. At the same [[Time - Legends|time]], the storm [[Commando - Legends|commandos]] were on maneuvers north of the team and were moving southward on a trajectory intersecting that of the Rebels. The Alliance agents then faced a choice of either attacking the commandos or moving away from the target area in order to avoid contact with them.[^Rules-3]
+Six [[Standard hour - Legends|hours]] after their mission briefing, the Special Forces agents were transported to Prishella III, where, in order to avoid detection by the [[Imperial Military - Legends|Imperial forces]] on the planet, they were inserted via high-altitude unpowered [[Para-wing glider - Legends|para-wing glider]] drop, which was complicated by the unexpectedly bad weather. The team landed, gathered its equipment, and regrouped, after which the Rebels made a rapid yet stealthy advance toward the ambush site, which was situated north of their position. At the same [[Time - Legends|time]], the storm [[Commando - Legends|commandos]] were on maneuvers north of the team and were moving southward on a trajectory intersecting that of the Rebels. The Alliance agents then faced a choice of either attacking the commandos or moving away from the target area in order to avoid contact with them.[^Rules-3]
 
 The Special Forces team moved into position to ambush Orllincus three hours after its insertion on the planet. Successfully executing the kidnapping, the agents then withdrew to their prearranged extraction point, where they awaited the arrival of a combat [[Shuttle - Legends|shuttle]] and [[Atmosphere - Legends|air]] support, with bad weather delaying the extraction.[^Rules-3]
 

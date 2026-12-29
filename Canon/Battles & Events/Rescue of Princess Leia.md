@@ -1,8 +1,8 @@
 ---
 title: "Rescue of Princess Leia"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Princess_Leia"
-revision: 15866749
-archived: 2026-12-03
+revision: 15911283
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Battles in the Alderaan system]]"
@@ -146,7 +146,7 @@ Seeing no lock, Skywalker blasted the controls, only to discover that they were 
 > ―Darth Vader, to Jedi Master Obi-Wan Kenobi
 >
 
-Meanwhile, after shutting down the tractor beam, Kenobi had made his way back to the hanger where the *Falcon* was being kept, musing suspiciously about how easy it had been to accomplish his objective. Just before reaching the hangar, he came face to face with his former apprentice, Darth Vader. Vader stood at the end of the hall leading to Docking Bay 327, lightsaber already ablaze and awaiting Kenobi. When Kenobi ignited his own weapon, Vader advanced on him, raising his weapon to attack. As Kenobi matched his pose, Vader expressed his pleasure at the chance of a rematch with his old master, boastfully asserting the superiority of his own power.[^Episode-IV-1]
+Meanwhile, after shutting down the tractor beam, Kenobi had made his way back to the hanger where the *Falcon* was being kept, musing suspiciously about how easy it had been to accomplish his objective. Just before reaching the hangar, he came face to face with his former apprentice, Darth Vader, who stood at the end of the hall leading to Docking Bay 327, lightsaber already ablaze and awaiting Kenobi. When Kenobi ignited his own weapon, Vader advanced on him, raising his weapon to attack. As Kenobi matched his pose, Vader expressed his pleasure at the chance of a rematch with his old master, boastfully asserting the superiority of his own power.[^Episode-IV-1]
 
 ![Obi-Wan duels with his former apprentice.|300](https://static.wikia.nocookie.net/starwars/images/5/5c/Obiwanvaderanhduel.png/revision/latest/scale-to-width-down/800)
 
@@ -155,7 +155,7 @@ Meanwhile, after shutting down the tractor beam, Kenobi had made his way back to
 
 Obi-Wan duels with his former apprentice.
 
-Kenobi chided the Dark Lord for his arrogance, mocking him with his Sith title, before attacking. Vader took the blow and swiftly riposted, forcing Kenobi to retreat. Kenobi then twirled and blocked a slash, weaving a defensive pattern with his blade. As they fought, Vader reflected that Kenobi still possessed great skill despite his age, but mocked that he was out of practice. Kenobi warned Vader that he could not win, and striking him down would only make him more powerful than his onetime pupil could imagine, mocking him with his Sith title once more. Vader dismissed this cryptic statement as merely a taunt and refused to be baited. Kenobi lunged again, but Vader was ready for it, bringing both combatants into a momentary bladelock. Vader shoved hard, breaking the lock, and forced Kenobi to pull back. Vader angled his blade upwards before declaring Kenobi should never have returned from exile.[^Episode-IV-1]
+Kenobi chided the Dark Lord for his arrogance, mocking him with his Sith title, before attacking. Vader took the blow and swiftly riposted, forcing his old master to retreat. Kenobi then twirled and blocked a slash, weaving a defensive pattern with his blade. As they fought, Vader reflected that Kenobi still possessed great skill despite his age, but mocked that he was out of practice. Kenobi warned Vader that he could not possibly win, and striking him down would only make him more powerful than his onetime pupil could ever imagine, mocking him with his Sith title once more. Vader dismissed this cryptic statement as merely a taunt and refused to be baited. Kenobi lunged again, but Vader was ready for it, bringing both combatants into a momentary bladelock. Vader shoved hard, breaking the lock, and forced Kenobi to pull back. Vader angled his blade upwards before declaring Kenobi should never have returned from exile.[^Episode-IV-1]
 
 ### Death of Kenobi
 
@@ -181,7 +181,7 @@ Backing away, Kenobi drew the duel into the open, right in front of the entrance
 > ―Jedi Master Obi-Wan Kenobi's disembodied voice urging Luke to flee
 >
 
-Luke Skywalker, shocked and distraught by the death of his mentor, cried out in grief. This attracted the attention of the stormtroopers who had been observing the duel, who immediately turned and began shooting at Skywalker. As the firefight commenced, a shocked Vader inspected Kenobi's remains only to find the robes Kenobi had worn piled in a heap; his body had vanished. Skywalker, despite his shock at seeing Kenobi slain, was able to take out most of the stormtroopers guarding the *Falcon* as Darth Vader turned to the hangar. Seeing this, Skywalker locked out Vader by shooting the blast door's controls at Solo's urging. Though Skywalker, in his anger, was eager to finish off the remaining stormtroopers in the hanger, the disembodied voice of Obi-Wan Kenobi urged Skywalker to board the *Falcon* and escape. Kenobi's earlier deactivation of the station's tractor beam systems allowed the *Millennium Falcon* to leave the Death Star unhindered.[^Episode-IV-1]
+Luke Skywalker, shocked and distraught by the death of his mentor, cried out in grief. This attracted the attention of the stormtroopers who had been observing the duel, who immediately turned and began shooting at Skywalker. As the firefight commenced, a shocked Vader inspected Kenobi's remains only to find the robes Kenobi had worn piled in a heap; his body had inexplicably vanished. Skywalker, though shocked at seeing Kenobi slain, was able to take out most of the stormtroopers guarding the *Falcon* as Darth Vader turned to the hangar. Seeing this, Skywalker locked out Vader by shooting the blast door's controls at Solo's urging. Though Skywalker, in his anger, was eager to finish off the remaining stormtroopers in the hanger, the disembodied voice of Obi-Wan Kenobi urged Skywalker to board the *Falcon* and escape. Kenobi's earlier deactivation of the station's tractor beam systems allowed the *Millennium Falcon* to leave the Death Star unhindered.[^Episode-IV-1]
 
 As they escaped, the *Falcon* encountered at least four TIE fighters on patrol. Despite Skywalker's grief, he and Solo were able to destroy the pursuing TIE fighters and finally escape to the [[Alliance to Restore the Republic|Rebels]]' [[Great Temple|base]] on [[Yavin 4]]. While Solo congratulated himself on his role in the daring rescue, Princess Organa asserted that it was a ruse and that they were being allowed to escape. However, the rescuers did not know that the Empire had secretly stored a [[Homing beacon|homing beacon]] aboard their ship, which gave the Empire information on the destination of the *Falcon*.[^Episode-IV-1]
 

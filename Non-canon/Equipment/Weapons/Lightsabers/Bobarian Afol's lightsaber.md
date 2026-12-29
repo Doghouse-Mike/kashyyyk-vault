@@ -1,8 +1,8 @@
 ---
 title: "Bobarian Afol's lightsaber"
 source: "https://starwars.fandom.com/wiki/Bobarian_Afol's_lightsaber"
-revision: 15685280
-archived: 2026-12-02
+revision: 15912142
+archived: 2026-12-29
 categories:
   - "[[Category - Green lightsabers]]"
   - "[[Category - LEGO content]]"
@@ -34,7 +34,7 @@ tags:
 > | **Usage and history** | |
 > | Affiliation | • [[Jedi Order]][^P4-1]<br>• [[Force Builders]][^P4-1] |
 
-**Bobarian Afol's lightsaber** was a green-bladed lightsaber owned by [[Force Builders|Force Builder]] [[Jedi Master]] [[Bobarian Afol]]. At some point, he lent the lightsaber to [[Sig Greebling]] in order for him to fight his brother [[Darth Devastator]].[^P4-1]
+A green-bladed **lightsaber** was owned by [[Force Builders|Force Builder]] [[Jedi Master]] [[Bobarian Afol]]. At some point, he lent the lightsaber to [[Sig Greebling]] in order for him to fight his brother [[Darth Devastator]].[^P4-1]
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Gas dispenser"
 source: "https://starwars.fandom.com/wiki/Gas_dispenser"
-revision: 15768009
-archived: 2026-12-02
+revision: 15912362
+archived: 2026-12-29
 categories:
   - "[[Category - Chemical weaponry]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,7 @@ A **gas dispenser** was a defense mechanism, it released airborne chemicals inte
 ## Sources
 
 - *[[The Essential Guide to Weapons and Technology]]* (First mentioned)
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Droids — Assassin Droid: ASN-121 (as gas launcher)
 - *[[Fly Casual]]*
 
 ## Notes and references

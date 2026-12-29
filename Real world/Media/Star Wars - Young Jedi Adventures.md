@@ -6,8 +6,8 @@ aliases:
   - "YJA"
   - "Young Jedi Adventures"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures"
-revision: 15908478
-archived: 2026-12-25
+revision: 15912186
+archived: 2026-12-29
 categories:
   - "[[Category - Canon animated television series]]"
   - "[[Category - Canon media]]"
@@ -156,7 +156,7 @@ On [[December 11]], 2026, the final episode "[[Making Friends]]" was nominated f
 [^Emmy-Awards-Nov-2025-27]: [The Walt Disney Company Dominates Across All Studios and Companies with Record-Breaking 103 Children’s & Family Emmy® Award Nominations](https://thewaltdisneycompany.com/children-family-emmy-award-nominations) on [[The Walt Disney Company|the Walt Disney Company]]'s [official website](https://thewaltdisneycompany.com) ([backup link](https://web.archive.org/web/20251124024203/https://thewaltdisneycompany.com/children-family-emmy-award-nominations))
 [^SWNN-Nov-2025-28]: [‘Star Wars: Skeleton Crew,’ ‘Young Jedi Adventures,’ and ‘Rebuild the Galaxy’ All Recognized in the ‘Children & Family Emmy’ Nominations](https://www.starwarsnewsnet.com/2025/11/star-wars-skeleton-crew-young-jedi-adventures-and-rebuild-the-galaxy-all-recognized-in-the-children-family-emmy-nominations.html) by Jay Goodearl on Star Wars News Net ([[November 19]], [[2025]]) ([backup link](https://web.archive.org/web/20251124024633/https://www.starwarsnewsnet.com/2025/11/star-wars-skeleton-crew-young-jedi-adventures-and-rebuild-the-galaxy-all-recognized-in-the-children-family-emmy-nominations.html))
 [^Season-3-Coming-29]: [*Star Wars: Young Jedi Adventures* Season 3 Coming This Fall!](https://www.starwars.com/news/star-wars-celebration-2025-young-jedi-adventures-season-3) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260212011047/https://www.starwars.com/news/star-wars-celebration-2025-young-jedi-adventures-season-3))
-[^Burns-Dec-11-2026-30]: [Nominations for LEGO Star Wars: Rebuild the Galaxy and Young Jedi Adventures at Children's and Family Emmy Awards](https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards/) by James Burns on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20261223124246/https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards/))
+[^Burns-Dec-11-2026-30]: [Nominations for LEGO Star Wars: Rebuild the Galaxy and Young Jedi Adventures at Children's and Family Emmy Awards](https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards) by [[James Burns]] on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20261223124246/https://www.jedinews.com/events/articles/nominations-for-lego-star-wars-rebuild-the-galaxy-and-young-jedi-adventures-at-childrens-family-emmy-awards))
 [^Disney-March-31]: [Disney Channel March Premieres — Updated 2/26](https://cabletvt.powerrangermail.net/index.php/topic,7067.0.html) on [cabletvt.powerrangermail.net](https://cabletvt.powerrangermail.net) ([[February 2]], [[2024]]) ([backup link](https://web.archive.org/web/20240204223853/https://cabletvt.powerrangermail.net/index.php/topic,7067.0.html)) |
 | --- |
 

@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (126)
+## Pages in this category (127)
 
 - [[Aaris civil war]]
 - [[Ab'Bshingh civil war]]
@@ -56,6 +56,7 @@ In other languages
 - [[First Phlog crisis]]
 - [[Fourth Pius Dea Crusade]]
 - [[Galactic Republic–Mugaari war]]
+- [[Gang war on Rishi]]
 - [[Geonosian wars]]
 - [[Gorach ascension]]
 - [[Great Clan Wars]]

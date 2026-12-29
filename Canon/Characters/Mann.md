@@ -1,8 +1,8 @@
 ---
 title: "Mann"
 source: "https://starwars.fandom.com/wiki/Mann"
-revision: 15547513
-archived: 2026-12-02
+revision: 15912498
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captains]]"
@@ -54,7 +54,13 @@ Mann playing Balaans against Omega
 
 Mann was stationed on the [[Planet|planet]] [[Lau]] and was a regular visitor to the [[Unidentified cantina (Lau)|local cantina]], where he often collected the spoils of the day's earnings. When he spotted Omega winning a hefty sum against a [[Unidentified Trandoshan (Lau)|Trandoshan]] in a game of [[Balaans|balaans]], he challenged her. Considering the growling Batcher to be a distraction, he ordered her to be escorted outside, but nevertheless he, to his shock, lost the game either way. He proceeded to let Omega take the win, but immediately after told her that [[Gambling|gambling]] on Lau is illegal and demanded she pay a fine. Afterwards he left the bar, but captured Batcher, who was sitting outside.[^Different-2]
 
-After Omega and Crosshair entered the spaceport in hopes of finding their lost pet, Mann ambushed them with several [[TK stormtrooper|TK stormtroopers]]. He demanded they surrender the credits, taunting them that Lau has a very strict pet policy. Adding to that, he ordered them to turn themselves in, as he had been just notified of their escape from the [[Tantiss Base]]. Following a brief standoff, Omega tossed the credits towards Mann, before granting Crosshair permission to open fire. As Mann and his troopers returned fire, the clones took cover near the control console, allowing Omega to release all the animal cages. During the chaos, Mann called for reinforcements over comlink, shortly before he was knocked down by Batcher and his [[RK-3 blaster]] knocked from his reach by the stampede. Spotting the engines of the nearby cargo ship starting up, Mann informed his men over comlink that the clones were stealing it. He then regained his blaster and shot at Crosshair, who evaded his shots after reclaiming the credits. Subsequently, Mann heard the bolt on the cage containing a [[Rathtar|rathtar]] coming loose. Much to his horror, the creature grabbed him with its tentacles and dragged him inside the cage as he tried escaping by grabbing the ajar doors, only for that to cause them to close. He then screamed as the rathtar devoured him alive.[^Different-2]
+After Omega and Crosshair entered the spaceport in hopes of finding their lost pet, Mann ambushed them with several [[TK stormtrooper|TK stormtroopers]]. He demanded they surrender the credits, taunting them that Lau has a very strict pet policy. Adding to that, he ordered them to turn themselves in, as he had been just notified of their escape from the [[Tantiss Base]]. Following a brief standoff, Omega tossed the credits towards Mann, before granting Crosshair permission to open fire. As Mann and his troopers returned fire, the clones took cover near the control console, allowing Omega to release all the animal cages. During the chaos, Mann called for reinforcements over comlink, shortly before he was knocked down by Batcher and his [[RK-3 blaster]] knocked from his reach by the stampede.[^Different-2]
+
+Spotting the engines of the nearby cargo ship starting up, Mann informed his men over comlink that the clones were stealing it. He then regained his blaster and shot at Crosshair, who evaded his shots after reclaiming the credits. Subsequently, Mann heard the bolt on the cage containing a [[Rathtar|rathtar]] coming loose. Much to his horror, the creature grabbed him with its tentacles and dragged him inside the cage as he tried escaping by grabbing the ajar doors, only for that to cause them to close. He then screamed as the rathtar devoured him alive.[^Different-2]
+
+## Skills and equipment
+
+Mann relied on Imperial rank, intimidation, and numerical backup from [[TK stormtrooper|TK stormtroopers]] to enforce his rackets on Lau, coordinating responses via comlink. For personal defense, he carried an [[RK-3 blaster]].[^Different-2]
 
 ## Personality and traits
 

@@ -1,8 +1,8 @@
 ---
 title: "Return to the Wheel"
 source: "https://starwars.fandom.com/wiki/Return_to_the_Wheel"
-revision: 15367670
-archived: 2026-12-03
+revision: 15911345
+archived: 2026-12-29
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - LEGO Star Wars - The Freemaker Adventures]]"
@@ -156,7 +156,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Airspeeder]]   - [[T-47 airspeeder]] - [[Space station]]   - [[Battle station]] (Mentioned only)     - [[Death Star]] (Mentioned only)       - [[DS-2 Death Star II Mobile Battle Station]] (Mentioned only) - [[Speeder bike]] - [[Starship]]   - [[Arrowhead (Freemakers)\|*Arrowhead*]]   - [[Capital ship]]     - [[MC80 Star Cruiser]]       - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]]         - *[[Home One]]*   - [[Freighter]]     - [[CT-900 freighter]]       - *[[StarScavenger]]*   - [[Star Destroyer]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Dreadnought]]     - [[Star Dreadnought]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]         - *[[Executor]]*   - [[Ugly]]     - [[Ugly\|Z-wing]] |
+| - [[Airspeeder]]   - [[T-47 airspeeder]] - [[Space station]]   - [[Battle station]] (Mentioned only)     - [[Death Star]] (Mentioned only)       - [[DS-2 Death Star II Mobile Battle Station]] (Mentioned only) - [[Speeder bike]]   - Bounty Hunter Speeder Bike (First appearance) - [[Starship]]   - [[Arrowhead (Freemakers)\|*Arrowhead*]]   - [[Capital ship]]     - [[MC80 Star Cruiser]]       - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]]         - *[[Home One]]*   - [[Freighter]]     - [[CT-900 freighter]]       - *[[StarScavenger]]*   - [[Star Destroyer]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Dreadnought]]     - [[Star Dreadnought]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]         - *[[Executor]]*   - [[Ugly]]     - [[Ugly\|Z-wing]] |
 | --- |
 
 Weapons and technology

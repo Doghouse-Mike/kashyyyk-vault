@@ -1,8 +1,8 @@
 ---
 title: "Paul Darnell"
 source: "https://starwars.fandom.com/wiki/Paul_Darnell"
-revision: 15911083
-archived: 2026-12-27
+revision: 15911194
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars - The Book of Boba Fett actors]]"
   - "[[Category - Star Wars - The Mandalorian actors]]"
@@ -71,4 +71,6 @@ tags:
 
 - Paul Darnell ([@pauljdarnell](https://instagram.com/pauljdarnell)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1110-0107-19/https://www.instagram.com:443/pauljdarnell))
 - [Paul Darnell](https://www.imdb.com/name/nm2315708) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- [Inquisitor Marrok UNMASKED with Actor & Stunt Performer PAUL DARNELL (Skywalking Ep 555)](https://www.youtube.com/watch?v=KhXKYq6utjU) on the [Skywalking Through Neverland](https://www.youtube.com/@SkywalkingThroughNeverland) [YouTube channel](https://www.youtube.com/@SkywalkingThroughNeverland) (*[backup link](https://web.archive.org/web/20261227021940/https://www.youtube.com/watch?v=KhXKYq6utjU)*)
+- [Hyperspace Heroes Podcast Episode 164 - Paul Darnell](https://www.youtube.com/watch?v=M2oY6tUmlNA) on the [Hyperspace Heroes Podcast](https://www.youtube.com/@HyperspaceHeroesPodcast) [YouTube channel](https://www.youtube.com/@HyperspaceHeroesPodcast) (**[backup link](https://web.archive.org/web/20261227050942/https://www.youtube.com/watch?v=M2oY6tUmlNA)**)
+- [Marrok Speaks! - Paul Darnell Interview @ Collective Con 2026 | TTM ep. 312 Part 2](https://www.youtube.com/watch?v=c-Qja56KBI8) on the [Thank the Maker](https://www.youtube.com/@thankthemakerpod) [YouTube channel](https://www.youtube.com/@thankthemakerpod) (**[backup link](https://web.archive.org/web/20261227050848/https://www.youtube.com/watch?v=c-Qja56KBI8)**)
+- [Inquisitor Marrok UNMASKED with Actor & Stunt Performer PAUL DARNELL (Skywalking Ep 555)](https://www.youtube.com/watch?v=KhXKYq6utjU) on the [Skywalking Through Neverland](https://www.youtube.com/@SkywalkingThroughNeverland) [YouTube channel](https://www.youtube.com/@SkywalkingThroughNeverland) (**[backup link](https://web.archive.org/web/20261227021940/https://www.youtube.com/watch?v=KhXKYq6utjU)**)

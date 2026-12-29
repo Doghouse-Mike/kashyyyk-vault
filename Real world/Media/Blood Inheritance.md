@@ -1,8 +1,8 @@
 ---
 title: "Blood Inheritance"
 source: "https://starwars.fandom.com/wiki/Blood_Inheritance"
-revision: 15738590
-archived: 2026-12-02
+revision: 15912053
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -78,7 +78,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Para-wing glider]] |
+| - [[Para-wing glider - Legends\|Para-wing glider]] |
 | --- |
 
 Weapons and technology

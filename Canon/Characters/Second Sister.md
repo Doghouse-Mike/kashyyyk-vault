@@ -4,8 +4,8 @@ aliases:
   - "Trilla"
   - "Trilla Suduri"
 source: "https://starwars.fandom.com/wiki/Second_Sister"
-revision: 15909539
-archived: 2026-12-25
+revision: 15911681
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -167,6 +167,8 @@ When Kestis later returned to Kashyyyk, he witnessed the devastation wrought by 
 While exploring Kashyyyk sometime after the Second Sister's attack, Kestis came upon a helmet on the landing platform used by the Partisans. Using his psychometry, Kestis heard the Second Sister's confrontation of one of the insurgents as well as the subsequent execution by her hand.[^Fallen-Order-2]
 
 In another instance also after the Second Sister's attack, Kestis came across two troopers conversing with each other. One stated that he had been complimented by a Purge Trooper recently. The second trooper commended him and claimed that the Second Sister had actually tried to compliment the second trooper earlier but that he was too busy fighting at the time. The first trooper then declared that they were true assets to the Empire. The two troopers were later incapacitated by Kestis.[^Fallen-Order-2]
+
+When Kestis spoke to Greez Dritus while standing just outside the *Mantis* on Kashyyyk, Dritus brought up Kestis' impressive feat in outrunning a TIE [[Starfighter|fighter]]. Kestis then mentioned that it had carried the Ninth Sister, a revelation which horrified Dritus who brought up the ramifications of more Inquisitors like the Second Sister possibly coming after them.[^Fallen-Order-2]
 
 Assumption ends here.
 

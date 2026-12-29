@@ -3,8 +3,8 @@ title: "Victory-class Star Destroyer"
 aliases:
   - "Victory-class"
 source: "https://starwars.fandom.com/wiki/Victory-class_Star_Destroyer"
-revision: 15724473
-archived: 2026-12-03
+revision: 15912417
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kuat Drive Yards products]]"
@@ -68,9 +68,18 @@ The *Victory*-class Star Destroyer could be used to provide security for [[Freig
 
 ### Use by the Republic
 
+![A Republic Victory I-class Star Destroyer during the Clone Wars|200](https://static.wikia.nocookie.net/starwars/images/0/08/Republic-Victory-I.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A Republic Victory I-class Star Destroyer during the Clone Wars
+
+A Republic *Victory I*-class Star Destroyer during the Clone Wars
+
 The *Victory*-class Star Destroyer originally saw use with the [[Republic Navy]].[^Republic-9] [[Sentinel Base]], a lookout station that monitored supply shipments going to the [[DS-1 Orbital Battle Station|first Death Star]] [[Battle station|battle station]], was originally a [[Garrison|garrison]] base deployed from a[^Tarkin-1] Republic[^Republic-9] *Victory*-class Star Destroyer, although it was later expanded with prefabricated modules.[^Tarkin-1]
 
 ### Service to the Empire
+
+Following the [[Proclamation of the New Order|rise]] of the Galactic Empire[^Tarkin-1] in [[19 BBY]],[^Galactic-Atlas-10] the *Victory*-class was still used by the [[Imperial Navy]].[^Tarkin-1] At some point, a *Victory*-class Star Destroyer was attacked and heavily damaged in [[Realspace|space]] by the [[MC75 Star Cruiser]] *[[Aspiration]]*.[^Aspiration-11] In another instance, two *Victory*-class Star Destroyers accompanied the Imperial *Onager*-class Star Destroyer *[[Rakehell]]* through a cloud of [[Gas|gas]] in space.[^Rakehell-8]
 
 ![A Victory-class Star Destroyer came under attack from the MC75 cruiser Aspiration.|250](https://static.wikia.nocookie.net/starwars/images/0/08/VSD_AnthonyDevine.png/revision/latest/scale-to-width-down/800)
 
@@ -78,8 +87,6 @@ The *Victory*-class Star Destroyer originally saw use with the [[Republic Navy]]
 > A Victory-class Star Destroyer came under attack from the MC75 cruiser Aspiration.
 
 A *Victory*-class Star Destroyer came under attack from the MC75 cruiser *Aspiration*.
-
-Following the [[Proclamation of the New Order|rise]] of the Galactic Empire[^Tarkin-1] in [[19 BBY]],[^Galactic-Atlas-10] the *Victory*-class was still used by the [[Imperial Navy]].[^Tarkin-1] At some point, a *Victory*-class Star Destroyer was attacked and heavily damaged in [[Realspace|space]] by the [[MC75 Star Cruiser]] *[[Aspiration]]*.[^Aspiration-11] In another instance, two *Victory*-class Star Destroyers accompanied the Imperial *Onager*-class Star Destroyer *[[Rakehell]]* through a cloud of [[Gas|gas]] in space.[^Rakehell-8]
 
 The *[[Harrow]]* was an Imperial *Victory*-class[^Harrow-12] that was in orbit over [[Therezar]], where [[Captain]] [[Aust Wausau]] and his subordinate, [[Lieutenant]] [[Marl Semtin]], picked up ST-295, the *Theta*-class T-4a shuttle of [[Anakin Skywalker|Darth Vader]] and the survivors of [[Shadow Platoon]] after a skirmish on Etti IV.[^Master-of-Evil-13] At another point, it was positioned above a terrestrial body,[^Harrow-12] while another Victory served as the main security for Imperial [[Convoy 8766]], a group of four [[Bulk freighter|bulk freighters]] and six medium freighters rumored to be heading for a secret Imperial installation. The convoy arrived at an Imperial [[Unidentified depot|depot]] over the course of three [[Standard day|days]], with the Star Destroyer arriving on the second day.[^Cyphers-and-Masks-7]
 
@@ -168,4 +175,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Victory-luokan_t%C3%A4htituhoaja)
 
 - Related categories:
-- Victory-class Star Destroyers
+- [[Category - Victory-class Star Destroyers|Victory-class Star Destroyers]]

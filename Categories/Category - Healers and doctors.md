@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (382)
+## Pages in this category (381)
 
 - [[Aber]]
 - [[Aboo Aramflahad]]
@@ -113,7 +113,6 @@ In other languages
 - [[Doc (Family of the Frontier Worlds)]]
 - [[Drase]]
 - [[Dren Nord]]
-- [[Dznori Xam - Legends|Dznori Xam/Legends]]
 - [[Ebenn Q3 Baobab - Legends|Ebenn Q3 Baobab/Legends]]
 - [[Eckard Lokin]]
 - [[Eddi]]

@@ -19,8 +19,8 @@ aliases:
   - "Sidious"
   - "Supreme Chancellor Palpatine"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious"
-revision: 15910262
-archived: 2026-12-27
+revision: 15912796
+archived: 2026-12-29
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Blind individuals]]"

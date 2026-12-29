@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (168)
+## Pages in this category (169)
 
 - [[1st Platoon]]
 - [[2nd Regiment]]
@@ -124,6 +124,7 @@ In other languages
 - [[Mistryl Shadow Guard]]
 - [[Natori Association]]
 - [[Natori Shock Troops]]
+- [[Nexu's Claw]]
 - [[Nightstrike Soldier Hegemony]]
 - [[Nova Force]]
 - [[Nova Guard]]

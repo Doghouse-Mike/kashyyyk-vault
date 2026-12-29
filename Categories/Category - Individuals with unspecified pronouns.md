@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,824)
+## Pages in this category (6,834)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -517,6 +517,7 @@ In other languages
 - [[Bev Plar]]
 - [[Bev Tarmo]]
 - [[Bevelyn]]
+- [[Bey Doma'esee]]
 - [[Bey Savaros]]
 - [[Beytolim]]
 - [[Bhii Padal]]
@@ -581,6 +582,7 @@ In other languages
 - [[Bly Tevin's grandfather]]
 - [[BN-749]]
 - [[Bo Bahaahaa]]
+- [[Bo'kuz Vomro]]
 - [[Bo-Attal]]
 - [[Bob Iger]]
 - [[Bobb Skype]]
@@ -1032,7 +1034,5 @@ In other languages
 - [[Darth Skrye]]
 - [[Darth Tanis]]
 - [[Darth Tenebrous]]
-- [[Darth Tenebrous's Sith Master]]
-- [[Darth Tigran]]
 
-*…and 5,824 more — see this note's backlinks.*
+*…and 5,834 more — see this note's backlinks.*

@@ -1,8 +1,8 @@
 ---
 title: "Maiya Vix"
 source: "https://starwars.fandom.com/wiki/Maiya_Vix"
-revision: 15898412
-archived: 2026-12-21
+revision: 15911504
+archived: 2026-12-29
 categories:
   - "[[Category - Dread Executioners]]"
   - "[[Category - Females]]"
@@ -42,7 +42,7 @@ tags:
 
 Maiya Vix is a character in the MMORPG *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, voiced by [[Lydia Leonard]]. She appears during the Imperial world arc on [[Oricon]], released with game update 2.4 in [[2013]].
 
-In the Imperial storyline of *Legacy Reborn*, the finale of the *[[Star Wars - The Old Republic - Legacy of the Sith|Legacy of the Sith]]* expansion, Maiya Vix participates in the [[Battle on Khar Shian|Battle of Khar Shian]], commanding the Empire's forces in space alongside [[Darth Acina|Empress Acina]] or [[Darth Vowrawn|Emperor Vowrawn]].[^Legacy-Reborn-2] She then goes on to appear in the next story update, *[[Star Wars - The Old Republic - Masters of the Force|Masters of the Force]]*, the game's ninth digital expansion. In it, she is slain by an [[Imperial soldier|imperial soldier]] loyal to [[Darth Jadus]] in an attack on Acina/Vowrawn.[^3]
+In the Imperial storyline of *Legacy Reborn*, the finale of the *[[Star Wars - The Old Republic - Legacy of the Sith|Legacy of the Sith]]* expansion, Maiya Vix participates in the [[Battle on Khar Shian|Battle of Khar Shian]], commanding the Empire's forces in space alongside [[Darth Acina|Empress Acina]] or [[Darth Vowrawn|Emperor Vowrawn]].[^Legacy-Reborn-2] She then goes on to appear in the next story update, *[[Star Wars - The Old Republic - Masters of the Force|Masters of the Force]]*, the game's ninth digital expansion. In it, she is slain by an [[Imperial soldier|imperial soldier]] loyal to [[Darth Jadus]] in an attack on Acina/Vowrawn.[^Galaxy-in-Chaos-3]
 
 ## Appearances
 
@@ -54,4 +54,4 @@ In the Imperial storyline of *Legacy Reborn*, the finale of the *[[Star Wars - T
 
 [^MR-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* — Imperial Mission: "The Masters Revealed" on Oricon
 [^Legacy-Reborn-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
-[^3]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>*[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]] –* Mission: "Galaxy in Chaos" on [[Khar Shian]]
+[^Galaxy-in-Chaos-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]

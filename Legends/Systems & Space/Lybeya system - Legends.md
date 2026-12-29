@@ -4,8 +4,8 @@ aliases:
   - "Lybeya system/Legends"
   - "Vergesso system"
 source: "https://starwars.fandom.com/wiki/Lybeya_system/Legends"
-revision: 15777185
-archived: 2026-12-02
+revision: 15912621
+archived: 2026-12-29
 categories:
   - "[[Category - Bajic sector locations]]"
   - "[[Category - Legends articles]]"
@@ -40,7 +40,7 @@ tags:
 **Other version:** [[Lybeya system|Canon]]
 
 > [!infobox|astro] Lybeya system
-> ![Vergesso-ast|250](https://static.wikia.nocookie.net/starwars/images/f/f7/Vergesso-ast.jpg/revision/latest/scale-to-width-down/800)
+> ![Vergesso Asteroids|250](https://static.wikia.nocookie.net/starwars/images/c/cd/Vergesso_Asteroids.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -63,7 +63,7 @@ tags:
 > ―Lybeya system [[Datafile - Legends|datafile]]
 >
 
-The **Lybeya system** of [[Bajic sector - Legends|Bajic sector]] was home to five sets of asteroid belts, known as the [[Vergesso Asteroids - Legends|Vergesso Asteroids]].
+The **Lybeya system**, also known as the **Vergesso system**, of [[Bajic sector - Legends|Bajic sector]] was home to five sets of asteroid belts, known as the [[Vergesso Asteroids - Legends|Vergesso Asteroids]].
 
 ## History
 
@@ -75,23 +75,21 @@ Despite, and because of its lack of value, and its remote location, the system a
 
 ## Appearances
 
+- *[[The Clone Wars - Act on Instinct|The Clone Wars: Act on Instinct]]* (Appears on screen only)
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
 - *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+- "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]*
 - [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- [[Star Wars - Shadows of the Empire Ertl minicomic|*Star Wars: Shadows of the Empire* Ertl minicomic]]
+- [[Shadows of the Empire 3|*Shadows of the Empire* 3]]
+- "[[Will the Last Person Leaving Vergesso Turn Off the Lights_|Will the Last Person Leaving Vergesso Turn Off the Lights?]]" — *[[Shadows of the Empire Planets Guide]]*
+- [[Shadows of the Empire 4|*Shadows of the Empire* 4]]
 
 ## Sources
 
-- *[[Shadows of the Empire Sourcebook]]*
-- *[[Shadows of the Empire Planets Guide]]*
-- *[[Star Wars Encyclopedia]]*
-- *[[The Essential Guide to Planets and Moons]]*
-- [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
-- [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
-- [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
-- *[[The Complete Star Wars Encyclopedia]]*
-- *[[The Essential Atlas]]*
-- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+| - *[[Shadows of the Empire Sourcebook]]* (First pictured) - [[1996 Topps Star Wars - Shadows of the Empire\|1996 Topps *Star Wars: Shadows of the Empire*]] Card: [Vader Destroys the Rebel Base](https://www.rebelscum.com/photo.asp?image=/sote/soteTC029.jpg)  ([backup link](https://web.archive.org/web/20161010083954/https://www.rebelscum.com/photo.asp?image=/sote/soteTC029.jpg)) (Picture only) - *[[Shadows of the Empire Planets Guide]]* (First identified as Vergesso system) - *[[Star Wars - The Art of the Brothers Hildebrandt\|Star Wars: The Art of the Brothers Hildebrandt]]* (Picture only) - *[[Star Wars Encyclopedia]]* - *[[The Essential Guide to Planets and Moons]]* - [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide\|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]] (Picture only) - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)     Galaxy Map Poster — [[Star Wars Gamer 5\|*Star Wars Gamer* 5]] (as Vergesso Asteroids) - [[The Official Star Wars Fact File 1\|*The Official Star Wars Fact File* 1]] Galaxy Map Poster (as Vergesso Asteroids) - *[[Star Wars - Attack of the Clones - The Illustrated Companion\|Star Wars: Attack of the Clones: The Illustrated Companion]]* (as Vergesso Asteroids) - *[[Star Wars Roleplaying Game Revised Core Rulebook]]* (as Vergesso Asteroids) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Making the Map]]" — [[Star Wars Insider 65\|*Star Wars Insider* 65]] (as Vergesso Asteroids) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     Galaxy Map Poster — [[Star Wars Insider 65\|*Star Wars Insider* 65]] (as Vergesso Asteroids) - [[The Official Star Wars Fact File 56\|*The Official Star Wars Fact File* 56]] OUT 1-2: Outer Rim Worlds (as Vergesso Asteroids) - [[The Official Star Wars Fact File 70\|*The Official Star Wars Fact File* 70]] XIZ 1-4: The Rise of Prince Xizor and Black Sun - "[[I, Jensaarai]]" — [[Polyhedron 157\|*Polyhedron* 157]] (as Vergesso Asteroids) - [[The Official Star Wars Fact File 125\|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field (Picture only) - *[[Ultimate Adversaries]]* (Indirect mention only) - [[The Official Star Wars Fact File 139\|*The Official Star Wars Fact File* 139]] WOR 1-2: Worlds of the Clone Wars (as Vergesso Asteroids) - [[Star Wars - Empire at War - Prima Official Game Guide\|*Star Wars: Empire at War*: Prima Official Game Guide]] - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide\|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]] - *[[The Complete Star Wars Encyclopedia]]* - *[[The Essential Atlas]]* - [[Star Wars - The Essential Atlas Online Companion\|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) - [The Secret History and Continuing Adventures of *Star Wars: The Essential Atlas*](https://web.archive.org/web/20090902035640/https://www.starwars.com/vault/books/atlasbts20080831/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/atlasbts20080831/index.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Xizor, Prince](https://web.archive.org/web/20110629023013/http://starwars.com/databank/character/princexizor/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/princexizor/index.html) is defunct) - *[[The Essential Guide to Warfare]]* - [[Star Wars - Edge of the Empire Core Rulebook\|*Star Wars: Edge of the Empire* Core Rulebook]] - *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]* - [[Sports in the Star Wars Galaxy\|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete) - [[The Official Star Wars Fact File Part 21\|*The Official Star Wars Fact File Part* 21]] 3 ABY 37-40: The Rise of Prince Xizor - [[Star Wars - Age of Rebellion Core Rulebook\|*Star Wars: Age of Rebellion* Core Rulebook]] - [[Star Wars - Force and Destiny Core Rulebook\|*Star Wars: Force and Destiny* Core Rulebook]] - *[[Strongholds of Resistance]]* (Indirect mention only) |
+| --- |
 
 ## Notes and references
 
@@ -107,4 +105,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Uk%C5%82ad_Lybeya)
 
 - Related categories:
-- Lybeya system locations
+- [[Category - Lybeya system locations|Lybeya system locations]]

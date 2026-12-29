@@ -1,8 +1,8 @@
 ---
 title: "Dregz"
 source: "https://starwars.fandom.com/wiki/Dregz"
-revision: 13354394
-archived: 2026-12-02
+revision: 15912724
+archived: 2026-12-29
 categories:
   - "[[Category - Caarites]]"
   - "[[Category - Cularin residents]]"
@@ -10,6 +10,7 @@ categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Metatheran Cartel members]]"
+  - "[[Category - Soldiers]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -19,10 +20,11 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Caarite]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Species | [[Caarite]][^ACP-1] |
+> | Gender | [[Gender - Legends\|Male]][^ACP-1] |
+> | Pronouns | He/him[^ACP-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Metatheran Cartel]] |
+> | Affiliation(s) | [[Metatheran Cartel]][^ACP-1] |
 
 > "*Such information is really Councilor Wir's place to share, not mine. But he has his reasons, I'm sure, that keep the best interests of all concerned at heart.*"
 >

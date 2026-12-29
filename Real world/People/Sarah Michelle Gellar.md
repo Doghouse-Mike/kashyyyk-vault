@@ -3,8 +3,8 @@ title: "Sarah Michelle Gellar"
 aliases:
   - "Sarah Michelle Geller"
 source: "https://starwars.fandom.com/wiki/Sarah_Michelle_Gellar"
-revision: 15907555
-archived: 2026-12-25
+revision: 15912154
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars Rebels voice actors]]"
 kind: "People"
@@ -18,7 +18,6 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Born | [[April 14]], [[1977]][^LEGO-A-Wing-Starfighter-1] |
-> | Nationality | [American](https://en.wikipedia.org/wiki/Americans) |
 > | **Career** | |
 > | Occupation | Actress |
 
@@ -27,7 +26,7 @@ tags:
 > ―Sarah Michelle Gellar
 >
 
-**Sarah Michelle Gellar** (born [[April 14]], [[1977]]) is an [American](https://en.wikipedia.org/wiki/Americans) actress best known for her starring and titular role in the television series [*Buffy the Vampire Slayer*](https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer). She has portrayed the character [[Seventh Sister]] in the [[Star Wars Rebels Season Two|second season]] of the animated television series *[[Star Wars Rebels]]*.[^Gellar-Buzzfeed-3] She is married to [[Freddie Prinze Jr|Freddie Prinze Jr.]], who played [[Kanan Jarrus]] in the series.[^Gellar-Season-2-4]
+**Sarah Michelle Gellar** (born [[April 14]], [[1977]])[^LEGO-A-Wing-Starfighter-1] is an actress best known for her starring and titular role in the television series [*Buffy the Vampire Slayer*](https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer). She has portrayed the character [[Seventh Sister]] in the [[Star Wars Rebels Season Two|second season]] of the animated television series *[[Star Wars Rebels]]*.[^Gellar-Buzzfeed-3] She is married to [[Freddie Prinze Jr|Freddie Prinze Jr.]], who played [[Kanan Jarrus]] in the series.[^Gellar-Season-2-4]
 
 ## Works
 
@@ -60,8 +59,8 @@ tags:
 
 [^LEGO-A-Wing-Starfighter-1]: *[[This Week! in Star Wars]]* [LEGO A-Wing Starfighter Reveal, Star Wars: The Clone Wars Anthology Book Cover, and More!](https://www.youtube.com/watch?v=fp_XUth1hXs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200502000525/https://www.youtube.com/watch?v=fp_XUth1hXs))
 [^BFPAssion-2]: [Sarah Michelle Gellar Is Ready To Fight Her Next Battle](http://www.buzzfeed.com/jarettwieselman/the-passion-of-sarah-michelle-gellar) by Jarett Wieselman on [www.buzzfeed.com](http://www.buzzfeed.com) ([[October 14]], [[2015]]) ([backup link](https://web.archive.org/web/20230520161145/http://www.buzzfeed.com/jarettwieselman/the-passion-of-sarah-michelle-gellar))
-[^Gellar-Buzzfeed-3]: [Sarah Michelle Gellar Reveals Her Mysterious New "Star Wars Rebels" Role](https://www.buzzfeed.com/keelyflaherty/sarah-michelle-gellar-reveals-her-mysterious-new-star-wars-r) by Flaherty, Keely on BuzzFeed ([[October 2]], [[2015]]) ([backup link](https://web.archive.org/web/20191121202240/https://www.buzzfeed.com/keelyflaherty/sarah-michelle-gellar-reveals-her-mysterious-new-star-wars-r))
-[^Gellar-Season-2-4]: [Sarah Michelle Gellar joins 'Star Wars Rebels' for Season 2](http://www.latimes.com/entertainment/tv/showtracker/la-et-st-sarah-michelle-gellar-joins-star-wars-rebels-for-season-two-20150303-story.html) by Day, Patrick Kevin on the [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([[March 3]], [[2015]]) ([backup link](https://web.archive.org/web/20161118194607/http://www.latimes.com/entertainment/tv/showtracker/la-et-st-sarah-michelle-gellar-joins-star-wars-rebels-for-season-two-20150303-story.html))
+[^Gellar-Buzzfeed-3]: [Sarah Michelle Gellar Reveals Her Mysterious New "Star Wars Rebels" Role](https://www.buzzfeed.com/keelyflaherty/sarah-michelle-gellar-reveals-her-mysterious-new-star-wars-r) by Keely Flaherty on BuzzFeed ([[October 2]], [[2015]]) ([backup link](https://web.archive.org/web/20191121202240/https://www.buzzfeed.com/keelyflaherty/sarah-michelle-gellar-reveals-her-mysterious-new-star-wars-r))
+[^Gellar-Season-2-4]: [Sarah Michelle Gellar joins 'Star Wars Rebels' for Season 2](http://www.latimes.com/entertainment/tv/showtracker/la-et-st-sarah-michelle-gellar-joins-star-wars-rebels-for-season-two-20150303-story.html) by Patrick Kevin Day on the [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([[March 3]], [[2015]]) ([backup link](https://web.archive.org/web/20161118194607/http://www.latimes.com/entertainment/tv/showtracker/la-et-st-sarah-michelle-gellar-joins-star-wars-rebels-for-season-two-20150303-story.html))
 [^Always-5]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Always Two There Are]]"
 [^Future-6]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Future of the Force]]"
 [^Legacy-7]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Legacy (episode)|Legacy]]"
@@ -70,9 +69,9 @@ tags:
 
 ## External links
 
+- Sarah Michelle ([@SarahMGellar](https://twitter.com/SarahMGellar)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20090428023458/https://twitter.com/SarahMGellar))
 - [Sarah Michelle Gellar](https://en.wikipedia.org/wiki/Sarah_Michelle_Gellar) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Sarah Michelle Gellar](https://www.imdb.com/name/nm0001264) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
-- Sarah Michelle ([@SarahMGellar](https://twitter.com/SarahMGellar)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) (**[backup link](https://web.archive.org/web/20090428023458/https://twitter.com/SarahMGellar)**)
 
 In other languages
 

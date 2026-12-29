@@ -3,8 +3,8 @@ title: "Toad/Legends"
 aliases:
   - "Toad/Legends"
 source: "https://starwars.fandom.com/wiki/Toad/Legends"
-revision: 15807112
-archived: 2026-12-03
+revision: 15912746
+archived: 2026-12-29
 categories:
   - "[[Category - Amphibians]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -23,7 +23,7 @@ tags:
 > ―Ree-Yees
 >
 
-**Toads** were amphibious animals. Variants of toads were found in different worlds, including the arboreal [[Fevvenor toad|Fevvenor toads]] of [[Veron Minor|Veron]],[^PotG1-2] the [[Grub toad|grub toads]] of [[Endor - Legends|forest moon of Endor]],[^E12-3] the [[Grate toad|grate toads]] of [[Coruscant - Legends|Coruscant]], and the [[Spiny-collared toad|spiny-collared toads]] of [[Tatooine - Legends|Tatooine]].,[^ydr-4] as well as the slow, bio-luminiscent [[Bo-toad]] of [[U-Tendik]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]][^ahfgt-5] and the freckled toads owned by [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]].[^luptwt-6]
+**Toads** were amphibious animals. Variants of toads were found in different worlds, including the arboreal [[Fevvenor toad|Fevvenor toads]] of [[Veron Minor|Veron]],[^PotG1-2] the [[Grub toad|grub toads]] of [[Endor - Legends|forest moon of Endor]],[^E12-3] the [[Grate toad|grate toads]] of [[Coruscant - Legends|Coruscant]], and the [[Spiny-collared toad|spiny-collared toads]] of [[Tatooine - Legends|Tatooine]],[^ydr-4] as well as the slow, bio-luminiscent [[Bo-toad]] of [[U-Tendik]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]][^ahfgt-5] and the freckled toads owned by [[Jabba Desilijic Tiure - Legends|Jabba Desilijic Tiure]].[^luptwt-6]
 
 [[Zarian|Zarians]][^tpoc-7] and [[Frog-dog - Legends|Frog-dogs]] had been physically compared with toads.[^ttbt-1] [[Evir Derricote]] was said to have a toad-like demeanor.[^derricote-8]
 
@@ -57,4 +57,4 @@ tags:
 [^derricote-8]: Either *[[Young Jedi Knights - The Emperor's Plague|Young Jedi Knights: The Emperor's Plague]]* or *[[X-Wing - Wedge's Gamble|X-Wing: Wedge's Gamble]]*; confirmation pending.
 
 - Related categories:
-- Toads
+- [[Category - Toads|Toads]]

@@ -4,8 +4,8 @@ aliases:
   - "Head lamp/Legends"
   - "Headlamp"
 source: "https://starwars.fandom.com/wiki/Head_lamp/Legends"
-revision: 15880231
-archived: 2026-12-02
+revision: 15912198
+archived: 2026-12-29
 categories:
   - "[[Category - Illumination devices]]"
   - "[[Category - Legends articles]]"
@@ -36,6 +36,8 @@ tags:
 
 - *[[Dark Forces Manual - Coded Transmissions|Dark Forces Manual: Coded Transmissions]]*
 - *[[Dark Forces Official Player's Guide]]*
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 
 ## Notes and references
 

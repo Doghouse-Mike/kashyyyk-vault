@@ -6,8 +6,8 @@ aliases:
   - "Jedi Apprentice 8: The Day of Reckoning"
   - "The Day of Reckoning"
 source: "https://starwars.fandom.com/wiki/Jedi_Apprentice:_The_Day_of_Reckoning"
-revision: 15900062
-archived: 2026-12-21
+revision: 15911981
+archived: 2026-12-29
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -121,7 +121,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Plant - Legends\|Flower]] - [[Fruit - Legends\|Fruit]]   - [[Muja (disambiguation)\|Muja]] (Mentioned only) - [[Grass - Legends\|Grass]] - [[Moss - Legends\|Moss]] - Soli grain - [[Tree - Legends\|Tree]] - [[Vegetable - Legends\|Vegetable]] - [[Vine - Legends\|Vine]] |
+| - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Plant - Legends\|Flower]] - [[Fruit - Legends\|Fruit]]   - [[Muja (disambiguation)\|Muja]] (Mentioned only) - [[Grass - Legends\|Grass]] - [[Moss - Legends\|Moss]] - Soli grain - [[Tree - Legends\|Tree]] - [[Vegetable - Legends\|Vegetable]] - [[Vine - Legends\|Vine]] |
 | --- |
 
 Droid models

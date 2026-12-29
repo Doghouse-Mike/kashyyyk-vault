@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (256)
+## Pages in this category (257)
 
 - [[Ace Fendo]]
 - [[Aja Sen]]
@@ -80,6 +80,7 @@ In other languages
 - [[Eramuth Bwua'tu]]
 - [[Erisi Plmary]]
 - [[Escra Fey'lya]]
+- [[Etienk]]
 - [[Eurrsk Thri'ag]]
 - [[Fadulk Di'keer]]
 - [[Fara Telon]]

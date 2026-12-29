@@ -3,8 +3,8 @@ title: "October 7"
 aliases:
   - "Oct 7"
 source: "https://starwars.fandom.com/wiki/October_7"
-revision: 15822848
-archived: 2026-12-02
+revision: 15911440
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,7 @@ tags:
 - [[1998]] – *[[Mara Jade – By the Emperor's Hand 3]]* published.
 - [[2005]] – [[Charles Rocket]] dies.
 - [[2009]] – [[Invasion 4|*Invasion* 4]] published.
+- 2009 – [[Star Wars - Das offizielle Magazin 55|*Star Wars - Das offizielle Magazin* 55]] published.
 - [[2010]] – *[[The Clone Wars - Defenders of the Republic|The Clone Wars: Defenders of the Republic]]* published.
 - [[2011]] – "[[Mercy Mission (episode)|Mercy Mission]]" airs on [[Cartoon Network]].
 - [[2013]] – *[[Viva Space Vegas! The History of the Marvelous Wheel]] Part 2* published online.

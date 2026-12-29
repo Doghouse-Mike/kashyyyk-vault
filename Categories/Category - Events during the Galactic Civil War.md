@@ -28,7 +28,7 @@ This category is for events that took place during the time frame of the [[Galac
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (611)
+## Pages in this category (612)
 
 - [[12-4C-41's droid revolt]]
 - [[2,367th annual Priole Danna Festival]]
@@ -509,6 +509,7 @@ This category is for events that took place during the time frame of the [[Galac
 - [[Rebel Alliance Painting Contest]]
 - [[Rebellion on Tatooine]]
 - [[Rebellion on Weldii III]]
+- [[Recon mission to Svivren]]
 - [[Reconnaissance of mercenary base]]
 - [[Relief of Clak'dor VII]]
 - [[Rescue at Jundland Station]]

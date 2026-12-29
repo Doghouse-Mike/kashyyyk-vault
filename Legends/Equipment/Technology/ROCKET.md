@@ -4,8 +4,8 @@ aliases:
   - "ROCKET personal rocket pack"
   - "Zim Systems ROCKET"
 source: "https://starwars.fandom.com/wiki/ROCKET"
-revision: 14986032
-archived: 2026-12-02
+revision: 15912042
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Rocket packs]]"
@@ -86,7 +86,7 @@ ROCKET was the most iconic piece of equipment of the [[Rocket-Jumper Elite Advan
 
 A Republic rocket-jumper using the ROCKET
 
-The ROCKET-wielding Republic rocket-jumpers came into being around [[11,000 BBY]][^GaW-2] when advances in[^Author-s-Cut-6] reliable rocket pack technology allowed for the reinvention of previous forces using powered [[Para-wing glider|paragliders]]. The ROCKET continued to see service for at least seven [[Millennium - Legends|thousand years]][^GaW-2] and was still in use by the time of the [[Second Battle of Onderon]][^TFNU2-7] in [[3998 BBY]].[^NEC-8] The rocket-jumper unit was dissolved in [[1000 BBY - Legends|1000 BBY]] along with the rest of the [[Republic Military - Legends|Republic Military]] as part of the [[Ruusan Reformations - Legends|Ruusan Reformation]].[^GaW-2]
+The ROCKET-wielding Republic rocket-jumpers came into being around [[11,000 BBY]][^GaW-2] when advances in[^Author-s-Cut-6] reliable rocket pack technology allowed for the reinvention of previous forces using powered [[Para-wing glider - Legends|paragliders]]. The ROCKET continued to see service for at least seven [[Millennium - Legends|thousand years]][^GaW-2] and was still in use by the time of the [[Second Battle of Onderon]][^TFNU2-7] in [[3998 BBY]].[^NEC-8] The rocket-jumper unit was dissolved in [[1000 BBY - Legends|1000 BBY]] along with the rest of the [[Republic Military - Legends|Republic Military]] as part of the [[Ruusan Reformations - Legends|Ruusan Reformation]].[^GaW-2]
 
 During the [[Standard year - Legends|years]] leading up to their [[Core Worlds - Legends|Coreward]] raids, which began more than four millennia before the [[Battle of Yavin - Legends|Battle of Yavin]], the [[Mandalorian Crusaders]], one of the earliest incarnations of the [[Mandalorian - Legends|Mandalorian]] warrior culture that was known for its heavy use of jetpacks in battle, studied and improved military technology they had captured, including Republic rocket packs.[^EGTW-9] By the time of the [[Imperial Era - Legends|reign]] of the [[Galactic Empire - Legends|Galactic Empire]],[^EGtWT-4] which [[Declaration of a New Order|began]] in [[19 BBY - Legends|19 BBY]],[^NEC-8] the use of personal rocket packs was considered outdated,[^EGtWT-4] with the design of ROCKET being obsolete.[^Gundark-3]
 

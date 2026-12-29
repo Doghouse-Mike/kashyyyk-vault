@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (598)
+## Pages in this category (599)
 
 - [[500 Republica - Legends|500 Republica/Legends]]
 - [[6609]]
@@ -588,6 +588,7 @@ In other languages
 - [[Unidentified Imperial factory (Selk)]]
 - [[Unidentified Imperial Kinder-block]]
 - [[Unidentified Imperial labor camp (Kirtania)]]
+- [[Unidentified Imperial listening platform (Blue Squadron)]]
 - [[Unidentified Imperial outpost (Bestine)]]
 - [[Unidentified Imperial outpost (Bildor's Canyon)]]
 - [[Unidentified Imperial outpost (Desert Valley west)]]

@@ -3,8 +3,8 @@ title: "Neor-Yatten"
 aliases:
   - "Neor-yatten"
 source: "https://starwars.fandom.com/wiki/Neor-Yatten"
-revision: 15014613
-archived: 2026-12-02
+revision: 15912030
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Vehicle manufacturing companies]]"
@@ -17,10 +17,10 @@ tags:
 > | | |
 > |---|---|
 > | **Organizational information** | |
-> | Primary role(s) | [[Para-wing glider]] manufacturer[^GG2-1] |
+> | Primary role(s) | [[Para-wing glider - Legends\|Para-wing glider]] manufacturer[^GG2-1] |
 > | Major product(s) | • [[ShadoWing-4]][^GG2-1]<br>• [[ShadoWing-6]][^GG2-1] |
 
-**Neor-Yatten** was the vehicle manufacturing company that produced [[Para-wing glider|para-wing gliders]]. Two of their products were the [[ShadoWing-4]] and [[ShadoWing-6]].[^GG2-1]
+**Neor-Yatten** was the vehicle manufacturing company that produced [[Para-wing glider - Legends|para-wing gliders]]. Two of their products were the [[ShadoWing-4]] and [[ShadoWing-6]].[^GG2-1]
 
 ## Sources
 
@@ -33,4 +33,4 @@ tags:
 [^GG2-1]: *[[Galaxy Guide 2 - Yavin and Bespin|Galaxy Guide 2: Yavin and Bespin]]*
 
 - Related categories:
-- Neor-Yatten products
+- [[Category - Neor-Yatten products|Neor-Yatten products]]

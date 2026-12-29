@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (222)
+## Pages in this category (223)
 
 - [[Admiral (soldier)]]
 - [[Akk Guard]]
@@ -76,6 +76,7 @@ In other languages
 - [[Dask]]
 - [[Defiler]]
 - [[Dragon trooper]]
+- [[Dregz]]
 - [[Drezin]]
 - [[Drogheda Royal Guard]]
 - [[DT-5537]]

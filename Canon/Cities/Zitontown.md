@@ -3,8 +3,8 @@ title: "Zitontown"
 aliases:
   - "Mustafar mining town"
 source: "https://starwars.fandom.com/wiki/Zitontown"
-revision: 15676716
-archived: 2026-12-03
+revision: 15912078
+archived: 2026-12-29
 categories:
   - "[[Category - Black Sun locations]]"
   - "[[Category - Canon articles]]"
@@ -30,7 +30,7 @@ tags:
 > | **Societal information** | |
 > | Affiliation | [[Black Sun]][^Dark-Disciple-1] |
 
-**Zitontown**[^The-Galactic-Explorer-s-Guide-2] was a run-down [[Mining|mining]] [[City|town]] located on the [[Planet|planet]] [[Mustafar]], precariously perched on a ledge overlooking a river of [[Magma|lava]]. The settlement contained a mining facility and ramshackle houses, which were towered over by a [[Black Sun fortress (2)|fortified compound]][^Dark-Disciple-1] that served as headquarters of the [[Black Sun]] syndicate during the [[Clone Wars]].[^Black-Sun-3] The town was named[^The-Galactic-Explorer-s-Guide-2] for [[Ziton Moj]], a senior Black Sun [[Vigo]] who became leader of the organization during the conflict.[^Helmet-Collection-39-4] [[The Last Resort]] was the only [[Cantina (2)|bar]] in Zitontown. A landing platform was located at the edge of the settlement.[^Dark-Disciple-1]
+**Zitontown**[^The-Galactic-Explorer-s-Guide-2] was a run-down [[Mining|mining]] [[City|town]] located on the [[Planet|planet]] [[Mustafar]], precariously perched on a ledge overlooking a river of [[Magma|lava]]. The settlement contained a mining facility and ramshackle houses, which were towered over by a [[Black Sun fortress (2)|fortified compound]][^Dark-Disciple-1] that served as headquarters of the [[Black Sun]] syndicate during the [[Clone Wars]].[^Black-Sun-3] The town was named[^The-Galactic-Explorer-s-Guide-2] after [[Ziton Moj]], a senior Black Sun [[Vigo]] who became leader of the organization during the conflict.[^Helmet-Collection-39-4] [[The Last Resort]] was the only [[Cantina (2)|bar]] in Zitontown. A landing platform was located at the edge of the settlement.[^Dark-Disciple-1]
 
 ## Appearances
 

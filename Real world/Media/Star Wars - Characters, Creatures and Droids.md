@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Characters, Creatures and Droids"
   - "Star Wars: Characters, Creatures, and Droids"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Characters,_Creatures_and_Droids"
-revision: 15910164
-archived: 2026-12-27
+revision: 15911460
+archived: 2026-12-29
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends media]]"
@@ -22,7 +22,7 @@ tags:
 > | Media type | [Calendar](https://en.wikipedia.org/wiki/Calendar)[^Calendar-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 0768363675 |
 
-***Star Wars: Characters, Creatures and Droids*** is a daily calendar published in [[2003]] by Cedco for the [[2004]] calendar year.[^Calendar-1]
+***Star Wars*: Characters, Creatures and Droids** is a daily calendar published in [[2003]] by Cedco for the [[2004]] calendar year.[^Calendar-1]
 
 ## Publisher's summary
 

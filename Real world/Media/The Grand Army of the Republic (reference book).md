@@ -3,8 +3,8 @@ title: "The Grand Army of the Republic (reference book)"
 aliases:
   - "The Grand Army of the Republic"
 source: "https://starwars.fandom.com/wiki/The_Grand_Army_of_the_Republic_(reference_book)"
-revision: 15606640
-archived: 2026-12-03
+revision: 15911165
+archived: 2026-12-29
 categories:
   - "[[Category - 2022 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -21,12 +21,12 @@ tags:
 > | **Attribution information** | |
 > | Contributor(s) | [[Tim Veekhoven]] (partial)[^SM-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | • [[March 25]], [[2022]] (France)[^Altaya-2]<br>• [[April 5]], 2022 (Spain)[^De-Agostini-3] |
 > | **General information** | |
 > | Series | [[Star Wars Encyclopedia (series)\|*Star Wars Encyclopedia*]] |
 
-"**The Grand Army of the Republic**" is a volume in the [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] series of reference books published by [[De Agostini]]. It was published on [[March 25]], [[2022]].[^Altaya-2]
+"**The Grand Army of the Republic**" is a volume in the [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] series of reference books published by [[DeAgostini|De Agostini]]. It was published on [[March 25]], [[2022]].[^Altaya-2]
 
 ## Publisher's summary
 
@@ -93,7 +93,7 @@ French cover
 
 Characters
 
-| - [[Stass Allie]] - [[Faro Argyus]] - [[Ezra Bridger]] - [[Gree (clone trooper)\|Gree]] - [[Bacara]] - [[Cody]] - [[Bly]] - [[Neyo]] - [[Boost]] (Indirect mention only) - [[Fives]] - [[Crosshair]] - [[Cameron]] - [[Barton Coburn]] (Picture only) - [[Comet (clone trooper)\|Comet]] (Picture only) - [[Denal]] (Picture only) - [[Dooku]]/Darth Tyranus - [[Sifo-Dyas]] - [[Echo]] - [[Boba Fett]] - [[Jango Fett]] - [[Flash]] - [[Adi Gallia]] - [[Meebur Gascon]] - [[Gregor]] - [[Grievous]] - [[Nute Gunray]] - [[Hunter]] - [[Kanan Jarrus]] - [[Jek]] - [[Karina]] - [[Obi-Wan Kenobi]] - [[Omega]] - [[Eeth Koth]] - [[Pong Krell]] - [[Satine Kryze]] - [[Whorm Loathsom]] - [[Lucky]] - [[M5-BZ]] - [[Mart Mattin]] - [[Ki-Adi-Mundi]] - [[Poggle the Lesser]] - [[Arihnda Pryce]] - [[QT-KT]] - [[R2-D2]] - [[Oppo Rancisis]] - [[Rex]] - [[Rotta]] - [[Rys]] (Picture only) - [[Ko Sai]] - [[Nala Se]] - [[Darth Sidious]]/Sheev Palpatine - [[Sinker]] - [[Anakin Skywalker]]/Darth Vader - [[Slick]] - [[Lama Su]] - [[Hera Syndulla]] - [[Orn Free Taa]] - [[Ahsoka Tano]] - [[Tech]] - [[Shaak Ti]] - [[Jabba Desilijic Tiure]] - [[U9-C4]] - [[Luminara Unduli]] - [[Unidentified clone lieutenant]] - [[Asajj Ventress]] - [[Cikatro Vizago]] - [[Quinlan Vos]] - [[WAC-47]] - [[Taun We]] - [[Mace Windu]] - [[Wolffe]] - [[Wrecker]] - [[Yoda]] |
+| - [[Stass Allie]] - [[Faro Argyus]] - [[Ezra Bridger]] - [[Gree (clone trooper)\|Gree]] - [[Bacara]] - [[Cody]] - [[Bly]] - [[Neyo]] - [[Boost]] (Indirect mention only) - [[CT-3423 (2)\|CT-3423]] - [[Fives]] - [[Crosshair]] - [[Cameron]] - [[Barton Coburn]] (Picture only) - [[Comet (clone trooper)\|Comet]] (Picture only) - [[Denal]] (Picture only) - [[Dooku]]/Darth Tyranus - [[Sifo-Dyas]] - [[Echo]] - [[Boba Fett]] - [[Jango Fett]] - [[Flash]] - [[Adi Gallia]] - [[Meebur Gascon]] - [[Gregor]] - [[Grievous]] - [[Nute Gunray]] - [[Hunter]] - [[Kanan Jarrus]] - [[Jek]] - [[Karina]] - [[Obi-Wan Kenobi]] - [[Omega]] - [[Eeth Koth]] - [[Pong Krell]] - [[Satine Kryze]] - [[Whorm Loathsom]] - [[Lucky]] - [[M5-BZ]] - [[Mart Mattin]] - [[Ki-Adi-Mundi]] - [[Poggle the Lesser]] - [[Arihnda Pryce]] - [[QT-KT]] - [[R2-D2]] - [[Oppo Rancisis]] - [[Rex]] - [[Rotta]] - [[Rys]] (Picture only) - [[Ko Sai]] - [[Nala Se]] - [[Darth Sidious]]/Sheev Palpatine - [[Sinker]] - [[Anakin Skywalker]]/Darth Vader - [[Slick]] - [[Lama Su]] - [[Hera Syndulla]] - [[Orn Free Taa]] - [[Ahsoka Tano]] - [[Tech]] - [[Shaak Ti]] - [[Jabba Desilijic Tiure]] - [[U9-C4]] - [[Luminara Unduli]] - [[Asajj Ventress]] - [[Cikatro Vizago]] - [[Quinlan Vos]] - [[WAC-47]] - [[Taun We]] - [[Mace Windu]] - [[Wolffe]] - [[Wrecker]] - [[Yoda]] |
 | --- |
 
 Organisms
@@ -144,13 +144,13 @@ Miscellanea
 ## Notes and references
 
 [^SM-1]: Direct message from [[Tim Veekhoven]] — Used with permission
-[^Altaya-2]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
-[^De-Agostini-3]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^Altaya-2]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^De-Agostini-3]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 ## External links
 
-- [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
-- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+- [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 \
 

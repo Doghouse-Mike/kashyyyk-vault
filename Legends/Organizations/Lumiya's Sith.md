@@ -3,8 +3,8 @@ title: "Lumiya's Sith"
 aliases:
   - "The Interregnum Sith"
 source: "https://starwars.fandom.com/wiki/Lumiya's_Sith"
-revision: 15869118
-archived: 2026-12-02
+revision: 15911427
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Alliance organizations]]"
   - "[[Category - Legends articles]]"
@@ -392,3 +392,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Sith_de_Lumiya)
 - [magyar](https://starwars.fandom.com/hu/wiki/Lumiya_Sith_Rendje)
 - [Türkçe](https://starwarsturkiye.com/wiki/Lumiya%27n%C4%B1n_Sith%27leri)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D1%96%D1%82%D0%B8_%D0%9B%D1%8E%D0%BC%D0%B0%D0%B9%D1%97)

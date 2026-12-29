@@ -1,8 +1,8 @@
 ---
 title: "Vrogas Vas"
 source: "https://starwars.fandom.com/wiki/Vrogas_Vas"
-revision: 15724648
-archived: 2026-12-02
+revision: 15912581
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic planets]]"
   - "[[Category - Canon articles]]"
@@ -116,6 +116,7 @@ In [[0 ABY]], [[Anakin Skywalker|Darth Vader]] crash-landed on the planet after 
 - *[[Star Wars - Timelines|Star Wars: Timelines]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 
 ## Notes and references
 
@@ -138,4 +139,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Vrogas_Vas)
 
 - Related categories:
-- Vrogas Vas locations
+- [[Category - Vrogas Vas locations|Vrogas Vas locations]]

@@ -3,8 +3,8 @@ title: "January 13"
 aliases:
   - "Jan 13"
 source: "https://starwars.fandom.com/wiki/January_13"
-revision: 15691429
-archived: 2026-12-02
+revision: 15912238
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,6 +15,7 @@ tags:
 
 - [[1984]] – [[L'ain Freefall]] is born.
 - [[1999]] – [[Crimson Empire II - Council of Blood 3|*Crimson Empire II: Council of Blood* 3]] published.
+- 1999 – [[Star Wars - Das offizielle Magazin 12|*Star Wars - Das offizielle Magazin* 12]] published.[^Date-1]
 - [[2004]] – [[Star Wars Insider 73|*Star Wars Insider* 73]] published.
 - [[2010]] – [[Star Wars - Knights of the Old Republic Volume 8 - Destroyer|*Star Wars Knights of the Old Republic: Destroyer* trade paperback]] published.
 - 2010 – [[Star Wars Omnibus - Shadows of the Empire|*Omnibus: Shadows of the Empire*]] published.
@@ -24,6 +25,10 @@ tags:
 - [[2021]] – [[Darth Vader (2020) 9|*Darth Vader* (2020) 9]] published.
 - [[2026]] – *[[The Mandalorian - The Manga, Vol. 3|The Mandalorian: The Manga, Vol. 3]]* published in the United States.
 - [[2027]] – [[Star Wars - Marvel - Hope Assembles 1|*Star Wars/Marvel: Hope Assembles* 1]] to be published.
+
+## Notes and references
+
+[^Date-1]: [*Offizielles Star Wars Magazin* #12](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-12) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-12))
 
 ## External links
 

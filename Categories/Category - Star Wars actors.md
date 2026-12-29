@@ -31,9 +31,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (13)
+## Pages in this category (14)
 
 - [[Alex Marshall-Brown]]
+- [[Andy Lister]]
 - [[Angela Napoleon]]
 - [[Category - Deceased actors|Category:Deceased actors]]
 - [[Category - Puppeteers|Category:Puppeteers]]

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (138)
+## Pages in this category (139)
 
 - [[775519]]
 - [[775519 - Legends|775519/Legends]]
@@ -35,6 +35,7 @@ In other languages
 - [[Anakin's shuttle]]
 - [[Ataraxia]]
 - [[Athylia]]
+- [[Atticus Cale's shuttle]]
 - [[Azlin Rell's ship]]
 - [[B'dard Tone's courier]]
 - [[Bastion (starship)]]

@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Clone Wars Adventures (graphic novels)"
   - "Star Wars: Clone Wars Adventures (comics)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Clone_Wars_Adventures_(graphic_novels)"
-revision: 15621740
-archived: 2026-12-03
+revision: 15911551
+archived: 2026-12-29
 categories:
   - "[[Category - Dark Horse Comics graphic novels]]"
   - "[[Category - Legends graphic novel series]]"
@@ -61,6 +61,12 @@ The series was replaced with [[Star Wars - The Clone Wars (graphic novellas)|*Cl
 - *[[Star Wars - Clone Wars Adventures Volume 9|Star Wars: Clone Wars Adventures Volume 9]]*
 - *[[Star Wars - Clone Wars Adventures Volume 10|Star Wars: Clone Wars Adventures Volume 10]]*
 
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
+
 ## Notes and references
 
 [^Vol-1-1]: [[Star Wars - Clone Wars Adventures Volume 1|*Star Wars: Clone Wars Adventures Volume* 1]]
@@ -83,5 +89,5 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Clone_Wars_Adventures)
 
 - Related categories:
-- Star Wars: Clone Wars Adventures stories
-- Star Wars: Clone Wars Adventures volumes
+- [[Category - Star Wars - Clone Wars Adventures stories|Star Wars: Clone Wars Adventures stories]]
+- [[Category - Star Wars - Clone Wars Adventures volumes|Star Wars: Clone Wars Adventures volumes]]

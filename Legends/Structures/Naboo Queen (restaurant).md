@@ -7,8 +7,8 @@ aliases:
   - "Padme's apartment"
   - "Padmé Amidala's apartment"
 source: "https://starwars.fandom.com/wiki/Naboo_Queen_(restaurant)"
-revision: 15891138
-archived: 2026-12-21
+revision: 15912359
+archived: 2026-12-29
 categories:
   - "[[Category - Coruscant apartments]]"
   - "[[Category - Coruscant dining establishments]]"
@@ -117,6 +117,7 @@ The apartment was expanded for Episode III with the creation of the veranda, the
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Art of Revenge of the Sith|The Art of *Revenge of the Sith*]]" — [[Star Wars Insider 83|*Star Wars Insider* 83]]–[[Star Wars Insider 85|85]]
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Droids — Assassin Droid: ASN-121
 - *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
 - *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]* (as The Naboo Queen)

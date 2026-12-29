@@ -1,8 +1,8 @@
 ---
 title: "Oliver Cuthbertson"
 source: "https://starwars.fandom.com/wiki/Oliver_Cuthbertson"
-revision: 15907493
-archived: 2026-12-25
+revision: 15911539
+archived: 2026-12-29
 categories:
   - "[[Category - Cover artists]]"
 kind: "People"
@@ -47,7 +47,7 @@ Cuthbertson's *The Princess and the Scoundrel* cover
 
 The [Jordanian](https://en.wikipedia.org/wiki/Demographics_of_Jordan) [illustrator](https://en.wikipedia.org/wiki/Illustrator)[^About-2] Oliver Cuthbertson was born on [[June 2]][^Birthday-1] in [Amman](https://en.wikipedia.org/wiki/Amman), [Jordan](https://en.wikipedia.org/wiki/Jordan).[^About-2] For the *[[Star Wars]]* franchise,[^Cover-reveal-6] he[^AboutWebsite-3] created the cover art for [[Beth Revis]]'s [[2022]] novel *[[The Princess and the Scoundrel]]*[^Cover-reveal-6] and its [[The Princess and the Scoundrel (audiobook)|audiobook adaptation]].[^Princess-audio-7]
 
-When creating the cover, Cuthbertson considered working with the book's publisher [[Del Rey]] to be a dream. He also particularly enjoyed being able to illustrate two of his favorite characters,[^Instagram-5] [[Princess]][^IV-8] [[Leia Skywalker Organa Solo|Leia Organa]] and[^Instagram-5] [[Smuggler|smuggler]][^IV-8] [[Han Solo]].[^Instagram-5] Cuthbertson's involvement with the novel was announced on [[StarWars.com]] on [[May 11]], 2022 in a news article revealing the final cover art.[^Cover-reveal-6] On [[July 22]], a modified version of Cuthbertson's art displaying Organa's entire [[Leia Organa's wedding dress|wedding dress]] was revealed on StarWars.com after being released at [San Diego Comic-Con](https://en.wikipedia.org/wiki/San_Diego_Comic-Con) 2022.[^SDCC-9] The novel was published on [[August 16]] of the same year.[^Cover-reveal-6]
+When creating the cover, Cuthbertson considered working with the book's publisher [[Del Rey]] to be a dream. He also particularly enjoyed being able to illustrate two of his favorite characters,[^Instagram-5] [[Princess]][^IV-8] [[Leia Skywalker Organa Solo|Leia Organa]] and[^Instagram-5] [[Smuggler|smuggler]][^IV-8] [[Han Solo]].[^Instagram-5] Cuthbertson's involvement with the novel was announced on [[StarWars.com]] on [[May 11]], 2022, in a news article revealing the final cover art.[^Cover-reveal-6] On [[July 22]], a modified version of Cuthbertson's art displaying Organa's entire [[Leia Organa's wedding dress|wedding dress]] was revealed on StarWars.com after being released at [San Diego Comic-Con](https://en.wikipedia.org/wiki/San_Diego_Comic-Con) 2022.[^SDCC-9] The novel was published on [[August 16]] of the same year.[^Cover-reveal-6]
 
 ### *The Living Force* cover
 

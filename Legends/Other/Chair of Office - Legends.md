@@ -3,8 +3,8 @@ title: "Chair of Office/Legends"
 aliases:
   - "Chair of Office/Legends"
 source: "https://starwars.fandom.com/wiki/Chair_of_Office/Legends"
-revision: 14974410
-archived: 2026-12-02
+revision: 15911479
+archived: 2026-12-29
 categories:
   - "[[Category - Chairs]]"
   - "[[Category - Legends articles]]"
@@ -45,6 +45,9 @@ During the [[Galactic Civil War - Legends|Galactic Civil War]], after Palpatine 
 
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Set Piece|Set Piece: Supreme Chancellor Palpatine's Office]]" — [[Star Wars Insider 95|*Star Wars Insider* 95]]
 - *[[Star Wars - Beware the Sith|Star Wars: Beware the Sith]]*
 
 In other languages

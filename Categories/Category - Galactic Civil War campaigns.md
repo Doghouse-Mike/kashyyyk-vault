@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (101)
+## Pages in this category (102)
 
 - [[Aftermath of Hoth]]
 - [[Arms Race]]
@@ -111,6 +111,7 @@ In other languages
 - [[Operation - Clean Sweep|Operation: Clean Sweep]]
 - [[Operation - Insignificant|Operation: Insignificant]]
 - [[Operation - Quick Strike|Operation: Quick Strike]]
+- [[Operation - Quick Strike - Canon|Operation: Quick Strike/Canon]]
 - [[Operation - Rebel Hunt|Operation: Rebel Hunt]]
 - [[Operations on Tatooine]]
 - [[Orinda campaign]]

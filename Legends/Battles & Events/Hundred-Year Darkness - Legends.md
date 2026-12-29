@@ -8,8 +8,8 @@ aliases:
   - "Hundred-Year War"
   - "The Hundred Year Darkness"
 source: "https://starwars.fandom.com/wiki/Hundred-Year_Darkness/Legends"
-revision: 15790828
-archived: 2026-12-02
+revision: 15912543
+archived: 2026-12-29
 categories:
   - "[[Category - Conflicts during the Manderon Period]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -40,7 +40,7 @@ tags:
 > ―[[Marka Ragnos]]
 >
 
-The **Hundred-Year Darkness**, also known as the **Hundred-Year War**, was a conflict that began in [[7000 BBY]] and lasted until approximately [[6900 BBY]], when a group of [[Dark Jedi - Legends|Dark Jedi]] created monstrous armies to battle the [[Jedi Order - Legends|Jedi Order]] and the [[Galactic Republic - Legends|Galactic Republic]]. The Hundred-Year Darkness began three years after the Dark Jedi split with the Order in the [[Second Great Schism]]. After a century of fighting, the Dark Jedi lost the war at the [[Battle of Corbos]], but went on to conquer [[Korriban - Legends|Korriban]] and found the [[Sith - Legends|Sith]].
+The **Hundred-Year Darkness**, also known as the **Hundred-Year War**, was a conflict that began in [[7000 BBY]] and lasted until approximately [[6900 BBY]], when a group of [[Dark Jedi - Legends|Dark Jedi]] created monstrous armies to battle the [[Jedi Order - Legends|Jedi Order]]. The Hundred-Year Darkness began three years after the Dark Jedi split with the Order in the [[Second Great Schism]]. After a century of fighting, the Dark Jedi lost the war at the [[Battle of Corbos]], but went on to conquer [[Korriban - Legends|Korriban]] and found the [[Sith - Legends|Sith]].
 
 ## Beginnings
 
@@ -232,4 +232,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D1%82%D0%BE%D0%BB%D1%96%D1%82%D0%BD%D1%8F_%D1%82%D0%B5%D0%BC%D1%80%D1%8F%D0%B2%D0%B0)
 
 - Related categories:
-- Hundred-Year Darkness
+- [[Category - Hundred-Year Darkness|Hundred-Year Darkness]]

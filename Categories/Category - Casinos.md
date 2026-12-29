@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (185)
+## Pages in this category (186)
 
 - [[Ace of Sabres]]
 - [[Aerie Casino]]
@@ -32,6 +32,7 @@ In other languages
 - [[Balance Casino]]
 - [[Blue Star]]
 - [[Blue-Shift Luck]]
+- [[Bombas Casino]]
 - [[Brint Room]]
 - [[Canto Casino and Racetrack]]
 - [[Canto Grand]]

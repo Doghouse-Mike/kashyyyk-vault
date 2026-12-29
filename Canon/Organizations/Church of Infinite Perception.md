@@ -1,8 +1,8 @@
 ---
 title: "Church of Infinite Perception"
 source: "https://starwars.fandom.com/wiki/Church_of_Infinite_Perception"
-revision: 14884640
-archived: 2026-12-02
+revision: 15911692
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Religious organizations]]"
@@ -19,7 +19,6 @@ tags:
 > |---|---|
 > | **Beliefs** | |
 > | Locations & temples | [[Cellar of Penitence]], [[Florrum]][^Smuggler-s-Guide-1] |
-> | Relics & artifacts | A polished stone[^Smuggler-s-Guide-1] |
 > | Ceremonies | [[Meditation]][^Smuggler-s-Guide-1] |
 
 The **Church of Infinite Perception** was a [[Religion|religious]] order that [[Bar the Rotter]] was a member of.[^Smuggler-s-Guide-1]

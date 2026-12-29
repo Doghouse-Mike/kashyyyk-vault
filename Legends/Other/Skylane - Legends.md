@@ -3,8 +3,8 @@ title: "Skylane/Legends"
 aliases:
   - "Skylane/Legends"
 source: "https://starwars.fandom.com/wiki/Skylane/Legends"
-revision: 15909810
-archived: 2026-12-27
+revision: 15912353
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Roadways]]"
@@ -33,6 +33,12 @@ A **skylane** was a level of [[Repulsorlift - Legends|repulsorlift]] traffic tha
 ## Sources
 
 - *[[Ultimate Adversaries]]*
+
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]]
+
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Spaceships and Vehicles — Swift and Effective: Airspeeders
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Droids — Assassin Droid: ASN-121
+
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

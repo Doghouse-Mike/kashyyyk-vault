@@ -3,10 +3,10 @@ title: "Category:Pages with missing shared permanent archival links"
 aliases:
   - "Category:Pages with missing shared permanent archival links"
 source: "https://starwars.fandom.com/wiki/Category:Pages_with_missing_shared_permanent_archival_links"
-revision: 15908308
-archived: 2026-12-25
+revision: 15912541
+archived: 2026-12-29
 categories:
-  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - High-priority template and page issues - Empty]]"
 tags:
   - fandom/starwars
 ---

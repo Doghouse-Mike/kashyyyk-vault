@@ -2,9 +2,11 @@
 title: "Vergesso Prime/Legends"
 aliases:
   - "Vergesso Prime/Legends"
+  - "Vergesso Asteroid"
+  - "Vergesso/Legends"
 source: "https://starwars.fandom.com/wiki/Vergesso_Prime/Legends"
-revision: 15778748
-archived: 2026-12-02
+revision: 15912645
+archived: 2026-12-29
 categories:
   - "[[Category - Asteroids in the Outer Rim Territories]]"
   - "[[Category - Legends articles]]"
@@ -83,25 +85,53 @@ A joint Ororo/Rebel Alliance installation, the base was [[Battle of the Bajic Sh
 
 ## Appearances
 
-- *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
-- *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
+- *[[Star Wars - Empire at War|Star Wars: Empire at War]]* (Mentioned only)
+- *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]* (Mentioned only)
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+- "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]*
 - [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
+- [[Star Wars - Shadows of the Empire Ertl minicomic|*Star Wars: Shadows of the Empire* Ertl minicomic]]
+- "[[Will the Last Person Leaving Vergesso Turn Off the Lights_|Will the Last Person Leaving Vergesso Turn Off the Lights?]]" — *[[Shadows of the Empire Planets Guide]]*
 
 ## Sources
 
-- *[[Shadows of the Empire Sourcebook]]* (First pictured)
-- *[[Shadows of the Empire Planets Guide]]* (First identified as Vergesso Prime)
+![A different depiction of Vergesso Prime in the Star Wars: Shadows of the Empire Ertl minicomic|280](https://static.wikia.nocookie.net/starwars/images/3/38/VergessoPrime-Ertl.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A different depiction of Vergesso Prime in the Star Wars: Shadows of the Empire Ertl minicomic
+
+A different depiction of Vergesso Prime in the *Star Wars: Shadows of the Empire* Ertl minicomic
+
+- *[[Shadows of the Empire Sourcebook]]* (First pictured) (First identified as Vergesso Asteroid)
+- *[[Shadows of the Empire Planets Guide]]* (First identified as Vergesso and as Vergesso Prime)
 - *[[Pirates & Privateers]]*
-- *[[Star Wars - The Art of the Brothers Hildebrandt|Star Wars: The Art of the Brothers Hildebrandt]]* (Indirect mention only)
+- *[[Platt's Smugglers Guide]]*
+- *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
-- [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
-- [[The Official Star Wars Fact File 92|*The Official Star Wars Fact File* 92]] BLA 1-4: Black Sun (Indirect mention only)
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]* (Indirect mention only)
+- [[The Official Star Wars Fact File 1|*The Official Star Wars Fact File* 1]] Galaxy Map Poster (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Making the Map]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]] (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   Galaxy Map Poster — [[Star Wars Insider 65|*Star Wars Insider* 65]] (Picture only)
+- [[The Official Star Wars Fact File 56|*The Official Star Wars Fact File* 56]] OUT 1-2: Outer Rim Worlds (Picture only)
+- "[[I, Jensaarai]]" — [[Polyhedron 157|*Polyhedron* 157]] (Picture only)
 - [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
-- *[[The Complete Star Wars Encyclopedia]]*, Vol. III ("Vergesso asteroids") (Indirect mention only)
+- [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
+- [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
+- *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]*
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- [The Secret History and Continuing Adventures of *Star Wars: The Essential Atlas*](https://web.archive.org/web/20090902035640/https://www.starwars.com/vault/books/atlasbts20080831/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/atlasbts20080831/index.html) is defunct)
+- *[[The Essential Guide to Warfare]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
+- *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]*
+- [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete)
+- [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - *[[Star Wars - Imperial Handbook|Star Wars: Imperial Handbook]]*
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references

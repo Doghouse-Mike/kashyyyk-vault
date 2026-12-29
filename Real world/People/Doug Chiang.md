@@ -1,8 +1,8 @@
 ---
 title: "Doug Chiang"
 source: "https://starwars.fandom.com/wiki/Doug_Chiang"
-revision: 15897883
-archived: 2026-12-21
+revision: 15911490
+archived: 2026-12-29
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Concept artists]]"
@@ -105,7 +105,7 @@ The [French](https://en.wikipedia.org/wiki/French_people) fan [[Camille Manet]] 
 
    [Doug Chiang](https://www.lucasfilm.com/leadership/doug-chiang) on [[Lucasfilm]]'s [official website](https://www.lucasfilm.com) ([backup link](https://web.archive.org/web/20261118060732/https://www.lucasfilm.com/leadership/doug-chiang))
 - [Official website](https://www.dchiang.com) ([backup link](https://web.archive.org/web/20241007213236/https://www.dchiang.com))
-- **Doug Chiang** ([@doug\_chiang](https://instagram.com/doug_chiang)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1114-1106-13/https://www.instagram.com:443/doug_chiang))
+- Doug Chiang ([@doug\_chiang](https://instagram.com/doug_chiang)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1114-1106-13/https://www.instagram.com:443/doug_chiang))
 - [Doug Chiang](https://en.wikipedia.org/wiki/Doug_Chiang) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Doug Chiang](https://www.imdb.com/name/nm0156956) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
 - [Inside the Set | The Mandalorian | Amanda Moss Serino SDSA, Doug Chiang & Andrew L. Jones](https://www.youtube.com/watch?v=YOcKLEwbP30) on the [SET DECOR](https://www.youtube.com/@setdecor) [YouTube channel](https://www.youtube.com/@setdecor) ([backup link](https://web.archive.org/web/20241110201438/https://www.youtube.com/watch?v=YOcKLEwbP30))

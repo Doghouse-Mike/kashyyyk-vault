@@ -3,8 +3,8 @@ title: "Tsoss Beacon/Legends"
 aliases:
   - "Tsoss Beacon/Legends"
 source: "https://starwars.fandom.com/wiki/Tsoss_Beacon/Legends"
-revision: 15480429
-archived: 2026-12-02
+revision: 15911737
+archived: 2026-12-29
 categories:
   - "[[Category - Asteroids in the Deep Core]]"
   - "[[Category - Galactic Empire space stations]]"
@@ -59,11 +59,15 @@ After [[Standard hour - Legends|hours]] of squabbling, it became clear to Daala 
 
 ## Sources
 
+- *[[Star Wars Encyclopedia]]*
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - [[Byss and the Deep Core]]: [Part 3: Prakith](https://web.archive.org/web/20100226154057/http://www.wizards.com/default.asp?x=starwars/article/sw20050421planet3) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20050421planet3) is defunct)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
-- *[[The Essential Reader's Companion]]*
+- *[[The Essential Reader's Companion]]* (First pictured)
+- [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 1](https://web.archive.org/web/20170614210901/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-1) is obsolete) (Picture only)
 - [[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]: [Part 2](https://web.archive.org/web/20170614173909/https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/the-imperial-warlords-despoilers-of-an-empire-part-2) is obsolete)
+- [[Star Wars - The Essential Guide to Warfare Author's Cut|*Star Wars: The Essential Guide to Warfare* Author's Cut]], [Part 5: Zenith of the Republic](https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-5-zenith-of-the-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190527002914/https://www.starwars.com/news/the-essential-guide-to-warfare-authors-cut-part-5-zenith-of-the-republic)) (Picture only)
 
 ## Notes and references
 

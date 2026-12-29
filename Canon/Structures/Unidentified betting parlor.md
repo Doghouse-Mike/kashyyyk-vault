@@ -1,8 +1,8 @@
 ---
 title: "Unidentified betting parlor"
 source: "https://starwars.fandom.com/wiki/Unidentified_betting_parlor"
-revision: 15910742
-archived: 2026-12-27
+revision: 15912066
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Casinos]]"
@@ -17,7 +17,7 @@ tags:
 > | **General information** | |
 > | Location | [[Cardota\|Hosnian Cardota]][^Smugglers-Guide-1] |
 
-A **betting parlor** was active on [[Cardota|Hosnian Cardota]]. The [[Master Codebreaker]] was entertaining a table of arms [[Merchant|merchants]] at the parlor. One of the merchants ended up trying to poison him but the [[Poison|poison]] was nullified by his [[Hullepi-culture tongue sheath|hullepi-culture tongue sheath]]. After the attempted poisoning, the Master Codebreaker jumped out of the parlor's [[350th-floor]] balcony using a [[Para-wing glider - Canon|Para-wing glider]].[^Smugglers-Guide-1]
+A **betting parlor** was active on [[Cardota|Hosnian Cardota]]. The [[Master Codebreaker]] was entertaining a table of arms [[Merchant|merchants]] at the parlor. One of the merchants ended up trying to poison him but the [[Poison|poison]] was nullified by his [[Hullepi-culture tongue sheath|hullepi-culture tongue sheath]]. After the attempted poisoning, the Master Codebreaker jumped out of the parlor's [[350th-floor]] balcony using a [[Para-wing glider (2)|Para-wing glider]].[^Smugglers-Guide-1]
 
 ## Behind the scenes
 

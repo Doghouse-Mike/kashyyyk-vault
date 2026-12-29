@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (163)
+## Pages in this category (164)
 
 - [['Shady' Pers|"Shady" Pers]]
 - [[8D-J8]]
@@ -166,6 +166,7 @@ In other languages
 - [[Unidentified Gungan (Begamor)]]
 - [[Unidentified Gungan cook]]
 - [[Unidentified human cook]]
+- [[Unidentified Ithorian chef]]
 - [[Unidentified Kabray Station head cook]]
 - [[Unidentified Kubaz chef]]
 - [[Unidentified Mon Calamari chef]]

@@ -3,8 +3,8 @@ title: "September 18"
 aliases:
   - "Sep 18"
 source: "https://starwars.fandom.com/wiki/September_18"
-revision: 15798716
-archived: 2026-12-03
+revision: 15911346
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,7 +19,6 @@ tags:
 - [[1984]] – [[Star Wars (1977) 90|*Star Wars* 90]] published.
 - [[1996]] – [[Classic Star Wars - Devilworlds 2|*Classic Star Wars: Devilworlds* 2]] published.
 - 1996 – *[[Boba Fett - When the Fat Lady Swings|Boba Fett: When the Fat Lady Swings]]* published.
-- [[1999]] – *[[Star Wars - Pit Droids|Star Wars: Pit Droids]]* released.
 - [[2002]] – *[[The Official Star Wars Fact File 38]]* published.
 - [[2003]] – *[[News of the Wyrd]]* released.
 - 2003 – *[[With the Band]]* released.

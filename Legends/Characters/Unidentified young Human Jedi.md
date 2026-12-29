@@ -1,8 +1,8 @@
 ---
 title: "Unidentified young Human Jedi"
 source: "https://starwars.fandom.com/wiki/Unidentified_young_Human_Jedi"
-revision: 14467088
-archived: 2026-12-03
+revision: 15911583
+archived: 2026-12-29
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -40,12 +40,6 @@ A [[Force-sensitive - Legends|Force-sensitive]] [[Jedi training - Legends|traine
 - ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
 
    "[[To the Vanishing Point]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]] (First appearance)
-
-## Sources
-
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
 
 ## Notes and references
 

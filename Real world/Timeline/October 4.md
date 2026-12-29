@@ -3,8 +3,8 @@ title: "October 4"
 aliases:
   - "Oct 4"
 source: "https://starwars.fandom.com/wiki/October_4"
-revision: 15567458
-archived: 2026-12-02
+revision: 15911413
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -20,6 +20,7 @@ tags:
 - [[1986]] – "[[The Totem Master]]" and "[[A Gift for Shodu]]" air on [[ABC Television Network|ABC]].
 - [[2000]] – [[Darth Maul (2000) 2|*Darth Maul* (2000) 2]] published.
 - [[2004]] – *[[A Hunter's Fate - Greedo's Tale (webstrip)|A Hunter's Fate: Greedo's Tale (webstrip)]]* begins release on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]].
+- [[2006]] – [[Star Wars - Das offizielle Magazin 43|*Star Wars - Das offizielle Magazin* 43]] published.[^Date-2]
 - [[2016]] – *[[The Amazing Book of Star Wars]]* published.
 - 2016 – [[Star Wars - Complete Locations (2016)|*Star Wars Complete Locations*]] 2016 edition published.
 - [[2017]] – *[[Star Wars Battlefront II]]* Beta early access period begins.
@@ -45,6 +46,7 @@ tags:
 ## Notes and references
 
 [^Marcia-Lucas-1]: [Marcia Lucas Dies: Oscar-Winning Star Wars and Return of the Jedi Editor, Dies at 80](https://www.ign.com/articles/marcia-lucas-star-wars-editor-dies-80) by Jim Vejvoda on [*IGN*](https://en.wikipedia.org/wiki/IGN) ([[May 30]], [[2026]]) ([backup link](https://web.archive.org/web/20260530011247/https://www.ign.com/articles/marcia-lucas-star-wars-editor-dies-80))
+[^Date-2]: [Das Offizielle Magazin #43](https://web.archive.org/web/20080516232213/https://www.starwars.com/community/fanclub/mag/news20061004.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20061004.html) is defunct)
 
 ## External links
 

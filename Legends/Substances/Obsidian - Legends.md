@@ -3,8 +3,8 @@ title: "Obsidian/Legends"
 aliases:
   - "Obsidian/Legends"
 source: "https://starwars.fandom.com/wiki/Obsidian/Legends"
-revision: 15783415
-archived: 2026-12-02
+revision: 15911297
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Materials and textiles]]"

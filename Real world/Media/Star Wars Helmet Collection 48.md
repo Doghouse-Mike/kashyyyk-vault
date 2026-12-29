@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Helmet Collection 48"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_48"
-revision: 15458273
-archived: 2026-12-03
+revision: 15911160
+archived: 2026-12-29
 categories:
   - "[[Category - 2016 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -20,7 +20,7 @@ tags:
 > | Editor(s) | [[Andrew Kemp]][^HC-Credits-1] |
 > | Contributor(s) | • [[Iain Lowson]] (author)[^HC-Credits-1]<br>• [[Graham Miller]] (designer)[^HC-Credits-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[August 23]], [[2016]] (France)[^France-2] |
 > | International releases | [[November 1]], [[2017]] (UK)[^Date-3] |
 > | **General information** | |
@@ -29,7 +29,7 @@ tags:
 > | Previous | [[Star Wars Helmet Collection 47\|Issue 47]] |
 > | Next | [[Star Wars Helmet Collection 49\|Issue 49]] |
 
-***Star Wars Helmet Collection* 48** is the forty-eighth issue of *[[Star Wars Helmet Collection]]*, published by [[De Agostini]]. The issue includes a 1:5 scale replica of a [[First Order TIE fighter pilot|First Order TIE Fighter Pilot's]] [[Helmet|helmet]]. It was published on [[August 23]], [[2016]] in France by the Altaya brand as issue #51 and on [[November 1]], [[2017]] in the United Kingdom.
+***Star Wars Helmet Collection* 48** is the forty-eighth issue of *[[Star Wars Helmet Collection]]*, published by [[DeAgostini|De Agostini]]. The issue includes a 1:5 scale replica of a [[First Order TIE fighter pilot|First Order TIE Fighter Pilot's]] [[Helmet|helmet]]. It was published on [[August 23]], [[2016]] in France by the Altaya brand as issue #51 and on [[November 1]], [[2017]] in the United Kingdom.
 
 ## Contents
 
@@ -48,7 +48,7 @@ tags:
 
 Characters
 
-| - [[Stass Allie]] - [[Padmé Amidala Naberrie]] - [[BB-8]] - [[Bly\|CC-5052]] "Bly" - [[Neyo\|CC-8826]] "Neyo" (Indirect mention only) - [[Poe Dameron]] - [[Dooku]] - [[Finn]] - [[Grievous]] - [[Nute Gunray]] (Picture only) - [[Rune Haako]] (Picture only) - [[Toursant Irving]] (Indirect mention only) - [[Vanver Irving]] (Indirect mention only) - [[Obi-Wan Kenobi]] - [[Cut Lawquane]] - [[Maul]] - [[Dopheld Mitaka]] - [[Unkar Plutt]] - [[Poggle the Lesser]] - [[Clyss Power]] (Mentioned on uniform only) - [[Ben Solo\|Kylo Ren]] - [[Rey Skywalker\|Rey]] - [[Sabé]] - [[Sebulba]] - [[Aayla Secura]] - [[Korr Sella]] - [[Zev Senesca]] - [[Darth Sidious]] - [[Carise Sindian]] (Indirect mention only) - [[Anakin Skywalker]]/Darth Vader - [[Luke Skywalker]] - [[Han Solo]] - [[Leia Skywalker Organa Solo]] - [[Talzin]] - [[Thanisson]] - [[Nastia Unamo]] - [[Unidentified clone lieutenant]] (Indirect mention only) - [[Quinlan Vos]] |
+| - [[Stass Allie]] - [[Padmé Amidala Naberrie]] - [[BB-8]] - [[Bly\|CC-5052]] "Bly" - [[Neyo\|CC-8826]] "Neyo" (Indirect mention only) - [[CT-3423 (2)\|CT-3423]] (Indirect mention only) - [[Poe Dameron]] - [[Dooku]] - [[Finn]] - [[Grievous]] - [[Nute Gunray]] (Picture only) - [[Rune Haako]] (Picture only) - [[Toursant Irving]] (Indirect mention only) - [[Vanver Irving]] (Indirect mention only) - [[Obi-Wan Kenobi]] - [[Cut Lawquane]] - [[Maul]] - [[Dopheld Mitaka]] - [[Unkar Plutt]] - [[Poggle the Lesser]] - [[Clyss Power]] (Mentioned on uniform only) - [[Ben Solo\|Kylo Ren]] - [[Rey Skywalker\|Rey]] - [[Sabé]] - [[Sebulba]] - [[Aayla Secura]] - [[Korr Sella]] - [[Zev Senesca]] - [[Darth Sidious]] - [[Carise Sindian]] (Indirect mention only) - [[Anakin Skywalker]]/Darth Vader - [[Luke Skywalker]] - [[Han Solo]] - [[Leia Skywalker Organa Solo]] - [[Talzin]] - [[Thanisson]] - [[Nastia Unamo]] - [[Quinlan Vos]] |
 | --- |
 
 Organisms
@@ -99,8 +99,8 @@ Miscellanea
 ## Notes and references
 
 [^HC-Credits-1]: Email from on [[July 26]], [[2025]] — Used with permission
-[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160910224729/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on September 10, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956))
-[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 48** was published on [[November 1]], [[2017]].
+[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160910224729/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on September 10, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956))
+[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 48** was published on [[November 1]], [[2017]].
 
 \
 

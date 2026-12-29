@@ -40,7 +40,7 @@ tags:
 - [[Proton torpedo launcher]]
 - [[Proton torpedo launcher - Legends|Proton torpedo launcher/Legends]]
 - [[Prototype Experimental Launcher]]
-- [[Pulverizer]]
+- [[Pulverizer - Legends|Pulverizer/Legends]]
 - [[Rocket pod]]
 - [[Termite torpedo launcher]]
 - [[Torpedo launcher]]

@@ -3,8 +3,8 @@ title: "Yomin Carr"
 aliases:
   - "Yomin"
 source: "https://starwars.fandom.com/wiki/Yomin_Carr"
-revision: 15594953
-archived: 2026-12-03
+revision: 15911820
+archived: 2026-12-29
 categories:
   - "[[Category - Domain Carr]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -39,7 +39,7 @@ tags:
 
 **Yomin Carr** was a [[Gender - Legends|male]] [[Yuuzhan Vong]] who belonged to the [[Warrior caste|warrior caste]]. Tasked as an advance agent, he was sent by the [[Praetorite Vong]] vanguard force from the [[Unknown Regions - Legends|Unknown Regions]] in preparation for the imminent [[Yuuzhan Vong War|invasion]] of [[The galaxy - Legends|the galaxy]]. [[Ooglith masquer|Masquerading]] as a [[Human - Legends|human]] male, Carr joined the research team at the [[ExGal-4]] station on [[Belkadan - Legends|Belkadan]] in [[25 ABY - Legends|25 ABY]], where a group of [[Scientist - Legends|scientists]] were searching for life outside the [[The galaxy - Legends|galaxy]]. Keeping his origins and his goals a secret from those around him, he waited for a Yuuzhan Vong [[Koros-Strohna|worldship]] that he knew would enter the galaxy at the point known as [[Vector Prime]] at a predetermined time. After it was spotted entering from the [[Intergalactic Void]], Carr convinced the others on Belkadan that it was likely no more than an [[Asteroid - Legends|asteroid]], per his orders from [[Prefect - Legends|Prefect]] [[Da'Gara]], a leader of the Praetorite Vong.
 
-However, a team of three went to investigate the occurrence from a position on [[Helska IV]] despite Carr's explanation. During their investigation, the ExGal-4 team was abducted by the Yuuzhan Vong; meanwhile, on Belkadan, Carr utilized [[Dweebit|dweebits]]—an insect-like Yuuzhan Vong lifeform—to convert the atmosphere to toxic gases. Carr also disabled communications, and while the gases killed those who ventured outside, Carr, revealing himself as an alien enemy, slaughtered the others. However, the [[Jedi Master - Legends|Jedi Masters]] [[Luke Skywalker - Legends|Luke]] and [[Mara Jade Skywalker]] arrived on the planet soon after, having received a distress signal. Following their landing on Belkadan, Jade entered into a fierce duel with Carr, eventually killing the Yuuzhan Vong warrior.
+However, a team of three went to investigate the occurrence from a position on [[Helska IV]] despite Carr's explanation. During their investigation, the ExGal-4 team was abducted by the Yuuzhan Vong; meanwhile, on Belkadan, Carr utilized [[Dweebit|dweebits]]—an insect-like Yuuzhan Vong lifeform—to convert the atmosphere to toxic gases. Carr also disabled communications, and while the gases killed those who ventured outside, Carr, revealing himself as an alien enemy, slaughtered the others. However, the [[Jedi Master - Legends|Jedi Masters]] [[Luke Skywalker - Legends|Luke]] and [[Mara Jade Skywalker]] arrived on the planet soon after, having received a distress signal. Following their landing on Belkadan, Jade entered into a [[Duel on Belkadan|fierce duel]] with Carr, eventually killing the Yuuzhan Vong warrior.
 
 ## Biography
 
@@ -95,7 +95,7 @@ Carr battles Mara Jade Skywalker on Belkadan.
 
 A short time later, the [[Jedi Master - Legends|Jedi Masters]] [[Luke Skywalker - Legends|Luke]] and [[Mara Jade Skywalker]] arrived at ExGal-4. They had received a report from the [[Jedi - Legends|Jedi]] [[Kyp Durron]] that Belkadan's communications were down, and decided to investigate. Hiding in the shadows, Carr observed the visitors, but jumped into action after seeing the [[Droid - Legends|droid]] [[R2-D2 - Legends|R2-D2]], which he saw as a perversion of life. Carr chased the [[Astromech droid - Legends|astromech]] until he ran into Jade Skywalker. Carr mocked her, and then attacked, throwing a [[Nang hul|thud bug]] at her. Jade dodged it, and shot him with her [[Blaster - Legends|blaster]]. However, his [[Vonduun Skerr Kyrric|vonduun crab armor]] easily stopped the shot, stunning the woman. Jade then drew her [[Lightsaber - Legends|lightsaber]]. Carr responded by throwing a dozen thud bugs, all of which she blocked. Though he attempted to stop her with adhesive [[Blorash jelly|blorash jelly]], hoping to stick her feet to the ground and prevent her from moving. Jade was able to cut through it, freeing her feet.[^Prime-3]
 
-She charged towards Carr, lightsaber ready. The warrior countered with his [[Amphistaff|amphistaff]], a Yuuzhan Vong melee weapon. After a brief duel, during which Carr found her to be his equal, she killed him, stabbing the warrior in the heart.[^Prime-3]
+She charged towards Carr, lightsaber ready. The warrior countered with his [[Amphistaff|amphistaff]], a Yuuzhan Vong melee weapon. In their [[Duel on Belkadan|brief duel]], she [[Shiim - Legends|wounded]] Carr in one knee, slashed at both of them and, before he could counterattack, [[Shiak|stabbed]] him through the heart. As he lay dying, Carr declared the Jedi a worthy foe.[^Prime-3]
 
 ### Legacy
 

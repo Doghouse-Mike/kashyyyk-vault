@@ -1,8 +1,8 @@
 ---
 title: "Leinil Francis Yu"
 source: "https://starwars.fandom.com/wiki/Leinil_Francis_Yu"
-revision: 15908555
-archived: 2026-12-25
+revision: 15912184
+archived: 2026-12-29
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -15,17 +15,13 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Nationality | [Filipino](https://en.wikipedia.org/wiki/Filipinos) |
 > | **Career** | |
 > | Occupation | Comic book artist |
 > | Official website | [leinilyu.com](http://www.leinilyu.com) |
 
-**Leinil Francis Yu** is a [Filipino](https://en.wikipedia.org/wiki/Filipinos) [[Star Wars comic books|comic book]] artist who provided covers for [[Dark Horse Comics]]' *[[Star Wars Tales 10]]* and *[[Star Wars Tales 15]]*.
+**Leinil Francis Yu** is a [[Star Wars comic books|comic book]] artist who provided covers for [[Dark Horse Comics]]' *[[Star Wars Tales 10]]* and *[[Star Wars Tales 15]]*.
 
 He has later drawn variant covers for two issues of the [[Star Wars Book I - Skywalker Strikes|first story arc]] of [[Marvel Comics]]' relaunched [[Star Wars (2015)|*Star Wars*]] comic series and for the [[Lando 1|first issue]] of the [[Star Wars - Lando (comic series)|*Lando*]] miniseries. Yu has also penciled [[Darth Vader Annual 1|*Darth Vader Annual* 1]] and the [[Star Wars Book IV - Rebel Jail|fourth arc]] of the *Star Wars* series.
-
-His work includes Marvel's [*Wolverine*](https://marvel.fandom.com/wiki/Wolverine_Vol_2), [*X-Men*](https://marvel.fandom.com/wiki/X-Men_Vol_2), [*Secret Invasion*](https://marvel.fandom.com/wiki/Secret_Invasion_Vol_1), and [*Ultimate Wolverine vs. Hulk*](https://marvel.fandom.com/wiki/Ultimate_Wolverine_vs._Hulk_Vol_1), as well as the [*Superior*](https://marvel.fandom.com/wiki/Superior_Vol_1) miniseries published under the [Icon Comics](https://marvel.fandom.com/wiki/Icon_Comics) imprint.
 
 ## Sources
 

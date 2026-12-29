@@ -1,12 +1,13 @@
 ---
 title: "Unidentified Codru-Ji Jedi"
 source: "https://starwars.fandom.com/wiki/Unidentified_Codru-Ji_Jedi"
-revision: 15421989
-archived: 2026-12-03
+revision: 15911611
+archived: 2026-12-29
 categories:
   - "[[Category - Codru-Ji]]"
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Males]]"
   - "[[Category - New Jedi Order members]]"
 skin_color:
   - "Fair"
@@ -21,18 +22,17 @@ tags:
 > | | |
 > |---|---|
 > | **Descriptive information** | |
-> | Species | [[Codru-Ji]][^LECG-1] |
-> | Gender | [[Gender - Legends\|Male]][^LECG-1] |
-> | Hair color | [[Color - Legends\|Brown]][^LECG-1] |
-> | Skin color | Fair[^LECG-1] |
+> | Species | [[Codru-Ji]][^Legacy-Era-1] |
+> | Hair color | [[Color - Legends\|Brown]][^Legacy-Era-1] |
+> | Skin color | Fair[^Legacy-Era-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[New Jedi Order]][^LECG-1] |
+> | Affiliation(s) | [[New Jedi Order]][^Legacy-Era-1] |
 
-A [[Gender - Legends|male]] **individual** of the [[Codru-Ji]] [[Species - Legends|species]] [[Jedi training - Legends|trained]] as a [[Jedi - Legends|Jedi]] in the [[New Jedi Order]] sometime after the [[Standard year - Legends|year]] [[40 ABY - Legends|40 ABY]]. The four-[[Limb - Legends|armed]] man had fair skin and long, [[Color - Legends|brown]] hair that he wore loose. On one occasion, the man was cornered by a [[BL-39 interrogator droid]], but he fought back wielding a white-bladed [[Shoto lightsaber - Legends|lightsaber shoto]] in each of his upper hands.[^LECG-1]
+A [[Codru-Ji]] **Jedi** with fair skin and [[Color - Legends|brown]] [[Hair - Legends|hair]] served the [[New Jedi Order]].[^Legacy-Era-1] At some point after [[19 ABY - Legends|19 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] was cornered by a [[BL-39 interrogator droid]] while wielding a white-bladed [[Shoto lightsaber - Legends|lightsaber shoto]] in each of their two upper [[Limb - Legends|hands]]. During the encounter, they wore brown [[Jedi apparel - Legends|Jedi robes]] and brown [[Boot - Legends|boots]]. As a [[Jedi training - Legends|trained]] Jedi, the Codru-Ji indiviudal was [[Force-sensitive - Legends|force sensitive]].[^Legacy-Era-1]
 
 ## Behind the scenes
 
-This individual was created for the *[[Legacy Era Campaign Guide]]*, a sourcebook for the [[Wizards of the Coast]] *[[Star Wars Roleplaying Game]]*, but he went unnamed in the sourcebook, receiving only an illustration and mention in its accompanying caption.
+This [[Codru-Ji]] was mentioned in *[[Legacy Era Campaign Guide]]*, *[[Star Wars Roleplaying Game]]* source book published by [[Wizards of the Coast]] in [[2009]].[^Legacy-Era-1]
 
 ## Sources
 
@@ -40,4 +40,5 @@ This individual was created for the *[[Legacy Era Campaign Guide]]*, a sourceboo
 
 ## Notes and references
 
-[^LECG-1]: *[[Legacy Era Campaign Guide]]*
+[^Legacy-Era-1]: *[[Legacy Era Campaign Guide]]*
+[^Date-2]: The *[[Legacy Era Campaign Guide]]* depicts the [[Codru-Ji]] [[Jedi - Legends|Jedi]] facing a [[BL-39 interrogator droid]], which the source book also states was introduced following the [[Galactic Civil War - Legends|Galactic Civil War]]. Since the *[[The Essential Atlas]]* dates the end of the war to [[19 ABY - Legends|19 ABY]], the Jedi must have face the [[Droid - Legends|droid]] at some point after that date.

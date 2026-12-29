@@ -1,8 +1,8 @@
 ---
 title: "Tolgroat"
 source: "https://starwars.fandom.com/wiki/Tolgroat"
-revision: 15687171
-archived: 2026-12-03
+revision: 15912748
+archived: 2026-12-29
 categories:
   - "[[Category - Non-canon articles]]"
   - "[[Category - Sentient species]]"
@@ -27,9 +27,9 @@ tags:
 > | Eye color | Yellow-orange[^Mother-1] |
 > | Distinctions | Multiple head appendages[^Mother-1] |
 
-**Togroats**[^FilmFocus-2] were a [[Sentience|sentient]] [[Species|species]] that could be found in [[The galaxy|the galaxy]]. They had [[Color|blue]] skin with darker blue spots and multiple appendages stemming from their head that faded into white on the ends.[^Mother-1] Togroat's [[Eye|eyes]] were yellow-orange and they had dark blue [[Hair|eyebrows]]. They also had three [[Limb|fingers]] on each hand and had no toes.[^FilmFocus-2]
+**Tolgroats**[^FilmFocus-2] were a [[Sentience|sentient]] [[Species|species]] that could be found in [[The galaxy|the galaxy]]. They had [[Color|blue]] skin with darker blue spots and multiple appendages stemming from their head that faded into white on the ends.[^Mother-1] Tolgroat's [[Eye|eyes]] were yellow-orange and they had dark blue [[Hair|eyebrows]]. They also had three [[Limb|fingers]] on each hand and had no toes.[^FilmFocus-2]
 
-One Togroat was present on[^Mother-1] the [[Planet|planet]][^Chandrila-3] [[Chandrila]] on the [[Local day|day]] of the [[Hanna City Flight Academy]] [[End-of-year family race|end-of-year family race]][^Mother-1] at some point between [[8 ABY]] and [[34 ABY]].[^Date-4] Shortly before the race began, they wore white and red [[Clothing|clothes]] and a tan [[Hat|hat]] with [[Goggles|goggles]]. They worked at a [[Unidentified stall (Luke Skywalker)|stall]] selling[^Mother-1] items touched by[^ConceptGuide-5] the [[Jedi]][^CGSWG-6] [[Luke Skywalker]].[^ConceptGuide-5]
+One Tolgroat was present on[^Mother-1] the [[Planet|planet]][^Chandrila-3] [[Chandrila]] on the [[Local day|day]] of the [[Hanna City Flight Academy]] [[End-of-year family race|end-of-year family race]][^Mother-1] at some point between [[8 ABY]] and [[34 ABY]].[^Date-4] Shortly before the race began, they wore white and red [[Clothing|clothes]] and a tan [[Hat|hat]] with [[Goggles|goggles]]. They worked at a [[Unidentified stall (Luke Skywalker)|stall]] selling[^Mother-1] items touched by[^ConceptGuide-5] the [[Jedi]][^CGSWG-6] [[Luke Skywalker]].[^ConceptGuide-5]
 
 ## Behind the scenes
 

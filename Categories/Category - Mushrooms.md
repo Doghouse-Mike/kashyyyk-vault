@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Balo mushroom]]
 - [[Balo mushroom - Legends|Balo mushroom/Legends]]
@@ -49,3 +49,4 @@ In other languages
 - [[Vaporator mushroom - Legends|Vaporator mushroom/Legends]]
 - [[Vorzydiak mushroom]]
 - [[Water mushroom]]
+- [[Xabar]]

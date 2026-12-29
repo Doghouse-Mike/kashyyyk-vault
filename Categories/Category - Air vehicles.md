@@ -37,7 +37,7 @@ Individual air vehicles. For classes and models, see [[Category - Air vehicle mo
 - [[Lillia]]
 - [[Minnow Hawk]]
 - [[OB-CPO]]
-- [[Para-wing glider - Canon|Para-wing glider/Canon]]
+- [[Para-wing glider (2)|Para-wing glider]]
 - [[Unidentified maintenance wagon]]
 - [[Unidentified transport (Siroc's rival)]]
 - [[Unidentified transport (Siroc)]]

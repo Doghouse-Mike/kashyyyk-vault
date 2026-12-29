@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (106)
 
 - [[Anti-matter particle]]
 - [[Automatic grabber]]
@@ -93,6 +93,7 @@ In other languages
 - [[Particle array gun]]
 - [[Phaser]]
 - [[Plasm Resource]]
+- [[Pulverizer (2)|Pulverizer]]
 - [[Repulsor gun]]
 - [[Restraining bolt-override signal]]
 - [[Rythani Products prototype]]
@@ -113,6 +114,7 @@ In other languages
 - [[Sunstar-imbued cannon]]
 - [[Superweapon]]
 - [[Superweapon - Legends|Superweapon/Legends]]
+- [[Tantel pulverizer]]
 - [[Tharan Cedrax's weapon prototype]]
 - [[The Spike (weapon)]]
 - [[Thermal flechette]]

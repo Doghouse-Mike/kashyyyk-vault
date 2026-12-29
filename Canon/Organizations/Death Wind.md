@@ -1,8 +1,8 @@
 ---
 title: "Death Wind"
 source: "https://starwars.fandom.com/wiki/Death_Wind"
-revision: 15533814
-archived: 2026-12-02
+revision: 15911300
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Terrorist groups]]"
@@ -34,7 +34,7 @@ The Death Wind established an outpost in the ruins of an ancient [[Sith]] [[Ando
 
 Three months after the attack on Minntooine, the Republic discovered the Death Wind's location and secretly sent [[Obi-Wan Kenobi]] and [[Anakin Skywalker]] to eliminate Mekedrix. Near the ruins of the Sith Temple, they were confronted by concealed members of the Death Wind, who confiscated their [[Lightsaber|lightsabers]]. Inside the Temple, the two confronted Mekedrix, who now wielded a sword made from the bones of a clone trooper.[^Obi-Wan-4-1]
 
-Obi-Wan asked Mekedrix to surrender and come with them, but Mekedrix did not believe he committed any crimes. He explained that he showed the people he killed "the truth", explaining that death was the ultimate goal of existence and that the clones, the Confederacy, and the Jedi ultimately all served death. However, Obi-Wan countered that it is life that gives the universe meaning and reminded Mekedrix of his friends and the beauty of sunrise on his homeplanet. Apparently angered, Mekedrix attacked Obi-Wan, who closed his eyes and accepted his fate. However, Anakin retrieved [[Skywalker lightsaber|his lightsaber]] using the [[The Force|Force]] and impaled Mekedrix. With his last breath, Mekedrix apologized, saying that it seemed like the quickest way back to the sunrise.[^Obi-Wan-4-1]
+Obi-Wan asked Mekedrix to surrender and come with them, but Mekedrix did not believe he committed any crimes. He explained that he showed the people he killed "the truth," explaining that death was the ultimate goal of existence and that the clones, the Confederacy, and the Jedi ultimately all served death. However, Obi-Wan countered that it was life that gave the universe meaning and reminded Mekedrix of his friends and the beauty of sunrise on his home planet. Apparently angered, Mekedrix attacked Obi-Wan, who closed his eyes and accepted his fate. However, Anakin retrieved [[Skywalker lightsaber|his lightsaber]] using the [[The Force|Force]] and impaled Mekedrix. With his last breath, Mekedrix apologized, saying that it seemed like the quickest way back to the sunrise.[^Obi-Wan-4-1]
 
 ## Appearances
 

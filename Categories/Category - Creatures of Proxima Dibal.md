@@ -18,5 +18,5 @@ Creatures native to [[Proxima Dibal]].
 
 ## Pages in this category (2)
 
-- [[Dinko (creature)]]
+- [[Dinko (creature) - Legends|Dinko (creature)/Legends]]
 - [[Song serpent]]

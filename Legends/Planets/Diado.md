@@ -1,8 +1,8 @@
 ---
 title: "Diado"
 source: "https://starwars.fandom.com/wiki/Diado"
-revision: 15670527
-archived: 2026-12-02
+revision: 15911574
+archived: 2026-12-29
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Ice planets]]"
@@ -85,6 +85,9 @@ At the end of the war, Diado was still under [[Separatist holdouts - Legends|Sep
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Clone Wars Campaign Guide]]*
 - *[[The Essential Atlas]]*

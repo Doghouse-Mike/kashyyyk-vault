@@ -4,8 +4,8 @@ aliases:
   - "Canto Bight racetrack"
   - "Canto Casino"
 source: "https://starwars.fandom.com/wiki/Canto_Casino_and_Racetrack"
-revision: 15871264
-archived: 2026-12-02
+revision: 15911576
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cantonica locations]]"
@@ -34,12 +34,12 @@ The **Canto Casino and Racetrack**, also known simply as the **Canto Casino**, w
 
 ## History
 
-![Rose and Finn entered to casino to find the Master Codebreaker.|250](https://static.wikia.nocookie.net/starwars/images/5/5c/Rose_Finn_Canto_Bight_Empire_Magazine.jpg/revision/latest/scale-to-width-down/800)
+![Rose and Finn entered the casino to find the Master Codebreaker.|250](https://static.wikia.nocookie.net/starwars/images/5/5c/Rose_Finn_Canto_Bight_Empire_Magazine.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Rose and Finn entered to casino to find the Master Codebreaker.
+> Rose and Finn entered the casino to find the Master Codebreaker.
 
-Rose and Finn entered to casino to find the Master Codebreaker.
+Rose and Finn entered the casino to find the Master Codebreaker.
 
 In [[34 ABY]], during their search for [[Maz Kanata]]'s associate [[Master Codebreaker]] in their attempt to help the [[Resistance]] to escape from the [[First Order]]'s clutches, [[Finn]], [[Rose Tico]], and [[BB-8]] [[Mission to Canto Bight|traveled]] to the Canto Casino at [[Canto Bight]], which was located near the Canto Bight [[Racetrack|racetrack]], where they witnessed a [[Fathier racing|fathier race]]. Although they were incapacitated with [[Stun|stun]] blasts by the [[Canto Bight Police Department]] and hauled off to the [[Canto Bight police headquarters]], Finn and Rose managed to escape from the jail to the racetrack thanks to the help of [[DJ]] and BB-8.[^Episode-VIII-1]
 
@@ -74,7 +74,8 @@ Once at the racetrack, Finn and Tico went to hide from the police and started to
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Canto-Casino)
-- [español](https://starwars.fandom.com/es/wiki/Casino_Canto)
+- [español](https://starwars.fandom.com/es/wiki/Casino_y_Circuito_de_Canto)
 - [français](https://starwars.fandom.com/fr/wiki/Casino_Canto)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%90%E1%83%9C%E1%83%A2%E1%83%9D%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%98%E1%83%9C%E1%83%94_%E1%83%93%E1%83%90_%E1%83%98%E1%83%9E%E1%83%9D%E1%83%93%E1%83%A0%E1%83%9D%E1%83%9B%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%83%B3%E3%83%88%E3%83%BB%E3%82%AB%E3%82%B8%E3%83%8E%E5%8F%8A%E3%81%B3%E3%83%AC%E3%83%BC%E3%82%B9%E5%A0%B4)
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%B0%D0%BD%D1%82%D0%BE-%D0%BA%D0%B0%D0%B7%D0%B8%D0%BD%D0%BE)

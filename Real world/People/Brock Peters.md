@@ -1,8 +1,8 @@
 ---
 title: "Brock Peters"
 source: "https://starwars.fandom.com/wiki/Brock_Peters"
-revision: 15895857
-archived: 2026-12-21
+revision: 15911474
+archived: 2026-12-29
 categories:
   - "[[Category - Actors who have portrayed Anakin Skywalker]]"
   - "[[Category - Deceased actors]]"

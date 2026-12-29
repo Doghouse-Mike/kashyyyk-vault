@@ -1,8 +1,8 @@
 ---
 title: "Ebra"
 source: "https://starwars.fandom.com/wiki/Ebra"
-revision: 15765751
-archived: 2026-12-02
+revision: 15912025
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Kesh sector locations]]"
@@ -119,7 +119,7 @@ At some point during the occupation of Ebra, the Rull clan of Ebranites carried 
 
 ### Ebra and the Rebellion
 
-Soon after their enslavement, Tar'ak led her sisters in a daring escape. The Ebranites captured an Imperial [[Pilot - Legends|pilot]] and forced him to transport them off Ebra. In a nearby system, the group was captured by a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Starship - Legends|starship]]. The Ebranite sisters joined the Alliance, eventually becoming a part of the elite Rebel unit known as the [[Scandium Team]].[^Journal11-5] At some point, Ebra was mentioned in a personal addendum by Rebel [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]] on a datapage of the *[[Cracken's Rebel Field Guide]]* detailing the [[Repulsorlift - Legends|repulsorlift]]-augmented [[R-444 Imperial Sky Swooper]] [[Para-wing glider|para-wing glider]].[^CRFG-8]
+Soon after their enslavement, Tar'ak led her sisters in a daring escape. The Ebranites captured an Imperial [[Pilot - Legends|pilot]] and forced him to transport them off Ebra. In a nearby system, the group was captured by a [[Alliance to Restore the Republic - Legends|Rebel Alliance]] [[Starship - Legends|starship]]. The Ebranite sisters joined the Alliance, eventually becoming a part of the elite Rebel unit known as the [[Scandium Team]].[^Journal11-5] At some point, Ebra was mentioned in a personal addendum by Rebel [[General - Legends|General]] [[Airen Cracken - Legends|Airen Cracken]] on a datapage of the *[[Cracken's Rebel Field Guide]]* detailing the [[Repulsorlift - Legends|repulsorlift]]-augmented [[R-444 Imperial Sky Swooper]] [[Para-wing glider - Legends|para-wing glider]].[^CRFG-8]
 
 **This section of the article assumes completion of a [[Roleplaying game|roleplaying game]] adventure seed or suggestion.**
 

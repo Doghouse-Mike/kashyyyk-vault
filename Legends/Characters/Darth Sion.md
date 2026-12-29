@@ -8,8 +8,8 @@ aliases:
   - "Lord of Pain"
   - "Sith Lord of Pain"
 source: "https://starwars.fandom.com/wiki/Darth_Sion"
-revision: 15901550
-archived: 2026-12-21
+revision: 15911651
+archived: 2026-12-29
 categories:
   - "[[Category - Dark Lords of the Sith]]"
   - "[[Category - Darths]]"
@@ -308,6 +308,7 @@ In the game's ending on Malachor V, Meetra Surik's companions were originally to
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Heritage of the Sith]]" — [[Star Wars Insider 88|*Star Wars Insider* 88]]
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - *[[Star Wars Roleplaying Game Saga Edition Core Rulebook]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[Threats of the Galaxy]]* (Picture only)

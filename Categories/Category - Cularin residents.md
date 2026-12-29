@@ -19,12 +19,13 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (208)
+## Pages in this category (215)
 
 - [[3B-IR]]
 - [[Adran Blake]]
 - [[Aervis Wint]]
 - [[Alina Impeveri]]
+- [[Amaya]]
 - [[Amin Galingal]]
 - [[Andi Dae]]
 - [[Anistia Qu]]
@@ -111,6 +112,7 @@ In other languages
 - [[Kim Klib]]
 - [[Kimania]]
 - [[King Kilassin]]
+- [[Kip (Human)]]
 - [[Kirasha]]
 - [[Klallor]]
 - [[Klide]]
@@ -152,6 +154,7 @@ In other languages
 - [[Na'Ilia]]
 - [[Naelora]]
 - [[Naiver Rekcus]]
+- [[Nance]]
 - [[Narask]]
 - [[Narl Gorjax]]
 - [[Native4all]]
@@ -164,6 +167,7 @@ In other languages
 - [[Noelle]]
 - [[Nyrkar]]
 - [[Ooorlak]]
+- [[Oosk]]
 - [[Orla Defra]]
 - [[Ortin]]
 - [[Percival Vale]]
@@ -192,6 +196,7 @@ In other languages
 - [[Slice (Tarasin)]]
 - [[Slillek]]
 - [[Sossk]]
+- [[Suki]]
 - [[Surracca]]
 - [[Ta'Mara]]
 - [[Ta'Shal]]
@@ -209,7 +214,9 @@ In other languages
 - [[Unidentified Wyrd second-in-command]]
 - [[Vad Kirn]]
 - [[Val-Aruun]]
+- [[Vanster Enan]]
 - [[Varas Hoorst]]
+- [[Varoca]]
 - [[Vel-Kan]]
 - [[Velin Wir]]
 - [[Vellna]]

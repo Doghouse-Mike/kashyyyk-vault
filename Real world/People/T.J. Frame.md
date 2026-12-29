@@ -3,8 +3,8 @@ title: "T.J. Frame"
 aliases:
   - "TJ Frame"
 source: "https://starwars.fandom.com/wiki/T.J._Frame"
-revision: 14640797
-archived: 2026-12-03
+revision: 15912563
+archived: 2026-12-29
 categories:
   - "[[Category - Concept artists]]"
   - "[[Category - Star Wars game developers]]"
@@ -43,4 +43,5 @@ tags:
 
 ## External links
 
+- **T.J. Frame** ([@tjframe](https://www.artstation.com/tjframe)) on [ArtStation](https://www.artstation.com) (*[backup link](https://web.archive.org/web/20210503055258/https://www.artstation.com/tjframe)*)
 - [T.J. Frame](https://www.mobygames.com/person/8108/t-j-frame) on [MobyGames](https://en.wikipedia.org/wiki/MobyGames)

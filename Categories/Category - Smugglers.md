@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (947)
+## Pages in this category (948)
 
 - [['Shady' Pers|"Shady" Pers]]
 - [[Aabatar]]
@@ -662,6 +662,7 @@ In other languages
 - [[Remy (smuggler)]]
 - [[Renna Strego]]
 - [[Reom]]
+- [[Revan Adara]]
 - [[Rewinda Briil]]
 - [[Reymet Autem]]
 - [[Rezzo]]

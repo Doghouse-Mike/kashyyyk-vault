@@ -3,8 +3,8 @@ title: "Star Wars: 1,000 Collectibles"
 aliases:
   - "Star Wars: 1,000 Collectibles"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_1,000_Collectibles"
-revision: 15400743
-archived: 2026-12-03
+revision: 15911462
+archived: 2026-12-29
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"
@@ -19,13 +19,13 @@ tags:
 > | | |
 > |---|---|
 > | **Attribution information** | |
-> | Author(s) | [[Stephen J. Sansweet]] |
+> | Author(s) | • [[Stephen J. Sansweet]][^Sansweet-1]<br>• Anne Neumann[^Sansweet-1] |
 > | **Publication information** | |
-> | Publisher | [[Abrams Books]] |
-> | Release date | [[October 1]], [[2009]][^SW-com-1] |
+> | Publisher | [[Abrams Books]][^Sansweet-1] |
+> | Release date | [[October 1]], [[2009]][^SW-com-2] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9780810972919 |
 
-This is a book containing memorabilia, toys, and costumes from the Star Wars universe, published in [[October]], [[2009]] by [[Abrams Books]].
+***Star Wars: 1,000 Collectibles*** is a book containing memorabilia, toys, and costumes from the Star Wars universe, published on [[October 1]], [[2009]] by [[Abrams Books]]. It features 1,000 pieces from author [[Stephen J. Sansweet]]'s personal collectibles museum, [[Rancho Obi-Wan]], and was co-authored by the museum's resident collection manager Anne Neumann.[^Sansweet-1]
 
 ## Sources
 
@@ -34,4 +34,5 @@ This is a book containing memorabilia, toys, and costumes from the Star Wars uni
 
 ## Notes and references
 
-[^SW-com-1]: [*1,000 Collectibles*: Full Cover Preview](https://web.archive.org/web/20090617042348/https://www.starwars.com/vault/books/20090528.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/20090528.html) is defunct)
+[^Sansweet-1]: [Steve Sansweet Talks *1,000 Collectibles*](https://web.archive.org/web/20091001204112/https://www.starwars.com/vault/books/news20090928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20090928.html) is defunct)
+[^SW-com-2]: [*1,000 Collectibles*: Full Cover Preview](https://web.archive.org/web/20090617042348/https://www.starwars.com/vault/books/20090528.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/20090528.html) is defunct)

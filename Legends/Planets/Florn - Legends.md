@@ -5,8 +5,8 @@ aliases:
   - "Florn (planet)"
   - "Tinatorn"
 source: "https://starwars.fandom.com/wiki/Florn/Legends"
-revision: 15909892
-archived: 2026-12-27
+revision: 15911520
+archived: 2026-12-29
 categories:
   - "[[Category - Darth Revan's Sith Empire planets]]"
   - "[[Category - Jungle planets]]"
@@ -91,7 +91,7 @@ The planet was located in the [[Outer Rim Territories - Legends|Outer Rim]]. The
    [[Star Wars - The Power of the Force (1995 toy line)|*Star Wars: The Power of the Force* (1995)]] (Pack: [Lak Sivrak](https://www.rebelscum.com/POTF2laksivrak.asp))  ([backup link](https://web.archive.org/web/20190926185239/https://www.rebelscum.com/POTF2laksivrak.asp))
 - [[The Official Star Wars Fact File 22|*The Official Star Wars Fact File* 22]] CAN 1-6: Mos Eisley Cantina Characters
 - [[Cantina Roll-Call - Shedding Light on Some Alien Aliases|Cantina Roll-Call: Shedding Light on Some Alien Aliases]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20060529045036/https://www.starwars.com/episode-iv/bts/article/f20030502/index.html)) ([original site](https://www.starwars.com/episode-iv/bts/article/f20030502/index.html) is defunct)
-- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures, and Droids]]
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 - *[[The New Essential Guide to Alien Species]]* (First pictured)
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[Star Wars - The Legacy Collection|Star Wars: The Legacy Collection]]* (Pack: [#37: Trinto Duaba & Dice Ibegon](https://www.rebelscum.com/TLC37trintodice.asp))  ([backup link](https://web.archive.org/web/20190906171731/https://www.rebelscum.com/TLC37trintodice.asp))

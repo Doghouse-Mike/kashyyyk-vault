@@ -3,8 +3,8 @@ title: "ANT-621 droid"
 aliases:
   - "Ant droid"
 source: "https://starwars.fandom.com/wiki/ANT-621_droid"
-revision: 15824364
-archived: 2026-12-02
+revision: 15912804
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Construction droid models]]"

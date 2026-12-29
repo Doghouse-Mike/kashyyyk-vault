@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (77)
+## Pages in this category (78)
 
 - [[Abiss Sol'oras]]
 - [[Aida Forte]]
@@ -59,6 +59,7 @@ In other languages
 - [[Kenrik Fost]]
 - [[Klaatu]]
 - [[Klaatu - Legends|Klaatu/Legends]]
+- [[Kronst]]
 - [[Linjak Mosa]]
 - [[M'sadaar]]
 - [[Mavikk Jumka]]

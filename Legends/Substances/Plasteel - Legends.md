@@ -6,8 +6,8 @@ aliases:
   - "Plasteel shell"
   - "Plasti-steel"
 source: "https://starwars.fandom.com/wiki/Plasteel/Legends"
-revision: 15787316
-archived: 2026-12-02
+revision: 15911295
+archived: 2026-12-29
 categories:
   - "[[Category - Compounds]]"
   - "[[Category - Legends articles]]"

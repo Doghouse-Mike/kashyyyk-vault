@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (40)
 
 - [[AG - 1 Mk III targeting goggles|AG/1 Mk III targeting goggles]]
 - [[AG - L Mk. III targeting goggles|AG/L Mk. III targeting goggles]]
@@ -39,6 +39,7 @@ In other languages
 - [[Heatspex]]
 - [[Holovision goggles]]
 - [[Infrared goggles]]
+- [[Macrospecs]]
 - [[Magnifying goggles]]
 - [[Magnigoggles]]
 - [[Micro-magnifying goggles]]

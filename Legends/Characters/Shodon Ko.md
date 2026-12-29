@@ -1,8 +1,8 @@
 ---
 title: "Shodon Ko"
 source: "https://starwars.fandom.com/wiki/Shodon_Ko"
-revision: 15635187
-archived: 2026-12-03
+revision: 15911807
+archived: 2026-12-29
 categories:
   - "[[Category - Bureaucrats]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -55,6 +55,10 @@ Shodon Ko was first mentioned in the [[Tales of the Jedi – The Golden Age of t
 ## Appearances
 
 - [[Tales of the Jedi – The Golden Age of the Sith 1|*Tales of the Jedi – The Golden Age of the Sith* 1]] (First mentioned)
+
+## Sources
+
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Kahorr, Ssk") (Indirect mention only)
 
 ## Notes and references
 

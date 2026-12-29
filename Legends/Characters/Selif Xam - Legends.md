@@ -4,8 +4,8 @@ aliases:
   - "Selif Xam/Legends"
   - "Xam"
 source: "https://starwars.fandom.com/wiki/Selif_Xam/Legends"
-revision: 15190488
-archived: 2026-12-03
+revision: 15912182
+archived: 2026-12-29
 categories:
   - "[[Category - Healers and doctors]]"
   - "[[Category - Kallidahin]]"
@@ -36,6 +36,7 @@ tags:
 ## Sources
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First mentioned)
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 

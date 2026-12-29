@@ -3,8 +3,8 @@ title: "Comm card"
 aliases:
   - "Com card"
 source: "https://starwars.fandom.com/wiki/Comm_card"
-revision: 15907461
-archived: 2026-12-25
+revision: 15911144
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications]]"
@@ -24,7 +24,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | Emergency communication[^Catalyst-1] |
 
-A **Comm card** was a small communications device. [[Saw Gerrera]] gave the [[Erso family]] a [[Saw Gerrera's comm card|Comm card]] before they left to go into hiding on the [[Planet|planet]] [[Lah'mu]].[^Catalyst-1]
+A **comm card** was a small communications device. [[Saw Gerrera]] gave the [[Erso family]] a [[Saw Gerrera's comm card|Comm card]] before they left to go into hiding on the [[Planet|planet]] [[Lah'mu]].[^Catalyst-1]
 
 ## Appearances
 

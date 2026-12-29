@@ -4,8 +4,8 @@ aliases:
   - "Asylum Station"
   - "Crseih Research Station"
 source: "https://starwars.fandom.com/wiki/Crseih_Station"
-revision: 15909585
-archived: 2026-12-27
+revision: 15911526
+archived: 2026-12-29
 categories:
   - "[[Category - Asteroid bases]]"
   - "[[Category - Empire Reborn astronomical objects]]"
@@ -16,7 +16,9 @@ categories:
   - "[[Category - Pakuuni sector locations]]"
   - "[[Category - Planetoids in the Outer Rim Territories]]"
   - "[[Category - Planetoids in the Slice]]"
+  - "[[Category - Prison astronomical objects]]"
   - "[[Category - Prison stations]]"
+  - "[[Category - Slavery worlds]]"
   - "[[Category - Space stations in the Outer Rim Territories]]"
   - "[[Category - Space stations in the Slice]]"
 region:
@@ -58,7 +60,7 @@ tags:
 > | Affiliation | [[Empire Reborn]] |
 > | Present for battles/events | [[Confrontation on Crseih Station]] |
 
-**Crseih Station** was an [[Outer Rim Territories - Legends|Outer Rim]] [[Asteroid - Legends|asteroid]] [[Prison - Legends|prison]] of the [[Galactic Empire - Legends|Galactic Empire]], also known as **Crseih Research Station**, **Crseih**, **Asylum Station**, and **Asylum**. It was run by [[Procurator of Justice]] [[Hethrir]], who used it as a research center for experiments that tested the limits of [[Realspace - Legends|realspace]], [[Hyperspace - Legends|hyperspace]], and [[Otherspace|otherspace]].
+**Crseih Station** was an artificial [[Outer Rim Territories - Legends|Outer Rim]] [[Planetoid - Legends|planetoid]] [[Prison - Legends|prison]] of the [[Galactic Empire - Legends|Galactic Empire]], also known as **Crseih Research Station**, **Crseih**, **Asylum Station**, and **Asylum**. It was run by [[Procurator of Justice]] [[Hethrir]], who used it as a research center for experiments that tested the limits of [[Realspace - Legends|realspace]], [[Hyperspace - Legends|hyperspace]], and [[Otherspace|otherspace]].
 
 ## Construction
 

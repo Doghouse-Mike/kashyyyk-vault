@@ -4,8 +4,8 @@ aliases:
   - "Malgus"
   - "Veradun"
 source: "https://starwars.fandom.com/wiki/Darth_Malgus"
-revision: 15900744
-archived: 2026-12-21
+revision: 15911747
+archived: 2026-12-29
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Dark Councilors]]"
@@ -501,7 +501,7 @@ At an unknown base, Malgus and Shae's team interrogate several Hidden Chain sold
 > ―Darth Malgus
 >
 
-The battle began when the Galactic Republic and Mandalorian Trat'ade fleets exited hyperspace above [[Khar Shian]] and immediately engaged the Hidden Chain fleet, with the Republic opening fire first followed by the Mandalorians. As space combat erupted around the moon and capital ships clashed, a strike team infiltrated the surface on a captured Hidden Chain Scorpion-class Intercept Shuttle alongside Mandalorian shuttles—two of which were destroyed by the [[Naga Sadow's fortress]]'s energy shields while the authorized shuttle slipped through, sparking clashes on the ground and opening the assault on the fortress.
+The battle began when the Galactic Republic and Mandalorian Trat'ade fleets exited hyperspace above [[Khar Shian]] and immediately engaged the Hidden Chain fleet, with the Republic opening fire first followed by the Mandalorians. As space combat erupted around the moon and capital ships clashed, a strike team infiltrated the surface on a captured Hidden Chain Scorpion-class Intercept Shuttle alongside Mandalorian shuttles—two of which were destroyed by the [[Naga Sadow's fortress]]'s energy shields while the authorized shuttle slipped through, sparking clashes on the ground and opening the assault on the fortress.[^Into-the-Shadows-46]
 
 ![Malgus abandons Shae and her cause|250](https://static.wikia.nocookie.net/starwars/images/3/33/Malgus_abandons_Shae.jpg/revision/latest/scale-to-width-down/800)
 
@@ -714,7 +714,7 @@ After his demise in the original game,[^False-Emperor-12] Darth Malgus was thoug
 
 | [^Holonet-1]: [Darth Malgus](https://web.archive.org/web/20110109103053/http://www.swtor.com/info/holonet/biographies/darth-malgus) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](http://www.swtor.com/info/holonet/biographies/darth-malgus) is defunct)
 [^Encyclopedia-2]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
-[^Date-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
+[^Date-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Main story events released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
 [^Galaxy-in-Chaos-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]
 [^Deceived-Book-5]: *[[The Old Republic - Deceived|The Old Republic: Deceived]]*
 [^lifesize-6]: ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest) [[Sideshow Collectibles|Life-Size Figures]] (Pack: [Darth Malgus](https://www.sideshow.com/collectibles/star-wars-darth-malgus-sideshow-collectibles-400109))  ([backup link](https://web.archive.org/web/20200515102205/https://www.sideshow.com/collectibles/star-wars-darth-malgus-sideshow-collectibles-400109))

@@ -3,10 +3,10 @@ title: "Category:Articles undergoing major edits"
 aliases:
   - "Category:Articles undergoing major edits"
 source: "https://starwars.fandom.com/wiki/Category:Articles_undergoing_major_edits"
-revision: 15526431
-archived: 2026-12-21
+revision: 15912542
+archived: 2026-12-29
 categories:
-  - "[[Category - Tracking maintenance categories]]"
+  - "[[Category - Tracking maintenance categories - Empty]]"
 tags:
   - fandom/starwars
 ---
@@ -23,5 +23,3 @@ If nothing is seen (excluding "Wookieepedia:Template messages/Maintenance"), it 
 
 | Topic | Last edit | Last author |
 | --- | --- | --- |
-| [Eleventh Brother](https://starwars.fandom.com/wiki/Eleventh_Brother?t=20261220164209) | 16:42, 20 December 2026 | NBDani |
-| [Ula Ribeiro](https://starwars.fandom.com/wiki/Ula_Ribeiro?t=20261219212118) | 21:21, 19 December 2026 | Panther436 |

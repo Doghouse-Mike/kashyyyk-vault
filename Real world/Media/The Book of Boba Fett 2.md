@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 2"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_2"
-revision: 15874412
-archived: 2026-12-03
+revision: 15912249
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -122,7 +122,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[City]] - [[Clothing]] - [[Desert]] - [[Gotra]] - [[Steel]]   - [[Beskar]] - [[Syndicate]] |
+| - [[City]] - [[Clothing]] - [[Desert]] - [[Gotra]] - [[Plasma]] - [[Steel]]   - [[Beskar]] - [[Syndicate]] |
 | --- |
 
 ## Notes and references

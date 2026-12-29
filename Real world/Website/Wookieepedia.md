@@ -17,8 +17,8 @@ aliases:
   - "Wookipedian"
   - "Www.Wookieepedia.com"
 source: "https://starwars.fandom.com/wiki/Wookieepedia"
-revision: 15893460
-archived: 2026-12-21
+revision: 15911850
+archived: 2026-12-29
 categories:
   - "[[Category - Move protected pages]]"
   - "[[Category - Online reference databases]]"
@@ -45,7 +45,7 @@ tags:
 > | Maintained by | Wookieepedians |
 > | Launched | [[March 4]], [[2005]] |
 > | Current status | Active |
-> | Article count | 229,799 |
+> | Article count | 229,990 |
 
 > "*Wookieepedia is a lavish and stunning homage to the* Star Wars *pop cultural phenomenon. Thanks to its professional appearance, the scope of its content, the quality of its writers and diligence of its administrators, Wookieepedia has become a valuable resource to fans both casual and obsessive, as well as to* Star Wars *authors. It's becoming the new nexus for everyone who wants to know as much as Yoda about that galaxy far, far away.*"
 >
@@ -503,13 +503,13 @@ From 2005 to 2008, several Wookieepedians contributed to *Star Wars* canon via t
 
 Wookieepedia's growth from March 2005 to October 2026
 
-There are 229,799 articles on Wookieepedia, and of these, 835 are considered Featured articles (0.35% of the total), 3,841 Good articles (1.612%), and 10,351 Comprehensive articles (4.344%). All status articles combined make up 6.5% of the total number of articles. There are 466 active users, that is, users who have performed any action in the last 30 days.[^Statistics-184]
+There are 229,990 articles on Wookieepedia, and of these, 834 are considered Featured articles (0.35% of the total), 3,845 Good articles (1.612%), and 10,377 Comprehensive articles (4.351%). All status articles combined make up 6.5% of the total number of articles. There are 455 active users, that is, users who have performed any action in the last 30 days.[^Statistics-184]
 
 As of September 2021, according to [Alexa Internet](https://en.wikipedia.org/wiki/Alexa_Internet), Fandom's three-month global Alexa traffic rank was 80.[^Alexa1-185] In April 2014, 1.84% of all Fandom visitors accessed the Wookieepedia subdomain.[^alexa-186] It is the ninth largest Fandom-hosted wiki in terms of article count as of October 2026.[^bigwikis-187]
 
 ### Growth
 
-Wookieepedia has grown quickly from its start in March 2005 to present to reach 229,799 articles. One relatively large spike in contributions occurred in August 2005, after the release of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^Stats-17] Wookieepedia crossed the 50,000 article threshold on [[June 26]], [[2007]],[^50kPool-188] the 75,000 article threshold on [[April 1]], [[2010]][^75kPool-189] the 100,000 article threshold on [[January 10]], [[2013]],[^100kPool-190] and the 150,000 article threshold on [[July 6]], [[2019]]. 200,000 articles were reached on [[February 15]], 2025.[^200kPool-191]
+Wookieepedia has grown quickly from its start in March 2005 to present to reach 229,990 articles. One relatively large spike in contributions occurred in August 2005, after the release of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]].[^Stats-17] Wookieepedia crossed the 50,000 article threshold on [[June 26]], [[2007]],[^50kPool-188] the 75,000 article threshold on [[April 1]], [[2010]][^75kPool-189] the 100,000 article threshold on [[January 10]], [[2013]],[^100kPool-190] and the 150,000 article threshold on [[July 6]], [[2019]]. 200,000 articles were reached on [[February 15]], 2025.[^200kPool-191]
 
 #### Article milestones
 
@@ -700,7 +700,7 @@ Cracked's Daniel O' Brian highlights the Legends version of the Ewok article.
 - In 2024, Pablo Hidalgo called Wookieepedia "wonderful"[^Pablo-Wonderful-294] and helped its editors by pointing out an outdated statement on his own Wookieepedia page that had been brought to his attention.[^Pablo-Jobs-303]
 - As revealed by the actor in 2024, background actor [[Greg Kufera]] uses Wookieepedia as both a fan and within the capacity as an on-set actor.[^Greg-Kufera-Instagram-304]
 - In [[2025]], author [[Adam Lance Garcia]] was overjoyed to see Wookieepedia editors update the site with information from his short story "[[Galactic Tales - The Failing of the Light|Galactic Tales: The Failing of the Light]]."[^AdamWook-305]
-- The October 2025 [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory*]] mixed reality playset includes an interactable viewscreen of [[Aurebesh]] text mentioning "[[Holopedia]]" and its praise for "*[[Space Wars]]*"—content creators Alex and Mollie Damon of the YouTube channel [[Star Wars Explained]] said that the artist [[Stephen Zavala]] reached out to confirm that the text on Holopedia and the accompanying "[[Space Wars Explained]]" are shoutouts to Wookieepedia and their channel.[^SWE-306]
+- The October 2025 [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory*]] mixed reality playset includes an interactable viewscreen of [[Aurebesh]] text mentioning "[[Holopedia]]" and its praise for "*[[Space Wars]]*"—content creators [[Alex Damon|Alex]] and Mollie Damon of the YouTube channel [[Star Wars Explained]] said that the artist [[Stephen Zavala]] reached out to confirm that the text on Holopedia and the accompanying "[[Space Wars Explained]]" are shoutouts to Wookieepedia and their channel.[^SWE-306]
 - Jason Fry thanked five Wookieepedians—Cade Calrayn, Hk 47, Imperators II, ThrawnChiss7, and DKS MaXoO—for helping with his work on the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] feature on StarWars.com in October 2025.[^Fry-map-2025-307]
 - Author [[Kwame Mbalia]], writer of the Star Wars novel *[[The Last Order]]* which released on [[October 21]], 2025, thanked Wookieepedia in the acknowledgements section of the novel.[^TLO-308]
 

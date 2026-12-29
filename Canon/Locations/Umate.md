@@ -1,8 +1,8 @@
 ---
 title: "Umate"
 source: "https://starwars.fandom.com/wiki/Umate"
-revision: 15722299
-archived: 2026-12-03
+revision: 15911880
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant locations]]"
@@ -36,7 +36,7 @@ tags:
 
 **Umate** was the highest [[Mountain|mountain]] in the [[Manarai range]] on [[Coruscant]], and by the [[Republic Era]], the only uncovered mountain on the [[Ecumenopolis|ecumenopolis]]. The mountain's body, below the plaza, was incorporated into the [[City|city]]-[[Planet|planet]]'s fabric, becoming riddled with tunnels. Umate's peak, the centerpiece of [[Monument Plaza]], became a popular visiting spot for tourists, and during her term of office, [[Supreme Chancellor]] [[Lina Soh]] liked to visit the spot as well.[^Light-of-the-Jedi-1]
 
-Touching the Umate was forbidden during the [[New Republic Era|time]] of the [[New Republic]] and attempting to do so would result in a [[Droid|droid]] warning against physical contact with the mountain.[^Chapter-19-3]
+Touching the Umate was forbidden during the [[New Republic Era|time]] of the [[New Republic]], an ordinance enforced by airborne [[Droid|droids]] warning against physical contact with the mountain.[^Chapter-19-3]
 
 ## Appearances
 

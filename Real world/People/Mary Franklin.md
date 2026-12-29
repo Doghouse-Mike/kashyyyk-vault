@@ -1,8 +1,8 @@
 ---
 title: "Mary Franklin"
 source: "https://starwars.fandom.com/wiki/Mary_Franklin"
-revision: 15900561
-archived: 2026-12-21
+revision: 15911750
+archived: 2026-12-29
 categories:
   - "[[Category - Other Lucasfilm employees]]"
 kind: "People"
@@ -14,12 +14,10 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Nationality | American |
 > | **Career** | |
-> | Companies | • [[Lucasfilm]] ([[2001]]–[[2015]])<br>• [ReedPOP](https://en.wikipedia.org/wiki/Reed_Exhibitions) (2015–) |
+> | Companies | [[Lucasfilm]] |
 
-**Mary Franklin** is the former Sr. Events Lead for [[Lucasfilm]], a position in which she coordinated various marketing and promotional events for the company, including [[Celebration|*Star Wars* Celebration]], the yearly E3 Expo, Licensing Show, and San Diego Comic-Con International. Franklin worked for Lucasfilm from [[2001]] to [[2015]], when she joined [ReedPOP](https://en.wikipedia.org/wiki/Reed_Exhibitions), a company that runs pop culture conventions worldwide and a Lucasfilm licensee with whom Franklin has worked with on *Star Wars* Celebration, as its global event director.
+**Mary Franklin** is the former Sr. Events Lead for [[Lucasfilm]], a position in which she coordinated various marketing and promotional events for the company, including [[Celebration|*Star Wars* Celebration]], the yearly E3 Expo, Licensing Show, and San Diego Comic-Con International.
 
 Franklin is the former editor of *[[Bantha Tracks (department)|Bantha Tracks]]*, a *[[Star Wars Insider]]* magazine department focusing on *[[Star Wars]]* fans. Her run ended with [[Star Wars Insider 157|issue 157]], after which editorial duties passed to author [[Pete Vilmur]].
 

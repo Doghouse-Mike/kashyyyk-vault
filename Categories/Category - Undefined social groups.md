@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (193)
+## Pages in this category (194)
 
 - [[Aargauan]]
 - [[Aargauun]]
@@ -87,6 +87,7 @@ In other languages
 - [[Hueche]]
 - [[Iverian]]
 - [[Jaltiri tribals]]
+- [[Jovanian]]
 - [[Junk Mavens]]
 - [[K'Jtari]]
 - [[Kagles]]

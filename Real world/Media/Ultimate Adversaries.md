@@ -3,8 +3,8 @@ title: "Ultimate Adversaries"
 aliases:
   - "Ulitmate Adversaries Sourcebook"
 source: "https://starwars.fandom.com/wiki/Ultimate_Adversaries"
-revision: 15516790
-archived: 2026-12-03
+revision: 15911972
+archived: 2026-12-29
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Legends media]]"
@@ -106,7 +106,7 @@ tags:
   - [[Corellian sand panther - Legends|Corellian Sand Panther]]
   - [[Coruscani ogre|Corsucani Ogre]]
   - [[Crown of silk]]
-  - [[Dinko (creature)|Dinko]]
+  - [[Dinko (creature) - Legends|Dinko]]
   - [[Divto]]
   - [[Doashim - Legends|Doashim]]
   - [[Dragonsnake - Legends|Dragonsnake]]
@@ -278,7 +278,7 @@ Characters
 
 Organisms
 
-| - [[Ash angel - Legends\|Ash Angel]] (First mentioned) - [[Asyyyriak]] - [[Beldon - Legends\|Beldon]] - [[Blastail]] - [[Bloodsniffer]] - [[Bonegnawer - Legends\|Bonegnawer]] - [[Boneworm]] - [[Capture beast\|Capture Beast]] - [[Claw vine\|Claw Vine]] (First mentioned) - [[Cliffborer worm\|Cliffborer Worm]] - [[Corellian sand panther - Legends\|Corellian Sand Panther]] - [[Coruscani ogre\|Corsucani Ogre]] - [[Crown of silk]] (First mentioned) - [[Dinko (creature)\|Dinko]] - [[Divto]] - [[Doashim - Legends\|Doashim]] - [[Dragonsnake - Legends\|Dragonsnake]] - [[Qworlth skaal\|Dread weapon]] - [[Eopi]] - [[Exogorth - Legends\|Exogorth]] - [[Fear moss\|Fear Moss]] - [[Fire Breather]] - [[Fwit - Legends\|Fwit]] - [[Geonosian hydra\|Geonosian Hydra]] - [[Gharzr]] - [[Gorax - Legends\|Gorax]] - [[Gorgodon - Legends\|Gorgodon]] - [[Greelor]] (Cut) - [[Hanadak]] - [[Hawk-bat - Legends\|Hawk-Bat]] - [[Heliost]] - [[Implanter]] - [[Ithorian dragon\|Ithorian Dragon]] - [[Kargul]] (Cut) - [[Katarn - Legends\|Katarn]] - [[Kilassin]] - [[Kkekkrrg rro\|Kkekkrrg Rro]] - [[K'lor'slug - Legends\|K'lor'slug]] - [[Knobby white spider - Legends\|Knobby white spider]] - [[Canyon krayt dragon - Legends\|Krayt Dragon, Canyon]] - [[Krayt dragon - Legends\|Krayt Dragon, Greater]] - [[Kowakian monkey-lizard - Legends\|Kowakian Monkey-Lizard]] - [[Krakana - Legends\|Krakana]] - [[Kudana]] - [[Lylek - Legends\|Lylek]] - [[Mantellian Savrip - Legends\|Mantellian Savrip]] - [[Mantessan panthac\|Manthessan Panthac]] - [[Mucous salamander - Legends\|Mucous Salamander]] - [[Narglatch - Legends\|Narglatch]] - [[Nashtah]] - [[Nerf - Legends\|Nerf]] - [[Quosit]] - [[Radark]] - [[Quednak\|Riding Lizard]] - [[Rolk-mangir\|Rolk-Mangir]] - [[Ronto - Legends\|Ronto]] - [[Sand tick\|Sand Tick]] - [[Scree]] - [[Sith familiar]] - [[Sith warbird\|Sith Warbird]] - [[Skreev]] - [[Slashrat]] - [[Space wraith\|Space Wraith]] - [[Knobby white spider - Legends\|Spider, Knobby White]] - [[Rearing spider\|Spider, Rearing]] - [[Spice spider - Legends\|Spider, Spice]] - [[Starweird - Legends\|Starweird]] - [[Sureggi - Legends\|Sureggi]] - [[Thranta - Legends\|Thranta]] - Giant Thranta - [[Voorpak - Legends\|Voorpak]] - [[Vornskr]] - [[Voxyn]] - [[Vrblther - Legends\|Vrblther]] - [[Watch-beast\|Watch-Beast]] - [[Wyyyschokk - Legends\|Webweaver]] - [[Woolly veermok\|Woolly Veermok]] - [[Womp rat - Legends\|Womp Rat]] - [[Worrt - Legends\|Worrt]] - [[Ycaqt]] - [[Ysalamiri - Legends\|Ysalamiri]] - [[Zarymok]] |
+| - [[Ash angel - Legends\|Ash Angel]] (First mentioned) - [[Asyyyriak]] - [[Beldon - Legends\|Beldon]] - [[Blastail]] - [[Bloodsniffer]] - [[Bonegnawer - Legends\|Bonegnawer]] - [[Boneworm]] - [[Capture beast\|Capture Beast]] - [[Claw vine\|Claw Vine]] (First mentioned) - [[Cliffborer worm\|Cliffborer Worm]] - [[Corellian sand panther - Legends\|Corellian Sand Panther]] - [[Coruscani ogre\|Corsucani Ogre]] - [[Crown of silk]] (First mentioned) - [[Dinko (creature) - Legends\|Dinko]] - [[Divto]] - [[Doashim - Legends\|Doashim]] - [[Dragonsnake - Legends\|Dragonsnake]] - [[Qworlth skaal\|Dread weapon]] - [[Eopi]] - [[Exogorth - Legends\|Exogorth]] - [[Fear moss\|Fear Moss]] - [[Fire Breather]] - [[Fwit - Legends\|Fwit]] - [[Geonosian hydra\|Geonosian Hydra]] - [[Gharzr]] - [[Gorax - Legends\|Gorax]] - [[Gorgodon - Legends\|Gorgodon]] - [[Greelor]] (Cut) - [[Hanadak]] - [[Hawk-bat - Legends\|Hawk-Bat]] - [[Heliost]] - [[Implanter]] - [[Ithorian dragon\|Ithorian Dragon]] - [[Kargul]] (Cut) - [[Katarn - Legends\|Katarn]] - [[Kilassin]] - [[Kkekkrrg rro\|Kkekkrrg Rro]] - [[K'lor'slug - Legends\|K'lor'slug]] - [[Knobby white spider - Legends\|Knobby white spider]] - [[Canyon krayt dragon - Legends\|Krayt Dragon, Canyon]] - [[Krayt dragon - Legends\|Krayt Dragon, Greater]] - [[Kowakian monkey-lizard - Legends\|Kowakian Monkey-Lizard]] - [[Krakana - Legends\|Krakana]] - [[Kudana]] - [[Lylek - Legends\|Lylek]] - [[Mantellian Savrip - Legends\|Mantellian Savrip]] - [[Mantessan panthac\|Manthessan Panthac]] - [[Mucous salamander - Legends\|Mucous Salamander]] - [[Narglatch - Legends\|Narglatch]] - [[Nashtah]] - [[Nerf - Legends\|Nerf]] - [[Quosit]] - [[Radark]] - [[Quednak\|Riding Lizard]] - [[Rolk-mangir\|Rolk-Mangir]] - [[Ronto - Legends\|Ronto]] - [[Sand tick\|Sand Tick]] - [[Scree]] - [[Sith familiar]] - [[Sith warbird\|Sith Warbird]] - [[Skreev]] - [[Slashrat]] - [[Space wraith\|Space Wraith]] - [[Knobby white spider - Legends\|Spider, Knobby White]] - [[Rearing spider\|Spider, Rearing]] - [[Spice spider - Legends\|Spider, Spice]] - [[Starweird - Legends\|Starweird]] - [[Sureggi - Legends\|Sureggi]] - [[Thranta - Legends\|Thranta]] - Giant Thranta - [[Voorpak - Legends\|Voorpak]] - [[Vornskr]] - [[Voxyn]] - [[Vrblther - Legends\|Vrblther]] - [[Watch-beast\|Watch-Beast]] - [[Wyyyschokk - Legends\|Webweaver]] - [[Woolly veermok\|Woolly Veermok]] - [[Womp rat - Legends\|Womp Rat]] - [[Worrt - Legends\|Worrt]] - [[Ycaqt]] - [[Ysalamiri - Legends\|Ysalamiri]] - [[Zarymok]] |
 | --- |
 
 Sentient species

@@ -7,8 +7,8 @@ aliases:
   - "Soldier for the Empire"
   - "Star Wars: Dark Forces: Soldier for the Empire"
 source: "https://starwars.fandom.com/wiki/Dark_Forces:_Soldier_for_the_Empire"
-revision: 15738284
-archived: 2026-12-02
+revision: 15911982
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Dark Forces novellas]]"
@@ -209,7 +209,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Cattle - Legends\|Cattle]] - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Condor dragon - Legends\|Condor dragon]] (As a statue) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Nek - Legends\|Nek]] (As a statue) |
+| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Cattle - Legends\|Cattle]] - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Condor dragon - Legends\|Condor dragon]] (As a statue) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Nek - Legends\|Nek]] (As a statue) |
 | --- |
 
 Droid models

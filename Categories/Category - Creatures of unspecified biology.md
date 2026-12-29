@@ -295,7 +295,7 @@ In other languages
 - [[Dha'eh]]
 - [[Dhillith]]
 - [[Dhuna]]
-- [[Dinko (creature) - Canon|Dinko (creature)/Canon]]
+- [[Dinko (creature) (2)|Dinko (creature)]]
 - [[Diredeer]]
 - [[Divvik]]
 - [[Dlarnic grazer]]

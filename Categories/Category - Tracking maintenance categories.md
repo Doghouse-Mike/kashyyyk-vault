@@ -19,10 +19,9 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (42)
+## Pages in this category (41)
 
 - [[Category - ArchiveAccess usages with archivetoday links|Category:ArchiveAccess usages with archivetoday links]]
-- [[Category - Articles undergoing major edits|Category:Articles undergoing major edits]]
 - [[Category - Articles with - Canon|Category:Articles with /Canon]]
 - [[Category - Articles with concept art galleries|Category:Articles with concept art galleries]]
 - [[Category - Articles with hide parameter and - Legends or - Canon|Category:Articles with hide parameter and /Legends or /Canon]]

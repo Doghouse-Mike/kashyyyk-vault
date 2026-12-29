@@ -3,8 +3,8 @@ title: "July 11"
 aliases:
   - "Jul 11"
 source: "https://starwars.fandom.com/wiki/July_11"
-revision: 15682835
-archived: 2026-12-02
+revision: 15911361
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -21,6 +21,7 @@ tags:
 - 1987 – [[Cristina Valenzuela]] is born.
 - [[1988]] – [[Dhruv Chanchani]] is born.
 - [[1995]] – [[X-Wing Rogue Squadron 1|*X-Wing Rogue Squadron* 1]] published.
+- [[2001]] – [[Star Wars - Das offizielle Magazin 22|*Star Wars - Das offizielle Magazin* 22]] published.[^Date-2]
 - [[2007]] – [[Legacy (2006) 14|*Legacy* (2006) 14]] published.
 - 2007 – [[Rebellion 8|*Rebellion* 8]] published.
 - [[2012]] – [[Knight Errant - Escape 2|*Knight Errant: Escape* 2]] published.
@@ -33,6 +34,7 @@ tags:
 ## Notes and references
 
 [^Greg-Grunberg-1]: *[[This Week! in Star Wars]]* [Thrawn Ascendancy: Chaos Rising Excerpt, the Sounds of Ben Burtt, and More!](https://www.youtube.com/watch?v=R1_2b23sJRM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200710043444/https://www.youtube.com/watch?v=R1_2b23sJRM))
+[^Date-2]: [Windu and Palpatine in Overseas Mags](https://web.archive.org/web/20050402022929/https://www.starwars.com/community/news/2001/07/news20010710.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2001/07/news20010710.html) is defunct)
 
 ## External links
 

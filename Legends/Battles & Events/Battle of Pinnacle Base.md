@@ -1,8 +1,8 @@
 ---
 title: "Battle of Pinnacle Base"
 source: "https://starwars.fandom.com/wiki/Battle_of_Pinnacle_Base"
-revision: 15910516
-archived: 2026-12-27
+revision: 15911232
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Da Soocha V]]"
@@ -152,6 +152,12 @@ The confrontation between Luke, Leia and Palpatine's clone is depicted in [[Jedi
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Complete Star Wars Encyclopedia]]*
 - *[[The Essential Atlas]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Palpatine](https://web.archive.org/web/20110524172359/http://starwars.com/databank/character/palpatine/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/palpatine/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Skywalker, Luke](https://web.archive.org/web/20110807050620/http://starwars.com/databank/character/lukeskywalker/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/lukeskywalker/index.html) is defunct)
 - *[[Star Wars - Book of Sith|Star Wars: Book of Sith]]*
 - *[[The Essential Guide to Warfare]]*
 

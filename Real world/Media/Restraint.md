@@ -1,8 +1,8 @@
 ---
 title: "Restraint"
 source: "https://starwars.fandom.com/wiki/Restraint"
-revision: 15846681
-archived: 2026-12-03
+revision: 15912009
+archived: 2026-12-29
 categories:
   - "[[Category - 2011 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -59,7 +59,7 @@ Characters
 
 Organisms
 
-| - [[Bird - Legends\|Avian]] - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Llian\|Llan]] (First appearance) - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Shriek-hawk - Legends\|Shriek-hawk]] (Mentioned only) |
+| - [[Bird - Legends\|Avian]] - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Llian\|Llan]] (First appearance) - [[Rancor - Legends\|Rancor]] (Mentioned only) - [[Shriek-hawk - Legends\|Shriek-hawk]] (Mentioned only) |
 | --- |
 
 Droid models

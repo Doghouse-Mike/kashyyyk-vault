@@ -1,8 +1,8 @@
 ---
 title: "Velin Wir"
 source: "https://starwars.fandom.com/wiki/Velin_Wir"
-revision: 15906675
-archived: 2026-12-25
+revision: 15912777
+archived: 2026-12-29
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Caarites]]"
@@ -23,9 +23,10 @@ tags:
 > | Died | [[31 BBY - Legends\|31 BBY]], [[Cularin - Legends\|Cularin]] |
 > | **Descriptive information** | |
 > | Species | [[Caarite]] |
-> | Gender | [[Gender - Legends\|Male]] |
+> | Gender | [[Gender - Legends\|Male]][^ACP-1] |
+> | Pronouns | He/him[^ACP-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Metatheran Cartel]] |
+> | Affiliation(s) | [[Metatheran Cartel]][^ACP-1] |
 
 > "*Good people, to enhance your celebration I bring good tidings. The Metatheran Cartel has decided that the Cularin system is worthy of heavier investment.*"
 >

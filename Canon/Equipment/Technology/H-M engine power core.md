@@ -1,8 +1,8 @@
 ---
 title: "H-M engine power core"
 source: "https://starwars.fandom.com/wiki/H-M_engine_power_core"
-revision: 15813043
-archived: 2026-12-02
+revision: 15911325
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Reactors and power generators]]"
@@ -37,3 +37,7 @@ H-M engine power cores first appeared in the [[2024]] [[Massive Entertainment]] 
 ## Notes and references
 
 [^Outlaws-1]: *[[Star Wars Outlaws]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/H-M%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%83%BB%E3%83%91%E3%83%AF%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2)

@@ -210,7 +210,7 @@ In other languages
 - [[Dianoga - Legends|Dianoga/Legends]]
 - [[Diehard]]
 - [[Dingory]]
-- [[Dinko (creature)]]
+- [[Dinko (creature) - Legends|Dinko (creature)/Legends]]
 - [[Dire-cat]]
 - [[Dog]]
 - [[Dokma]]

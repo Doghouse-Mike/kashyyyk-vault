@@ -3,8 +3,8 @@ title: "Yavin Prime"
 aliases:
   - "Yavin (planet)"
 source: "https://starwars.fandom.com/wiki/Yavin_Prime"
-revision: 15871146
-archived: 2026-12-02
+revision: 15911631
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gas giants]]"
@@ -103,7 +103,7 @@ Yavin Prime orbited by several of its moons
 
 Yavin Prime,[^Jedi-Fallen-Order-15] also known simply as Yavin,[^Episode-IV-11] was uninhabitable [[Color|orange]]-colored [[Gas giant|gas giant]][^Ultimate-Star-Wars-1] that orbited the [[Star|star]] [[Yavin]][^BTM-5] in the [[Yavin system]] of the [[Gordian Reach]][^Ultimate-Star-Wars-1] and [[Bright Jewel Oversector]][^Bright-Jewel-3] in an intersecting portion of the [[Outer Rim Territories]][^Ultimate-Star-Wars-1] and [[New Territories]].[^Explorer-s-Guide-2] Located in grid square P-6 of the [[Standard Galactic Grid]],[^TFABG-4] the primary [[Hyperspace route|hyperlane]] used to reach Yavin Prime was the [[Hydian Way]], through the [[Planet|planet]] was located along the trace hyperlanes of the [[Pinooran Spur]], the [[Junction-Tierell Loop]], and the [[Yavin Bypass]].[^Rebel-Files-geography-9]
 
-Nearly 200,000 [[Kilometer|kilometers]] in diameter,[^ANH-junior-10] Yavin Prime had an uninhabitable [[Gas|gasous]] climate and was orbited by twenty-six [[Moon|moons]][^TUVG-6] (labelled "orbital shells" in *[[The Rebel Files]]*),[^Rebel-Files-7] of which three— [[Yavin 4]], [[Yavin 8]], and [[Yavin 13]]— supported life.[^HC4-8] As of the [[Nav Guild]]'s release of astrographic catalog [[Nav Guild release 5570.A6]], none of Yavin Prime's moons were recorded in the [[Galactic Empire]]'s [[Star map|star charts]].[^Rebel-Files-7] During decisive the [[Battle of Yavin]], the Imperial [[Battle station|battle station]] known as the "[[DS-1 Orbital Battle Station|Death Star]]" [[Orbit|orbited]] the planet until its destruction in the battle.[^Episode-IV-11] Following the later [[Battle of Endor]], entrepreneurs built the space habitat known as "[[Victory Station]]" in orbit of the Yavin Prime, but the station only operated briefly before being closed and stripped for salvage.[^GEG-12]
+Nearly 200,000 [[Kilometer|kilometers]] in diameter,[^ANH-junior-10] Yavin Prime had an uninhabitable [[Gas|gasous]] climate and was orbited by twenty-six [[Moon|moons]][^TUVG-6] (labelled "orbital shells" in *[[The Rebel Files]]*),[^Rebel-Files-7] of which three— [[Yavin 4]], [[Yavin 8]], and [[Yavin 13]]— supported life.[^HC4-8] As of the [[Nav Guild]]'s release of astrographic catalog [[Nav Guild release 5570.A6]], none of Yavin Prime's moons were recorded in the [[Galactic Empire]]'s [[Star map (2)|star charts]].[^Rebel-Files-7] During decisive the [[Battle of Yavin]], the Imperial [[Battle station|battle station]] known as the "[[DS-1 Orbital Battle Station|Death Star]]" [[Orbit|orbited]] the planet until its destruction in the battle.[^Episode-IV-11] Following the later [[Battle of Endor]], entrepreneurs built the space habitat known as "[[Victory Station]]" in orbit of the Yavin Prime, but the station only operated briefly before being closed and stripped for salvage.[^GEG-12]
 
 ## History
 
@@ -134,7 +134,7 @@ This obscurity eventually proved useful during the [[Early rebellion against the
 > ―An Imperial officer, to Imperial Grand Moff Wilhuff Tarkin, via intercom
 >
 
-![The Death Star orbited Yavin Prime to target Yavin 4|300](https://static.wikia.nocookie.net/starwars/images/a/ad/Death_Star_Yavin.png/revision/latest/scale-to-width-down/800)
+![The Death Star orbited Yavin Prime to target Yavin 4|300](https://static.wikia.nocookie.net/starwars/images/3/32/TheDeathStar-Homeworlds.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > The Death Star orbited Yavin Prime to target Yavin 4
@@ -163,7 +163,7 @@ In the aftermath of the battle, the Rebel Alliance evacuated their base on Yavin
 > ―Captain Wedge Antilles, briefing Vanguard Squadron
 >
 
-While the Battle of Yavin served as a major blow on the stability of the Galactic Empire,[^Vader1-28] the Empire did not truly begin to fragment until the Battle of [[Endor]][^Aftermath-29] in [[4 ABY]],[^Timelines-30] when both Supreme Commander Darth Vader and [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] [[Death|died]][^RotJ-31] while the the Rebel Alliance emerged victorious and reformed itself into the [[New Republic]].[^Aftermath-29] At some point during the [[Standard year|year]] that followed,[^Date-32] the [[New Republic Defense Fleet]] [[Battle Group]] known as [[Talus Group]] cornered the Imperial Navy's [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]] *[[Victorum]]* above Yavin Prime, though suffering heavy damage to their [[CR90 corvette]] in the process.[^Squadrons-14]
+While the Battle of Yavin served as a major blow on the stability of the Galactic Empire,[^Vader1-28] the Empire did not truly begin to fragment until the Battle of [[Endor]][^Aftermath-29] in [[4 ABY]],[^Timelines-30] when both Supreme Commander Darth Vader and [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] [[Death|died]][^RotJ-31] while the the Rebel Alliance emerged victorious and reformed itself into the [[New Republic]].[^Aftermath-29] At some point during the [[Standard year|year]] that followed,[^Date-32] the [[New Republic Defense Fleet]] [[Battle group - Legends|Battle Group]] known as [[Talus Group]] cornered the Imperial Navy's [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]] *[[Victorum]]* above Yavin Prime, though suffering heavy damage to their [[CR90 corvette]] in the process.[^Squadrons-14]
 
 ![Naval forces of the New Republic engaged the Imperial Star Destroyer Victorum in the atmosphere of Yavin Prime.|300](https://static.wikia.nocookie.net/starwars/images/2/2b/BattleAboveYavin-SWS.png/revision/latest/scale-to-width-down/800)
 
@@ -211,7 +211,7 @@ The [[2016]] reference book *[[Star Wars - Rogue One - The Ultimate Visual Guide
 - ![DroidTalesLogo-Dplus|54](https://static.wikia.nocookie.net/starwars/images/a/ae/DroidTalesLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[[LEGO Star Wars - Droid Tales|LEGO Star Wars: Droid Tales]]* — "[[Mission to Mos Eisley (episode)|Mission to Mos Eisley]]" (In flashback(s))
-- *[[Rogue One - Recon A Star Wars 360 Experience|Rogue One: Recon A Star Wars 360 Experience]]* (Mentioned only)
+- *[[Rogue One - Recon|Rogue One: Recon A Star Wars 360 Experience]]* (Mentioned only)
 - *[[The LEGO Star Wars Holiday Special]]*
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
@@ -265,7 +265,7 @@ The [[2016]] reference book *[[Star Wars - Rogue One - The Ultimate Visual Guide
 [^TNEC-38]: *[[The New Essential Chronology]]*
 [^Star-Wars-Complete-Locations-2016--39]: [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]]
 [^CLNE-40]: *[[Star Wars - Complete Locations, New Edition|Star Wars: Complete Locations, New Edition]]*
-[^Bluesky-41]: [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3ljusdhg5mc26) on [[March 8]], [[2025]]): "Just got a copy of the newly revised Star Wars: Complete Locations from DK, out Tuesday! I wrote the updates with the peerless @shkouks.bsky.social. You'll find 12 new artworks, an updated galaxy map, new and reworked planet profiles, and details and Easter eggs galore. And a glorious cover!" ([backup link](https://ghostarchive.org/archive/CJuwQ)) (screenshot) (@shkouks.bsky.social confirmed to be [[Emily Shkoukani]] by  [[Tarkin's Top Shelf]] ([@tarkinstopshelf.bsky.social](https://bsky.app/profile/tarkinstopshelf.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/tarkinstopshelf.bsky.social/post/3kjlh6aw5ry2k) on [[January 22]], [[2024]]): "New Episode! #296: Dawn of Rebellion with @shkouks.bsky.social and @infinata.bsky.social! Your hosts welcome Emily Shkoukani and Pablo Hidalgo to the show! They discuss the creative process behind the Visual Guide and get to know their guests with some fun #StarWars questions!📚" ([backup link](https://ghostarchive.org/archive/eePoa)) (screenshot)) |
+[^Bluesky-41]: [[Jason Fry]] ([@jasoncfry.bsky.social](https://bsky.app/profile/jasoncfry.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/jasoncfry.bsky.social/post/3ljusdhg5mc26) on [[March 8]], [[2025]]): "Just got a copy of the newly revised Star Wars: Complete Locations from DK, out Tuesday! I wrote the updates with the peerless @shkouks.bsky.social. You'll find 12 new artworks, an updated galaxy map, new and reworked planet profiles, and details and Easter eggs galore. And a glorious cover!" ([backup link](https://ghostarchive.org/archive/CJuwQ)) (screenshot) (@shkouks.bsky.social confirmed to be [[Emily Shkoukani]] by  [[Tarkin's Top Shelf]] ([@tarkinstopshelf.bsky.social](https://bsky.app/profile/tarkinstopshelf.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/tarkinstopshelf.bsky.social/post/3kjlh6aw5ry2k) on [[January 22]], [[2024]]): "New Episode! #296: Dawn of Rebellion with @shkouks.bsky.social and @infinata.bsky.social! Your hosts welcome Emily Shkoukani and Pablo Hidalgo to the show! They discuss the creative process behind the Visual Guide and get to know their guests with some fun #StarWars questions!📚" ([backup link](https://ghostarchive.org/archive/eePoa)) (screenshot)) |
 | --- |
 
 In other languages

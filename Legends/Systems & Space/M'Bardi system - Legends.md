@@ -3,8 +3,8 @@ title: "M'Bardi system/Legends"
 aliases:
   - "M'Bardi system/Legends"
 source: "https://starwars.fandom.com/wiki/M'Bardi_system/Legends"
-revision: 15073367
-archived: 2026-12-02
+revision: 15911740
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Republic star systems]]"
   - "[[Category - Kalamith sector locations]]"
@@ -47,6 +47,9 @@ The **M'Bardi system** was a [[Star system - Legends|star system]] located in th
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First pictured) (Picture only)
 - *[[The Essential Atlas]]* (First identified as M'Bardi system)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 

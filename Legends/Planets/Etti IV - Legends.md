@@ -3,8 +3,8 @@ title: "Etti IV/Legends"
 aliases:
   - "Etti IV/Legends"
 source: "https://starwars.fandom.com/wiki/Etti_IV/Legends"
-revision: 15388282
-archived: 2026-12-02
+revision: 15911973
+archived: 2026-12-29
 categories:
   - "[[Category - Confederation planets]]"
   - "[[Category - Corporate Sector Authority planets]]"
@@ -40,7 +40,7 @@ points_of_interest:
   - "[[The Free-Flight Dance Dome]]"
   - "[[Dream Emporium]]"
 fauna:
-  - "[[Dinko (creature)]]"
+  - "[[Dinko (creature) - Legends]]"
 other_species:
   - "Human"
   - "Etti"
@@ -76,7 +76,7 @@ tags:
 > | **Physical information** | |
 > | Terrain | • Plains[^TEGtPaM-2]<br>• Shallow seas[^TEGtPaM-2] |
 > | Points of interest | • [[Sabodor's - Legends\|Sabodor's]] pet shop[^TEGtPaM-2]<br>• [[Docking Bay 41]]<br>• [[Docking Bay 45]]<br>• [[The Free-Flight Dance Dome]][^TEGtPaM-2]<br>• [[Dream Emporium]][^AE-3] |
-> | Fauna | [[Dinko (creature)\|Dinko]][^TEGtPaM-2] |
+> | Fauna | [[Dinko (creature) - Legends\|Dinko]][^TEGtPaM-2] |
 > | **Societal information** | |
 > | Other species | • [[Human - Legends\|Human]][^TEGtPaM-2]<br>• [[Etti]][^TEGtPaM-2]<br>• [[Rakririan]] |
 > | Primary language(s) | • [[Ettian]][^TEGtPaM-2]<br>• [[Galactic Basic Standard - Legends\|Galactic Basic Standard]][^TEGtPaM-2] |
@@ -150,4 +150,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Etti_IV)
 
 - Related categories:
-- Etti IV locations
+- [[Category - Etti IV locations|Etti IV locations]]

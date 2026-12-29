@@ -62,7 +62,7 @@ In other languages
 - [[Desert worm]]
 - [[Dewback]]
 - [[Dewback - Legends|Dewback/Legends]]
-- [[Dinko (creature)]]
+- [[Dinko (creature) - Legends|Dinko (creature)/Legends]]
 - [[Dinosaur - Legends|Dinosaur/Legends]]
 - [[Doashim - Legends|Doashim/Legends]]
 - [[Dragon slug (2)|Dragon slug]]

@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (273)
+## Pages in this category (274)
 
 - [[567 East]]
 - [[A-13]]
@@ -290,6 +290,7 @@ In other languages
 - [[Sundari shipping docks - Legends|Sundari shipping docks/Legends]]
 - [[TIE fighter bay]]
 - [[Unidentified docking hangar]]
+- [[Unidentified hangar (Zone 27)]]
 - [[Unidentified Imperial docking bay (flight simulators)]]
 - [[Unidentified Raxulon landing pad]]
 - [[Universal port]]

@@ -3,8 +3,8 @@ title: "December 2"
 aliases:
   - "Dec 2"
 source: "https://starwars.fandom.com/wiki/December_2"
-revision: 15884731
-archived: 2026-12-02
+revision: 15911328
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -15,6 +15,7 @@ tags:
 
 - [[1930s#1931|1931]] – [[Gareth Wigan]] is born.[^Gareth-Wigan-1]
 - [[1998]] – [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] trailer released in the [United Kingdom](https://en.wikipedia.org/wiki/United_Kingdom).
+- 1998 – [[Star Wars Manga - A New Hope 4|*Star Wars Manga: A New Hope* 4]] published.[^DH-2]
 - [[2003]] – [[Star Wars Insider 72|*Star Wars Insider* 72]] published.
 - [[2005]] – "[[Kella Rand, Reporting|Kella Rand, Reporting...]]" is republished on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]].
 - [[2009]] – [[Star Wars - The Clone Wars - Slaves of the Republic (trade paperback)|*Star Wars: The Clone Wars: Slaves of the Republic* trade paperback]] published.
@@ -32,7 +33,7 @@ tags:
 - 2018 – [[Salo Gardner]] dies.
 - [[2024]] – *[[Star Wars - Skeleton Crew|Star Wars: Skeleton Crew]]* premiered on Disney+ with [[This Could Be a Real Adventure]] & [[Way, Way Out Past the Barrier]].
 - [[2025]] – *[[Star Wars - Doctor Aphra – Friends & Enemies Omnibus|Star Wars: Doctor Aphra – Friends & Enemies Omnibus]]* published.
-- 2025 – *[[Doug Chiang - The Cinematic Legacy|Doug Chiang: The Cinematic Legacy]]* published.
+- 2025 – *[[Doug Chiang - The Star Wars Legacy|Doug Chiang: The Cinematic Legacy]]* published.
 - 2025 – *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]* reprinted in paperback.
 - 2025 – [[Alphabet Squadron (novel)|*Alphabet Squadron*]] reprinted in paperback.
 - 2025 – *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* reprinted in paperback.
@@ -42,6 +43,7 @@ tags:
 ## Notes and references
 
 [^Gareth-Wigan-1]: [Gareth Wigan dies at 78; studio executive](http://articles.latimes.com/2010/feb/14/local/la-me-gareth-wigan14-2010feb14) on [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([[February 24]], [[2010]]) ([backup link](https://web.archive.org/web/20160304204406/http://articles.latimes.com/2010/feb/14/local/la-me-gareth-wigan14-2010feb14))
+[^DH-2]: [Star Wars: A New Hope - Manga #4 (of 4)](https://www.darkhorse.com/Books/97-703/Star-Wars-A-New-Hope---Manga-4-of-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20211231183655/https://www.darkhorse.com/Books/97-703/Star-Wars-A-New-Hope---Manga-4-of-4))
 
 ## External links
 

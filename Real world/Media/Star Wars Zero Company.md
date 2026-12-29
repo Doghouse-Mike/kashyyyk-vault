@@ -8,8 +8,8 @@ aliases:
   - "Untitled Electronic Arts strategy game"
   - "Zero Company (video game)"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Zero_Company"
-revision: 15908403
-archived: 2026-12-25
+revision: 15912286
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon console and computer games]]"
@@ -549,7 +549,7 @@ Characters
 
 Organisms
 
-| - [[Anooba]] (Mentioned only) - [[Arthropod]]   - [[Messenger]] (First appearance) - [[Beldon]] (Mentioned only) - [[Death's embrace]] - [[Fambaa]] (Mentioned only) - [[Gizka]] (Mentioned only) - [[Gundark]] (Mentioned only) - [[Insect]]   - [[Centipede]] (Mentioned only)   - [[Unidentified glowing insect]] (First appearance) - [[Kowakian monkey-lizard]] (Picture only) - [[Mynock]] (Mentioned only) - [[Rathtar]] (Mentioned only) - [[Slug-rat\|Slugrat]] (First appearance) (First identified as Slugrat) - [[Squig]] (Mentioned only) - [[Stone mite]] (Mentioned only) - [[Thranta]] (Mentioned only) - [[Tragglemouse]] (First appearance) - Unidentified lizard-like creature (First appearance) |
+| - [[Anooba]] (Mentioned only) - [[Arthropod]]   - [[Messenger]] (First appearance) - [[Beldon]] (Mentioned only) - [[Fambaa]] (Mentioned only) - [[Gizka]] (Mentioned only) - [[Gundark]] (Mentioned only) - [[Insect]]   - [[Centipede]] (Mentioned only)   - [[Unidentified glowing insect]] (First appearance) - [[Kowakian monkey-lizard]] (Picture only) - [[Mynock]] (Mentioned only) - [[Plant]] - [[Death's embrace]] - [[Rathtar]] (Mentioned only) - [[Slug-rat\|Slugrat]] (First appearance) (First identified as Slugrat) - [[Squig]] (Mentioned only) - [[Stone mite]] (Mentioned only) - [[Thranta]] (Mentioned only) - [[Tragglemouse]] (First appearance) - Unidentified lizard-like creature (First appearance) |
 | --- |
 
 Droid models

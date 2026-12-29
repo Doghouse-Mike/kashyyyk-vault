@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (149)
+## Pages in this category (151)
 
 - [[Asteroid hopper]]
 - [[Asteroid ship]]
@@ -135,6 +135,7 @@ In other languages
 - [[Starcutter - Legends|Starcutter/Legends]]
 - [[Starfly]]
 - [[Starspin]]
+- [[Steamer]]
 - [[Strato Driver]]
 - [[Sun jammer]]
 - [[Sun Skipper 2000 Sun Jammer]]
@@ -152,6 +153,7 @@ In other languages
 - [[Trade Federation ship (Sith world)]]
 - [[Transpo corsair]]
 - [[Twomi Skyfire]]
+- [[Ugor steamer]]
 - [[Unidentified escort ship]]
 - [[Unidentified pyramidal starship]]
 - [[Unidentified Raxus ship]]

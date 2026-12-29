@@ -1,8 +1,8 @@
 ---
 title: "May 5"
 source: "https://starwars.fandom.com/wiki/May_5"
-revision: 15688249
-archived: 2026-12-02
+revision: 15912144
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -12,7 +12,8 @@ tags:
 **May 5** is the 125th day of the year (126th in leap years). There are 240 days remaining.
 
 - [[1930s#1932|1932]] – [[Stan Goldberg]] is born.[^Stan-Goldberg-1]
-- [[1950s#1957|1957]] – [[Richard E. Grant]] is born.[^Richard-E-Grant-2]
+- [[1940s|1940]] – [[Lance Henriksen]] is born.[^Lance-Henriksen-2]
+- [[1950s#1957|1957]] – [[Richard E. Grant]] is born.[^Richard-E-Grant-3]
 - [[1976]] – [[Tim Veekhoven]] is born.
 - [[1983]] – *[[Star Wars - The Arcade Game|Star Wars: The Arcade Game]]* is released by [[Atari]].
 - [[1997]] – *[[The Paradise Snare]]* published.
@@ -41,7 +42,8 @@ tags:
 ## Notes and references
 
 [^Stan-Goldberg-1]: [Stan Goldberg, Who Drew Archie for Decades, Dies at 82](https://www.nytimes.com/2014/09/05/books/stan-goldberg-artist-for-archie-comics-dies-at-82.html) by Daniel E. Slotnik on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[September 4]], [[2014]]) ([backup link](https://web.archive.org/web/20170801084403/https://www.nytimes.com/2014/09/05/books/stan-goldberg-artist-for-archie-comics-dies-at-82.html))
-[^Richard-E-Grant-2]: [New Star Wars Filmmakers, Star Wars Day Fun, and More!](https://www.youtube.com/watch?v=L-qlAozbdZU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200507190629/https://www.youtube.com/watch?v=L-qlAozbdZU))
+[^Lance-Henriksen-2]: [Lance Henriksen obituary](https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary) by Ryan Gilbey on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[December 27]], [[2026]]) ([backup link](https://web.archive.org/web/20261228094048/https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary))
+[^Richard-E-Grant-3]: [New Star Wars Filmmakers, Star Wars Day Fun, and More!](https://www.youtube.com/watch?v=L-qlAozbdZU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200507190629/https://www.youtube.com/watch?v=L-qlAozbdZU))
 
 ## External links
 

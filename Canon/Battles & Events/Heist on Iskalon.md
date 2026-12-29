@@ -1,11 +1,13 @@
 ---
 title: "Heist on Iskalon"
 source: "https://starwars.fandom.com/wiki/Heist_on_Iskalon"
-revision: 15906495
-archived: 2026-12-21
+revision: 15911211
+archived: 2026-12-29
 categories:
+  - "[[Category - Battles of Iskalon]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Heists and robberies]]"
+  - "[[Category - Missions during the Imperial Era]]"
 continuity: "Canon"
 kind: "Battles & Events"
 tags:

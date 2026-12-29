@@ -1,8 +1,8 @@
 ---
 title: "Jashco Phurus"
 source: "https://starwars.fandom.com/wiki/Jashco_Phurus"
-revision: 15359823
-archived: 2026-12-02
+revision: 15911680
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -72,5 +72,6 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Jashco_Phurus%23kanon)
 - [français](https://starwars.fandom.com/fr/wiki/Jashco_Phurus)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AF%E1%83%90%E1%83%A8%E1%83%99%E1%83%9D_%E1%83%A4%E1%83%A3%E1%83%A0%E1%83%A3%E1%83%A1%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Jashco_Phurus)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%A3%E3%82%B7%E3%83%A5%E3%82%B3%E3%83%BB%E3%83%95%E3%83%A5%E3%83%A9%E3%82%B9)
 - [polski](https://www.ossus.pl/biblioteka/Jashco_Phurus)

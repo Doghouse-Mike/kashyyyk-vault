@@ -20,9 +20,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12)
+## Pages in this category (13)
 
 - [[Mission to Ryloth]]
+- [[Mission to Ryloth (Alliance Commander)]]
 - [[Mission to Ryloth (Boba Fett)]]
 - [[Mission to Ryloth (disambiguation)]]
 - [[Mission to Ryloth (Jedi Order)]]

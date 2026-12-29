@@ -3,15 +3,16 @@ title: "Osh Scal/Legends"
 aliases:
   - "Osh Scal/Legends"
 source: "https://starwars.fandom.com/wiki/Osh_Scal/Legends"
-revision: 15785341
-archived: 2026-12-02
+revision: 15912169
+archived: 2026-12-29
 categories:
+  - "[[Category - Individuals of unspecified gender]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Kallidahin]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Males]]"
 counterpart: "[[Osh Scal]]"
-homeworld:
-  - "[[Kallidah - Legends]]"
+skin_color:
+  - "Gray"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -24,24 +25,28 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Homeworld | [[Kallidah - Legends\|Kallidah]] |
 > | **Descriptive information** | |
-> | Species | [[Kallidahin - Legends\|Kallidahin]] |
-> | Gender | [[Gender - Legends\|Male]] |
-> | Eye color | [[Color - Legends\|Black]] |
+> | Species | [[Kallidahin - Legends\|Kallidahin]][^ROTSVD-1] |
+> | Pronouns | He/him[^DW-2] |
+> | Eye color | [[Color - Legends\|Black]][^ROTSVD-1] |
+> | Skin color | Gray[^ROTSVD-1] |
 
-**Osh Scal** was a [[Gender - Legends|male]] [[Kallidahin - Legends|Polis Massan]] and the medical supply officer of the [[Polis Massa Research Base]]. He was one of few Polis Massans who were able to speak. In [[19 BBY - Legends|19 BBY]], only [[Standard month - Legends|months]] following the birth of [[Luke Skywalker - Legends|Luke]] and [[Leia Organa Solo - Legends|Leia]] as well as the [[Death - Legends|death]] of [[Padmé Amidala - Legends|Padmé Amidala]] at the facility, [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] was disguised as Osh Scal in order to protect the information from the [[Galactic Empire - Legends|Imperial]] [[Inquisitorius - Legends|Inquisitor]] [[Sancor]].
+> "*I was just on my way to summon Osh Scal. He’s our Polis Massan supply officer—the Inquisitor wants to question him since he’s one of the few Polis Massans able to speak.*"
+>
+> ―Maneeli Tuun, to Obi-Wan Kenobi
+>
+
+**Osh Scal** was a [[Kallidahin - Legends|Polis Massan]] and the medical supply officer of the [[Polis Massa Research Base]]. He was one of few Polis Massans who were able to speak. In [[19 BBY - Legends|19 BBY]], only [[Standard month - Legends|months]] following the birth of [[Luke Skywalker - Legends|Luke]] and [[Leia Organa Solo - Legends|Leia]] as well as the [[Death - Legends|death]] of [[Padmé Amidala - Legends|Padmé Amidala]] at the facility, [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] was disguised as Osh Scal in order to protect the information from the [[Galactic Empire - Legends|Imperial]] [[Inquisitorius - Legends|Inquisitor]] [[Sancor]].
 
 ## Biography
 
 ### Early life and birth of the Skywalker twins
 
-Toward the end of the Clone Wars, Osh Scal had been the adjunct on an archeological dig.[^LOTJDW-1] In 19 BBY, Osh Scal was present as the dying Padmé Amidala gave birth to Luke and Leia.[^ROTS-2]
+Toward the end of the Clone Wars, Osh Scal had been the adjunct on an archeological dig.[^DW-2] In 19 BBY, Osh Scal was present as the dying Padmé Amidala gave birth to Luke and Leia.[^ROTS-3]
 
 ### Sancor's investigation
 
-A few months after Luke and Leia's birth, an Imperial Inquisitor called Sancor began to conduct investigations at Polis Massa surrounding Amidala's death. He made a thorough and exhaustive search, and requested to meet with Osh Scal. By that point Obi-Wan Kenobi had arrived back on Polis Massa, aware of the twins discovery, and disguised himself as Osh Scal.[^LOTJDW-1]
+A few months after Luke and Leia's birth, an Imperial Inquisitor called Sancor began to conduct investigations at Polis Massa surrounding Amidala's death. He made a thorough and exhaustive search, and requested to meet with Osh Scal. By that point Obi-Wan Kenobi had arrived back on Polis Massa, aware of the twins discovery, and disguised himself as Osh Scal.[^DW-2]
 
 ## Appearances
 
@@ -55,8 +60,9 @@ A few months after Luke and Leia's birth, an Imperial Inquisitor called Sancor b
 
 ## Notes and references
 
-[^LOTJDW-1]: *[[The Last of the Jedi - Dark Warning|The Last of the Jedi: Dark Warning]]*
-[^ROTS-2]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^ROTSVD-1]: *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+[^DW-2]: *[[The Last of the Jedi - Dark Warning|The Last of the Jedi: Dark Warning]]*
+[^ROTS-3]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 
 In other languages
 

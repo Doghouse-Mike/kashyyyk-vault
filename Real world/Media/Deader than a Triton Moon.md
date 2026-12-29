@@ -1,8 +1,8 @@
 ---
 title: "Deader than a Triton Moon"
 source: "https://starwars.fandom.com/wiki/Deader_than_a_Triton_Moon"
-revision: 15695104
-archived: 2026-12-02
+revision: 15912003
+archived: 2026-12-29
 categories:
   - "[[Category - 2008 articles and stories]]"
   - "[[Category - Hyperspace-exclusive short stories]]"
@@ -45,7 +45,7 @@ Characters
 
 Organisms
 
-| - [[Barve - Legends\|Barve]] (Mentioned only) - [[Bruallki]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Nerf - Legends\|Nerf]] (Mentioned only) - [[Tauntaun - Legends\|Tauntaun]] (Epigraph) |
+| - [[Barve - Legends\|Barve]] (Mentioned only) - [[Bruallki]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Nerf - Legends\|Nerf]] (Mentioned only) - [[Tauntaun - Legends\|Tauntaun]] (Epigraph) |
 | --- |
 
 Droid models

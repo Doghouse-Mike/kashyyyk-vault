@@ -3,8 +3,8 @@ title: "Sabodor"
 aliases:
   - "Sabador"
 source: "https://starwars.fandom.com/wiki/Sabodor"
-revision: 13895395
-archived: 2026-12-03
+revision: 15911997
+archived: 2026-12-29
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Legends articles]]"
@@ -39,7 +39,7 @@ tags:
 
 Sabodor settled on [[Etti IV - Legends|Etti IV]] where he established [[Sabodor's - Legends|Sabodor's]], an exotic pet-store. He catered to the rich upper class of Etti IV, who desired his acquisitions as a means of showing off their wealth. Of the numerous pet-stores, his was considered the best.
 
-Sabodor sold a [[Dinko (creature)|dinko]] to [[Han Solo - Legends|Han Solo]] who planned to use it to repay [[Ploovo Two-For-One - Legends|Ploovo Two-For-One]], but only after declining to purchase [[Chewbacca - Legends|Chewbacca]], initially believing Solo intended to sell the [[Wookiee - Legends|Wookiee]].
+Sabodor sold a [[Dinko (creature) - Legends|dinko]] to [[Han Solo - Legends|Han Solo]] who planned to use it to repay [[Ploovo Two-For-One - Legends|Ploovo Two-For-One]], but only after declining to purchase [[Chewbacca - Legends|Chewbacca]], initially believing Solo intended to sell the [[Wookiee - Legends|Wookiee]].
 
 ## Behind the scenes
 

@@ -3,8 +3,8 @@ title: "Tarados Gon/Legends"
 aliases:
   - "Tarados Gon/Legends"
 source: "https://starwars.fandom.com/wiki/Tarados_Gon/Legends"
-revision: 15771575
-archived: 2026-12-03
+revision: 15912643
+archived: 2026-12-29
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -82,7 +82,7 @@ Gon armed himself with a blue-bladed [[Lightsaber - Legends|lightsaber]] with a 
 
 Tarados Gon and Saesee Tiin shake hands in a deleted scene.
 
-Tarados Gon appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-3] in scenes filmed at [[Fox Studios, Sydney]] from [[August 10]] to [[August 15]], [[2000]].[^Archives-8] The character was first revealed[^WebDoc-9] on [[February 26]], [[2002]][^Archive-10] with the release of the web documentary "[[Making Episode II Webdocs|Good to G.O.]],"[^WebDoc-9] and later made his first appearance in the [[Star Wars - Episode II — Attack of the Clones 4|fourth issue]] of the [[Star Wars - Episode II — Attack of the Clones (comic series)|comic book adaptation]] of Episode II, written by [[Henry Gilroy]] and illustrated by [[Jan Duursema]].[^AOTCComic-11] The issue was published on [[May 8]], 2002,[^ComicDate-12] ahead of Episode II's release date on [[May 16]] of that year.[^Year-13] Gon's name was first revealed through the [[StarWars.com]] "Ask the Jedi Council" feature on [[September 3]], 2002.[^Ask-the-Jedi-Council-14]
+Tarados Gon appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^AOTC-3] in scenes filmed at [[Fox Studios, Sydney]] from [[August 10]] to [[August 15]], [[2000]].[^Archives-8] The character was first revealed[^WebDoc-9] on [[February 26]], [[2002]][^Archive-10] with the release of the web documentary "[[Making Episode II Webdocs|Good to G.O.]],"[^WebDoc-9] and later made his first appearance in the [[Star Wars - Episode II — Attack of the Clones 4|fourth issue]] of the [[Star Wars - Episode II — Attack of the Clones (comic series)|comic book adaptation]] of Episode II, written by [[Henry Gilroy]] and illustrated by [[Jan Duursema]].[^AOTCComic-11] The issue was published on [[May 8]], 2002,[^ComicDate-12] ahead of Episode II's premiere in theatres on [[May 16]].[^Year-13] Gon's name was later revealed through the [[StarWars.com]] "Ask the Jedi Council" feature on [[September 3]], 2002.[^Ask-the-Jedi-Council-14]
 
 Gon is depicted with a blue lightsaber throughout most of the Geonosis battle sequence. However, the color of Gon's lightsaber changes to green when Mace Windu declines Count Dooku's surrender offer, and when the Assault Transports land.[^AOTC-3] Originally, the circumstances of the Jedi survivor circle differed from what appeared in the final film. The Jedi [[Ki-Adi-Mundi - Legends|Ki-Adi-Mundi]] and [[Plo Koon - Legends|Plo Koon]] deactivate the battle droids from a [[Lucrehulk-class battleship - Legends|control ship]], allowing the Jedi in the Petranaki arena to huddle. As they did so, Gon gave fellow Jedi [[Saesee Tiin - Legends|Saesee Tiin]] a hand shake.[^Complete-Saga-15]
 
@@ -103,7 +103,7 @@ Gon is depicted with a blue lightsaber throughout most of the Geonosis battle se
 [^AOTC-3]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Inside-4]: *[[Inside the Worlds of Star Wars - Attack of the Clones|Inside the Worlds of Star Wars: Attack of the Clones]]*
 [^Jedi-Casualties-5]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Jedi Casualties: Battle of Geonosis](https://web.archive.org/web/20100227232547/https://blogs.starwars.com/holocron/10) — [[Leland Chee]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/holocron/10) is defunct)
-[^Yoda-6]:  [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
+[^Yoda-6]: [Yoda](https://web.archive.org/web/20140104071254/http://starwars.com/explore/encyclopedia/characters/yoda) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/yoda) is defunct)
 [^ROTJ-7]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Archives-8]: *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]*
 [^WebDoc-9]: [[Making Episode II Webdocs]]: [Part 10: Good to G.O.](https://www.starwars.com/video/good-to-g-o) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220125041359/https://www.starwars.com/video/good-to-g-o))

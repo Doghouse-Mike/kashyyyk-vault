@@ -3,8 +3,8 @@ title: "Gundark's Fantastic Technology: Personal Gear"
 aliases:
   - "Gundark's Fantastic Technology: Personal Gear"
 source: "https://starwars.fandom.com/wiki/Gundark's_Fantastic_Technology:_Personal_Gear"
-revision: 15750266
-archived: 2026-12-02
+revision: 15912037
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -103,7 +103,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Airspeeder - Legends\|Airspeeder]] - [[Aqua-skimmer]] - [[Floater (disambiguation)\|Floater]] - [[Landspeeder - Legends\|Landspeeder]] - [[Para-wing glider]]   - [[R-19 Paraglider]] - [[Repulsorcraft - Legends\|Repulsorcraft]]   - [[LAVr QH-7 Chariot - Legends\|LAVr QH-7 Chariot]] - [[Speeder - Legends\|Speeder]] - [[Starfighter - Legends\|Starfighter]]   - [[X-wing starfighter - Legends\|X-wing starfighter]] - [[Starship - Legends\|Starship]]   - [[Cruiser - Legends\|Cruiser]]     - [[Guardian-class light cruiser\|*Guardian*-class light cruiser]] (as Customs cruiser)   - [[Freighter - Legends\|Freighter]]     - [[Tramp freighter - Legends\|Tramp freighter]]   - *[[Kuari Princess II]]*   - [[Luxury cruiser - Legends\|Luxury cruiser]]   - [[Passenger liner - Legends\|Passenger liner]]   - [[Shuttle - Legends\|Shuttle]]   - [[Star Destroyer - Legends\|Star Destroyer]]   - *[[The Prishellan Dawn]]*   - [[Starcutter - Legends\|Starcutter]]   - [[Transport - Legends\|Transport]] - [[Super-borer]] - [[Swoop - Legends\|Swoop]] - [[Walker - Legends\|Walker]]   - [[All Terrain Armored Transport - Legends\|All Terrain Armored Transport]]   - [[All Terrain Scout Transport - Legends\|All Terrain Scout Transport]] |
+| - [[Airspeeder - Legends\|Airspeeder]] - [[Aqua-skimmer]] - [[Floater (disambiguation)\|Floater]] - [[Landspeeder - Legends\|Landspeeder]] - [[Para-wing glider - Legends\|Para-wing glider]]   - [[R-19 Paraglider]] - [[Repulsorcraft - Legends\|Repulsorcraft]]   - [[LAVr QH-7 Chariot - Legends\|LAVr QH-7 Chariot]] - [[Speeder - Legends\|Speeder]] - [[Starfighter - Legends\|Starfighter]]   - [[X-wing starfighter - Legends\|X-wing starfighter]] - [[Starship - Legends\|Starship]]   - [[Cruiser - Legends\|Cruiser]]     - [[Guardian-class light cruiser\|*Guardian*-class light cruiser]] (as Customs cruiser)   - [[Freighter - Legends\|Freighter]]     - [[Tramp freighter - Legends\|Tramp freighter]]   - *[[Kuari Princess II]]*   - [[Luxury cruiser - Legends\|Luxury cruiser]]   - [[Passenger liner - Legends\|Passenger liner]]   - [[Shuttle - Legends\|Shuttle]]   - [[Star Destroyer - Legends\|Star Destroyer]]   - *[[The Prishellan Dawn]]*   - [[Starcutter - Legends\|Starcutter]]   - [[Transport - Legends\|Transport]] - [[Super-borer]] - [[Swoop - Legends\|Swoop]] - [[Walker - Legends\|Walker]]   - [[All Terrain Armored Transport - Legends\|All Terrain Armored Transport]]   - [[All Terrain Scout Transport - Legends\|All Terrain Scout Transport]] |
 | --- |
 
 Weapons and technology

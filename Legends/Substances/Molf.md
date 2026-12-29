@@ -1,8 +1,8 @@
 ---
 title: "Molf"
 source: "https://starwars.fandom.com/wiki/Molf"
-revision: 15908737
-archived: 2026-12-25
+revision: 15911932
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Materials and textiles]]"
@@ -43,6 +43,7 @@ Molf was first mentioned by the reference book *[[Star Wars - Revenge of the Sit
 - *[[Obsessed With Star Wars]]*
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. I ("Eekway, Chi")
 - *[[Star Wars Annual 2010]]* (Picture only)
+- *[[Star Wars - 123|Star Wars: 123]]* (Picture only)
 
 ## Notes and references
 

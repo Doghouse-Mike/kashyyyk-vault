@@ -1,8 +1,8 @@
 ---
 title: "Alliance base"
 source: "https://starwars.fandom.com/wiki/Alliance_base"
-revision: 15910614
-archived: 2026-12-27
+revision: 15912069
+archived: 2026-12-29
 categories:
   - "[[Category - Eternal Alliance locations]]"
   - "[[Category - Legends articles]]"
@@ -63,9 +63,23 @@ The Eternal Alliance base housed both former Imperial and Republic starfighters.
 
 After SCORPIO seized the [[Eternal Throne]] and revealed the base's location to [[Arcann]] to test whether he would retake his throne or strike the Alliance first, the Commander left forces behind to guard against a ground assault before taking the *[[Gravestone]]* into orbit for the [[Battle of Odessen]]. Following the victory in orbit, the base served as a rallying point that swelled Alliance ranks and enabled the formation of the Alliance fleet. Later, during the attempted coup by former Supreme Chancellor [[Leontyne Saresh]], she arrived at the base to deliver a speech before Alliance personnel until the Commander intervened and ordered her imprisoned. Following the skirmish on [[Iokath]], the Alliance returned to Odessen and began upgrading the *Gravestone* with recovered Iokathi datafiles. When [[Arcann]] joined the Alliance after [[Grand Festival of Empress Vaylin|Operation Dragon's Maw]], he was brought back to the base despite initial hostility from personnel who had suffered under his reign.
 
+![The Assault on Odessen saw Vaylin's death on the Alliance base landing pad.|250](https://static.wikia.nocookie.net/starwars/images/c/cf/Vaylins_end.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Assault on Odessen saw Vaylin's death on the Alliance base landing pad.
+
+The Assault on Odessen saw Vaylin's death on the Alliance base landing pad.
+
 During the [[Assault on Odessen|Second Battle of Odessen]], heavy fighting broke out across the base, its landing platform, and surrounding fronts while the *Gravestone* remained in dry dock undergoing Iokathi upgrades. Forces fought side by side with recruits on the surface until [[Vaylin]] descended to the landing platform, where she was killed by the Commander as Zakuulan forces surrendered en masse.
 
 ### Eternal Alliance and Third Galactic War
+
+![Following the reformation into the Eternal Alliance, the Eternal Throne was moved to the base.|250](https://static.wikia.nocookie.net/starwars/images/1/16/Peacekeeping_Alliance_base.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Following the reformation into the Eternal Alliance, the Eternal Throne was moved to the base.
+
+Following the reformation into the Eternal Alliance, the Eternal Throne was moved to the base.
 
 After the [[Battle of Zakuul]] and the reformation of the [[Eternal Alliance]], the Eternal Throne was relocated from the Spire to Odessen and installed inside the base to issue orders directly to the [[Eternal Fleet]], with light-side and dark-side choices determining whether its control mechanisms were placed in the updated war room or an actual throne room. The base continued to serve as the Alliance's headquarters during the [[War on Iokath]], the aftermath of the [[Crisis on Umbara]] (when the Commander returned empty-handed and sent a HoloNet broadcast to Theron), the diplomatic visit of [[Aristocra]] [[Saganu]], and the [[Mission to Nathema (Zildrog)|Nathema Conspiracy]]. Although [[Zildrog]] remotely took the *Gravestone* into orbit and targeted Odessen, the base suffered only minimal damage with no Alliance casualties before the *Gravestone* and Eternal Fleet were destroyed, prompting many members to rejoin their original factions.
 
@@ -93,7 +107,7 @@ The Alliance base first appeared in Chapter IX of *[[Star Wars - The Old Republi
 ## Notes and references
 
 [^Date-1]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)), the first chapter of *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* takes place in [[3636 BBY]] and the ninth chapter in [[3630 BBY]]. The expansion states that [[Alliance Commander|the Outlander]] woke up five [[Standard year - Legends|years]] after the events of the first chapter, placing Chapters II through VIII in [[3631 BBY]].
-[^Destruction-2]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
+[^Destruction-2]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Main story events released in [[2026]], such as Game Update 7.9: Legacy Reborn is set in [[3622 BBY]] per additional reasoning here. The events of Game Update 8.0: Masters of the Force take place immediately after Legacy Reborn. Therefore, the events of Game Update 8.0: Masters of the Force can be placed around 3622 [[Galactic Standard Calendar|BBY]].
 [^Galaxy-in-Chaos-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Odessen]]
 [^KOTFE-Chapter-9-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* — Chapter IX: The Alliance
 [^KOTET-Chapter-9-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Chapter IX: The Eternal Throne

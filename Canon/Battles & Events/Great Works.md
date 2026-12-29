@@ -3,8 +3,8 @@ title: "Great Works"
 aliases:
   - "Great works"
 source: "https://starwars.fandom.com/wiki/Great_Works"
-revision: 15812939
-archived: 2026-12-02
+revision: 15912795
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic projects and operations]]"
@@ -20,7 +20,7 @@ tags:
 
 Starlight Beacon was one of Lina Soh's Great Works
 
-The **Great Works** were a group of projects undertaken by the [[Galactic Republic]] under [[Supreme Chancellor]] [[Lina Soh]] during the [[High Republic Era]]. The [[Starlight Beacon]], a massive [[Space station|space station]] constructed on the [[Galactic Frontier|frontier]] of [[The galaxy|the galaxy]], was one of Soh's Great Works. Other Great Works that Soh had planned included the [[Republic Fair]], construction of [[Communications relay|communications relays]] throughout the galaxy, the negotiation of a [[Quarren–Mon Calamari peace accords|treaty]] between the [[Quarren]] and [[Mon Calamari]], cracking the code on [[Bacta|bacta]] cultivation,[^Light-of-the-Jedi-1] the [[Grand Renewal]] on [[Kwenn]],[^The-Living-Force-2] and other technological innovations.[^Light-of-the-Jedi-1]
+The **Great Works** were a group of projects undertaken by the [[Galactic Republic]] under [[Supreme Chancellor]] [[Lina Soh]] during the [[High Republic Era]]. The [[Starlight Beacon]], a massive [[Space station|space station]] constructed on the [[Galactic Frontier|frontier]] of [[The galaxy|the galaxy]], was one of Soh's Great Works. Other Great Works that Soh had planned included the [[Republic Fair]], construction of [[Communications relay|communications relays]] throughout the galaxy, the negotiation of a [[Quarren–Mon Calamari peace accords|treaty]] between the [[Quarren]] and [[Mon Calamari]], cracking the code on [[Bacta|bacta]] cultivation, the [[Salvation-class Republic medical frigate|*Salvation*-class Republic medical frigate]], *[[Panacea]]*,[^Light-of-the-Jedi-1] the [[Grand Renewal]] on [[Kwenn]],[^The-Living-Force-2] and other technological innovations.[^Light-of-the-Jedi-1]
 
 ## Behind the scenes
 
@@ -82,4 +82,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Wielkie_Projekty)
 
 - Related categories:
-- Great Works
+- [[Category - Great Works|Great Works]]

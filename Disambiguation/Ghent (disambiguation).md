@@ -3,8 +3,8 @@ title: "Ghent (disambiguation)"
 aliases:
   - "Ghent"
 source: "https://starwars.fandom.com/wiki/Ghent_(disambiguation)"
-revision: 13797163
-archived: 2026-12-02
+revision: 15911908
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -19,6 +19,7 @@ tags:
 In real world:
 
 - An online nickname used by [[Paul Ens]]
+- [[Ghent the Slicer]]
 
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Mission to Yorn Skot"
 source: "https://starwars.fandom.com/wiki/Mission_to_Yorn_Skot"
-revision: 15418445
-archived: 2026-12-02
+revision: 15911559
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Yorn Skot]]"
@@ -31,7 +31,13 @@ A **mission to York Skot** was carried out by the elite [[Clone commando - Legen
 
 - ![CWACite|70](https://static.wikia.nocookie.net/starwars/images/6/67/CWACite.png/revision/latest/scale-to-width-down/800)
 
-   "[[The Drop (comic story)|The Drop]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]]
+   "[[The Drop (comic story)|The Drop]]" — [[Star Wars - Clone Wars Adventures Volume 6|*Star Wars: Clone Wars Adventures* Volume 6]] (First appearance)
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 
 ## Notes and references
 

@@ -1,12 +1,11 @@
 ---
 title: "Frontier's Peril"
 source: "https://starwars.fandom.com/wiki/Frontier's_Peril"
-revision: 15910741
-archived: 2026-12-27
+revision: 15911715
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Holodramas]]"
-  - "[[Category - Stubs]]"
 type: "Holodrama"
 continuity: "Canon"
 kind: "Media"

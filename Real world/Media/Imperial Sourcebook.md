@@ -5,8 +5,8 @@ aliases:
   - "The Imperial Sourcebook"
   - "The Imperial Sourcebook, Second Edition"
 source: "https://starwars.fandom.com/wiki/Imperial_Sourcebook"
-revision: 15779808
-archived: 2026-12-02
+revision: 15912019
+archived: 2026-12-29
 categories:
   - "[[Category - 1989 releases]]"
   - "[[Category - Legends media]]"
@@ -151,7 +151,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[1 - 4 - 16 - 64 Plan\|1/4/16/64 Plan]] - [[Akinetic field]] - [[Baradium - Legends\|Baradium]] - [[Base Delta Zero - Legends\|Base Delta Zero]] - Blasterblaze - [[Ceraglass]] - [[Coordinated Bombing-Landing]] - [[Corporate Sector System Development Programs]] - [[Datamemo]] - [[Diamond - Legends\|Diamond]] - [[Dirtbug]] - [[Document RS.SS. 225863a.NS.1771.PP.24]] - [[Economics - Legends\|Economics]] (First mentioned) - [[Gathi]] (First mentioned) - [[Ghothian slime pool]] (First mentioned) - [[Graphite]] - [[Holopanel]] - [[Holosculpture]] - [[Homeworld - Legends\|Homeworld]] - [[Holomedia\|Hypermedia]] - [[Imperial Communique 2734.19g]] - [[Native Management and Industrialization Service]] - *[[Official History of the Rebellion, Volume One]]* | - [[Order of Battle - Legends\|Order of Battle]] - [[Oversector - Legends\|Oversector]] - [[Participlay]] - [[Permacite - Legends\|Permacite]] - [[Planet - Legends\|Planet]] - [[Polyweave]] - [[Outer Rim Territories - Legends\|Rimward]] - [[Sand-casting]] - [[Sector - Legends\|Sector]] - Senate Security Hearing - [[Shock couch]] - [[Star - Legends\|Star]] - [[Star system - Legends\|Star system]] - [[Stunsafe]] - [[Surface Operation Training Document 89]] - [[Tarkin Doctrine - Legends\|Tarkin Doctrine]] (also as Imperial Communique 001044.92v) - *[[The Imperial Army — A Guide to Army Training for New Recruits]]* - [[Thought-caste]] - [[Transnovel]] - [[Transparisteel - Legends\|Transparisteel]] - [[Vertical Swoop]] - [[Vacierite]] (First mentioned) - [[Wegsphere]] |
+| - [[1 - 4 - 16 - 64 Plan\|1/4/16/64 Plan]] - [[Akinetic field]] - [[Baradium - Legends\|Baradium]] - [[Base Delta Zero - Legends\|Base Delta Zero]] - Blasterblaze - [[Ceraglass]] - [[Coordinated Bombing-Landing]] - [[Corporate Sector System Development Programs]] - [[Datamemo]] - [[Diamond - Legends\|Diamond]] - [[Dirtbug]] - [[Document RS.SS. 225863a.NS.1771.PP.24]] - [[Economics - Legends\|Economics]] (First mentioned) - [[Gathi]] (First mentioned) - [[Ghothian slime pool]] (First mentioned) - [[Graphite - Legends\|Graphite]] - [[Holopanel]] - [[Holosculpture]] - [[Homeworld - Legends\|Homeworld]] - [[Holomedia\|Hypermedia]] - [[Imperial Communique 2734.19g]] - [[Native Management and Industrialization Service]] - *[[Official History of the Rebellion, Volume One]]* | - [[Order of Battle - Legends\|Order of Battle]] - [[Oversector - Legends\|Oversector]] - [[Participlay]] - [[Permacite - Legends\|Permacite]] - [[Planet - Legends\|Planet]] - [[Polyweave]] - [[Outer Rim Territories - Legends\|Rimward]] - [[Sand-casting]] - [[Sector - Legends\|Sector]] - Senate Security Hearing - [[Shock couch]] - [[Star - Legends\|Star]] - [[Star system - Legends\|Star system]] - [[Stunsafe]] - [[Surface Operation Training Document 89]] - [[Tarkin Doctrine - Legends\|Tarkin Doctrine]] (also as Imperial Communique 001044.92v) - *[[The Imperial Army — A Guide to Army Training for New Recruits]]* - [[Thought-caste]] - [[Transnovel]] - [[Transparisteel - Legends\|Transparisteel]] - [[Vertical Swoop]] - [[Vacierite]] (First mentioned) - [[Wegsphere]] |
 | --- | --- |
 
 ## Sources

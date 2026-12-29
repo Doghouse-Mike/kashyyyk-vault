@@ -3,8 +3,8 @@ title: "October 8"
 aliases:
   - "Oct 8"
 source: "https://starwars.fandom.com/wiki/October_8"
-revision: 15731652
-archived: 2026-12-02
+revision: 15911394
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,8 @@ tags:
 - [[1980]] – [[The Empire Strikes Back Weekly 137|*The Empire Strikes Back Weekly* 137]] published.
 - [[1995]] – *[[Junior Jedi Knights - The Golden Globe|Junior Jedi Knights: The Golden Globe]]* published.
 - [[1997]] – *[[Star Wars - Shadows of the Empire - The Official Strategy Guide|Star Wars: Shadows of the Empire: The Official Strategy Guide]]* published.
+- 1997 – [[Star Wars - Das offizielle Magazin 7|*Star Wars - Das offizielle Magazin* 7]] published.[^Date-2]
+- [[2003]] – [[Star Wars - Das offizielle Magazin 31|*Star Wars - Das offizielle Magazin* 31]] published.[^DOM31-3]
 - [[2008]] – *[[Iridonian Darkness]]* published on [[Wizards.com]].
 - [[2010]] – "[[Corruption (episode)|Corruption]]" airs on [[Cartoon Network]].
 - [[2016]] – "[[The Antilles Extraction]]" airs on [[Disney XD]].
@@ -34,6 +36,8 @@ tags:
 ## Notes and references
 
 [^Sigourney-Weaver-1]: [Sigourney Weaver](https://www.britannica.com/biography/Sigourney-Weaver) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([[April 13]], [[2026]]) ([backup link](https://web.archive.org/web/20260518214754/https://www.britannica.com/biography/Sigourney-Weaver))
+[^Date-2]: [*Offizielles Star Wars Magazin* #7](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-7) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-7))
+[^DOM31-3]: [Das Offizielle Magazin #31](https://web.archive.org/web/20050402023117/https://www.starwars.com/community/news/2003/10/news20031007.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/10/news20031007.html) is defunct)
 
 ## External links
 

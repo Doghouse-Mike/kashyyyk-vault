@@ -16,7 +16,7 @@ This category is for missions that took place during the [[Great Peace of the Re
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (48)
+## Pages in this category (49)
 
 - [[Assassination attempt on Baroness Omnino]]
 - [[Assassination attempt on Mazara]]
@@ -43,6 +43,7 @@ This category is for missions that took place during the [[Great Peace of the Re
 - [[Mission to Kiffex]]
 - [[Mission to Kintan]]
 - [[Mission to Mawan]]
+- [[Mission to Mes Cavoli]]
 - [[Mission to Metellos]]
 - [[Mission to New Apsolon]]
 - [[Mission to Oba Diah (Sifo-Dyas) - Legends|Mission to Oba Diah (Sifo-Dyas)/Legends]]

@@ -15,9 +15,7 @@ trade_routes:
 climate:
   - "Arid"
 terrain:
-  - "Lakes"
-  - "Mountains"
-  - "Plateaus"
+  - "Rocky surface dominated by snowcapped mountains"
 native_species:
   - "Xi Charrian"
 affiliation:
@@ -64,7 +62,7 @@ tags:
 
 > [!note] World
 > **Climate:** Arid  
-> **Terrain:** Lakes, Mountains, Plateaus  
+> **Terrain:** Rocky surface dominated by snowcapped mountains  
 
 > [!info] People & power
 > **Native species:** Xi Charrian  

@@ -3,8 +3,8 @@ title: "Imperial combat assault tank pilot"
 aliases:
   - "Imperial Tank Driver"
 source: "https://starwars.fandom.com/wiki/Imperial_combat_assault_tank_pilot"
-revision: 15711182
-archived: 2026-12-02
+revision: 15912257
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial combat driver variants]]"
@@ -95,7 +95,7 @@ Some sources including *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Panzerfahrer%23kanon)
+- [Deutsch](https://www.jedipedia.net/wiki/Panzerfahrer)
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%A0%9C%EA%B5%AD_%ED%98%B8%EB%B2%84%EC%A0%84%EC%B0%A8_%EC%9A%B4%EC%A0%84%EB%B3%91)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%BB%E3%82%B3%E3%83%B3%E3%83%90%E3%83%83%E3%83%88%E3%83%BB%E3%82%A2%E3%82%B5%E3%83%AB%E3%83%88%E3%83%BB%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%BB%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E5%B8%9D%E5%9B%BD%E8%BB%8D%E6%88%A6%E9%97%98%E5%BC%B7%E8%A5%B2%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%BB%E3%83%91%E3%82%A4%E3%83%AD%E3%83%83%E3%83%88)
 - [português](https://starwars.fandom.com/pt/wiki/Piloto_do_tanque_de_assalto_e_combate_Imperial)

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,905)
+## Pages in this category (2,906)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
@@ -340,6 +340,7 @@ In other languages
 - [[Carnivorous plant (Felucia)]]
 - [[Carnivorous plant (Twon Ketee)]]
 - [[Carp]]
+- [[Cassian's supercar]]
 - [[Castaways (The Island)]]
 - [[Castilon Run Cup]]
 - [[Catacomb Club]]
@@ -1024,6 +1025,5 @@ In other languages
 - [[How to build your own lightsaber]]
 - [[Howie (tauntaun)]]
 - [[Hsskhor]]
-- [[Huey, Chewy, and Gooey]]
 
-*…and 1,905 more — see this note's backlinks.*
+*…and 1,906 more — see this note's backlinks.*

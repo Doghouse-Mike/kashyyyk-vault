@@ -6,8 +6,8 @@ aliases:
   - "Legacy of the Sith"
   - "LotS"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Old_Republic:_Legacy_of_the_Sith"
-revision: 15892915
-archived: 2026-12-21
+revision: 15912133
+archived: 2026-12-29
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Legends media]]"
@@ -30,7 +30,7 @@ tags:
 > | Platform(s) | [Microsoft Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) |
 > | Base game | *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* |
 > | **Chronological information** | |
-> | Timeline | c. [[3625 BBY]][^TOR-updates-7-0-6] – c. [[3621 BBY]][^TOR-updates-7-9-7] |
+> | Timeline | c. [[3625 BBY]][^TOR-updates-7-0-6] – c. [[3622 BBY]][^TOR-updates-7-9-7] |
 > | Previous | [[Star Wars - The Old Republic - Onslaught\|*Onslaught*]] |
 > | Next | [[Star Wars - The Old Republic - Masters of the Force\|*Masters of the Force*]] |
 
@@ -231,7 +231,7 @@ Miscellanea
 [^Delay-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Update on Legacy of the Sith](https://www.swtor.com/info/news/article/20211207) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20211207171356/https://www.swtor.com/info/news/article/20211207))
 [^HeroEngine-5]: [Developer Profiles: Star Wars: The Old Republic](http://www.heroengine.com/spotlights/swtor-2) on [www.heroengine.com](http://www.heroengine.com) ([backup link](https://web.archive.org/web/20120124232850/http://www.heroengine.com/spotlights/swtor-2))
 [^TOR-updates-7-0-6]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe," meaning that content released in [[2022]] such as *Legacy of the Sith* is set in [[3625 BBY]]. Therefore, the events of Game Update 7.0: Legacy of the Sith can be placed around 3625 [[Galactic Standard Calendar|BBY]].
-[^TOR-updates-7-9-7]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.9: Legacy Reborn, released in [[2026]], take place around [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here.
+[^TOR-updates-7-9-7]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.9: Legacy Reborn, released in [[2026]], with main story events taking place around [[3622 BBY]] per additional reasoning here.
 [^Announcement-8]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Announcing Legacy of the Sith, the next expansion for Star Wars: The Old Republic](https://www.swtor.com/info/news/article/20210701) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220314021240/https://www.swtor.com/info/news/article/20210701))
 [^9]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) ***Star Wars: The Old Republic: Legacy of the Sith*** — Mission: "Digging Deeper" on Elom
 [^10]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) ***Star Wars: The Old Republic: Legacy of the Sith*** — Mission: "Digging Deeper" on Odessen

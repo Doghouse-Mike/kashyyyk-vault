@@ -4,8 +4,8 @@ aliases:
   - "Ororo Transportation/Legends"
   - "Ororo"
 source: "https://starwars.fandom.com/wiki/Ororo_Transportation/Legends"
-revision: 15883816
-archived: 2026-12-02
+revision: 15912068
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tenloss Syndicate companies]]"
@@ -53,14 +53,14 @@ Ororo was a competitor of [[Xizor Transport Systems - Legends|Xizor Transport Sy
 
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]]
+   "[[Galaxywide NewsNets]]" — [[Star Wars Adventure Journal 14|*Star Wars Adventure Journal* 14]] (Mentioned only)
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* (Mentioned only)
-- "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]*
+- "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]* (Mentioned only)
 - [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
 
 ## Sources
 
-- *[[Galaxy Guide 11 - Criminal Organizations|Galaxy Guide 11: Criminal Organizations]]*
+- *[[Galaxy Guide 11 - Criminal Organizations|Galaxy Guide 11: Criminal Organizations]]* (First mentioned)
 - *[[The Secrets of Star Wars - Shadows of the Empire|The Secrets of Star Wars: Shadows of the Empire]]*
 - *[[Shadows of the Empire Sourcebook]]*
 
@@ -75,10 +75,23 @@ Ororo was a competitor of [[Xizor Transport Systems - Legends|Xizor Transport Sy
 
    "[[Special Military Unit Intelligence Update]]" — [[Star Wars Adventure Journal 15|*Star Wars Adventure Journal* 15]]
 - *[[Platt's Smugglers Guide]]*
+- *[[Star Wars Encyclopedia]]*
 - *[[The Essential Guide to Planets and Moons]]*
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- [[The Official Star Wars Fact File 70|*The Official Star Wars Fact File* 70]] XIZ 1-4: The Rise of Prince Xizor and Black Sun
+- [[The Official Star Wars Fact File 82|*The Official Star Wars Fact File* 82]] XIZ 5-6: Prince Xizor (Indirect mention only)
+- [[The Official Star Wars Fact File 92|*The Official Star Wars Fact File* 92]] BLA 1-4: Black Sun
 - [[The Official Star Wars Fact File 125|*The Official Star Wars Fact File* 125]] VER 1-2: Vergesso Asteroid Field
 - *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Essential Atlas]]*
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Guri](https://web.archive.org/web/20100328090038/http://starwars.com/databank/droid/guri/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/guri/index.html) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Xizor, Prince](https://web.archive.org/web/20110629023013/http://starwars.com/databank/character/princexizor/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/princexizor/index.html) is defunct)
 - *[[The Essential Guide to Warfare]]*
+- [[The Official Star Wars Fact File Part 21|*The Official Star Wars Fact File Part* 21]] 3 ABY 37-40: The Rise of Prince Xizor
 - *[[Strongholds of Resistance]]*
 
 ## Notes and references

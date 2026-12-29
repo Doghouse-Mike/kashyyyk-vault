@@ -3,8 +3,8 @@ title: "Sword of the Empire"
 aliases:
   - "The Sword of the Empire"
 source: "https://starwars.fandom.com/wiki/Sword_of_the_Empire"
-revision: 15670711
-archived: 2026-12-03
+revision: 15912002
+archived: 2026-12-29
 categories:
   - "[[Category - 2009 articles and stories]]"
   - "[[Category - Dawn of Defiance]]"
@@ -51,7 +51,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] - [[Fear moss]]   - [[Gray fear moss]] - [[Greethka]] - [[Mynock - Legends\|Mynock]] - [[Ysalamiri - Legends\|Ysalamir]] (Mentioned only) |
+| - [[Dinko (creature) - Legends\|Dinko]] - [[Fear moss]]   - [[Gray fear moss]] - [[Greethka]] - [[Mynock - Legends\|Mynock]] - [[Ysalamiri - Legends\|Ysalamir]] (Mentioned only) |
 | --- |
 
 Droid models

@@ -1,8 +1,8 @@
 ---
 title: "Alissyndrex delga Cantonica Provincion"
 source: "https://starwars.fandom.com/wiki/Alissyndrex_delga_Cantonica_Provincion"
-revision: 15731374
-archived: 2026-12-02
+revision: 15911371
+archived: 2026-12-29
 categories:
   - "[[Category - Arms dealers]]"
   - "[[Category - Canon articles]]"

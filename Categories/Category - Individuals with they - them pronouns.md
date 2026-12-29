@@ -34,7 +34,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (117)
+## Pages in this category (118)
 
 - [['Ember'|"Ember"]]
 - [['Holo'|"Holo"]]
@@ -102,6 +102,7 @@ In other languages
 - [[Pentik]]
 - [[Qlaern Hirf]]
 - [[Rap Arcon]]
+- [[Revan Adara]]
 - [[Sage Kinzem]]
 - [[Selfin Jook]]
 - [[Selli]]

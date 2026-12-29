@@ -3,8 +3,8 @@ title: "September 13"
 aliases:
   - "Sep 13"
 source: "https://starwars.fandom.com/wiki/September_13"
-revision: 15616336
-archived: 2026-12-03
+revision: 15912231
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -18,6 +18,8 @@ tags:
 - [[1978]] – [[Star Wars Weekly 32|*Star Wars Weekly* 32]] published.
 - [[1983]] – [[Star Wars (1977) 78|*Star Wars* 78]] published.
 - [[1986]] – "[[The Crystal Cloak]]" and "[[The Wish Plant]]" air on [[ABC Television Network|ABC]].
+- [[1999]] – *[[Star Wars - Pit Droids|Star Wars: Pit Droids]] released.[^LLPR-1]*
+- 1999 – [[Star Wars - Das offizielle Magazin 15|*Star Wars - Das offizielle Magazin* 15]] published.[^Date-2]
 - 2001 – *[[The Fall of Cloud City]]* published at [[Wizards.com]].
 - [[2002]] – [[Star Wars Insider 62|*Star Wars Insider* 62]] released for subscribers.
 - [[2005]] – [[Star Wars Insider 84|*Star Wars Insider* 84]] released for subscribers.
@@ -37,6 +39,11 @@ tags:
 - 2023 – [[Obi-Wan Kenobi 1|*Obi-Wan Kenobi* 1]] published.
 - [[2024]] – *[[LEGO Star Wars - Rebuild the Galaxy|LEGO Star Wars: Rebuild the Galaxy]]* premiered on [[Disney+]].
 - 2024 – "[[Mine and Ours - The Andraven Circuit|Mine and Ours / The Andraven Circuit]]" aired on [[Disney Junior]].
+
+## Notes and references
+
+[^LLPR-1]: [LUCAS LEARNING® RELEASES STAR WARS® PIT DROIDS® - A GALAXY FULL OF MIND-BENDING LOGIC GAMES](http://www.lucaslearning.com/press/press_archive_pitdroids.htm) on [www.lucaslearning.com](http://www.lucaslearning.com) ([backup link](https://web.archive.org/web/20111117210548/http://www.lucaslearning.com/press/press_archive_pitdroids.htm))
+[^Date-2]: [*Offizielles Star Wars Magazin* #15](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-15) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-15))
 
 ## External links
 

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (116)
+## Pages in this category (117)
 
 - [[88th Attack Squadron]]
 - [[94th Fighter - Attack Squadron|94th Fighter/Attack Squadron]]
@@ -131,6 +131,7 @@ In other languages
 - [[Twilight Squadron (Imperial)]]
 - [[Ulan Squadron]]
 - [[Unidentified Rebel Alliance squadron]]
+- [[Unidentified Rebel squadron]]
 - [[Viper Squadron (Rebel Alliance)]]
 - [[Vortex Squadron]]
 - [[Vortex Squadron (Arda I)]]

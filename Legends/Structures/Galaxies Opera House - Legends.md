@@ -6,8 +6,8 @@ aliases:
   - "Galaxies Opera"
   - "Galaxies Theater"
 source: "https://starwars.fandom.com/wiki/Galaxies_Opera_House/Legends"
-revision: 15871443
-archived: 2026-12-02
+revision: 15912515
+archived: 2026-12-29
 categories:
   - "[[Category - Coruscant entertainment buildings]]"
   - "[[Category - Galactic Republic locations]]"
@@ -79,9 +79,14 @@ The opera box which Palpatine and Skywalker sat in was blue-screened except for 
 
 ### Character designs and cameos
 
+> "*George wanted to see different cultures in the shot, so I researched formal costumes from different parts of the world: the Middle East, Turkey, Russia, Mongolia.*"
+>
+> ―Sang Jun Lee, on designing the opera house's characters
+>
+
 Concept art for the operagoers was designed by [[Sang Jun Lee]], and after the first sketches Lucas asked for the dresses to become "sexier, formal, \[and\] more glamorous." Jun researched formal costumes from the [Middle East](https://en.wikipedia.org/wiki/Middle_East), [Turkey](https://en.wikipedia.org/wiki/Turkey), [Russia](https://en.wikipedia.org/wiki/Russia), and [Mongolia](https://en.wikipedia.org/wiki/Mongolia), as Lucas wanted different cultures to be seen in the opera scenes.[^ArtOf-12] The concept art was then turned over to costume designer [[Trisha Biggar]], where Lucas allowed her to make changes if certain designs were impossible. Lucas emphasized the need for aliens to be present in the opera house scenes.[^MakingOf-13] Concept art for opera limousines were made by Ryan Church.[^ArtOf-12]
 
-The scenes at the opera featured numerous cameos from behind-the-scenes personnel for *Revenge of the Sith*, including George Lucas as Baron [[Notluwiski Papanoida - Legends|Papanoida]], and Lucas' daughters [[Amanda Lucas|Amanda]] and [[Katie Lucas|Katie]] as [[Terr Taneel - Legends|Terr Taneel]] and [[Chi Eekway Papanoida - Legends|Chi Eekway Papanoida]], respectively.[^MakingOf-13] Amanda's husband [[Jason Hallikainen]] portrays [[Són Halliikeenovich]],[^Family-Affair-17] who conversed with Taneel in the scene.[^ROTS-4] The box adjacent to Chancellor Palpatine's contained several ILM employees,[^Insider-125-18] namely VFX Producers [[Denise Ream]] and [[Janet Lewin]], Animation Director [[Rob Coleman]], and VFX Supervisors [[John Knoll]] and [[Roger Guyett]]. Pablo Hidalgo also appeared in the background of the opera scenes, having to wear contacts instead of glasses.[^Coruscant-Elite-7]
+The scenes at the opera featured numerous cameos from behind-the-scenes personnel for *Revenge of the Sith*, including George Lucas as Baron [[Notluwiski Papanoida - Legends|Papanoida]], and Lucas' daughters [[Amanda Lucas|Amanda]] and [[Katie Lucas|Katie]] as [[Terr Taneel - Legends|Terr Taneel]] and [[Chi Eekway Papanoida - Legends|Chi Eekway Papanoida]], respectively.[^MakingOf-13] Amanda's husband [[Jason Hallikainen]] portrayed [[Són Halliikeenovich]],[^Family-Affair-17] who conversed with Taneel in the scene.[^ROTS-4] The box adjacent to Chancellor Palpatine's contained several ILM employees,[^Insider-125-18] namely VFX Producers [[Denise Ream]] and [[Janet Lewin]], Animation Director [[Rob Coleman]], and VFX Supervisors [[John Knoll]] and [[Roger Guyett]]. Pablo Hidalgo also appeared in the background of the opera scenes, having to wear contacts instead of glasses.[^Coruscant-Elite-7]
 
 ### Concept art gallery
 
@@ -113,6 +118,14 @@ CGO.030: Coruscant Galaxies Opera House Concept by Ryan Church[^ArtOf-12]
 ![Opera Box P.O.V. by Ryan Church[12|185](https://static.wikia.nocookie.net/starwars/images/a/a7/OperaBoxPOV-Church.jpg/revision/latest/scale-to-width-down/800)
 
 Opera Box P.O.V. by Ryan Church[^ArtOf-12]
+
+![Opera Staircase by Ryan Church[12|185](https://static.wikia.nocookie.net/starwars/images/7/7f/OperaStairsConcept-Church.jpg/revision/latest/scale-to-width-down/800)
+
+Opera Staircase by Ryan Church[^ArtOf-12]
+
+![Squid Lake by Ryan Church[19|185](https://static.wikia.nocookie.net/starwars/images/e/e2/SquidLakeConcept-RyanChurch.jpg/revision/latest/scale-to-width-down/800)
+
+*Squid Lake* by Ryan Church[^Ryan-Church-19]
 
 |  |
 | --- |
@@ -158,6 +171,7 @@ Opera Box P.O.V. by Ryan Church[^ArtOf-12]
 [^SkywalkerSage-16]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]: "ILM Episode III Siggraph Reel"
 [^Family-Affair-17]: [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
 [^Insider-125-18]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Classic Moment|Classic Moment: The Tragedy of Darth Plagueis]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
+[^Ryan-Church-19]: [Ryan Church Episode III](http://ryanchurch.com/star-wars-iii) on [[Ryan Church]]'s [official website](http://www.ryanchurch.com) ([backup link](https://web.archive.org/web/20201112010858/http://ryanchurch.com/star-wars-iii))
 
 In other languages
 

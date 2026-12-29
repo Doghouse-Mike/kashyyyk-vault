@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Force Collection"
   - "Force Collection"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Force_Collection"
-revision: 15761846
-archived: 2026-12-03
+revision: 15911167
+archived: 2026-12-29
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Canon card games]]"
@@ -220,7 +220,7 @@ Droid models
 
 Events
 
-| - [[Stark Hyperspace War]] (First mentioned) - [[Boonta Eve Classic]] - [[Republic Era]]   - [[Clone Wars]]     - [[Battle on Carlac]] (Indirect mention only)     - [[Battle of Coruscant]]     - [[Battle of Kamino]]     - [[Battle of Kashyyyk]]     - [[Battle of Khorm]]     - [[Battle of Mygeeto]]     - [[Battle of Quell]] (Indirect mention only)     - [[First Battle of Geonosis]]     - [[Mission to Grievous's castle\|Mission to Vassek 3]]     - [[Riot at the Republic Judiciary Central Detention Center]]     - [[Showdown at Toydaria]] (Indirect mention only)     - [[Showdown on Coruscant]]     - [[Plan to kidnap Chancellor Palpatine]] (Indirect mention only)   - [[Festival of Light]]   - [[Invasion of Naboo]]   - [[Mission to Moraband]]   - [[Safe cargo objective]] (Indirect mention only)   - [[Separatist Crisis]]     - [[Plot to assassinate Senator Amidala]] (Indirect mention only)     - [[Mission to Kamino (Separatist Crisis)\|Duel on Kamino]]   - [[Trial of Ahsoka Tano]] - [[First Order-Resistance War]]   - [[Battle of Starkiller Base]] - [[Imperial Era]]   - [[Galactic Civil War]]     - [[Battle of Endor]]     - [[Battle of Hoth]]     - [[Battle of Scarif]]     - [[Battle of Yavin]]     - [[Capture of the Death Star test unit]] (First appearance)     - [[Secret mission to Tatooine]]     - [[Destruction of Alderaan]]   - [[Great Jedi Purge]]     - [[Duel on Mustafar]]   - [[Rescue of Han Solo]] |
+| - [[Stark Hyperspace War]] (First mentioned) - [[Boonta Eve Classic]] - [[Republic Era]]   - [[Clone Wars]]     - [[Battle on Carlac]] (Indirect mention only)     - [[Battle of Coruscant]]     - [[Battle of Kamino]]     - [[Battle of Kashyyyk]]     - [[Battle of Khorm]]     - [[Battle of Mygeeto]]     - [[Battle of Quell]] (Indirect mention only)     - [[First Battle of Geonosis]]     - [[Mission to Grievous's castle\|Mission to Vassek 3]]     - [[Riot at the Republic Judiciary Central Detention Center]]     - [[Showdown at Toydaria]] (Indirect mention only)     - [[Showdown on Coruscant]]     - [[Plan to kidnap Chancellor Palpatine]] (Indirect mention only)   - [[Festival of Light]]   - [[Invasion of Naboo]]   - [[Job on Quarzite]] (Indirect mention only)   - [[Mission to Moraband]]   - [[Separatist Crisis]]     - [[Plot to assassinate Senator Amidala]] (Indirect mention only)     - [[Mission to Kamino (Separatist Crisis)\|Duel on Kamino]]   - [[Trial of Ahsoka Tano]] - [[First Order-Resistance War]]   - [[Battle of Starkiller Base]] - [[Imperial Era]]   - [[Galactic Civil War]]     - [[Battle of Endor]]     - [[Battle of Hoth]]     - [[Battle of Scarif]]     - [[Battle of Yavin]]     - [[Capture of the Death Star test unit]] (First appearance)     - [[Secret mission to Tatooine]]     - [[Destruction of Alderaan]]   - [[Great Jedi Purge]]     - [[Duel on Mustafar]]   - [[Rescue of Han Solo]] |
 | --- |
 
 Locations

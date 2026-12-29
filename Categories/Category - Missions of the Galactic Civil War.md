@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (265)
+## Pages in this category (264)
 
 - [[Action at Mustafar]]
 - [[Aquamarine Squad's recruitment drive]]
@@ -264,7 +264,6 @@ In other languages
 - [[Raid on Mulvar sensor station]]
 - [[Raid on the Axis safehouse]]
 - [[Raid on the Galactic Antiquities and Objects of Interest]]
-- [[Recon mission to Svivren]]
 - [[Reconnaissance mission on Joetz]]
 - [[Reconnaissance mission to Kamino]]
 - [[Reconnaissance mission to Ord Mantell]]

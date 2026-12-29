@@ -42,6 +42,7 @@ In other languages
 
 - [[Category - Acme usages with the same archivedate value|Category:Acme usages with the same archivedate value]]
 - [[Category - Amazon usages with the same archivedate value|Category:Amazon usages with the same archivedate value]]
+- [[Category - ArtStation usages with archived URLs not in Archive|Category:ArtStation usages with archived URLs not in Archive]]
 - [[Category - ArtStation usages with the same archivedate value|Category:ArtStation usages with the same archivedate value]]
 - [[Category - Asmodee usages with the same archivedate value|Category:Asmodee usages with the same archivedate value]]
 - [[Category - AtomicMassGames usages with the same archivedate value|Category:AtomicMassGames usages with the same archivedate value]]
@@ -76,7 +77,6 @@ In other languages
 - [[Category - SWArchive usages with archived URLs not in Archive|Category:SWArchive usages with archived URLs not in Archive]]
 - [[Category - SWArchive usages with the same archivedate value|Category:SWArchive usages with the same archivedate value]]
 - [[Category - SWMusicWeb usages with the same archivedate value|Category:SWMusicWeb usages with the same archivedate value]]
-- [[Category - SWU usages with archived URLs not in Archive|Category:SWU usages with archived URLs not in Archive]]
 - [[Category - SWU usages with custom archivedate|Category:SWU usages with custom archivedate]]
 - [[Category - SWU usages with the same archivedate value|Category:SWU usages with the same archivedate value]]
 - [[Category - Topps usages with the same archivedate value|Category:Topps usages with the same archivedate value]]

@@ -3,8 +3,8 @@ title: "Hat Lo/Legends"
 aliases:
   - "Hat Lo/Legends"
 source: "https://starwars.fandom.com/wiki/Hat_Lo/Legends"
-revision: 15866637
-archived: 2026-12-02
+revision: 15911897
+archived: 2026-12-29
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Criminals]]"
@@ -57,7 +57,7 @@ Hat Lo, a [[Human - Legends|Human]][^WhosWho-1] [[Gender - Legends|male]],[^Boba
 
 During a cold and rainy [[Local day - Legends|night]] on Coruscant, Lo and his hangers-on walked into the [[Outlander Club - Legends|Outlander Club]],[^FF44-13] a [[Nightclub - Legends|nightclub]] and [[Gambling - Legends|gambling]] hall[^CSWE2-14] managed by the [[Baath brothers - Legends|Baath brothers]][^CL-6] in the [[Uscru Entertainment District - Legends|Uscru Entertainment District]],[^CSWE2-14] after seeing the warm and welcoming glow of the neon lights and a hostess's smile. Either wittingly or unwittingly, his patronizing of the club brought with him many criminals.[^FF44-13] Lo's [[Slythmonger - Legends|slythmongers]],[^Elan-5] hustlers of pharmaceutical supplies,[^DB-15] lurked at the club selling the deadly drugs [[Death stick - Legends|death sticks]].[^Elan-5] The medical student [[Elan Sel'Sabagno - Legends|Elan Sel'Sabagno]] sold medical supplies[^Gamer-10-3] and equipment stolen from his university to the crime lord for credits that helped him with his student life. He then moved to stealing valuable drug supplies, before becoming one of Lo's slythmongers.[^Elan-5]
 
-One night[^AotC-16] in [[22 BBY - Legends|22 BBY]],[^NEC-17] the criminal [[Magaloof - Legends|Magaloof]] stole an [[Airspeeder - Legends|airspeeder]] and presented it to an associate of Lo's, becoming a member of his gang.[^Magaloof-18] That same night,[^Date-19] Lo was present inside the Outlander Club when the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] was interrogated outside by the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. He availed himself of the private bar of the Baath brothers and while he did so, Vida entertained clients of his near the club's bar.[^CL-6] Shortly after the club visit, Lo traveled among refugees on[^AotC-16] the *[[Jendirian Valley - Legends|Jendirian Valley]]*, an [[AA-9 Coruscant freighter - Legends|AA-9 Coruscant freighter]],[^JV-20] when it departed[^AotC-16] [[Westport]] on Coruscant.[^CatCW-21] During the journey to the[^AotC-16] [[Mid Rim - Legends|Mid Rim]] planet[^CL-6] [[Naboo - Legends|Naboo]], he sat near Skywalker and [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]].[^AotC-16]
+On one night[^AotC-16] in [[22 BBY - Legends|22 BBY]],[^NEC-17] the criminal [[Magaloof - Legends|Magaloof]] stole an [[Airspeeder - Legends|airspeeder]] and presented it to an associate of Lo's, becoming a member of his gang.[^Magaloof-18] That same night,[^Date-19] Lo was present inside the Outlander Club when the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] was interrogated outside by the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]]. He availed himself of the private bar of the Baath brothers and while he did so, Vida entertained clients of his near the club's bar.[^CL-6] Shortly after the club visit, Lo traveled among refugees on[^AotC-16] the *[[Jendirian Valley - Legends|Jendirian Valley]]*, an [[AA-9 Coruscant freighter - Legends|AA-9 Coruscant freighter]],[^JV-20] when it departed[^AotC-16] [[Westport]] on Coruscant.[^CatCW-21] During the journey to the[^AotC-16] [[Mid Rim - Legends|Mid Rim]] planet[^CL-6] [[Naboo - Legends|Naboo]], he sat near Skywalker and [[Senator - Legends|Senator]] [[Padmé Amidala - Legends|Padmé Amidala]].[^AotC-16]
 
 ## Personality and traits
 

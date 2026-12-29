@@ -5,8 +5,8 @@ aliases:
   - "Tarkin town"
   - "Tarkintown"
 source: "https://starwars.fandom.com/wiki/Lothal_re-settlement_camp_43"
-revision: 15816097
-archived: 2026-12-02
+revision: 15911858
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lothal locations]]"
@@ -56,6 +56,13 @@ Tarkintown, at night, on Lothal.
 Tarkintown, officially designated as Lothal re-settlement camp 43[^Rebel-Bluff-2] and also known as Tarkin City,[^Ezra-Bridger-and-Other-Users-of-the-Force-7] was a makeshift [[City|settlement]] on[^Spark-of-Rebellion-3] the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]][^Comprehensive-Guide-8] [[Lothal]],[^Spark-of-Rebellion-3] located in a temperate area[^Databank-4] not far from Lothal's [[Capital City]][^Nexus-of-Power-5] and a supply depot set up by [[Devaronian]] [[Black market|black marketer]] [[Cikatro Vizago]].[^Fact-File-82-9] Established during the [[Imperial Era]], the camp housed displaced [[Lothalite|Lothalites]] who had been forcibly removed from their [[Farm|farmlands]] to make way for [[Galactic Empire|Imperial]] [[Mining|mining]] operations.[^Rebel-Bluff-2] Derisively known as Tarkintown after [[Grand Moff]] [[Wilhuff Tarkin]], the Imperial [[Governor]] of the Outer Rim Territories,[^Spark-of-Rebellion-3] and the [[Gender|man]][^Comprehensive-Guide-8] responsible for the establishment of the settlement,[^Spark-of-Rebellion-3] the town was a slum[^Rebel-Journal-6] composed of crude, temporary structures clustered together on the open plains, forming a dense and haphazard community.[^Rebel-Bluff-2]
 
 The town's dwellings were primarily constructed from repurposed [[Cargo container|shipping containers]], with over forty structures providing minimal protection against the elements. The town was built as a grid around a central plaza,[^Nexus-of-Power-5] centered around a [[Moisture vaporator|moisture vaporator]][^Rebel-Bluff-2] that was one of five throughout the settlement.[^Spark-of-Rebellion-3] It served as a vital source of drinking [[Water|water]] despite being in a state of disrepair. The vaporator's weathered exterior and the likelihood of water contamination reflected the overall poor conditions of the settlement. A cleared space surrounding the vaporator served as a communal gathering area, functioning as Tarkintown's town square. The settlement was surrounded by sludge-covered ground that emitted a foul odor. When [[Smuggler|smuggler]] and [[Gambler|gambler]] [[Landonis Balthazar Calrissian|Lando Calrissian]] visited Tarkintown, he noted the unsanitary conditions and how the sludge was clearly not mud.[^Rebel-Bluff-2]
+
+![The walkways in Tarkintown were riddled with sludge-filled ditches.|300](https://static.wikia.nocookie.net/starwars/images/9/9d/Tarkintown-SoR.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The walkways in Tarkintown were riddled with sludge-filled ditches.
+
+The walkways in Tarkintown were riddled with sludge-filled ditches.
 
 Tarkintown's desolate appearance was a direct consequence of Imperial [[Politics|policy]],[^Rebel-Bluff-2] and its eventual destruction during the [[Siege of Lothal]][^The-Siege-of-Lothal-10] in [[4 BBY]][^Timelines-1] served as a stark reminder of the Empire's control over Lothal. The camp was razed on the orders of the [[Dark Lord of the Sith|Sith Lord]] [[Anakin Skywalker|Darth Vader]] as reprisal against growing rebel activity on the planet, leaving behind smoking ruins and a once-again displaced population.[^The-Siege-of-Lothal-10]
 
@@ -294,7 +301,7 @@ Concept art of Ezra Bridger witnessing Tarkintown's destruction, from *Star Wars
 [^Rebels-Facebook-30]: Star Wars Rebels ([@starwarsrebels](https://www.facebook.com/starwarsrebels)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/photo/?fbid=359941274162502) on [[September 29]], [[2014]]): "Hardship has become a way of life on Lothal, and poor civilians are forced to live in settlements like Tarkintown." ([backup link](https://web.archive.org/web/20250509121744/https://www.facebook.com/photo/?fbid=359941274162502))
 [^Spark-Concept-Gallery-31]: ["Spark of Rebellion" Concept Art Gallery](https://www.starwars.com/series/spark-of-rebellion-concept-art-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230102165529/https://www.starwars.com/series/spark-of-rebellion-concept-art-gallery)) (Slide 14)
 [^Rebels-CWA-32]: [SWCA: *Star Wars Rebels*: Past, Present, and Future Panel Liveblog](https://web.archive.org/web/20150505090517/https://www.starwars.com/news/swca-star-wars-rebels-past-present-and-future-panel-liveblog) on [[StarWars.com]] (recorded on May 5, 2015; content not present on [current version](https://www.starwars.com/news/swca-star-wars-rebels-past-present-and-future-panel-liveblog))
-[^Altaya-33]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-33]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 [^World-War-to-Star-War-34]: [From World War to *Star Wars*: Tarkintown and Hoovervilles](https://web.archive.org/web/20190909195342/https://www.starwars.com/news/from-world-war-to-star-wars-tarkintown-and-hoovervilles) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/from-world-war-to-star-wars-tarkintown-and-hoovervilles) is obsolete)
 [^Biden-White-House-Archive-35]: [Herbert Hoover](https://bidenwhitehouse.archives.gov/about-the-white-house/presidents/herbert-hoover) on [Biden White House (National Archives)](https://bidenwhitehouse.archives.gov) ([[January 20]], [[2025]]) ([backup link](https://web.archive.org/web/20250309122430/https://bidenwhitehouse.archives.gov/about-the-white-house/presidents/herbert-hoover))
 [^Spark-of-Rebellion-Trivia-36]: ["Spark of Rebellion" Trivia Gallery](https://www.starwars.com/series/spark-of-rebellion-trivia-gallery) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200309192058/https://www.starwars.com/series/spark-of-rebellion-trivia-gallery)) (Slide 10)

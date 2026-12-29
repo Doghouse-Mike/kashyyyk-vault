@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (101)
+## Pages in this category (102)
 
 - [[Arabore]]
 - [[Aucfan]]
@@ -58,6 +58,7 @@ In other languages
 - [[Leaf-tail - Legends|Leaf-tail/Legends]]
 - [[Lepusa]]
 - [[Loper]]
+- [[Maptin]]
 - [[Melk]]
 - [[Moss-hopper]]
 - [[Mouse]]

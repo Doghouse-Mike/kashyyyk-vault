@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (331)
+## Pages in this category (332)
 
 - [[A-OIC]]
 - [[Aarrba]]
@@ -90,6 +90,7 @@ In other languages
 - [[Drufeys]]
 - [[Dyril]]
 - [[Dznori Xam]]
+- [[Dznori Xam - Legends|Dznori Xam/Legends]]
 - [[Egoreg]]
 - [[Electronics technician]]
 - [[Ellos Ripfire]]

@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (159)
+## Pages in this category (161)
 
 - [[Assault on Jabba's Palace]]
 - [[Assault on the Lars Homestead]]
@@ -59,6 +59,7 @@ In other languages
 - [[Heist on Corellia]]
 - [[Heist on Coruscant]]
 - [[Heist on Galator III]]
+- [[Heist on Iskalon]]
 - [[Heist on the Halcyon]]
 - [[High Noon Mission]]
 - [[Hunt for Boggs Triff]]
@@ -156,6 +157,7 @@ In other languages
 - [[Raid on Kessel]]
 - [[Raid on the Vermillion]]
 - [[Recapture of Vader's starship]]
+- [[Recon mission to Svivren]]
 - [[Recovery of the Millennium Falcon]]
 - [[Rescue at Mordant Citadel]]
 - [[Rescue of Ezra Bridger]]

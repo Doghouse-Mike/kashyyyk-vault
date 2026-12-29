@@ -1,8 +1,8 @@
 ---
 title: "Mission to Kashyyyk (Appo)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Kashyyyk_(Appo)"
-revision: 15906446
-archived: 2026-12-21
+revision: 15912161
+archived: 2026-12-29
 categories:
   - "[[Category - Battles of Kashyyyk]]"
   - "[[Category - Canon articles]]"

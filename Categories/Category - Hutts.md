@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (377)
+## Pages in this category (378)
 
 - [[Aarrba]]
 - [[Aggaba]]
@@ -261,6 +261,7 @@ In other languages
 - [[Omeesh]]
 - [[Ooroz]]
 - [[Orko]]
+- [[Orkru]]
 - [[Orta]]
 - [[Oruba]]
 - [[Papa]]

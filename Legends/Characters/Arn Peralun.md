@@ -3,8 +3,8 @@ title: "Arn Peralun"
 aliases:
   - "Arn"
 source: "https://starwars.fandom.com/wiki/Arn_Peralun"
-revision: 15756417
-archived: 2026-12-02
+revision: 15911919
+archived: 2026-12-29
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Humans]]"
@@ -102,6 +102,7 @@ Arn and the player can flirt when they reunite on [[Elom (planet) - Legends|Elom
 
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (First appearance)
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 
@@ -120,7 +121,7 @@ Arn and the player can flirt when they reunite on [[Elom (planet) - Legends|Elom
 
 ## Notes and references
 
-[^Twitter-1]: [[Star Wars - The Old Republic|Star Wars: The Old Republic]] ([@SWTOR](https://twitter.com/SWTOR)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SWTOR/status/1152764936143159301)): "Introducing a new character - Arn! Arn will fight alongside the Galactic Republic forces serving as Tau Idair's Padawan.." ([backup link](https://web.archive.org/web/20200807205606/https://twitter.com/SWTOR/status/1152764936143159301)) (screenshot)
+[^Twitter-1]: [[Star Wars - The Old Republic|Star Wars: The Old Republic]] ([@SWTOR](https://twitter.com/SWTOR)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SWTOR/status/1152764936143159301)): "Introducing a new character - Arn! Arn will fight alongside the Galactic Republic forces serving as Tau Idair's Padawan.." ([backup link](https://web.archive.org/web/20200807205606/https://twitter.com/SWTOR/status/1152764936143159301))
 [^Onslaught-2]: *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
 [^LotS-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Republic Mission: "Dead in the Water" on [[Manaan - Legends|Manaan]]
 [^TOR-TUC-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Codex: "Arn Peralun"
@@ -137,7 +138,7 @@ Arn and the player can flirt when they reunite on [[Elom (planet) - Legends|Elom
 - [[Brian Poche]] ([@balron](https://www.artstation.com/balron)) on [ArtStation](https://www.artstation.com): [Arn SWTOR](https://www.artstation.com/artwork/oOodrz) ([backup link](https://web.archive.org/web/20240713162533/https://www.artstation.com/artwork/oOodrz))
 - [[Tanner Hartman]] ([@htannerhartman](https://www.artstation.com/htannerhartman)) on [ArtStation](https://www.artstation.com): [Star Wars: The Old Republic - Arn's Unshielded Lightsaber \[CONCEPT\]](https://www.artstation.com/artwork/4bg0el) ([backup link](https://web.archive.org/web/20240815092459/https://www.artstation.com/artwork/4bg0el))
 - [[Tanner Hartman]] ([@htannerhartman](https://www.artstation.com/htannerhartman)) on [ArtStation](https://www.artstation.com): [Star Wars: The Old Republic - Arn's Unshielded Lightsaber](https://www.artstation.com/artwork/XBvr2n) ([backup link](https://web.archive.org/web/20240815092459/https://www.artstation.com/artwork/XBvr2n))
-- [[Star Wars - The Old Republic|Star Wars: The Old Republic]] ([@SWTOR](https://twitter.com/SWTOR)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SWTOR/status/1152764936143159301)): "Introducing a new character - Arn! Arn will fight alongside the Galactic Republic forces serving as Tau Idair's Padawan.." ([backup link](https://web.archive.org/web/20200807205606/https://twitter.com/SWTOR/status/1152764936143159301)) (screenshot) (First mentioned)
+- [[Star Wars - The Old Republic|Star Wars: The Old Republic]] ([@SWTOR](https://twitter.com/SWTOR)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SWTOR/status/1152764936143159301)): "Introducing a new character - Arn! Arn will fight alongside the Galactic Republic forces serving as Tau Idair's Padawan.." ([backup link](https://web.archive.org/web/20200807205606/https://twitter.com/SWTOR/status/1152764936143159301)) (First mentioned)
 
 In other languages
 

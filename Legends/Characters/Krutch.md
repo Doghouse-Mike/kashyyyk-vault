@@ -1,8 +1,8 @@
 ---
 title: "Krutch"
 source: "https://starwars.fandom.com/wiki/Krutch"
-revision: 15775320
-archived: 2026-12-02
+revision: 15912699
+archived: 2026-12-29
 categories:
   - "[[Category - Gladiators]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -60,6 +60,9 @@ A noticeable mistake in the episode is that Krutch is seemingly killed twice: fi
 ## Sources
 
 - *[[Ultimate Sticker Book - Star Wars - Clone Wars|Ultimate Sticker Book: Star Wars: Clone Wars]]* (First identified as Krutch)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Blue, Anchor](https://web.archive.org/web/20100210020436/http://starwars.com/databank/character/anchorblue/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/anchorblue/index.html) is defunct) (Picture only)
 - [[Galactic Gladiators - Great Warriors of Star Wars|Galactic Gladiators: Great Warriors of *Star Wars*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191225081459/https://www.starwars.com/news/galactic-gladiators-great-warriors-of-star-wars)) ([original link](https://www.starwars.com/news/galactic-gladiators-great-warriors-of-star-wars) is obsolete) (Picture only)
 
 ## Notes and references

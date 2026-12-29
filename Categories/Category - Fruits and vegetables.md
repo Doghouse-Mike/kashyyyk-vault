@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (324)
+## Pages in this category (325)
 
 - [[Acid fruit]]
 - [[Agamarian soybean]]
@@ -173,6 +173,7 @@ In other languages
 - [[Jitfruit]]
 - [[Jogan fruit]]
 - [[Jogan fruit - Legends|Jogan fruit/Legends]]
+- [[Jovanian gorefruit]]
 - [[Jun (crop)]]
 - [[Jun-lime]]
 - [[Jybbuk-fruit]]

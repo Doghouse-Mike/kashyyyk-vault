@@ -1,8 +1,8 @@
 ---
 title: "Medic Gloves"
 source: "https://starwars.fandom.com/wiki/Medic_Gloves"
-revision: 15713761
-archived: 2026-12-02
+revision: 15911329
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gloves]]"
@@ -30,3 +30,7 @@ Medic Gloves
 
 [^LastCall-1]: *[[Star Wars - Tales from the Galaxy's Edge – Last Call|Star Wars: Tales from the Galaxy's Edge – Last Call]]*
 [^date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] to [[34 ABY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E6%95%91%E5%91%BD%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96)

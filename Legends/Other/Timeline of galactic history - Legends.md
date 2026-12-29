@@ -9,8 +9,8 @@ aliases:
   - "History of The Galaxy"
   - "History of the galaxy"
 source: "https://starwars.fandom.com/wiki/Timeline_of_galactic_history/Legends"
-revision: 15910384
-archived: 2026-12-27
+revision: 15912469
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Timelines]]"
@@ -1206,7 +1206,12 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - 4008 BBY
   - Jev and three other Jedi Masters depart from Darada and set course for the nearby star system of [[Krayiss II|Krayiss Two]]. There, they discover a growing dark side force, and the mission ultimately results in the deaths of all four Jedi.[^116]
 - [[4007 BBY]]
-  - Jev Sunrider's Force ghost appears to his grandson [[Andur Sunrider]] on [[Darada]] and warns him that he will play an important part in the coming war.[^Tales-Companion-78]
+
+  ![Jedi Padawan Andur Sunrider.|180](https://static.wikia.nocookie.net/starwars/images/b/b0/AndurSunriderForceGhost-TotJ3.jpg/revision/latest/scale-to-width-down/800)
+
+  Jedi Padawan Andur Sunrider.
+
+  - Jev Sunrider's Force ghost appears to his grandson on Darada and warns him that he will play an important part in the coming war. Andur intensifies his dedication to studying the Jedi. During this time he marries a young woman by the name of [[Nomi Sunrider|Nomi]] and buys a ship which he renamed the *[[Lightside Explorer]]*.[^Tales-Companion-78]
   - The [[Quesaya Border Conflict]] takes place in the vicinity of the [[Quesaya system - Legends|Quesaya system]], situated near the edge of the territory that is well-explored by the Republic. The conflict sees the participation of the Republic's [[Rocket-Jumper Elite Advance Unit]].[^Galaxy-at-War-62]
 - Prior to [[4004 BBY]]
   - Jedi Master [[Thon]] departs the Great Jedi Library on [[Ossus - Legends|Ossus]] to find somewhere more secluded and peaceful to train his students. He begins to wander the galaxy aimlessly, letting the Force guide him. Eventually, Thon feels the presence of dark side spirits, beyond his ship's scanners. He follows the dark presence until he arrives to Ambria, where he is attacked by the spirits of the Sith. The Jedi Master leads the spirits to a [[Lake Natth|lake]], ensnares them in a wave of light side energy, and confins them at the bottom of the lake.[^Tales-Companion-78]
@@ -1215,19 +1220,18 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 - [[4003 BBY]]
   - The [[Giju Run - Legends|Giju Passage]] is blazed by Herglic scouts, and within twenty-five years the route becomes an established trade route into Herglic space.[^Player-Tapani-118]
 - [[4002 BBY]]
-  - The Mandalorians attack the [[Deep Core - Legends|Deep Core]] planet [[Kuar]] and [[Battle of Kuar|conquer]] the world.[^Warfare-48]
-  - Onderon makes contact with the Galactic Republic and encounters galactic civilization.[^Beast-Wars-1-111]
+  - The Mandalorians attack the [[Deep Core - Legends|Deep Core]] planet [[Kuar]] and [[Battle of Kuar|conquer]] the world, wiping out most of the native [[Kuarian|Kuarians]].[^Warfare-48]
+  - Onderon makes contact with the Galactic Republic and encounters galactic civilization. The Republic asks the Jedi to watch over the world, and Jedi Master Arca Jeth is selected as Watchman.[^Beast-Wars-1-111]
 - [[4001 BBY]]
-  - Andur Sunrider arrives on the planet [[H'ratth]] and begins his [[Jedi training - Legends|Jedi training]] under Master Chamma.[^Tales-Companion-78]
+  - Andur Sunrider arrives on the planet [[H'ratth]] and begins his [[Jedi training - Legends|Jedi training]] under Master Chamma, a former friend of his grandfather.[^Tales-Companion-78]
 
 ## [[Old Sith Wars]] (4000 BBY-3950 BBY)
 
 - [[4000 BBY - Legends|4000 BBY]]
   - The [[Kyyr system]] is enveloped in a supernova, forming the [[Thornhedge Nebula - Legends|Thornhedge Nebula]] and [[Thornhedge Pulsar|Pulsar]] and also devastating the *Ootmian Pabol*. (Approximate date)[^Atlas-2]
-  - The planet [[Ession]] is colonized. (Approximate date)[^Wraith-119]
-  - The [[Exchange]] is founded. (Approximate date)
-  - The [[Omwati]] establish a colony on Coruscant.
-  - [[Muzara]] is colonized.
+  - The [[Exchange]] is founded, a criminal organization dealing in spice refinement and smuggling, extortion, weapon trafficking, slave trading, and bounty hunting.(Approximate date)
+  - Starships from the Republic visit the planet [[Omwat - Legends|Omwat]] and abduct a number of the native [[Omwati - Legends|Omwati]]. These are eventually transplanted to Coruscant, where they live in a ghetto. Later, the Republic looses all information about Omwat, and the planet's denizens likewise forget about the Republic.[^UltimateAlienAnthology-119]
+  - [[Muzara]] is colonized by humans from [[Brentaal]], barely avoiding conflict with the native Muzaran people, also known as the [[Muza]]. The first Human settlement is built on the top of a high plateau, and is organized by the [[Brentaal League]], which hopes the world will make a profitable [[Agriworld - Legends|agriworld]].[^Atlas-2]
   - [[Flashpoint Stellar Research Station]] is established on the planet [[Flashpoint (planet)|Flashpoint]].[^Flashpoint-120]
   - Jedi Master [[Arca Jeth]] sends his three apprentices, [[Ulic Qel-Droma - Legends|Ulic Qel-Droma]], [[Cay Qel-Droma]], and [[Tott Doneeta]], to Onderon in order to bring an end to the ongoing Beast Wars. Their mission soon goes awry when Princess Galia is kidnapped during a Beast Rider [[Raid on the Iziz Royal Palace|raid]] on Iziz. The Jedi pursue Galia, only to discover that she intends to marry the Beast Rider [[Oron Kira]], and Onderon's royal family are practitioners of the dark side.[^NEC-15]
   - Their attempts to negotiate a peace with Queen Amanoa fail when she unleashes the dark side against them, and the Beast Riders lay [[Battle of Iziz|siege]] to Iziz. Arca Jeth arrives and lends his [[Battle meditation - Legends|battle meditation]] to the Beast Riders, bringing about their victory, and his powerful presence in the light side causes Freedon Nadd's spirit to abandon Queen Amanoa and leave her to die. Galia and Kira are [[Binding Ceremony of Oron Kira and Galia|married]] and assume the throne of Onderon.[^NEC-15]
@@ -3341,7 +3345,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 [^116]: Andur Sunrider leaves [[H'ratth]] for [[Ambria - Legends|Ambria]] in [[3999 BBY]] per [[Tales of the Jedi 3|*Tales of the Jedi* 3]]. The *[[Tales of the Jedi Companion]]* says that 2 years prior (4001 BBY), Andur went to H'ratth, and six years prior to that (4007 BBY), he saw the Force ghost of his grandfather Jev, who the Companion says disappeared on a mission a year prior to that (4008 BBY). If you start at 3999 and count back the number of years (2, then 6, then 1) you arrive at 4008 BBY, which has to be the year of Jev's death, given that he appeared to Andur in ghost form a year later (4007 BBY).
 [^Tales-4-117]: [[Tales of the Jedi 4|*Tales of the Jedi* 4]]
 [^Player-Tapani-118]: *[[Player's Guide to Tapani]]*
-[^Wraith-119]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*
+[^UltimateAlienAnthology-119]: *[[Ultimate Alien Anthology]]*
 [^Flashpoint-120]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279 ("Flashpoint")
 [^Saga-121]: *[[Star Wars - Tales of the Jedi – The Saga of Nomi Sunrider|Star Wars: Tales of the Jedi – The Saga of Nomi Sunrider]]*
 [^DLS-1-122]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]

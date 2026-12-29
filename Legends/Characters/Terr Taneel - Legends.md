@@ -4,8 +4,8 @@ aliases:
   - "Terr Taneel/Legends"
   - "Terr Teneel"
 source: "https://starwars.fandom.com/wiki/Terr_Taneel/Legends"
-revision: 15908014
-archived: 2026-12-25
+revision: 15912617
+archived: 2026-12-29
 categories:
   - "[[Category - Delegation of 2000]]"
   - "[[Category - Females]]"
@@ -124,9 +124,9 @@ Taneel often wore flowing[^CSWE-2] Senatorial[^ROTSVD-15] [[Clothing - Legends|g
 
 Amanda Lucas in costume as Terr Taneel.
 
-Terr Taneel first appeared in the novel *[[Labyrinth of Evil]]* by [[James Luceno]],[^LoE-4] released on [[January 25]], [[2005]][^LoE-release-date-17] which served as a direct prequel to [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], the final installment of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].[^LoE-4] Taneel was first pictured in *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*,[^ROTSVD-15] released on [[April 2]] of that year,[^ROTSVD-release-date-18] which revealed her appearance in the film itself.[^ROTS-8] Concept art for a Senator character portrayed by Amanda Lucas was created by [[Iain McCaig]].[^Art-of-ROTS-19]
+Terr Taneel first appeared in the novel *[[Labyrinth of Evil]]* by [[James Luceno]],[^LoE-4] released on [[January 25]], [[2005]][^LoE-release-date-17] which served as a direct prequel to [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], the final installment of the *[[Star Wars]]* [[Prequel trilogy|prequel trilogy]].[^LoE-4] Taneel was first pictured in *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*,[^ROTSVD-15] released on [[April 2]] of that year,[^ROTSVD-release-date-18] which revealed her appearance in the film itself.[^ROTS-8] Concept art for a Senator character portrayed by Amanda Lucas was created by [[Iain McCaig]][^Art-of-ROTS-19] and [[Sang Jun Lee]].[^Jun-20]
 
-In *Revenge of the Sith*, Taneel was portrayed by director [[George Lucas]]' eldest daughter, [[Amanda Lucas]]. In April [[2003]], George Lucas discussed with the costume designer [[Trisha Biggar]] the need for four female Senatorial outfits, including one for Amanda and another for her sister [[Katie Lucas|Katie]].[^DB-1] Ultimately, Katie was given the part of Chi Eekway Papanoida and Amanda the part of Terr Taneel.[^Insider-125-20] Amanda acted opposite her husband [[Jason Hallikainen]], actor for Són Halliikeenovich,[^Family-Affair-21] in the opera house corridor scenes which were shot entirely on blue-screen.[^SkywalkerSage-22] Landing pad scenes featuring the character were filmed on Stage 3 at [[Fox Studios, Sydney]] on [[July 22]], 2003.[^MakingOf-23] The Delegation of 2000 meeting scene featuring Taneel[^Deleted-24] was filmed on [[July 30]], 2003,[^MakingOf-23] but was cut from the final release of the film.[^Deleted-24]
+In *Revenge of the Sith*, Taneel was portrayed by director [[George Lucas]]' eldest daughter, [[Amanda Lucas]]. In April [[2003]], George Lucas discussed with the costume designer [[Trisha Biggar]] the need for four female Senatorial outfits, including one for Amanda and another for her sister [[Katie Lucas|Katie]].[^DB-1] Ultimately, Katie was given the part of Chi Eekway Papanoida and Amanda the part of Terr Taneel.[^Insider-125-21] Amanda acted opposite her husband [[Jason Hallikainen]], actor for Són Halliikeenovich,[^Family-Affair-22] in the opera house corridor scenes which were shot entirely on blue-screen.[^SkywalkerSage-23] Landing pad scenes featuring the character were filmed on Stage 3 at [[Fox Studios, Sydney]] on [[July 22]], 2003.[^MakingOf-24] The Delegation of 2000 meeting scene featuring Taneel[^Deleted-25] was filmed on [[July 30]], 2003,[^MakingOf-24] but was cut from the final release of the film.[^Deleted-25]
 
 ### Concept art gallery
 
@@ -144,10 +144,12 @@ Concept art
 
 Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 
+![Senator Amanda by Sang Jun Lee[20|185](https://static.wikia.nocookie.net/starwars/images/8/8a/SenatorAmandaConcept-Jun.png/revision/latest/scale-to-width-down/800)
+
+Senator Amanda by Sang Jun Lee[^Jun-20]
+
 |  |
 | --- |
-
-\
 
 ## Appearances
 
@@ -157,54 +159,8 @@ Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 
 ## Sources
 
-- [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]]
-- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured)
-- *[[The Making of Star Wars Revenge of the Sith]]*
-- *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]*
-- [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct)
-- [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct)
-- *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
-- [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct)
-- *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
-- *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]* (Picture only)
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85|*Star Wars Insider* 85]]
-- [*Sith* Snapshots: The Politics of Standing](https://web.archive.org/web/20080213003210/https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) is defunct)
-- *[[Star Wars - The Saga Collection|Star Wars: The Saga Collection]]* (Pack: [Lucas Collector's Set](https://www.rebelscum.com/TSClucascollectorset.asp))  ([backup link](https://web.archive.org/web/20190926190418/https://www.rebelscum.com/TSClucascollectorset.asp))
-- [[2006 Topps Star Wars Evolution - Update Edition|2006 Topps *Star Wars* Evolution: Update Edition]] Card: [#68 - Terr Taneel](https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel)  ([backup link](https://web.archive.org/web/20261011001135/https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel))
-- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
-- *[[Obsessed With Star Wars]]*
-- *[[Star Wars Annual 2009]]*
-- *[[The Complete Star Wars Encyclopedia]]*
-- [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct)
-- *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
-- [*The Clone Wars* Episode Guide: Sphere of Influence](https://web.archive.org/web/20110629044401/https://www.starwars.com/theclonewars/guide/episode304.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode304.html) is defunct)
-- *[[Star Wars - Frames|Star Wars: Frames]]* (Picture only)
-- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
-
-   "[[Classic Moment|Classic Moment: The Tragedy of Darth Plagueis]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]] (as Terr Teneel)
-- [[Star Wars - The Complete Saga|*Star Wars: The Complete Saga*]] — "[[Episode III - Coruscant|Episode III: Coruscant]]" Featurette (Video clip only)
-- ["Sphere of Influence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104232905/https://www.starwars.com/explore/the-clone-wars/ep304) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep304) is obsolete)
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Amidala, Padmé](https://web.archive.org/web/20110501123741/http://starwars.com/databank/character/amidala/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/amidala/index.html) is defunct)
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Mothma, Mon](https://web.archive.org/web/20101020235958/http://starwars.com/databank/character/monmothma/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/monmothma/index.html) is defunct)
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Organa, Bail](https://web.archive.org/web/20110209094446/http://starwars.com/databank/character/bailorgana/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/bailorgana/index.html) is defunct)
-- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
-
-   [Taneel, Terr](https://web.archive.org/web/20100209234242/http://starwars.com/databank/character/terrtaneel/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/terrtaneel/index.html) is defunct)
-- [[Star Wars Year by Year - A Visual Chronicle (updated edition)|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]]
-- [[The Official Star Wars Fact File Part 40|*The Official Star Wars Fact File Part* 40]] 19 BBY 15-20: Coruscant politics
-- [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
-- *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]*
-- *[[The Star Wars Archives - Episodes I–III, 1999–2005|The Star Wars Archives: Episodes I–III, 1999–2005]]*
-- *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
-- *[[The Star Wars Archives - Episodes I–VI, 1977–2005|The Star Wars Archives: Episodes I–VI, 1977–2005]]*
+| - [[Star Wars - Episode III Revenge of the Sith Illustrated Screenplay\|*Star Wars*: Episode III *Revenge of the Sith Illustrated Screenplay*]] - *[[Star Wars - Revenge of the Sith - The Visual Dictionary\|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured) - *[[The Making of Star Wars Revenge of the Sith]]* - *[[Star Wars - Revenge of the Sith - Official Episode III Souvenir Movie Guide\|Star Wars: Revenge of the Sith: Official Episode III Souvenir Movie Guide]]* - [Unrest in the Senate](https://web.archive.org/web/20080419055744/https://www.starwars.com/databank/updates/news20050511.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20050511.html) is defunct) - [Episode III Easter Egg Hunt](https://web.archive.org/web/20060323083510/https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/bts/production/f20050526/index.html) is defunct) - *[[Dressing a Galaxy - The Costumes of Star Wars\|Dressing a Galaxy: The Costumes of Star Wars]]* - [*Sith* Snapshots: Awaiting the Chancellor](https://web.archive.org/web/20080419071619/https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/10/sithsnap20051014.html) is defunct) - *[[Star Wars Chronicles - The Prequels\|Star Wars Chronicles: The Prequels]]* - *[[Creating the Worlds of Star Wars - 365 Days\|Creating the Worlds of Star Wars: 365 Days]]* (Picture only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Who's Who in the Delegation of 2000]]" — [[Star Wars Insider 85\|*Star Wars Insider* 85]] - [*Sith* Snapshots: The Politics of Standing](https://web.archive.org/web/20080213003210/https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2006/04/sithsnap20060405.html) is defunct) - *[[Star Wars - The Saga Collection\|Star Wars: The Saga Collection]]* (Pack: [Lucas Collector's Set](https://www.rebelscum.com/TSClucascollectorset.asp))  ([backup link](https://web.archive.org/web/20190926190418/https://www.rebelscum.com/TSClucascollectorset.asp)) - [[2006 Topps Star Wars Evolution - Update Edition\|2006 Topps *Star Wars* Evolution: Update Edition]] Card: [#68 - Terr Taneel](https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel)  ([backup link](https://web.archive.org/web/20261011001135/https://www.tcdb.com/ViewCard.cfm/sid/75303/cid/5906357/2006-Topps-Star-Wars-Evolution-Update-Edition-68-Terr-Taneel)) - *[[Star Wars - The Complete Visual Dictionary\|Star Wars: The Complete Visual Dictionary]]* - *[[Obsessed With Star Wars]]* - *[[Star Wars Annual 2009]]* - *[[The Complete Star Wars Encyclopedia]]* - [The Women of *Star Wars*: The Women of the Prequel Trilogy](https://web.archive.org/web/20090629011204/https://www.starwars.com/fans/media/womenofsw/index.html?page=3) on [[StarWars.com]]  ([original site](https://www.starwars.com/fans/media/womenofsw/index.html?page=3) is defunct) - *[[Star Wars Year by Year - A Visual Chronicle\|Star Wars Year by Year: A Visual Chronicle]]* - [*The Clone Wars* Episode Guide: Sphere of Influence](https://web.archive.org/web/20110629044401/https://www.starwars.com/theclonewars/guide/episode304.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode304.html) is defunct) - *[[Star Wars - Frames\|Star Wars: Frames]]* (Picture only) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[[Classic Moment\|Classic Moment: The Tragedy of Darth Plagueis]]" — [[Star Wars Insider 125\|*Star Wars Insider* 125]] (as Terr Teneel) - [[Star Wars - The Complete Saga\|*Star Wars: The Complete Saga*]] — "[[Episode III - Coruscant\|Episode III: Coruscant]]" Featurette (Video clip only) - ["Sphere of Influence" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20111104232905/https://www.starwars.com/explore/the-clone-wars/ep304) on [[StarWars.com]]  ([original link](https://www.starwars.com/explore/the-clone-wars/ep304) is obsolete) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Amidala, Padmé](https://web.archive.org/web/20110501123741/http://starwars.com/databank/character/amidala/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/amidala/index.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Mothma, Mon](https://web.archive.org/web/20101020235958/http://starwars.com/databank/character/monmothma/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/monmothma/index.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Organa, Bail](https://web.archive.org/web/20110209094446/http://starwars.com/databank/character/bailorgana/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/bailorgana/index.html) is defunct) - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)     [Taneel, Terr](https://web.archive.org/web/20100209234242/http://starwars.com/databank/character/terrtaneel/index.html) in the [[Databank (original)\|Databank]]  ([original site](http://starwars.com/databank/character/terrtaneel/index.html) is defunct) - [[Star Wars Year by Year - A Visual Chronicle (updated edition)\|*Star Wars Year by Year: A Visual Chronicle*, Updated Edition]] - [[The Official Star Wars Fact File Part 40\|*The Official Star Wars Fact File Part* 40]] 19 BBY 15-20: Coruscant politics - [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete) - [[The Official Star Wars Fact File Part 72\|*The Official Star Wars Fact File Part* 72]] RYY 1-2: Horox Ryyder (Picture only) - *[[Star Wars Year By Year - A Visual History, Updated and Expanded Edition\|Star Wars Year By Year: A Visual History, Updated and Expanded Edition]]* - *[[The Star Wars Archives - Episodes I–III, 1999–2005\|The Star Wars Archives: Episodes I–III, 1999–2005]]* - *[[Star Wars Year By Year - A Visual History, New Edition\|Star Wars Year By Year: A Visual History, New Edition]]* - *[[The Star Wars Archives - Episodes I–VI, 1977–2005\|The Star Wars Archives: Episodes I–VI, 1977–2005]]* |
+| --- |
 
 ## Notes and references
 
@@ -227,11 +183,12 @@ Senator Costume Concept (Amanda Lucas) by Iain McCaig[^Art-of-ROTS-19]
 [^LoE-release-date-17]: [James Luceno](https://web.archive.org/web/20080804075719/https://www.randomhouse.com/author/results.pperl?authorid=18222) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=18222) is defunct)
 [^ROTSVD-release-date-18]: [Star Wars Revenge of the Sith: The Visual Dictionary](https://web.archive.org/web/20151018025119/https://www.dk.com/us/9780756611286-star-wars-revenge-of-the-sith-the-visual-dictionary) on [[Dorling Kindersley]]'s [official United States website](https://www.dk.com/en-us)  ([original link](https://www.dk.com/us/9780756611286-star-wars-revenge-of-the-sith-the-visual-dictionary) is obsolete)
 [^Art-of-ROTS-19]: *[[The Art of Star Wars Episode III - Revenge of the Sith|The Art of Star Wars Episode III: Revenge of the Sith]]*
-[^Insider-125-20]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Classic Moment|Classic Moment: The Tragedy of Darth Plagueis]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
-[^Family-Affair-21]: [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
-[^SkywalkerSage-22]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]: "ILM Episode III Siggraph Reel"
-[^MakingOf-23]: *[[The Making of Star Wars Revenge of the Sith]]*
-[^Deleted-24]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] Deleted Scene: A Stirring in the Senate
+[^Jun-20]: [Star Wars III](https://www.sangjunart.com/copy-of-perter-pan) on [[Sang Jun Lee]]'s [official website](https://www.sangjunart.com/) ([backup link](https://web.archive.org/web/20260710131602/https://www.sangjunart.com/copy-of-perter-pan))
+[^Insider-125-21]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Classic Moment|Classic Moment: The Tragedy of Darth Plagueis]]" — [[Star Wars Insider 125|*Star Wars Insider* 125]]
+[^Family-Affair-22]: [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
+[^SkywalkerSage-23]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]: "ILM Episode III Siggraph Reel"
+[^MakingOf-24]: *[[The Making of Star Wars Revenge of the Sith]]*
+[^Deleted-25]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] Deleted Scene: A Stirring in the Senate
 
 In other languages
 

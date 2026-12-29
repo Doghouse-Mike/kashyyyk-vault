@@ -1,8 +1,8 @@
 ---
 title: "Emperor's Fist"
 source: "https://starwars.fandom.com/wiki/Emperor's_Fist"
-revision: 15892757
-archived: 2026-12-21
+revision: 15912825
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark side titles]]"
@@ -119,6 +119,7 @@ The position of "Emperor's Fist" first appeared through Darth Vader himself in [
 - [[This is Obi-Wan|*This is Obi-Wan*]] — *[[Star Wars - Meet the Galactic Heroes|Star Wars: Meet the Galactic Heroes]]*
 - [[Age of Rebellion - Darth Vader 1|*Age of Rebellion - Darth Vader* 1]] (First described)
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (First appearance)
+- *[[Terror on Mustafar]]*
 - [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 - "[[Fake It Till You Make It]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]* (and [[From a Certain Point of View - The Empire Strikes Back (audiobook)|audiobook]]) (First identified as Emperor's Fist)
 - [[Darth Vader (2020) 24|*Darth Vader* (2020) 24]]
@@ -132,7 +133,7 @@ The position of "Emperor's Fist" first appeared through Darth Vader himself in [
 
 ## Notes and references
 
-[^Vader-1]: [[Age of Rebellion - Darth Vader 1|*Age of Rebellion - Darth Vader* 1]]
+| [^Vader-1]: [[Age of Rebellion - Darth Vader 1|*Age of Rebellion - Darth Vader* 1]]
 [^Darth-Vader-24-2]: [[Darth Vader (2020) 24|*Darth Vader* (2020) 24]]
 [^FACPOV-ESB-3]: "[[Fake It Till You Make It]]" — *[[From a Certain Point of View - The Empire Strikes Back|From a Certain Point of View: The Empire Strikes Back]]*
 [^ShadowFall-4]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
@@ -164,7 +165,8 @@ The position of "Emperor's Fist" first appeared through Darth Vader himself in [
 [^Darth-Vader-50-30]: [[Darth Vader (2020) 50|*Darth Vader* (2020) 50]]
 [^Episode-VI-31]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^ANH-32]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^AgeMarvelPage-33]: [Star Wars: Age Of Rebellion - Darth Vader (2019) #1](https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190627040545/https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1))
+[^AgeMarvelPage-33]: [Star Wars: Age Of Rebellion - Darth Vader (2019) #1](https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190627040545/https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1)) |
+| --- |
 
 ## External links
 

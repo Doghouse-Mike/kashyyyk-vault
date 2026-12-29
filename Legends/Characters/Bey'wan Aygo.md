@@ -4,8 +4,8 @@ aliases:
   - "Aygo"
   - "Bey’wan Aygo"
 source: "https://starwars.fandom.com/wiki/Bey'wan_Aygo"
-revision: 15758757
-archived: 2026-12-02
+revision: 15911921
+archived: 2026-12-29
 categories:
   - "[[Category - Bothans]]"
   - "[[Category - Fleet admirals]]"
@@ -62,6 +62,7 @@ Bey'wan Aygo is the first Bothan to appear in the game *[[Star Wars - The Old Re
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Mentioned only)
 
 ## Sources
 

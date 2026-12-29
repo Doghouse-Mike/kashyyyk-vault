@@ -3,8 +3,8 @@ title: "Cerlin/Legends"
 aliases:
   - "Cerlin/Legends"
 source: "https://starwars.fandom.com/wiki/Cerlin/Legends"
-revision: 13889357
-archived: 2026-12-02
+revision: 15911485
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Naboo textiles]]"
@@ -25,6 +25,7 @@ tags:
 ## Sources
 
 - *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]*
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 
 In other languages
 

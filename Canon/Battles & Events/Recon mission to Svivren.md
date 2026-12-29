@@ -1,11 +1,12 @@
 ---
 title: "Recon mission to Svivren"
 source: "https://starwars.fandom.com/wiki/Recon_mission_to_Svivren"
-revision: 15898310
-archived: 2026-12-21
+revision: 15911224
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Missions of the Galactic Civil War]]"
+  - "[[Category - Events during the Galactic Civil War]]"
+  - "[[Category - Missions during the Imperial Era]]"
 continuity: "Canon"
 kind: "Battles & Events"
 tags:

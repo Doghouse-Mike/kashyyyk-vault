@@ -3,8 +3,8 @@ title: "Turbofan/Legends"
 aliases:
   - "Turbofan/Legends"
 source: "https://starwars.fandom.com/wiki/Turbofan/Legends"
-revision: 13918963
-archived: 2026-12-03
+revision: 15912346
+archived: 2026-12-29
 categories:
   - "[[Category - Air vehicle engines]]"
   - "[[Category - Engine types]]"
@@ -28,6 +28,7 @@ A **turbofan**, or **turbojet**, was a type of thruster [[Engine - Legends|engin
 
 - *[[Star Wars - The Art of the Brothers Hildebrandt|Star Wars: The Art of the Brothers Hildebrandt]]*
 - *[[Star Wars - Attack of the Clones Incredible Cross-Sections|Star Wars: Attack of the Clones Incredible Cross-Sections]]* (First mentioned)
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Spaceships and Vehicles — Swift and Effective: Airspeeders (as turbojet)
 - [[Star Wars - Empire at War - Prima Official Game Guide|*Star Wars: Empire at War*: Prima Official Game Guide]]
 - [[Star Wars - Empire at War - Forces of Corruption Expansion - Prima Official Game Guide|*Star Wars: Empire at War: Forces of Corruption Expansion*: Prima Official Game Guide]]
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]

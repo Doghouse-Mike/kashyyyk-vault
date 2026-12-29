@@ -3,8 +3,8 @@ title: "April 14"
 aliases:
   - "Apr 14"
 source: "https://starwars.fandom.com/wiki/April_14"
-revision: 15706252
-archived: 2026-12-02
+revision: 15912235
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,6 +16,7 @@ tags:
 - [[1977]] – [[Sarah Michelle Gellar]] is born.
 - [[1995]] – [[Burl Ives]] dies.
 - [[1999]] – [[Crimson Empire II - Council of Blood 6|*Crimson Empire II: Council of Blood* 6]] published.
+- 1999 – [[Star Wars - Das offizielle Magazin 13|*Star Wars - Das offizielle Magazin* 13]] published.[^Date-1]
 - [[2010]] – [[Dark Times 16|*Dark Times* 16]] published.
 - [[2011]] – [[Star Wars Galaxy Comic 7|*Star Wars Galaxy* Comic 7]] published.
 - 2011 – *[[The Clone Wars - A Jedi Adventure in 3-D|The Clone Wars: A Jedi Adventure in 3-D]]* published.
@@ -33,6 +34,10 @@ tags:
 - 2026 – *[[Star Wars - Visions (trade paperback)|Star Wars: Visions (trade paperback)]]* reprinted.
 - 2026 – *[[Where Are the Mandalorian and Grogu_ Search the Galaxy|Where Are the Mandalorian and Grogu? Search the Galaxy]]* published.
 - 2026 – *[[The Mandalorian - We Are One|The Mandalorian: We Are One]]* published.
+
+## Notes and references
+
+[^Date-1]: [*Offizielles Star Wars Magazin* #13](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-13) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-13))
 
 ## External links
 

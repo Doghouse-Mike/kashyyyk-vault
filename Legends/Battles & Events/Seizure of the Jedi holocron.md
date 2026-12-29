@@ -1,8 +1,8 @@
 ---
 title: "Seizure of the Jedi holocron"
 source: "https://starwars.fandom.com/wiki/Seizure_of_the_Jedi_holocron"
-revision: 15757089
-archived: 2026-12-03
+revision: 15912728
+archived: 2026-12-29
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles in the Taldot sector]]"
@@ -42,7 +42,7 @@ Jade followed the holocron to [[Kaerobani's base]] where she fought many pirates
 > ―Ryan Kaufman
 >
 
-The seizure of the Jedi holocron missions appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, making up the ninth, tenth, and eleventh levels of the game.[^MOTS-1] Level designer [[Ryan Kaufman (real person)|Ryan Kaufman]] misidentified the focal holocron as a [[Sith - Legends|Sith]] holocron in his retrospective blog post.[^Blog-4]
+The seizure of the Jedi holocron missions appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, making up the ninth, tenth, and eleventh levels of the game.[^MOTS-1] Level designer [[Ryan Kaufman (real person)|Ryan Kaufman]] misidentified the holocron as a [[Sith - Legends|Sith]] holocron in his retrospective blog post.[^Blog-4]
 
 ## Appearances
 

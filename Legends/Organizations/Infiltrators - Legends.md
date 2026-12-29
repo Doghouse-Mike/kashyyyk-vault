@@ -4,8 +4,8 @@ aliases:
   - "Infiltrators/Legends"
   - "5th Regiment"
 source: "https://starwars.fandom.com/wiki/Infiltrators/Legends"
-revision: 15771391
-archived: 2026-12-02
+revision: 15912035
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic Special Forces units]]"
   - "[[Category - Legends articles]]"
@@ -96,7 +96,7 @@ Infiltrators were experts in the fields of stealth operations, hand-to-hand comb
 
 Infiltrators were generally deployed in the field with minimal equipment.[^RoE-2] Their main weapons of choice were the [[Blaster pistol - Legends|blaster pistol]][^RASB2-7] or [[Heavy blaster pistol - Legends|heavy blaster pistol]],[^RECG-3] vibroknife, and [[Garrote - Legends|garrote]],[^RASB2-7] and they also favored [[Merr-Sonn Munitions, Inc. - Legends|Merr-Sonn]] [[IR-5 'Intimidator'|Intimidator IR-5s]]. Silent weapons were the order of the day for Infiltrators, such as silenced slugthrower pistols—such as the [[Adjudicator (slugthrower)|Adjudicator]]— and silenced subsonic [[Sniper rifle - Legends|sniper rifles]]. Melee weapons included [[Slicewire - Legends|slicewire]], [[Snap baton|snap batons]], and [[Multi-weapon|multi-weapons]]. Mechanical weapons were also prevalent in the Infiltrator arsenal, including [[Bolt-thrower|bolt-throwers]], [[Magna caster|magna casters]], and [[Vac Attack Mk-127 - Legends|vac blades]].[^RoE-2] [[Fragmentation grenade - Legends|Fragmentation grenades]], [[Stun grenade - Legends|stun grenades]], and [[Detonite - Legends|detonite]] rigged with a timer were also carried by Infiltrators.[^RECG-3]
 
-Infiltrators made use of climbing gear for insertions, and had special equipment that allowed them to suspend from ceilings. A surprise attack from above was one of the Infiltrator's favorite tactics. Select units were equipped with [[Shadowsuit|shadowsuits]], and sensor-baffling [[No-Show|No-Shows]] were deployed when needed. Infiltrators preferred to use [[Jetpack - Legends|jetpacks]], such as the [[Whisper (jet pack)|Whisper jet pack]], for fast movement, and also employed the [[ShadoWing-4]] [[Para-wing glider|para-wing glider]] when necessary. Infiltrators rarely used [[Comlink - Legends|comlinks]],[^RoE-2] but when they did, theirs were encrypted.[^RECG-3]
+Infiltrators made use of climbing gear for insertions, and had special equipment that allowed them to suspend from ceilings. A surprise attack from above was one of the Infiltrator's favorite tactics. Select units were equipped with [[Shadowsuit|shadowsuits]], and sensor-baffling [[No-Show|No-Shows]] were deployed when needed. Infiltrators preferred to use [[Jetpack - Legends|jetpacks]], such as the [[Whisper (jet pack)|Whisper jet pack]], for fast movement, and also employed the [[ShadoWing-4]] [[Para-wing glider - Legends|para-wing glider]] when necessary. Infiltrators rarely used [[Comlink - Legends|comlinks]],[^RoE-2] but when they did, theirs were encrypted.[^RECG-3]
 
 ## Appearances
 
@@ -139,4 +139,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Infiltratoren)
 
 - Related categories:
-- Infiltrators
+- [[Category - Infiltrators|Infiltrators]]

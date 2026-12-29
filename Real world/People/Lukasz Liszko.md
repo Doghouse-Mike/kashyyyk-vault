@@ -1,8 +1,8 @@
 ---
 title: "Lukasz Liszko"
 source: "https://starwars.fandom.com/wiki/Lukasz_Liszko"
-revision: 15894221
-archived: 2026-12-21
+revision: 15911360
+archived: 2026-12-29
 categories:
   - "[[Category - Reference work artists]]"
 kind: "People"
@@ -25,10 +25,6 @@ tags:
 ## Notes and references
 
 [^Amazon-1]: [Star Wars: The Lightsaber Collection](https://www.amazon.com/Star-Wars-Lightsaber-Daniel-Wallace/dp/1683839781) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20230205100400/https://www.amazon.com/Star-Wars-Lightsaber-Daniel-Wallace/dp/1683839781))
-
-## External links
-
-- [Star Wars: The Lightsaber Collection](https://www.amazon.com/Star-Wars-Lightsaber-Daniel-Wallace/dp/1683839781) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20230205100400/https://www.amazon.com/Star-Wars-Lightsaber-Daniel-Wallace/dp/1683839781))
 
 In other languages
 

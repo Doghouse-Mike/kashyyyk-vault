@@ -3,8 +3,8 @@ title: "R2-SHP"
 aliases:
   - "Shep"
 source: "https://starwars.fandom.com/wiki/R2-SHP"
-revision: 15819175
-archived: 2026-12-02
+revision: 15911461
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Resistance]]"
@@ -44,7 +44,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Resistance]][^TROS-VD-2] |
 
-The [[R2-series astromech droid]] **R2-SHP**, also known as "**Shep**," served the [[Resistance]] with his [[Counterpart|counterpart]] [[R6-LE5]] during the [[First Order-Resistance War|war]] against the [[First Order]]. The pair performed routine maintenance on the [[CR90 corvette]] *[[Tantive IV]]* while it was in the [[Resistance base (Ajan Kloss)|Resistance base]] on the [[Moon|moon]] [[Ajan Kloss]]. He was among those in the base who mourned the [[Death|death]] of [[General]] [[Leia Skywalker Organa Solo|Leia Organa]] in [[35 ABY]].
+**R2-SHP**, also known as "**Shep**," was an [[R2-series astromech droid]] who served the [[Resistance]] with his [[Counterpart|counterpart]] [[R6-LE5]] during the [[First Order-Resistance War|war]] against the [[First Order]]. The pair performed routine maintenance on the [[CR90 corvette]] *[[Tantive IV]]* while it was in the [[Resistance base (Ajan Kloss)|Resistance base]] on the [[Moon|moon]] [[Ajan Kloss]]. He was among those in the base who mourned the [[Death|death]] of [[General]] [[Leia Skywalker Organa Solo|Leia Organa]] in [[35 ABY]].
 
 ## Biography
 

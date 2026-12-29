@@ -3,8 +3,8 @@ title: "Noodle"
 aliases:
   - "Noodles"
 source: "https://starwars.fandom.com/wiki/Noodle"
-revision: 15817099
-archived: 2026-12-02
+revision: 15912799
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Food by type]]"
@@ -106,4 +106,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8C%E3%83%BC%E3%83%89%E3%83%AB)
 
 - Related categories:
-- Noodles
+- [[Category - Noodles|Noodles]]

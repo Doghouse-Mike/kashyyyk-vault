@@ -1,8 +1,8 @@
 ---
 title: "Jeff Olson"
 source: "https://starwars.fandom.com/wiki/Jeff_Olson"
-revision: 15843319
-archived: 2026-12-02
+revision: 15912504
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars - Episode I The Phantom Menace production staff]]"
 kind: "People"
@@ -21,7 +21,7 @@ tags:
 > | Occupation | Visual effects producer[^TPM-3] |
 > | Companies | [[Industrial Light & Magic]][^From-Star-Wars-to-Star-Wars-4] |
 
-**Jeff Olson** ([[February 20]], [[1940s#1949|1949]][^Birth-1] – [[June 21]], [[2026]]) was a filmmaker who worked at [[Industrial Light & Magic]] from [[1985]] to [[2009]].[^Variety-2] He served as the visual effects producer on the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]],[^TPM-3] in which he also had a cameo as [[Podracing|podracing]] spectator in [[Jabba Desilijic Tiure|Jabba the Hutt's]] [[Jabba's private box|private box]].[^Variety-2] He was featured in the documentaries "[[From Star Wars to Star Wars - The Story of Industrial Light & Magic|From Star Wars to Star Wars: The Story of Industrial Light & Magic]]"[^From-Star-Wars-to-Star-Wars-4] and "[[The Beginning - Making Star Wars - Episode I The Phantom Menace|The Beginning: Making *Star Wars: Episode I The Phantom Menace*]]."[^The-Beginning-5]
+**Jeff Olson** ([[February 20]], [[1940s#1949|1949]][^Birth-1] – [[June 21]], [[2026]]) was a filmmaker who worked at [[Industrial Light & Magic]] from [[1985]] to [[2009]].[^Variety-2] He served as the visual effects producer on the [[1999]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]],[^TPM-3] in which he also had a cameo as a [[Podracing|podracing]] spectator in [[Jabba Desilijic Tiure|Jabba the Hutt's]] [[Jabba's private box|private box]].[^Variety-2] He was featured in the documentaries "[[From Star Wars to Star Wars - The Story of Industrial Light & Magic|From Star Wars to Star Wars: The Story of Industrial Light & Magic]]"[^From-Star-Wars-to-Star-Wars-4] and "[[The Beginning - Making Star Wars - Episode I The Phantom Menace|The Beginning: Making *Star Wars: Episode I The Phantom Menace*]]."[^The-Beginning-5]
 
 Olson died on [[June 21]], [[2026]], at the age of 77.[^Variety-2] ILM posted a eulogy to their social media pages following his death, writing that he was "always committed to the team, leading his crews with humor and kindness."[^ILM-tweet-6]
 

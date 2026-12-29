@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (369)
+## Pages in this category (370)
 
 - [[31 Hundred Flavors]]
 - [[8Key]]
@@ -236,6 +236,7 @@ In other languages
 - [[Old Doc 8H-QD9's Antivirus Software-Shoppe]]
 - [[Onight]]
 - [[Onight - Legends|Onight/Legends]]
+- [[Ooti Sushi]]
 - [[Opera Trade]]
 - [[Otis' Livery]]
 - [[Otu Del's Custom Pods and Swoops]]

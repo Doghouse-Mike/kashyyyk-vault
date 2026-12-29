@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 2"
 aliases:
   - "Ahsoka - Escape from Thrawn 2"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_2"
-revision: 15908436
-archived: 2026-12-25
+revision: 15912776
+archived: 2026-12-29
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -29,7 +29,7 @@ tags:
 > | **Chronological information** | |
 > | Timeline | [[9 ABY]][^Date-3] |
 > | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]*[^SW-com-1] |
-> | Issue number | 2[^SW-com-1] |
+> | Issue number | 2 of 5[^SW-com-1] |
 > | Preceded by | [[Ahsoka — Escape from Thrawn 1\|*Ahsoka — Escape from Thrawn* 1]] |
 > | Followed by | [[Ahsoka — Escape from Thrawn 3\|*Ahsoka — Escape from Thrawn* 3]] |
 
@@ -57,7 +57,7 @@ Solicit cover by [[Phil Noto]]
 
 Characters
 
-| - [[Aktropaw]][^Solicit-2] - [[Ezra Bridger]][^Solicit-2] - [[Enoch]][^Solicit-2] - [[Klothow]][^Solicit-2] - [[Lakesis]][^Solicit-2] - [[Mitth'raw'nuruodo]][^Solicit-2] |
+| - [[Aktropaw]][^Solicit-2] - [[Ezra Bridger]][^Solicit-2] - [[Enoch]][^Solicit-2] - [[Klothow]][^Solicit-2] - [[Lakesis]][^Solicit-2] - [[Mitth'raw'nuruodo]] "Thrawn"[^Solicit-2] |
 | --- |
 
 Events

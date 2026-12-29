@@ -3,8 +3,8 @@ title: "January 10"
 aliases:
   - "Jan 10"
 source: "https://starwars.fandom.com/wiki/January_10"
-revision: 15898840
-archived: 2026-12-21
+revision: 15912224
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,6 +19,7 @@ tags:
 - [[1995]] – [[Tales of the Jedi – Dark Lords of the Sith 4|*Tales of the Jedi – Dark Lords of the Sith* 4]] published.
 - [[2001]] – [[Underworld - The Yavin Vassilika 2|*Underworld: The Yavin Vassilika* 2]] published.
 - 2001 – [[Star Wars - Chewbacca (Dark Horse trade paperback)|*Star Wars: Chewbacca* trade paperback]] published.
+- 2001 – [[Star Wars - Das offizielle Magazin 20|*Star Wars - Das offizielle Magazin* 20]] published.[^Date-1]
 - [[2006]] – [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] receives two People's Choice Awards, for *Favorite Movie* and *Favorite Movie, Drama*.
 - [[2007]] – [[Legacy (2006) 7|*Legacy* (2006) 7]] published.
 - 2007 – [[Knights of the Old Republic 12|*Knights of the Old Republic* 12]] published.
@@ -34,6 +35,10 @@ tags:
 - [[2023]] – *[[Star Wars - Darth Vader Vol. 5 — The Shadow's Shadow|Star Wars: Darth Vader Vol. 5 — The Shadow's Shadow]]* published.
 - [[2024]] – [[Star Wars (2020) 42|*Star Wars* (2020) 42]] published.
 - 2024 – [[The Mandalorian Season 2 8|*The Mandalorian Season 2* 8]] published.
+
+## Notes and references
+
+[^Date-1]: [Welcome Page (January 2001)](https://web.archive.org/web/20010124021400/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website ([original page](http://www.oswfc.de:80) now obsolete)
 
 ## External links
 

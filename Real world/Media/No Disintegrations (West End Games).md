@@ -1,8 +1,8 @@
 ---
 title: "No Disintegrations (West End Games)"
 source: "https://starwars.fandom.com/wiki/No_Disintegrations_(West_End_Games)"
-revision: 15298147
-archived: 2026-12-02
+revision: 15911990
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -77,7 +77,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] - [[Fish - Legends\|Fish]] - [[Insect - Legends\|Insect]] - [[Mammal - Legends\|Mammal]] - [[Mynock - Legends\|Mynock]] - [[Nerf - Legends\|Nerf]] - [[Neph]] | - [[Ravenbeast]] - [[Redbeast]] - [[Rormaroo]] - [[Sand-rat]] - [[Shredder bat]] - [[Zuxu]] |
+| - [[Dinko (creature) - Legends\|Dinko]] - [[Fish - Legends\|Fish]] - [[Insect - Legends\|Insect]] - [[Mammal - Legends\|Mammal]] - [[Mynock - Legends\|Mynock]] - [[Nerf - Legends\|Nerf]] - [[Neph]] | - [[Ravenbeast]] - [[Redbeast]] - [[Rormaroo]] - [[Sand-rat]] - [[Shredder bat]] - [[Zuxu]] |
 | --- | --- |
 
 Droid models

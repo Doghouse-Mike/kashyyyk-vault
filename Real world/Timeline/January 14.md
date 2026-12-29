@@ -3,8 +3,8 @@ title: "January 14"
 aliases:
   - "Jan 14"
 source: "https://starwars.fandom.com/wiki/January_14"
-revision: 15543127
-archived: 2026-12-02
+revision: 15911317
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,7 @@ tags:
 - [[1940s#1948|1948]] – [[Carl Weathers]] is born.[^Carl-Weathers-2]
 - [[1940s#1949|1949]] – [[Lawrence Kasdan]] is born.[^Lawrence-Kasdan-3]
 - [[1997]] – *[[The Art of Star Wars Episode IV - A New Hope|The Art of Star Wars Episode IV: A New Hope]]* re-released.
+- [[1998]] – [[Star Wars - Das offizielle Magazin 8|*Star Wars - Das offizielle Magazin* 8]] published.[^Date-4]
 - [[2010]] – [[Mark Jones]] dies.
 - [[2011]] – "[[Monster]]" airs on [[Cartoon Network]].
 - [[2014]] – *[[Star Wars - Attack Squadrons|Star Wars: Attack Squadrons]]* enters closed beta.
@@ -33,6 +34,7 @@ tags:
 [^John-Tartaglione-1]: *Comics Buyer's Guide*, #1650, 2009-02, p. 107.
 [^Carl-Weathers-2]: [Carl Weathers Dies: 'Rocky' & 'Predator' Star Who Appeared In 'Happy Gilmor', 'The Mandalorian' & More Was 76](https://deadline.com/2024/02/carl-weathers-dead-1235812684) by Erik Pedersen on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[February 2]], [[2024]]) ([backup link](https://web.archive.org/web/20240202193817/https://deadline.com/2024/02/carl-weathers-dead-1235812684))
 [^Lawrence-Kasdan-3]: [Lawrence Kasdan](https://web.archive.org/web/20110928091325/https://www.tcm.com/tcmdb/person/98881%7C0/Lawrence-Kasdan#overview) on [Turner Classic Movies](https://en.wikipedia.org/wiki/Turner_Classic_Movies) ([original page](https://www.tcm.com/tcmdb/person/98881%7C0/Lawrence-Kasdan#overview) now obsolete)
+[^Date-4]: [*Offizielles Star Wars Magazin* #8](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-8) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-8))
 
 ## External links
 

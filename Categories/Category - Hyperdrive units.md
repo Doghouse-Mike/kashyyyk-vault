@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (52)
+## Pages in this category (53)
 
 - [[327 core]]
 - [[400MGS stardrive and hyperdrive system]]
@@ -51,6 +51,7 @@ In other languages
 - [[Hyperspace transport ring - Legends|Hyperspace transport ring/Legends]]
 - [[JP-GA17d(PH1) (FT2) Fusion hyperdrive generator]]
 - [[Jumpstar hyperdrive generator (2)|Jumpstar hyperdrive generator]]
+- [[JumpStar hyperdrive generator]]
 - [[Kalld'n-class stardrive]]
 - [[Kwenn-Class Hyperdrive]]
 - [[Lifesaver 1000 Reserve Hyperdrive]]

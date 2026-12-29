@@ -1,8 +1,8 @@
 ---
 title: "Sculptor"
 source: "https://starwars.fandom.com/wiki/Sculptor"
-revision: 15476135
-archived: 2026-12-03
+revision: 15911198
+archived: 2026-12-29
 categories:
   - "[[Category - Artisans]]"
   - "[[Category - Arts occupations]]"
@@ -30,7 +30,7 @@ tags:
 
 An **sculptor** was a type of [[Artist|artist]] who specialized in creating sculptures. The [[Wookiee]] [[Warrchallra]] was a [[Wroshyr wood|wroshyr wood]] sculptor.[^Propaganda-2]
 
-As a [[Cadet|cadet]] at the [[Taharim Academy]], the [[Chiss]] [[Gender|female]] [[Ar'alani|Irizi'ar'alani]] ([[Core name|core name]] "Ziara") sculpted [[Groundlion|groundlions]] in her free time. By studying her groundlion sculptures, fellow cadet [[Mitth'raw'nuruodo|Mitth'raw'nuru]] "Thrawn" was able to understand her tactics in [[Unarmed combat|hand-to-hand combat]] and thus defeat her in a duel with [[Soft-coat stick|soft-coat sticks]].[^Chaos-Rising-3] As [[General]] [[Grievous]] spoke with [[Count]] [[Dooku]] on [[Katou]], he sculpted a [[Wood|wooden]] sculpture of a [[Clone trooper|clone trooper]] and crushed it with his [[Hand (disambiguation)|hand]].[^Grievous-4]
+As a [[Cadet|cadet]] at the [[Taharim Academy]], the [[Chiss]] [[Gender|female]] [[Ar'alani|Irizi'ar'alani]] ([[Core name|core name]] "Ziara") sculpted [[Groundlion|groundlions]] in her free time. By studying her groundlion sculptures, fellow cadet [[Mitth'raw'nuruodo|Mitth'raw'nuru]] "Thrawn" was able to understand her tactics in [[Unarmed combat|hand-to-hand combat]] and thus defeat her in a duel with [[Soft-coat stick|soft-coat sticks]].[^Chaos-Rising-3] As [[General]] [[Grievous]] spoke with [[Count]] [[Dooku]] on [[Katou]], he carved a [[Wood|wooden]] sculpture of a [[Clone trooper|clone trooper]] before crushing it in his [[Limb|hand]].[^Grievous-4]
 
 ## Appearances
 
@@ -73,4 +73,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Heykelt%C4%B1ra%C5%9F)
 
 - Related categories:
-- Sculptors
+- [[Category - Sculptors|Sculptors]]

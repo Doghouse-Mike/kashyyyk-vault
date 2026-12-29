@@ -1,10 +1,11 @@
 ---
 title: "Chandrilan cocktail"
 source: "https://starwars.fandom.com/wiki/Chandrilan_cocktail"
-revision: 15910836
-archived: 2026-12-27
+revision: 15911431
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
+  - "[[Category - Chandrilan food]]"
   - "[[Category - Cocktails]]"
 type: "Cocktail"
 continuity: "Canon"

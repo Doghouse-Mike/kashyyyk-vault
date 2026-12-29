@@ -1,8 +1,8 @@
 ---
 title: "Dantooine"
 source: "https://starwars.fandom.com/wiki/Dantooine"
-revision: 15898212
-archived: 2026-12-21
+revision: 15911840
+archived: 2026-12-29
 categories:
   - "[[Category - Alliance to Restore the Republic planets]]"
   - "[[Category - Arboreal planets]]"
@@ -227,7 +227,7 @@ In [[34 ABY]],[^Rebuilding-Date-32] the Resistance [[Commander]] [[Venisa Doza]]
 
 Dantooine was poorly developed and quiet, with a low population made up mostly of [[Farmer|farmers]]. Indoor lighting was considered a novelty[^The-Trigger-15] around [[1 BBY]].[^Atlas-33] [[Historian|Historians]] debated the reason civilization never took hold on the fertile planet, but most agreed that it was due to the lack of significant resources and its remote position in the Galaxy.[^BMF-37-2]
 
-Dantooine was the homeworld of [[Davish Krail]], a Rebel Alliance pilot who served in [[Gold Squadron (disambiguation)|Gold Squadron]] and was killed at the [[Battle of Yavin]].[^USWNE-8]
+Dantooine was the homeworld of [[Davish Krail]], a Rebel Alliance pilot who served in [[Gold Squadron (Rebel Alliance)|Gold Squadron]] and was killed at the [[Battle of Yavin]].[^USWNE-8]
 
 ## Locations
 
@@ -241,7 +241,7 @@ At some point after the start of the Imperial occupation, the Empire established
 
 Dantooine was first mentioned in the original [[1977]] *Star Wars* film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], the first installment of the *[[Star Wars]]* [[Original trilogy|original trilogy]].[^ANH-10] The name was added to the script in the film's revised fourth draft, titled *The Adventures of Luke Starkiller as taken from the "Journal of the Whills" (Saga I) Star Wars*, which was completed by writer and director [[George Lucas]] on [[March 15]], [[1976]].[^MakingofSW-34]
 
-Stories from the [[Star Wars Legends|*Star Wars* Legends]] continuity, particularly the [[1994]] novel *[[Dark Apprentice (novel)|Dark Apprentice]]*,[^DA-35] and the [[BioWare]] video game *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* and it's sequel and spin-offs, the animated micro series *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]*, and the *[[Star Wars Galaxies]]* MMORPG, all from [[2003]] provided extensive details both about Dantooine's composition and history.[^Rebuilding-bucket-36][^Star-Wars-Galaxies-37] The planet first appeared in the current [[Canon|canon]] continuity in the [[2015]] novel *[[Lost Stars]]*[^Lost-Stars-6] and appeared on-screen for the first time in the [[2016]] episode "[[Secret Cargo]]" of the [[Star Wars Rebels Season Three|third season]] of the animated series *[[Star Wars Rebels]]*, although it was only seen from space.[^Secret-Cargo-26] Dantooine later fully appeared in the episode "[[Rebuilding the Resistance]]" of [[Star Wars Resistance Season Two|Season Two]] of the animated series *[[Star Wars Resistance]]* in [[2020]].[^Rebuilding-12] The animation asset of the planet seen from space and the and the model of the base exterior were created for *Resistance* by [[Jim Moore]] and finished on [[September 12]], [[2018]].[^Rebuilding-EG-38] Dantooine also later reappeared in the [[2026]] video game *[[Star Wars Zero Company]]*, developed by [[Bit Reactor]][^ZC-18] and both appearances were modeled after the planet's Legends depiction.
+Stories from the [[Star Wars Legends|*Star Wars* Legends]] continuity, particularly the [[1994]] novel *[[Dark Apprentice (novel)|Dark Apprentice]]*,[^DA-35] and the [[BioWare]] video game *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* and its sequel and spin-offs, the animated micro series *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]*, and the *[[Star Wars Galaxies]]* MMORPG, all from [[2003]] provided extensive details both about Dantooine's composition and history.[^Rebuilding-bucket-36][^Star-Wars-Galaxies-37] The planet first appeared in the current [[Canon|canon]] continuity in the [[2015]] novel *[[Lost Stars]]*[^Lost-Stars-6] and appeared on-screen for the first time in the [[2016]] episode "[[Secret Cargo]]" of the [[Star Wars Rebels Season Three|third season]] of the animated series *[[Star Wars Rebels]]*, although it was only seen from space.[^Secret-Cargo-26] Dantooine later fully appeared in the episode "[[Rebuilding the Resistance]]" of [[Star Wars Resistance Season Two|Season Two]] of the animated series *[[Star Wars Resistance]]* in [[2020]].[^Rebuilding-12] The animation asset of the planet seen from space and the and the model of the base exterior were created for *Resistance* by [[Jim Moore]] and finished on [[September 12]], [[2018]].[^Rebuilding-EG-38] Dantooine also later reappeared in the [[2026]] video game *[[Star Wars Zero Company]]*, developed by [[Bit Reactor]][^ZC-18] and both appearances were modeled after the planet's Legends depiction.
 
 ### *The Force Awakens* and *Rogue One*
 

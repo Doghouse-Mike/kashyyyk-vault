@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (385)
+## Pages in this category (386)
 
 - [[Adic Ma'an]]
 - [[Akkere]]
@@ -335,6 +335,7 @@ In other languages
 - [[Tivvy]]
 - [[Tot]]
 - [[Tret]]
+- [[Tryuu]]
 - [[Twingo]]
 - [[Tyanna Tymb]]
 - [[Ull Murub]]

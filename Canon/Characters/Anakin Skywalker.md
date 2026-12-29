@@ -28,8 +28,8 @@ aliases:
   - "Vadar"
   - "Vader"
 source: "https://starwars.fandom.com/wiki/Anakin_Skywalker"
-revision: 15910785
-archived: 2026-12-27
+revision: 15911734
+archived: 2026-12-29
 categories:
   - "[[Category - 7th Sky Corps personnel]]"
   - "[[Category - Aces]]"
@@ -3183,12 +3183,12 @@ Unable to get the door to open more than a few centimeters, the Rebels were inte
 > ―Darth Vader and Leia Organa
 >
 
-![Darth Vader boards the Tantive IV over Tatooine.|250](https://static.wikia.nocookie.net/starwars/images/5/50/TributetoStarWars-Vader-boards.png/revision/latest/scale-to-width-down/800)
+![Darth Vader interrogated Captain Antilles after boarding the Tantive IV over Tatooine.|300](https://static.wikia.nocookie.net/starwars/images/d/d7/TearThisShipApart-ALT.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Darth Vader boards the Tantive IV over Tatooine.
+> Darth Vader interrogated Captain Antilles after boarding the Tantive IV over Tatooine.
 
-Darth Vader boards the *Tantive IV* over Tatooine.
+Darth Vader interrogated Captain Antilles after boarding the *Tantive IV* over Tatooine.
 
 Despite their daring escape, the Rebels aboard the *Tantive IV* did not get far. After failing to capture the plans aboard the *Profundity*, Vader had immediately re-boarded the *Devastator* and pursued the Rebel corvette. The *Devastator* intercepted the *Tantive IV* in orbit above Tatooine, and quickly disabled and captured it. Vader and his troops boarded the ship, killing many Rebel troopers and gaining complete control of the blockade runner. Vader interrogated its captain, [[Raymus Antilles]], before killing him for not revealing the location of the plans. Vader's troops captured the princess, but not before she placed the plans inside R2-D2 and sent him in an escape pod to the planet's surface. Although the Princess tried to use her diplomatic immunity as a member of the Imperial Senate, Vader had her arrested as a rebel and a traitor.[^Episode-IV-20]
 

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (124)
+## Pages in this category (129)
 
 - [[32-18 asteroid shelf]]
 - [[Alou Belt]]
@@ -137,6 +137,11 @@ In other languages
 - [[Verde's Belt]]
 - [[Vergesso Asteroids]]
 - [[Vergesso Asteroids - Legends|Vergesso Asteroids/Legends]]
+- [[Vergesso I]]
+- [[Vergesso II]]
+- [[Vergesso III]]
+- [[Vergesso IV]]
+- [[Vergesso V]]
 - [[Vessar Asteroid Field]]
 - [[Vex Asteroid Belt]]
 - [[Vexta Belt]]

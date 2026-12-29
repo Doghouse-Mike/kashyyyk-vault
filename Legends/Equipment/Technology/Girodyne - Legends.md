@@ -3,8 +3,8 @@ title: "Girodyne/Legends"
 aliases:
   - "Girodyne/Legends"
 source: "https://starwars.fandom.com/wiki/Girodyne/Legends"
-revision: 15235621
-archived: 2026-12-02
+revision: 15911152
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship technology companies]]"
@@ -30,18 +30,24 @@ The fact that Girodyne was operating as early as 70 BBY is based on the fact tha
 
 ## Appearances
 
-- [[Millennium Falcon (novel)|*Millennium Falcon*]] (and [[Millennium Falcon (audiobook)|audiobook]]) (Mentioned only)
+- [[Millennium Falcon (novel)|*Millennium Falcon*]] (and [[Millennium Falcon (audiobook)|audiobook]]) (Mentioned only) (as Giordyne)
 
 ## Sources
 
-- *[[Star Wars - Complete Cross-Sections|Star Wars: Complete Cross-Sections]]*
+- *[[Star Wars - Complete Cross-Sections|Star Wars: Complete Cross-Sections]]* (First mentioned)
 - [Episode IV Visual Guides](https://web.archive.org/web/20080611103055/https://www.starwars.com/episode-iv/explore/visualguides) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iv/explore/visualguides) is defunct)
+- [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] [[In Command|In Command: *Millennium Falcon*]]
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Ka/La")
+- [[Star Wars - The Official Starships & Vehicles Collection 26|*Star Wars: The Official Starships & Vehicles Collection* 26]] [[In Command|In Command: Sandcrawler]]
+- *[[Star Wars - Millennium Falcon - A 3-D Owner's Guide|Star Wars: Millennium Falcon: A 3-D Owner's Guide]]*
 - *[[Millennium Falcon Owner's Workshop Manual]]*
 - *[[The Essential Guide to Warfare]]*
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
 - *[[Suns of Fortune]]*
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - *[[Fly Casual]]*
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
+- *[[Star Wars - Graphics|Star Wars: Graphics]]*
 
 ### Non-canon sources
 

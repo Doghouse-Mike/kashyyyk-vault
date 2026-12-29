@@ -3,8 +3,8 @@ title: "July 7"
 aliases:
   - "Jul 7"
 source: "https://starwars.fandom.com/wiki/July_7"
-revision: 15690702
-archived: 2026-12-02
+revision: 15911450
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -20,7 +20,10 @@ tags:
 - [[1999]] – *[[Episode I - Queen Amidala|Episode I: Queen Amidala]]* and *[[Episode I - Qui-Gon Jinn|Episode I: Qui-Gon Jinn]]* published.
 - 1999 – [[Star Wars Manga - Return of the Jedi 1|*Star Wars Manga: Return of the Jedi* 1]] published.
 - [[2004]] – *[[Star Wars - Clone Wars Adventures Volume 1|Star Wars: Clone Wars Adventures Volume 1]]* published.
+- 2004 – [[Star Wars - Das offizielle Magazin 34|*Star Wars - Das offizielle Magazin* 34]] published.[^Date-2]
 - [[2009]] – *[[Swamp Station Sweep]]* released.
+- [[2010]] – *[[The Old Republic 1|The Old Republic 1: Threat of Peace, Part 1]]* released.
+- 2010 – [[Star Wars - Das offizielle Magazin 58|*Star Wars - Das offizielle Magazin* 58]] published.[^DOM58-3]
 - [[2015]] – *[[LEGO Star Wars - Into Battle|LEGO Star Wars: Into Battle]]* published.
 - 2015 – *[[Servants of the Empire - Imperial Justice|Servants of the Empire: Imperial Justice]]* published.
 - 2015 – *[[Dark Disciple]]* published.
@@ -35,6 +38,8 @@ tags:
 ## Notes and references
 
 [^Cree-Summer-1]: *[[This Week! in Star Wars]]* [Thrawn Ascendancy: Chaos Rising Excerpt, the Sounds of Ben Burtt, and More!](https://www.youtube.com/watch?v=R1_2b23sJRM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200710043444/https://www.youtube.com/watch?v=R1_2b23sJRM))
+[^Date-2]: [Das Offizielle Magazin #34](https://web.archive.org/web/20070814111948/https://www.starwars.com/community/fanclub/mag/news20040706.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040706.html) is defunct)
+[^DOM58-3]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 58|*Star Wars - Das offizielle Magazin* 58]] was published on **July 7**, [[2010]].
 
 ## External links
 

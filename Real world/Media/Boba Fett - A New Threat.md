@@ -5,8 +5,8 @@ aliases:
   - "Boba Fett 5: A New Threat"
   - "Star Wars: Boba Fett: A New Threat"
 source: "https://starwars.fandom.com/wiki/Boba_Fett:_A_New_Threat"
-revision: 15578729
-archived: 2026-12-02
+revision: 15911971
+archived: 2026-12-29
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - Legends media]]"
@@ -92,7 +92,7 @@ Characters
 
 Organisms
 
-| - [[Arkanian dragon - Legends\|Arkanian dragon]] - [[Arrak snake]] - [[Bestine sea anemone]] (Mentioned only) - [[Chrysalide]] (Mentioned only) - [[Cratsch]] (Mentioned only) - [[Demonsquid]] - [[Dinko (creature)\|Dinko]] - [[Fefze beetle]] - [[Glubex]] - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Myntor]] (Mentioned only) - [[Squir-mite]] (Mentioned only) - [[Ylesian white worm (2)\|White worm]] - [[Wuorl]] |
+| - [[Arkanian dragon - Legends\|Arkanian dragon]] - [[Arrak snake]] - [[Bestine sea anemone]] (Mentioned only) - [[Chrysalide]] (Mentioned only) - [[Cratsch]] (Mentioned only) - [[Demonsquid]] - [[Dinko (creature) - Legends\|Dinko]] - [[Fefze beetle]] - [[Glubex]] - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Myntor]] (Mentioned only) - [[Squir-mite]] (Mentioned only) - [[Ylesian white worm (2)\|White worm]] - [[Wuorl]] |
 | --- |
 
 Droid models

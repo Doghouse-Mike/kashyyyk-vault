@@ -1,8 +1,8 @@
 ---
 title: "Morrt"
 source: "https://starwars.fandom.com/wiki/Morrt"
-revision: 15679954
-archived: 2026-12-02
+revision: 15912367
+archived: 2026-12-29
 categories:
   - "[[Category - Creatures of Gamorr]]"
   - "[[Category - Creatures of unspecified biology]]"
@@ -71,6 +71,7 @@ The native [[Gamorrean - Legends|Gamorreans]] had great affection for these crea
 - *[[Star Wars Roleplaying Game Core Rulebook]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - [[The Official Star Wars Fact File 2|*The Official Star Wars Fact File* 2]] GAM 1-4: Gamorreans
+- [[Star Wars - The Official Figurine Collection 20|*Star Wars: The Official Figurine Collection* 20]] Species and Beings — Brutal and Violent: Gamorreans
 - *[[The New Essential Guide to Alien Species]]*
 - *[[The Complete Star Wars Encyclopedia]]*
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)

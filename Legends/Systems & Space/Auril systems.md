@@ -1,8 +1,8 @@
 ---
 title: "Auril systems"
 source: "https://starwars.fandom.com/wiki/Auril_systems"
-revision: 15889399
-archived: 2026-12-21
+revision: 15911721
+archived: 2026-12-29
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -33,7 +33,10 @@ The Auril systems contained the [[Adega system - Legends|Adega system]], home to
 
 ## Appearances
 
+- *[[Galaxy of Fear - Ghost of the Jedi|Galaxy of Fear: Ghost of the Jedi]]*
+- [[Dark Empire II (audio drama)|*Dark Empire II* audio drama]]
 - [[Dark Empire II 6|*Dark Empire II* 6]] (First appearance)
+- [[Empire's End (audio drama)|*Empire's End* audio drama]]
 - [[Empire's End 1|*Empire's End* 1]]
 
 ### Non-canon appearances
@@ -47,11 +50,23 @@ The Auril systems contained the [[Adega system - Legends|Adega system]], home to
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[The Horse's Mouth|Straight from the Horse's Mouth: A Guide to the *Star Wars: Tales of the Jedi* Universe, Part 1]]" — [[Star Wars Insider 26|*Star Wars Insider* 26]] (Indirect mention only)
+- ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
+
+   "[[ComicScan|ComicScan: Where Leia Lets Loose]]" — [[Star Wars Galaxy Magazine 12|*Star Wars Galaxy Magazine* 12]] (Picture only)
 - *[[Star Wars Encyclopedia]]*
 - *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
+- [[The Official Star Wars Fact File 56|*The Official Star Wars Fact File* 56]] GAL 3-4: Galaxy Gun (Picture only)
 - *[[Geonosis and the Outer Rim Worlds]]* (Indirect mention only)
+- [[The Official Star Wars Fact File 118|*The Official Star Wars Fact File* 118]] LEI 49-50: Princess Leia Organa (Picture only)
+- *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]* (Picture only)
+- *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]* (Mentioned in multiple entries, but without own entry)
 - *[[The Essential Atlas]]*
+- *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]* (Picture only)
 
 ## Notes and references
 

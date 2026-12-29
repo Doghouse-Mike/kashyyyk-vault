@@ -6,8 +6,8 @@ aliases:
   - "Palpatine's lightsaber"
   - "Palpatine's lightsabers"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious'_lightsabers/Legends"
-revision: 15910816
-archived: 2026-12-27
+revision: 15911452
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Red lightsabers]]"
@@ -70,11 +70,11 @@ Darth Sidious wielding his first lightsaber during his training under Darth Plag
 
 Being a patron of the arts, [[Palpatine - Legends|Darth Sidious]] designed his original weapon with a high level of craftsmanship, clearly influenced by the [[Sith Lord - Legends|Sith Lord's]] love of antiquity. The body of the lightsaber was fashioned from nigh-indestructible [[Phrik - Legends|phrik alloy]] while the flat emitter was composed of [[Aurodium - Legends|aurodium]].[^RotSvd-1] The whole of the weapon possessed a refined and elegant [[Electrum - Legends|electrum]] finish. The weapon utilized a [[Synthetic lightsaber crystal - Legends|synthetic crystal]] as the focusing crystal.[^SW-Lightsabers-4]
 
-Ever the pragmatist, Sidious already had prepared a backup lightsaber. This weapon was identical to his first lightsaber with the electrum and phrik finish of his original weapon.[^The-Lawless-7]
+Sidious constructed a backup lightsaber.[^RotSn-7] This weapon was identical to his first lightsaber with the electrum and phrik finish of his original weapon.[^The-Lawless-8]
 
-In truth, the [[Sith - Legends|Sith]] normally wielded enough powers to fight without a lightsaber, but every [[Sith apprentice - Legends|apprentice]] still learned to use one as part of his or her training.[^SWSW-8] Sidious himself felt that he and his peers had outgrown the use of lightsabers, and only continued carrying them to mock the [[Jedi - Legends|Jedi]]. He claimed that he ultimately viewed his own lightsabers as little more than an affectation, and rarely wielded them in combat.[^TRODV-6] However, almost invariably when faced with his most dangerous opponents such as Maul and Savage,[^The-Lawless-7] Windu and other Jedi, Grandmaster Yoda,[^RotS-2] or Marek;[^TFU-9] he used the lightsaber as his tool of vital defense against the otherwise-fatal blows he faced and to attack his enemies.[^RotS-2]
+In truth, the [[Sith - Legends|Sith]] normally wielded enough powers to fight without a lightsaber, but every [[Sith apprentice - Legends|apprentice]] still learned to use one as part of his or her training.[^SWSW-9] Sidious himself felt that he and his peers had outgrown the use of lightsabers, and only continued carrying them to mock the [[Jedi - Legends|Jedi]]. He claimed that he ultimately viewed his own lightsabers as little more than an affectation, and rarely wielded them in combat.[^TRODV-6] However, almost invariably when faced with his most dangerous opponents such as Maul and Savage,[^The-Lawless-8] Windu and other Jedi, Grandmaster Yoda,[^RotS-2] or Marek;[^TFU-10] he used the lightsaber as his tool of vital defense against the otherwise-fatal blows he faced and to attack his enemies.[^RotS-2]
 
-Many decades after his death, Palpatine's armerment took on a new meaning, as a sacred relic and object of desire to the One Sith.[^Legacy-Era-Campaign-Guide-10]
+Many decades after his death, Palpatine's armerment took on a new meaning, as a sacred relic and object of desire to the One Sith.[^Legacy-Era-Campaign-Guide-11]
 
 ## History
 
@@ -92,11 +92,11 @@ Many decades after his death, Palpatine's armerment took on a new meaning, as a 
 
 Palpatine concealed his lightsaber in a statue of Sistros.
 
-Darth Sidious created his first lightsaber during his apprenticeship, and used this weapon throughout his [[Sith training]] under [[Darth Plagueis - Legends|Darth Plagueis]].[^Darth-Plagueis-3] When he began his political career,[^RotSn-11] he concealed this lightsaber within a [[Neuranium - Legends|neuranium]] statue of [[Sistros - Legends|Sistros]],[^Darth-Plagueis-3] having the piece fabricated around his lightsaber. The weapon remained hidden within the statue for decades, waiting until Sidious needed it.[^RotSn-11] During this period, the Sith Lord was forced to use back-up weapons when he needed to wield a lightsaber. On [[Massacre at the Gran Protectorate Embassy|one occasion]], he even needed to wield his [[Darth Plagueis's lightsaber|Master's lightsaber]] instead of his own weapon.[^Darth-Plagueis-3] At another point, he created a second lightsaber as a backup weapon.[^RotSn-11] Sidious [[Lightsaber duel - Legends|dueled]] his apprentice [[Darth Maul - Legends|Darth Maul]] as part of Maul's training.[^Restraint-12][^Wrath-13]
+Darth Sidious created his first lightsaber during his apprenticeship, and used this weapon throughout his [[Sith training]] under [[Darth Plagueis - Legends|Darth Plagueis]].[^Darth-Plagueis-3] When he began his political career,[^RotSn-7] he concealed this lightsaber within a [[Neuranium - Legends|neuranium]] statue of [[Sistros - Legends|Sistros]],[^Darth-Plagueis-3] having the piece fabricated around his lightsaber. The weapon remained hidden within the statue for decades, waiting until Sidious needed it.[^RotSn-7] During this period, the Sith Lord was forced to use back-up weapons when he needed to wield a lightsaber. On [[Massacre at the Gran Protectorate Embassy|one occasion]], he even needed to wield his [[Darth Plagueis's lightsaber|Master's lightsaber]] instead of his own weapon.[^Darth-Plagueis-3] At another point, he created a second lightsaber as a backup weapon.[^RotSn-7] Sidious [[Lightsaber duel - Legends|dueled]] his apprentice [[Darth Maul - Legends|Darth Maul]] as part of Maul's training.[^Restraint-12][^Wrath-13]
 
 ### Clone Wars
 
-In [[20 BBY - Legends|20 BBY]],[^Fact-File-44-14][^Fact-File-102-15] Darth Sidious used his lightsabers on two occasions during the [[Clone Wars - Legends|Clone Wars]].[^The-Lawless-7][^Son-of-Dathomir-4-16] He also made it so that he appeared to use them in a vision battle he had with Yoda.[^Sacrifice-17]
+In [[20 BBY - Legends|20 BBY]],[^Fact-File-44-14][^Fact-File-102-15] Darth Sidious used his lightsabers on two occasions during the [[Clone Wars - Legends|Clone Wars]].[^The-Lawless-8][^Son-of-Dathomir-4-16] He also made it so that he appeared to use them in a vision battle he had with Yoda.[^Sacrifice-17]
 
 #### Mandalore
 
@@ -107,9 +107,9 @@ In [[20 BBY - Legends|20 BBY]],[^Fact-File-44-14][^Fact-File-102-15] Darth Sidio
 
 Darth Sidious wielding both weapons on Mandalore
 
-When Darth Sidious learned that his former apprentice Darth Maul was alive following a twelve-year exile and was on [[Mandalore - Legends|Mandalore]] with his brother [[Savage Opress - Legends|Savage Opress]] having conquered the planet, Sidious took his two lightsabers with him and traveled to the [[Sundari Royal Palace - Legends|Sundari Royal Palace]] in his personal shuttle and confronted the two [[Zabrak - Legends|Zabrak]] brothers. After exchanging brief words with Maul, he pulled out and used two lightsabers to combat the two. He used erratic, but fluent, movements during the duel, even going out of his way to cut up the floor of the palace.[^The-Lawless-7]
+When Darth Sidious learned that his former apprentice Darth Maul was alive following a twelve-year exile and was on [[Mandalore - Legends|Mandalore]] with his brother [[Savage Opress - Legends|Savage Opress]] having conquered the planet, Sidious took his two lightsabers with him and traveled to the [[Sundari Royal Palace - Legends|Sundari Royal Palace]] in his personal shuttle and confronted the two [[Zabrak - Legends|Zabrak]] brothers. After exchanging brief words with Maul, he pulled out and used two lightsabers to combat the two. He used erratic, but fluent, movements during the duel, even going out of his way to cut up the floor of the palace.[^The-Lawless-8]
 
-Sidious proved to be too strong for them and although he was unable to defeat the brothers quickly, he was ultimately able to separate them from each other. When Opress recovered from a kick he received from Sidious, Sidious at first sidestepped Opress's movements with little effort without his lightsaber active before he activated his lightsabers and engaged Maul's brother. He proceeded to completely outmatch Opress and soon [[Shiak|impaled]] the [[Nightbrothers - Legends|Nightbrother]] with his lightsabers, killing him.[^Darth-Maul-Shadow-Conspiracy-18] Sidious - again exchanging brief words - leapt down with both lightsabers and continued to duel Maul with fearsome ferocity. Although Maul put up a far more ferocious fight, Sidious ultimately disarmed the Zabrak Sith Lord and then he put his lightsabers away in the folds of his robes having won the duel and incapacitating Maul.[^The-Lawless-7]
+Sidious proved to be too strong for them and although he was unable to defeat the brothers quickly, he was ultimately able to separate them from each other. When Opress recovered from a kick he received from Sidious, Sidious at first sidestepped Opress's movements with little effort without his lightsaber active before he activated his lightsabers and engaged Maul's brother. He proceeded to completely outmatch Opress and soon [[Shiak|impaled]] the [[Nightbrothers - Legends|Nightbrother]] with his lightsabers, killing him.[^Darth-Maul-Shadow-Conspiracy-18] Sidious - again exchanging brief words - leapt down with both lightsabers and continued to duel Maul with fearsome ferocity. Although Maul put up a far more ferocious fight, Sidious ultimately disarmed the Zabrak Sith Lord and then he put his lightsabers away in the folds of his robes having won the duel and incapacitating Maul.[^The-Lawless-8]
 
 #### Moraband
 
@@ -137,9 +137,9 @@ On Dathomir, Darth Sidious wielded one of his lightsabers in a confrontation aga
 
 Darth Sidious brandishing his original lightsaber against the Jedi.
 
-In [[19 BBY - Legends|19 BBY]],[^NEC-19] Palpatine revealed to [[Jedi Knight - Legends|Jedi Knight]] [[Anakin Skywalker - Legends|Anakin Skywalker]] that he was a [[Sith Lord - Legends|Sith Lord]].[^RotS-2] As [[Mace Windu - Legends|Mace Windu]] and his Jedi entourage rushed to the [[Republic Executive Building - Legends|Senate Office Building]] to confront him, Palpatine retrieved his lightsaber in advance, so as not to be unarmed when they arrived. He retrieved it [[Telekinesis - Legends|telekinetically]] by igniting it within the statue and seizing it once it burned its way out. Hiding the weapon within his sleeve, Palpatine awaited the Jedi. After a quick dialogue for the benefit of an audio recording device hidden in his office,[^RotSn-11] the [[Supreme Chancellor - Legends|Supreme Chancellor]] brandished the weapon. With a cry, the Sith Lord leapt at the Jedi, cutting down [[Agen Kolar - Legends|Agen Kolar]] and [[Saesee Tiin - Legends|Saesee Tiin]]. After Sidious killed [[Kit Fisto - Legends|Kit Fisto]], the [[Showdown on Coruscant]] became a one-on-one duel between Sidious and Windu.[^RotS-2]
+In [[19 BBY - Legends|19 BBY]],[^NEC-19] Palpatine revealed to [[Jedi Knight - Legends|Jedi Knight]] [[Anakin Skywalker - Legends|Anakin Skywalker]] that he was a [[Sith Lord - Legends|Sith Lord]].[^RotS-2] As [[Mace Windu - Legends|Mace Windu]] and his Jedi entourage rushed to the [[Republic Executive Building - Legends|Senate Office Building]] to confront him, Palpatine retrieved his lightsaber in advance, so as not to be unarmed when they arrived. He retrieved it [[Telekinesis - Legends|telekinetically]] by igniting it within the statue and seizing it once it burned its way out. Hiding the weapon within his sleeve, Palpatine awaited the Jedi. After a quick dialogue for the benefit of an audio recording device hidden in his office,[^RotSn-7] the [[Supreme Chancellor - Legends|Supreme Chancellor]] brandished the weapon. With a cry, the Sith Lord leapt at the Jedi, cutting down [[Agen Kolar - Legends|Agen Kolar]] and [[Saesee Tiin - Legends|Saesee Tiin]]. After Sidious killed [[Kit Fisto - Legends|Kit Fisto]], the [[Showdown on Coruscant]] became a one-on-one duel between Sidious and Windu.[^RotS-2]
 
-Gaining the early advantage, Sidious gained ground on Windu.[^RotS-2] However, Windu's [[Form VII - Legends|Vaapad technique]] allowed him to counter the Sith Lord's rage-fueled frenzy.[^RotSn-11] The Jedi guided the battle towards the window of Palpatine's office and Windu briskly disarmed the Sith Lord with a surgically precise kick to the face, throwing Sidious off-balance and causing the Sith Lord to drop his lightsaber as he flailed for purchase. The lightsaber fell out the window into the bottomless streets and alleyways of Coruscant below just before Skywalker showed up.[^RotS-2] Consequently, it also forced him to only rely on one lightsaber.[^Lawless-trivia-gallery-20]
+Gaining the early advantage, Sidious gained ground on Windu.[^RotS-2] However, Windu's [[Form VII - Legends|Vaapad technique]] allowed him to counter the Sith Lord's rage-fueled frenzy.[^RotSn-7] The Jedi guided the battle towards the window of Palpatine's office and Windu briskly disarmed the Sith Lord with a surgically precise kick to the face, throwing Sidious off-balance and causing the Sith Lord to drop his lightsaber as he flailed for purchase. The lightsaber fell out the window into the bottomless streets and alleyways of Coruscant below just before Skywalker showed up.[^RotS-2] Consequently, it also forced him to only rely on one lightsaber.[^Lawless-trivia-gallery-20]
 
 #### Showdown in the Senate
 
@@ -155,7 +155,7 @@ Darth Sidious wielding his backup/second lightsaber against Yoda.
 > ―Palpatine brandishing his backup lightsaber
 >
 
-Like his first weapon, Sidious concealed his backup lightsaber[^RotSn-11] up his sleeve. When the [[Jedi - Legends|Jedi]] [[Grand Master - Legends|Grand Master]] [[Yoda - Legends|Yoda]] [[Skirmish in the Senate|confronted]] him in the aftermath of [[Order 66 - Legends|Order 66]], Sidious brandished the weapon and used it to fight. During their lightsaber duel, they were seemingly matched in combat,[^RotS-2] until Yoda dislodged Sidious's lightsaber out of his grip. Outmatched,[^ROTS-Jr-21] the [[Galactic Emperor - Legends|Galactic Emperor]] assaulted Yoda telekinetically. Leaping onto one of the delegation pods in the Senate arena, Sidious attempted to inundate the Jedi Master by hurling several pods with the Force. Ultimately, the ferocious duel ended when Yoda was able to counter Sidious's telekinetic assault and force him to close range, causing the Sith Lord to use Force lightning to disarm Yoda of his lightsaber only for Yoda to ultimately [[Force deflection - Legends|redirect]] it back after a tremendous struggle. The resulting blast separated Sidious from Yoda and the diminutive master chose to retreat.[^RotS-2]
+Like his first weapon, Sidious concealed his backup lightsaber[^RotSn-7] up his sleeve. When the [[Jedi - Legends|Jedi]] [[Grand Master - Legends|Grand Master]] [[Yoda - Legends|Yoda]] [[Skirmish in the Senate|confronted]] him in the aftermath of [[Order 66 - Legends|Order 66]], Sidious brandished the weapon and used it to fight. During their lightsaber duel, they were seemingly matched in combat,[^RotS-2] until Yoda dislodged Sidious's lightsaber out of his grip. Outmatched,[^ROTS-Jr-21] the [[Galactic Emperor - Legends|Galactic Emperor]] assaulted Yoda telekinetically. Leaping onto one of the delegation pods in the Senate arena, Sidious attempted to inundate the Jedi Master by hurling several pods with the Force. Ultimately, the ferocious duel ended when Yoda was able to counter Sidious's telekinetic assault and force him to close range, causing the Sith Lord to use Force lightning to disarm Yoda of his lightsaber only for Yoda to ultimately [[Force deflection - Legends|redirect]] it back after a tremendous struggle. The resulting blast separated Sidious from Yoda and the diminutive master chose to retreat.[^RotS-2]
 
 #### Later uses
 
@@ -174,7 +174,7 @@ Rahm Kota wielding the lightsaber against Palpatine.
 
 When [[Galen Marek]] confronted him and Darth Vader in [[2 BBY - Legends|2 BBY]] with the intention of rescuing the recently captured Rebel leaders, Palpatine sat back and allowed Vader to confront the Force-adept. When Marek bested the cyborg, Palpatine began appealing to him to slay Vader and replace him as his apprentice. As Marek mulled over the idea, captured Jedi and Rebel leader [[Rahm Kota - Legends|Rahm Kota]] sprang into action. Telekinetically seizing Palpatine's lightsaber, Kota killed the guards holding him and leapt at Palpatine.[^TFUn-25]
 
-Palpatine brought Kota down with a blast of Force lightning. However, Kota's actions prompted Marek to attack the Emperor rather than Vader, during which Palpatine fought his assailant with both the power of the dark side and his recently recovered lightsaber at hand. Marek defeated Sidious, but then refused to become a Sith. Marek then sacrificed his life so that the Rebel leaders could flee.[^TFU-9] This weapon would ultimately survive for over a hundred more years, and by the time of [[Darth Krayt's Galactic Empire]], it was an object the [[One Sith]] wished to claim, viewing it as a sacred relic.[^Legacy-Era-Campaign-Guide-10]
+Palpatine brought Kota down with a blast of Force lightning. However, Kota's actions prompted Marek to attack the Emperor rather than Vader, during which Palpatine fought his assailant with both the power of the dark side and his recently recovered lightsaber at hand. Marek defeated Sidious, but then refused to become a Sith. Marek then sacrificed his life so that the Rebel leaders could flee.[^TFU-10] This weapon would ultimately survive for over a hundred more years, and by the time of [[Darth Krayt's Galactic Empire]], it was an object the [[One Sith]] wished to claim, viewing it as a sacred relic.[^Legacy-Era-Campaign-Guide-11]
 
 ### Replacement
 
@@ -224,11 +224,11 @@ By [[10 ABY - Legends|10 ABY]],[^NEC-19] the resurrected Palpatine kept a number
 [^SW-Lightsabers-4]: *[[Star Wars - Lightsabers - A Guide to Weapons of the Force|Star Wars: Lightsabers: A Guide to Weapons of the Force]]*
 [^DE5-5]: [[Dark Empire 5|*Dark Empire* 5]]
 [^TRODV-6]: *[[Dark Lord - The Rise of Darth Vader|Dark Lord: The Rise of Darth Vader]]*
-[^The-Lawless-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
-[^SWSW-8]: *[[Star Wars - Sith Wars|Star Wars: Sith Wars]]*
-[^TFU-9]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* (Wii, PS2, PSP, and DS versions)
-[^Legacy-Era-Campaign-Guide-10]: *[[Legacy Era Campaign Guide]]*
-[^RotSn-11]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^RotSn-7]: [[Star Wars - Revenge of the Sith (novelization)|*Star Wars: Revenge of the Sith* novelization]]
+[^The-Lawless-8]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Lawless]]"
+[^SWSW-9]: *[[Star Wars - Sith Wars|Star Wars: Sith Wars]]*
+[^TFU-10]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* (Wii, PS2, PSP, and DS versions)
+[^Legacy-Era-Campaign-Guide-11]: *[[Legacy Era Campaign Guide]]*
 [^Restraint-12]: "[[Restraint]]" — *[[Darth Maul - Shadow Hunter|Darth Maul: Shadow Hunter]]*
 [^Wrath-13]: *[[The Wrath of Darth Maul]]*
 [^Fact-File-44-14]: [[The Official Star Wars Fact File Part 44|*The Official Star Wars Fact File* Part 44]]

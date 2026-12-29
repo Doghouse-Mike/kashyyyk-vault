@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (134)
+## Pages in this category (135)
 
 - [[AF-27]]
 - [[Alema Rar]]
@@ -51,6 +51,7 @@ In other languages
 - [[Crosshair]]
 - [[CX-2]]
 - [[Darth Bane - Legends|Darth Bane/Legends]]
+- [[Debnoli]]
 - [[Del Meeko]]
 - [[Diago Velaar]]
 - [[Embo]]

@@ -3,8 +3,8 @@ title: "Means and Ends"
 aliases:
   - "Means & Ends"
 source: "https://starwars.fandom.com/wiki/Means_and_Ends"
-revision: 15602462
-archived: 2026-12-02
+revision: 15911546
+archived: 2026-12-29
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -92,6 +92,12 @@ Miscellanea
 
 | - [[The Force - Legends\|The Force]]   - [[Force sense - Legends\|Force sense]]   - [[Mind trick - Legends\|Mind trick]]   - [[Telekinesis - Legends\|Telekinesis]] |
 | --- |
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 
 ## Notes and references
 

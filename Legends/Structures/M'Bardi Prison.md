@@ -4,8 +4,8 @@ aliases:
   - "M'Bardi prison"
   - "M'bardi prison"
 source: "https://starwars.fandom.com/wiki/M'Bardi_Prison"
-revision: 15184883
-archived: 2026-12-02
+revision: 15911553
+archived: 2026-12-29
 categories:
   - "[[Category - Galactic Republic locations]]"
   - "[[Category - Legends articles]]"
@@ -42,6 +42,9 @@ The **M'Bardi Prison** was located on [[M'Bardi]], a [[Planet - Legends|world]] 
 
 ## Sources
 
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (First mentioned)
 - *[[The Complete Star Wars Encyclopedia]]*
 
 ## Notes and references

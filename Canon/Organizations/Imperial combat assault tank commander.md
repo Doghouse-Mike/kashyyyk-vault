@@ -1,8 +1,8 @@
 ---
 title: "Imperial combat assault tank commander"
 source: "https://starwars.fandom.com/wiki/Imperial_combat_assault_tank_commander"
-revision: 15711181
-archived: 2026-12-02
+revision: 15912259
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial combat driver variants]]"
@@ -87,5 +87,5 @@ Imperial combat assault tank commanders were created and developed for the [[201
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Imperial_combat_assault_tank_commander%23kanon)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%BB%E3%82%B3%E3%83%B3%E3%83%90%E3%83%83%E3%83%88%E3%83%BB%E3%82%A2%E3%82%B5%E3%83%AB%E3%83%88%E3%83%BB%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%BB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%80%E3%83%BC)
-- [português](https://starwars.fandom.com/pt/wiki/C%C3%A2non:Comandante_do_tanque_de_assalto_e_combate_Imperial)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E5%B8%9D%E5%9B%BD%E8%BB%8D%E6%88%A6%E9%97%98%E5%BC%B7%E8%A5%B2%E3%82%BF%E3%83%B3%E3%82%AF%E3%83%BB%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%80%E3%83%BC)
+- [português](https://starwars.fandom.com/pt/wiki/Comandante_do_tanque_de_assalto_e_combate_Imperial)

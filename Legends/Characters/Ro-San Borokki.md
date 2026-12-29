@@ -1,10 +1,10 @@
 ---
 title: "Ro-San Borokki"
 source: "https://starwars.fandom.com/wiki/Ro-San_Borokki"
-revision: 15790808
-archived: 2026-12-03
+revision: 15911770
+archived: 2026-12-29
 categories:
-  - "[[Category - Bounty hunters]]"
+  - "[[Category - Bounty Hunters' Guild bounty hunters]]"
   - "[[Category - Combat instructors and training officers]]"
   - "[[Category - Females]]"
   - "[[Category - Humans]]"

@@ -14,8 +14,8 @@ aliases:
   - "Snips"
   - "Sudoku"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Tano"
-revision: 15910597
-archived: 2026-12-27
+revision: 15911265
+archived: 2026-12-29
 categories:
   - "[[Category - Blue Squadron (Galactic Republic) personnel]]"
   - "[[Category - Canon articles]]"

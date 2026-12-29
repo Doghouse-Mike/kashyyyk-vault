@@ -6,8 +6,8 @@ aliases:
   - "Starships & Vehicles collection"
   - "Starships and Vehicles collection"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Official_Starships_&_Vehicles_Collection"
-revision: 15834228
-archived: 2026-12-03
+revision: 15912234
+archived: 2026-12-29
 categories:
   - "[[Category - De Agostini products]]"
   - "[[Category - Legends media]]"
@@ -22,13 +22,13 @@ tags:
 > | | |
 > |---|---|
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini]] |
 > | Start date | c. [[September 25]], [[2008]][^Date-1] |
 > | End date | c. [[October 6]], [[2011]][^Date2-2] |
 > | **General information** | |
 > | # of issues | 80 |
 
-***Star Wars: The Official Starships & Vehicles Collection*** was a fortnightly magazine published by [[De Agostini]] which ran for eighty issues from September 2008 through October 2011. It was the third such series, after *[[The Official Star Wars Fact File]]* and [[Star Wars - The Official Figurine Collection|*The Official Figurine Collection*]]. The magazine featured detailed information on a featured [[Starship - Legends|starship]] or other vehicle, characters that pilot it, diagrams and charts, and much more information about the *[[Star Wars]]* universe as a whole. There was also a metal die-cast model of the ship that came in a plastic display case, with background information relevant to the specific vehicle. Like the *Fact Files*, it was a [[Lucas Licensing|licensed]] source of [[Star Wars Legends|Legends]] information under the [[LucasBooks]] imprint.
+***Star Wars: The Official Starships & Vehicles Collection*** was a fortnightly magazine published by [[DeAgostini]] which ran for eighty issues from September 2008 through October 2011. It was the third such series, after *[[The Official Star Wars Fact File]]* and [[Star Wars - The Official Figurine Collection|*The Official Figurine Collection*]]. The magazine featured detailed information on a featured [[Starship - Legends|starship]] or other vehicle, characters that pilot it, diagrams and charts, and much more information about the *[[Star Wars]]* universe as a whole. There was also a metal die-cast model of the ship that came in a plastic display case, with background information relevant to the specific vehicle. Like the *Fact Files*, it was a [[Lucas Licensing|licensed]] source of [[Star Wars Legends|Legends]] information under the [[LucasBooks]] imprint.
 
 The later, but very similar, *[[Star Wars Starships & Vehicles]]* collection became the company's follow-up, or rather re-issue, release.
 
@@ -354,12 +354,12 @@ The later, but very similar, *[[Star Wars Starships & Vehicles]]* collection bec
 
 ## Notes and references
 
-[^Date-1]: [Star Wars Starships & Vehicles Collection](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) is defunct) indicates that a new issue of ***Star Wars: The Official Starships & Vehicles Collection*** was published every two weeks, and the various snapshots establish that [[Star Wars - The Official Starships & Vehicles Collection 13|issue 13]] was published prior to [[March 25]], [[2009]], [[Star Wars - The Official Starships & Vehicles Collection 50|issue 50]] by [[August 17]], [[Star Wars - The Official Starships & Vehicles Collection 57|issue 57]] by [[November 22]], and [[Star Wars - The Official Starships & Vehicles Collection 59|issue 59]] by [[December 29]]. From these datapoints, it can be calculated that the series began publication at the end of [[September]] [[2008]]. Therefore, it can be determined that [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] was published in approximately [[September]] [[2008]].
-[^Date2-2]: [Star Wars Starships & Vehicles Collection](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) is defunct) indicates that a new issue of ***Star Wars: The Official Starships & Vehicles Collection*** was published every two weeks, and the various snapshots establish that [[Star Wars - The Official Starships & Vehicles Collection 13|issue 13]] was published prior to [[March 25]], [[2009]], [[Star Wars - The Official Starships & Vehicles Collection 50|issue 50]] by [[August 17]], [[Star Wars - The Official Starships & Vehicles Collection 57|issue 57]] by [[November 22]], and [[Star Wars - The Official Starships & Vehicles Collection 59|issue 59]] by [[December 29]]. From these datapoints, it can be calculated that the series began publication at the end of [[September]] [[2008]]. Therefore, it can be determined that [[Star Wars - The Official Starships & Vehicles Collection 80|*Star Wars: The Official Starships & Vehicles Collection* 80]] was published in approximately [[October]] [[2011]].
+[^Date-1]: [Star Wars Starships & Vehicles Collection](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[DeAgostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) is defunct) indicates that a new issue of ***Star Wars: The Official Starships & Vehicles Collection*** was published every two weeks, and the various snapshots establish that [[Star Wars - The Official Starships & Vehicles Collection 13|issue 13]] was published prior to [[March 25]], [[2009]], [[Star Wars - The Official Starships & Vehicles Collection 50|issue 50]] by [[August 17]], [[Star Wars - The Official Starships & Vehicles Collection 57|issue 57]] by [[November 22]], and [[Star Wars - The Official Starships & Vehicles Collection 59|issue 59]] by [[December 29]]. From these datapoints, it can be calculated that the series began publication at the end of [[September]] [[2008]]. Therefore, it can be determined that [[Star Wars - The Official Starships & Vehicles Collection 1|*Star Wars: The Official Starships & Vehicles Collection* 1]] was published in approximately [[September]] [[2008]].
+[^Date2-2]: [Star Wars Starships & Vehicles Collection](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[DeAgostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) is defunct) indicates that a new issue of ***Star Wars: The Official Starships & Vehicles Collection*** was published every two weeks, and the various snapshots establish that [[Star Wars - The Official Starships & Vehicles Collection 13|issue 13]] was published prior to [[March 25]], [[2009]], [[Star Wars - The Official Starships & Vehicles Collection 50|issue 50]] by [[August 17]], [[Star Wars - The Official Starships & Vehicles Collection 57|issue 57]] by [[November 22]], and [[Star Wars - The Official Starships & Vehicles Collection 59|issue 59]] by [[December 29]]. From these datapoints, it can be calculated that the series began publication at the end of [[September]] [[2008]]. Therefore, it can be determined that [[Star Wars - The Official Starships & Vehicles Collection 80|*Star Wars: The Official Starships & Vehicles Collection* 80]] was published in approximately [[October]] [[2011]].
 
 ## External links
 
-- [*Star Wars Starships & Vehicles Collection*](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk) ([backup link](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection))
+- [*Star Wars Starships & Vehicles Collection*](https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection) on [[DeAgostini]]'s [official United Kingdom website](https://www.deagostini.co.uk) ([backup link](https://web.archive.org/web/20090325071452/https://www.deagostini.co.uk/shop/subscriptions/details/star_wars_starships_vehicles_collection))
 
 In other languages
 
@@ -368,4 +368,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Kultowe_statki_i_pojazdy)
 
 - Related categories:
-- Star Wars: The Official Starships & Vehicles Collection issues
+- [[Category - Star Wars - The Official Starships & Vehicles Collection issues|Star Wars: The Official Starships & Vehicles Collection issues]]

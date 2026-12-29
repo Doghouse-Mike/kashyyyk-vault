@@ -1,8 +1,8 @@
 ---
 title: "Guri"
 source: "https://starwars.fandom.com/wiki/Guri"
-revision: 15769189
-archived: 2026-12-02
+revision: 15911961
+archived: 2026-12-29
 categories:
   - "[[Category - Assassin droids]]"
   - "[[Category - Black Sun members]]"
@@ -145,7 +145,7 @@ Guri, on a [[Space station - Legends|space station]].
 
 When the [[Ubese - Legends|Ubese]] [[Bounty hunter - Legends|bounty hunter]] [[Boushh - Legends|Boushh]] was hired by Black Sun but, after capturing the bounty, demanded fifty percent more than his contract had specified, Xizor sent Guri to meet with him. Guri took her ship, the *[[Stinger]]*, to [[Gelgelar - Legends|Gelgelar]] for the rendezvous. Making her way to Boushh's location, she entered to find the bounty hunter standing behind a makeshift table, his weapon trained on her. Needing a distraction before she could strike, Guri went along with Boushh's demands, allowing him to frisk her for weapons and then placing a case full of credits on the table and opening it.[^SotE-Sourcebook-1]
 
-Boushh kept his weapon trained on Guri as he reached into the case to check it was all there. It was at this point that Guri got her distraction when the small [[Dinko (creature)|dinko]] hidden in the case bit Boushh's hand, the pain causing him to drop his weapon. Guri's high kick struck him on the head and snapped his neck. Crushing the dinko in her hands, Guri picked up Boushh's corpse and returned to the *Stinger*, along with his [[Unidentified Nimbanel|Nimbanese prisoner]].[^SotE-Sourcebook-1]
+Boushh kept his weapon trained on Guri as he reached into the case to check it was all there. It was at this point that Guri got her distraction when the small [[Dinko (creature) - Legends|dinko]] hidden in the case bit Boushh's hand, the pain causing him to drop his weapon. Guri's high kick struck him on the head and snapped his neck. Crushing the dinko in her hands, Guri picked up Boushh's corpse and returned to the *Stinger*, along with his [[Unidentified Nimbanel|Nimbanese prisoner]].[^SotE-Sourcebook-1]
 
 Another target of Guri's was [[Fendrilon Koozar]], an [[Imperial Advisor - Legends|advisor]] to [[Galactic Emperor - Legends|Emperor]] [[Palpatine - Legends|Palpatine]] who was known to interfere with the business of others. During one of Koozar's visits to the Manarai, Guri approached Master Chef Va'ran and requested that he give Koozar a "house special", a code which indicated that he should discreetly poison Koozar's meal. She remained at the Manarai to watch over the chef's work, leaving only after the tampered food was served to Koozar. Following Guri's instructions, Va'ran used a combination of chemicals which triggered a hallucinatory episode in Koozar—after leaving the restaurant, the Imperial wrested the controls of his luxury [[Airspeeder - Legends|airspeeder]] from his [[Droid - Legends|droid]] [[Pilot - Legends|pilot]] and was killed upon crashing into the [[Ministry of Land Management]].[^SotE-Sourcebook-1]
 
@@ -235,7 +235,7 @@ Guri fights Luke Skywalker.
 
 The Rebels escaped after planting a [[Thermal detonator - Legends|bomb]], leaving only five minutes before [[Xizor's Palace]] was destroyed. As they fled, the group ran into Guri. Having seen his abilities in the previous fight, Guri had decided that Skywalker would be a worthy challenge for her abilities. She persuaded the young [[Jedi - Legends|Jedi]] to throw aside his lightsaber and fight unarmed. Using [[The Force - Legends|the Force]], Skywalker was able to evade Guri's attacks. Momentarily losing his concentration, Skywalker was knocked to the floor by Guri who moved to strike a killing blow. With the help of the Force he was able to move away from her blow and used a leg sweep to send her to the floor, igniting his lightsaber.[^SotE-novel--5]
 
-Skywalker had defeated her, but rather than destroying her, he extended an offer for her to come with him and join the Rebel Alliance. Guri declined, explaining that overcoming the controls implanted in her programming would be impossible for the resource-strapped Rebels. Skywalker reluctantly abandoned her to the palace and made his way to the roof with the other Rebels to rendezvous with the [[Millennium Falcon - Legends|*Millennium Falcon*]].[^SotE-novel--5] Guri, however, made her own way to the roof and, taking a [[Para-wing glider|para-wing glider]], leaped from the top of the palace to safety.[^Evolution1-6] As the Rebels took off, Skywalker noticed the missing paraglider and came to suspect that she had escaped.[^SotE-novel--5][^Card-Topps-Xizor-s-Castle-Blows-Up-24]
+Skywalker had defeated her, but rather than destroying her, he extended an offer for her to come with him and join the Rebel Alliance. Guri declined, explaining that overcoming the controls implanted in her programming would be impossible for the resource-strapped Rebels. Skywalker reluctantly abandoned her to the palace and made his way to the roof with the other Rebels to rendezvous with the [[Millennium Falcon - Legends|*Millennium Falcon*]].[^SotE-novel--5] Guri, however, made her own way to the roof and, taking a [[Para-wing glider - Legends|para-wing glider]], leaped from the top of the palace to safety.[^Evolution1-6] As the Rebels took off, Skywalker noticed the missing paraglider and came to suspect that she had escaped.[^SotE-novel--5][^Card-Topps-Xizor-s-Castle-Blows-Up-24]
 
 ### Life after Black Sun
 

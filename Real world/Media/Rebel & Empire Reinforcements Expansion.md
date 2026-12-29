@@ -3,8 +3,8 @@ title: "Rebel & Empire Reinforcements Expansion"
 aliases:
   - "Star Wars: The Deckbuilding Game – Rebel & Empire Reinforcements Expansion"
 source: "https://starwars.fandom.com/wiki/Rebel_&_Empire_Reinforcements_Expansion"
-revision: 15832718
-archived: 2026-12-02
+revision: 15911507
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -20,11 +20,11 @@ tags:
 > |---|---|
 > | **Publication information** | |
 > | Publisher | [[Fantasy Flight Games]][^Asmodee-1] |
-> | Publication date | [[July 24]], [[2026]][^Asmodee-1] |
+> | Publication date | [[July 24]], [[2026]][^Release-2] |
 > | **General information** | |
 > | No. of cards | 140[^Asmodee-1] |
 
-The ***Rebel & Empire Reinforcements Expansion*** is a forthcoming expansion to *[[Star Wars - The Deckbuilding Game|Star Wars: The Deckbuilding Game]]*. It is scheduled for release on [[July 24]], [[2026]].[^Asmodee-1]
+The ***Rebel & Empire Reinforcements* Expansion** is an expansion to *[[Star Wars - The Deckbuilding Game|Star Wars: The Deckbuilding Game]]*.[^Asmodee-1] It released on [[July 24]], [[2026]].[^Release-2]
 
 ## Publisher's summary
 
@@ -107,8 +107,10 @@ Miscellanea
 
 ## Sources
 
+- [Available Now: July 24](https://www.fantasyflightgames.com/available-now-july-24) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) (**[backup link](https://web.archive.org/web/20261105052141/https://www.fantasyflightgames.com/available-now-july-24)**)
 - [Star Wars: The Deckbuilding Game – Rebel & Empire Reinforcements Expansion](https://store.asmodee.com/products/star-wars-the-deckbuilding-game-rebel-empire-reinforcements-expansion) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20260426000927/https://store.asmodee.com/products/star-wars-the-deckbuilding-game-rebel-empire-reinforcements-expansion))
 
 ## Notes and references
 
 [^Asmodee-1]: [Star Wars: The Deckbuilding Game – Rebel & Empire Reinforcements Expansion](https://store.asmodee.com/products/star-wars-the-deckbuilding-game-rebel-empire-reinforcements-expansion) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20260426000927/https://store.asmodee.com/products/star-wars-the-deckbuilding-game-rebel-empire-reinforcements-expansion))
+[^Release-2]: [Available Now: July 24](https://www.fantasyflightgames.com/available-now-july-24) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com) (**[backup link](https://web.archive.org/web/20261105052141/https://www.fantasyflightgames.com/available-now-july-24)**)

@@ -8,8 +8,8 @@ aliases:
   - "A280 Blaster Rifle"
   - "A280 Sharpshooter Rifle"
 source: "https://starwars.fandom.com/wiki/A280_blaster_rifle/Legends"
-revision: 15792988
-archived: 2026-12-02
+revision: 15912220
+archived: 2026-12-29
 categories:
   - "[[Category - BlasTech Industries products]]"
   - "[[Category - Blaster rifles]]"
@@ -126,7 +126,7 @@ The depiction of the A280 has varied over different sources. The image used in t
 In other languages
 
 - [čeština](https://starwars.fandom.com/cs/wiki/Blasterov%C3%A1_pu%C5%A1ka_A280/Legendy)
-- [Deutsch](https://www.jedipedia.net/wiki/A-280_Blastergewehr%23legends)
+- [Deutsch](https://www.jedipedia.net/wiki/A280-Blastergewehr)
 - [español](https://starwars.fandom.com/es/wiki/Rifle_bl%C3%A1ster_A280/Leyendas)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/A280_Blaster_Rifle)
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Rifle_blaster_A280)

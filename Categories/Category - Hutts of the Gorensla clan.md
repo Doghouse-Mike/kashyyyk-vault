@@ -14,10 +14,12 @@ This category is for [[Hutt - Legends|Hutts]] of the [[Gorensla - Legends|Gorens
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5)
+## Pages in this category (7)
 
 - [[Bossato]]
 - [[Irrica]]
+- [[Litor]]
 - [[Loyood]]
+- [[Lytyahu]]
 - [[Oruba - Legends|Oruba/Legends]]
 - [[Sinasu]]

@@ -3,8 +3,8 @@ title: "Darth Anathel"
 aliases:
   - "Anathel"
 source: "https://starwars.fandom.com/wiki/Darth_Anathel"
-revision: 15892071
-archived: 2026-12-21
+revision: 15911459
+archived: 2026-12-29
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Humans]]"
@@ -61,4 +61,4 @@ In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Dark_Anathel)
 - [polski](https://www.ossus.pl/biblioteka/Darth_Anathel)
-- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%95%D0%BD%D0%B0%D1%82%D0%B5%D0%BB)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%90%D0%BD%D0%B0%D1%82%D0%B5%D0%BB)

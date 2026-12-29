@@ -1,8 +1,8 @@
 ---
 title: "Derek Thompson"
 source: "https://starwars.fandom.com/wiki/Derek_Thompson"
-revision: 15061895
-archived: 2026-12-02
+revision: 15912576
+archived: 2026-12-29
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Comic book colorists]]"
@@ -15,7 +15,7 @@ kind: "People"
 tags:
   - fandom/starwars
 ---
-**Derek Thompson** is an artist who worked on [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] and wrote and drew the *[[Sithisis]]* comic for *[[Star Wars - Visionaries|Star Wars: Visionaries]]*. He also contributed art to [[Daniel Wallace]]'s [[Star Wars - The Jedi Path|*The Jedi Path: A Manual for Students of the Force*]].
+**Derek Thompson** is an artist who worked on [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]] and wrote and drew the *[[Sithisis]]* comic for *[[Star Wars - Visionaries|Star Wars: Visionaries]]*. He also contributed art to [[Daniel Wallace]]'s *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*.
 
 ## Sources
 
@@ -23,6 +23,11 @@ tags:
 - *[[The Art of Star Wars Episode III - Revenge of the Sith|The Art of Star Wars Episode III: Revenge of the Sith]]*
 - *[[Star Wars - Revenge of the Sith Scrapbook|Star Wars: Revenge of the Sith Scrapbook]]*
 - *[[The Star Wars Archives - Episodes I–VI, 1977–2005|The Star Wars Archives: Episodes I–VI, 1977–2005]]*
+
+## External links
+
+- [Official website](https://www.derekmonster.com/) ([backup link](https://web.archive.org/web/20250815020215/https://www.derekmonster.com/))
+- **Derek Thompson** ([@derekmonsterart](https://instagram.com/derekmonsterart)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) (*[backup link](https://web.archive.org/web/20250423024911/https://instagram.com/derekmonsterart)*)
 
 In other languages
 

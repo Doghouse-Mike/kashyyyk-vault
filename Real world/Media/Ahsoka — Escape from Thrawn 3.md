@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 3"
 aliases:
   - "Ahsoka - Escape from Thrawn 3"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_3"
-revision: 15909913
-archived: 2026-12-27
+revision: 15912778
+archived: 2026-12-29
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -29,7 +29,7 @@ tags:
 > | **Chronological information** | |
 > | Timeline | [[9 ABY]][^Date-3] |
 > | Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]*[^SW-com-1] |
-> | Issue number | 3[^SW-com-1] |
+> | Issue number | 3 of 5[^SW-com-1] |
 > | Preceded by | [[Ahsoka — Escape from Thrawn 2\|*Ahsoka — Escape from Thrawn* 2]] |
 > | Followed by | [[Ahsoka — Escape from Thrawn 4\|*Ahsoka — Escape from Thrawn* 4]] |
 
@@ -57,7 +57,7 @@ Solicit cover by [[Phil Noto]]
 
 Characters
 
-| - [[Ezra Bridger]][^Solicit-2] - [[Enoch]][^Solicit-2] - [[Mitth'raw'nuruodo]][^Solicit-2] |
+| - [[Ezra Bridger]][^Solicit-2] - [[Enoch]][^Solicit-2] - [[Mitth'raw'nuruodo]] "Thrawn"[^Solicit-2] |
 | --- |
 
 Events

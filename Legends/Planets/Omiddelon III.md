@@ -1,8 +1,8 @@
 ---
 title: "Omiddelon III"
 source: "https://starwars.fandom.com/wiki/Omiddelon_III"
-revision: 15910269
-archived: 2026-12-27
+revision: 15911133
+archived: 2026-12-29
 categories:
   - "[[Category - Halla sector locations]]"
   - "[[Category - Legends articles]]"
@@ -57,6 +57,11 @@ Omiddelon III,[^CG-3][^CE-4] or simply Omiddelon,[^CE-4] was a terrestrial[^CG-3
 Omiddelon III [[Orbit - Legends|orbited]] a very bright and [[Omiddelon system's star|hot star]],[^CG-3][^CE-4] subjecting the planet to intense light, heat, and [[Radiation - Legends|radiation]].[^CG-3] In addition, the planet's axis[^CE-4] of rotation was oriented so that its poles were parallel to the orbital plane, rather than nearly perpendicular to it,[^CG-3][^CE-4] as was typical of many worlds considered «comfortable».[^CG-3] As a result, Omiddelon III was an extremely hostile world[^CG-3][^CE-4] for [[Human - Legends|Humans]], where different areas[^CG-3] experienced periods of blistering, devastating heat, followed by a «mild» season, then dangerously frigid cold[^CG-3][^CE-4] winter,[^CE-4] and finally another brief «mild» season.[^CG-3][^CE-4]
 
 ### Natural wildlife
+
+> "*Life-forms must continually adjust to conditions in their habitat; one species which clearly shows this are the adars of Omiddelon III.*"
+>
+> ―[[Holo-brochure|Holobrochure]] for the [[Tagge Holographic Museum]] of [[Chandrila - Legends|Chandrila]]
+>
 
 ![The winged adars were the dominant predators on Omiddelon III|340](https://static.wikia.nocookie.net/starwars/images/2/20/Adar.jpg/revision/latest/scale-to-width-down/800)
 

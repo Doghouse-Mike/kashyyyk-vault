@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[Category - Measurement scales|Category:Measurement scales]]
 - [[Category - Scientific facilities|Category:Scientific facilities]]
@@ -44,6 +44,7 @@ In other languages
 - [[Intelligence test]]
 - [[Mass spectral record]]
 - [[Min Min lights]]
+- [[Miraponics]]
 - [[Phase-shifted grafting technique]]
 - [[Polysatyr]]
 - [[St. Elmo's fire]]

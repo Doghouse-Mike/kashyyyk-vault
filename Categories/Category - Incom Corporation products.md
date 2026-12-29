@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (152)
+## Pages in this category (153)
 
 - [['Explorer' Scout Ship|"Explorer" Scout Ship]]
 - [[1L10 drive]]
@@ -161,6 +161,7 @@ In other languages
 - [[X4 Gunship]]
 - [[X4 Gunship - Legends|X4 Gunship/Legends]]
 - [[X4 line]]
+- [[XJ7 airspeeder]]
 - [[XM-21 hydro-skiff]]
 - [[Y-4 Transport]]
 - [[Y-85 Titan dropship]]

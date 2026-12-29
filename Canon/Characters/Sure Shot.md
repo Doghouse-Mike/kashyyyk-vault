@@ -1,8 +1,8 @@
 ---
 title: "Sure Shot"
 source: "https://starwars.fandom.com/wiki/Sure_Shot"
-revision: 15882664
-archived: 2026-12-03
+revision: 15912350
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fathiers]]"
@@ -37,16 +37,16 @@ tags:
 
 ## Biography
 
-![Sure Shot completed in Canto Bight (pictured)|300](https://static.wikia.nocookie.net/starwars/images/8/8c/CantoCasino-CGSWG.png/revision/latest/scale-to-width-down/800)
+![Sure Shot competed in Canto Bight (pictured).|300](https://static.wikia.nocookie.net/starwars/images/8/8c/CantoCasino-CGSWG.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Sure Shot completed in Canto Bight (pictured)
+> Sure Shot competed in Canto Bight (pictured).
 
-Sure Shot completed in Canto Bight (pictured)
+Sure Shot competed in Canto Bight (pictured).
 
-Sure Shot was [[Reproduction|born]] around [[1 BBY]]. By [[3 ABY]],[^Date-1] they had begun to competed in [[Fathier racing|fathier racing]] on the [[Planet|planet]] [[Cantonica]].[^Outlaws-2] That [[Standard year|year]],[^Date-1] they competed the [[Canto Cup]] tournament in Cantonica's [[City|city]] [[Canto Bight]]. In one race during the tournament they were the smallest fathier. The criminal [[Hutt Clan|Hutt Cartel]] fixed the race to ensure that Sure Shot would win along with the [[Jockey|jockey]] [[Lera Beren]] from the [[Hutt]] [[Homeworld|homeworld]] of [[Nal Hutta]].[^Outlaws-2]
+Sure Shot was [[Reproduction|born]] around [[1 BBY]]. By [[3 ABY]],[^Date-1] they had begun to compete in [[Fathier racing|fathier racing]] on the [[Planet|planet]] [[Cantonica]].[^Outlaws-2] That [[Standard year|year]],[^Date-1] they competed the [[Canto Cup]] tournament in Cantonica's [[City|city]] [[Canto Bight]]. In one race during the tournament, they were the smallest fathier. In that same race, the criminal [[Hutt Clan|Hutt Cartel]] fixed the race to ensure that Sure Shot would win along with the [[Jockey|jockey]] [[Lera Beren]] from the [[Hutt]] [[Homeworld|homeworld]] of [[Nal Hutta]].[^Outlaws-2]
 
-Prior to the start of the race, the [[Scoundrel|scoundrel]] [[Kay Vess]] over heard two Hutt Cartel [[Enforcer (occupation)|enforcers]] discussing the race while in the city of [[Mos Eisley]] on the planet [[Tatooine]]. Vess, who grew up in Canto Bight, approached the pair and used her knowledge of the racetrack and the city's criminal underworld to convince the enforcers to share a tip on Sure Shot's fixed race. Vess later [[Gambling|bet]] on the race using a [[Holographic fathier-betting module|holographic fathier-betting module]] and won.[^Outlaws-2]
+Prior to the start of the race, the [[Scoundrel|scoundrel]] [[Kay Vess]] over heard two Hutt Cartel [[Enforcer (occupation)|enforcers]] discussing the race while in the city of [[Mos Eisley]] on the planet [[Tatooine]]. Vess, who had grown up in Canto Bight, approached the pair and used her knowledge of the racetrack and the city's criminal underworld to convince the enforcers to share a tip on Sure Shot's fixed race. Vess later [[Gambling|bet]] on the race using a [[Holographic fathier-betting module|holographic fathier-betting module]] and won.[^Outlaws-2]
 
 Assumption ends here.
 
@@ -64,9 +64,9 @@ While competing in fathier races, Sure Shot wore a racing [[Saddle|saddle]].[^Ou
 
 Sure Shot appeared in *Star Wars Outlaws*.
 
-Sure Shot appeared as a hologram as part of the optional "Hutt Job" intel quest in the [[2024]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]* developed by [[Massive Entertainment]] and published by [[Ubisoft]]. The racing symbol and color assigned to the fathier is randomized per playthrough, as are the fathiers who compete against Sure Shot during their quest; however unlike other fathiers, who are assigned a random jockey during a playthrough, Sure Shot is consistently assigned Beren as their jockey.[^Outlaws-2]
+Sure Shot appeared as a hologram as part of the optional "Hutt Job" intel quest in the [[2024]] [[Star Wars video games|video game]] *[[Star Wars Outlaws]]* developed by [[Massive Entertainment]] and published by [[Ubisoft]]. The racing symbol and color assigned to the fathier is randomized per playthrough, as are the fathiers who compete against Sure Shot during their quest; however, unlike other fathiers, who are assigned a random jockey during a playthrough, Sure Shot is consistently assigned Beren as their jockey.[^Outlaws-2]
 
-During the conversation with the Hutt enforcers the player has to make three dialogue choices. If they choose the more truthful answers, they will recieve the tip to bet on the smallest fathier. If they choose to lie to the enforcers, the conversation will end however the players will get a different tip which indicated that the jockey must be from a Hutt planet.[^Outlaws-2]
+During the conversation with the Hutt enforcers the player has to make three dialogue choices. If they choose the more truthful answers, they will recieve the tip to bet on the smallest fathier. If they choose to lie to the enforcers, the conversation will end; however, the players will get a different tip which indicates that the jockey must be from a Hutt planet.[^Outlaws-2]
 
 ## Appearances
 

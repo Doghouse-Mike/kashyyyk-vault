@@ -37,7 +37,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (16,744)
+## Pages in this category (16,746)
 
 - [['Avenger'|"Avenger"]]
 - [['Backdraft'|"Backdraft"]]
@@ -536,6 +536,7 @@ In other languages
 - [[Angmi Lihosh]]
 - [[Angrail Ryhl]]
 - [[Angu Drombb]]
+- [[Anguyz Evar]]
 - [[Ania Solo]]
 - [[Anii Degarienne]]
 - [[Anim Kahn]]
@@ -1038,6 +1039,5 @@ In other languages
 - [[Balko]]
 - [[Ballala]]
 - [[Ballard]]
-- [[Ballax]]
 
-*…and 15,744 more — see this note's backlinks.*
+*…and 15,746 more — see this note's backlinks.*

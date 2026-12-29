@@ -10,8 +10,8 @@ aliases:
   - "Imperial-I class Star Destroyer"
   - "Imperial-I class star destroyer"
 source: "https://starwars.fandom.com/wiki/Imperial_I-class_Star_Destroyer"
-revision: 15813458
-archived: 2026-12-02
+revision: 15912544
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kuat Drive Yards products]]"
@@ -176,6 +176,13 @@ With a length of 1,600 [[Meter|meters]] and a width of 985 meters,[^SW-DORVG-6],
 
 ### Crew requirements & quarters
 
+![An Imperial I-class being escorted by two Venator-class Star Destroyers|175](https://static.wikia.nocookie.net/starwars/images/c/c4/ISDandVenators-CavalryHasArrived.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> An Imperial I-class being escorted by two Venator-class Star Destroyers
+
+An *Imperial I*-class being escorted by two *Venator*-class Star Destroyers
+
 *Imperial I*-class Star Destroyers had over 37,000 crew on board— 9,235 officers and 27,850 enlisted personnel. The complement of 9,700 [[Stormtrooper|stormtroopers]] added to a total of 46,785 crew and passengers,[^USW-NE-2] with 2,000 of those being the bare minimum
 required to safely operate the ship.[^SW22-27] Like other Star Destroyer classes, a single [[Internal Affairs]] officer was stationed aboard the ship to scan the crew for signs of disloyalty and sedition, as well as interrogate any captured prisoners.[^Lost-Stars-38] As most ships in the Navy, Rebaxan Columni [[MSE-6 series repair droid|MSE-6 series repair droids]] were employed to serve as messenger, repair and custodial assistants.[^TFA-Visual-Dictionary-39]
 
@@ -261,16 +268,23 @@ The *Imperial*-class Star Destroyers were the technological successors of the *V
 
 Initially, the new Star Destroyers were deployed to [[Sector|sectors]] and [[Star system|systems]] that had once been beyond the reach of Republic law, where they would subjugate them and crush any signs of resistance or rebellion. Imperial Star Destroyers became symbols of this new order. Citizens weary of chaos and war cheered the sight of these giant dagger-shaped warships, while [[Pirate|pirates]] and [[Enslaver|enslavers]] quailed at the thought of confronting them. But a few citizens wondered if the imposition of Imperial law was worth the freedoms lost.[^DB-ISD-36]
 
-![Three Imperial I-class Star Destroyers over Lothal|250](https://static.wikia.nocookie.net/starwars/images/1/14/Lothal_under_siege.png/revision/latest/scale-to-width-down/800)
+![Three Imperial I-class Star Destroyers over Lothal following increased rebel activity on the planet.|250](https://static.wikia.nocookie.net/starwars/images/1/14/Lothal_under_siege.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Three Imperial I-class Star Destroyers over Lothal
+> Three Imperial I-class Star Destroyers over Lothal following increased rebel activity on the planet.
 
-Three *Imperial I*-class Star Destroyers over Lothal
+Three *Imperial I*-class Star Destroyers over Lothal following increased rebel activity on the planet.
 
 Easily becoming the most recognizable symbol of Imperial power, the *Imperial*-class further demonstrated its tactical versatility by protecting galactic commerce and bolstering Imperial-backed governments. Many [[Admiral|admirals]], [[Grand Moff|Grand Moffs]], [[Imperial Security Bureau|ISB]] [[Agent|agents]] and [[Senior Commander|senior Imperial commanders]] utilized these ships as their personal command ship, with the ship's officer often being as intimidating as the ship itself—whose shadow alone could bring results.[^USW-NE-2] At the peak of the Empire, over 25,000 Imperial Star Destroyers were in existence[^SWU-51] with 24 assigned to each of the 1,024 [[Sector|regional sectors]] to form independent [[Sector Group|Sector Groups]].[^SW-BMF-20-1] The Empire's primary source of Star Destroyers and Destroyer-equipped shipyards was located at the industrial manufacturing center of Kuat. Ultimately, these giant craft became the backbone of the Imperial Navy, hunting down Rebel task forces, blockading undisciplined worlds and serving as launch bases for planetary assaults.[^DB-ISD-36]
 
 Eventually, the *Imperial I*-class Star Destroyer would be replaced by the [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]]. The *Devastator* was the last of the *Imperial I*-class Star Destroyers to lumber out of the Kuat Drive Yards before the facility began production on the *Imperial II*-class,[^SW-ROUVG-3] although it was later upgraded to compete with these more advanced warships.[^BS-52]
+
+![Darth Vader's personal Imperial I-class, the Devastator pursuing Leia Organa's Tantive IV.|250](https://static.wikia.nocookie.net/starwars/images/f/ff/DevastatorTantiveIV.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Darth Vader's personal Imperial I-class, the Devastator pursuing Leia Organa's Tantive IV.
+
+Darth Vader's personal *Imperial I*-class, the *Devastator* pursuing Leia Organa's *Tantive IV*.
 
 The *Imperial*-class would ultimately see service in the [[First Order]]'s [[First Order Navy|Navy]] thirty years after the [[Battle of Endor]], and would be regarded as a highly respected ship, with many of its design flaws rectified with the construction of the [[Resurgent-class Star Destroyer|*Resurgent*-class Star Destroyer]], a newer, more powerful vessel based on the Old Empire's dreaded warships.[^Before-the-Awakening-53] [[35 ABY|35 years after the Battle of Yavin]], the [[Sith Eternal]] used [[Xyston-class Star Destroyer|*Xyston*-class Star Destroyers]]. These Star Destroyers were based directly on the design of the *Imperial-I*-class Star Destroyer, with the primary exception being that the *Xyston*-class was armed with a [[Axial superlaser|planet-killing weapon]].[^TROSVD-54]
 
@@ -402,4 +416,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E2%80%9C%E5%B8%9D%E5%9B%BDI%E2%80%9D%E7%BA%A7%E6%AD%BC%E6%98%9F%E8%88%B0)
 
 - Related categories:
-- Imperial I-class Star Destroyers
+- [[Category - Imperial I-class Star Destroyers|Imperial I-class Star Destroyers]]

@@ -4,8 +4,8 @@ aliases:
   - "Acina"
   - "Empress Acina"
 source: "https://starwars.fandom.com/wiki/Darth_Acina"
-revision: 15898868
-archived: 2026-12-21
+revision: 15911501
+archived: 2026-12-29
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Dark Lords of the Sith]]"
@@ -190,19 +190,17 @@ If the player sides with the Empire, the Republic launches a counter-offensive a
 
 ### Post-Iokath storyline
 
-**After Iokath, Acina appears during the story for Imperial players only.**
-
-Acina reappears on Ossus during the conclusion of the *Jedi Under Siege* storyline, regardless if players remain loyal to the Empire or become a double agent for the Republic. Malgus briefs Acina on either the capture or death of [[Gnost-Dural]] and how it will help their cause. Acina will then comment on either the Commander's capture of the farmer's data (loyalist) or the loss of the data and how it affects the Empire in the renewed war (saboteur).[^Jedi-Under-Siege-14]
+After Iokath, Acina appears during the story for Imperial players only. She reappears on Ossus during the conclusion of the *Jedi Under Siege* storyline, regardless if players remain loyal to the Empire or become a double agent for the Republic. Malgus briefs Acina on either the capture or death of [[Gnost-Dural]] and how it will help their cause. Acina will then comment on either the Commander's capture of the farmer's data (loyalist) or the loss of the data and how it affects the Empire in the renewed war (saboteur).[^Jedi-Under-Siege-14]
 
 Acina will be debriefed on the whereabouts of [[Darth Malgus]] by [[Darth Rivix]] in the aftermath of the Commander's mission to the [[Dantooine - Legends|Dantooine]] [[Jedi Enclave]].[^Secrets-15]
 
 After Malgus is defeated on [[Elom (planet) - Legends|Elom]], Acina will arrive to help restrain him with the Force and arrest him.[^Ruins-of-Nul-16]
 
-Acina, along with [[Darth Krovos]] and [[Darth Xarion]], later contact the Alliance Commander to discuss the burgeoning [[Mandalorian civil war (Third Galactic War)|Mandalorian civil war]] and [[Mandalore the Avenger|Mandalorian the Avenger’s]] inability to stop it. The Commander can choose to reveal Shae Vizla’s disappearance or cover it up, but either way the conversation is interrupted by an alert from [[Sa'har Kateen]], and Acina leaves unsatisfied with the Commander's answers.[^17]
+Acina, along with [[Darth Krovos]] and [[Darth Xarion]], later contact the Alliance Commander to discuss the burgeoning [[Mandalorian civil war (Third Galactic War)|Mandalorian civil war]] and [[Mandalore the Avenger|Mandalorian the Avenger’s]] inability to stop it. The Commander can choose to reveal Shae Vizla’s disappearance or cover it up, but either way the conversation is interrupted by an alert from [[Sa'har Kateen]], and Acina leaves unsatisfied with the Commander's answers.[^Desperate-Defiance-17]
 
-Acina appears in-person again in the *Master's Enigma* storyline, visiting the [[Alliance base|Alliance Base]] on Odessen. Escorted by Krovos, Xarion, Rivix, and the Imperial Fleet, Acina confronts the Commander about Shae Vizla's actions in freeing Darth Malgus. The confrontation eventually escalates when Acina orders the Commander to relinquish [[Darth Nul's holocron|Darth Nul's Holocron]]. After Krovos accuses the Commander of sabotaging it, Acina heeds her accusations and orders Odessen on lockdown, despite the Commander's protests. Acina and the Dark Council then depart, though Darth Rivix and [[Major - Legends|Major]] [[Anri]] stay behind to speak with the Commander.[^18]
+Acina appears in-person again in the *Master's Enigma* storyline, visiting the [[Alliance base|Alliance Base]] on Odessen. Escorted by Krovos, Xarion, Rivix, and the Imperial Fleet, Acina confronts the Commander about Shae Vizla's actions in freeing Darth Malgus. The confrontation eventually escalates when Acina orders the Commander to relinquish [[Darth Nul's holocron|Darth Nul's Holocron]]. After Krovos accuses the Commander of sabotaging it, Acina heeds her accusations and orders Odessen on lockdown, despite the Commander's protests. Acina and the Dark Council then depart, though Darth Rivix and [[Major - Legends|Major]] [[Anri]] stay behind to speak with the Commander.[^Master-s-Enigma-18]
 
-In *Legacy Reborn,* a furious Acina confronts the Alliance Commander after they disobey her orders and leave Odessen to meet with [[Darth Jadus]] with the help of a traitorous Darth Rivix. If the Commander is a saboteur for the Republic, Acina will out them when they attempt to defend their actions. The Empress threatens to arrest Commander, but is interrupted when the [[Mandalorian Trat'ade]] arrive to back the Commander up. A squadron of Mandalorians led by [[Arbiter (Mandalorians)|Arbiter]] [[Jekiah Ordo]] land and threaten to attack Acina and her forces unless they support the Commander in their efforts to stop Jadus and the [[Hidden Chain]] Mandalorians. Faced with the show of force, Acina relents, but threatens to deal with the Commander once the immediate threat is dealt with.[^19]
+In *Legacy Reborn,* a furious Acina confronts the Alliance Commander after they disobey her orders and leave Odessen to meet with [[Darth Jadus]] with the help of a traitorous Darth Rivix. If the Commander is a saboteur for the Republic, Acina will out them when they attempt to defend their actions. The Empress threatens to arrest Commander, but is interrupted when the [[Mandalorian Trat'ade]] arrive to back the Commander up. A squadron of Mandalorians led by [[Arbiter (Mandalorians)|Arbiter]] [[Jekiah Ordo]] land and threaten to attack Acina and her forces unless they support the Commander in their efforts to stop Jadus and the [[Hidden Chain]] Mandalorians. Faced with the show of force, Acina relents, but threatens to deal with the Commander once the immediate threat is dealt with.[^Into-the-Shadows-19]
 
 ## Appearances
 
@@ -244,9 +242,9 @@ In *Legacy Reborn,* a furious Acina confronts the Alliance Commander after they 
 [^Jedi-Under-Siege-14]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]* — Mission: "Jedi Under Siege" on Ossus
 [^Secrets-15]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Flashpoint: "Secrets of the Enclave"
 [^Ruins-of-Nul-16]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Flashpoint: "Ruins of Nul"
-[^17]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]] – Mission: "Desperate Defiance" on Odessen
-[^18]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]] – Mission: "Master's Enigma" on Odessen
-[^19]: ![SWTOR mini|60](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800)<br>[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]] – Mission: "Into the Shadows"
+[^Desperate-Defiance-17]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Desperate Defiance" on Odessen
+[^Master-s-Enigma-18]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Master's Enigma" on Odessen
+[^Into-the-Shadows-19]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Into the Shadows" on Odessen
 [^Codex-20]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]* — Codex: "Darth Acina"
 
 ## External links

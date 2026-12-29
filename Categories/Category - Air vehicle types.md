@@ -67,7 +67,7 @@ In other languages
 - [[Maintenance wagon]]
 - [[Microlight glider]]
 - [[Para-sail]]
-- [[Para-wing glider]]
+- [[Para-wing glider - Legends|Para-wing glider/Legends]]
 - [[Parawings]]
 - [[Parawings - Legends|Parawings/Legends]]
 - [[Rotorcraft]]

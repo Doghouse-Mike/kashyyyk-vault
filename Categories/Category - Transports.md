@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (280)
+## Pages in this category (281)
 
 - [[1-138]]
 - [[1729]]
@@ -272,6 +272,7 @@ In other languages
 - [[Transport three-six-six]]
 - [[Twelve Ton]]
 - [[Tydia Rish]]
+- [[Ugor steamer]]
 - [[Uncle Nyyv's Floating Eatery]]
 - [[Unidentified Alliance Support Services transport]]
 - [[Unidentified ark]]

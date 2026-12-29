@@ -1,8 +1,8 @@
 ---
 title: "Darth Acharon"
 source: "https://starwars.fandom.com/wiki/Darth_Acharon"
-revision: 14979660
-archived: 2026-12-02
+revision: 15911458
+archived: 2026-12-29
 categories:
   - "[[Category - Cyborgs]]"
   - "[[Category - Dark Councilors]]"
@@ -101,3 +101,4 @@ In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Dark_Acharon)
 - [polski](https://www.ossus.pl/biblioteka/Darth_Acharon)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%90%D0%BA%D0%B0%D1%80%D0%BE%D0%BD)

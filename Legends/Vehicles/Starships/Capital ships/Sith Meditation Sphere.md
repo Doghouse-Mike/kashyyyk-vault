@@ -7,8 +7,8 @@ aliases:
   - "Sith meditation sphere"
   - "Sith training sphere"
 source: "https://starwars.fandom.com/wiki/Sith_Meditation_Sphere"
-revision: 15886825
-archived: 2026-12-21
+revision: 15912593
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starfighter classes]]"
@@ -84,6 +84,8 @@ Naga Sadow constructed his sphere on the secret world of [[Khar Shian]]. The ves
 
 During the [[Battle on Khar Shian|Battle of Khar Shian]] in the [[Third Galactic War]], [[Darth Jadus]] utilized a meditation sphere to conjure illusions to combat the [[Alliance Commander]] and [[Darth Malgus]]. After being defeated, Jadus fled in the sphere.[^Legacy-Reborn-2]
 
+Deeming the Commander a threat to his plans, Jadus relentlessly pursued his foe from Odessen[^GalaxyinChaos-3] to the *[[Enigma (research vessel)|Enigma]]*, using his illusion powers against the Commander.[^LastPlace-4]
+
 Over time, the spheres seemed to be replaced in use by [[Meditation chamber - Legends|meditation chambers]], some retaining the spherical shape, aboard larger Sith vessels such as [[Lord - Legends|Lord]] [[Skere Kaan|Kaan's]] [[Nightfall (Sith Destroyer)|*Nightfall*]].
 
 [[Ben Skywalker]] activated and piloted [[Ship (Sith Meditation Sphere)|another Sith Meditation Sphere]] to escape [[Ziost - Legends|Ziost]] during the [[Second Galactic Civil War]]. The ship was self-aware and guided Ben with voices over the course of many days. The ship had formerly been piloted by a female of the original [[Sith (species) - Legends|Sith]] [[Species - Legends|species]]. The ship was armed with a ventral [[Laser cannon - Legends|laser cannon]] and a dorsal [[Magnetic accelerator|magnetic accelerator]]. Ben also stated that the Meditation Sphere seems to have whatever weapons you wanted.
@@ -119,6 +121,8 @@ Dician spoke with the sphere and ordered it to come with her to Korriban and ser
 
 [^Legacy-of-the-Force-Sacrifice-1]: *[[Legacy of the Force - Sacrifice|Legacy of the Force: Sacrifice]]*
 [^Legacy-Reborn-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
+[^GalaxyinChaos-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Odessen]]
+[^LastPlace-4]: Template:Torcite
 
 In other languages
 

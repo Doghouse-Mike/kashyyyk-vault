@@ -16,10 +16,11 @@ This category is for astronomical objects used as [[Prison|prisons]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5)
+## Pages in this category (6)
 
 - [[Category - Prison asteroids|Category:Prison asteroids]]
 - [[Category - Prison moons|Category:Prison moons]]
 - [[Category - Prison planets|Category:Prison planets]]
+- [[Crseih Station]]
 - [[Jubilar]]
 - [[Mika (planetoid)]]

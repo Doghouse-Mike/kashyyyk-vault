@@ -1,8 +1,8 @@
 ---
 title: "Luxury liner"
 source: "https://starwars.fandom.com/wiki/Luxury_liner"
-revision: 15713357
-archived: 2026-12-02
+revision: 15911324
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Luxury spacecraft]]"
@@ -59,7 +59,8 @@ tags:
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Paquebot_de_luxe)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E8%B1%AA%E8%8F%AF%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC)
 
 - Related categories:
-- Liner classes
-- Liners
+- [[Category - Liner classes|Liner classes]]
+- [[Category - Liners|Liners]]

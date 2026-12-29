@@ -1,8 +1,10 @@
 ---
 title: "Hyperspace jump point"
+aliases:
+  - "Hyperspace point"
 source: "https://starwars.fandom.com/wiki/Hyperspace_jump_point"
-revision: 15636551
-archived: 2026-12-02
+revision: 15912630
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hyperspace technology]]"
@@ -20,7 +22,7 @@ tags:
 > ―[[Dodd Rancit]]
 >
 
-**Hyperspace jump point** was a term related to [[Hyperspace|hyperspace]].[^Tarkin-1]
+**Hyperspace jump point**,[^Tarkin-1] also known as a **hyperspace point**,[^Star-Pilots-2] was a term related to [[Hyperspace|hyperspace]].[^Tarkin-1]
 
 ## Appearances
 
@@ -31,6 +33,11 @@ tags:
 - [[Tarkin (novel)|*Tarkin*]] (and [[Tarkin (audiobook)|audiobook]]) (First mentioned)
 - *[[Eyes Like Stars]]* (and [[Eyes Like Stars (audiobook)|audiobook]])
 
+## Sources
+
+- *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]* (First identified as hyperspace point)
+
 ## Notes and references
 
 [^Tarkin-1]: [[Tarkin (novel)|*Tarkin*]]
+[^Star-Pilots-2]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*

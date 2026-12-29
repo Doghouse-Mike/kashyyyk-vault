@@ -15,7 +15,7 @@ This category is for articles published in [[Casus Belli (magazine)|*Casus Belli
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (18)
 
 - [[Arrière-plan étoilé]]
 - [[Cantina pour trois, y en a pour quatre!]]
@@ -26,6 +26,7 @@ This category is for articles published in [[Casus Belli (magazine)|*Casus Belli
 - [[La Nouvelle République - Une autre époque pour Star Wars|La Nouvelle République : Une autre époque pour Star Wars]]
 - [[Le guide de La menace fantôme]]
 - [[Les détectives de la Guerre des Étoiles]]
+- [[Les Ombres de Silure]]
 - [[Les Rats de Dwitzel]]
 - [[Les Éclaireurs de l'Alliance - La quête infinie|Les Éclaireurs de l'Alliance : La quête infinie]]
 - [[Mandalah III, planète criminelle]]

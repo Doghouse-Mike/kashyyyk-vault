@@ -1,8 +1,8 @@
 ---
 title: "Rogue One (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Rogue_One_(disambiguation)"
-revision: 15196788
-archived: 2026-12-03
+revision: 15912517
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -35,13 +35,19 @@ tags:
 ### Comics
 
 - ***[[Star Wars - Rogue One Adaptation|Star Wars: Rogue One Adaptation]]***, the comic adaptation of the film published by [[Marvel Comics]]
-- ***[[Rogue One - A Star Wars Story Graphic Novel Adaptation|Star Wars: Rogue One Graphic Novel Adaptation]]***, the graphic novel adaptation of the film published by [[IDW Publishing]]
+- **[[Rogue One - A Star Wars Story Graphic Novel Adaptation|*Rogue One: A Star Wars Story* Graphic Novel Adaptation]]**, the graphic novel adaptation of the film published by [[IDW Publishing]]
+- [[Star Wars - Rogue One (one-shots)|***Star Wars: Rogue One***]], a collection of one-shot issues released to celebrate the film's 10th anniversary, which included:
+  - **[[Rogue One – Cassian Andor 1|*Rogue One – Cassian Andor* 1]]**
+  - **[[Rogue One – Jyn Erso 1|*Rogue One – Jyn Erso* 1]]**
+  - **[[Rogue One – Saw Gerrera 1|*Rogue One – Saw Gerrera* 1]]**
+  - **[[Rogue One – Chirrut & Baze 1|*Rogue One – Chirrut & Baze* 1]]**
+  - **[[Rogue One – Darth Vader 1|*Rogue One – Darth Vader* 1]]**
 
 ### Video games
 
 - ***[[Star Wars Battlefront#Star Wars Battlefront: Rogue One: Scarif|Star Wars Battlefront: Rogue One: Scarif]]***, an expansion pack for the *Star Wars Battlefront* video game
 - ***[[Rogue One - Boots on the Ground|Rogue One: Boots on the Ground]]***, the free online browser game developed by [[Disney Interactive]]
-- ***[[Rogue One - Recon|Rogue One: Recon A Star Wars 360 Experience]]***, the 360-degree experience created by [[ILM Immersive|ILMxLAB]]
+- ***[[Rogue One - Recon|Rogue One: Recon]]***, the 360-degree experience created by [[ILM Immersive|ILMxLAB]]
 
 ### Soundtracks
 
@@ -51,7 +57,7 @@ tags:
 
 ### Audio dramas
 
-- [[Rogue One - A Star Wars Story (German audio drama)|***Rogue One: A Star Wars Story'***]], a German audio drama adaptation from the [[Universal Music Group]]
+- [[Rogue One - A Star Wars Story (German audio drama)|***Rogue One: A Star Wars Story***]], a German audio drama adaptation from the [[Universal Music Group]]
 
 ### Reference books
 

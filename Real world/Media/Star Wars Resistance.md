@@ -3,8 +3,8 @@ title: "Star Wars Resistance"
 aliases:
   - "Star Wars: Resistance"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Resistance"
-revision: 15762033
-archived: 2026-12-03
+revision: 15911661
+archived: 2026-12-29
 categories:
   - "[[Category - Canon animated television series]]"
   - "[[Category - Canon media]]"
@@ -161,6 +161,8 @@ Both seasons are available on the [[Disney+]] streaming service. The first seaso
 - [Star Wars Resistance | Kaz | Disney+](https://www.youtube.com/watch?v=7Ss4umpir6g) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20241008184536/https://www.youtube.com/watch?v=7Ss4umpir6g))
 - [Star Wars Resistance](https://en.wikipedia.org/wiki/Star_Wars_Resistance) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Star Wars Resistance](https://www.imdb.com/title/tt8336340) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
+- Buhlman, Jocelyn. "Welcome to the Resistance". *Disney twenty-three*, vol. X, no. III, [[The Walt Disney Company]], Fall, [[2018]].
+- Zahed, Ramin. "The Force Is Alive and Animated". *Animation Magazine*, vo. 32, no. 9, [[November]] [[2018]]. ISSN 1041-617X.
 
 \
 
@@ -180,4 +182,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%97%D0%BE%D1%80%D1%8F%D0%BD%D1%96_%D0%B2%D1%96%D0%B9%D0%BD%D0%B8:_%D0%9E%D0%BF%D1%96%D1%80)
 
 - Related categories:
-- Star Wars Resistance
+- [[Category - Star Wars Resistance|Star Wars Resistance]]

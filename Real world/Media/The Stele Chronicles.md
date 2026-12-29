@@ -3,8 +3,8 @@ title: "The Stele Chronicles"
 aliases:
   - "Stele Chronicles"
 source: "https://starwars.fandom.com/wiki/The_Stele_Chronicles"
-revision: 15754581
-archived: 2026-12-03
+revision: 15911969
+archived: 2026-12-29
 categories:
   - "[[Category - 1994 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -70,7 +70,7 @@ Characters
 
 Organisms
 
-| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Bird - Legends\|Bird]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Dog - Legends\|Dog]] (Mentioned only) - [[Exogorth - Legends\|Exogorth]] (Mentioned only) - [[Insect - Legends\|Insect]] (Mentioned only)   - [[Maggot - Legends\|Maggot]] (Mentioned only)     - [[Gravel-maggot]] (Mentioned only) - [[Tauntaun - Legends\|Tauntaun]] (Mentioned only) - [[Wampa - Legends\|Wampa]] (Indirect mention only) |
+| - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Bird - Legends\|Bird]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Dog - Legends\|Dog]] (Mentioned only) - [[Exogorth - Legends\|Exogorth]] (Mentioned only) - [[Insect - Legends\|Insect]] (Mentioned only)   - [[Maggot - Legends\|Maggot]] (Mentioned only)     - [[Gravel-maggot]] (Mentioned only) - [[Tauntaun - Legends\|Tauntaun]] (Mentioned only) - [[Wampa - Legends\|Wampa]] (Indirect mention only) |
 | --- |
 
 Droid models

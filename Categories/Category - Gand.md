@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (42)
 
 - [[Aulus G'luun]]
 - [[Churkk]]
@@ -56,6 +56,7 @@ In other languages
 - [[Vakk]]
 - [[Vaskau Farg]]
 - [[Venlyss Pnorr]]
+- [[Ventuss]]
 - [[Vrixx'tt]]
 - [[Vviir Wiamdi]]
 - [[Vytor Shrike]]

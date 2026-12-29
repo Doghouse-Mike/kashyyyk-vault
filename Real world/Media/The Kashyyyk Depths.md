@@ -3,8 +3,8 @@ title: "The Kashyyyk Depths"
 aliases:
   - "Kashyyyk Depths"
 source: "https://starwars.fandom.com/wiki/The_Kashyyyk_Depths"
-revision: 15871540
-archived: 2026-12-03
+revision: 15912072
+archived: 2026-12-29
 categories:
   - "[[Category - 1979 releases]]"
   - "[[Category - Legends media]]"
@@ -26,7 +26,7 @@ tags:
 > | Publication date | [[July 15]] – [[September 9]], [[1979]] (Sundays only)[^Date-1] |
 > | Published in | [[Hyperspace - The Official Star Wars Fan Club\|Hyperspace]] |
 > | **General information** | |
-> | Timeline | [[3 ABY - Legends\|3 ABY]][^The-Essential-Guide-to-Characters-2] |
+> | Timeline | c. [[3 ABY - Legends\|3 ABY]][^The-Essential-Guide-to-Characters-2] |
 > | Series | [[Star Wars (comic strip)\|*Star Wars* comic strip]] |
 > | Preceded by | "[[Gambler's World]]" |
 > | Followed by | "[[Tatooine Sojourn]]" |
@@ -75,7 +75,7 @@ The Wookiee planet Kashyyyk is spelled both "Kazhyyyk" and "Kazhyyk" in this com
 
 Characters
 
-| - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] (In flashback(s)) - [[Mistress Mnemos]] - [[Gyla Petro]] (In flashback(s)) - [[R2-D2 - Legends\|R2-D2]] (In flashback(s)) - [[Han Solo - Legends\|Han Solo]] (In flashback(s)) - Unidentified Wookiee Elder (First appearance) (In flashback(s)) |
+| - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] (In flashback(s)) - [[Mistress Mnemos]] - [[Gyla Petro]] (In flashback(s)) - [[R2-D2 - Legends\|R2-D2]] (In flashback(s)) - [[Han Solo - Legends\|Han Solo]] (In flashback(s)) - [[Unidentified Wookiee Elder]] (First appearance) (In flashback(s)) |
 | --- |
 
 Organisms
@@ -126,7 +126,7 @@ Miscellanea
 ## Notes and references
 
 [^Date-1]: *[[Star Wars - The Classic Newspaper Comics Vol. 1|Star Wars: The Classic Newspaper Comics Vol. 1]]*
-[^The-Essential-Guide-to-Characters-2]: *[[The Essential Guide to Characters]]*, Chewbacca entry
+[^The-Essential-Guide-to-Characters-2]: *[[The Essential Guide to Characters]]*: "Chewbacca" (p32–33) places the events of this story "shortly before the Rebels relocated to Hoth (2–3 ABY), with the Battle of Hoth occurring "soon thereafter".
 
 ## External links
 

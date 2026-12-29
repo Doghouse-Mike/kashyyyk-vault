@@ -3,8 +3,8 @@ title: "April 15"
 aliases:
   - "Apr 15"
 source: "https://starwars.fandom.com/wiki/April_15"
-revision: 15666155
-archived: 2026-12-02
+revision: 15911318
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -16,6 +16,7 @@ tags:
 - [[1960s#1962|1962]] – [[Tom Kane]] is born.[^Tom-Kane-1]
 - [[1986]] – [[Star Wars (1977) 106|*Star Wars* (1977) 106]] published.
 - [[1998]] – [[Crimson Empire 5|*Crimson Empire* 5]] published.
+- 1998 – [[Star Wars - Das offizielle Magazin 9|*Star Wars - Das offizielle Magazin* 9]] published.[^Date-2]
 - [[2003]] – [[Star Wars Insider 67|*Star Wars Insider* 67]] published.
 - [[2005]] – "[[A Bitter Winter]]" archived on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] [[Fiction]].
 - [[2009]] – [[The Clone Wars 5|*The Clone Wars* 5]] published.
@@ -30,6 +31,7 @@ tags:
 ## Notes and references
 
 [^Tom-Kane-1]: *[[This Week! in Star Wars]]* [LEGO A-Wing Starfighter Reveal, Star Wars: The Clone Wars Anthology Book Cover, and More!](https://www.youtube.com/watch?v=fp_XUth1hXs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200502000525/https://www.youtube.com/watch?v=fp_XUth1hXs))
+[^Date-2]: [*Offizielles Star Wars Magazin* #9](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-9) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-9))
 
 ## External links
 

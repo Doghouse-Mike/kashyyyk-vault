@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (63)
+## Pages in this category (64)
 
 - [[Affavan]]
 - [[Aylayl]]
@@ -33,6 +33,7 @@ In other languages
 - [[Carnovia]]
 - [[Chalcedon]]
 - [[Chalcedon - Legends|Chalcedon/Legends]]
+- [[Crseih Station]]
 - [[Despayre]]
 - [[Deysum III]]
 - [[Diyu]]

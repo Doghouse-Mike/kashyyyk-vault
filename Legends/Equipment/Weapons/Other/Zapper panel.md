@@ -1,8 +1,8 @@
 ---
 title: "Zapper panel"
 source: "https://starwars.fandom.com/wiki/Zapper_panel"
-revision: 14018809
-archived: 2026-12-03
+revision: 15911875
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Weapons]]"
@@ -29,7 +29,7 @@ tags:
 > ―O-625
 >
 
-**Zapper panels** were anti-surveillance devices that could be built into walls. When activated they attracted small [[Security droid - Legends|spy drones]], such as [[AC1 surveillance droid|AC1 surveillance droids]], and then destroyed them. A zapper panel was installed in the storefront of a miraponics shop on [[Vorzyd V - Legends|Vorzyd V]].
+**Zapper panels** were anti-surveillance devices that could be built into walls. When activated they attracted small [[Security droid - Legends|spy drones]], such as [[AC1 surveillance droid|AC1 surveillance droids]], and then destroyed them. A zapper panel was installed in the storefront of a [[Miraponics|miraponics]] shop on [[Vorzyd V - Legends|Vorzyd V]].
 
 ## Appearances
 

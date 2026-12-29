@@ -4,8 +4,8 @@ aliases:
   - "FO"
   - "First Order Space"
 source: "https://starwars.fandom.com/wiki/First_Order"
-revision: 15888316
-archived: 2026-12-21
+revision: 15911230
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire successor states]]"
@@ -862,7 +862,7 @@ Due to being in isolation[^TFA-Visual-Dictionary-8] in the Unknown Regions,[^Ris
 
 A cultural divide existed within the First Order between loyalists to the "Old Empire" and the younger generation of First Order recruits.
 
-Despite the guiding hand of old-style Imperials in forming the First Order,[^TFA-Visual-Dictionary-8] the First Order's relationship with the Old Empire was a controversial subject even within the government.[^Expanded-Edition-28] A culture clash emerged within the government's ranks between those old Imperial loyalists and the younger generation, who were much more dismissive of the fallen Empire and, in particular, Emperor Palpatine for the failure of the old Imperial state. The younger generation effectively believed in a vision of the Empire without need for the emperor himself, which created problems when Palpatine re-emerged[^Rise235-121] in 35 ABY.[^Timelines-15] The fallen Galactic Empire, overall, had a strange place in First Order culture[^Rise235-121] as it represented both a glorious past[^TFA-Visual-Dictionary-8] and a failed institution that needed to be grown past.[^Rise235-121]
+Despite the guiding hand of old-style Imperials in forming the First Order,[^TFA-Visual-Dictionary-8] the First Order's relationship with the Old Empire was a controversial subject even within the government.[^Expanded-Edition-28] A culture clash emerged within the government's ranks between those old Imperial loyalists and the younger generation, who were much more dismissive of the fallen Empire and, in particular, Emperor Palpatine for the failure of the old Imperial state. The younger generation effectively believed in a vision of the Empire without need for the emperor himself, which created problems when Palpatine re-emerged[^Rise235-121] in 35 ABY.[^Timelines-15] Beaumont Kin speculated that Palpatine would've expected the First Order to join him, but he would've destroyed them if necessary, as the former Emperor would not have shared power when he was rising from the grave.[^Rise-60] The fallen Galactic Empire, overall, had a strange place in First Order culture[^Rise235-121] as it represented both a glorious past[^TFA-Visual-Dictionary-8] and a failed institution that needed to be grown past.[^Rise235-121]
 
 The presence of old loyalists such as Allegiant General Enric Pryde[^Rise235-121] and Agent Terex, who openly longed for an outright return of the Empire, was counteracted by the likes of Captain Phasma[^Poe-2-17] and Kylo Ren, whose personal ideology of "letting the past die" spoke to the First Order's attitude to the empire that preceded it.[^Rise235-121] General Domaric Quinn, despite his prior service in the Empire,[^TROS-VD-1] stood politically with the younger generation.[^Rise235-121]
 

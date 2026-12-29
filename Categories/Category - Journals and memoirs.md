@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (105)
 
 - [[501st Journal]]
 - [[A Smuggler's Life]]
@@ -123,6 +123,7 @@ In other languages
 - [[TK-423's logbook]]
 - [[Unidentified artist's journal]]
 - [[Unidentified data journal]]
+- [[Vandor field journal]]
 - [[Victor Starspeeder's journal]]
 - [[Voice of an Empire - The Memoirs of Darth Baras|Voice of an Empire: The Memoirs of Darth Baras]]
 - [[Voren Na'al's journal]]

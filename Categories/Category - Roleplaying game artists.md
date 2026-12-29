@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (352)
+## Pages in this category (353)
 
 - [[Aaron McClellan]]
 - [[Aaron Panagos]]
@@ -237,6 +237,7 @@ In other languages
 - [[Madeline Boni]]
 - [[Magali Villeneuve]]
 - [[Marc Sasso]]
+- [[Marius Bota]]
 - [[Mariusz Gandzel]]
 - [[Mark Behm]]
 - [[Mark Molnar]]

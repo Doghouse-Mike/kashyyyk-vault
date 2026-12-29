@@ -1,8 +1,8 @@
 ---
 title: "Ubese"
 source: "https://starwars.fandom.com/wiki/Ubese"
-revision: 15364601
-archived: 2026-12-03
+revision: 15911555
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mid Rim sentient species]]"
@@ -73,7 +73,8 @@ The **Ubese** were a [[Sentience|sentient]] [[Species|species]][^Thermal-Detonat
 
 In other languages
 
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A3%E1%83%91%E1%83%94%E1%83%A1%E1%83%94%E1%83%91%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A6%E3%83%93%E3%83%BC%E3%82%BA)
 
 - Related categories:
-- Ubese
+- [[Category - Ubese|Ubese]]

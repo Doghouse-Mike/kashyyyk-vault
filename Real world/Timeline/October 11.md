@@ -3,8 +3,8 @@ title: "October 11"
 aliases:
   - "Oct 11"
 source: "https://starwars.fandom.com/wiki/October_11"
-revision: 15706621
-archived: 2026-12-02
+revision: 15912226
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,7 @@ tags:
 - [[1977]] – [[Star Wars (1977) 7|*Star Wars* (1977) 7]] published. The cover date is January.
 - [[1978]] – [[Star Wars Weekly 36|*Star Wars Weekly* 36]] published.
 - [[1986]] – "[[Night of the Stranger]]" airs on [[ABC Television Network|ABC]].
+- [[2000]] – [[Star Wars - Das offizielle Magazin 19|*Star Wars - Das offizielle Magazin* 19]] published.[^Date-1]
 - [[2006]] – [[Legacy (2006) 4|*Legacy* (2006) 4]] published.
 - [[2016]] – [[Ahsoka (novel)|*Ahsoka*]] published.
 - 2016 – *[[Star Wars Classic Paint-by-Number]]* published.
@@ -25,6 +26,10 @@ tags:
 - [[2022]] – *[[Star Wars - The Mandalorian - Guide to Season Two|Star Wars: The Mandalorian: Guide to Season Two]]* published.
 - [[2023]] – [[Dark Droids 3|*Dark Droids* 3]] published.
 - 2023 – [[The Mandalorian Season 2 5|*The Mandalorian Season 2* 5]] published.
+
+## Notes and references
+
+[^Date-1]: [Welcome Page (October 2000)](http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website ([backup link](https://web.archive.org/web/20001018041511/http://www.oswfc.de:80))
 
 ## External links
 

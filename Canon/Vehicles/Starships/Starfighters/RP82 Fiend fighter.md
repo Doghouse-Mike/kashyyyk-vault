@@ -3,8 +3,8 @@ title: "RP82 Fiend fighter"
 aliases:
   - "Fiend fighter"
 source: "https://starwars.fandom.com/wiki/RP82_Fiend_fighter"
-revision: 15717669
-archived: 2026-12-02
+revision: 15912591
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starfighter classes]]"
@@ -116,7 +116,7 @@ The box art for the LEGO set depicts Shin Hati's Fiend fighter, controlled by th
 [^Databank-4]: [Shin Hati's Fiend fighter](https://www.starwars.com/databank/shin-hati-s-fiend-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230926235445/https://www.starwars.com/databank/shin-hati-s-fiend-fighter))
 [^Trailer-5]: [Ahsoka | Teaser Trailer | Disney+](https://www.youtube.com/watch?v=HnzNZ0Mdx4I) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230612045222/https://www.youtube.com/watch?v=HnzNZ0Mdx4I)) ([Posted on StarWars.com](https://web.archive.org/web/20230606075452/https://www.starwars.com/video/ahsoka-teaser-trailer))
 [^Date-6]: Star Wars ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1692552080764887366)): ".Thank you to all the fans who celebrated with us at our @AhsokaOfficial fan events around the world last night! We're excited to announce that new episodes of #Ahsoka will now launch Tuesdays at 6PM PT, starting with our two-episode premiere on August 22, only on @DisneyPlus." ([backup link](https://web.archive.org/web/20230818152836/https://twitter.com/starwars/status/1692552080764887366))
-[^Lego-7]: [LEGO Star Wars Sets Announced at SDCC 2023](https://www.thebrickfan.com/lego-star-wars-sets-announced-at-sdcc-2023) by Allen "Tormentalous" Tran on [www.thebrickfan.com](https://www.thebrickfan.com) ([[July 19]], [[2023]]) ([backup link](https://web.archive.org/web/20230720001156/https://www.thebrickfan.com/lego-star-wars-sets-announced-at-sdcc-2023))
+[^Lego-7]: [LEGO Star Wars Sets Announced at SDCC 2023](https://www.thebrickfan.com/lego-star-wars-sets-announced-at-sdcc-2023) by Allen "Tormentalous" Tran on [The Brick Fan](https://www.thebrickfan.com) ([[July 19]], [[2023]]) ([backup link](https://web.archive.org/web/20230720001156/https://www.thebrickfan.com/lego-star-wars-sets-announced-at-sdcc-2023))
 [^LegoSet-8]: [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75364 New Republic E-Wing vs. Shin Hati's Starfighter](https://brickipedia.fandom.com/wiki/75364_New_Republic_E-Wing_vs._Shin_Hati%27s_Starfighter))
 
 In other languages
@@ -128,4 +128,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/RP82%E3%83%95%E3%82%A3%E3%83%BC%E3%83%B3%E3%83%89%E3%83%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC)
 
 - Related categories:
-- RP82 Fiend fighters
+- [[Category - RP82 Fiend fighters|RP82 Fiend fighters]]

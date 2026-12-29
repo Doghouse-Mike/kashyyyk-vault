@@ -4,8 +4,8 @@ aliases:
   - "Auril system/Legends"
   - "Nespis system"
 source: "https://starwars.fandom.com/wiki/Auril_system/Legends"
-revision: 15888818
-archived: 2026-12-21
+revision: 15911537
+archived: 2026-12-29
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Legends articles]]"
@@ -62,6 +62,9 @@ The **Auril system** was a [[Star system - Legends|star system]] located within 
 - [[The Official Star Wars Fact File 118|*The Official Star Wars Fact File* 118]] LEI 49-50: Princess Leia Organa (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]* (Picture only)
 - *[[Star Wars - The Comics Companion|Star Wars: The Comics Companion]]* (Picture only)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]] (Picture only)
 - *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]* (Picture only)
 - *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Nespis VIII") (Picture only)
 - *[[The Essential Atlas]]*

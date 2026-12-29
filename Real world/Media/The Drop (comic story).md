@@ -3,8 +3,8 @@ title: "The Drop (comic story)"
 aliases:
   - "The Drop (comic)"
 source: "https://starwars.fandom.com/wiki/The_Drop_(comic_story)"
-revision: 15195204
-archived: 2026-12-03
+revision: 15911547
+archived: 2026-12-29
 categories:
   - "[[Category - 2006 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -99,6 +99,12 @@ Miscellanea
 
 | - [[Slavery - Legends\|Slavery]] |
 | --- |
+
+## Sources
+
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[[Drawn by the Force]]" — [[Star Wars Insider 89|*Star Wars Insider* 89]]
 
 ## Notes and references
 

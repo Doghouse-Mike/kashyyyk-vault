@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,900)
+## Pages in this category (1,904)
 
 - [[8t88 - Legends|8t88/Legends]]
 - [[A'jidre Skrigatov]]
@@ -478,6 +478,7 @@ In other languages
 - [[Gabbera]]
 - [[Gabo]]
 - [[Gabo Tychee]]
+- [[Gabral Rust]]
 - [[Gadsle Distombe]]
 - [[Gael Kinner]]
 - [[Gaff]]
@@ -1026,6 +1027,5 @@ In other languages
 - [[Nal Kenuun]]
 - [[Naley Frifa]]
 - [[Namoi Kann]]
-- [[Nampi]]
 
-*…and 900 more — see this note's backlinks.*
+*…and 904 more — see this note's backlinks.*

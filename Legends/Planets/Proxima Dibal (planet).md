@@ -3,8 +3,8 @@ title: "Proxima Dibal (planet)"
 aliases:
   - "Proxima Dibal I"
 source: "https://starwars.fandom.com/wiki/Proxima_Dibal_(planet)"
-revision: 15083729
-archived: 2026-12-02
+revision: 15911975
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square Q-3]]"
@@ -20,7 +20,7 @@ suns:
 terrain:
   - "Deserts"
 fauna:
-  - "[[Dinko (creature)]]"
+  - "[[Dinko (creature) - Legends]]"
   - "[[Song serpent]]"
 continuity: "Legends"
 kind: "Planets"
@@ -37,9 +37,9 @@ tags:
 > | Suns | 1: [[Proxima Dibal]] |
 > | **Physical information** | |
 > | Terrain | [[Desert - Legends\|Deserts]] |
-> | Fauna | • [[Dinko (creature)\|Dinko]][^TEGtPaM-1]<br>• [[Song serpent]] |
+> | Fauna | • [[Dinko (creature) - Legends\|Dinko]][^TEGtPaM-1]<br>• [[Song serpent]] |
 
-**Proxima Dibal** was a solitary [[Planet - Legends|planet]] located in a [[Proxima Dibal system - Legends|system of the same name]]. [[Song serpent|Song serpents]] and [[Dinko (creature)|dinkos]] were native to the planet's [[Desert - Legends|deserts]].
+**Proxima Dibal** was a solitary [[Planet - Legends|planet]] located in a [[Proxima Dibal system - Legends|system of the same name]]. [[Song serpent|Song serpents]] and [[Dinko (creature) - Legends|dinkos]] were native to the planet's [[Desert - Legends|deserts]].
 
 ## Appearances
 

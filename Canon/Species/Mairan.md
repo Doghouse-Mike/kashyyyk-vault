@@ -1,8 +1,8 @@
 ---
 title: "Mairan"
 source: "https://starwars.fandom.com/wiki/Mairan"
-revision: 15809750
-archived: 2026-12-02
+revision: 15911528
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cephalopod sentient species]]"
@@ -116,8 +116,9 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Mairano)
 - [français](https://starwars.fandom.com/fr/wiki/Mairan)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%98%E1%83%A0%E1%83%90%E1%83%9C%E1%83%94%E1%83%91%E1%83%98)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Mairan)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A1%E3%82%A4%E3%83%A9%E3%83%B3)
 
 - Related categories:
-- Mairans
+- [[Category - Mairans|Mairans]]

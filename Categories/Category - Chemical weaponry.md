@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (63)
+## Pages in this category (64)
 
 - [[Acid Stream Launcher]]
 - [[Acidthrower]]
@@ -40,6 +40,7 @@ In other languages
 - [[Category - Skora's dart guns|Category:Skora's dart guns]]
 - [[Category - Weaponized chemicals|Category:Weaponized chemicals]]
 - [[Chemical bomb]]
+- [[Chemical handkerchief]]
 - [[Chemical load grenade]]
 - [[Corrosive charge]]
 - [[Dagger thorn]]

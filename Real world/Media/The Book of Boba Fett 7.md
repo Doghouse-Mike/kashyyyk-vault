@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 7"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_7"
-revision: 15891829
-archived: 2026-12-21
+revision: 15912255
+archived: 2026-12-29
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -95,6 +95,16 @@ Organisms
 Events
 
 | - [[New Republic Era]][^Solicit-3] |
+| --- |
+
+Locations
+
+| - [[Tatooine]] |
+| --- |
+
+Miscellanea
+
+| - [[Plasma]] |
 | --- |
 
 ## Notes and references

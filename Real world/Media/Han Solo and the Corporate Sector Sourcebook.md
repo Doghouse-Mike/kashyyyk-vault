@@ -1,8 +1,8 @@
 ---
 title: "Han Solo and the Corporate Sector Sourcebook"
 source: "https://starwars.fandom.com/wiki/Han_Solo_and_the_Corporate_Sector_Sourcebook"
-revision: 15905939
-archived: 2026-12-21
+revision: 15911974
+archived: 2026-12-29
 categories:
   - "[[Category - 1993 releases]]"
   - "[[Category - Legends media]]"
@@ -138,7 +138,7 @@ Characters
 
 Organisms
 
-| - [[Asgnat]] - [[Ball creature of Duroon]] - [[Bantha - Legends\|Bantha]] - [[Bladderweasel]] - [[Blash'narl]] - [[Bloodsniffer]] - [[Dinko (creature)\|Dinko]] - [[Flea - Legends\|Flea]] - [[Grebnar]] - [[Holdred]] - [[Howlrunner - Legends\|Howlrunner]] - [[Mynock - Legends\|Mynock]] - [[Nashtah]] (Also as "Dravian hound") - [[Nerf - Legends\|Nerf]] - [[Noahound]] - [[Rockmite - Legends\|Rockmite]] - [[Voxbug]] |
+| - [[Asgnat]] - [[Ball creature of Duroon]] - [[Bantha - Legends\|Bantha]] - [[Bladderweasel]] - [[Blash'narl]] - [[Bloodsniffer]] - [[Dinko (creature) - Legends\|Dinko]] - [[Flea - Legends\|Flea]] - [[Grebnar]] - [[Holdred]] - [[Howlrunner - Legends\|Howlrunner]] - [[Mynock - Legends\|Mynock]] - [[Nashtah]] (Also as "Dravian hound") - [[Nerf - Legends\|Nerf]] - [[Noahound]] - [[Rockmite - Legends\|Rockmite]] - [[Voxbug]] |
 | --- |
 
 Droid models

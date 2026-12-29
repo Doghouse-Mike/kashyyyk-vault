@@ -3,8 +3,8 @@ title: "July 1"
 aliases:
   - "Jul 1"
 source: "https://starwars.fandom.com/wiki/July_1"
-revision: 15696723
-archived: 2026-12-02
+revision: 15911441
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -41,6 +41,7 @@ tags:
 - [[2004]] – *[[Jedi Quest - The False Peace|Jedi Quest: The False Peace]]* published.
 - [[2006]] – [[Star Wars Insider 89|*Star Wars Insider* 89]] released for subscribers.
 - [[2009]] – [[Invasion 1|*Invasion* 1]] published.
+- 2009 – [[Star Wars - Das offizielle Magazin 54|*Star Wars - Das offizielle Magazin* 54]] published.[^Date-2]
 - [[2014]] – [[StarWars.com]] revamped.
 - [[2015]] – [[Darth Vader (2015) 7|*Darth Vader* (2015) 7]] published.
 - 2015 – [[Princess Leia 5|*Princess Leia* 5]] published.
@@ -53,6 +54,7 @@ tags:
 ## Notes and references
 
 [^This-Week-1]: *[[This Week! in Star Wars]]* [San Diego Comic-Con Exclusives, Brand New LEGO Art, and More!](https://www.youtube.com/watch?v=-BZX-WxjhFE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200703022849/https://www.youtube.com/watch?v=-BZX-WxjhFE))
+[^Date-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090302081405/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on March 2, 2009; content not present on [current version](http://www.oswfc.de:80))
 
 ## External links
 

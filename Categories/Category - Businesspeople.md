@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (423)
+## Pages in this category (422)
 
 - [[Aarno Dering]]
 - [[Abagga Creel]]
@@ -120,7 +120,6 @@ In other languages
 - [[Cyreno Taegon]]
 - [[Dal Perhi]]
 - [[Darim Chumu]]
-- [[Darin]]
 - [[Dax Doogun]]
 - [[Dekay]]
 - [[Del Cycer]]

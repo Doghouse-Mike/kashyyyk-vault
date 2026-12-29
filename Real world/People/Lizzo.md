@@ -3,8 +3,8 @@ title: "Lizzo"
 aliases:
   - "Melissa Viviane Jefferson"
 source: "https://starwars.fandom.com/wiki/Lizzo"
-revision: 15896860
-archived: 2026-12-21
+revision: 15911482
+archived: 2026-12-29
 categories:
   - "[[Category - Star Wars - The Mandalorian actors]]"
 kind: "People"
@@ -18,11 +18,10 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Born | [[April 27]], [[1988]][^Star-Tribune-1] |
-> | Nationality | [American](https://en.wikipedia.org/wiki/Americans) |
 > | **Career** | |
 > | Occupation | [Singer](https://en.wikipedia.org/wiki/Singer), [actress](https://en.wikipedia.org/wiki/Actor)[^Chapter-22-Guns-for-Hire-2] |
 
-**Melissa Viviane Jefferson**, known professionally as **Lizzo** (born [[April 27]], [[1988]])[^Star-Tribune-1] is an American musician and actress who played [[The Duchess]] in the *[[Star Wars - The Mandalorian|The Mandalorian]]* [[The Mandalorian Season Three|season three]] episode "[[Chapter 22 - Guns for Hire|Guns for Hire]]".[^Chapter-22-Guns-for-Hire-2]
+**Melissa Viviane Jefferson**, known professionally as **Lizzo** (born [[April 27]], [[1988]])[^Star-Tribune-1] is a musician and actress who played [[The Duchess]] in the *[[Star Wars - The Mandalorian|The Mandalorian]]* [[The Mandalorian Season Three|season three]] episode "[[Chapter 22 - Guns for Hire|Guns for Hire]]".[^Chapter-22-Guns-for-Hire-2]
 
 ## Works
 

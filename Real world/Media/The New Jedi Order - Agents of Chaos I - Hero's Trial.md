@@ -8,8 +8,8 @@ aliases:
   - "Agents of Chaos: Hero's Trial"
   - "Hero's Trial"
 source: "https://starwars.fandom.com/wiki/The_New_Jedi_Order:_Agents_of_Chaos_I:_Hero's_Trial"
-revision: 15905935
-archived: 2026-12-21
+revision: 15911964
+archived: 2026-12-29
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Legends media]]"
@@ -96,7 +96,7 @@ Other characters
 
 Organisms
 
-| - [[Amphistaff]] - [[Aric]] (Mentioned only) - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Bo'tous]] (First appearance) - [[Coomb spore]] (Mentioned only) - [[Cora]] (Mentioned only) - [[Dinko (creature)\|Dinko]] (Mentioned only) - [[Dovin basal]] - [[Dweebit]] "Belkadan beetle" (Mentioned only) - [[Gundark - Legends\|Gundark]] (Mentioned only) - [[Katarn - Legends\|Katarn]] (Mentioned only) - [[Kkekkrrg rro]] "Shadow-keeper" (Mentioned only) - [[Kroyie]] - [[Manka cat - Legends\|Manka cat]] (Mentioned only) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Needlebug - Legends\|Needlebug]] (Mentioned only) - [[Nerf - Legends\|Nerf]] (Mentioned only) - [[Ng'ok - Legends\|Ng'ok]] (Mentioned only) - [[Ooglith cloaker]] - [[Ooglith masquer]] - [[Phosflea]] (Mentioned only) | - [[Plaeryin bol]] - [[Quillarat]] (Mentioned only) - [[Rkkrrkkrl]] "Trap-spinner" (Mentioned only) - [[Scuttle grazer]] (Mentioned only) - [[Exogorth - Legends\|Space slug]] (Mentioned only) - [[Stink-fly - Legends\|Stink-fly]] (First mentioned) - [[Taopari]] (Mentioned only) - [[Trakkrrrn - Legends\|Trakkrrrn]] (Mentioned only) - [[Unmasker]] (First appearance) - [[Velker - Legends\|Velker]] - [[Villip]] - [[Vine snake - Legends\|Vine snake]] (Mentioned only) - [[Vonduun Skerr Kyrric]] (Mentioned only) - [[Vornskr]] (Mentioned only) - [[Woolamander - Legends\|Woolamander]] (Mentioned only) - [[Yammosk]] "War coordinator" (Mentioned only) - [[Yorik coral]] - [[Ysalamiri - Legends\|Ysalamiri]] (Mentioned only) - [[Yunax - Legends\|Yunax]] (Mentioned only) |
+| - [[Amphistaff]] - [[Aric]] (Mentioned only) - [[Bantha - Legends\|Bantha]] (Mentioned only) - [[Bo'tous]] (First appearance) - [[Coomb spore]] (Mentioned only) - [[Cora]] (Mentioned only) - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) - [[Dovin basal]] - [[Dweebit]] "Belkadan beetle" (Mentioned only) - [[Gundark - Legends\|Gundark]] (Mentioned only) - [[Katarn - Legends\|Katarn]] (Mentioned only) - [[Kkekkrrg rro]] "Shadow-keeper" (Mentioned only) - [[Kroyie]] - [[Manka cat - Legends\|Manka cat]] (Mentioned only) - [[Mynock - Legends\|Mynock]] (Mentioned only) - [[Needlebug - Legends\|Needlebug]] (Mentioned only) - [[Nerf - Legends\|Nerf]] (Mentioned only) - [[Ng'ok - Legends\|Ng'ok]] (Mentioned only) - [[Ooglith cloaker]] - [[Ooglith masquer]] - [[Phosflea]] (Mentioned only) | - [[Plaeryin bol]] - [[Quillarat]] (Mentioned only) - [[Rkkrrkkrl]] "Trap-spinner" (Mentioned only) - [[Scuttle grazer]] (Mentioned only) - [[Exogorth - Legends\|Space slug]] (Mentioned only) - [[Stink-fly - Legends\|Stink-fly]] (First mentioned) - [[Taopari]] (Mentioned only) - [[Trakkrrrn - Legends\|Trakkrrrn]] (Mentioned only) - [[Unmasker]] (First appearance) - [[Velker - Legends\|Velker]] - [[Villip]] - [[Vine snake - Legends\|Vine snake]] (Mentioned only) - [[Vonduun Skerr Kyrric]] (Mentioned only) - [[Vornskr]] (Mentioned only) - [[Woolamander - Legends\|Woolamander]] (Mentioned only) - [[Yammosk]] "War coordinator" (Mentioned only) - [[Yorik coral]] - [[Ysalamiri - Legends\|Ysalamiri]] (Mentioned only) - [[Yunax - Legends\|Yunax]] (Mentioned only) |
 | --- | --- |
 
 Droid models

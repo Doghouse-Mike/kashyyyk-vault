@@ -3,8 +3,8 @@ title: "Ka/La"
 aliases:
   - "Ka/La"
 source: "https://starwars.fandom.com/wiki/Ka/La"
-revision: 13929515
-archived: 2026-12-02
+revision: 15911153
+archived: 2026-12-29
 categories:
   - "[[Category - Engines]]"
   - "[[Category - Girodyne products]]"
@@ -18,7 +18,8 @@ tags:
 
 ## Sources
 
-- *[[The Complete Star Wars Encyclopedia]]*
+- *[[The Complete Star Wars Encyclopedia]]* (First mentioned)
+- [[Star Wars - The Official Starships & Vehicles Collection 26|*Star Wars: The Official Starships & Vehicles Collection* 26]] [[In Command|In Command: Sandcrawler]]
 
 ## Notes and references
 

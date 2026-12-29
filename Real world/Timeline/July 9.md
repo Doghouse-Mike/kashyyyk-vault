@@ -3,8 +3,8 @@ title: "July 9"
 aliases:
   - "Jul 9"
 source: "https://starwars.fandom.com/wiki/July_9"
-revision: 15682830
-archived: 2026-12-02
+revision: 15911392
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,7 @@ tags:
 - [[1950s#1955|1955]] – [[Jimmy Smits]] is born.[^Jimmy-Smits-2]
 - [[1980]] – [[The Empire Strikes Back Weekly 124|*The Empire Strikes Back Weekly* 124]] published.
 - [[2003]] – *[[Star Wars - Clone Wars Volume 1 - The Defense of Kamino|Star Wars: Clone Wars Volume 1: The Defense of Kamino]]* published.
+- 2003 – [[Star Wars - Das offizielle Magazin 30|*Star Wars - Das offizielle Magazin* 30]] published.[^Date-3]
 - [[2013]] – [[Crucible (novel)|*Crucible*]] published.
 - [[2015]] – *[[Dark Disciple]]* published in the U.K.
 - [[2017]] – "[[The Stranger (episode)|The Stranger]]" airs on YouTube.
@@ -32,6 +33,7 @@ tags:
 
 [^David-Anthony-Pizzuto-1]: "David Pizzuto Obituary". *[Miami Herald](https://en.wikipedia.org/wiki/Miami_Herald)*, 2012-02-22. ([web archive](https://web.archive.org/web/20220210130723/https://www.legacy.com/us/obituaries/herald/name/david-pizzuto-obituary?id=13077075))
 [^Jimmy-Smits-2]: *[[This Week! in Star Wars]]* [Thrawn Ascendancy: Chaos Rising Excerpt, the Sounds of Ben Burtt, and More!](https://www.youtube.com/watch?v=R1_2b23sJRM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200710043444/https://www.youtube.com/watch?v=R1_2b23sJRM)) ([Posted on StarWars.com](https://web.archive.org/web/20200718152558/https://www.starwars.com/video/thrawn-ascendancy-chaos-rising-excerpt-the-sounds-of-ben-burtt-and-more))
+[^Date-3]: [*Das Offizielle Magazin* #30](https://web.archive.org/web/20050402023105/https://www.starwars.com/community/news/2003/07/news20030709.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/07/news20030709.html) is defunct)
 
 ## External links
 

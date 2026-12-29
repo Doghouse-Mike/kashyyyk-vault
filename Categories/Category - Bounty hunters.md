@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,001)
+## Pages in this category (995)
 
 - [['One Eye'|"One Eye"]]
 - [[1-JAC]]
@@ -45,7 +45,6 @@ In other languages
 - [[Anonymous hunter]]
 - [[Ansen Strung]]
 - [[Anti]]
-- [[Arack Dostryt]]
 - [[Arlain Zee]]
 - [[Armx]]
 - [[Asajj Ventress - Legends|Asajj Ventress/Legends]]
@@ -163,7 +162,6 @@ In other languages
 - [[Chata Hyoki]]
 - [[Chata Hyoki - Legends|Chata Hyoki/Legends]]
 - [[Chenlambec]]
-- [[Chentu Chek]]
 - [[Chie]]
 - [[Chio Fain]]
 - [[Chreeto]]
@@ -231,7 +229,6 @@ In other languages
 - [[Djas Puhr - Legends|Djas Puhr/Legends]]
 - [[Do N-Yuk]]
 - [[Dob Moomo]]
-- [[Dojarat]]
 - [[Dorius Drevin]]
 - [[Dragoneye]]
 - [[Dranok]]
@@ -658,7 +655,6 @@ In other languages
 - [[Riloh]]
 - [[Rinn (Gand)]]
 - [[Risso Nu]]
-- [[Ro-San Borokki]]
 - [[Robb]]
 - [[Robior Web]]
 - [[Robonino]]
@@ -690,7 +686,6 @@ In other languages
 - [[Sarlacc Enforcer]]
 - [[Sarma]]
 - [[Saulis Pau]]
-- [[Saya Ksi]]
 - [[Scorch (Human)]]
 - [[SCr-114]]
 - [[Scuz]]
@@ -732,7 +727,6 @@ In other languages
 - [[Skarl]]
 - [[Skip tracer]]
 - [[Skorr]]
-- [[Skorr - Legends|Skorr/Legends]]
 - [[Skulk (bounty hunter)]]
 - [[Slam]]
 - [[Slatblath]]
@@ -1026,5 +1020,4 @@ In other languages
 - [[Zo'Tannath]]
 - [[Zussh]]
 - [[Zutton]]
-
-*…and 1 more — see this note's backlinks.*
+- [[Zutton - Legends|Zutton/Legends]]

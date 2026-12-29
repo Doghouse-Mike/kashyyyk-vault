@@ -3,8 +3,8 @@ title: "Operation: Shadowstrike (adventure)"
 aliases:
   - "Operation: Shadowstrike (adventure)"
 source: "https://starwars.fandom.com/wiki/Operation:_Shadowstrike_(adventure)"
-revision: 14756924
-archived: 2026-12-02
+revision: 15912050
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 articles and stories]]"
   - "[[Category - Instant Adventures adventures]]"
@@ -79,7 +79,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[HAVr A9 Floating Fortress - Legends\|HAVr A9 Floating Fortress]] - [[Para-wing glider]]   - [[R-19 Paraglider]] - [[Starfighter - Legends\|Starfighter]]   - [[BTL Y-wing starfighter - Legends\|BTL Y-wing starfighter]]   - [[TIE - sa tactical bomber - Legends\|TIE/sa bomber]] - [[Starship - Legends\|Starship]]   - [[Dropship - Legends\|Drop ship]]   - [[Immobilizer 418 Interdictor-class Heavy Cruiser\|Immobilizer 418 cruiser]] (as Interdictor cruiser)   - [[Light freighter - Legends\|Light freighter]]     - *[[Bravado]]*   - [[Star Destroyer - Legends\|Star Destroyer]]     - [[Rampage (Imperial-class)\|*Rampage*]]   - [[Strike-class medium cruiser\|*Strike*-class medium cruiser]]   - [[Transport - Legends\|Transport]] |
+| - [[HAVr A9 Floating Fortress - Legends\|HAVr A9 Floating Fortress]] - [[Para-wing glider - Legends\|Para-wing glider]]   - [[R-19 Paraglider]] - [[Starfighter - Legends\|Starfighter]]   - [[BTL Y-wing starfighter - Legends\|BTL Y-wing starfighter]]   - [[TIE - sa tactical bomber - Legends\|TIE/sa bomber]] - [[Starship - Legends\|Starship]]   - [[Dropship - Legends\|Drop ship]]   - [[Immobilizer 418 Interdictor-class Heavy Cruiser\|Immobilizer 418 cruiser]] (as Interdictor cruiser)   - [[Light freighter - Legends\|Light freighter]]     - *[[Bravado]]*   - [[Star Destroyer - Legends\|Star Destroyer]]     - [[Rampage (Imperial-class)\|*Rampage*]]   - [[Strike-class medium cruiser\|*Strike*-class medium cruiser]]   - [[Transport - Legends\|Transport]] |
 | --- |
 
 Weapons and technology

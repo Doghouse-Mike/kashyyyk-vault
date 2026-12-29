@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (104)
+## Pages in this category (105)
 
 - [[Casus Belli Volume 4 Issue 22]]
 - [[LEGO Star Wars 20]]
@@ -38,6 +38,7 @@ In other languages
 - [[LEGO Star Wars Comic 5 - Abenteuer auf Tatooine|LEGO Star Wars Comic 5: Abenteuer auf Tatooine]]
 - [[LEGO Star Wars Comic 6 - Auf der dunklen Seite|LEGO Star Wars Comic 6: Auf der dunklen Seite]]
 - [[LEGO Star Wars Comic 7 - Coole Abenteuer mit Finn und Rey|LEGO Star Wars Comic 7: Coole Abenteuer mit Finn und Rey]]
+- [[Les Ombres de Silure]]
 - [[Oddbods - Star Wars Fans|Oddbods: Star Wars Fans]]
 - [[Star Wars Adventures 19 (magazine)]]
 - [[Star Wars Adventures 20 (magazine)]]

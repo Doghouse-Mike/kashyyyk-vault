@@ -3,10 +3,10 @@ title: "Category:Infoboxes without name or title value"
 aliases:
   - "Category:Infoboxes without name or title value"
 source: "https://starwars.fandom.com/wiki/Category:Infoboxes_without_name_or_title_value"
-revision: 15911101
-archived: 2026-12-27
+revision: 15911173
+archived: 2026-12-29
 categories:
-  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - High-priority template and page issues - Empty]]"
   - "[[Category - Template usages with invalid parameter values]]"
 tags:
   - fandom/starwars

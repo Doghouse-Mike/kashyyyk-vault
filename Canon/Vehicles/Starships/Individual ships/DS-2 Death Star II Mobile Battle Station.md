@@ -9,8 +9,8 @@ aliases:
   - "Second Death Star"
   - "Second Sun"
 source: "https://starwars.fandom.com/wiki/DS-2_Death_Star_II_Mobile_Battle_Station"
-revision: 15906969
-archived: 2026-12-25
+revision: 15911302
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Death Stars]]"
@@ -276,7 +276,7 @@ While Ackbar argued for retreat, Calrissian assured him that Solo's team would t
 
 [[Inferno Squad]] witness the destruction of Death Star II from Endor.
 
-As the ships made their way through the tight reactor shaft, Calrissian ordered all [[Pilot|pilots]] bar himself and [[Red Leader]] [[Wedge Antilles]] to split off and return to the surface in an attempt to draw most of the pursuing [[TIE series|TIE fighters]] away. With the Emperor now having been [[Death|killed]] at the hands of [[Darth]] Vader, some of the battle station's personnel began evacuating as the battle raged outside. Entering the cavernous reactor core, Calrissian told Antilles to destroy the power regulator on the reactor's north tower, while he used the *[[Millennium Falcon]]* to destroy the bottommost component of the tower. As Antilles and Calrissian escaped back into the shaft, the crippled reactor collapsed and detonated. Making their way back through the shaft, Antilles exited the station as Calrissian folllowed close behind. While the final pursuing [[TIE - IN interceptor|TIE interceptor]] was engulfed by the explosion, Calrissian narrowly escaped the collapsing shaft and directed the *Falcon* towards the Rebel fleet as the Death Star II exploded.[^RotJ-4]
+As the ships made their way through the tight reactor shaft, Calrissian ordered all [[Pilot|pilots]] bar himself and [[Red Leader]] [[Wedge Antilles]] to split off and return to the surface in an attempt to draw most of the pursuing [[TIE series|TIE fighters]] away. With the Emperor now having been [[Death|killed]] at the hands of [[Darth]] Vader who became [[Anakin Skywalker]] again, some of the battle station's personnel began evacuating as the battle raged outside. Entering the cavernous reactor core, Calrissian told Antilles to destroy the power regulator on the reactor's north tower, while he used the *[[Millennium Falcon]]* to destroy the bottommost component of the tower. As Antilles and Calrissian escaped back into the shaft, the crippled reactor collapsed and detonated. Making their way back through the shaft, Antilles exited the station as Calrissian followed close behind. While the final pursuing [[TIE - IN interceptor|TIE interceptor]] was engulfed by the explosion, Calrissian narrowly escaped the collapsing shaft and directed the *Falcon* towards the Rebel fleet as the Death Star II exploded.[^RotJ-4]
 
 ### Legacy
 

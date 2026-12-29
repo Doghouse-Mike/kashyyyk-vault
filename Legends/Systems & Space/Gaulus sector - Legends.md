@@ -3,8 +3,8 @@ title: "Gaulus sector/Legends"
 aliases:
   - "Gaulus sector/Legends"
 source: "https://starwars.fandom.com/wiki/Gaulus_sector/Legends"
-revision: 15800934
-archived: 2026-12-02
+revision: 15911218
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square R-17]]"
@@ -51,6 +51,7 @@ tags:
 > | Native species | • [[Twi'lek - Legends\|Twi'leks]]<br>• [[Wrean - Legends\|Wreans]] |
 > | Affiliation | • [[Brotherhood of Darkness - Legends\|Brotherhood of Darkness]][^TEA-4]<br>• [[Hutt Cartel - Legends\|Hutt Cartel]][^TEA-4]<br>• [[Galactic Empire - Legends\|Galactic Empire]][^EAOC-1]<br>• [[Galactic Federation of Free Alliances]][^TEA-4]<br>• [[Darth Krayt's Galactic Empire]][^TEA-4] |
 > | **Sector battles** | |
+> | [[Third Galactic War]] | [[Mission to Ryloth (Alliance Commander)\|Ryloth]] |
 > | Local conflict | [[Mission to Ryloth (Jedi Order)\|Ryloth]][^Republic-42-6] |
 > | [[Clone Wars - Legends\|Clone Wars]] | [[Battle of Ryloth - Legends\|Ryloth (I)]][^TCW-SOR-7] [[Raid on the Fungus Pit\|(II)]][^LivingForce-8] [[Battle of Ryloth (Outer Rim Sieges)\|(III)]][^TEA-4] - [[Battle of Tellanroaeg\|Tellanroaeg]][^TEA-4] |
 > | [[Galactic Civil War - Legends\|Galactic Civil War]] | [[Battle of Ryloth (Galactic Civil War)\|Ryloth (I)]][^EaW-9] [[Peacekeeping mission on Ryloth\|(II)]][^TK329-10] - [[Defense of the Karinne\|Ryloth system]][^Xwing-11] - [[Assault on Liintaar\|Liintaar]][^MBC-12] - [[Mission to Skip 52\|Skip 52]][^SWGTCG-13] |
@@ -108,4 +109,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Sektor_Gaulus)
 
 - Related categories:
-- Gaulus sector locations
+- [[Category - Gaulus sector locations|Gaulus sector locations]]

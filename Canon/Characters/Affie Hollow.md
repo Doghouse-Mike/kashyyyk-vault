@@ -3,8 +3,8 @@ title: "Affie Hollow"
 aliases:
   - "Addie Hollow"
 source: "https://starwars.fandom.com/wiki/Affie_Hollow"
-revision: 15883211
-archived: 2026-12-02
+revision: 15911535
+archived: 2026-12-29
 categories:
   - "[[Category - Byne Guild members]]"
   - "[[Category - Canon articles]]"
@@ -57,7 +57,7 @@ Affie Hollow while she was on the Amaxine station.
 
 Affie Hollow was [[Reproduction|born]] in approximately [[249 BBY]],[^Birth-1] growing up with her [[Parent|parents]] who were, unbeknownst to her, indentured pilots working for [[Scover Byne]], owner of the [[Byne Guild|Byne Shipping Guild]]. Her parents often took risky and dangerous jobs for Byne with the promise of lowering the length of their indentured servitude. When Hollow was very young, her parents took a job smuggling to the [[Amaxine Space Station|Amaxine Station]], a station built by the ancient [[Amaxine warriors]] that was periodically used by smugglers and other indentured pilots. They were killed while attempting to make use of the helix rings on board the station, and Byne kept the details of their deaths classified so that the Byne Guild did not come under legal scrutiny. She adopted Hollow, becoming her foster mother, and Hollow grew up loving Byne just as much as her biological parents, completely unaware that Byne was indirectly responsible for their deaths.[^Into-the-Dark-2]
 
-When Hollow was 14 years old (in approximately [[235 BBY]]), Byne had her start learning the family business in the hopes that she might one day take over the Byne Guild. Hollow was sent from ship to ship for months in order to learn how to pilot and how to trade, but most pilots she traveled with looked down on her because of her age and didn't teach her much. This changed a year later,[^The-High-Republic-Into-the-Dark-4] when she joined the crew of the *[[Vessel]]*, a ship piloted by Captain [[Leox Gyasi]] and his navigator [[Geode]]. Neither of the crew members looked down on Hollow, and she learned more from them than all the previous Byne Guild pilots combined. She ended up asking Byne to stay on the *Vessel*, and Byne reluctantly accepted, knowing that Hollow would never see anything she was too young for due to Gyasi's asexuality.[^Into-the-Dark-2]
+When Hollow was 14 years old (in approximately [[235 BBY]]), Byne had her start learning the family business in the hopes that she might one day take over the Byne Guild. Hollow was sent from ship to ship for [[Standard month|months]] in order to learn how to pilot and how to trade, but most pilots she traveled with looked down on her because of her age and didn't teach her much. This changed a year later,[^The-High-Republic-Into-the-Dark-4] when she joined the crew of the *[[Vessel]]*, a ship piloted by [[Captain]] [[Leox Gyasi]] and his navigator [[Geode]]. Neither of the crew members looked down on Hollow, and she learned more from them than all the previous Byne Guild pilots combined. She ended up asking Byne to stay on the *Vessel*, and Byne reluctantly accepted, knowing that Hollow would never see anything she was too young for due to Gyasi's asexuality.[^Into-the-Dark-2]
 
 ![Reath Silas, a Jedi friend of Affie Hollow|180](https://static.wikia.nocookie.net/starwars/images/f/f9/Reath-Silas.jpg/revision/latest/scale-to-width-down/800)
 
@@ -68,11 +68,13 @@ Reath Silas, a Jedi friend of Affie Hollow
 
 During the start of the [[Nihil conflict]], Hollow and the rest of the *Vessel*'s crew, along with the team of [[Jedi]] they were bringing to [[Starlight Beacon]], were knocked out of [[Hyperspace|hyperspace]] by the [[Great Hyperspace Disaster]]. Staying aboard the same Amaxine station were parents died on with other survivors of the disaster, Hollow came to realize the station was used by the guild and, after looking through Byne's [[Datapad|datapad]] while on the Republic [[Capital|capital]] [[Coruscant]], learned of her parents' fate. Determined to bring an end to the guild's exploitation of indentured workers, she returned to the Amaxine station to uncover more evidence, parting ways with the Jedi who had also returned due to inadvertently unleashing the [[Drengir]] during their initial visit. Fleeing as the [[Nihil]] and Drengir fought over the station, Hollow and the Jedi escaped with Geode and Gyasi aboard the *Vessel*. Back on Coruscant, she presented her findings to the Republic, which arrested Byne[^Into-the-Dark-2] and shut down the guild.[^Out-of-the-Shadows-5]
 
-Hollow and the rest of the *Vessel*'s crew transported Jedi Master [[Obratuk Glii|Obratuk]] and Padawans [[Farzala Tarabal]] and [[Qort]] to [[Nal Hutta]].[^6]
+Hollow and the rest of the *Vessel*'s crew transported [[Jedi Master]] [[Obratuk Glii|Obratuk]] and Padawans [[Farzala Tarabal]] and [[Qort]] to [[Nal Hutta]].[^HRA-6-6]
 
-Hollow, Gyasi, and Geode were on Starlight Beacon when it was [[Destruction of Starlight Beacon|destroyed]]. All three managed to make it off the station alive.[^7] Hollow helped distribute supplies to refugees on [[Eiram]]'s surface.[^8]
+Hollow, Gyasi, and Geode were on Starlight Beacon when it was [[Destruction of Starlight Beacon|destroyed]]. All three managed to make it off the station alive.[^The-Fallen-Star-7] Hollow helped distribute supplies to refugees on [[Eiram]]'s surface. One [[Standard week|week]] after the destruction of Starlight Beacon, she encountered Captain [[Dumas Mar'Ti]], a former Byne Guild employee, at one of the [[Planet|planet]]'s shorelines. Mar'Ti, who blamed Hollow for the guild's dissolution and the resulting hardships faced by its employees, confronted her over her continued affection for Scover Byne despite her role in exposing the guild leader's crimes. Hollow attempted to explain herself, but Mar'Ti instead recounted the difficulties she and other guild employees had experienced. Pikka Adren subsequently stepped in beside Hollow, although it was unclear whether she did so because of a previous encounter with a [[Kaleesh]] or simply through good instincts. Mar'Ti eventually subdued her anger, and the group continued waiting for their sensor wristbands.[^After-the-Fall-8]
 
-Following Starlight Beacon's destruction, Hollow reestablished the Byne Guild as a collective whose members protected each other from the Nihil and reported the pirates' movements to the Republic.[^9]
+For months afterward, Mar'Ti continued to harbor resentment toward Hollow. While stationed on [[Kennerla]], she encountered Hollow again in a cantina, where the latter encouraged her to direct her anger toward those truly responsible for the guild employees' suffering: first Byne and then the Nihil. Hollow explained her vision of rebuilding the former guild as a collective in which its member ships would protect one another, exchange trade shipments, and share intelligence with the Republic. She suggested that reclaiming even a third of the former guild's ships would put considerable pressure on the Nihil while providing valuable information to their Republic and Jedi allies. Although Mar'Ti expressed reservations about allying with certain former guild members without proper oversight, Hollow assured her that participation would be voluntary. After considering the proposal, Mar'Ti accepted the idea and shook Hollow's hand, asking only that Hollow buy her a drink first.[^After-the-Fall-8]
+
+Following Starlight Beacon's destruction, Hollow reestablished the Byne Guild as a collective whose members protected each other from the Nihil and reported the pirates' movements to the Republic.[^Tears-9]
 
 ## Appearances
 
@@ -113,10 +115,10 @@ Following Starlight Beacon's destruction, Hollow reestablished the Byne Guild as
 [^THRCE-3]: *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]*
 [^The-High-Republic-Into-the-Dark-4]: Affie states in *[[The High Republic - Into the Dark|Into the Dark]]* that she was travelling with [[Leox Gyasi]] and [[Geode]] aboard the *[[Vessel]]* for about two years before the events of the novel in [[232 BBY]], placing her joining the ship in [[234 BBY]].
 [^Out-of-the-Shadows-5]: *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]*
-[^6]: [[The High Republic Adventures (2021) 6|*The High Republic Adventures* (2021) 6]]
-[^7]: *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]*
-[^8]: "[[After the Fall]]" — *[[The High Republic - Tales of Light and Life|The High Republic: Tales of Light and Life]]*
-[^9]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
+[^HRA-6-6]: [[The High Republic Adventures (2021) 6|*The High Republic Adventures* (2021) 6]]
+[^The-Fallen-Star-7]: *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]*
+[^After-the-Fall-8]: "[[After the Fall]]" — *[[The High Republic - Tales of Light and Life|The High Republic: Tales of Light and Life]]*
+[^Tears-9]: *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]*
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Crseih system/Legends"
 aliases:
   - "Crseih system/Legends"
 source: "https://starwars.fandom.com/wiki/Crseih_system/Legends"
-revision: 15909587
-archived: 2026-12-27
+revision: 15911748
+archived: 2026-12-29
 categories:
   - "[[Category - Destroyed star systems]]"
   - "[[Category - Legends articles]]"
@@ -52,7 +52,7 @@ The **Crseih system** in the [[Outer Rim Territories - Legends|Outer Rim]] conta
 
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
-   "[[New Horizons]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]] (First pictured)
+   "[[New Horizons]]" — [[Star Wars Adventure Journal 3|*Star Wars Adventure Journal* 3]] (First pictured) (Picture only)
 - ![GalaxyCite|44](https://static.wikia.nocookie.net/starwars/images/1/18/GalaxyCite.png/revision/latest/scale-to-width-down/800)
 
    "[[A Book Excerpt|A Book Excerpt: *The Crystal Star*]]" — [[Star Wars Galaxy Magazine 1|*Star Wars Galaxy Magazine* 1]] (First mentioned)

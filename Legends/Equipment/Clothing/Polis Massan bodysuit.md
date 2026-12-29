@@ -1,8 +1,8 @@
 ---
 title: "Polis Massan bodysuit"
 source: "https://starwars.fandom.com/wiki/Polis_Massan_bodysuit"
-revision: 15538118
-archived: 2026-12-02
+revision: 15912210
+archived: 2026-12-29
 categories:
   - "[[Category - Apparel of Polis Massa]]"
   - "[[Category - Jumpsuits]]"
@@ -29,6 +29,8 @@ tags:
 
 ## Sources
 
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (First pictured)
+- *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
 - *[[Strongholds of Resistance]]* (First identified as Polis Massan bodysuit)
 
 ## Notes and references

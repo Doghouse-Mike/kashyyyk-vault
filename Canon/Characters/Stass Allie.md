@@ -4,8 +4,8 @@ aliases:
   - "Allie"
   - "Stass"
 source: "https://starwars.fandom.com/wiki/Stass_Allie"
-revision: 15906087
-archived: 2026-12-21
+revision: 15911151
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Diplomats]]"
@@ -53,7 +53,7 @@ tags:
 
 **Stass Allie**, a [[Force-sensitive]] [[Tholothian]] [[Gender|female]], was a [[Jedi Master]] who lived during the [[Republic Era|final]] [[Standard year|years]] of the [[Galactic Republic]]. She was also the cousin of Jedi Master and [[Jedi High Council]] member [[Adi Gallia]]. Allie became a [[Jedi General]] in the [[Grand Army of the Republic]] and gained a seat on the High Council of the [[Jedi Order]] late in the [[Clone Wars]] when Gallia was killed.
 
-Allie would not serve on the Council long before her demise on the [[Planet|planet]] [[Saleucami]] during the waning [[Standard hour|hours]] of the [[Cloning|Clone]] Wars. Having received the command to execute [[Order 66]] from the [[Sith Lord]] [[Darth Sidious]], [[Clone Marshal Commander]] [[Neyo]] and a [[CT-3423 (2)|clone trooper lieutenant]] opened fire on their general from their speeder bikes, killing her instantly.
+Allie would not serve on the Council long before her demise on the [[Planet|planet]] [[Saleucami]] during the waning [[Standard hour|hours]] of the [[Cloning|Clone]] Wars. Having received the command to execute [[Order 66]] from the [[Sith Lord]] [[Darth Sidious]], [[Clone Marshal Commander]] [[Neyo]] and [[Clone Lieutenant]] [[CT-3423 (2)|CT-3423]] opened fire on their general from their speeder bikes, killing her instantly.
 
 ## Biography
 
@@ -100,7 +100,7 @@ Sometime after,[^Date-Note-2-17] Allie was present in the important session when
 
 ### Order 66
 
-As leader of the [[91st Mobile Reconnaissance Corps]], Allie took part in [[Siege of Saleucami|besieging]] the planet [[Saleucami]] during the [[Outer Rim Sieges]].[^BC-33-8] Following the battle,[^Episode-III-7] Allie, along with [[Clone Commander|clone commander]] [[Neyo]] and [[Clone Lieutenant|clone lieutenant]] [[CT-3423 (2)|CT-3423]], went on a patrol flight through the [[Volcano|volcanic]] calderas. The clones rode modified [[BARC speeder|BARC speeders]], which Neyo noted were more powerful than Allie's [[74-Z speeder bike]], joking that she wouldn't be leaving them behind.[^OSWM-124-18] During this momentous time, Kenobi would kill Grievous on Utapau, Yoda would lead the defense of Kashyyyk, and Anakin would [[Duel in Palpatine's office|betray]] the Jedi, leading to his fall to the dark side, as well as the commencement of Order 66 and the beginning of the [[Great Jedi Purge|Jedi Purge]]. Allie was accompanied by the 91st Mobile Reconnaissance Corps led by Commander Neyo. Unknown to Allie or any of the other Jedi, the [[Cloning|clones]] had all been created with [[Behavioral modification biochip|inhibitor chips]], forcing them to comply with the execution of [[Order 66]] by performing the extermination of all the Jedi across [[The galaxy|the galaxy]].[^Episode-III-7]
+As leader of the [[91st Mobile Reconnaissance Corps]], Allie took part in [[Siege of Saleucami|besieging]] the planet [[Saleucami]] during the [[Outer Rim Sieges]].[^BC-33-8] Following the battle,[^Episode-III-7] Allie, along with [[Clone Commander|clone commander]] [[Neyo]] and [[Clone Lieutenant]] [[CT-3423 (2)|CT-3423]], went on a patrol flight through the [[Volcano|volcanic]] calderas. The clones rode modified [[BARC speeder|BARC speeders]], which Neyo noted were more powerful than Allie's [[74-Z speeder bike]], joking that she wouldn't be leaving them behind.[^OSWM-124-18] During this momentous time, Kenobi would kill Grievous on Utapau, Yoda would lead the defense of Kashyyyk, and Anakin would [[Duel in Palpatine's office|betray]] the Jedi, leading to his fall to the dark side, as well as the commencement of Order 66 and the beginning of the [[Great Jedi Purge|Jedi Purge]]. Allie was accompanied by the 91st Mobile Reconnaissance Corps led by Commander Neyo. Unknown to Allie or any of the other Jedi, the [[Cloning|clones]] had all been created with [[Behavioral modification biochip|inhibitor chips]], forcing them to comply with the execution of [[Order 66]] by performing the extermination of all the Jedi across [[The galaxy|the galaxy]].[^Episode-III-7]
 
 ![Stass Allie was killed by her clone troopers at the end of the Clone Wars.|350](https://static.wikia.nocookie.net/starwars/images/1/1c/StassAllieDeath.jpg/revision/latest/scale-to-width-down/800)
 

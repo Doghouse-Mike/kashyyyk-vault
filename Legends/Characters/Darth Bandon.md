@@ -4,8 +4,8 @@ aliases:
   - "Bandon"
   - "Darth Brandon"
 source: "https://starwars.fandom.com/wiki/Darth_Bandon"
-revision: 15895660
-archived: 2026-12-21
+revision: 15911424
+archived: 2026-12-29
 categories:
   - "[[Category - Darths]]"
   - "[[Category - Fallen Jedi]]"
@@ -238,3 +238,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Darth_Bandon)
 - [português](https://starwars.fandom.com/pt/wiki/Legends:Darth_Bandon)
 - [Türkçe](https://starwarsturkiye.com/wiki/Darth_Bandon)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82_%D0%91%D0%B5%D0%BD%D0%B4%D0%BE%D0%BD)

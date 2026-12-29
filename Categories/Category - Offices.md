@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (116)
 
 - [[Administration building (2)|Administration building]]
 - [[Administrator Senior's office]]
@@ -38,6 +38,7 @@ In other languages
 - [[Chancellor's Suite - Legends|Chancellor's Suite/Legends]]
 - [[Chancellor's working office]]
 - [[Chancellor's working office - Legends|Chancellor's working office/Legends]]
+- [[Cheltan Dorn's office]]
 - [[Chief of State's Briefing Office]]
 - [[Chief of State's office]]
 - [[Circle Bay mayor's office]]

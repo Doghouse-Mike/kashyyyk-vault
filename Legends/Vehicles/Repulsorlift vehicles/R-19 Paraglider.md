@@ -4,8 +4,8 @@ aliases:
   - "Nen-Carvon R-19 Paraglider"
   - "R-19 paraglider"
 source: "https://starwars.fandom.com/wiki/R-19_Paraglider"
-revision: 14982048
-archived: 2026-12-02
+revision: 15912040
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Nen-Carvon products]]"
@@ -29,7 +29,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Nen-Carvon]][^OS-1] |
-> | Type | Combat [[Para-wing glider\|paraglider]][^OS-1] |
+> | Type | Combat [[Para-wing glider - Legends\|paraglider]][^OS-1] |
 > | Cost | 1,900 [[Galactic Credit Standard - Legends\|credits]] ([[Black market - Legends\|black market]])[^ROE-2] |
 > | **Technical specifications** | |
 > | Length | 4.5 [[Meter - Legends\|meters]][^OS-1] |

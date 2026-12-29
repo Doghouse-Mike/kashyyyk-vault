@@ -3,8 +3,8 @@ title: "First Jedi Purge"
 aliases:
   - "The First Jedi Purge"
 source: "https://starwars.fandom.com/wiki/First_Jedi_Purge"
-revision: 15899536
-archived: 2026-12-21
+revision: 15911751
+archived: 2026-12-29
 categories:
   - "[[Category - Conflicts of the Dark Wars]]"
   - "[[Category - Galactic-scale conflicts]]"
@@ -24,7 +24,7 @@ tags:
 > | Concurrent | • [[Dark Wars]][^Knights-of-the-Old-Republic-Campaign-Guide-2]<br>• [[Sith Civil War]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Kanz Disorders - Legends\|Kanz Disorders]] (early years)[^Atlas-3] |
 > | Next | • Kanz Disorders[^Atlas-3]<br>• [[Great Galactic War]][^Star-Wars-The-Old-Republic-4] |
 > | Beginning | [[3954 BBY]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
-> | End | [[Battle of Malachor]], [[3951 BBY]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1] |
+> | End | [[Battle of Malachor]],[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1] [[3951 BBY]][^Knights-of-the-Old-Republic-Campaign-Guide-2] |
 > | Place | [[The galaxy - Legends\|The galaxy]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1] |
 > | Outcome | • Pyrrhic [[Jedi - Legends\|Jedi]] victory[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• Near-destruction of the [[Jedi Order - Legends\|Jedi Order]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• Defeat of the [[Sith Triumvirate]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1] |
 > | Major battles | • [[Conclave at Katarr]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Skirmish at Peragus II]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Battle of Khoonda]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Mission to Nar Shaddaa (First Jedi Purge)\|Mission to Nar Shaddaa]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Duel on the Ebon Hawk]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Onderon Civil War]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Duel in the Korriban Academy (First Jedi Purge)\|Duel in the Korriban Academy]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Duel in the Telosian Jedi Academy]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• [[Battle of Telos IV]][^Knights-of-the-Old-Republic-II-The-Sith-Lords-1]<br>• Battle of Malachor[^Knights-of-the-Old-Republic-II-The-Sith-Lords-1] |
@@ -189,7 +189,9 @@ With the defeat of the [[Sith Triumvirate]] and the "restoration" of the Jedi Or
 ## Sources
 
 - [[Chronicles of the Old Republic|*Chronicles of the Old Republic*]] on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com) ([backup link](https://web.archive.org/web/20070209155922/http://www.lucasarts.com/games/swkotor_sithlords)) ([original site](http://www.lucasarts.com/games/swkotor_sithlords) is defunct) (First mentioned)
+- *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[The Essential Atlas]]*
 - *[[Star Wars - The Ultimate Visual Guide - Updated and Expanded|Star Wars: The Ultimate Visual Guide: Updated and Expanded]]*

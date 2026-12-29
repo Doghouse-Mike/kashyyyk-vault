@@ -1,13 +1,14 @@
 ---
 title: "Darth Jaga"
 source: "https://starwars.fandom.com/wiki/Darth_Jaga"
-revision: 13359551
-archived: 2026-12-02
+revision: 15911812
+archived: 2026-12-29
 categories:
   - "[[Category - Darths of the reconstituted Sith Empire]]"
   - "[[Category - Females]]"
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
+  - "[[Category - Sith Lords of the reconstituted Sith Empire]]"
 skin_color:
   - "Pale"
 continuity: "Legends"
@@ -21,22 +22,27 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | [[3643 BBY]], [[Alderaan - Legends\|Alderaan]] |
+> | Died | [[3643 BBY]], [[Alderaan - Legends\|Alderaan]][^SWTOR-1] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Female]] |
-> | Hair color | [[Color - Legends\|Red]] |
-> | Eye color | Blue |
-> | Skin color | Pale |
+> | Species | [[Human - Legends\|Human]][^SWTOR-1] |
+> | Gender | [[Gender - Legends\|Female]][^SWTOR-1] |
+> | Pronouns | She/her[^SWTOR-1] |
+> | Hair color | [[Color - Legends\|Red]][^SWTOR-1] |
+> | Eye color | [[Color - Legends\|Blue]][^SWTOR-1] |
+> | Skin color | [[Color - Legends\|Pale]][^SWTOR-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]] |
+> | Affiliation(s) | [[Sith Empire (Post–Great Hyperspace War)\|Sith Empire]][^SWTOR-1] |
 
 > "*Pathetic!*"
 >
-> ―Jaga taunts her opponents during combat
+> ―Darth Jaga taunts her opponents during combat
 >
 
-**Darth Jaga** was a [[Gender - Legends|female]] [[Human - Legends|Human]] [[Sith Lord - Legends|Sith Lord]] of the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]]. During the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], Jaga acted as an Imperial advisor to the [[House of Thul]] on [[Alderaan - Legends|Alderaan]] and could be found in the Thul palace courtyard when the [[Alderaan Civil War]] was in progress. At one point, Jaga was killed by Republic allied individual and her lightsaber was broken and collected by the individual who was attacking a [[Thul Palace|compound]] belonging to House Thul.
+**Darth Jaga** was a [[Gender - Legends|female]] [[Human - Legends|Human]] [[Sith Lord - Legends|Sith Lord]] of the [[Sith Empire (Post–Great Hyperspace War)|resurgent Sith Empire]]. During the [[Cold War (Galactic Republic–Sith Empire)|Cold War]], Jaga served as an Imperial advisor to the [[House of Thul]] on the [[Planet - Legends|planet]] [[Alderaan - Legends|Alderaan]], operating out of the courtyard of the [[Thul Palace]] during the [[Alderaan Civil War]]. At one point during the conflict, a [[Galactic Republic - Legends|Republic]]-allied individual attacked the [[Thul Palace|House Thul compound]] and killed Jaga, breaking and collecting her [[Lightsaber - Legends|lightsaber]].[^SWTOR-1]
+
+## Behind the scenes
+
+Darth Jaga first appeared in *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, a [[2011]] video game developed by [[BioWare]].[^SWTOR-1]
 
 ## Appearances
 
@@ -44,7 +50,7 @@ tags:
 
 ## Notes and references
 
-[^Star-Wars-The-Old-Republic-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+[^SWTOR-1]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 
 In other languages
 

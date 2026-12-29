@@ -4,8 +4,8 @@ aliases:
   - "Prison/Legends"
   - "Empire's correctional system"
 source: "https://starwars.fandom.com/wiki/Prison/Legends"
-revision: 15896597
-archived: 2026-12-21
+revision: 15912424
+archived: 2026-12-29
 categories:
   - "[[Category - Building types]]"
   - "[[Category - Legends articles]]"
@@ -61,7 +61,7 @@ During the waning days of the [[Galactic Republic - Legends|Galactic Republic]],
 
 Possibly the most notable, however, is the prison camp on [[Kessel - Legends|Kessel]] which was home to [[The galaxy - Legends|the galaxy's]] largest [[Spice - Legends|spice]] [[Spice mines of Kessel - Legends|mining operation]]. Under Imperial rule, [[Slavery - Legends|slave]] labor was extensively used in the mines. Kessel would hold many [[Alliance to Restore the Republic - Legends|Rebels]] prisoners of war during the [[Galactic Civil War - Legends|Galactic Civil War]] such as [[Wedge Antilles - Legends|Wedge Antilles]], who would be [[Rescue on Kessel|rescued]] by [[Rogue Squadron - Legends|Rogue Squadron]].[^RS-I-6] The crime lord [[Tyber Zann]] was also incarcerated at Kessel for [[Battle of Felucia (Zann Consortium)|stealing]] a [[Carbonite Sith Army holocron|Sith holocron]] from the Empire and the [[Hutt Cartel - Legends|Hutt Cartel]]. He would later escape thanks to [[Urai Fen]] creating a [[Ground Battle on Kessel|prison riot]] diversion.[^Empire-at-War-7]
 
-[[Ysanne Isard]] maintained a private prison in the belly of the her star cruiser [[Lusankya - Legends|Lusankya]], from which [[Corran Horn - Legends|Corran Horn]] escaped in [[7 ABY - Legends|7 ABY]].[^X-Wing-8]
+[[Ysanne Isard]] maintained a private prison in the belly of the her star cruiser [[Lusankya - Legends|*Lusankya*]], from which [[Corran Horn - Legends|Corran Horn]] escaped in [[7 ABY - Legends|7 ABY]].[^X-Wing-8]
 
 ## Appearances
 

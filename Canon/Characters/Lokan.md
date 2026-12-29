@@ -3,8 +3,8 @@ title: "Lokan"
 aliases:
   - "Unidentified cyan-bladed lightsaber wielder"
 source: "https://starwars.fandom.com/wiki/Lokan"
-revision: 15910778
-archived: 2026-12-27
+revision: 15911421
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"
@@ -38,7 +38,7 @@ Lokan wielded a triple-bladed [[Lokan's lightsaber|lightsaber]] with a [[Color|c
 
 ## Behind the scenes
 
-Lokan will appear in [[Ahsoka Season 2|Season Two]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, a live-action television series that is set to premiere on [[Disney+]] on [[January 20]], [[2027]].[^Special-Look-1] He will be portrayed by Andy Lister.[^Getty-3] The character was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] Lokan was first named in an article by [*Esquire*](https://en.wikipedia.org/wiki/Esquire_(magazine%29) released on [[December 1]] later that year, which showed an image of Lister and Anakin Skywalker [actor](https://en.wikipedia.org/wiki/Actor) [[Hayden Christensen]] training their fight choreography with fight coordinator [[Anton Simpson-Tidy]].[^Esquire-5]
+Lokan will appear in [[Ahsoka Season 2|Season Two]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, a live-action television series that is set to premiere on [[Disney+]] on [[January 20]], [[2027]].[^Special-Look-1] He will be portrayed by [[Andy Lister]].[^Getty-3] The character was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] Lokan was first named in an article by [*Esquire*](https://en.wikipedia.org/wiki/Esquire_(magazine%29) released on [[December 1]] later that year, which showed an image of Lister and Anakin Skywalker [actor](https://en.wikipedia.org/wiki/Actor) [[Hayden Christensen]] training their fight choreography with fight coordinator [[Anton Simpson-Tidy]].[^Esquire-5]
 
 ## Appearances
 
@@ -60,3 +60,7 @@ Lokan will appear in [[Ahsoka Season 2|Season Two]] of *[[Star Wars - Ahsoka|Sta
 ## External links
 
 - [Exclusive First Look at Ahsoka Season 2: The Temptation of a Force Warrior](https://www.esquire.com/entertainment/tv/a74532731/ahsoka-season-2) by [[Anthony Breznican]] on [*Esquire*](https://en.wikipedia.org/wiki/Esquire_(magazine%29) ([backup link](https://web.archive.org/web/20261201154644/https://www.esquire.com/entertainment/tv/a74532731/ahsoka-season-2)) (First identified as Lokan)
+
+In other languages
+
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%9B%D0%BE%D0%BA%D0%B0%D0%BD)

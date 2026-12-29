@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (163)
+## Pages in this category (162)
 
 - [[Aerial bombardment]]
 - [[Aerial bombardment - Legends|Aerial bombardment/Legends]]
@@ -54,7 +54,6 @@ In other languages
 - [[Battle of Cato Neimoidia - Legends|Battle of Cato Neimoidia/Legends]]
 - [[Battle of Colla IV (Clone Wars)]]
 - [[Battle of Commenor (Yuuzhan Vong War)]]
-- [[Battle of Corbos]]
 - [[Battle of Corulag (Yuuzhan Vong War)]]
 - [[Battle of Coruscant (Yuuzhan Vong War)]]
 - [[Battle of D'Qar]]

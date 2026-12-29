@@ -1,8 +1,8 @@
 ---
 title: "Punishing One"
 source: "https://starwars.fandom.com/wiki/Punishing_One"
-revision: 15716673
-archived: 2026-12-02
+revision: 15911331
+archived: 2026-12-29
 categories:
   - "[[Category - Bounty hunter starships]]"
   - "[[Category - Canon articles]]"
@@ -102,3 +102,7 @@ At one point, Dengar took the *Punishing One* to the [[Planet|planet]] [[Canto B
 [^Bounty-Hunters-15-3]: [[Bounty Hunters 15|*Bounty Hunters* 15]]
 [^Convergence-4]: ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800) [[Star Wars - Destiny|*Star Wars*: Destiny]] — *[[Convergence (Star Wars - Destiny)|Convergence]]* Card: [*Punishing One*](http://swdestinydb.com/card/09048)  ([backup link](https://web.archive.org/web/20210115202205/http://swdestinydb.com/card/09048))
 [^Date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Bounty Hunters* 15 to [[3 ABY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%91%E3%83%8B%E3%83%83%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%AF%E3%83%B3)

@@ -3,8 +3,8 @@ title: "Belsus/Legends"
 aliases:
   - "Belsus/Legends"
 source: "https://starwars.fandom.com/wiki/Belsus/Legends"
-revision: 15400031
-archived: 2026-12-02
+revision: 15912479
+archived: 2026-12-29
 categories:
   - "[[Category - Anoat system locations]]"
   - "[[Category - Confederacy of Independent Systems moons]]"
@@ -51,6 +51,7 @@ tags:
 
 ## Appearances
 
+- [[General Grievous 3|*General Grievous* 3]] (Unnamed)
 - [[General Grievous 4|*General Grievous* 4]] (First appearance)
 
 ## Sources

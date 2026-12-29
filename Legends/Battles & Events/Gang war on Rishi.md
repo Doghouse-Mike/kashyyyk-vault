@@ -1,10 +1,11 @@
 ---
 title: "Gang war on Rishi"
 source: "https://starwars.fandom.com/wiki/Gang_war_on_Rishi"
-revision: 15897449
-archived: 2026-12-21
+revision: 15911199
+archived: 2026-12-29
 categories:
   - "[[Category - Battles of Rishi]]"
+  - "[[Category - Conflicts of the Outer Rim Territories]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"
 kind: "Battles & Events"

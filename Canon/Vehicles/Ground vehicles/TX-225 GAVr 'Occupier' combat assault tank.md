@@ -3,8 +3,8 @@ title: "TX-225 GAVr \"Occupier\" combat assault tank"
 aliases:
   - "TX-225 GAVr \"Occupier\" combat assault tank"
 source: "https://starwars.fandom.com/wiki/TX-225_GAVr_\"Occupier\"_combat_assault_tank"
-revision: 15318701
-archived: 2026-12-03
+revision: 15912121
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hovertank models]]"
@@ -102,4 +102,4 @@ The TX-225 GAVr Occupier hovertank was initially created and developed for the [
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Tanque_de_asalto_de_combate_TX-225_GAVr_%C2%ABOcupante%C2%BB)
-- [日本語](https://starwars.fandom.com/ja/wiki/TX-225_GAVr%E2%80%9C%E3%82%AA%E3%82%AD%E3%83%A5%E3%83%91%E3%82%A4%E3%82%A2%E2%80%9D%E6%AD%A6%E9%97%98%E5%BC%B7%E8%A5%B2%E7%94%A8%E6%88%A6%E8%BB%8A)
+- [日本語](https://starwars.fandom.com/ja/wiki/TX-225_GAVr%E2%80%9C%E3%82%AA%E3%82%AD%E3%83%A5%E3%83%91%E3%82%A4%E3%82%A2%E2%80%9D%E6%88%A6%E9%97%98%E5%BC%B7%E8%A5%B2%E3%82%BF%E3%83%B3%E3%82%AF)

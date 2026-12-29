@@ -1,11 +1,11 @@
 ---
 title: "Unidentified hologram circus"
 source: "https://starwars.fandom.com/wiki/Unidentified_hologram_circus"
-revision: 15873607
-archived: 2026-12-03
+revision: 15911714
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Holofilms]]"
+  - "[[Category - Holodramas]]"
   - "[[Category - Stubs]]"
 counterpart: "[[Unidentified hologram circus - Legends]]"
 type: "Holo program"

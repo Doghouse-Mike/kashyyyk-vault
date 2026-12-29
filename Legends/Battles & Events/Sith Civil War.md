@@ -3,8 +3,8 @@ title: "Sith Civil War"
 aliases:
   - "First Sith Civil War"
 source: "https://starwars.fandom.com/wiki/Sith_Civil_War"
-revision: 15899782
-archived: 2026-12-21
+revision: 15911638
+archived: 2026-12-29
 categories:
   - "[[Category - Civil wars]]"
   - "[[Category - Conflicts of the Dark Wars]]"
@@ -54,7 +54,7 @@ In the year [[3954 BBY]], the [[Sith Triumvirate]], which consisted of[^Knights-
 
 ## Legacy
 
-Because the Sith Civil War served as the *final* destruction of Revan's Sith Empire, it provided yet another reason for [[Darth Bane - Legends|Darth Bane]] to have established his [[Rule of Two - Legends|Rule of Two]] many millennia later. With only two Sith in the galaxy at any one time, it would prevent a disaster such as the Sith Civil War from ever happening again.[^Darth-Bane-Path-of-Destruction-4]
+Because the Sith Civil War served as the *final* destruction of Darth Revan's Sith Empire, it provided yet another reason for [[Darth Bane - Legends|Darth Bane]] to have established his [[Rule of Two - Legends|Rule of Two]] many millennia later. With only two Sith in the galaxy at any one time, it would prevent a disaster such as the Sith Civil War from ever happening again.[^Darth-Bane-Path-of-Destruction-4]
 
 ## Behind the scenes
 
@@ -76,6 +76,7 @@ The Sith Civil War first appeared in the [[2004]] [[Obsidian Entertainment]] [[S
 
 - *[[Star Wars - The Ultimate Visual Guide|Star Wars: The Ultimate Visual Guide]]*
 - *[[The New Essential Chronology]]*
+- *[[Star Wars - The Ultimate Visual Guide - Special Edition|Star Wars: The Ultimate Visual Guide: Special Edition]]*
 - [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]]
 - *[[Knights of the Old Republic Campaign Guide]]*
 - *[[The Essential Atlas]]*

@@ -1,13 +1,20 @@
 ---
 title: "Fist (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Fist_(disambiguation)"
-revision: 15169188
-archived: 2026-12-02
+revision: 15911763
+archived: 2026-12-29
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
   - fandom/starwars
 ---
+![Darth Vader, the so-called "Emperor's Fist," led his own personal formation of stormtroopers, who were known, in turn, as "Vader's Fist|250](https://static.wikia.nocookie.net/starwars/images/5/50/TributetoStarWars-Vader-boards.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Darth Vader, the so-called "Emperor's Fist," led his own personal formation of stormtroopers, who were known, in turn, as "Vader's Fist
+
+Darth Vader, the so-called "Emperor's Fist," led his own personal formation of stormtroopers, who were known, in turn, as "Vader's Fist."
+
 **Fist** may refer to one of the following:
 
 ## [[In-universe]]
@@ -20,10 +27,14 @@ tags:
 - The ***[[Rancor's Fist]]***
   - The [[Skirmish on the Rancor's Fist|**skirmish**]] aboard the *Rancor's Fist*
 
+#### Groups
+
+- **Vader's Fist**, a name shared by the [[501st Legion]] and [[1st Legion]] to indicate their service to the [[Dark Lord of the Sith]] [[Anakin Skywalker|Darth Vader]]
+
 #### Other
 
-- **[[Emperor's Fist]]**
-- **[[Kuna's Fist system|Kuna's Fist]]**
+- **[[Emperor's Fist]]**, a moniker held by [[Darth]] Vader to indicate his service to [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]]
+- **[[Kuna's Fist system]]**
 - The **[[Medal of the Emperor's Fist]]**
 - **[[Repulsor fist|repulsor fist]]**
 

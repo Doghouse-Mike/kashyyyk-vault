@@ -14,8 +14,9 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3)
+## Pages in this category (4)
 
 - [[Marlo - Legends|Marlo/Legends]]
+- [[Orkru]]
 - [[Plakot]]
 - [[Troonol]]

@@ -3,8 +3,8 @@ title: "Ace Squadron"
 aliases:
   - "Aces squadron"
 source: "https://starwars.fandom.com/wiki/Ace_Squadron"
-revision: 15872476
-archived: 2026-12-02
+revision: 15911525
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starfighter squadrons]]"
@@ -229,7 +229,8 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Escuadr%C3%B3n_As)
 - [français](https://starwars.fandom.com/fr/wiki/Escadron_As)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%A1%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_%E1%83%94%E1%83%A1%E1%83%99%E1%83%90%E1%83%93%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98%E1%83%90)
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%95%D1%81%D0%BA%D0%B0%D0%B4%D1%80%D0%B8%D0%BB%D1%8C%D1%8F_%D0%B0%D1%81%D1%96%D0%B2)
 
 - Related categories:
-- Ace Squadron personnel
+- [[Category - Ace Squadron personnel|Ace Squadron personnel]]

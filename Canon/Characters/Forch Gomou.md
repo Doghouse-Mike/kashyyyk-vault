@@ -1,8 +1,8 @@
 ---
 title: "Forch Gomou"
 source: "https://starwars.fandom.com/wiki/Forch_Gomou"
-revision: 15910884
-archived: 2026-12-27
+revision: 15911179
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscanti]]"

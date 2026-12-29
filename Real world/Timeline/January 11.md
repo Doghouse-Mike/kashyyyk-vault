@@ -3,8 +3,8 @@ title: "January 11"
 aliases:
   - "Jan 11"
 source: "https://starwars.fandom.com/wiki/January_11"
-revision: 15503146
-archived: 2026-12-02
+revision: 15911409
+archived: 2026-12-29
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,6 +19,7 @@ tags:
 - [[1984]] – [[Return of the Jedi Weekly 30|*Return of the Jedi Weekly* 30]] published.
 - [[1986]] – [[Return of the Jedi Weekly 134|*Return of the Jedi Weekly* 134]] published.
 - [[2006]] – [[Republic 82|*Republic* 82]] published.
+- 2006 – [[Star Wars - Das offizielle Magazin 40|*Star Wars - Das offizielle Magazin* 40]] published.[^Date-2]
 - [[2012]] – [[Agent of the Empire – Iron Eclipse 2|*Agent of the Empire – Iron Eclipse* 2]] published.
 - 2012 – [[Knights of the Old Republic - War 1|*Knights of the Old Republic: War* 1]] published.
 - 2012 – [[Star Wars - Legacy — War (trade paperback)|*Star Wars: Legacy — War* trade paperback]] published.
@@ -39,6 +40,7 @@ tags:
 ## Notes and references
 
 [^Felix-Silla-1]: [Felix Silla, Cousin Itt on 'The Addams Family,' Dies at 84](https://www.hollywoodreporter.com/news/felix-silla-cousin-itt-on-the-addams-family-dies-at-84) by Mike Barnes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[April 16]], [[2021]]) ([backup link](https://web.archive.org/web/20210417020106/https://www.hollywoodreporter.com/news/felix-silla-cousin-itt-on-the-addams-family-dies-at-84))
+[^Date-2]: [Das Offizielle Magazin #40](https://web.archive.org/web/20080507021123/https://www.starwars.com/community/fanclub/mag/news20060113.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20060113.html) is defunct)
 
 ## External links
 

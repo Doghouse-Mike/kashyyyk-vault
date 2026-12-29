@@ -3,8 +3,8 @@ title: "Peridea"
 aliases:
   - "Peridia"
 source: "https://starwars.fandom.com/wiki/Peridea"
-revision: 15909318
-archived: 2026-12-25
+revision: 15912761
+archived: 2026-12-29
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Extragalactic planets]]"
@@ -153,6 +153,13 @@ During the [[Galactic Civil War]], [[Bokken Jedi]][^Part-6-1] [[Ezra Bridger]] j
 
 #### Survivors in a land of dreams
 
+![The Chimaera orbiting the Nightsister fortress of Peridea|350](https://static.wikia.nocookie.net/starwars/images/a/ab/Chimaera-PartSix.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> The Chimaera orbiting the Nightsister fortress of Peridea
+
+The *Chimaera* orbiting the Nightsister fortress of Peridea
+
 While in exile for more than a [[Standard decade|decade]], the two eventually developed a close contact with the locals, using them to further their respective goals. Bridger escaped to the planet's wastelands and came close to the [[Noti]] nomads, learning their [[Noti language|language]] and living in a mobile home in one of their mobile encampments.[^Part-6-1] He earned their trust by helping them repel the bandits that harassed them, and helped them develop defensive maneuvers to counter their attacks.[^Part-7-10] He also deepened his connection with the Force during his stay on Peridea.[^Born-Rebel-11]
 
 Meanwhile, Thrawn discovered the Nightsister fortress and awoke its three inhabitants, the Nightsister Great Mothers,[^Part-6-1] who discovered their way of life had been destroyed during the war that left the far galaxy dead and abandoned.[^Darkness-Rising-6] Carefully creating a plan to return to the galaxy from the depths of Peridea,[^Careful-Plan-12] Thrawn enlisted the Great Mothers' help in contacting one of his closest allies, fellow Nightsister [[Morgan Elsbeth]],[^Part-6-1] through her [[Dream|dreams]] to ask for her help in locating him.[^Part-2-4] In return, Thrawn would deliver the Great Mothers from Peridea and take with them their precious cargo. Thrawn would keep military structure on the planet, and would gather intel on the whereabouts of [[Ezra Bridger]]. His soldiers also took on the name of [[Night Trooper|Night Troopers]].[^Part-6-1]
@@ -161,7 +168,7 @@ Meanwhile, Thrawn discovered the Nightsister fortress and awoke its three inhabi
 
 #### Morgan Elsbeth's discovery
 
-![Morgan Elsbeth's forces constructed the Eye of Sion in secret over Seatos|240](https://static.wikia.nocookie.net/starwars/images/4/49/Ct-05_on_the_eye_of_sion.png/revision/latest/scale-to-width-down/800)
+![Morgan Elsbeth's forces constructed the Eye of Sion in secret over Seatos|250](https://static.wikia.nocookie.net/starwars/images/4/49/Ct-05_on_the_eye_of_sion.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Morgan Elsbeth's forces constructed the Eye of Sion in secret over Seatos
@@ -174,7 +181,7 @@ With Elsbeth herself swiftly [[Attack on the Vesper|rescued from captivity]] by 
 
 #### Friends and enemies reunited
 
-![Sabine Wren arrived at Peridea as a prisoner|240](https://static.wikia.nocookie.net/starwars/images/0/0f/Eye_of_sion_holding_cell.png/revision/latest/scale-to-width-down/800)
+![Sabine Wren arrived at Peridea as a prisoner|250](https://static.wikia.nocookie.net/starwars/images/0/0f/Eye_of_sion_holding_cell.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Sabine Wren arrived at Peridea as a prisoner
@@ -224,7 +231,7 @@ Peridea first appeared in the [[Disney+]] television series *[[Star Wars - Ahsok
 
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
-   *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]" (First pictured) (Appears in hologram)
+   *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]" (First appearance) (Appears in hologram)
 - [[Ahsoka 1|*Ahsoka* 1]] (Appears in hologram)
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
@@ -238,7 +245,7 @@ Peridea first appeared in the [[Disney+]] television series *[[Star Wars - Ahsok
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Five - Shadow Warrior|Part Five: Shadow Warrior]]" (Indirect mention only)
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
-   *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Six - Far, Far Away|Part Six: Far, Far Away]]" (First appearance)
+   *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Six - Far, Far Away|Part Six: Far, Far Away]]"
 - [[Ahsoka 6|*Ahsoka* 6]]
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 

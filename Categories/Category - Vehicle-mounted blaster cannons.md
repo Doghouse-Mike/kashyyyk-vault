@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (25)
+## Pages in this category (26)
 
 - [[17 kv anti-personnel blaster]]
 - [[17kv antipersonnel twin blaster]]
@@ -27,6 +27,7 @@ In other languages
 - [[Ax-20 blaster cannon - Legends|Ax-20 blaster cannon/Legends]]
 - [[Ax-25 blaster cannon]]
 - [[FF-4 medium repeating blaster]]
+- [[FF-4 medium repeating blaster - Legends|FF-4 medium repeating blaster/Legends]]
 - [[Hellcaster cannon]]
 - [[JB-37 blaster cannon]]
 - [[Mk 1 - S medium blaster cannon|Mk 1/S medium blaster cannon]]

@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (218)
+## Pages in this category (219)
 
 - [['Feng'aa chicken'|"Feng'aa chicken"]]
 - [[Alderaan's Arch]]
@@ -218,6 +218,7 @@ In other languages
 - [[Tregald]]
 - [[Trin sticks]]
 - [[Trophy Chase]]
+- [[Twi'lek Poker]]
 - [[Twister (game)]]
 - [[Two-hand]]
 - [[Uvide]]

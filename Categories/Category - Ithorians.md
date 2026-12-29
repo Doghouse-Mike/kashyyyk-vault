@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (252)
+## Pages in this category (253)
 
 - [[Aarrom]]
 - [[Aboo Aramflahad]]
@@ -241,6 +241,7 @@ In other languages
 - [[Unidentified Ithorian bounty hunter]]
 - [[Unidentified Ithorian businessman]]
 - [[Unidentified Ithorian cantina patron]]
+- [[Unidentified Ithorian chef]]
 - [[Unidentified Ithorian criminal]]
 - [[Unidentified Ithorian hotel proprietor]]
 - [[Unidentified Ithorian Jedi]]

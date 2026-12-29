@@ -22,7 +22,7 @@ This category is for products from [[Elsinore-Cordova Engineering]].
 - [[Dual Stream DS-001 thruster component]]
 - [[HY - S84 engine system|HY/S84 engine system]]
 - [[Lukaze Four engine and thruster system]]
-- [[Pulverizer]]
+- [[Pulverizer - Legends|Pulverizer/Legends]]
 - [[R-UR4]]
 - [[Rampart Mark Four]]
 - [[Sledgehammer]]

@@ -4,8 +4,8 @@ aliases:
   - "Governor Roshti"
   - "Roshti"
 source: "https://starwars.fandom.com/wiki/Gupat_Roshti"
-revision: 15910613
-archived: 2026-12-27
+revision: 15912288
+archived: 2026-12-29
 categories:
   - "[[Category - Artisans]]"
   - "[[Category - Canon articles]]"
@@ -35,7 +35,7 @@ tags:
 > | Homeworld | [[Kiros]][^SWE-1] |
 > | **Descriptive information** | |
 > | Species | [[Togruta]][^Kidnapped-2] |
-> | Gender | [[Gender\|Male]][^Kidnapped-2] |
+> | Gender | [[Gender\|Male]][^SWE-1] |
 > | Pronouns | He/him[^Databank-3] |
 > | Height | 1.98 [[Meter\|meters]] (6 [[Foot\|ft]], 6 in)[^TCWE-4] |
 > | Eye color | [[Color\|Orange]][^Kidnapped-2] |

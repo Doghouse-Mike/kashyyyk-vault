@@ -23,11 +23,12 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (49)
 
 - [[2T-DS]]
 - [[4-LOM]]
 - [[4-LOM - Legends|4-LOM/Legends]]
+- [[Arack Dostryt]]
 - [[Beilert Valance]]
 - [[Boba Fett]]
 - [[Bossk'wassak'Cradossk]]
@@ -35,6 +36,7 @@ In other languages
 - [[Boushh]]
 - [[Cade Skywalker]]
 - [[CH-1]]
+- [[Chentu Chek]]
 - [[Chussido]]
 - [[Cradossk]]
 - [[Cradossk - Legends|Cradossk/Legends]]
@@ -53,7 +55,10 @@ In other languages
 - [[Neesh - Legends|Neesh/Legends]]
 - [[Pokkit]]
 - [[Riot Mar]]
+- [[Ro-San Borokki]]
+- [[Saya Ksi]]
 - [[Seleno Chandro]]
+- [[Skorr - Legends|Skorr/Legends]]
 - [[T'onga]]
 - [[Tosinqas]]
 - [[Unidentified bounty hunter (Carajam)]]

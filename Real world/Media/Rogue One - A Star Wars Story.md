@@ -7,8 +7,8 @@ aliases:
   - "Rouge One"
   - "Star Wars: Rogue One"
 source: "https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story"
-revision: 15908776
-archived: 2026-12-25
+revision: 15911275
+archived: 2026-12-29
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Anthology films]]"
@@ -230,7 +230,7 @@ With Galen Erso silenced, Krennic travels to [[Mustafar]] to speak with the myst
 
 Jyn pleads to the Alliance High Command to take action on Scarif.
 
-Having returned to the Rebel base on Yavin 4, Jyn and Bodhi are both present at an Alliance Council meeting where Jyn proposes for the rebels to travel to Scarif and steal the Death Star schematics so they will know where to target the flawed reactor module. The Rebel leadership — including Mon Mothma, Jan Dodonna, Bail Organa, [[Tynnra Pamlo]], [[Nower Jebel]], [[Vasp Vaspar]], Davits Draven, [[Admiral]] [[Raddus]], and [[Antoc Merrick]] — cannot come to a consensus; many of the Senators propose to scatter their fleet because they have no choice but to surrender. Mothma, Organa, and Raddus attempt to defend Jyn's plan. Unfortunately for them, with Galen Erso and Saw Gerrera dead, and their hologram destroyed, the Rebel leadership has no way of verifying Jyn's claims. The fearful opposition of Pamlo, Vaspar, and Jebel outweighs the support, despite an impassioned plea from Jyn, calling for hope. Without the full support of the council, Mothma is forced to play the devil's advocate, declaring the odds too great to commit so much of their forces.
+Having returned to the Rebel base on Yavin 4, Jyn and Bodhi are both present at an Alliance Council meeting where Jyn proposes for the rebels to travel to Scarif and steal the Death Star schematics so they will know where to target the flawed reactor module. The Rebel leadership including Mon Mothma, Jan Dodonna, Bail Organa, [[Tynnra Pamlo]], [[Nower Jebel]], [[Vasp Vaspar]], Davits Draven, [[Admiral]] [[Raddus]], and [[Antoc Merrick]] cannot come to a consensus; many of the Senators propose to scatter their fleet because they have no choice but to surrender. Mothma, Organa, and Raddus attempt to defend Jyn's plan. Unfortunately for them, with Galen Erso and Saw Gerrera dead, and their hologram destroyed, the Rebel leadership has no way of verifying Jyn's claims. The fearful opposition of Pamlo, Vaspar, and Jebel outweighs the support, despite an impassioned plea from Jyn, calling for hope. Without the full support of the council, Mothma is forced to play the devil's advocate, declaring the odds too great to commit so much of their forces.
 
 ### Rogue One departs for Scarif
 

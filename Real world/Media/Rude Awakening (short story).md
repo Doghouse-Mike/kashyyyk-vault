@@ -1,8 +1,8 @@
 ---
 title: "Rude Awakening (short story)"
 source: "https://starwars.fandom.com/wiki/Rude_Awakening_(short_story)"
-revision: 14757334
-archived: 2026-12-03
+revision: 15912005
+archived: 2026-12-29
 categories:
   - "[[Category - 1997 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -45,7 +45,7 @@ Characters
 
 Organisms
 
-| - [[Dinko (creature)\|Dinko]] (Mentioned only) |
+| - [[Dinko (creature) - Legends\|Dinko]] (Mentioned only) |
 | --- |
 
 Sentient species

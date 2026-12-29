@@ -3,8 +3,8 @@ title: "Episode 10 (Grogu Cutest In The Galaxy)"
 aliases:
   - "Episode 10"
 source: "https://starwars.fandom.com/wiki/Episode_10_(Grogu_Cutest_In_The_Galaxy)"
-revision: 15909216
-archived: 2026-12-25
+revision: 15912718
+archived: 2026-12-29
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"

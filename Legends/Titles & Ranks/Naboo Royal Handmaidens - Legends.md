@@ -3,8 +3,8 @@ title: "Naboo Royal Handmaidens/Legends"
 aliases:
   - "Naboo Royal Handmaidens/Legends"
 source: "https://starwars.fandom.com/wiki/Naboo_Royal_Handmaidens/Legends"
-revision: 15895775
-archived: 2026-12-21
+revision: 15912398
+archived: 2026-12-29
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Security occupations]]"
@@ -35,15 +35,15 @@ The handmaidens cultivated an air of being harmless and demure, and publicly wer
 
 ## History
 
+![Two of Kylantha's handmaidens|180](https://static.wikia.nocookie.net/starwars/images/2/27/Royal_Handmaidens.jpg/revision/latest/scale-to-width-down/800)
+
+Two of Kylantha's handmaidens
+
 A [[Queen - Legends|queen]] who reigned long before the [[Invasion of Naboo - Legends|Invasion of Naboo]] began the custom for [[Naboo - Legends|Naboo]] [[Monarchy - Legends|monarchs]] to have an entourage of handmaidens to ensure their safety.[^FF-4-3] The handmaidens were drawn from the Order of Sanctuary, a secret society of warriors that had pledged their service to the queen.[^RPG-Core-2] During the reign of Queen [[Padmé Amidala - Legends|Padmé Amidala]], the handmaidens bore a striking resemblance to their mistress. They were highly trained in order to act as [[Bodyguard - Legends|bodyguards]], decoys, and confidantes to the queen,[^TCVD-4] roles devised by [[Captain - Legends|Captain]] [[Quarsh Panaka - Legends|Panaka]].[^QID-1] Queens [[Jamillia - Legends|Jamillia]][^AOTC-5] and [[Kylantha]] were also known to employ handmaidens.[^Threat-of-the-Conqueror-6]
 
 As queen, Amidala's handmaidens were [[Sabé - Legends|Sabé]], [[Eirtaé - Legends|Eirtaé]], [[Rabé - Legends|Rabé]], [[Saché - Legends|Saché]], [[Yané - Legends|Yané]],[^TPM-7] [[Fé]],[^DB-F--8] and [[Dané]].[^Invasion-of-Theed-9] After she became a [[Senator - Legends|Senator]], her handmaidens were [[Cordé - Legends|Cordé]], [[Dormé - Legends|Dormé]], [[Versé - Legends|Versé]],[^AOTC-5] [[Teckla Minnau - Legends|Teckla Minnau]],[^Pursuit-of-Peace-10] [[Moteé - Legends|Moteé]],[^DB-Mote--11] and [[Ellé - Legends|Ellé]],[^DB-Ell--12] with Sabé and Eirtaé serving again.[^In-Triplicate-13] Other handmaidens of Amidala included [[Hollé - Legends|Hollé]], [[Miré - Legends|Miré]], and [[Umé - Legends|Umé]].[^LTTQ-14] Queen Kylantha's handmaidens included [[Altah]][^SWG-TE-15] and [[Jaanie]].[^SWG-BN-16]
 
 ## Behind the scenes
-
-![Two of Kylantha's handmaidens|180](https://static.wikia.nocookie.net/starwars/images/2/27/Royal_Handmaidens.jpg/revision/latest/scale-to-width-down/800)
-
-Two of Kylantha's handmaidens
 
 Originally and according to the obsolete [[StarWars.com]] [[Databank (original)|Databank]], Teckla Minnau survived the [[Clone Wars - Legends|Clone Wars]] and returned to [[Naboo - Legends|Naboo]], where she eventually [[Marriage - Legends|married]] a [[Teckla Minnau's spouse|writer]] and became a handmaiden to Queen Kylantha.[^DB-Teckla-17] However, her fate was changed in [[2014]] by "[[An Old Friend]]," an episode of *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*, which established that she [[Death - Legends|died]] around [[20 BBY - Legends|20 BBY]] on the [[Planet - Legends|planet]] [[Scipio - Legends|Scipio]].[^An-Old-Friend-18]
 
