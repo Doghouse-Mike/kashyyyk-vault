@@ -3,8 +3,8 @@ title: "Star Wars: The High Republic Adventures — Pathfinders (trade paperback
 aliases:
   - "Star Wars: The High Republic Adventures — Pathfinders (trade paperback)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_—_Pathfinders_(trade_paperback)"
-revision: 15907017
-archived: 2026-12-25
+revision: 15913661
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -74,7 +74,7 @@ Solicitation cover
 ## Notes and references
 
 [^PRH-1]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders](https://www.prhcomics.com/book/?isbn=9781506751528) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20260326053029/https://www.prhcomics.com/book/?isbn=9781506751528))
-[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the [[Star Wars comic books|comic book]] miniseries must occur around [[362 BBY]].
 
 ## External links
 

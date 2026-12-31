@@ -1,8 +1,8 @@
 ---
 title: "Baji"
 source: "https://starwars.fandom.com/wiki/Baji"
-revision: 15705476
-archived: 2026-12-02
+revision: 15913061
+archived: 2026-12-31
 categories:
   - "[[Category - Healers and doctors]]"
   - "[[Category - Ho'Din]]"
@@ -56,9 +56,10 @@ The next day, desiring to learn more about healing agents, he visited the planet
 
 ## Sources
 
+- *[[A Guide to the Star Wars Universe, Second Edition, Revised and Expanded]]*
 - *[[The Essential Guide to Characters]]*
-- *[[The Secrets of Star Wars - Shadows of the Empire|The Secrets of Star Wars: Shadows of the Empire]]*
 - *[[Star Wars Encyclopedia]]*
+- *[[A Guide to the Star Wars Universe, Third Edition, Revised and Expanded]]*
 - [[The Essential Guide to Alien Species (real-world book)|*The Essential Guide to Alien Species*]]
 - *[[Ultimate Alien Anthology]]*
 - *[[The Complete Star Wars Encyclopedia]]*

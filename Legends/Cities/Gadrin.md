@@ -1,8 +1,8 @@
 ---
 title: "Gadrin"
 source: "https://starwars.fandom.com/wiki/Gadrin"
-revision: 15676432
-archived: 2026-12-02
+revision: 15913037
+archived: 2026-12-31
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Cularin locations]]"
@@ -67,7 +67,7 @@ Later in 31 BBY, the system's [[Crime lord - Legends|crime lord]] [[Nirama]] rec
 
 ## Appearances
 
-- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[An Uneasy Peace]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

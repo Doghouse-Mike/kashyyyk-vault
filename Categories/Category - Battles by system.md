@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (158)
+## Pages in this category (159)
 
 - [[Category - Battles in Jaga's Cluster|Category:Battles in Jaga's Cluster]]
 - [[Category - Battles in the Aakaash system|Category:Battles in the Aakaash system]]
@@ -79,6 +79,7 @@ In other languages
 - [[Category - Battles in the Dromund system|Category:Battles in the Dromund system]]
 - [[Category - Battles in the Dubrillion system|Category:Battles in the Dubrillion system]]
 - [[Category - Battles in the Eiram system|Category:Battles in the Eiram system]]
+- [[Category - Battles in the Elliirad system|Category:Battles in the Elliirad system]]
 - [[Category - Battles in the Empress Teta system|Category:Battles in the Empress Teta system]]
 - [[Category - Battles in the Endor system|Category:Battles in the Endor system]]
 - [[Category - Battles in the Eva-T system|Category:Battles in the Eva-T system]]

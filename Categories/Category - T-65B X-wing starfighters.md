@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (17)
+## Pages in this category (18)
 
 - [[AA-589 - Legends|AA-589/Legends]]
 - [[Bail Jumper]]
@@ -34,6 +34,7 @@ In other languages
 - [[Red Squadron 4]]
 - [[Red Squadron 7]]
 - [[Seeker Cub]]
+- [[Ward's X-wing]]
 - [[Wedge Antilles' X-wing]]
 - [[X-322]]
 - [[Yellow-4]]

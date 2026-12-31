@@ -3,8 +3,8 @@ title: "Phasma"
 aliases:
   - "Captain Phasma"
 source: "https://starwars.fandom.com/wiki/Phasma"
-revision: 15911287
-archived: 2026-12-29
+revision: 15913300
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captains]]"
@@ -862,6 +862,7 @@ In an interview conducted with [[J.J. Abrams]] regarding *The Rise of Skywalker*
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [[LEGO Kids Memory Game]]
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 - [Strap in Starfighter, Star Wars is Taking Over in Fortnite: GALACTIC BATTLE!](https://www.fortnite.com/news/strap-in-starfighter-star-wars-is-taking-over-in-fortnite-galactic-battle) on *[[Fortnite]]*'s [official website](https://www.fortnite.com) ([backup link](https://web.archive.org/web/20250501145525/https://www.fortnite.com/news/strap-in-starfighter-star-wars-is-taking-over-in-fortnite-galactic-battle))

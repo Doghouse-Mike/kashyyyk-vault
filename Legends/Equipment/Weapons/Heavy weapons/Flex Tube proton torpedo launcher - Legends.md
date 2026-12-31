@@ -4,8 +4,8 @@ aliases:
   - "Flex Tube proton torpedo launcher/Legends"
   - "Flex tube proton torpedo launcher"
 source: "https://starwars.fandom.com/wiki/Flex_Tube_proton_torpedo_launcher/Legends"
-revision: 15767117
-archived: 2026-12-02
+revision: 15913322
+archived: 2026-12-31
 categories:
   - "[[Category - Arakyd Industries products]]"
   - "[[Category - Legends articles]]"
@@ -14,6 +14,7 @@ counterpart: "[[Flex Tube proton torpedo launcher]]"
 type: "Proton torpedo launcher"
 manufacturer:
   - "[[Arakyd Industries - Legends]]"
+cost: "9,000 credits"
 continuity: "Legends"
 kind: "Weapons"
 weapon_class: "Heavy weapons"
@@ -28,6 +29,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Arakyd Industries - Legends\|Arakyd Industries]][^SWS-1] |
 > | Type | [[Proton torpedo launcher - Legends\|Proton torpedo launcher]][^SWS-1] |
+> | Cost | 9,000 [[Galactic Credit Standard - Legends\|credits]][^FDCR-2] |
 
 The **Flex Tube proton torpedo launcher** was a model of [[Proton torpedo launcher - Legends|proton torpedo launcher]] manufactured by [[Arakyd Industries - Legends|Arakyd Industries]]. A pair of the launchers were installed on [[Koensayr Manufacturing - Legends|Koensayr Manufacturing]] [[BTL Y-wing starfighter - Legends|BTL Y-wing starfighter]]. Located beneath the [[Cockpit - Legends|cockpit]], the launchers were concealed by [[Armor - Legends|armored]] doors that slid open once the [[Pilot - Legends|pilot]] or [[Weapons officer - Legends|weapons officer]] activated them. The launchers were fed from a central magazine, allowing either launcher to fire all eight loaded [[Proton torpedo - Legends|proton torpedoes]].[^SWS-1]
 
@@ -59,6 +61,7 @@ The Flex Tube launcher was notable for its ability to fire a wide variety of ord
 ## Notes and references
 
 [^SWS-1]: *[[The Star Wars Sourcebook]]*
+[^FDCR-2]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 In other languages
 

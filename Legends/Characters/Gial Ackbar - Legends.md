@@ -4,8 +4,8 @@ aliases:
   - "Gial Ackbar/Legends"
   - "Admiral Ackbar/Legends"
 source: "https://starwars.fandom.com/wiki/Gial_Ackbar/Legends"
-revision: 15888022
-archived: 2026-12-21
+revision: 15914296
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Fleet admirals]]"
   - "[[Category - Alliance High Command personnel]]"
@@ -40,7 +40,7 @@ tags:
 > | **Biographical information** | |
 > | Homeworld | [[Dac - Legends\|Dac]][^NEGC-1] |
 > | Born | By [[41 BBY - Legends\|41 BBY]][^Birth-2] |
-> | Died | [[29 ABY - Legends\|29 ABY]],[^ERC-3] Mon Calamari[^TUF-4] |
+> | Died | [[29 ABY - Legends\|29 ABY]],[^ERC-3] Dac[^TUF-4] |
 > | **Descriptive information** | |
 > | Species | [[Mon Calamari - Legends\|Mon Calamari]][^NEGC-1] |
 > | Gender | [[Gender - Legends\|Male]][^NEGC-1] |

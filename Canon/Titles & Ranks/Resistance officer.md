@@ -1,8 +1,8 @@
 ---
 title: "Resistance officer"
 source: "https://starwars.fandom.com/wiki/Resistance_officer"
-revision: 15880966
-archived: 2026-12-03
+revision: 15913868
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Resistance military specializations]]"
@@ -42,6 +42,9 @@ Officers wore [[Resistance rank badge|Resistance rank badges]] on their left che
    *[[LEGO Star Wars - The Resistance Rises|LEGO Star Wars: The Resistance Rises]]* — "[[Poe to the Rescue]]"
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
 - *[[Star Wars - Puzzle Droids|Star Wars: Puzzle Droids]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* — "[[What Goes Up... (episode)|What Goes Up...]]"
@@ -90,4 +93,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%AC%E3%82%B8%E3%82%B9%E3%82%BF%E3%83%B3%E3%82%B9%E8%BB%8D%E5%B0%86%E6%A0%A1)
 
 - Related categories:
-- Resistance Military officers
+- [[Category - Resistance Military officers|Resistance Military officers]]

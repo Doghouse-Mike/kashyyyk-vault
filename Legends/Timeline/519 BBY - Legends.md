@@ -3,8 +3,8 @@ title: "519 BBY/Legends"
 aliases:
   - "519 BBY/Legends"
 source: "https://starwars.fandom.com/wiki/519_BBY/Legends"
-revision: 15912454
-archived: 2026-12-29
+revision: 15913748
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Great Peace of the Republic era]]"
@@ -38,6 +38,9 @@ tags:
 
    "[[Aliens of Episode III]]" — [[Star Wars Insider 90|*Star Wars Insider* 90]] (reprinted in [[Star Wars - Aliens, Creatures, and Droids|Aliens, Creatures, and Droids]])
 - [*The Clone Wars* Web Enhancement 1: Polis Massan](https://web.archive.org/web/20100117165352/http://www.wizards.com/default.asp?x=starwars/article/CWenhancement1) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/article/CWenhancement1) is defunct)
+- ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
+
+   [Polis Massa](https://web.archive.org/web/20100203090618/http://starwars.com/databank/location/polismassa/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/location/polismassa/index.html) is defunct)
 - ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800)
 
    [Polis Massan](https://web.archive.org/web/20100316192439/http://starwars.com/databank/species/polismassan/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/species/polismassan/index.html) is defunct)

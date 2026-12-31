@@ -1,8 +1,8 @@
 ---
 title: "Delriss system"
 source: "https://starwars.fandom.com/wiki/Delriss_system"
-revision: 15909097
-archived: 2026-12-25
+revision: 15913400
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dentari sector locations]]"

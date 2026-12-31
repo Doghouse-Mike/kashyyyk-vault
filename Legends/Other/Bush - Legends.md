@@ -4,8 +4,8 @@ aliases:
   - "Bush/Legends"
   - "Shrub"
 source: "https://starwars.fandom.com/wiki/Bush/Legends"
-revision: 15796532
-archived: 2026-12-02
+revision: 15913015
+archived: 2026-12-31
 categories:
   - "[[Category - Botanical classifications]]"
   - "[[Category - Legends articles]]"
@@ -29,6 +29,7 @@ A **bush** was a type of woody shrub, distinguishable from a [[Tree - Legends|tr
 - *[[Star Wars - The Old Republic - Galactic Strongholds|Star Wars: The Old Republic: Galactic Strongholds]]*
 - *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 - *[[Jedi Apprentice - The Uncertain Path|Jedi Apprentice: The Uncertain Path]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[Jedi Quest - The Changing of the Guard|Jedi Quest: The Changing of the Guard]]*
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - "[[Triple Cross]]" — *[[Supernova (sourcebook)|Supernova]]* (as shrub)
@@ -67,4 +68,4 @@ A **bush** was a type of woody shrub, distinguishable from a [[Tree - Legends|tr
 - [Bush](https://en.wikipedia.org/wiki/Shrub) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Bushes
+- [[Category - Bushes|Bushes]]

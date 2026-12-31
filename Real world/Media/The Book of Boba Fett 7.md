@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 7"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_7"
-revision: 15912255
-archived: 2026-12-29
+revision: 15913616
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -84,17 +84,17 @@ Solicit variant cover by Rod Reis
 
 Characters
 
-| - [[Cad Bane]] (Variant cover only)[^Solicit-3] - [[Din Djarin]][^Solicit-3] - [[Boba Fett]][^Solicit-3] - [[Boba's rancor]][^Solicit-3] - [[Din Grogu\|Grogu]][^Solicit-3] |
+| - [[Cad Bane]] - [[Din Djarin]] - [[Boba Fett]] - [[Boba's rancor]] - [[Din Grogu\|Grogu]] |
 | --- |
 
 Organisms
 
-| - [[Rancor]][^Solicit-3] |
+| - [[Rancor]] |
 | --- |
 
 Events
 
-| - [[New Republic Era]][^Solicit-3] |
+| - [[New Republic Era]] |
 | --- |
 
 Locations
@@ -111,7 +111,6 @@ Miscellanea
 
 [^Marvel-1]: [Star Wars: The Book Of Boba Fett (2026) #7](https://www.marvel.com/comics/issue/107535/star_wars_the_book_of_boba_fett_2026_7) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261122142822/https://www.marvel.com/comics/issue/107535/star_wars_the_book_of_boba_fett_2026_7))
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the present [[Standard day|day]] events of *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* to [[9 ABY]]. As *The Book of Boba Fett* 7 is an adaptation of *The Book of Boba Fett*, it must take place in the same [[Standard year|year]].
-[^Solicit-3]: [Full December 2026 Marvel Comics solicitations: New Jessica Jones and Miracleman surprises](https://aiptcomics.com/2026/09/24/full-december-2026-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20260925042736/https://aiptcomics.com/2026/09/24/full-december-2026-marvel-comics-solicitations/))
 
 ## External links
 

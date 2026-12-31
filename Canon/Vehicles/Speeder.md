@@ -3,8 +3,8 @@ title: "Speeder"
 aliases:
   - "Speeders"
 source: "https://starwars.fandom.com/wiki/Speeder"
-revision: 15910135
-archived: 2026-12-27
+revision: 15913901
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft types]]"
@@ -30,6 +30,9 @@ tags:
 ### Non-canon appearances
 
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Maker of Zoh]]"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Luke's First Test]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[Reindeer Walker]]"
 - *[[The LEGO Star Wars Holiday Special]]*
 - "[[Even a Mandalorian Needs Help]]" — *[[Hasbro Star Wars Mission Fleet]]*

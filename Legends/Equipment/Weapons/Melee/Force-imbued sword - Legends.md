@@ -5,8 +5,8 @@ aliases:
   - "Force-imbued blade"
   - "Jedi katana"
 source: "https://starwars.fandom.com/wiki/Force-imbued_sword/Legends"
-revision: 15791741
-archived: 2026-12-02
+revision: 15913424
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Swords]]"
@@ -77,7 +77,7 @@ Initially, the [[Je'daii]] used [[Vur Tepe]][^NoP-1] to imbue swords with the Fo
 
 An initiate would select a bar of high-carbon metal and would hammer the bar into a blade; as it was forged, [[The Force - Legends|the Force]] was channeled into the blade, altering the molecular structure of the metal into a reinforced lattice. This lattice both hardened the blade and sharpened the edge, as well as prepared the blade for the next step.[^TEGW-3]
 
-Once the blade was forged, an initiate would place a [[Crystal - Legends|crystal]] into the hilt of the blade, and then would marry the lattices of the crystal and the blade together - this was accomplished by submerging oneself deep into the Force, and then [[Meditation - Legends|meditating]] on the blade and crystal until blade, crystal, and smith became as one. Once the lattices were married, the wielder would channel energy through the crystal and into the blade until it began to glow with a nimbus of energy, signifying that the blade had been permanently infused with the Force.[^TEGW-3]
+Once the blade was forged, an initiate would place a [[Crystal - Legends|crystal]] into the hilt of the sword, and then would marry the lattices of the crystal and the blade together - this was accomplished by submerging oneself deep into the Force, and then [[Meditation - Legends|meditating]] on the blade and crystal until blade, crystal, and smith became as one. Once the lattices were married, the wielder would channel energy through the crystal and into the blade until it began to glow with a nimbus of energy, signifying that the blade had been permanently infused with the Force.[^TEGW-3]
 
 The forging process was both physically and mentally taxing. Smiths ran the risk of shattering the blade, crystal, or both when channeling energy - whether due to imperfections in the lattices, or due to their inadequate skill.[^TEGW-3]
 

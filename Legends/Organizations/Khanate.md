@@ -1,11 +1,11 @@
 ---
 title: "Khanate"
 source: "https://starwars.fandom.com/wiki/Khanate"
-revision: 14734608
-archived: 2026-12-02
+revision: 15913081
+archived: 2026-12-31
 categories:
+  - "[[Category - Kolkpravis organizational military units]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
 kind: "Organizations"
 tags:

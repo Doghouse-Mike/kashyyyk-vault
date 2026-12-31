@@ -4,8 +4,8 @@ aliases:
   - "Resistance base (D'Qar)"
   - "Resistance headquarters"
 source: "https://starwars.fandom.com/wiki/Resistance_base"
-revision: 15818275
-archived: 2026-12-03
+revision: 15913866
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance to Restore the Republic military bases]]"
   - "[[Category - Canon articles]]"
@@ -91,6 +91,9 @@ The scene shown was filmed at the GAMA (GLCM Alert and Maintenance Area) Site bu
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
 - *[[Fortnite Battle Royale]]* in *[[Fortnite]]*
 - *[[LEGO Star Wars - Rebel Princess|LEGO Star Wars: Rebel Princess]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* — "[[The Droid Rescue Gambit]]"

@@ -14,8 +14,8 @@ aliases:
   - "Senate of the Old Republic"
   - "The galactic senate"
 source: "https://starwars.fandom.com/wiki/Galactic_Senate/Legends"
-revision: 15911864
-archived: 2026-12-29
+revision: 15913150
+archived: 2026-12-31
 categories:
   - "[[Category - Galactic Republic organizations]]"
   - "[[Category - Legends articles]]"
@@ -74,7 +74,7 @@ The Senate's role changed somewhat over the centuries. As of the [[Old Sith Wars
 
 The Galactic Senate undergoes many changes after the Old Sith Wars. Senatorial priorities shift toward greater emphasis on commerce and interstellar trade, reflected in the Commercial Protectorate Acts. This period marks the beginning of the so-called “age of the staffer,” as Senators increasingly rely on expanding entourages of educated aides to manage administrative duties and interactions with corporate lobbyists.[^Knights-of-the-Old-Republic-Campaign-Guide-7]
 
-At the outbreak of the Great Galactic War, the sudden Sith onslaught caused widespread panic within the Senate. With Republic military forces stretched too thin to defend every world, sessions descended into hostility as delegates resorted to bribery and political pressure to secure protection for their own sectors. Although allegations of corruption severely damaged the Senate's reputation and delayed a coordinated response, after the war the assembly refocused on its duties under the guidance of Supreme Chancellor Dorian Janarus.[^0-8]
+With the outbreak of the [[Great Galactic War]] in [[3681 BBY]], the sudden Sith onslaught caused widespread panic within the Senate. With Republic military forces stretched too thin to defend every world, sessions descended into hostility as delegates resorted to bribery and political pressure to secure protection for their own sectors. Although allegations of corruption severely damaged the Senate's reputation and delayed a coordinated response, after the war the assembly refocused on its duties under the guidance of Supreme Chancellor [[Dorian Janarus]].[^0-8]
 
 The terrorist organization known as [[The Flail]] attempted to overthrow the Senate in [[33 BBY - Legends|33 BBY]], accusing it of corruption; but Chancellor [[Finis Valorum - Legends|Finis Valorum's]] forces disbanded The Flail.[^SOC-9]
 

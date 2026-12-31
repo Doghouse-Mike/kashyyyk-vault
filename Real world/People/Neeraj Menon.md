@@ -1,8 +1,8 @@
 ---
 title: "Neeraj Menon"
 source: "https://starwars.fandom.com/wiki/Neeraj_Menon"
-revision: 14236393
-archived: 2026-12-02
+revision: 15914147
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -29,3 +29,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Neeraj_Menon)
+- [français](https://starwars.fandom.com/fr/wiki/Neeraj_Menon)

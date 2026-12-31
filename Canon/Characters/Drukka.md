@@ -1,14 +1,14 @@
 ---
 title: "Drukka"
 source: "https://starwars.fandom.com/wiki/Drukka"
-revision: 15906981
-archived: 2026-12-25
+revision: 15913574
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Desilijic kajidic]]"
   - "[[Category - Hutts]]"
-  - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with he - him pronouns]]"
+  - "[[Category - Males]]"
 skin_color:
   - "Green and tan"
 continuity: "Canon"
@@ -23,6 +23,7 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Hutt]][^Race-for-Jabba-s-Bounty-1] |
+> | Gender | [[Gender\|Male]][^Race-for-Jabba-s-Bounty-1] |
 > | Pronouns | He/him[^Race-for-Jabba-s-Bounty-1] |
 > | Eye color | [[Color\|Orange]][^Race-for-Jabba-s-Bounty-1] |
 > | Skin color | Green and tan[^Race-for-Jabba-s-Bounty-1] |

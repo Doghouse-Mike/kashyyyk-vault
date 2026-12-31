@@ -16,8 +16,8 @@ aliases:
   - "Najack Ell"
   - "Yedi Jacen"
 source: "https://starwars.fandom.com/wiki/Darth_Caedus"
-revision: 15805388
-archived: 2026-12-02
+revision: 15914112
+archived: 2026-12-31
 categories:
   - "[[Category - Coruscanti]]"
   - "[[Category - Dark Lords of the Sith]]"
@@ -82,7 +82,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[New Jedi Order]][^The-Golden-Globe-11]<br>• [[Myrkr strike team]][^Star-by-Star-12]<br>• [[New Republic - Legends\|New Republic]][^Destiny-s-Way-13]<br>• [[Galactic Federation of Free Alliances]][^Bloodlines-14]<br>• [[Galactic Alliance Guard]][^Bloodlines-14]<br>• [[Office of the Chief of State]][^Sacrifice-15]<br>• [[Lumiya's Sith]][^Betrayal-16] |
 > | Masters | • [[Luke Skywalker - Legends\|Luke Skywalker]] ([[Jedi Master - Legends\|Jedi Master]])[^The-Crystal-17]<br>• [[Vergere]] (informal Master)[^Traitor-18]<br>• [[Tadar'Ro]] (Aing-Tii Master)[^Omen-19]<br>• [[Koro Ziil]] (Baran Do Master)[^Outcast-20]<br>• [[Akanah Norand Goss Pell]] (fallanassi Master)[^The-Joiner-King-21]<br>• [[Lumiya]] (Sith Master)[^Betrayal-16] |
-> | Apprentices | • [[Ben Skywalker]] (informal Jedi apprentice)[^The-Unseen-Queen-22]<br>• [[Tahiri Veila]] (Sith apprentice)[^Revelation-23] |
+> | Apprentices | • [[Ben Skywalker]] (informal Jedi apprentice)[^The-Unseen-Queen-22]<br>• [[Tahiri Veila]] (Sith apprentice)[^Revelation-23]<br>• [[Nelani Dinn]] (Informally in [[Lightsaber combat - Legends\|lightsaber combat]])[^Betrayal-16] |
 
 > "*Whatever Jacen has become, he was a hero once. Jacen Solo saved the galaxy.*"
 >

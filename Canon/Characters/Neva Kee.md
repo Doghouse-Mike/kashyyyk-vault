@@ -1,8 +1,8 @@
 ---
 title: "Neva Kee"
 source: "https://starwars.fandom.com/wiki/Neva_Kee"
-revision: 15759027
-archived: 2026-12-02
+revision: 15913270
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Males]]"
@@ -82,6 +82,10 @@ In the revised [[Star Wars - Episode I The Beginning|rough draft]] of the script
 - *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]*
 - [[Star Wars Inside Intel|*Star Wars* Inside Intel: Podracing]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-inside-intel-podracing)) ([backup link](https://web.archive.org/web/20220131140446/https://www.starwars.com/news/star-wars-inside-intel-podracing))
 - [[Star Wars - Darth Vader 25 (magazine)|*Star Wars: Darth Vader* 25]] [[Galactic Villains|Galactic Villains: Aurra Sing]]
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

@@ -4,8 +4,8 @@ aliases:
   - "Tales from Wild Space: Majordomo, Major Problems"
   - "Majordomo, Major Problems"
 source: "https://starwars.fandom.com/wiki/Tales_from_Wild_Space:_Majordomo,_Major_Problems"
-revision: 15461813
-archived: 2026-12-03
+revision: 15913790
+archived: 2026-12-31
 categories:
   - "[[Category - 2019 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -104,7 +104,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]] (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Landspeeder]] (In flashback(s))       - [[X-34 landspeeder]] (In flashback(s))     - [[Speeder bike]] (In flashback(s))       - [[Undicur-class jumpspeeder\|*Undicur*-class jumspeeder]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Starship]]   - [[Scout ship]]     - *[[Star Herald]]* |
+| - [[Repulsorcraft]] (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Landspeeder]] (In flashback(s))       - [[X-34 landspeeder]] (In flashback(s))     - [[Speeder bike]] (In flashback(s))       - [[Undicur-class jumpspeeder\|*Undicur*-class jumspeeder]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57 sail barge]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Starship]]   - [[Scout ship]]     - *[[Star Herald]]* |
 | --- |
 
 Weapons and technology

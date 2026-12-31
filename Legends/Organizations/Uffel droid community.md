@@ -1,8 +1,8 @@
 ---
 title: "Uffel droid community"
 source: "https://starwars.fandom.com/wiki/Uffel_droid_community"
-revision: 15005640
-archived: 2026-12-03
+revision: 15913969
+archived: 2026-12-31
 categories:
   - "[[Category - Expansion Region organizations]]"
   - "[[Category - Legends articles]]"
@@ -34,12 +34,13 @@ During the [[Yuuzhan Vong War]], the anti-mechanical [[Red Knights of Life]] [[A
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[Broken Orbits - Something Uffel|Broken Orbits: Something Uffel]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[Inside-out - Uffel's Prisoners|Inside-out: Uffel's Prisoners]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 ## Sources
 
-- *[[Living Force Campaign Guide]]* (First mentioned)
+- *[[Living Force Campaign Guide]]*
 - [No Droids for You!](https://web.archive.org/web/20021001232147/http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010927a_uffel&c=swlfc) on [[Wizards.com]]  ([original site](http://www.wizards.com/rpga/livingforce/article.asp?x=lf/swlf20010927a_uffel&c=swlfc) is defunct)
 - [[Droids, Technology and the Force - A Clash of Phenomena (article)|Droids, Technology and the Force: A Clash of Phenomena]] on [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] ([article](http://www.starwars.com/hyperspace/member/insideronline/81/indexp7.html)) (content obsolete and backup link not available) (Indirect mention only)
 

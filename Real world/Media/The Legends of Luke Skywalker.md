@@ -3,8 +3,8 @@ title: "The Legends of Luke Skywalker"
 aliases:
   - "Legends of Luke Skywalker"
 source: "https://starwars.fandom.com/wiki/The_Legends_of_Luke_Skywalker"
-revision: 15589095
-archived: 2026-12-03
+revision: 15913777
+archived: 2026-12-31
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -136,7 +136,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Escape pod]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Space station]]   - [[Battle station]] (Mentioned only)     - [[Death Star]] (Mentioned only)       - [[DS-2 Death Star II Mobile Battle Station]] (Indirect mention only)       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]] (Mentioned only)   - [[Gem (space station)\|Gem]] (First appearance) - [[Starship]]   - [[Bomber]] (Wreckage only)   - [[Capital ship]]     - [[Cruiser]]       - [[Star Cruiser]]         - [[MC80 Star Cruiser]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]       - [[Interdictor-class heavy cruiser\|*Interdictor*-class heavy cruiser]] (Wreckage only)   - [[Hospital ship]] (Mentioned only)   - [[Interdictor]] vessel (Wreckage only)   - *[[Millennium Falcon]]* (Mentioned only)   - [[Starfighter]]     - [[A-wing starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]   - [[Transport]]     - *[[Wayward Current]]* (First appearance) - [[T-16 skyhopper]] (Mentioned only) - [[Walker]] (Wreckage only)   - [[AT-series\|All-terrain vehicle]] (Wreckage only)     - [[All Terrain Armored Transport]] (Wreckage only)       - [[All Terrain Armored Transport (Galactic Civil War)]] (Wreckage only) |
+| - [[Escape pod]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Space station]]   - [[Battle station]] (Mentioned only)     - [[Death Star]] (Mentioned only)       - [[DS-2 Death Star II Mobile Battle Station]] (Indirect mention only)       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]] (Mentioned only)   - [[Gem (space station)\|Gem]] (First appearance) - [[Starship]]   - [[Bomber]] (Wreckage only)   - [[Capital ship]]     - [[Cruiser]]       - [[Star Cruiser]]         - [[MC80 Star Cruiser]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]       - [[Interdictor-class heavy cruiser\|*Interdictor*-class heavy cruiser]] (Wreckage only)   - [[Hospital ship]] (Mentioned only)   - [[Interdictor]] vessel (Wreckage only)   - *[[Millennium Falcon]]* (Mentioned only)   - [[Starfighter]]     - [[A-wing starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]   - [[Transport]]     - *[[Wayward Current]]* (First appearance) - [[T-16 skyhopper]] (Mentioned only) - [[Walker]] (Wreckage only)   - [[AT-series\|All-terrain vehicle]] (Wreckage only)     - [[All Terrain Armored Transport]] (Wreckage only)       - [[All Terrain Armored Transport (Galactic Civil War)]] (Wreckage only) |
 | --- |
 
 Weapons and technology

@@ -3,8 +3,8 @@ title: "Jax Pavan's third lightsaber"
 aliases:
   - "Jax Pavan’s third lightsaber"
 source: "https://starwars.fandom.com/wiki/Jax_Pavan's_third_lightsaber"
-revision: 15817889
-archived: 2026-12-02
+revision: 15914284
+archived: 2026-12-31
 categories:
   - "[[Category - Blue-green lightsabers]]"
   - "[[Category - Legends articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Wan Sandage"
 source: "https://starwars.fandom.com/wiki/Wan_Sandage"
-revision: 15822183
-archived: 2026-12-03
+revision: 15913431
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Devlikk]]"
@@ -73,7 +73,7 @@ Concept art of Wan Sandage
 
 Wan Sandage was created for the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]],[^TPM-3] which released on [[May 19]], [[1999]].[^YbY-8] Concept art of Sandage was created by [[Terryl Whitlatch]], who created a colored orthographic diagram of the Devlikk on [[September 9]], [[1996]] and a sketch of Sandage's head and face on [[November 7]] that year. Concept art of different headgear and neckwear for Sandage including goggles and an eyepatch were also created.[^Guide-9] The film's art department crafted a detailed maquette of Sandage with an elaborate paint scheme, but as the character is not seen close-up in the film, [[Industrial Light & Magic]] only created a fairly low-resolution digital model of Sandage to be used in distant shots[^DB-10] were the Devlikk is visible in the cockpit of his vehicle.[^TPM-3]
 
-The name Sandage originally appeared as [[Count]] [[Sandage]] in [[George Lucas]]' [[The Star Wars rough draft|rough]][^Rough-11] and [[The Star Wars first draft|first drafts]][^First-12] of the [[1977]] [[Original trilogy|original trilogy]] film, [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], although the character did not make it into the final version of the film.[^ANH-13] The name Wan Sandage then appears as early as Lucas's revised rough draft of the script for *The Phantom Menace*, which listed his homeworld as [[Umboo]] rather than Ord Radama.[^Guide-9] In the current *[[Star Wars]]* [[Canon|canon]], the name was first used in "Sebulba and Rival Pilots," and article published in the "[[Weapons & Uniforms]]" department of [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection* 17]], a magazine published by [[De Agostini]][^HC17-14] on [[August 24]], [[2016]].[^Date-15] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, Sandage appeared prior to the release of the film in its [[Star Wars - Episode I The Phantom Menace (novelization)|novelization]] by [[Terry Brooks]],[^Novelization-16] which was released on [[May 3]], 1999.[^Insider43-17]
+The name Sandage originally appeared as [[Count]] [[Sandage]] in [[George Lucas]]' [[The Star Wars rough draft|rough]][^Rough-11] and [[The Star Wars first draft|first drafts]][^First-12] of the [[1977]] [[Original trilogy|original trilogy]] film, [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], although the character did not make it into the final version of the film.[^ANH-13] The name Wan Sandage then appears as early as Lucas's revised rough draft of the script for *The Phantom Menace*, which listed his homeworld as [[Umboo]] rather than Ord Radama.[^Guide-9] In the current *[[Star Wars]]* [[Canon|canon]], the name was first used in "Sebulba and Rival Pilots," and article published in the "[[Weapons & Uniforms]]" department of [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection* 17]], a magazine published by [[DeAgostini|De Agostini]][^HC17-14] on [[August 24]], [[2016]].[^Date-15] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, Sandage appeared prior to the release of the film in its [[Star Wars - Episode I The Phantom Menace (novelization)|novelization]] by [[Terry Brooks]],[^Novelization-16] which was released on [[May 3]], 1999.[^Insider43-17]
 
 ## Appearances
 
@@ -98,6 +98,10 @@ The name Sandage originally appeared as [[Count]] [[Sandage]] in [[George Lucas]
 
    "[[The Star Wars Archive|The *Star Wars* Archive]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]]
 
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
+
 ## Notes and references
 
 [^Encyclopedia-1]: "[[The Crisis on Naboo]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
@@ -114,7 +118,7 @@ The name Sandage originally appeared as [[Count]] [[Sandage]] in [[George Lucas]
 [^First-12]: [[The Star Wars first draft|*The Star Wars* first draft]]
 [^ANH-13]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
 [^HC17-14]: [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection*: Anakin Skywalker]] Weapons & Uniforms: Sebulba and Rival Pilots
-[^Date-15]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection* 17]] was published on [[August 24]], [[2016]].
+[^Date-15]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that [[Star Wars Helmet Collection 17|*Star Wars Helmet Collection* 17]] was published on [[August 24]], [[2016]].
 [^Novelization-16]: [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars*: Episode I *The Phantom Menace* novelization]]
 [^Insider43-17]: [[Star Wars Insider 43|*Star Wars Insider* 43]]
 

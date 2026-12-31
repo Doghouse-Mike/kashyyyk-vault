@@ -4,8 +4,8 @@ aliases:
   - "Sarlacc of Carkoon"
   - "The Sarlacc of Carkoon"
 source: "https://starwars.fandom.com/wiki/Almighty_Sarlacc"
-revision: 15799947
-archived: 2026-12-02
+revision: 15913219
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sarlaccs]]"
@@ -81,6 +81,7 @@ Sometime after Fett's escape, he and [[Fennec Shand]] returned to search for [[B
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 
 ## Notes and references

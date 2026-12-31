@@ -9,8 +9,8 @@ aliases:
   - "Mysteries of the sith"
   - "Star Wars Jedi Knight: Mysteries of the Sith"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Jedi_Knight:_Mysteries_of_the_Sith"
-revision: 15904655
-archived: 2026-12-21
+revision: 15913691
+archived: 2026-12-31
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Dark Forces - Jedi Knight games]]"
@@ -105,7 +105,7 @@ Special thanks
 
 Characters
 
-| - [[8t88 - Legends\|8t88]] (Head) - [[Admiral (soldier)\|Admiral]] (Multiplayer only) - [[Droid Eye]] (First appearance) - [[Droid Eye 2]] (First appearance) - [[Boba Fett - Legends\|Boba Fett]] (Bonus level) (Multiplayer only) - [[Mara Jade Skywalker\|Mara Jade]] - [[Ka'Pa]] (First appearance) - [[Kaerobani]] (First appearance) (Multiplayer only) - [[Talon Karrde]] (Mentioned only) - [[Kyle Katarn]] - [[Krugon]] (Multiplayer only) - [[Abron Mar]] (First appearance) - [[Mon Mothma - Legends\|Mon Mothma]] - [[One-Eye]] (Multiplayer only) - [[Rugar]] (Multiplayer only) - [[Santiago]] (Multiplayer only) - [[Luke Skywalker - Legends\|Luke Skywalker]] (Mentioned only) (Playable in bonus level) (Multiplayer only) - [[Takara]] (First mentioned) - [[TK8252]] (First appearance) - [[Unidentified field stormtrooper]] (First appearance) - [[Unidentified New Republic commander]] (First appearance) - [[Unidentified New Republic officer (Altyr V)]] (First appearance) - [[Unidentified New Republic officer (auxiliary generator)]] (First appearance) - [[Anakin Skywalker - Legends\|Darth Vader]] (Multiplayer only) - [[Veamon]] (Multiplayer only) |
+| - [[8t88 - Legends\|8t88]] (Head) - [[Admiral (soldier)\|Admiral]] (Multiplayer only) - [[Droid Eye]] (First appearance) - [[Droid Eye 2]] (First appearance) - [[Boba Fett - Legends\|Boba Fett]] (Bonus level) (Multiplayer only) - [[Mara Jade Skywalker\|Mara Jade]] - [[Ka'Pa]] (First appearance) - [[Kaerobani]] (First appearance) (Multiplayer only) - [[Talon Karrde]] (Mentioned only) - [[Kyle Katarn]] - [[Krugon]] (Multiplayer only) - [[Abron Mar]] (First appearance) - [[Mon Mothma - Legends\|Mon Mothma]] - [[One-Eye]] (Multiplayer only) - [[Rugar]] (Multiplayer only) - [[Santiago]] (Multiplayer only) - [[Luke Skywalker - Legends\|Luke Skywalker]] (Mentioned only) (Playable in bonus level) (Multiplayer only) - [[Takara]] (First mentioned) - [[TK8252]] (First appearance) - [[Unidentified field stormtrooper]] (First appearance) - [[Unidentified New Republic commander]] (First appearance) - [[Unidentified New Republic commander (Corvette)]] (First appearance) - [[Unidentified New Republic officer (Altyr V)]] (First appearance) - [[Unidentified New Republic officer (auxiliary generator)]] (First appearance) - [[Anakin Skywalker - Legends\|Darth Vader]] (Multiplayer only) - [[Veamon]] (Multiplayer only) |
 | --- |
 
 Organisms
@@ -125,7 +125,7 @@ Events
 
 Locations
 
-| - [[Altyr V]] (First appearance)   - [[Altyr V base]] (First appearance)     - [[Communications room]] (First appearance)     - [[Ops]] (First appearance)   - [[Blue Sector (Altyr V)\|Blue Sector]] (First appearance)   - [[Imperial artificial asteroids]] (First appearance) - [[Delta 3]] (Mentioned only) (First appearance)   - [[Delta 3 outpost]] (Mentioned only) (First appearance) - [[Ka'Pa's palace]] (Planet unknown) (First appearance) - [[Katraasii]] (First appearance)   - [[Katraasii Spaceport]] (First appearance)     - [[Katraasii Droid Ballet Studio]] (Easter egg) (First appearance)     - [[Unidentified Katraasii cantina]] (First appearance) - [[Takara's stronghold]] (Planet unknown) (First appearance) - [[Rathalay]]   - [[Kaerobani's base]] (First appearance)   - [[Orbiting Ship Yards]] (First appearance) - [[Dromund Kaas - Legends\|Dromund Kaas]] (First appearance)   - [[Dark Force Temple]] (First appearance)     - [[Catacombs (Dromund Kaas)]] (First appearance)     - [[Dark Tree]] (First appearance) - [[Bespin - Legends\|Bespin]] (Bonus level only)   - [[Cloud City - Legends\|Cloud City]] |
+| - [[Altyr V]] (First appearance)   - [[Altyr V base]] (First appearance)     - [[Communications room]] (First appearance)     - [[Ops]] (First appearance)   - [[Blue Sector (Altyr V)\|Blue Sector]] (First appearance)   - [[Imperial artificial asteroids]] (First appearance) - [[Delta 3]] (Mentioned only) (First appearance)   - [[Delta 3 outpost]] (Mentioned only) (First appearance) - [[Ka'Pa's palace]] (Planet unknown) (First appearance) - [[Katraasii]] (First appearance)   - [[Katraasii Spaceport]] (First appearance)     - [[Katraasii Droid Ballet Studio]] (Easter egg) (First appearance)     - [[Unidentified cantina 1 (Katraasii)]] (First appearance)     - [[Unidentified cantina 2 (Katraasii)]] (First appearance) - [[Takara's stronghold]] (Planet unknown) (First appearance) - [[Rathalay]]   - [[Kaerobani's base]] (First appearance)   - [[Orbiting Ship Yards]] (First appearance) - [[Dromund Kaas - Legends\|Dromund Kaas]] (First appearance)   - [[Dark Force Temple]] (First appearance)     - [[Catacombs (Dromund Kaas)]] (First appearance)     - [[Dark Tree]] (First appearance) - [[Bespin - Legends\|Bespin]] (Bonus level only)   - [[Cloud City - Legends\|Cloud City]] |
 | --- |
 
 Organizations and titles

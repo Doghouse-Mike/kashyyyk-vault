@@ -1,8 +1,8 @@
 ---
 title: "Omiddelon system's star"
 source: "https://starwars.fandom.com/wiki/Omiddelon_system's_star"
-revision: 15911234
-archived: 2026-12-29
+revision: 15913635
+archived: 2026-12-31
 categories:
   - "[[Category - Halla sector locations]]"
   - "[[Category - Legends articles]]"
@@ -44,7 +44,7 @@ Omiddelon III and its star were first mentioned in the [[1994]] [[West End Games
 
 ## Notes and references
 
-[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — based on corresponding data for [[Omiddelon system - Legends|Omiddelon system]]
+[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) — Based on corresponding data for [[Omiddelon system - Legends|Omiddelon system]]
 [^Region-2]: [Essential Atlas Extra: Sectors of the Mid Rim](https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170713024921/https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim)) places the sector in [[The Slice - Legends|the Slice]] as defined by *[[The Essential Atlas]]*
 [^CG-3]: *[[Creatures of the Galaxy]]*
 [^CE-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. II, p. 410 ("Omiddelon III")

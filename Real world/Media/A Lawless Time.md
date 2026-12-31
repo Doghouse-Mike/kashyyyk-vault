@@ -1,8 +1,8 @@
 ---
 title: "A Lawless Time"
 source: "https://starwars.fandom.com/wiki/A_Lawless_Time"
-revision: 15905581
-archived: 2026-12-21
+revision: 15913844
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Star Wars - Unlimited]]"
@@ -129,7 +129,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Podracer]]     - [[9T9-B Wasp\|9T9-B *Wasp*]]     - [[Anakin Skywalker's Podracer]]     - [[Sebulba's Podracer]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]* - [[Sandcrawler]] - [[Starship]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]]         - *[[Intimidator]]*         - *[[Lawbringer]]*         - *[[Persecutor]]*     - *[[Vermillion (Crimson Dawn)\|Vermillion]]*   - [[Corvette]]     - [[CR90 corvette]]       - *[[Tantive IV]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - *[[Millennium Falcon]]*   - [[Patrol ship]]     - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]       - *[[Slave I]]*   - [[Shuttle]]     - [[Cargo shuttle]]       - [[Zeta-class Heavy Cargo Shuttle\|*Zeta*-class Heavy Cargo Shuttle]] (Picture only)   - [[Starfighter]]     - [[B-wing heavy assault starfighter]]       - [[Prototype B6]]     - [[TIE series]]       - [[TIE - d 'Defender' Multi-Role Starfighter\|TIE/d "Defender" Multi-Role Starfighter]]     - [[X-wing starfighter]]     - [[VCX-series auxiliary starfighter]]       - *[[Phantom]]* - [[Train]]   - [[20-T Railcrawler conveyex transport]] |
+| - [[Repulsorcraft]]   - [[Podracer]]     - [[9T9-B Wasp\|9T9-B *Wasp*]]     - [[Anakin Skywalker's Podracer]]     - [[Sebulba's Podracer]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]* - [[Sandcrawler]] - [[Starship]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]]         - *[[Intimidator]]*         - *[[Lawbringer]]*         - *[[Persecutor]]*     - *[[Vermillion (Crimson Dawn)\|Vermillion]]*   - [[Corvette]]     - [[CR90 corvette]]       - *[[Tantive IV]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - *[[Millennium Falcon]]*   - [[Patrol ship]]     - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]       - *[[Slave I]]*   - [[Shuttle]]     - [[Cargo shuttle]]       - [[Zeta-class Heavy Cargo Shuttle\|*Zeta*-class Heavy Cargo Shuttle]] (Picture only)   - [[Starfighter]]     - [[B-wing heavy assault starfighter]]       - [[Prototype B6]]     - [[TIE series]]       - [[TIE - d 'Defender' Multi-Role Starfighter\|TIE/d "Defender" Multi-Role Starfighter]]     - [[X-wing starfighter]]     - [[VCX-series auxiliary starfighter]]       - *[[Phantom]]* - [[Train]]   - [[20-T Railcrawler conveyex transport]] |
 | --- |
 
 Weapons and technology

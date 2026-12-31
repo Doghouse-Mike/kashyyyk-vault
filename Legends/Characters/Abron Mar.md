@@ -1,8 +1,8 @@
 ---
 title: "Abron Mar"
 source: "https://starwars.fandom.com/wiki/Abron_Mar"
-revision: 15904658
-archived: 2026-12-21
+revision: 15913692
+archived: 2026-12-31
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -48,7 +48,7 @@ tags:
 
 One of Abron Mar's favorite cantinas
 
-Abron Mar served as a [[Lieutenant - Legends|lieutenant]] in the [[Takara's organization|criminal organization]] of the [[Crime lord - Legends|crime lord]] [[Takara]].[^MOTS-1] In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] Takara stole a [[Global Communications Transponder]] from his rival, [[Ka'Pa]] the [[Hutt - Legends|Hutt]]. Around the same [[Time - Legends|time]], the [[New Republic - Legends|New Republic]], which needed supplies, sent the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] to [[Mission to negotiate supplies from Ka'Pa the Hutt|negotiate a supply deal]] with Ka'Pa. The Hutt saw an opportunity to recover his stolen property and tasked Jade with retrieving the device from Takara to open trade with the New Republic. The Hutt's agents informed Jade that Mar,[^MOTS-1] Takara's right-hand man,[^Features-3] was the key to reaching [[Takara's stronghold]]. They also told her that he frequented [[Cantina - Legends|cantinas]] at the [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. When Jade landed her [[Starfighter - Legends|starfighter]],[^MOTS-1] the [[Shrike (Alpha-52 starfighter)|*Shrike*]],[^Sith-manual-4] at the [[Spaceport - Legends|spaceport]], Mar was inside a [[Unidentified Katraasii cantina|cantina]], surrounded by [[Gran - Legends|Gran]] and [[Weequay - Legends|Weequay]] [[Bodyguard - Legends|bodyguards]]. Jade located the [[Hangar - Legends|hangar]] where Mar had parked his personal [[Starship - Legends|ship]],[^MOTS-1] an [[Abron Mar's R-41 Starchaser|R-41 Starchaser]],[^Sith-manual-4] and sealed its door, blocking Mar's primary escape route.[^MOTS-1]
+Abron Mar served as a [[Lieutenant - Legends|lieutenant]] in the [[Takara's organization|criminal organization]] of the [[Crime lord - Legends|crime lord]] [[Takara]].[^MOTS-1] In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] Takara stole a [[Global Communications Transponder]] from his rival, [[Ka'Pa]] the [[Hutt - Legends|Hutt]]. Around the same [[Time - Legends|time]], the [[New Republic - Legends|New Republic]], which needed supplies, sent the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] to [[Mission to negotiate supplies from Ka'Pa the Hutt|negotiate a supply deal]] with Ka'Pa. The Hutt saw an opportunity to recover his stolen property and tasked Jade with retrieving the device from Takara to open trade with the New Republic. The Hutt's agents informed Jade that Mar,[^MOTS-1] Takara's right-hand man,[^Features-3] was the key to reaching [[Takara's stronghold]]. They also told her that he frequented [[Cantina - Legends|cantinas]] at the [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. When Jade landed her [[Starfighter - Legends|starfighter]],[^MOTS-1] the [[Shrike (Alpha-52 starfighter)|*Shrike*]],[^Sith-manual-4] at the [[Spaceport - Legends|spaceport]], Mar was inside a [[Unidentified cantina 1 (Katraasii)|cantina]], surrounded by [[Gran - Legends|Gran]] and [[Weequay - Legends|Weequay]] [[Bodyguard - Legends|bodyguards]]. Jade located the [[Hangar - Legends|hangar]] where Mar had parked his personal [[Starship - Legends|ship]],[^MOTS-1] an [[Abron Mar's R-41 Starchaser|R-41 Starchaser]],[^Sith-manual-4] and sealed its door, blocking Mar's primary escape route.[^MOTS-1]
 
 ![Abron Mar, after capturing Mara Jade|200](https://static.wikia.nocookie.net/starwars/images/7/74/Abron_Mar_and_goons.png/revision/latest/scale-to-width-down/800)
 

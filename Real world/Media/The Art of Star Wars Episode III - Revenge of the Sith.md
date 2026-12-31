@@ -5,10 +5,11 @@ aliases:
   - "Art of Star Wars Episode III: Revenge of the Sith"
   - "The Art of Star Wars, Episode III - Revenge of the Sith"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Episode_III:_Revenge_of_the_Sith"
-revision: 15898708
-archived: 2026-12-21
+revision: 15914270
+archived: 2026-12-31
 categories:
   - "[[Category - 2005 releases]]"
+  - "[[Category - Citation template usages with invalid parameter arguments]]"
   - "[[Category - Legends art books]]"
   - "[[Category - Legends media]]"
 weight: "2.8 pounds"
@@ -125,6 +126,35 @@ Miscellanea
 
 | - [[Bas-relief sculpture]] - [[Chair of Office - Legends\|Chair of Office]] - [[Ossic architecture - Legends\|Ossic architecture]] architecture - [[Squid Lake]] |
 | --- |
+
+### Out-of-universe appearances
+
+**By type** 
+
+| People | Locations | Organizations | Media | Miscellanea |
+| --- | --- | --- | --- | --- |
+
+People
+
+| - [[Charles Alleneck]] - Kristen Anderson - [[Robert E. Barnes]] - [[Jean-Paul Beaulieu]] - Scott Benza - [[Don Bies]] - [[Trisha Biggar]] - [[Colette Birrell]] - [[Gavin Bocquet]] - John Berg - [[Phil Brotherton]] - [[Mark Buck]] - Tippy Bushkin - [[Ben Burtt]] - [[Silas Carson]] - Scott Carter - Christy Castellano - [[Andrew Chan]] - [[Pamela Choy\|Pam Choy]] - [[Ryan Church]] - [[Rob Coleman]] - Matt Connors - [[Ivo Coveney]] - [[David Craig]] - [[Stian Dahlslett]] - Virginie d'Annoville - [[Fay David]] - [[Fon Davis]] - [[John Duncan]] - Stephen Dupuis - [[Yanick Dusseault]] - [[Dave Elsey]] - Sandra Faltin - [[T.J. Frame]] - [[Warren Fu]] - Amy Gary - Willi Geiger - [[Brian Gernand]] - [[John Goodson]] - [[Ian Gracie]] - [[Roger Guyett]] - Greg Hajdu - [[Nelson Hall]] - [[Jonathan Harb]] - [[Tim Harrington]] - [[Phil Harvey]] - [[Neil Herzinger]] - Luke Hinksman - [[Rebecca Hunt]] - [[Grant Imahara]] - [[Alex Jaeger]] - [[Joe Johnston]] - [[Paul Kavanagh\|Paul Kavanaugh]] | - [[Peter Kelly]] - Jean-Paul Kelly - [[John Knoll]] - Greg Kyle - [[Euisung Lee]] - [[Sang Jun Lee]] - [[Jacinta Leong]] - Stephanie Lostimolo - [[George Lucas]] - [[Michael Lynch]] - Toshiyuki Maeda - [[Virgil Manning]] - [[Stephan Martiniere\|Stephan Martiniére]] - Pierre Mauer - [[Peter Mayhew]] - [[Aaron McBride]] - [[Iain McCaig]] - [[Rick McCallum]] - [[Ian McDiarmid]] - [[Glen McIntosh]] - [[Ralph McQuarrie]] - [[Clive Memmott]] - [[David Meny]] - [[Richard Miller]] - [[Tina Mills]] - [[Iain R. Morris]] - [[Michael Murnane\|Michael Patrick Murnane]] - [[Paul Nicholson]] - [[Brett Northcutt]] - [[Randy Ottenberg]] - [[Eddie Pasquarello]] - Chris Penn - [[Natalie Portman]] - Daren Rabinovitch - [[Gregory Rizzi\|Greg Rizzi]] - Richard Roberts - [[Howard Roffman]] - [[Sue Rostoni]] - [[Peter Russell]] - Gritsada Satjawatcharaphong - [[Gert Stevens]] - [[Ty Teiger]] - [[Erik Tiemens]] - [[Derek Thompson]] - Johan Thorngren - Nick Tory - [[Patrick Tubach\|Pat Tubach]] - Tom Vukmanic - [[Danny Wagner]] - [[David Weitzberg]] - Jamy Wheless - [[Al Williamson]] - [[Elbert Yen]] - [[Feng Zhu]] |
+| --- | --- |
+
+Locations
+
+| - [[Elstree Studios]] - [[Fox Studios, Sydney]] - [[Skywalker Ranch]] |
+| --- |
+
+Organizations
+
+| - Gilderfluke - [[Industrial Light & Magic]] - [[Lucasfilm]] |
+| --- |
+
+Media
+
+| - [[Original trilogy]]   - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] - [[Prequel trilogy]]   - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] |
+| --- |
+
+\
 
 ## Sources
 

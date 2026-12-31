@@ -1,11 +1,11 @@
 ---
 title: "Brigade (Kolkpravis)"
 source: "https://starwars.fandom.com/wiki/Brigade_(Kolkpravis)"
-revision: 14734614
-archived: 2026-12-02
+revision: 15913080
+archived: 2026-12-31
 categories:
+  - "[[Category - Kolkpravis organizational military units]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
 kind: "Organizations"
 tags:

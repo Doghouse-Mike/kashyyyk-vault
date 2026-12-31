@@ -7,8 +7,8 @@ aliases:
   - "Senator Mon Mothma"
   - "Senator Mothma"
 source: "https://starwars.fandom.com/wiki/Mon_Mothma"
-revision: 15910555
-archived: 2026-12-27
+revision: 15913278
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance High Command personnel]]"
   - "[[Category - Canon articles]]"
@@ -951,6 +951,7 @@ Mon Mothma and Bail Organa, in an image from *The New Essential Chronology*
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 
 ## Notes and references

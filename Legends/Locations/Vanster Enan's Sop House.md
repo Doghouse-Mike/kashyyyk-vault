@@ -1,8 +1,8 @@
 ---
 title: "Vanster Enan's Sop House"
 source: "https://starwars.fandom.com/wiki/Vanster_Enan's_Sop_House"
-revision: 15808950
-archived: 2026-12-03
+revision: 15913042
+archived: 2026-12-31
 categories:
   - "[[Category - Cantinas]]"
   - "[[Category - Cularin locations]]"
@@ -21,7 +21,7 @@ The Sop House was also a site of much partying during a celebration over the def
 
 ## Appearances
 
-- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[An Uneasy Peace]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Blown Away]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Jigsaw - In the Name of the Maker|Jigsaw: In the Name of the Maker]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)

@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (218)
+## Pages in this category (220)
 
 - [[A Dangerous Delivery]]
 - [[A Grievous Getaway]]
@@ -104,6 +104,7 @@ In other languages
 - [[Lando's Flight Lesson]]
 - [[Lesson Learned]]
 - [[Lost on Tatooine]]
+- [[Luke's First Test]]
 - [[Maul's Mayhem]]
 - [[Message of Chaos]]
 - [[Messing with Maul]]
@@ -165,6 +166,7 @@ In other languages
 - [[The Duel in Space]]
 - [[The Emperor's New Cloaks]]
 - [[The Empire Attacks]]
+- [[The Escape of BB-8]]
 - [[The First Order Flyers]]
 - [[The Ghost of Good]]
 - [[The Gift of Giving]]

@@ -1,10 +1,9 @@
 ---
 title: "Khagan"
 source: "https://starwars.fandom.com/wiki/Khagan"
-revision: 14977292
-archived: 2026-12-02
+revision: 15913088
+archived: 2026-12-31
 categories:
-  - "[[Category - Kaleesh culture]]"
   - "[[Category - Kolkpravis ranks]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"

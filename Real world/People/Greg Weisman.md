@@ -1,8 +1,8 @@
 ---
 title: "Greg Weisman"
 source: "https://starwars.fandom.com/wiki/Greg_Weisman"
-revision: 15669691
-archived: 2026-12-02
+revision: 15913065
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Star Wars Rebels production staff]]"
@@ -93,6 +93,7 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Greg_Weisman)
 - [español](https://starwars.fandom.com/es/wiki/Greg_Weisman)
+- [français](https://starwars.fandom.com/fr/wiki/Greg_Weisman)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%A0%E1%83%94%E1%83%92_%E1%83%A3%E1%83%90%E1%83%98%E1%83%96%E1%83%9B%E1%83%94%E1%83%9C%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Greg_Weisman)
 - [Türkçe](https://starwarsturkiye.com/wiki/Greg_Weisman)

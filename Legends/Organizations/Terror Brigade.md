@@ -1,9 +1,10 @@
 ---
 title: "Terror Brigade"
 source: "https://starwars.fandom.com/wiki/Terror_Brigade"
-revision: 14674218
-archived: 2026-12-03
+revision: 15913124
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Criminal organizations]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Outer Rim Territories organizations]]"

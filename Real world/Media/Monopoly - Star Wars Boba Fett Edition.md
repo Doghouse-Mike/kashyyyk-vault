@@ -3,8 +3,8 @@ title: "Monopoly: Star Wars Boba Fett Edition"
 aliases:
   - "Monopoly: Star Wars Boba Fett Edition"
 source: "https://starwars.fandom.com/wiki/Monopoly:_Star_Wars_Boba_Fett_Edition"
-revision: 15631807
-archived: 2026-12-02
+revision: 15913831
+archived: 2026-12-31
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon board games]]"
@@ -64,7 +64,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starfighter]]   - [[Firespray-31-class patrol and attack craft\|*Firespray*-31-class patrol and attack craft]]     - *[[Slave I]]* |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starfighter]]   - [[Firespray-31-class patrol and attack craft\|*Firespray*-31-class patrol and attack craft]]     - *[[Slave I]]* |
 | --- |
 
 Weapons and technology

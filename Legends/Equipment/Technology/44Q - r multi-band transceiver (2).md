@@ -3,9 +3,10 @@ title: "44Q/r multi-band transceiver"
 aliases:
   - "44Q/r multi-band transceiver"
 source: "https://starwars.fandom.com/wiki/44Q/r_multi-band_transceiver"
-revision: 13865759
-archived: 2026-12-02
+revision: 15913314
+archived: 2026-12-31
 categories:
+  - "[[Category - Candidates for speedy deletion]]"
   - "[[Category - Fabritech products]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Transceivers]]"

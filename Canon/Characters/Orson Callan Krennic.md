@@ -10,8 +10,8 @@ aliases:
   - "Orson Krenic"
   - "Orson Krennic"
 source: "https://starwars.fandom.com/wiki/Orson_Callan_Krennic"
-revision: 15907884
-archived: 2026-12-25
+revision: 15913274
+archived: 2026-12-31
 categories:
   - "[[Category - Advanced Weapons Research personnel]]"
   - "[[Category - Architects]]"
@@ -716,6 +716,7 @@ Concept design by [[Chris Madden]][^BadBatchConceptArt-79]
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [[LEGO Kids Memory Game]]
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*

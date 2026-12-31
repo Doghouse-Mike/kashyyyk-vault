@@ -6,8 +6,8 @@ aliases:
   - "Pentastar"
   - "Pentastar Alignment of Powers"
 source: "https://starwars.fandom.com/wiki/Pentastar_Alignment"
-revision: 15826358
-archived: 2026-12-02
+revision: 15913497
+archived: 2026-12-31
 categories:
   - "[[Category - Conglomerates]]"
   - "[[Category - Legends articles]]"
@@ -180,6 +180,7 @@ Other supporters of the Alignment included [[Dynamic Automata]],[^TPA-1] [[Power
 
    "[[Smuggler's Log]]" — [[Star Wars Adventure Journal 5|*Star Wars Adventure Journal* 5]]
 - *[[Pirates & Privateers]]*
+- *[[Star Wars Encyclopedia]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -211,4 +212,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D0%BF%D1%96%D0%B2%D0%B4%D1%80%D1%83%D0%B6%D0%BD%D1%96%D1%81%D1%82%D1%8C_%D0%9F%27%D1%8F%D1%82%D0%B8_%D0%97%D1%96%D1%80%D0%BE%D0%BA)
 
 - Related categories:
-- Pentastar Alignment
+- [[Category - Pentastar Alignment|Pentastar Alignment]]

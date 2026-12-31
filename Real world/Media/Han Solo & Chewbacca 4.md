@@ -4,8 +4,8 @@ aliases:
   - "Han Solo and Chewbacca 4"
   - "The Crystal Run, Part 4"
 source: "https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_4"
-revision: 15810185
-archived: 2026-12-02
+revision: 15914041
+archived: 2026-12-31
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -149,7 +149,7 @@ Vehicles and vessels
 
 Weapons and technology
 
-| - [[Armor]]   - [[Stormtrooper armor]] - [[Blaster]]   - [[Blaster pistol]]     - [[Heavy blaster pistol]]       - [[DL-44 heavy blaster pistol]]         - [[Han's heavy blaster pistol]]     - [[NN-14 blaster pistol]]       - [[Rey's blaster]] - [[Bowcaster]]   - [[Chewbacca's bowcaster]] - [[Knuckle duster\|Brass knuckles]] - [[Grenade]]   - [[Thermal detonator (2)\|Thermal detonator]] - [[Homing beacon]] - [[Lightsaber]] (Variant cover only)   - [[Ahsoka Tano's lightsabers]] (Variant cover only) - [[Quarrel]] |
+| - [[Armor]]   - [[Stormtrooper armor]] - [[Blaster]]   - [[Blaster pistol]]     - [[Heavy blaster pistol]]       - [[DL-44 heavy blaster pistol]]         - [[Han's heavy blaster pistol]]     - [[NN-14 blaster pistol]]       - [[Rey's blaster]] - [[Bowcaster]]   - [[Chewbacca's bowcaster]] - [[Knuckle duster\|Brass knuckles]] - [[Grenade]]   - [[Thermal detonator (2)\|Thermal detonator]]     - [[Class-A thermal detonator]] - [[Homing beacon]] - [[Lightsaber]] (Variant cover only)   - [[Ahsoka Tano's lightsabers]] (Variant cover only) - [[Quarrel]] |
 | --- |
 
 Miscellanea

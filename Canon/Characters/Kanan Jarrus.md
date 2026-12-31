@@ -7,8 +7,8 @@ aliases:
   - "Specter-1"
   - "Spectre-1"
 source: "https://starwars.fandom.com/wiki/Kanan_Jarrus"
-revision: 15911273
-archived: 2026-12-29
+revision: 15913136
+archived: 2026-12-31
 categories:
   - "[[Category - 41st Elite Corps personnel]]"
   - "[[Category - Blind individuals]]"
@@ -25,6 +25,7 @@ categories:
   - "[[Category - Males]]"
   - "[[Category - Members of the Spectres]]"
   - "[[Category - Pilots]]"
+  - "[[Category - Requests for protection]]"
   - "[[Category - Smugglers]]"
   - "[[Category - Syndulla clan]]"
 homeworld:

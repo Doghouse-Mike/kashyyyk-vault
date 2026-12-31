@@ -3,8 +3,8 @@ title: "Syndicate/Legends"
 aliases:
   - "Syndicate/Legends"
 source: "https://starwars.fandom.com/wiki/Syndicate/Legends"
-revision: 15912732
-archived: 2026-12-29
+revision: 15913654
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Stubs]]"

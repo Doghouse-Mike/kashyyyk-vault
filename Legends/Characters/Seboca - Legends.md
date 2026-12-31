@@ -5,8 +5,8 @@ aliases:
   - "Manoca"
   - "Soboca"
 source: "https://starwars.fandom.com/wiki/Seboca/Legends"
-revision: 15912603
-archived: 2026-12-29
+revision: 15912965
+archived: 2026-12-31
 categories:
   - "[[Category - Actors]]"
   - "[[Category - Dugs]]"
@@ -68,7 +68,7 @@ Seboca was a famous[^SWCTP-6] [[Dug - Legends|Dug]][^Inside-1] [[Gender - Legend
 
 Seboca nearly collided with Obi-Wan Kenobi while on a date with Bogg Tyrell.
 
-In [[22 BBY - Legends|22 BBY]],[^NEC-10] while enjoying his fame from starring in the production *[[Airtaxi Driver]]*, Seboca was the target of an individual who wanted him [[Death - Legends|dead]]. The actor's personal assistant, the [[Nuknog - Legends|Nuknog]] [[Vekka Lodik]], enlisted the [[Private investigator - Legends|private investigator]] [[Slyther Bushforb - Legends|Slyther Bushforb]], a fellow Nuknog, to find the person attempting to orchestrate his death.[^Slyther-3] On one [[Local day - Legends|night]][^Episode-2-5] that [[Standard year - Legends|year]],[^NEC-10] Seboca went on a date with [[Bogg Tyrell - Legends|Bogg Tyrell]],[^Depth-11] an [[Aleena - Legends|Aleena]] [[Senator - Legends|senator]] who represented her [[Aleen - Legends|homeworld]] in the [[Galactic Republic - Legends|Galactic Republic]].[^FF96-12]
+In [[22 BBY - Legends|22 BBY]],[^NEC-10] while enjoying his fame from starring in the production *[[Airtaxi Driver]]*, Seboca was the target of an individual who wanted him [[Death - Legends|dead]]. The actor's personal assistant, the [[Nuknog - Legends|Nuknog]] [[Vekka Lodik]], enlisted the [[Private investigator - Legends|private investigator]] [[Slyther Bushforb - Legends|Slyther Bushforb]], a fellow Nuknog, to find the person attempting to orchestrate his death.[^Slyther-3] On one [[Local day - Legends|night]][^Episode-2-5] that [[Standard year - Legends|year]],[^NEC-10] Seboca went on a date with [[Bogg Tyrell - Legends|Bogg Tyrell]],[^Depth-11] an [[Aleena - Legends|Aleena]] [[Senator - Legends|senator]] who represented her [[Aleen Minor - Legends|homeworld]] in the [[Galactic Republic - Legends|Galactic Republic]].[^FF96-12]
 
 In an open [[Airspeeder - Legends|airspeeder]], the pair travelled the skylanes of Coruscant as Seboca showed his guest the nightspots of [[Galactic City - Legends|Galactic City]]. While they quietly cruised toward the [[Senate District - Legends|Senate District]], Tyrell spotted[^FF96-12] the [[Jedi Knight - Legends|Jedi Knight]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], hanging from[^Episode-2-5] the [[Assassin droid - Legends|assassin droid]] [[ASN-121 - Legends|ASN-121]][^NEGD-13] to pursue the [[Bounty hunter - Legends|bounty hunter]] [[Zam Wesell - Legends|Zam Wesell]] after her [[Plot to assassinate Senator Amidala - Legends|attempt]] on the life of Senator [[Padmé Amidala - Legends|Padmé Amidala]]. Kenobi and the droid were heading straight for airspeeder, leaving Tyrell to swerve the speeder out of the way to avoid a collision.[^Episode-2-5] Seboca, who had noticed the man was a [[Jedi - Legends|Jedi]] from his [[Jedi apparel - Legends|robes]], muttered an insulting curse about him.[^FF96-12]
 

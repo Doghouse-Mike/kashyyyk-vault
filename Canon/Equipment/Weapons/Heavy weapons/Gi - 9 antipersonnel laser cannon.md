@@ -6,8 +6,8 @@ aliases:
   - "Gi (disambiguation)/9 antipersonnel laser cannon"
   - "Gi/9 antipersonnel blaster cannon"
 source: "https://starwars.fandom.com/wiki/Gi/9_antipersonnel_laser_cannon"
-revision: 15812776
-archived: 2026-12-02
+revision: 15913853
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"
@@ -39,7 +39,7 @@ tags:
 > | **Usage and history** | |
 > | Affiliation | [[Jabba's criminal empire]][^ROTJ-3] |
 
-The **Gi/9 antipersonnel laser cannon**,[^SW-CV-2] also known as the **Gi/9 antipersonnel blaster cannon**,[^FF-1] was a model of [[Laser cannon|laser cannon]][^SW-CV-2] manufactured by the [[Corellian Engineering Corporation]]. The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]]'s [[LO-KD57]] luxury barge, the *[[Khetanna]]*, was equipped with Gi/9 cannons mounted on the rails of the [[Sail barge|sail barge]]'s top deck. As the weapons were removable, the exact number of cannons on the ship varied, but there were typically twenty mounted.[^FF-1]
+The **Gi/9 antipersonnel laser cannon**,[^SW-CV-2] also known as the **Gi/9 antipersonnel blaster cannon**,[^FF-1] was a model of [[Laser cannon|laser cannon]][^SW-CV-2] manufactured by the [[Corellian Engineering Corporation]]. The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]]'s [[LO-KD57 sail barge|LO-KD57]] luxury barge, the *[[Khetanna]]*, was equipped with Gi/9 cannons mounted on the rails of the [[Sail barge|sail barge]]'s top deck. As the weapons were removable, the exact number of cannons on the ship varied, but there were typically twenty mounted.[^FF-1]
 
 The weapons saw use during a [[Rescue of Han Solo|skirmish]] above the [[Great Pit of Carkoon]] on the [[Planet|planet]] [[Tatooine]] when a group of Jabba's prisoners freed themselves and attacked the Hutt's [[Jabba's criminal empire|forces]]. As the fighting broke out,[^ROTJ-3] the [[Nikto]] [[Vizam]][^Geektionary-4] mounted a Gi/9 on the *Khetanna's* rails and opened fire on the [[Bantha-II cargo skiff]] carrying the prisoners. A [[Human|human]] member of the sail barge's crew also manned a cannon later in the conflict and fired on the same [[Skiff|skiff]].[^ROTJ-3]
 

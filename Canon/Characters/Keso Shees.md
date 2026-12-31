@@ -1,8 +1,8 @@
 ---
 title: "Keso Shees"
 source: "https://starwars.fandom.com/wiki/Keso_Shees"
-revision: 15911845
-archived: 2026-12-29
+revision: 15913376
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"

@@ -1,8 +1,8 @@
 ---
 title: "Falloo"
 source: "https://starwars.fandom.com/wiki/Falloo"
-revision: 15708563
-archived: 2026-12-02
+revision: 15913451
+archived: 2026-12-31
 categories:
   - "[[Category - Bright Tree tribe]]"
   - "[[Category - Canon articles]]"
@@ -26,7 +26,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Bright Tree tribe]][^Wokling-1] |
 
-**Falloo** was an [[Ewok]] [[Gender|female]] who was a member of the [[Bright Tree tribe]] on the [[Forest|forest]] [[Moon|moon]] [[Endor]]. Living in [[Bright Tree Village]], Eemee had a close relationship with the [[Dulok]] [[Eemee]], and the pair spent [[Time|time]] together, along with Eemee's [[Bordok|bordok]], in a decorated [[Cave|cave]] away from both their homes. When together, they picnicked, picked [[Mushroom|mushrooms]], and created [[Flower|flower]] garlands.
+**Falloo** was an [[Ewok]] [[Gender|female]] who was a member of the [[Bright Tree tribe]] on the [[Forest|forest]] [[Moon|moon]] [[Endor]]. Living in [[Bright Tree Village]], Falloo had a close relationship with the [[Dulok]] [[Eemee]], and the pair spent [[Time|time]] together, along with Eemee's [[Bordok|bordok]], in a decorated [[Cave|cave]] away from both their homes. When together, they picnicked, picked [[Mushroom|mushrooms]], and created [[Flower|flower]] garlands.
 
 Falloo's Dulok-fearing [[Parent|parents]] eventually found the girls in the cave at around the same time that Eemee's parents discovered their daughter's whereabouts. The parents pulled their [[Youngling|children]] apart and began arguing, but Eemee and Falloo then held [[Limb|hands]] and forced the adults to make peace. The two families then shared a picnic together in the cave. The Bright Tree tribe's [[Shaman|shaman]], [[Logray]], later told a tale about the pair during the [[Galactic Civil War]].
 

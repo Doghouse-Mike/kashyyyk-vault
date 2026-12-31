@@ -3,8 +3,8 @@ title: "Circle Route"
 aliases:
   - "Circle route"
 source: "https://starwars.fandom.com/wiki/Circle_Route"
-revision: 15760783
-archived: 2026-12-02
+revision: 15913102
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tatooine locations]]"
@@ -21,7 +21,7 @@ The **Circle Route** was a transportation route around and through the [[Jundlan
 
 ## Sources
 
-- *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]* (as circle route)
+- *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]* (First mentioned) (as circle route)
 - *[[Galaxy Guide 7 - Mos Eisley|Galaxy Guide 7: Mos Eisley]]*
 - *[[The Movie Trilogy Sourcebook]]*
 - *[[Star Wars Technical Journal of the Planet Tatooine]]*

@@ -1,8 +1,8 @@
 ---
 title: "Fortuna Favors the Bold"
 source: "https://starwars.fandom.com/wiki/Fortuna_Favors_the_Bold"
-revision: 15889316
-archived: 2026-12-21
+revision: 15913834
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -82,7 +82,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Palanquin]] (First mentioned) - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]] |
+| - [[Palanquin]] (First mentioned) - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]] |
 | --- |
 
 Weapons and technology

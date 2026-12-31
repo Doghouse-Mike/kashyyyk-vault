@@ -4,8 +4,8 @@ aliases:
   - "Bad Batch Attack Shuttle"
   - "Havoc Marauder"
 source: "https://starwars.fandom.com/wiki/Marauder_(Omicron-class)"
-revision: 15816314
-archived: 2026-12-02
+revision: 15914019
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Omicron-class assault shuttles]]"
@@ -139,6 +139,11 @@ After Omega and the former [[Confederacy of Independent Systems|Separatist]] [[A
 
 ### Destruction
 
+> "*Ships don't just blow up, we've been compromised.**"*
+>
+> ―Crosshair upon witnessing the destruction of the *Marauder*
+>
+
 Upon being warned by Ventress to leave Pabu,[^Harbinger-21] the Bad Batch began loading supplies into the *Marauder*. While Hunter and Crosshair head to the town to get more rations, Wrecker continued to with loaded the ship, but he failed to notice the ship's [[Sensor beacon|sensor beacon]] was ringing, which was stopped by a [[CX Dagger vessel]]. Wrecker was unable to load most of the gear and joked with Gonky to leave him behind instead. Unknown to Wrecker, a [[Clone X trooper|clone assassin]] [[CX-2]], who secretly came to kidnap Omega, and prevent the others from escaping, fired several time-rigged [[Sticky bomb|sticky bombs]] onto the ship's hull, which Wrecker noticed before it exploded, taking Gonky out of harm's way, but the explosion pushed Wrecker in the water, knocking him unconscious. And then the [[Raid on Pabu|invasion]] had begun, forcing Omega to surrender herself to save the island.[^Point-of-No-Return-13]
 
 ## Behind the scenes
@@ -157,9 +162,9 @@ The *Havoc Marauder*, with the pin-up of Padmé Amidala.
 
 The *Marauder* first appeared in the unreleased, development version of the [[Star Wars - The Clone Wars - A Galaxy Divided|*Star Wars: The Clone Wars*]] episode "[[The Bad Batch (episode)|The Bad Batch]]," and later appeared in the unfinished versions of subsequent episodes. The ship appeared again in the finished releases of the arc, streaming on [[Disney+]] starting [[February 21]], [[2020]].[^BadBatch-6]
 
-In the unfinished version of "[[A Distant Echo]]," the vessel had nose art depicting [[Naboo]] [[Senator|senator]] [[Padmé Amidala Naberrie|Padmé Amidala]] in a provocative fashion with the subtitle "Good to be Bad."[^Databank2018-11] However, in the finished version of the episode (and by extension, its other completed appearances), the nose art is no longer present.[^ADistantEcho-23]
+In the unfinished version of "[[A Distant Echo]]", the vessel had nose art depicting [[Naboo]] [[Senator|senator]] [[Padmé Amidala Naberrie|Padmé Amidala]] in a provocative fashion with the subtitle "Good to be Bad."[^Databank2018-11] However, in the finished version of the episode (and by extension, its other completed appearances), the nose art is no longer present.[^ADistantEcho-23]
 
-The original entry for the ship in the official [[StarWars.com]] [[Databank (2014-)|Databank]] that corresponded with the unfinished *The Clone Wars* episodes named the ship as *Havoc Marauder*. This entry is no longer live.[^Databank2018-11] However, with the release of *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]*, the ship was renamed to simply the *Marauder* and all references to "Havoc" were removed from the Databank and all episode guides,[^Databank2021-4] except the one for Clone Force 99.[^Clone-Force-99-24] Despite this, the [[2022]] [[De Agostini]] booklet "[[Republic and Separatist Ships (2)|Ships of the Republic and Separatists (II)]]" referred to the ship as the *Havoc Marauder*.[^DeAgo-SWE-RASS-7] According to [[Leland Chee]], the *Marauder* was renamed during the production of [[The Clone Wars - Season Seven|*The Clone Wars*: Season Seven]].[^Tweet-25] As of *The Bad Batch*'s [[The Bad Batch Season 2|second season]] [[Spoils of War|premiere]], the name *Marauder* is used in dialogue, but the descriptive audio continues to refer to the ship by its original name.[^Spoils-of-War-26] A *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]* kit reveal for the *Marauder* affirmed that it was renamed.[^Kit-Reveal-27] Although in [[2022]], the ship had its original name intact in the *[[Star Wars - Micro Galaxy Squadron|Star Wars: Micro Galaxy Squadron]]* toyline for Series 2.[^Micro-Galaxy-28]
+The original entry for the ship in the official [[StarWars.com]] [[Databank (2014-)|Databank]] that corresponded with the unfinished *The Clone Wars* episodes named the ship as *Havoc Marauder*. This entry is no longer live.[^Databank2018-11] However, with the release of *[[Star Wars - The Bad Batch|Star Wars: The Bad Batch]]*, the ship was renamed to simply the *Marauder* and all references to "Havoc" were removed from the Databank and all episode guides,[^Databank2021-4] except the one for Clone Force 99.[^Clone-Force-99-24] Despite this, the [[2022]] [[DeAgostini|De Agostini]] booklet "[[Republic and Separatist Ships (2)|Ships of the Republic and Separatists (II)]]" referred to the ship as the *Havoc Marauder*.[^DeAgo-SWE-RASS-7] According to [[Leland Chee]], the *Marauder* was renamed during the production of [[The Clone Wars - Season Seven|*The Clone Wars*: Season Seven]].[^Tweet-25] As of *The Bad Batch*'s [[The Bad Batch Season 2|second season]] [[Spoils of War|premiere]], the name *Marauder* is used in dialogue, but the descriptive audio continues to refer to the ship by its original name.[^Spoils-of-War-26] A *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]* kit reveal for the *Marauder* affirmed that it was renamed.[^Kit-Reveal-27] Although in [[2022]], the ship had its original name intact in the *[[Star Wars - Micro Galaxy Squadron|Star Wars: Micro Galaxy Squadron]]* toyline for Series 2.[^Micro-Galaxy-28]
 
 ## Appearances
 

@@ -3,8 +3,8 @@ title: "Samara Kebyc"
 aliases:
   - "Kebyc"
 source: "https://starwars.fandom.com/wiki/Samara_Kebyc"
-revision: 15275170
-archived: 2026-12-03
+revision: 15912879
+archived: 2026-12-31
 categories:
   - "[[Category - Accountants]]"
   - "[[Category - Bespinites]]"
@@ -60,7 +60,7 @@ A [[Human - Legends|Human]] [[Gender - Legends|female]],[^db-1] Samara Kebyc[^In
 
 Kebyc sought to end corruption among other members of the Miner's Guild.[^CCG-4] With the aid of [[Bespin Wing Guard - Legends|Bespin Wing Guard]] [[Gir Endac]], she tracked down several corrupt guild officials.[^Insider-148-3]
 
-Kebyc was present in a Cloud City corridor[^ESB-2] in [[3 ABY - Legends|3 ABY]],[^NEC-6] conversing with other [[Bespinite - Legends|residents]], as Calrissian led [[Han Solo - Legends|Han Solo]], [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]], and [[Chewbacca - Legends|Chewbacca]]—representatives of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]]—past on the way to a meeting in which Calrissian handed the three over to the custody of the [[Dark Lord of the Sith - Legends|Dark Lord]] [[Anakin Skywalker - Legends|Darth Vader]] of the [[Galactic Empire - Legends|Galactic Empire]], in an effort to prevent further Imperial intervention in Cloud City's operation. When Imperial forces nonetheless descended upon Cloud City to [[Occupation of Bespin|occupy]] the facility in violation of his agreement with Vader, Calrissian ordered the city's inhabitants to evacuate.[^ESB-2]
+In [[3 ABY - Legends|3 ABY]],[^NEC-6] Kebyc stood in a Cloud City corridor,[^ESB-2] conversing with other [[Bespinite - Legends|residents]], as Calrissian led [[Han Solo - Legends|Han Solo]], [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]], and [[Chewbacca - Legends|Chewbacca]]—representatives of the [[Alliance to Restore the Republic - Legends|Alliance to Restore the Republic]]—past on the way to a meeting in which Calrissian handed the three over to the custody of the [[Dark Lord of the Sith - Legends|Dark Lord]] [[Anakin Skywalker - Legends|Darth Vader]] of the [[Galactic Empire - Legends|Galactic Empire]], in an effort to prevent further Imperial intervention in Cloud City's operation. When Imperial forces nonetheless descended upon Cloud City to [[Occupation of Bespin|occupy]] the facility in violation of his agreement with Vader, Calrissian ordered the city's inhabitants to evacuate.[^ESB-2]
 
 ## Personality and traits
 
@@ -72,7 +72,7 @@ Kebyc[^Insider-148-3] wore a gray robe over pants of the same color, and wore da
 
 ## Behind the scenes
 
-Samara Kebyc first appeared as an unnamed and uncredited extra in the [[1980]] film [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], in which she can be seen having a discussion as Lando Calrissian, Han Solo, Princess Leia, and Chewbacca walk past.[^ESB-2] She was provided a surname and a detailed character history through the [[November]] [[1997]] *[[Cloud City Limited]]* expansion set of the [[Decipher]] [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]].[^CCG-4] The [[March 11]], [[2014]][^Titan-7] [[Rogues Gallery (department)|*Rogues Gallery*]] department from [[Star Wars Insider 148|*Star Wars Insider* 148]] first identified her full name.[^Insider-148-3]
+Samara Kebyc first appeared as an unnamed and uncredited extra in the [[1980]] [[Original trilogy|original trilogy]] film [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], in which she can be seen having a discussion as Lando Calrissian, Han Solo, Princess Leia, and Chewbacca walk past.[^ESB-2] She was provided a surname and a detailed character history through the [[November]] [[1997]] *[[Cloud City Limited]]* expansion set of the [[Decipher]] [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]].[^CCG-4] The [[March 11]], [[2014]][^Titan-7] [[Rogues Gallery (department)|*Rogues Gallery*]] department from [[Star Wars Insider 148|*Star Wars Insider* 148]] first identified her full name.[^Insider-148-3]
 
 ## Appearances
 
@@ -88,8 +88,7 @@ Samara Kebyc first appeared as an unnamed and uncredited extra in the [[1980]] f
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Rogues Gallery (department)|Rogues Gallery: The Cloud City Wing Guards]]" — [[Star Wars Insider 148|*Star Wars Insider* 148]] (First identified as Samara)
-
-   [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct) (Video clip only)
+- [Lando Calrissian](https://web.archive.org/web/20140107111649/http://starwars.com/explore/encyclopedia/characters/landocalrissian) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/landocalrissian) is defunct) (Video clip only)
 
 ## Notes and references
 

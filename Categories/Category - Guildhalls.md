@@ -15,11 +15,14 @@ This category is for the various guildhalls and tradesmen meeting places found i
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (22)
 
 - [[Adventurers' Guildhall]]
 - [[Bestine Combat Guild Hall]]
 - [[Bestine Commerce Guild Hall]]
+- [[Bounty Hunters Guildhouse (Port Haven)]]
+- [[Bounty Hunters Guildhouse (Tatooine)]]
+- [[Bounty Hunters Guildhouse (Terminus)]]
 - [[Category - Corellian Merchants' Guildhouses|Category:Corellian Merchants' Guildhouses]]
 - [[Category - Eanca Goa-Ato locations|Category:Eanca Goa-Ato locations]]
 - [[Corellian Merchants' Guildhouse]]

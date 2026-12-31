@@ -4,8 +4,8 @@ aliases:
   - "Metal/Legends"
   - "Erkinite"
 source: "https://starwars.fandom.com/wiki/Metal/Legends"
-revision: 15907868
-archived: 2026-12-25
+revision: 15914197
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"
@@ -36,6 +36,7 @@ tags:
 - [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - [[Operation - Clodhopper|Operation: Clodhopper Part IV: Showdown on Stend IV]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20031210151911/http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010222part4) is defunct)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[The Promotion of Lieutenant Veers]]" — *[[The Star Wars Sourcebook]]* (reprinted in [[The Star Wars Sourcebook (Second Edition)|Second Edition]])
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

@@ -16,8 +16,8 @@ aliases:
   - "Ronnie Googe"
   - "Varian Skye"
 source: "https://starwars.fandom.com/wiki/Cassian_Jeron_Andor"
-revision: 15899065
-archived: 2026-12-21
+revision: 15913220
+archived: 2026-12-31
 categories:
   - "[[Category - Aldhani rebel infiltration team members]]"
   - "[[Category - Alliance Army officers]]"
@@ -865,6 +865,7 @@ While they were hurriedly searching for data, Cassian looked for another way out
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [[LEGO Kids Memory Game]]
 - [SWCA 2022: 7 Things We Learned from the Summer of LEGO *Star Wars* Panel](https://www.starwars.com/news/swca-2022-lego-star-wars-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220528005826/https://www.starwars.com/news/swca-2022-lego-star-wars-panel))

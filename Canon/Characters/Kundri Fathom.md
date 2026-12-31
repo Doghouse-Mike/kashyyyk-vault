@@ -3,8 +3,8 @@ title: "Kundri Fathom"
 aliases:
   - "Fathom"
 source: "https://starwars.fandom.com/wiki/Kundri_Fathom"
-revision: 15815576
-archived: 2026-12-02
+revision: 15913633
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems individuals]]"

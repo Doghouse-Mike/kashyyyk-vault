@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10)
+## Pages in this category (11)
 
 - [[Castua crane]]
 - [[Dragonfly (creature)]]
@@ -27,6 +27,7 @@ In other languages
 - [[Sonar swallow]]
 - [[Squonk]]
 - [[Stinging midge]]
+- [[Unidentified bird (D'Qar)]]
 - [[Unidentified D'Qar bird]]
 - [[Unidentified D'Qar lizard]]
 - [[Unidentified shape-shifting creature]]

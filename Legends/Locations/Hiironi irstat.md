@@ -3,8 +3,8 @@ title: "Hiironi irstat"
 aliases:
   - "Hiironi"
 source: "https://starwars.fandom.com/wiki/Hiironi_irstat"
-revision: 14996735
-archived: 2026-12-02
+revision: 15913953
+archived: 2026-12-31
 categories:
   - "[[Category - Cularin locations]]"
   - "[[Category - Families]]"
@@ -25,6 +25,7 @@ Around [[31 BBY - Legends|31 BBY]], occasional trading caravans went from Gadrin
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Jedi Code - Padawannabes|Jedi Code: Padawannabes]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Heart of Evil - A Hero Seeks Not Vengeance|Heart of Evil: A Hero Seeks Not Vengeance]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)

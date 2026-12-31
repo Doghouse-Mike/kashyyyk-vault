@@ -3,8 +3,8 @@ title: "Aggressor-class Assault Fighter"
 aliases:
   - "Aggressor assault fighter"
 source: "https://starwars.fandom.com/wiki/Aggressor-class_Assault_Fighter"
-revision: 15692091
-archived: 2026-12-02
+revision: 15912998
+archived: 2026-12-31
 categories:
   - "[[Category - Assault ship classes]]"
   - "[[Category - Canon articles]]"
@@ -90,5 +90,9 @@ The ***Aggressor*-class Assault Fighter**[^Outer-Rim-3] was a model of [[Starshi
 [^Allies-and-Adversaries-2]: *[[Allies and Adversaries]]*
 [^Outer-Rim-3]: [[Star Wars - Outer Rim|*Star Wars*: Outer Rim]]
 
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%82%B0%E3%83%AC%E3%83%83%E3%82%B5%E3%83%BC%E7%B4%9A%E3%82%A2%E3%82%B5%E3%83%AB%E3%83%88%E3%83%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC)
+
 - Related categories:
-- Aggressor assault fighters
+- [[Category - Aggressor assault fighters|Aggressor assault fighters]]

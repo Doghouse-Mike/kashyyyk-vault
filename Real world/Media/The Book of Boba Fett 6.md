@@ -1,8 +1,8 @@
 ---
 title: "The Book of Boba Fett 6"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_6"
-revision: 15912253
-archived: 2026-12-29
+revision: 15913610
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -90,7 +90,7 @@ Characters
 
 Events
 
-| - [[New Republic Era]][^Marvel-1] |
+| - [[New Republic Era]] |
 | --- |
 
 Miscellanea

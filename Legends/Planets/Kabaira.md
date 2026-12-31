@@ -1,8 +1,8 @@
 ---
 title: "Kabaira"
 source: "https://starwars.fandom.com/wiki/Kabaira"
-revision: 15773666
-archived: 2026-12-02
+revision: 15913180
+archived: 2026-12-31
 categories:
   - "[[Category - Bajic sector locations]]"
   - "[[Category - Factory worlds]]"
@@ -11,8 +11,8 @@ categories:
   - "[[Category - Locations in grid square P-17]]"
   - "[[Category - Mining planets]]"
   - "[[Category - Planets in the Outer Rim Territories]]"
-  - "[[Category - Terrestrial planets]]"
   - "[[Category - Type I atmosphere planets]]"
+  - "[[Category - Waterworlds]]"
 region:
   - "[[Outer Rim Territories - Legends]]"
 sector:
@@ -115,4 +115,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Kabaira)
 
 - Related categories:
-- Kabaira locations
+- [[Category - Kabaira locations|Kabaira locations]]

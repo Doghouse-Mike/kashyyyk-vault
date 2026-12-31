@@ -1,8 +1,8 @@
 ---
 title: "MK series"
 source: "https://starwars.fandom.com/wiki/MK_series"
-revision: 15911247
-archived: 2026-12-29
+revision: 15912955
+archived: 2026-12-31
 categories:
   - "[[Category - Droid lines]]"
   - "[[Category - Legends articles]]"
@@ -25,7 +25,7 @@ tags:
 > | Affiliation | [[Joh's New and Used Droid Emporium]][^Force-Convergence-1] |
 > | Date introduced | c. [[21 BBY - Legends\|21 BBY]][^Convergence-Date-2] |
 
-The **MK series** was a series of [[Protocol droid - Legends|protocol droids]] and [[Battle droid - Legends|battle droids]] that were only differentiated from their respective [[Droid - Legends|droid]] models by their name, which commemorated [[Jedi Master - Legends|Jedi Master]] [[Kirlocca]][^Force-Convergence-1] following his death around [[21 BBY - Legends|21 BBY]].[^Convergence-Date-2] The droids were sold by [[Joh's New and Used Droid Emporium]], a business based on [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]], during a celebration that was held on Cularin in honor of Kirlocca's life.[^Force-Convergence-1]
+The **MK series** was a series of [[Protocol droid - Legends|protocol droids]] and [[Battle droid - Legends|battle droids]] that were only differentiated from their respective [[Droid - Legends|droid]] models by their name, which commemorated [[Jedi Master - Legends|Jedi Master]] [[Kirlocca]][^Force-Convergence-1] following his [[Death - Legends|death]] around [[21 BBY - Legends|21 BBY]].[^Convergence-Date-2] The droids were sold by [[Joh's New and Used Droid Emporium]], a business based on [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]], during a celebration that was held on Cularin in honor of Kirlocca's life.[^Force-Convergence-1]
 
 The series became the fastest selling line of droids ever produced in the [[Cularin system - Legends|Cularin system]][^Fun-and-Profit-3] by around [[20 BBY - Legends|20 BBY]]. That [[Standard year - Legends|year]],[^Fun-and-Profit-Date-4] the droid series sold out at the Joh's Droid Emporium booth at the [[Cularin Trade Show]], which was held aboard the [[Starship - Legends|starship]] [[TAV Prosperity|TAV *Prosperity*]] in the Cularin system.[^Fun-and-Profit-3]
 

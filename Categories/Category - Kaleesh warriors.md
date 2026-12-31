@@ -19,11 +19,9 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (4)
 
 - [[Bentilais san Sk'ar]]
 - [[Grievous]]
 - [[Grievous - Legends|Grievous/Legends]]
-- [[Izvoshra]]
-- [[Izvoshra - Legends|Izvoshra/Legends]]
 - [[Ronderu lij Kummar]]

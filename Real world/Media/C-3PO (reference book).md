@@ -4,8 +4,8 @@ aliases:
   - "C-3PO (Star Wars Encyclopedia)"
   - "C-3PO (booklet)"
 source: "https://starwars.fandom.com/wiki/C-3PO_(reference_book)"
-revision: 15457002
-archived: 2026-12-02
+revision: 15913807
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -22,7 +22,7 @@ tags:
 > | **Attribution information** | |
 > | Editor(s) | [[Carlos Palomar]] |
 > | **Publication information** | |
-> | Publisher | • [[De Agostini]]<br>• Altaya |
+> | Publisher | • [[DeAgostini\|De Agostini]]<br>• Altaya |
 > | First released | • [[January 22]], [[2021]][^De-Agostini-Mexico-1] |
 > | **General information** | |
 > | Series | [[Star Wars Encyclopedia (series)\|*Star Wars Encyclopedia*]] |
@@ -109,7 +109,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Battle station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]       - [[Garbage masher 3263827]] (Indirect mention only)     - [[DS-2 Death Star II Mobile Battle Station]] - [[Escape pod]] - [[Podracer]]   - [[Anakin Skywalker's Podracer]]   - [[IPG-X1131 LongTail]] (Picture only) - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Sandcrawler]] - [[Skiff]]   - [[J-type Naboo star skiff]] - [[Speeder]]   - [[Landspeeder]]     - [[X-34 landspeeder]]   - [[Speeder bike]]     - [[74-Z speeder bike]] (Indirect mention only) - [[Starship]]   - [[AAL-1971 - 9.1 Troop Transport\|AAL-1971/9.1 Troop Transport]]   - [[Battleship]]   - [[CR70 corvette]]     - *[[Tantive III]]*   - [[IPV-2C Stealth Corvette]]     - *[[Carrion Spike]]*     - [[Stealth ship (Galactic Republic)\|Stealth ship]]   - [[Low Altitude Assault Transport]] (Picture only)     - [[Low Altitude Assault Transport - infantry\|Low Altitude Assault Transport/infantry]] (Picture only)   - *[[Malevolence]]*   - [[MC80 Star Cruiser]] (Picture only)     - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)       - *[[Home One]]*   - [[Naboo Royal Starship]] (Indirect mention only)   - [[Padmé Amidala's H-type Nubian yacht (Rodia)\|Padmé Amidala's H-type Nubian yacht]]   - [[Raddus (MC85 Star Cruiser)\|*Raddus*]]   - [[Star Destroyer]]     - *[[Avenger]]* (Indirect mention only)     - [[Resurgent-class Star Destroyer\|*Resurgent*-class Star Destroyer]] (Indirect mention only)       - *[[Fellfire]]* (Indirect mention only)       - *[[Finalizer]]* (Indirect mention only)   - *[[Tantive IV]]*   - *[[Sterdic Star]]* (Indirect mention only)   - *[[Supremacy]]*   - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[U-55 orbital loadlifter]] (Picture only)   - [[VCX-100 light freighter]]     - *[[Ghost]]*   - [[X-wing starfighter]]     - [[T-65B X-wing starfighter]]       - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]]     - [[T-70 X-wing starfighter]]       - *[[Black One]]*   - [[YT-1300 light freighter]]     - *[[Millennium Falcon]]* - [[Transport]] - [[Walker]]   - [[All Terrain Scout Transport]] |
+| - [[Battle station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]       - [[Garbage masher 3263827]] (Indirect mention only)     - [[DS-2 Death Star II Mobile Battle Station]] - [[Escape pod]] - [[Podracer]]   - [[Anakin Skywalker's Podracer]]   - [[IPG-X1131 LongTail]] (Picture only) - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Sandcrawler]] - [[Skiff]]   - [[J-type Naboo star skiff]] - [[Speeder]]   - [[Landspeeder]]     - [[X-34 landspeeder]]   - [[Speeder bike]]     - [[74-Z speeder bike]] (Indirect mention only) - [[Starship]]   - [[AAL-1971 - 9.1 Troop Transport\|AAL-1971/9.1 Troop Transport]]   - [[Battleship]]   - [[CR70 corvette]]     - *[[Tantive III]]*   - [[IPV-2C Stealth Corvette]]     - *[[Carrion Spike]]*     - [[Stealth ship (Galactic Republic)\|Stealth ship]]   - [[Low Altitude Assault Transport]] (Picture only)     - [[Low Altitude Assault Transport - infantry\|Low Altitude Assault Transport/infantry]] (Picture only)   - *[[Malevolence]]*   - [[MC80 Star Cruiser]] (Picture only)     - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)       - *[[Home One]]*   - [[Naboo Royal Starship]] (Indirect mention only)   - [[Padmé Amidala's H-type Nubian yacht (Rodia)\|Padmé Amidala's H-type Nubian yacht]]   - [[Raddus (MC85 Star Cruiser)\|*Raddus*]]   - [[Star Destroyer]]     - *[[Avenger]]* (Indirect mention only)     - [[Resurgent-class Star Destroyer\|*Resurgent*-class Star Destroyer]] (Indirect mention only)       - *[[Fellfire]]* (Indirect mention only)       - *[[Finalizer]]* (Indirect mention only)   - *[[Tantive IV]]*   - *[[Sterdic Star]]* (Indirect mention only)   - *[[Supremacy]]*   - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[U-55 orbital loadlifter]] (Picture only)   - [[VCX-100 light freighter]]     - *[[Ghost]]*   - [[X-wing starfighter]]     - [[T-65B X-wing starfighter]]       - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]]     - [[T-70 X-wing starfighter]]       - *[[Black One]]*   - [[YT-1300 light freighter]]     - *[[Millennium Falcon]]* - [[Transport]] - [[Walker]]   - [[All Terrain Scout Transport]] |
 | --- |
 
 Weapons and technology
@@ -124,11 +124,11 @@ Miscellanea
 
 ## Notes and references
 
-[^De-Agostini-Mexico-1]: [Enciclopedia Star Wars - Culturales - Planeta de Agostini](https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars) on [[De Agostini]]'s [official Mexico website](https://www.planetadeagostini.com.mx) ([backup link](https://web.archive.org/web/20210430152237/https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars))
+[^De-Agostini-Mexico-1]: [Enciclopedia Star Wars - Culturales - Planeta de Agostini](https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars) on [[DeAgostini]]'s [official Mexico website](https://www.planetadeagostini.com.mx) ([backup link](https://web.archive.org/web/20210430152237/https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars))
 
 ## External links
 
-- [Enciclopedia Star Wars - Culturales - Planeta de Agostini](https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars) on [[De Agostini]]'s [official Mexico website](https://www.planetadeagostini.com.mx) ([backup link](https://web.archive.org/web/20210430152237/https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars))
+- [Enciclopedia Star Wars - Culturales - Planeta de Agostini](https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars) on [[DeAgostini]]'s [official Mexico website](https://www.planetadeagostini.com.mx) ([backup link](https://web.archive.org/web/20210430152237/https://www.planetadeagostini.com.mx/culturales/enciclopedia-star-wars))
 
 \
 

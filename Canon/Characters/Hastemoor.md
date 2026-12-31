@@ -1,8 +1,8 @@
 ---
 title: "Hastemoor"
 source: "https://starwars.fandom.com/wiki/Hastemoor"
-revision: 15316376
-archived: 2026-12-02
+revision: 15912922
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Governors of the Galactic Empire]]"
@@ -18,7 +18,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | c. [[5 ABY]],[^5-ABY-1] [[Troithe]][^Shadow-Fall-2] |
+> | Died | [[5 ABY]],[^5-ABY-1] [[Troithe]][^Shadow-Fall-2] |
 > | **Descriptive information** | |
 > | Gender | [[Gender\|Male]][^Shadow-Fall-2] |
 > | Pronouns | He/him[^Shadow-Fall-2] |
@@ -40,5 +40,5 @@ tags:
 
 ## Notes and references
 
-[^5-ABY-1]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[[Before the Awakening]]* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* to [[5 ABY]].
 [^Shadow-Fall-2]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*

@@ -1,8 +1,8 @@
 ---
 title: "Ellis Mathes"
 source: "https://starwars.fandom.com/wiki/Ellis_Mathes"
-revision: 15840127
-archived: 2026-12-02
+revision: 15912974
+archived: 2026-12-31
 categories:
   - "[[Category - Alderaanians]]"
   - "[[Category - Canon articles]]"
@@ -33,7 +33,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Alderaanian monarchy]][^Dawn-1]<br>• [[Alderaan Guard\|Alderaan Royal Guard]][^Dawn-1] |
 
-**Ellis Mathes** was a [[Human|human]] from the [[Planet|planet]] [[Alderaan]]. In [[9 BBY]], Mathes was [[37 BBY|28]] [[Standard year|years]] old and was serving in the [[Alderaan Guard|Alderaan Royal Guard]].[^Dawn-1]
+**Ellis Mathes** was a [[Human|human]] from the [[Planet|planet]] [[Alderaan]]. In [[9 BBY]], Mathes was twenty-eight [[Standard year|years]] old and was serving in the [[Alderaan Guard|Alderaan Royal Guard]].[^Dawn-1]
 
 ## Appearances
 
@@ -49,7 +49,7 @@ tags:
 ## Notes and references
 
 [^Dawn-1]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
-[^Birth-date-2]: According to *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*, Ellis Mathes was 28 in [[9 BBY]], thus placing their birth around [[37 BBY]].
+[^Birth-date-2]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* establishes that Ellis Mathes was twenty-eight [[Standard year|years]] old in [[9 BBY]]. Therefore, they must have been [[Reproduction|born]] around [[37 BBY]].
 
 In other languages
 

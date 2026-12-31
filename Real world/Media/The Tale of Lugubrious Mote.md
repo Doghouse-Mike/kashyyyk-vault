@@ -1,8 +1,8 @@
 ---
 title: "The Tale of Lugubrious Mote"
 source: "https://starwars.fandom.com/wiki/The_Tale_of_Lugubrious_Mote"
-revision: 15762169
-archived: 2026-12-03
+revision: 15913791
+archived: 2026-12-31
 categories:
   - "[[Category - 2020 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -123,7 +123,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Space station]] (In flashback(s))   - [[Battle station]] (In flashback(s))     - [[Death Star]] (In flashback(s))       - [[DS-1 Orbital Battle Station]] (In flashback(s)) - [[Starfighter]] (In flashback(s))   - [[TIE series]] (In flashback(s))     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] (flashback)   - [[X-wing starfighter]] (In flashback(s))     - [[T-65 X-wing starfighter]] (In flashback(s))       - [[T-65B X-wing starfighter]] (flashback) - [[Sail barge]]   - [[LO-KD57]]     - [[Khetanna]] - [[Skiff]]   - [[Bantha-II cargo skiff]] |
+| - [[Space station]] (In flashback(s))   - [[Battle station]] (In flashback(s))     - [[Death Star]] (In flashback(s))       - [[DS-1 Orbital Battle Station]] (In flashback(s)) - [[Starfighter]] (In flashback(s))   - [[TIE series]] (In flashback(s))     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]] (flashback)   - [[X-wing starfighter]] (In flashback(s))     - [[T-65 X-wing starfighter]] (In flashback(s))       - [[T-65B X-wing starfighter]] (flashback) - [[Sail barge]]   - [[LO-KD57 sail barge]]     - [[Khetanna]] - [[Skiff]]   - [[Bantha-II cargo skiff]] |
 | --- |
 
 Weapons and technology

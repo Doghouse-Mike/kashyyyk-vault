@@ -3,8 +3,8 @@ title: "Khetanna"
 aliases:
   - "Jabba's Sail Barge"
 source: "https://starwars.fandom.com/wiki/Khetanna"
-revision: 15815224
-archived: 2026-12-02
+revision: 15913848
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hutt Clan]]"
@@ -43,7 +43,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Manufacturer | [[Ubrikkian Industries]][^USW-1] |
-> | Type | Modified [[LO-KD57]] luxury [[Sail barge\|sail barge]][^Rebel-Files-2] |
+> | Type | Modified [[LO-KD57 sail barge\|LO-KD57]] luxury [[Sail barge\|sail barge]][^Rebel-Files-2] |
 > | **Technical specifications** | |
 > | Length | 30 [[Meter\|meters]][^Databank-3] |
 > | Height/depth | 9.5 meters[^FF-4] |
@@ -62,7 +62,7 @@ tags:
 > ―[[G'kolu]] and Teal
 >
 
-The ***Khetanna*** was an [[LO-KD57]] luxury [[Sail barge|sail barge]] manufactured by [[Ubrikkian Industries]] that was modified to suit the needs of the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure|Jabba]]. After the [[Jedi Knight]] [[Luke Skywalker]] [[Death|killed]] Jabba's pet [[Rancor|rancor]] [[Pateesa]], the crime lord demanded Skywalker and his companions [[Han Solo]] and [[Chewbacca]] be executed at the [[Great Pit of Carkoon]]. The Hutt and his entourage traveled to the pit in *Khetanna* in order to view the executions, but the prisoners managed to board the sail barge and kill Jabba, destroying the sail barge as they escaped.
+The ***Khetanna*** was an [[LO-KD57 sail barge|LO-KD57]] luxury [[Sail barge|sail barge]] manufactured by [[Ubrikkian Industries]] that was modified to suit the needs of the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure|Jabba]]. After the [[Jedi Knight]] [[Luke Skywalker]] [[Death|killed]] Jabba's pet [[Rancor|rancor]] [[Pateesa]], the crime lord demanded Skywalker and his companions [[Han Solo]] and [[Chewbacca]] be executed at the [[Great Pit of Carkoon]]. The Hutt and his entourage traveled to the pit in *Khetanna* in order to view the executions, but the prisoners managed to board the sail barge and kill Jabba, destroying the sail barge as they escaped.
 
 ## Characteristics
 

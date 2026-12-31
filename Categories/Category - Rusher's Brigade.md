@@ -15,7 +15,7 @@ Members of [[Rusher's Brigade]] [[Mercenary - Legends|mercenaries]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (18)
 
 - [[Beadle Lubboon]]
 - [[Coyn'skar Battalion]]
@@ -27,7 +27,6 @@ Members of [[Rusher's Brigade]] [[Mercenary - Legends|mercenaries]].
 - [[Prenda Novallo]]
 - [[Rantok Battalion]]
 - [[Ripper Battalion]]
-- [[Rusher's Brigade]]
 - [[Ryland Dackett]]
 - [[Sat'skar Battalion]]
 - [[Serraknife Battalion]]

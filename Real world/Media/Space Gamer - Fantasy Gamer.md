@@ -3,8 +3,8 @@ title: "Space Gamer/Fantasy Gamer"
 aliases:
   - "Space Gamer/Fantasy Gamer"
 source: "https://starwars.fandom.com/wiki/Space_Gamer/Fantasy_Gamer"
-revision: 15876571
-archived: 2026-12-03
+revision: 15913581
+archived: 2026-12-31
 categories:
   - "[[Category - Unlicensed media and sources]]"
   - "[[Category - Unlicensed roleplaying magazines]]"
@@ -26,13 +26,13 @@ The ***Space Gamer/Fantasy Gamer*** Magazine was a digest quarterly magazine dev
 
 - ![SpaceGamerCite|67](https://static.wikia.nocookie.net/starwars/images/b/bc/SpaceGamerCite.png/revision/latest/scale-to-width-down/800)
 
-   "Keeping the Force with your Campaign" — *Space Gamer/Fantasy Gamer* 83 ([[List of unlicensed sources|Unlicensed]])
+   "Keeping the Force with your Campaign" — *Space Gamer/Fantasy Gamer* 83
 - ![SpaceGamerCite|67](https://static.wikia.nocookie.net/starwars/images/b/bc/SpaceGamerCite.png/revision/latest/scale-to-width-down/800)
 
-   "[[Death of a Hero]]" — *Space Gamer/Fantasy Gamer* Volume 2, Number 1 ([[List of unlicensed sources|Unlicensed]])
+   "[[Death of a Hero]]" — *Space Gamer/Fantasy Gamer* Volume 2, Number 1
 - ![SpaceGamerCite|67](https://static.wikia.nocookie.net/starwars/images/b/bc/SpaceGamerCite.png/revision/latest/scale-to-width-down/800)
 
-   "[[Peekoine Opera Blues]]" — [[Space Gamer - Fantasy Gamer 88|*Space Gamer/Fantasy Gamer* 88]] ([[List of unlicensed sources|Unlicensed]])
+   "[[Peekoine Opera Blues]]" — [[Space Gamer - Fantasy Gamer 88|*Space Gamer/Fantasy Gamer* 88]]
 
 ## Notes and references
 
@@ -44,4 +44,4 @@ The ***Space Gamer/Fantasy Gamer*** Magazine was a digest quarterly magazine dev
 - [Space Gamer, The Parade of Ownership](https://web.archive.org/web/20040615021154/https://www.spacegamer.com/spacegamer/H01.asp) (English) on [www.spacegamer.com](https://www.spacegamer.com) ([original page](https://www.spacegamer.com/spacegamer/H01.asp) now obsolete)
 
 - Related categories:
-- Space Gamer/Fantasy Gamer
+- [[Category - Space Gamer - Fantasy Gamer|Space Gamer/Fantasy Gamer]]

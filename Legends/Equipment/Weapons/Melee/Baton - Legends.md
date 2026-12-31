@@ -4,8 +4,8 @@ aliases:
   - "Baton/Legends"
   - "Police baton"
 source: "https://starwars.fandom.com/wiki/Baton/Legends"
-revision: 15828568
-archived: 2026-12-02
+revision: 15914010
+archived: 2026-12-31
 categories:
   - "[[Category - Blunt weaponry]]"
   - "[[Category - Coruscant Security Force]]"
@@ -56,6 +56,7 @@ Varieties of batons included nonlethal [[Stun - Legends|stunning]] models such a
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - "[[Shadows of Coruscant]]" — *[[Star Wars Roleplaying Game Core Rulebook]]*
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Murders]]"
 - "[[The Traitor's Gambit]]" – *[[Dawn of Defiance]]* [campaign](https://web.archive.org/web/20091217092716/http://wizards.com/default.asp?x=starwars/article/dodcampaign)
 - "[[Trouble Brewing]]" — [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
@@ -87,4 +88,4 @@ Varieties of batons included nonlethal [[Stun - Legends|stunning]] models such a
 - [Baton](https://en.wikipedia.org/wiki/Baton_(law_enforcement%29) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Batons and clubs
+- [[Category - Batons and clubs|Batons and clubs]]

@@ -1,8 +1,8 @@
 ---
 title: "Shadow of Maul 1"
 source: "https://starwars.fandom.com/wiki/Shadow_of_Maul_1"
-revision: 15889352
-archived: 2026-12-21
+revision: 15914161
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -243,6 +243,6 @@ Miscellanea
 
 In other languages
 
-- [français](https://starwars.fandom.com/fr/wiki/Shadow_of_Maul_1)
+- [français](https://starwars.fandom.com/fr/wiki/L%27Ombre_de_Maul_1)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%9D%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A9%E1%83%A0%E1%83%93%E1%83%98%E1%83%9A%E1%83%98_1)
 - [polski](https://www.ossus.pl/biblioteka/Shadow_of_Maul,_Part_I)

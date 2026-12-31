@@ -3,8 +3,8 @@ title: "Rose Tico"
 aliases:
   - "Rose (Resistance)"
 source: "https://starwars.fandom.com/wiki/Rose_Tico"
-revision: 15818455
-archived: 2026-12-03
+revision: 15913449
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cobalt Squadron personnel]]"
@@ -352,6 +352,7 @@ According to [[Leland Chee]] of the [[Lucasfilm Story Group]], he and other crea
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [[LEGO Kids Memory Game]]
 - [LEGO Star Wars Summer Vacation | Official Trailer | Disney+](https://www.youtube.com/watch?v=RZnXjJqJp8g) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220621140442/https://www.youtube.com/watch?v=RZnXjJqJp8g)) ([Posted on StarWars.com](https://web.archive.org/web/20220621162626/https://www.starwars.com/video/official-trailer-lego-star-wars-summer-vacation))
@@ -414,7 +415,7 @@ According to [[Leland Chee]] of the [[Lucasfilm Story Group]], he and other crea
 [^39]: ['Star Wars' Screenwriter Chris Terrio on Ending the 42-year 'Skywalker' Saga](https://www.awardsdaily.com/2019/12/24/star-wars-screenwriter-chris-terrio-on-ending-the-42-year-skywalker-saga) by Moye, Clarence on awardsdaily.com ([[December 30]], [[2019]]) ([backup link](https://web.archive.org/web/20200219162955/https://www.awardsdaily.com/2019/12/24/star-wars-screenwriter-chris-terrio-on-ending-the-42-year-skywalker-saga))
 [^40]: [Star Wars Writer Clarifies Kelly Marie Tran's Limited Rise of Skywalker Role](https://www.vulture.com/2019/12/star-wars-the-rise-of-skywalker-writer-on-kelly-marie-tran.html) by Ivie, Devon on Vulture ([[December 29]], [[2019]]) ([backup link](https://web.archive.org/web/20200819094358/https://www.vulture.com/2019/12/star-wars-the-rise-of-skywalker-writer-on-kelly-marie-tran.html))
 [^Possible-Return-41]: ["We've Talked About It': Kelly Marie Tran on Possible Return as Rose Tico in New Star Wars Project](https://www.cbr.com/kelly-marie-tran-star-wars-return-exclusive) by Drake, Grae and Dick, Jeremy on [*CBR*](https://en.wikipedia.org/wiki/Comic_Book_Resources) ([[April 15]], [[2025]]) ([backup link](https://web.archive.org/web/20250415201936/https://www.cbr.com/kelly-marie-tran-star-wars-return-exclusive))
-[^Chee-Rose-Rey-42]: [[Leland Chee]] ([@holocronkeeper.bsky.social](https://bsky.app/profile/holocronkeeper.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/holocronkeeper.bsky.social/post/3lb6jhdq67k2m) on [[November 17]], [[2024]]): "We have the absolute best time putting them in scenes together in our animated LEGO Star Wars content." ([backup link](https://web.archive.org/web/20260923235116/https://bsky.app/profile/holocronkeeper.bsky.social/post/3lb6jhdq67k2m)) (In respone to: "Rey and Rose talking flight details. I wish they got any screen time together, but we're cursed. #rey #rosetico"?) |
+[^Chee-Rose-Rey-42]: [[Leland Chee]] ([@holocronkeeper.bsky.social](https://bsky.app/profile/holocronkeeper.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/holocronkeeper.bsky.social/post/3lb6jhdq67k2m) on [[November 17]], [[2024]]): "We have the absolute best time putting them in scenes together in our animated LEGO Star Wars content." ([backup link](https://web.archive.org/web/20260923235116/https://bsky.app/profile/holocronkeeper.bsky.social/post/3lb6jhdq67k2m)) (In respone to: "Rey and Rose talking flight details. I wish they got any screen time together, but we're cursed. #rey #rosetico"?) |
 | --- |
 
 ## External link

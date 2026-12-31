@@ -4,8 +4,8 @@ aliases:
   - "Timeline of Star Wars Legends short stories"
   - "Timeline of short stories"
 source: "https://starwars.fandom.com/wiki/Timeline_of_Legends_short_stories"
-revision: 15899158
-archived: 2026-12-21
+revision: 15914072
+archived: 2026-12-31
 categories:
   - "[[Category - Legends short stories]]"
   - "[[Category - Media timelines]]"
@@ -398,14 +398,14 @@ This a **timeline for short stories considered canon in the Legends continuity**
 | [[Rise of the Empire era]] | RPG | *[[Dark Soul]]* | [[August]] [[Cynthia Hahn\|& Cynthia Hahn]] | [[Living Force (roleplaying campaign)\|Living Force]] | 2001-01 |
 | [[Rise of the Empire era]] | RPG | *[[Disapproval]]* | [[August]] [[Cynthia Hahn\|& Cynthia Hahn]] | [[Living Force (roleplaying campaign)\|Living Force]] | 2001-01 |
 | [[Rise of the Empire era]] | RPG | *[[Picutorion Viewed From the Top]]* | [[Greg Gorden]] | *[[Imperial Sourcebook]]* | 1989-10 |
-| [[Rise of the Empire era]] | RPG | *[[Song for a Fallen Nomad]]* | [[Bill Slavicsek]] [[Curtis Smith]] | [[The Star Wars Sourcebook]] | 1987-10-01 |
+| [[Rise of the Empire era]] | RPG | *[[Song for a Fallen Nomad]]* | [[Bill Slavicsek]] [[Curtis Smith]] | [[The Star Wars Sourcebook]] | 1987-11 |
 | [[Rise of the Empire era]] | RPG | *[[The Assault on Protazk]]* | [[Rick D. Stuart]] | *[[Imperial Sourcebook]]* | 1989-10 |
 | [[Rise of the Empire era]] | RPG | [[The Pit (short story)\|*The Pit*]] | [[Michael Stern]] | [[Galaxy Guide 5 - Return of the Jedi\|Galaxy Guide 5: Return of the Jedi]] | 1990-01 |
-| [[Rise of the Empire era]] | RPG | "[[The Promotion of Lieutenant Veers]]" | [[Bill Slavicsek]] [[Curtis Smith]] | [[The Star Wars Sourcebook]] | 1987-10-01 |
+| [[Rise of the Empire era]] | RPG | "[[The Promotion of Lieutenant Veers]]" | [[Bill Slavicsek]] [[Curtis Smith]] | [[The Star Wars Sourcebook]] | 1987-11 |
 | [[Rebellion era]] | RPG | *[[A Favor Done\|A Favor Done...]]* | [[Bill Smith]] | [[Secrets of the Sisar Run]] | 1997-07-14 |
 | [[Rebellion era]] | RPG | *[[All the Extras]]* | [[Peter M. Schweighofer]] | [[Shadows of the Empire Sourcebook]] | 1996-06 |
 | [[Rebellion era]] | AJ | *[[An Extinct Guest]]* | [[Trevor J. Wilson]] [[Craig Robert Carey]] | [[Star Wars Adventure Journal 14]] | 1997-08-01 |
-| [[Rebellion era]] | RPG | *[[Balancing the Books]]* | [[Bill Slavicsek]] [[Curtis Smith]] | [[The Star Wars Sourcebook]] | 1987-10-01 |
+| [[Rebellion era]] | RPG | *[[Balancing the Books]]* | [[Bill Slavicsek]] [[Curtis Smith]] | [[The Star Wars Sourcebook]] | 1987-11 |
 | [[Rebellion era]] | RPG | *[[Better Than Nothing]]* | [[Peter M. Schweighofer]] | [[Shadows of the Empire Sourcebook]] | 1996-06 |
 | [[Rebellion era]] | RPG | *[[Bounty's Due]]* | [[Peter M. Schweighofer]] | [[Shadows of the Empire Sourcebook]] | 1996-06 |
 | [[Rebellion era]] | RPG | [[Buyer's Market (Galaxy Guide 10)\|*Buyer's Market*]] | [[Greg Gorden]] | [[Galaxy Guide 10 - Bounty Hunters\|Galaxy Guide 10: Bounty Hunters]] | 1994-03 |
@@ -429,7 +429,7 @@ This a **timeline for short stories considered canon in the Legends continuity**
 | [[Rebellion era]] | RPG | *[[The Cracken Twist]]* | [[Bill Slavicsek]] | [[The Last Command Sourcebook]] | 1994-03 |
 | [[Rebellion era]] | RPG | *[[The End of an Era]]* | [[Martin Wixted]] | [[Galaxy Guide 7 - Mos Eisley\|Galaxy Guide 7: Mos Eisley]] | 1993-02 |
 | [[Rebellion era]] | RPG | *[[The Other Side of the Story]]* | [[Rick D. Stuart]] | [[Galaxy Guide 10 - Bounty Hunters\|Galaxy Guide 10: Bounty Hunters]] | 1994-03 |
-| [[Rebellion era]] | RPG | *[[The Shame of Seggor Tels]]* |  | [[The Star Wars Sourcebook]] | 1987-10-01 |
+| [[Rebellion era]] | RPG | *[[The Shame of Seggor Tels]]* |  | [[The Star Wars Sourcebook]] | 1987-11 |
 | [[Rebellion era]] | RPG | *[[We Are Made of Suffering]]* | [[Peter M. Schweighofer]] | [[Shadows of the Empire Sourcebook]] | 1996-06 |
 | [[Rebellion era]] | RPG | *[[Whiskers]]* | [[Timothy S. O'Brien]] | [[Rules of Engagement - The Rebel SpecForce Handbook\|Rules of Engagement: The Rebel SpecForce Handbook]] | 1997-07 |
 | [[Rebellion era]] | RPG | *[[With All These TIEs, Why Did We Win at Yavin_\|With All These TIEs, Why Did We Win at Yavin?]]* | [[Bill Slavicsek]] | [[Death Star Technical Companion]] | 1991 |

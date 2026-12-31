@@ -3,8 +3,8 @@ title: "Descartes: Le Supplément"
 aliases:
   - "Descartes: Le Supplément"
 source: "https://starwars.fandom.com/wiki/Descartes:_Le_Supplément"
-revision: 15835646
-archived: 2026-12-02
+revision: 15913585
+archived: 2026-12-31
 categories:
   - "[[Category - Unlicensed roleplaying magazines]]"
 kind: "Media"
@@ -54,7 +54,7 @@ The print article *[[La guerre des loups]]* contains the attribution: *"STAR WAR
 
 ## Notes and references
 
-[^D9Lgdl-1]: "[[La guerre des loups]]" — [[Descartes - Le Supplément 9|*Descartes: Le Supplément* 9]] ([[List of unlicensed sources|Unlicensed]])
+[^D9Lgdl-1]: "[[La guerre des loups]]" — [[Descartes - Le Supplément 9|*Descartes: Le Supplément* 9]]
 
 - Related categories:
-- Descartes: Le Supplément
+- [[Category - Descartes - Le Supplément|Descartes: Le Supplément]]

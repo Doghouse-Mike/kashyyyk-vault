@@ -1,8 +1,8 @@
 ---
 title: "Teebo"
 source: "https://starwars.fandom.com/wiki/Teebo"
-revision: 15720780
-archived: 2026-12-03
+revision: 15913445
+archived: 2026-12-31
 categories:
   - "[[Category - Bright Tree tribe]]"
   - "[[Category - Canon articles]]"
@@ -106,6 +106,7 @@ Teebo was played in [[Star Wars - Episode VI Return of the Jedi|*Star Wars* Epis
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 

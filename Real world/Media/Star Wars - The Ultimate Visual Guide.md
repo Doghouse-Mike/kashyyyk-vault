@@ -6,8 +6,8 @@ aliases:
   - "The Ultimate Visual Guide"
   - "Ultimate Visual Guide"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Ultimate_Visual_Guide"
-revision: 14928915
-archived: 2026-12-03
+revision: 15913570
+archived: 2026-12-31
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends media]]"
@@ -57,7 +57,7 @@ Star Wars: The Ultimate Visual Guide *is the definitive companion to George Luca
 - **A GALAXY FAR, FAR AWAY…**
   - [[Timeline of galactic history - Legends|Galactic History]]
   - [[The galaxy - Legends|The Galaxy]]
-  - Special Technology
+  - [[Category - Technology|Special Technology]]
   - The [[Jedi - Legends|Jedi Order]]
   - The [[Sith - Legends|Sith]]
 - **THE [[Galactic Republic - Legends|OLD REPUBLIC]]**
@@ -116,7 +116,7 @@ Star Wars: The Ultimate Visual Guide *is the definitive companion to George Luca
   - Merchandise
   - Continuing the Saga
   - *Star Wars* Publishing
-  - Video Games
+  - [[Category - Computer and video games|Video Games]]
 - *Star Wars* Timeline
 - Index
 - Acknowledgments
@@ -210,7 +210,7 @@ Miscellanea
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/Die_illustrierte_Chronik_der_kompletten_Saga)
+- [Deutsch](https://www.jedipedia.net/wiki/Die_illustrierte_Chronik_der_kompletten_Saga_(2005%29)
 - [español](https://starwars.fandom.com/es/wiki/Star_Wars:_La_Gu%C3%ADa_Definitiva)
 - [français](https://starwars.fandom.com/fr/wiki/Star_Wars_:_L%27Encyclop%C3%A9die_Absolue)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%95%E1%83%98%E1%83%96%E1%83%A3%E1%83%90%E1%83%9A%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9B%E1%83%94%E1%83%92%E1%83%96%E1%83%A3%E1%83%A0%E1%83%98)

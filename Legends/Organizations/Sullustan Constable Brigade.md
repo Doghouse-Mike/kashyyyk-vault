@@ -1,9 +1,10 @@
 ---
 title: "Sullustan Constable Brigade"
 source: "https://starwars.fandom.com/wiki/Sullustan_Constable_Brigade"
-revision: 15064689
-archived: 2026-12-03
+revision: 15913123
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Law enforcement agencies]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Organizations of Sullust]]"

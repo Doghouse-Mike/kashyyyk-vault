@@ -3,8 +3,8 @@ title: "Entertainment Clearances"
 aliases:
   - "Entertainment Clearances, Inc."
 source: "https://starwars.fandom.com/wiki/Entertainment_Clearances"
-revision: 15799174
-archived: 2026-12-02
+revision: 15913604
+archived: 2026-12-31
 kind: "Companies"
 tags:
   - fandom/starwars
@@ -18,7 +18,7 @@ tags:
 > | Founder(s) | [[Cassandra Barbour]] (Co-founder)[^Cassandra-Linked-2] |
 > | Headquarters | Long Beach, California[^ECI-Linked-1] |
 
-**Entertainment Clearances** was founded in [[1997]] by [[Cassandra Barbour]] and provided intellectual property licensing to *Star Wars* projects, including *[[Star Wars Resistance]]*. Barbour was president of the company when she left in [[2020]].[^Cassandra-Linked-2]
+**Entertainment Clearances** Incorporated was founded in [[1997]] by [[Cassandra Barbour]] and provided intellectual property licensing to *Star Wars* projects, including *[[Star Wars Resistance]],* Barbour was president of the company when she left in [[2020]].[^Cassandra-Linked-2]
 
 ### Filmography
 

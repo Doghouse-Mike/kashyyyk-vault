@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Rebel squadron"
 source: "https://starwars.fandom.com/wiki/Unidentified_Rebel_squadron"
-revision: 15912209
-archived: 2026-12-29
+revision: 15913650
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance to Restore the Republic starfighter squadrons]]"
   - "[[Category - Canon articles]]"
@@ -43,7 +43,7 @@ During the [[Galactic Civil War]] between the [[Alliance to Restore the Republic
 
 No one in the waiting squadron complained, despite a [[RZ-1 A-wing interceptor]] [[Unidentified Rebel pilot (Barion Raner)|pilot]] in the unit having been badly injured, and they carried on holding position. While Blue Squadron took up the berths, the injured [[Pilot|pilot]] stopped responding or maneuvering and her starfighter eventually drifted away. When the fleet departed, it left her behind. [[Barion Raner]], one of the Blue Squadron pilots, later learned of the pilot who had been left behind and spoke about her and the squadron during an interview with [[Historian|historian]] [[Arhul Hextrophon]] that occurred shortly after the [[Battle of Jakku|end]] of the war[^StarPilots-1] in [[5 ABY]].[^Timelines-2]
 
-The interview was part of preparation for [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]], a planned exhibition at the [[Museum for Galactic Conflict]] on the [[Planet|planet]] [[Coruscant]]. The event was cancelled before it opened, but a [[Data-tape|datatape]] of Raner's interview was sent to the former Rebel [[Pilot|pilot]] [[Wedge Antilles]], who kept it stored on the planet [[Akiva]]. Shortly after the [[Battle of Exegol]][^StarPilots-1] in [[35 ABY]],[^Timelines-2] he used the interview mentioning the squadron during the creation of the [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] with the [[Military protocol droid|military protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^StarPilots-1]
+The interview was part of preparation for [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]], a planned exhibition at the [[Museum for Galactic Conflict]] on the [[Planet|planet]] [[Coruscant]]. The event was cancelled before it opened, but a [[Data-tape|datatape]] of Raner's interview was sent to the former Rebel pilot [[Wedge Antilles]], who kept it stored on the planet [[Akiva]]. Shortly after the [[Battle of Exegol]][^StarPilots-1] in [[35 ABY]],[^Timelines-2] he used the interview mentioning the squadron during the creation of the [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] with the [[Military protocol droid|military protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^StarPilots-1]
 
 ## Behind the scenes
 

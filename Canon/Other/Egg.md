@@ -4,8 +4,8 @@ aliases:
   - "Eggs"
   - "Roe"
 source: "https://starwars.fandom.com/wiki/Egg"
-revision: 15886257
-archived: 2026-12-21
+revision: 15913875
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Reproduction]]"
@@ -72,6 +72,9 @@ The *[[Star Wars]]*-*[[Puzzle & Dragons]]* collaboration featured major *Star Wa
 - *[[Fortnite]]*
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[The Storms of Taul]]" (Mentioned only)
 - *[[Happy Color]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 
 ## Sources
 

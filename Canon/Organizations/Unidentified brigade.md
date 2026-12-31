@@ -1,9 +1,10 @@
 ---
 title: "Unidentified brigade"
 source: "https://starwars.fandom.com/wiki/Unidentified_brigade"
-revision: 15533039
-archived: 2026-12-03
+revision: 15913126
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Canon articles]]"
   - "[[Category - First Order army units]]"
 affiliation:

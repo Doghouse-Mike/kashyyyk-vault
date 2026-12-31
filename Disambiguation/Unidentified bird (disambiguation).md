@@ -1,8 +1,8 @@
 ---
 title: "Unidentified bird (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Unidentified_bird_(disambiguation)"
-revision: 15539467
-archived: 2026-12-03
+revision: 15913743
+archived: 2026-12-31
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -28,6 +28,7 @@ tags:
 ## Non-canon
 
 - **[[Unidentified bird (Azen)]]**
+- **[[Unidentified bird (D'Qar)]]**
 - **[[Unidentified bird (Hadlyn)]]**
 
 ---

@@ -5,8 +5,8 @@ aliases:
   - "Destroyer droid"
   - "Droidekas"
 source: "https://starwars.fandom.com/wiki/Droideka"
-revision: 15911892
-archived: 2026-12-29
+revision: 15913888
+archived: 2026-12-31
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -141,6 +141,9 @@ A massive, [[Unidentified droideka (Zonus Corporation)|golden-plated droideka mo
    *[[LEGO Star Wars - Droid Tales|LEGO Star Wars: Droid Tales]]* — "[[Exit from Endor]]" (In flashback(s))
 - [[LEGO Star Wars - Revenge of the Sith (Scholastic)|*LEGO Star Wars: Revenge of the Sith* picture book]]
 - *[[Disney Infinity 3.0]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Luke's First Test]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[The Gift of Giving]]" — [[LEGO Star Wars 78|*LEGO Star Wars* 78]]

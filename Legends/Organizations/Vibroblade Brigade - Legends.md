@@ -3,9 +3,10 @@ title: "Vibroblade Brigade/Legends"
 aliases:
   - "Vibroblade Brigade/Legends"
 source: "https://starwars.fandom.com/wiki/Vibroblade_Brigade/Legends"
-revision: 13927787
-archived: 2026-12-03
+revision: 15913129
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Corporate Alliance military units]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Mercenary units]]"

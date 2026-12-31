@@ -1,8 +1,8 @@
 ---
 title: "Greg Pak"
 source: "https://starwars.fandom.com/wiki/Greg_Pak"
-revision: 15723268
-archived: 2026-12-02
+revision: 15914117
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -130,6 +130,7 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Greg_Pak)
+- [français](https://starwars.fandom.com/fr/wiki/Greg_Pak)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%92%E1%83%A0%E1%83%94%E1%83%92_%E1%83%9E%E1%83%90%E1%83%99%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B0%E3%83%AC%E3%83%83%E3%82%B0%E3%83%BB%E3%83%91%E3%83%83%E3%82%AF)
 - [polski](https://www.ossus.pl/biblioteka/Greg_Pak)

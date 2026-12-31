@@ -1,8 +1,8 @@
 ---
 title: "Marrok's Fiend fighter"
 source: "https://starwars.fandom.com/wiki/Marrok's_Fiend_fighter"
-revision: 15912627
-archived: 2026-12-29
+revision: 15913241
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - RP82 Fiend fighters]]"
@@ -54,11 +54,14 @@ tags:
 
 ## Description
 
-![Marrok's modified RP82|280](https://static.wikia.nocookie.net/starwars/images/8/82/RP82FiendFighter-CGSWG.png/revision/latest/scale-to-width-down/800)
+![The targeting computer of Marrok's Fiend fighter|280](https://static.wikia.nocookie.net/starwars/images/9/93/MarroksTargetingComputer-PartThreeTimeToFly.png/revision/latest/scale-to-width-down/800)
 
-Marrok's modified RP82
+> [!quote] Image text
+> The targeting computer of Marrok's Fiend fighter
 
-Marrok's Fiend fighter[^Databank-5] was a modified [[RP82 Fiend fighter]] flown by[^StarfighterEncyclopedia-1] the [[Force-sensitive]] [[Mercenary|mercenary]] [[Marrok]] during his [[Morgan Elsbeth's forces|work]] for the [[Imperial Remnant]] under the [[Nightsisters|Nightsister]] [[Morgan Elsbeth]].[^SWE-2] The [[Starship|starship]] featured a single-[[Pilot|pilot]] [[Cockpit|cockpit]] and a [[Comm unit|communication system]]. It was armed with a [[Targeting computer|targeting computer]],[^Time-3] two [[Laser cannon|laser cannons]] mounted at the cockpit, and two laser [[Cannon|cannons]] on the wingtips.[^History-4] The laser cannons that fired [[Color|green]] lasers.[^Time-3] Marrok's [[Starfighter|starfighter]] featured [[Color|gold]] side panels on its front-mounted wings, denoting it as the leader of its squadron, which was the same for[^TimeAD-6] fellow mercenary [[Shin Hati]]'s [[Shin Hati's Fiend fighter|Fiend fighter]].[^SWE-2] The [[Starship|starship]]'s [[Hull|hull]] was painted silver and yellow,[^History-4] though the paint was worn. The tops of the wings featured a red line.[^Databank-5]
+The targeting computer of Marrok's Fiend fighter
+
+Marrok's Fiend fighter[^Databank-5] was a modified [[RP82 Fiend fighter]] flown by[^StarfighterEncyclopedia-1] the [[Force-sensitive]] [[Mercenary|mercenary]] [[Marrok]] during his [[Morgan Elsbeth's forces|work]] for the [[Imperial Remnant]] under the [[Nightsisters|Nightsister]] [[Morgan Elsbeth]].[^SWE-2] The [[Starship|starship]] featured a single-[[Pilot|pilot]] [[Cockpit|cockpit]] and a [[Comm unit|communication system]]. It was armed with a [[Targeting computer|targeting computer]],[^Time-3] two [[Laser cannon|laser cannons]] mounted at the cockpit, and two laser [[Cannon|cannons]] on the wingtips.[^History-4] The laser cannons fired [[Color|green]] lasers. The starfighter's wings also featured lights to illuminate dark or foggy areas.[^Time-3] Marrok's [[Starfighter|starfighter]] featured [[Color|gold]] side panels on its front-mounted wings, denoting it as the leader of its squadron, which was the same for[^TimeAD-6] fellow mercenary [[Shin Hati]]'s [[Shin Hati's Fiend fighter|Fiend fighter]].[^SWE-2] The [[Starship|starship]]'s [[Hull|hull]] was painted silver and yellow,[^History-4] though the paint was worn. The tops of the wings featured a red line.[^Databank-5]
 
 ## History
 
@@ -67,7 +70,7 @@ Marrok's Fiend fighter[^Databank-5] was a modified [[RP82 Fiend fighter]] flown 
 > ―Huyang
 >
 
-During Morgan Elsbeth's [[Quest to find Ezra Bridger|search]] for the [[Galactic Empire|Imperial]] [[Grand Admiral]] [[Mitth'raw'nuruodo]], Elsbeth worked to ensure her mercenaries were well-equipped, including supplying Marrok with his RP82 Fiend fighter.[^SWE-2] In [[9 ABY]],[^9ABY-7] when the [[Droid|droid]] [[Huyang]], [[Jedi]] [[Ahsoka Tano]], and [[Padawan]] [[Sabine Wren]] exited [[Hyperspace|hyperspace]] aboard their [[T-6 shuttle]] near the [[Planet|planet]] [[Seatos]] to investigate and thwart Elsbeth's plans, Marrok and Hati each led a squadron of three Fiend fighters to [[Starfighter combat|protect]][^Time-3] the *[[Eye of Sion]]*,[^Companion-8] a [[Hyperspace transport ring|hyperspace transport ring]] that Elsbeth planned to utilize to travel [[Far galaxy|outside]] [[The galaxy|the galaxy]] to find Mitth'raw'nuruodo. The T-6 [[Shuttle|shuttle]]'s [[Alarm system|alarms]] rang as the two squadrons approached it from behind.[^Time-3]
+During Morgan Elsbeth's [[Quest to find Ezra Bridger|search]] for the [[Galactic Empire|Imperial]] [[Grand Admiral]] [[Mitth'raw'nuruodo]], Elsbeth worked to ensure her mercenaries were well-equipped, including supplying Marrok with his RP82 Fiend fighter.[^SWE-2] In [[9 ABY]],[^9ABY-7] when the [[Droid|droid]] [[Huyang]], [[Jedi]] [[Ahsoka Tano]], and [[Padawan]] [[Sabine Wren]] exited [[Hyperspace|hyperspace]] aboard their [[T-6 shuttle]] near the [[Planet|planet]] [[Seatos]] to investigate and thwart Elsbeth's plans, Marrok and Hati each led a squadron of three Fiend fighters to [[Starfighter combat|protect]][^Time-3] the *[[Eye of Sion]]*,[^Companion-8] a [[Hyperspace transport ring|hyperspace transport ring]] that Elsbeth planned to utilize to travel [[Far galaxy|outside]] [[The galaxy|the galaxy]] to find Mitth'raw'nuruodo. The T-6 [[Shuttle|shuttle]]'s [[Alarm system|alarms]] rang as the two squadrons approached it from behind, with Huyang informing his companions of the squadrons.[^Time-3]
 
 ## Behind the scenes
 

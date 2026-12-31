@@ -4,8 +4,8 @@ aliases:
   - "Max Rebo"
   - "Max Reebo"
 source: "https://starwars.fandom.com/wiki/Maximilian_Rebo"
-revision: 15881250
-archived: 2026-12-02
+revision: 15913428
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -151,6 +151,7 @@ Rebo's design in the non-canon [[2022]] [[Star Wars video games|video game]] *[[
 ### Non-canon sources
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [LEGO Star Wars Summer Vacation | Official Trailer | Disney+](https://www.youtube.com/watch?v=RZnXjJqJp8g) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220621140442/https://www.youtube.com/watch?v=RZnXjJqJp8g)) ([Posted on StarWars.com](https://web.archive.org/web/20220621162626/https://www.starwars.com/video/official-trailer-lego-star-wars-summer-vacation))
 - [5 Things We Love About the *LEGO Star Wars Summer Vacation* Trailer](https://www.starwars.com/news/lego-star-wars-summer-vacation-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220621141432/https://www.starwars.com/news/lego-star-wars-summer-vacation-trailer)) (Picture only)

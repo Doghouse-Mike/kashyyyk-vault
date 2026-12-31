@@ -1,8 +1,8 @@
 ---
 title: "Andrea Di Vito"
 source: "https://starwars.fandom.com/wiki/Andrea_Di_Vito"
-revision: 15877761
-archived: 2026-12-02
+revision: 15914217
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
@@ -33,3 +33,7 @@ tags:
 ## Notes and references
 
 [^Marvel-1]: [Star Wars (2020) #36](https://www.marvel.com/comics/issue/103043/star_wars_2020_36) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20230701023512/https://www.marvel.com/comics/issue/103043/star_wars_2020_36))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Andrea_Di_Vito)

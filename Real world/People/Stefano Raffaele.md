@@ -1,8 +1,8 @@
 ---
 title: "Stefano Raffaele"
 source: "https://starwars.fandom.com/wiki/Stefano_Raffaele"
-revision: 15238564
-archived: 2026-12-03
+revision: 15914172
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
@@ -32,3 +32,7 @@ tags:
 
    "[[Launchpad]]" — [[Star Wars Insider 231|*Star Wars Insider* 231]]
 - [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Stefano_Raffaele)

@@ -3,14 +3,15 @@ title: "Category:Grand Army of the Republic brigades"
 aliases:
   - "Category:Grand Army of the Republic brigades"
 source: "https://starwars.fandom.com/wiki/Category:Grand_Army_of_the_Republic_brigades"
-revision: 14096540
-archived: 2026-12-21
+revision: 15913108
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Grand Army of the Republic units]]"
 tags:
   - fandom/starwars
 ---
-For [[Brigade|brigades]] of the [[Grand Army of the Republic]].
+This category is for [[Brigade|brigades]] of the [[Grand Army of the Republic]].
 
 In other languages
 

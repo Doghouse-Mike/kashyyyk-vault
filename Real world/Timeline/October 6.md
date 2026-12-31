@@ -3,8 +3,8 @@ title: "October 6"
 aliases:
   - "Oct 6"
 source: "https://starwars.fandom.com/wiki/October_6"
-revision: 15911453
-archived: 2026-12-29
+revision: 15913202
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -51,7 +51,7 @@ tags:
 ## Notes and references
 
 [^Date-1]: [DVD Trilogy Featured in Das Offizielle Magazin #35](https://web.archive.org/web/20050402023205/https://www.starwars.com/community/news/2004/10/news20041001.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2004/10/news20041001.html) is defunct)
-[^DOM59-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 59|*Star Wars - Das offizielle Magazin* 59]] was published on **October 6**, [[2010]].
+[^DOM59-2]: [Homepage](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 59|*Star Wars - Das offizielle Magazin* 59]] was published on **October 6**, [[2010]].
 
 ## External links
 

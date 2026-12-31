@@ -3,8 +3,8 @@ title: "Secret mission to Tatooine"
 aliases:
   - "Battle of Tatooine"
 source: "https://starwars.fandom.com/wiki/Secret_mission_to_Tatooine"
-revision: 15818745
-archived: 2026-12-03
+revision: 15913896
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Canon articles]]"
@@ -227,6 +227,9 @@ The secret mission to Tatooine first appeared in the [[1977]] film [[Star Wars -
 - ![DroidTalesLogo-Dplus|54](https://static.wikia.nocookie.net/starwars/images/a/ae/DroidTalesLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[[LEGO Star Wars - Droid Tales|LEGO Star Wars: Droid Tales]]* — "[[Mission to Mos Eisley (episode)|Mission to Mos Eisley]]" (In flashback(s))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Luke's First Test]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*
 - *[[Monopoly - Star Wars Heroes vs. Villains|Monopoly: Star Wars Heroes vs. Villains]]*
 

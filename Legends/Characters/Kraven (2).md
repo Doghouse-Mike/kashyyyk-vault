@@ -3,11 +3,12 @@ title: "Kraven"
 aliases:
   - "Kraven"
 source: "https://starwars.fandom.com/wiki/Kraven"
-revision: 14206631
-archived: 2026-12-02
+revision: 15914265
+archived: 2026-12-31
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Imperial Navy admirals of the Galactic Empire]]"
+  - "[[Category - Imperial warlords]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
 continuity: "Legends"

@@ -1,8 +1,8 @@
 ---
 title: "Rachel Dodson"
 source: "https://starwars.fandom.com/wiki/Rachel_Dodson"
-revision: 15877935
-archived: 2026-12-02
+revision: 15914151
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -61,3 +61,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Rachel_Dodson)
+- [français](https://starwars.fandom.com/fr/wiki/Rachel_Dodson)

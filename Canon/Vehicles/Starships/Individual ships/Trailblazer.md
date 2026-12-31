@@ -1,8 +1,8 @@
 ---
 title: "Trailblazer"
 source: "https://starwars.fandom.com/wiki/Trailblazer"
-revision: 15820978
-archived: 2026-12-03
+revision: 15913532
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal starships]]"
@@ -68,7 +68,7 @@ The ***Trailblazer*** was a refined [[EML-850 light freighter]] from the [[Repub
 
 Kay Vess flew the *Trailblazer* to travel the galaxy together with her crew.
 
-The [[EML-850 light freighter]] was designed and produced by the [[Corellian]] ship manufacturer [[Barsha Corporation]] during the [[Republic Era]]. It was designed to be equally well-[[Armor|armored]] and cargo-capable, making it ideal for [[Smuggler|smugglers]] and other criminals, but its high [[Galactic Credit Standard|cost]] resulted in mass production being abandoned in favor of other models. The [[Freighter|freighters]] were scrapped with the exception of the *Trailblazer*, which was used by [[Sliro Barsha]] as his personal [[Starship|starship]]. The Trailblazer would then be stolen twice by [[Jet Kordo]] and [[Kay Vess]].[^Outlaws-3]
+The [[EML-850 light freighter]] was designed and produced by the [[Corellian]] ship manufacturer [[Barsha Corporation]] during the [[Republic Era]]. It was designed to be equally well-[[Armor|armored]] and cargo-capable, making it ideal for [[Smuggler|smugglers]] and other criminals, but its high [[Galactic Credit Standard|cost]] resulted in mass production being abandoned in favor of other models. The [[Freighter|freighters]] were scrapped with the exception of the *Trailblazer*, which was used by [[Sliro Barsha]] as his personal [[Starship|starship]]. The *Trailblazer* would then be stolen twice by [[Jet Kordo]] and [[Kay Vess]].[^Outlaws-3]
 
 ## Behind the scenes
 

@@ -1,9 +1,10 @@
 ---
 title: "Specialist Unit Two Hundred Seven"
 source: "https://starwars.fandom.com/wiki/Specialist_Unit_Two_Hundred_Seven"
-revision: 10140091
-archived: 2026-12-03
+revision: 15913142
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Mercenary units]]"
 continuity: "Legends"

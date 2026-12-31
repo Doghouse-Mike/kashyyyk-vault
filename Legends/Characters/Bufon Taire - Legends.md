@@ -3,8 +3,8 @@ title: "Bufon Taire/Legends"
 aliases:
   - "Bufon Taire/Legends"
 source: "https://starwars.fandom.com/wiki/Bufon_Taire/Legends"
-revision: 15906544
-archived: 2026-12-21
+revision: 15912960
+archived: 2026-12-31
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Humans]]"
@@ -51,7 +51,7 @@ In [[22 BBY - Legends|22 BBY]], Taire was again working at the club when Fett an
 
 ## Biography
 
-### Answering to criminals
+### Well-stocked barman
 
 > "*Listen, "friend." I'm giving you a chance to save your club.*"\
 > "*Please, don't shoot, I'm just a bartender! I don't want any trouble. I'm just trying to run a clean place, you know?*"\

@@ -1,8 +1,8 @@
 ---
 title: "Farsin Kappehl"
 source: "https://starwars.fandom.com/wiki/Farsin_Kappehl"
-revision: 15812300
-archived: 2026-12-02
+revision: 15913269
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Military enlisted personnel]]"
   - "[[Category - Canon articles]]"
@@ -59,6 +59,10 @@ Farsin Kappehl was portrayed by [[Dan Euston]] in *[[Rogue One - A Star Wars Sto
 - "[[The Heroes of Rogue One]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - "[[The Birth of the Rebellion]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - [Who Is Cassian Andor?](https://www.starwars.com/news/who-is-cassian-andor) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241216161329/https://www.starwars.com/news/who-is-cassian-andor)) (Indirect mention only)
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

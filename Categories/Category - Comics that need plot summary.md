@@ -11,7 +11,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,186)
+## Pages in this category (1,188)
 
 - [[101 Battle Neks]]
 - [[A Creature in the Stars!]]
@@ -643,6 +643,7 @@ tags:
 - [[Life Day 1]]
 - [[Lockdown (comic story)]]
 - [[Lost on Tatooine]]
+- [[Luke's First Test]]
 - [[Mandalorian Memories]]
 - [[Mara Jade – By the Emperor's Hand 0]]
 - [[Mara Jade – By the Emperor's Hand 1]]
@@ -1012,6 +1013,5 @@ tags:
 - [[The Droid Defenders]]
 - [[The Droid Distraction]]
 - [[The Droid Heist]]
-- [[The Duty]]
 
-*…and 186 more — see this note's backlinks.*
+*…and 188 more — see this note's backlinks.*

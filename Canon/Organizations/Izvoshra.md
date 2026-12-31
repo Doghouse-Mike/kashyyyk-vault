@@ -1,16 +1,14 @@
 ---
 title: "Izvoshra"
 source: "https://starwars.fandom.com/wiki/Izvoshra"
-revision: 15584313
-archived: 2026-12-02
+revision: 15913091
+archived: 2026-12-31
 categories:
-  - "[[Category - Bodyguards]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Kaleesh culture]]"
-  - "[[Category - Kaleesh warriors]]"
   - "[[Category - Military units]]"
-  - "[[Category - Soldiers]]"
   - "[[Category - Stubs]]"
+  - "[[Category - Wild Space organizations]]"
 counterpart: "[[Izvoshra - Legends]]"
 continuity: "Canon"
 kind: "Organizations"
@@ -66,7 +64,7 @@ After he received his [[Cybernetics|cybernetic]] enhancements[^Lair-of-Grievous-
 
 The Izvoshra as appeared in *Star Wars* Legends.
 
-The Izvoshra was first mentioned in *[[Star Wars]]* [[Canon|canon]] in "[[Battle Droids and Other Droids of War]]" in the booklet series of *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* published by [[De Agostini|Altaya]] on [[July 27]], [[2021]].[^BDOWD-3] In the [[Star Wars Legends|*Star Wars* Legends]], Izvoshra first appeared in "[[The Eyes of Revolution]]," a comic story written and illustrated by [[Warren Fu]], published in the [[Dark Horse Comics]] anthology *[[Star Wars - Visionaries|Star Wars: Visionaries]]*, released on [[April 2]], [[2005]],[^Eyes-14] and was first identified as Izvoshra in the [[Wizards of the Coast]] sourcebook *[[Galaxy at War]]*, a hardcover supplement to the [[Star Wars Roleplaying Game Saga Edition Core Rulebook]] series, released on [[September 15]], [[2009]].[^gaw-15]
+The Izvoshra was first mentioned in *[[Star Wars]]* [[Canon|canon]] in "[[Battle Droids and Other Droids of War]]" in the booklet series of *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* published by [[DeAgostini|Altaya]] on [[July 27]], [[2021]].[^BDOWD-3] In the [[Star Wars Legends|*Star Wars* Legends]], Izvoshra first appeared in "[[The Eyes of Revolution]]," a comic story written and illustrated by [[Warren Fu]], published in the [[Dark Horse Comics]] anthology *[[Star Wars - Visionaries|Star Wars: Visionaries]]*, released on [[April 2]], [[2005]],[^Eyes-14] and was first identified as Izvoshra in the [[Wizards of the Coast]] sourcebook *[[Galaxy at War]]*, a hardcover supplement to the [[Star Wars Roleplaying Game Saga Edition Core Rulebook]] series, released on [[September 15]], [[2009]].[^gaw-15]
 
 ## Sources
 

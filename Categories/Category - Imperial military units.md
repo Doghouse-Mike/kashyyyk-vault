@@ -26,7 +26,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (138)
+## Pages in this category (139)
 
 - [[108th]]
 - [[39th Recon]]
@@ -117,6 +117,7 @@ In other languages
 - [[Kubaz Invader]]
 - [[Lonus]]
 - [[LRC-077]]
+- [[Luggabeast Munitioneer]]
 - [[M.A.R. Corps]]
 - [[Moff Sarne's forces]]
 - [[Nationalist Army]]

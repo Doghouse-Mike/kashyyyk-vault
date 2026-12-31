@@ -1,10 +1,9 @@
 ---
 title: "Lig sword"
 source: "https://starwars.fandom.com/wiki/Lig_sword"
-revision: 15538915
-archived: 2026-12-02
+revision: 15913094
+archived: 2026-12-31
 categories:
-  - "[[Category - Kaleesh culture]]"
   - "[[Category - Kaleesh weapons]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Swords]]"

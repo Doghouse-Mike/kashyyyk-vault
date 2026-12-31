@@ -4,8 +4,8 @@ aliases:
   - "5-Minute Star Wars Stories (2020)"
   - "5-Minute Star Wars Stories (second edition)"
 source: "https://starwars.fandom.com/wiki/Star_Wars_5-Minute_Stories"
-revision: 15833826
-archived: 2026-12-03
+revision: 15914020
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - 5-Minute Star Wars Stories series]]"
@@ -59,10 +59,10 @@ As part of the 50th anniversary of *[[Star Wars]]* in 2027, the title will be re
 - "[[Escape from Hoth (short story)|Escape from Hoth]]" ([[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]), written by [[Calliope Glass]] and Ella Patrick
 - "[[A Fight for the Galaxy]]" ([[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]), written by [[Dan Brooks]]
 - "[[An Unlikely Ally]]" ([[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]), written by [[Brooke Vitale]]
-- "[[X-Wing Attack]]" (*Star Wars*: Episode VII *The Force Awakens*), written by S.T. Bende
+- "[[X-Wing Attack]]" (*Star Wars*: Episode VII *The Force Awakens*), written by S.T. Bende – Not in 2027 reprint
 - "[[The Heart of a Jedi]]" ([[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]), written by Rebecca L. Schmidt
-- "[[A Spark of Hope]]" (*Star Wars*: Episode VIII *The Last Jedi*), written by Brooke Vitale
-- "[[Danger in the Desert]]" ([[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]), written by Dan Brooks
+- "[[A Spark of Hope]]" (*Star Wars*: Episode VIII *The Last Jedi*), written by Brooke Vitale – Not in 2027 reprint
+- "[[Danger in the Desert]]" ([[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]), written by Dan Brooks – Not in 2027 reprint
 - "[[The Final Battle]]" (*Star Wars*: Episode IX *The Rise of Skywalker*), written by Meredith Rusu
 
 ## Development
@@ -146,4 +146,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%E1%83%A1_5_%E1%83%AC%E1%83%A3%E1%83%97%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A0%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98_(%E1%83%9B%E1%83%94%E1%83%9D%E1%83%A0%E1%83%94_%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90%29)
 
 - Related categories:
-- Star Wars 5-Minute Stories
+- [[Category - Star Wars 5-Minute Stories|Star Wars 5-Minute Stories]]

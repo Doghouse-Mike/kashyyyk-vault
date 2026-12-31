@@ -4,8 +4,8 @@ aliases:
   - "Tel"
   - "Tel (Zero Company)"
 source: "https://starwars.fandom.com/wiki/Tel-Rea_Vokoss"
-revision: 15912794
-archived: 2026-12-29
+revision: 15913524
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with she - her pronouns]]"

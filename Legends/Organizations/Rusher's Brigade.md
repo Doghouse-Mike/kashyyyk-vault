@@ -1,12 +1,12 @@
 ---
 title: "Rusher's Brigade"
 source: "https://starwars.fandom.com/wiki/Rusher's_Brigade"
-revision: 13894609
-archived: 2026-12-03
+revision: 15913119
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Mercenary units]]"
-  - "[[Category - Rusher's Brigade]]"
 affiliation:
   - "[[Daimanate]]"
 continuity: "Legends"
@@ -56,3 +56,6 @@ tags:
 ## Sources
 
 - [Engineering with LEGOs: Creating the Ships of *Knight Errant*](https://web.archive.org/web/20110913184901/https://www.starwars.com/vault/books/knight_errant_lego/index.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/knight_errant_lego/index.html) is defunct)
+
+- Related categories:
+- [[Category - Rusher's Brigade|Rusher's Brigade]]

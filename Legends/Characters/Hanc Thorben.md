@@ -4,8 +4,8 @@ aliases:
   - "Hanc"
   - "Thorben"
 source: "https://starwars.fandom.com/wiki/Hanc_Thorben"
-revision: 14995547
-archived: 2026-12-02
+revision: 15913281
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Humans]]"
@@ -37,7 +37,7 @@ tags:
 > ―Hanc Thorben
 >
 
-**Hanc Thorben** was a [[Human - Legends|Human]] [[Gender - Legends|male]] officer who served in the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] holding the rank of [[Captain - Legends|Captain]]. Stationed at [[Haven Base]] on the planet [[Arbra - Legends|Arbra]], he also served as a [[Pilot - Legends|pilot]] for the flight group known as [[Rogue Squadron - Legends|Rogue Squadron]] during the height of the [[Galactic Civil War - Legends|Galactic Civil War]]. Thorben was a member of the four-person [[Flying Bantha Squadron]] during the Rebels' efforts to destroy the [[Galactic Empire - Legends|Empire's]] [[Teezl|teezl]] device in [[3 ABY - Legends|3 ABY]], personally overseeing the refitting of four Imperial [[TIE - ln space superiority starfighter - Legends|TIE starfighters]] before flying in the [[Operation Earplug|mission]] himsel.
+**Hanc Thorben** was a [[Human - Legends|Human]] [[Gender - Legends|male]] officer who served in the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] holding the rank of [[Captain - Legends|Captain]]. Stationed at [[Haven Base]] on the planet [[Arbra - Legends|Arbra]], he also served as a [[Pilot - Legends|pilot]] for the flight group known as [[Rogue Squadron - Legends|Rogue Squadron]] during the height of the [[Galactic Civil War - Legends|Galactic Civil War]]. Thorben was a member of the four-person [[Flying Bantha Squadron]] during the Rebels' efforts to destroy the [[Galactic Empire - Legends|Empire's]] [[Teezl|teezl]] device in [[3 ABY - Legends|3 ABY]], personally overseeing the refitting of four Imperial [[TIE - ln space superiority starfighter - Legends|TIE starfighters]] before flying in the [[Operation Earplug|mission]] himself.
 
 ## Biography
 

@@ -1,8 +1,8 @@
 ---
 title: "Leonard Kirk"
 source: "https://starwars.fandom.com/wiki/Leonard_Kirk"
-revision: 14644827
-archived: 2026-12-02
+revision: 15914174
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -82,3 +82,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Leonard_Kirk)
+- [français](https://starwars.fandom.com/fr/wiki/Leonard_Kirk)

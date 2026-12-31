@@ -3,8 +3,8 @@ title: "Weebo's burowga"
 aliases:
   - "Weebo's Burowga"
 source: "https://starwars.fandom.com/wiki/Weebo's_burowga"
-revision: 15468257
-archived: 2026-12-03
+revision: 15913092
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with it - its pronouns]]"

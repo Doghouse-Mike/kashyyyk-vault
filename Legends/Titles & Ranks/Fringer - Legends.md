@@ -5,8 +5,8 @@ aliases:
   - "Fringe dweller"
   - "Fringers"
 source: "https://starwars.fandom.com/wiki/Fringer/Legends"
-revision: 15907147
-archived: 2026-12-25
+revision: 15913927
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"
@@ -43,6 +43,7 @@ Fringer was one the eight starting classes established in the [[Star Wars Rolepl
 - "[[The Admiral's List - Jimas Veltraa Memorial Edition|The Admiral's List: Jimas Veltraa Memorial Edition]]" — [[Knights of the Old Republic 13|*Knights of the Old Republic* 13]]
 - [[Knights of the Old Republic 14|*Knights of the Old Republic* 14]]
 - [[Knights of the Old Republic 15|*Knights of the Old Republic* 15]]
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Looking In - Outward Bound|Looking In: Outward Bound]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 

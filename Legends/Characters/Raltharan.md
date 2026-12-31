@@ -3,8 +3,8 @@ title: "Raltharan"
 aliases:
   - "Altharan"
 source: "https://starwars.fandom.com/wiki/Raltharan"
-revision: 15909067
-archived: 2026-12-25
+revision: 15913349
+archived: 2026-12-31
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -42,7 +42,7 @@ Later, under Horn's tutelage,[^CSWE-1] Raltharan achieved the rank of [[Jedi Kni
 
 Rathalan debuted in *Jedi Knight: Jedi Academy*.
 
-Raltharan first appeared in *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*,[^Jedi-Academy-2] a [[Star Wars video games|video game]] developed by [[Raven Software]] and released in [[2003]]. In the game, the character's appearance was randomly generated and may either be a [[Gender - Legends|male]] [[Human - Legends|Human]], [[Rodian - Legends|Rodian]] or [[Kel Dor - Legends|Kel Dor]] or a female Human, [[Twi'lek - Legends|Twi'lek]] or [[Zabrak - Legends|Zabrak]].[^Jedi-Academy-2] The [[2008]] reference book, *[[The Complete Star Wars Encyclopedia]]*, incorrectly stated that Horn taught Raltharan as his Padawan learner after the [[Yuuzhan Vong War]], a [[The galaxy - Legends|galactic]] conflict that strained the New Jedi Order,[^CSWE-1] which ended in [[29 ABY]].[^AtlasDate-6] However, over ten [[Standard year - Legends|years]] prior to that conflict,[^TERC1-3] *Jedi Knight: Jedi Academy* covered Raltharan's apprenticeship starting under Horn.[^Jedi-Academy-2]
+Raltharan first appeared in *[[Star Wars - Jedi Knight - Jedi Academy|Star Wars: Jedi Knight: Jedi Academy]]*, a [[Star Wars video games|video game]] developed by [[Raven Software]] and released in [[2003]]. In the game, the character's appearance was randomly generated and may either be a [[Gender - Legends|male]] [[Human - Legends|Human]], [[Rodian - Legends|Rodian]] or [[Kel Dor - Legends|Kel Dor]] or a female Human, [[Twi'lek - Legends|Twi'lek]] or [[Zabrak - Legends|Zabrak]].[^Jedi-Academy-2] The [[2008]] reference book, *[[The Complete Star Wars Encyclopedia]]*, incorrectly stated that Horn taught Raltharan as his Padawan learner after the [[Yuuzhan Vong War]], a [[The galaxy - Legends|galactic]] conflict that strained the New Jedi Order,[^CSWE-1] which ended in [[29 ABY]].[^AtlasDate-6] However, over ten [[Standard year - Legends|years]] prior to that conflict,[^TERC1-3] *Jedi Knight: Jedi Academy* covered Raltharan's apprenticeship starting under Horn.[^Jedi-Academy-2]
 
 ## Appearances
 

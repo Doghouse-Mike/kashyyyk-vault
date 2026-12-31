@@ -1,9 +1,10 @@
 ---
 title: "Starcrash Brigade"
 source: "https://starwars.fandom.com/wiki/Starcrash_Brigade"
-revision: 15683525
-archived: 2026-12-03
+revision: 15913120
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Imperial military units]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"

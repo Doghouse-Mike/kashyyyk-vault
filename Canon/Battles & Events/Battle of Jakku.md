@@ -1,8 +1,8 @@
 ---
 title: "Battle of Jakku"
 source: "https://starwars.fandom.com/wiki/Battle_of_Jakku"
-revision: 15910222
-archived: 2026-12-27
+revision: 15913907
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 5 ABY]]"
   - "[[Category - Battles of Jakku]]"
@@ -34,7 +34,7 @@ tags:
 
 The **Battle of Jakku** was the decisive last stand of the [[Galactic Empire]] against the [[New Republic]] on the surface and above of the [[Desert|desert]] [[Planet|world]] of [[Jakku]] as the [[Galactic Civil War]] drew to a final conclusion after a [[Standard year|year]] of prolonged fighting following the [[Battle of Endor]]. During the waning [[Standard month|months]] of the conflict, [[Counselor to the Empire|Counselor]] [[Gallius Rax]] assumed control of the [[Imperial Military]] and concentrated much of its [[Imperial Army|remaining]] [[Imperial Navy|forces]] into the remote [[Western Reaches]] of the [[Inner Rim Territories|Inner Rim]] where the Empire would make its last standoff against the New Republic.
 
-Unknown to his own [[Soldier|soldiers]], Rax plotted to destroy the Empire in order to fulfill his [[Contingency|obligations]] to the late [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]]. However, he also intended to retreat into the [[Unknown Regions]] where he could forge a [[First Order|new Empire]] with those whom he regarded as the worthy few, such as [[Commandant]] [[Brendol Hux]]. When the [[New Republic Defense Force|Republic's forces]] attacked the Empire on Jakku, Rax attempted to [[Observatory|destroy]] the entire planet along with both rival governments. However, his efforts were thwarted by [[Grand Admiral]] [[Rae Sloane]], who killed Rax during the battle.
+Unknown to his own [[Soldier|soldiers]], Rax plotted to destroy the Empire in order to fulfill his [[Contingency|obligations]] to the late [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]]. However, he also intended to retreat into the [[Unknown Regions]] where [[First Order|something new could rise in its place]] with those whom he regarded as the worthy few, such as [[Commandant]] [[Brendol Hux]]. When the [[New Republic Defense Force|New Republic's forces]] attacked the Empire on Jakku, Rax attempted to [[Observatory|destroy]] the entire planet along with both rival governments. However, his efforts were thwarted by [[Grand Admiral]] [[Rae Sloane]], who killed Rax during the battle.
 
 While the fighting on Jakku would continue in the months that followed Rax's [[Death|death]], the battle was a decisive victory for the New Republic, whereupon the Galactic Empire collapsed. In the aftermath, [[Grand Vizier]] [[Mas Amedda]] and [[Chancellor (New Republic)|Chancellor]] [[Mon Mothma]] signed the [[Galactic Concordance]] on [[Chandrila]], officially marking the end of the Galactic Civil War. Following the end of the rebellion, an [[Jakku Imperial remnant|Imperial remnant]] was formed from the remaining Imperial forces on Jakku and fought against the New Republic.
 

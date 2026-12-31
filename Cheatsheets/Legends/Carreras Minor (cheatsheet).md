@@ -27,6 +27,7 @@ tags:
 
 > [!note] World
 > **Atmosphere:** Type III (breath mask required)  
+> **Fauna:** [[Unidentified Carreras Minor tentacled serpent]]  
 
 ## Through the eras
 

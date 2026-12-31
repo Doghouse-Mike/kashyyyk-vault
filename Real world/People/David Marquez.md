@@ -1,8 +1,8 @@
 ---
 title: "David Marquez"
 source: "https://starwars.fandom.com/wiki/David_Marquez"
-revision: 15638789
-archived: 2026-12-02
+revision: 15914223
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -42,6 +42,7 @@ He is illustrating the upcoming Marvel/*Star Wars* crossover comic series *[[Sta
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/David_Marquez)
+- [français](https://starwars.fandom.com/fr/wiki/David_Marquez)
 - [polski](https://www.ossus.pl/biblioteka/David_Marquez)
 
 [^Star-Wars-and-Marvel-set-first-ever-crossover-with-Kevin-Smith-penned-comic-event-See-the-cover-exclusive--1]: [Star Wars and Marvel set first-ever crossover with Kevin Smith-penned comic event: See the cover (exclusive)](https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318) by Nick Romano on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[August 11]], [[2026]]) ([backup link](https://web.archive.org/web/20260811162856/https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318))

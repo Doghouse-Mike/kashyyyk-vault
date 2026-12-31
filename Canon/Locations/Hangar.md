@@ -8,8 +8,8 @@ aliases:
   - "Hanger"
   - "Landing pad"
 source: "https://starwars.fandom.com/wiki/Hangar"
-revision: 15912823
-archived: 2026-12-29
+revision: 15913496
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Spacecraft locations]]"
@@ -42,7 +42,7 @@ Some ships like [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyers
 
 Hangars—whether they were found in ground installations, on [[Space station|space stations]],[^Episode-IV-2] or aboard [[Starship|starships]],[^Episode-III-6]—were used across galactic history as a means of storing and launching starships[^Episode-IV-2] and [[Repulsorcraft|repulsorcraft]].[^QueensBloom-5]
 
-![A hangar aboard the|300](https://static.wikia.nocookie.net/starwars/images/d/db/ImperialForces-2020Vader30.png/revision/latest/scale-to-width-down/800)
+![A hangar aboard the|300](https://static.wikia.nocookie.net/starwars/images/2/2c/ImperialForces-2020DarthVader30.png/revision/latest/scale-to-width-down/800)
 
 A hangar aboard the *[[Executor]]*
 

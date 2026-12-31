@@ -15,10 +15,12 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5)
+## Pages in this category (7)
 
 - [[Grievous's masks]]
 - [[Grievous's masks - Legends|Grievous's masks/Legends]]
+- [[Kaleesh cloak]]
+- [[Kaleesh cloak - Legends|Kaleesh cloak/Legends]]
 - [[Kaleesh mask]]
 - [[Kaleesh mask - Legends|Kaleesh mask/Legends]]
 - [[Sidon Ithano's helmet]]

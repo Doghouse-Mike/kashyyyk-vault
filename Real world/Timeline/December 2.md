@@ -3,8 +3,8 @@ title: "December 2"
 aliases:
   - "Dec 2"
 source: "https://starwars.fandom.com/wiki/December_2"
-revision: 15911328
-archived: 2026-12-29
+revision: 15913146
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

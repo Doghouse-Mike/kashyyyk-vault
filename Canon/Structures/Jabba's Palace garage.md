@@ -4,8 +4,8 @@ aliases:
   - "Boba's Palace garage"
   - "Jabba's sail barge garage"
 source: "https://starwars.fandom.com/wiki/Jabba's_Palace_garage"
-revision: 15711665
-archived: 2026-12-02
+revision: 15913852
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jabba's Palace locations]]"
@@ -31,7 +31,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Jabba's criminal empire]][^Battlefront-1]<br>• [[Fett gotra]][^Chapter-6-3] |
 
-**Jabba's Palace garage**, also referred to as the **sail barge hangar**, was a [[Hangar|hangar]] located underneath [[Boba Fett's Palace|Jabba's Palace]] on the [[Desert|desert]] [[Planet|planet]] of [[Tatooine]]. The garage held Jabba's luxury [[Sail barge|sail barge]], the modified [[LO-KD57]] *[[Khetanna]],* as well as a number of [[Bantha-II cargo skiff|Bantha-II cargo skiffs]]. After Jabba's death, the hangar held the *[[Slave I]]*, until it was [[Firespray heist|recovered]] by [[Boba Fett]] and [[Fennec Shand]].
+**Jabba's Palace garage**, also referred to as the **sail barge hangar**, was a [[Hangar|hangar]] located underneath [[Boba Fett's Palace|Jabba's Palace]] on the [[Desert|desert]] [[Planet|planet]] of [[Tatooine]]. The garage held Jabba's luxury [[Sail barge|sail barge]], the modified [[LO-KD57 sail barge|LO-KD57]] *[[Khetanna]],* as well as a number of [[Bantha-II cargo skiff|Bantha-II cargo skiffs]]. After Jabba's death, the hangar held the *[[Slave I]]*, until it was [[Firespray heist|recovered]] by [[Boba Fett]] and [[Fennec Shand]].
 
 ## Description and layout
 

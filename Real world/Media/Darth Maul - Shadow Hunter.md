@@ -8,8 +8,8 @@ aliases:
   - "Darth Maul: Shadow Hunter/Mean Streets"
   - "Shadow Hunter"
 source: "https://starwars.fandom.com/wiki/Darth_Maul:_Shadow_Hunter"
-revision: 15695111
-archived: 2026-12-02
+revision: 15913690
+archived: 2026-12-31
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends media]]"
@@ -81,9 +81,9 @@ In the end, Maul confronts Pavan in the hospital privately, and the Sith Lord de
 
 ## Continuity
 
-The [[2012]] reference book *[[The Essential Reader's Companion]]* dated the events of *Darth Maul: Shadow Hunter* to [[32 BBY - Legends|32 BBY]], placing it after the novel *[[Cloak of Deception]]* ([[2001]]) and before the [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars: Episode I The Phantom Menace* novelization]] ([[1999]]).[^ERC-1]
+The [[2012]] reference book *[[The Essential Reader's Companion]]* dates the events of *Darth Maul: Shadow Hunter* to [[32 BBY - Legends|32 BBY]], placing it after the novel *[[Cloak of Deception]]* ([[2001]]) and before the [[Star Wars - Episode I The Phantom Menace (novelization)|*Star Wars: Episode I The Phantom Menace* novelization]] ([[1999]]).[^ERC-1]
 
-*Darth Maul: Shadow Hunter* stated that [[Darth Bane - Legends|Darth Bane]] created the [[Rule of Two - Legends|Rule of Two]] after he survived the [[Great Sith War - Legends|Great Sith War]],[^Darth-Maul-Shadow-Hunter-5] but it had already been established that Darth Bane was actually a survivor of the [[New Sith Wars]].[^TEC-6]
+*Darth Maul: Shadow Hunter* states that [[Darth Bane - Legends|Darth Bane]] created the [[Rule of Two - Legends|Rule of Two]] after he survived the [[Great Sith War - Legends|Great Sith War]],[^Darth-Maul-Shadow-Hunter-5] but it had already been established that Darth Bane was actually a survivor of the [[New Sith Wars]].[^TEC-6]
 
 ## Media
 

@@ -3,8 +3,8 @@ title: "April 4"
 aliases:
   - "Apr 4"
 source: "https://starwars.fandom.com/wiki/April_4"
-revision: 15911418
-archived: 2026-12-29
+revision: 15913192
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -45,7 +45,7 @@ tags:
 ## Notes and references
 
 [^Date-1]: [Das Offizielle Magazin #45](https://web.archive.org/web/20070818034132/https://www.starwars.com/community/fanclub/mag/news20070404.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20070404.html) is defunct)
-[^Carmine-Infantino-2]: [IN MEMORIAM: Carmine Infantino](https://bigshinyrobot.com/comics/in-memoriam-carmine-infantino/) by Josh Mayfield on Big Shiny Robot (**April 4**, [[2013]]) ([backup link](https://ghostarchive.org/archive/ZJc25))
+[^Carmine-Infantino-2]: [IN MEMORIAM: Carmine Infantino](https://bigshinyrobot.com/comics/in-memoriam-carmine-infantino) by Josh Mayfield on Big Shiny Robot (**April 4**, [[2013]]) ([backup link](https://ghostarchive.org/archive/ZJc25))
 [^Celebration-Visits-Los-Angeles-3]: [*Star Wars* Celebration Visits Los Angeles in 2027](https://www.starwars.com/news/star-wars-celebration-2027) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250420065030/https://www.starwars.com/news/star-wars-celebration-2027))
 
 ## External links

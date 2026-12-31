@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (323)
+## Pages in this category (317)
 
 - [[12-4C-41's Droid Army]]
 - [[92nd Coruscant Engineers]]
@@ -35,7 +35,6 @@ In other languages
 - [[Akk Guard]]
 - [[Alanciari air force]]
 - [[Alderaan Guard - Legends|Alderaan Guard/Legends]]
-- [[Aldine Brigade]]
 - [[Alliance (Second Imperial Civil War)]]
 - [[Alpha Squad (Zann)]]
 - [[Amaxine warriors]]
@@ -65,12 +64,12 @@ In other languages
 - [[Bothan Militia]]
 - [[Bothawui Defense Corps]]
 - [[Brander Lawson's squad]]
-- [[Brigade (Kolkpravis)]]
 - [[Cademiman Guard]]
 - [[Cantina Commandos]]
 - [[Carver's squad]]
 - [[Category - Aquatic navies|Category:Aquatic navies]]
 - [[Category - Armies|Category:Armies]]
+- [[Category - Brigades|Category:Brigades]]
 - [[Category - Clovocs|Category:Clovocs]]
 - [[Category - Exocron Airfleet|Category:Exocron Airfleet]]
 - [[Category - Fleets|Category:Fleets]]
@@ -136,7 +135,6 @@ In other languages
 - [[Exocron Airfleet]]
 - [[Fektrin's squad]]
 - [[FiggEx Security]]
-- [[First Brigade]]
 - [[First platoon (2)|First platoon]]
 - [[Flamestrike Legion]]
 - [[Flash Company]]
@@ -165,7 +163,6 @@ In other languages
 - [[High King's Guard]]
 - [[HK-01's droid army]]
 - [[Holdout Team]]
-- [[Horde]]
 - [[House Defense Forces]]
 - [[House Guard]]
 - [[Hunter-Seeker droid dispenser]]
@@ -182,15 +179,12 @@ In other languages
 - [[Jul's droid army]]
 - [[Junction 5 Guardians]]
 - [[Jup]]
-- [[Justicars' Brigade]]
 - [[Kalindan System Defense Force]]
-- [[Kamen]]
 - [[Kaminoan Planetary Defense]]
 - [[Kaminoan Planetary Defense - Legends|Kaminoan Planetary Defense/Legends]]
 - [[Kathol Republic Marines]]
 - [[Kattada Security]]
 - [[Kattadan Guard]]
-- [[Khanate]]
 - [[Khoonda Militia]]
 - [[Kilandran Royal Forces]]
 - [[King's Own Guard]]

@@ -4,8 +4,8 @@ aliases:
   - "19 BBY/Legends"
   - "19.5 BBY"
 source: "https://starwars.fandom.com/wiki/19_BBY/Legends"
-revision: 15905969
-archived: 2026-12-21
+revision: 15913248
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Years in the Clone Wars]]"

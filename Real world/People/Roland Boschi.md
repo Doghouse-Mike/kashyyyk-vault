@@ -1,8 +1,8 @@
 ---
 title: "Roland Boschi"
 source: "https://starwars.fandom.com/wiki/Roland_Boschi"
-revision: 15841739
-archived: 2026-12-03
+revision: 15914128
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
@@ -31,3 +31,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Roland_Boschi)
+- [français](https://starwars.fandom.com/fr/wiki/Roland_Boschi)

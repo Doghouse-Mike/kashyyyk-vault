@@ -1,8 +1,8 @@
 ---
 title: "Trade dispute on Ganrix Four"
 source: "https://starwars.fandom.com/wiki/Trade_dispute_on_Ganrix_Four"
-revision: 15891627
-archived: 2026-12-21
+revision: 15913664
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Events during the High Republic Era]]"
@@ -34,7 +34,7 @@ The trade dispute on Ganrix Four was mentioned in flashbacks in the [[The High R
 
 ## Notes and references
 
-[^Date-1]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-1]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the [[The High Republic Adventures – Pathfinders 5|*The High Republic Adventures – Pathfinders* 5]] must occur around [[362 BBY]].
 [^Pathfinders-5-2]: [[The High Republic Adventures – Pathfinders 5|*The High Republic Adventures – Pathfinders* 5]]
 [^Pathfinders-4-3]: [[The High Republic Adventures – Pathfinders 4|*The High Republic Adventures – Pathfinders* 4]]
 [^Dark-Horse-4]: [Star Wars: The High Republic Adventures--Pathfinders #5](https://www.darkhorse.com/comics/3017-567/star-wars-the-high-republic-adventures-pathfinders-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260523051611/https://www.darkhorse.com/comics/3017-567/star-wars-the-high-republic-adventures-pathfinders-5))

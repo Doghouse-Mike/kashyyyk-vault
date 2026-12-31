@@ -1,8 +1,8 @@
 ---
 title: "Kolkpravis"
 source: "https://starwars.fandom.com/wiki/Kolkpravis"
-revision: 15532208
-archived: 2026-12-02
+revision: 15913084
+archived: 2026-12-31
 categories:
   - "[[Category - Kaleesh culture]]"
   - "[[Category - Legends articles]]"
@@ -77,3 +77,8 @@ Several brigades were organized as a [[Khanate|khanate]], overseen by one of the
 In other languages
 
 - [polski](https://www.ossus.pl/biblioteka/Kolkpravis)
+
+- Related categories:
+- [[Category - Kolkpravis organizational military units|Kolkpravis organizational military units]]
+- [[Category - Kolkpravis ranks|Kolkpravis ranks]]
+- [[Category - Kolkpravis titles|Kolkpravis titles]]

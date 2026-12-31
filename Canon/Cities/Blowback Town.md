@@ -1,8 +1,8 @@
 ---
 title: "Blowback Town"
 source: "https://starwars.fandom.com/wiki/Blowback_Town"
-revision: 15809785
-archived: 2026-12-02
+revision: 15913864
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jakku locations]]"
@@ -39,6 +39,9 @@ Blowback Town was first mentioned in the [[Star Wars - The Force Awakens (noveli
 ### Non-canon appearances
 
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]* (First pictured)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]] (Mentioned only)
 
 ## Sources
 

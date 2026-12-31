@@ -1,8 +1,8 @@
 ---
 title: "Oliver Cuthbertson"
 source: "https://starwars.fandom.com/wiki/Oliver_Cuthbertson"
-revision: 15911539
-archived: 2026-12-29
+revision: 15914032
+archived: 2026-12-31
 categories:
   - "[[Category - Cover artists]]"
 kind: "People"
@@ -47,7 +47,7 @@ Cuthbertson's *The Princess and the Scoundrel* cover
 
 The [Jordanian](https://en.wikipedia.org/wiki/Demographics_of_Jordan) [illustrator](https://en.wikipedia.org/wiki/Illustrator)[^About-2] Oliver Cuthbertson was born on [[June 2]][^Birthday-1] in [Amman](https://en.wikipedia.org/wiki/Amman), [Jordan](https://en.wikipedia.org/wiki/Jordan).[^About-2] For the *[[Star Wars]]* franchise,[^Cover-reveal-6] he[^AboutWebsite-3] created the cover art for [[Beth Revis]]'s [[2022]] novel *[[The Princess and the Scoundrel]]*[^Cover-reveal-6] and its [[The Princess and the Scoundrel (audiobook)|audiobook adaptation]].[^Princess-audio-7]
 
-When creating the cover, Cuthbertson considered working with the book's publisher [[Del Rey]] to be a dream. He also particularly enjoyed being able to illustrate two of his favorite characters,[^Instagram-5] [[Princess]][^IV-8] [[Leia Skywalker Organa Solo|Leia Organa]] and[^Instagram-5] [[Smuggler|smuggler]][^IV-8] [[Han Solo]].[^Instagram-5] Cuthbertson's involvement with the novel was announced on [[StarWars.com]] on [[May 11]], 2022, in a news article revealing the final cover art.[^Cover-reveal-6] On [[July 22]], a modified version of Cuthbertson's art displaying Organa's entire [[Leia Organa's wedding dress|wedding dress]] was revealed on StarWars.com after being released at [San Diego Comic-Con](https://en.wikipedia.org/wiki/San_Diego_Comic-Con) 2022.[^SDCC-9] The novel was published on [[August 16]] of the same year.[^Cover-reveal-6]
+When creating the cover, Cuthbertson considered working with the book's publisher [[Del Rey]] to be a dream. He particularly enjoyed being able to illustrate two of his favorite characters,[^Instagram-5] [[Princess]][^IV-8] [[Leia Skywalker Organa Solo|Leia Organa]] and[^Instagram-5] [[Smuggler|smuggler]][^IV-8] [[Han Solo]].[^Instagram-5] Cuthbertson's involvement with the novel was announced on [[StarWars.com]] on [[May 11]], 2022, in a news article revealing the final cover art.[^Cover-reveal-6] On [[July 22]], a modified version of Cuthbertson's art displaying Organa's entire [[Leia Organa's wedding dress|wedding dress]] was revealed on StarWars.com after being released at [San Diego Comic-Con](https://en.wikipedia.org/wiki/San_Diego_Comic-Con) 2022.[^SDCC-9] The novel was published on [[August 16]] of the same year.[^Cover-reveal-6]
 
 ### *The Living Force* cover
 
@@ -62,7 +62,7 @@ Cuthbertson's *The Living Force* cover
 
 Cuthbertson also illustated the cover art for [[John Jackson Miller]]'s novel *[[The Living Force]]*[^The-Living-Force-excerpt-10] and its [[The Living Force (audiobook)|audiobook version]].[^The-Living-Force-audio-11] He was announced as the book's cover artist in a StarWars.com article containing an excerpt of the work on [[February 26]], [[2024]].[^The-Living-Force-excerpt-10] Cuthbertson's work was intended to mimic the mood and style of the movie poster of[^WookInterview-12] the [[1999]] [[Prequel trilogy|prequel trilogy]][^YBY-13] film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]. [[Random House Worlds]] Senior Editor [[Tom Hoeler]] praised Cuthbertson's ability to fit twelve [[Jedi Master|Jedi Masters]] into one cover. Having assumed it would be a daunting task, Hoeler was surprised when Cuthbertson's original sketch received minimal feedback, resulting in the final cover being nearly the same.[^WookInterview-12]
 
-The artist remarked that he had enjoyed illustrating lesser-known *Star Wars* characters and considered drawing the [[Jedi High Council]] one of the biggest privileges of his career. The novel was released on [[April 9]] of the same year. The [Barnes & Noble](https://en.wikipedia.org/wiki/Barnes_%26_Noble) exclusive edition of the book included a double-sided poster, one side of which featured a painting made by Cuthbertson.[^The-Living-Force-excerpt-10] Cuthbertson thanked his agents for helping with securing him the work to illustrate the covers for *The Princess and the Scoundrel* and *The Living Force*, noting that drawing for [[Lucasfilm]] was an item on a list of things he wanted to accomplish that he had written as a child.[^Instagram2-4]
+The artist remarked that he had enjoyed illustrating lesser-known *Star Wars* characters and considered drawing the [[Jedi High Council]] one of the biggest privileges of his career. The novel was released on [[April 9]] of the same year. The [Barnes & Noble](https://en.wikipedia.org/wiki/Barnes_%26_Noble) exclusive edition of the book included a double-sided poster, one side of which featured a painting made by Cuthbertson.[^The-Living-Force-excerpt-10] Cuthbertson thanked his agents for helping with securing him the work to illustrate the covers for *The Princess and the Scoundrel* and *The Living Force*, noting that drawing for [[Lucasfilm]] was a childhood bucket list item.[^Instagram2-4]
 
 ## Works
 

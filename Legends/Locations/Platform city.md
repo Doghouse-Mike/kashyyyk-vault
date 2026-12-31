@@ -1,8 +1,8 @@
 ---
 title: "Platform city"
 source: "https://starwars.fandom.com/wiki/Platform_city"
-revision: 15906803
-archived: 2026-12-25
+revision: 15914085
+archived: 2026-12-31
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Cularin locations]]"
@@ -30,6 +30,7 @@ An occasional visitor of some or all the platform cities was playboy [[Xav Veriv
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[Trade Wars - Find the Lady|Trade Wars: Find the Lady]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Looking In - Outward Bound|Looking In: Outward Bound]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Inside-out - Lockdown on Soboll|Inside-out: Lockdown on Soboll]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

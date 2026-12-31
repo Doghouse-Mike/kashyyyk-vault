@@ -1,8 +1,8 @@
 ---
 title: "Bretta"
 source: "https://starwars.fandom.com/wiki/Bretta"
-revision: 15586712
-archived: 2026-12-02
+revision: 15913731
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-7]]"

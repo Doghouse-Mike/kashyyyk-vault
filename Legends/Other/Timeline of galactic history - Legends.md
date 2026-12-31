@@ -9,8 +9,8 @@ aliases:
   - "History of The Galaxy"
   - "History of the galaxy"
 source: "https://starwars.fandom.com/wiki/Timeline_of_galactic_history/Legends"
-revision: 15912469
-archived: 2026-12-29
+revision: 15914043
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Timelines]]"
@@ -1223,20 +1223,41 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
   - The Mandalorians attack the [[Deep Core - Legends|Deep Core]] planet [[Kuar]] and [[Battle of Kuar|conquer]] the world, wiping out most of the native [[Kuarian|Kuarians]].[^Warfare-48]
   - Onderon makes contact with the Galactic Republic and encounters galactic civilization. The Republic asks the Jedi to watch over the world, and Jedi Master Arca Jeth is selected as Watchman.[^Beast-Wars-1-111]
 - [[4001 BBY]]
-  - Andur Sunrider arrives on the planet [[H'ratth]] and begins his [[Jedi training - Legends|Jedi training]] under Master Chamma, a former friend of his grandfather.[^Tales-Companion-78]
+  - Andur Sunrider arrives on the planet [[H'ratth]] and begins his [[Jedi training - Legends|Jedi training]] under Master Chamma, a former friend of his grandfather. While on this planet, Nomi gives birth to a baby girl, whom she and Andur name [[Vima Sunrider|Vima]].[^Tales-Companion-78]
 
 ## [[Old Sith Wars]] (4000 BBY-3950 BBY)
 
 - [[4000 BBY - Legends|4000 BBY]]
+
+  ![Tott Doneeta faces the Beast Riders of Onderon.|210](https://static.wikia.nocookie.net/starwars/images/c/c4/TottDoneeta-TotJ2Cover.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > Tott Doneeta faces the Beast Riders of Onderon.
+
+  Tott Doneeta faces the Beast Riders of Onderon.
+
+  - The Force ghost of Freedon Nadd warns the ruler of Onderon, Queen [[Amanoa]], that a war with the Beast Riders will lead to her destruction, so she appeals for Jedi aid to end the Beast Wars. Arca Jeth sends his Padawans, [[Tott Doneeta]] and [[Ulic Qel-Droma - Legends|Ulic]] and [[Cay Qel-Droma|Cay]] Qel-Droma, to settle the problem on Onderon. As they arrive in Queen Amanoa's throne room, a group of [[Beast Riders]] stage a [[Raid on the Iziz Royal Palace|raid]] on the city and kidnap Amanoa's daughter, the Princess [[Galia]]. The Jedi venture into the wildlands to save the Princess, and Tott is able to tame a [[Boma|boma]], which leads them to the fortress of [[Beast-Lord]] [[Modon Kira]]. The Jedi enter the building, only to discover an ongoing wedding-feast between Galia and Modon's son, [[Oron Kira]].[^TOTJ1-104]
+  - Ulic attempts to rescue the Princess, but she claims that she, in fact, *wants* to be married. Modon sets up a peaceful banquet to discuss things, where the Kiras reveal to the Jedi that the Onderonian royal family is influenced by the dark side of the Force and the spirit of Freedon Nadd. Galia, Oron, and the Jedi head back to Iziz to speak with Queen Amanoa, having agreed with Modon that he will launch an attack should they fail.[^TOTJ2-105]
+  - When they arrive, Amanoa unleashes her dark side powers upon them, forcing them to retreat into a secret passageway. Oron informs his father on the comm that they have failed. And so, Modon's massive gathering of Beast Lords from all over Onderon [[Battle of Iziz|march]] towards Iziz, with the Jedi battling Amanoa's royal guard in the throne room, one of whom uses a [[Halberd - Legends|halberd]] to cut off Cay's arm, which is later replaced by an arm from an [[XT-6 droid]].[^TOTJ2-105]
+  - Amanoa attempts to turn the tide of the battle using the dark side, but is thwarted by the newly-arrived Arca Jeth's Jedi battle meditation, allowing the beast-riders to take advantage, and soon Iziz falls. The Jedi, Oron, and Galia descend into the deepest levels of Amanoa's palace, to the tomb of Freedon Nadd. Amanoa is killed instantly by the sheer light side of the Force emanating from Jeth's body, ending the dark side's half-millennium hold of Iziz. Galia and Oron Kira are married, uniting the beast riders and Iziz.[^TOTJ2-105]
   - The [[Kyyr system]] is enveloped in a supernova, forming the [[Thornhedge Nebula - Legends|Thornhedge Nebula]] and [[Thornhedge Pulsar|Pulsar]] and also devastating the *Ootmian Pabol*. (Approximate date)[^Atlas-2]
   - The [[Exchange]] is founded, a criminal organization dealing in spice refinement and smuggling, extortion, weapon trafficking, slave trading, and bounty hunting.(Approximate date)
   - Starships from the Republic visit the planet [[Omwat - Legends|Omwat]] and abduct a number of the native [[Omwati - Legends|Omwati]]. These are eventually transplanted to Coruscant, where they live in a ghetto. Later, the Republic looses all information about Omwat, and the planet's denizens likewise forget about the Republic.[^UltimateAlienAnthology-119]
   - [[Muzara]] is colonized by humans from [[Brentaal]], barely avoiding conflict with the native Muzaran people, also known as the [[Muza]]. The first Human settlement is built on the top of a high plateau, and is organized by the [[Brentaal League]], which hopes the world will make a profitable [[Agriworld - Legends|agriworld]].[^Atlas-2]
-  - [[Flashpoint Stellar Research Station]] is established on the planet [[Flashpoint (planet)|Flashpoint]].[^Flashpoint-120]
-  - Jedi Master [[Arca Jeth]] sends his three apprentices, [[Ulic Qel-Droma - Legends|Ulic Qel-Droma]], [[Cay Qel-Droma]], and [[Tott Doneeta]], to Onderon in order to bring an end to the ongoing Beast Wars. Their mission soon goes awry when Princess Galia is kidnapped during a Beast Rider [[Raid on the Iziz Royal Palace|raid]] on Iziz. The Jedi pursue Galia, only to discover that she intends to marry the Beast Rider [[Oron Kira]], and Onderon's royal family are practitioners of the dark side.[^NEC-15]
-  - Their attempts to negotiate a peace with Queen Amanoa fail when she unleashes the dark side against them, and the Beast Riders lay [[Battle of Iziz|siege]] to Iziz. Arca Jeth arrives and lends his [[Battle meditation - Legends|battle meditation]] to the Beast Riders, bringing about their victory, and his powerful presence in the light side causes Freedon Nadd's spirit to abandon Queen Amanoa and leave her to die. Galia and Kira are [[Binding Ceremony of Oron Kira and Galia|married]] and assume the throne of Onderon.[^NEC-15]
+  - [[Flashpoint Stellar Research Station]] is established by the Republic to study the life and death of stars and other solar phenomena on the planet [[Flashpoint (planet)|Flashpoint]], which is extremely close to its [[Flashpoint (star)|star]].[^Flashpoint-120]
 - [[3999 BBY]]
-  - [[Nomi Sunrider]] becomes Thon's apprentice after the death of her husband Andur.[^Saga-121]
+
+  ![Nomi Sunrider takes the lightsaber of his murdered husband.|210](https://static.wikia.nocookie.net/starwars/images/8/89/TOTJ3SONS1-FC.jpg/revision/latest/scale-to-width-down/800)
+
+  > [!quote] Image text
+  > Nomi Sunrider takes the lightsaber of his murdered husband.
+
+  Nomi Sunrider takes the lightsaber of his murdered husband.
+
+  - Chamma instructs Andur to travel to the planet Ambria to finish his Jedi training under Master Thon. Andur is also provided with several to give to his new Master. Andur takes his wife, daughter, and the family's personal droid [[A-3DO]] aboard the *Lightside Explorer* to the Stenness system. They arrive at a [[Stenness Hyperspace Terminal|hyperspace terminal]] located just outside of the Stenness system, where they are set upon by members of [[Bogga]] the Hutt's [[Bogga's enforcer gang|gang]], who overheard Andur and Nomi discussing the [[Adegan crystal - Legends|Adegan crystals]] they are carrying.[^TOTJ3-121]
+  - Andur is [[Confrontation on the Stenness Hyperspace Terminal|attacked]] by one of the thugs, who throws a venomous [[Gorm-worm - Legends|gorm-worm]], killing him. Nomi is threatened by the thugs to hand over the crystals, and Andur appears as a Force ghost to his wife and tells her to pick up his lightsaber. Sne attacks the criminals, killing two of them, and the remaining ones flee. Andur tells Nomi she must continue the journey to Ambria to find Master Thon, who will train her in the ways of the Force.[^TOTJ3-121]
+  - Nomi arrives to Ambria, leaves A-3DO behind with the *Lightside Explorer* and sets out with Vima, encountering Oss Wilum and Thon. Meanwhile, Bogga the Hutt has instructed his followers to track their ship, determined to get the Adegan crystals. The Hutt follows the trail left by Nomi to Ambria and lands his sail barge not far from the *Lightside Explorer*, setting mercenaries upon the ship. Not able to find the crystals, the criminals follow Nomi's tracks to the Jedi's home. Bogga and his gang attack the property and knock out Wilum, before being stopped by Thon, who defeats the criminals and they retreat back to the sail barge.[^TOTJ3-121]
+  - Over the next months, Master Thon instructs Nomi as a Jedi, and gives her his personal lightsaber. However, they are [[Skirmish on Ambria|attacked]] by hired pirates and a large number of thugs from Bogga's gang. Thon commands Nomi to pick up the lightsaber and to join him at his side for the coming battle. Sunrider concentrates on the image of the pirates and the other enforcers attacking each other, and suddenly the pirates turn on each other, fighting over the crystals. She picks up her Master's lightsaber and charges into the confused pirates, and the remaining ones flee back to their ship.[^TOTJ3-121]
 - [[3998 BBY]]
   - The [[Freedon Nadd Uprising]] erupts on Onderon as King Ommin leads an [[Army - Legends|army]] of dark side-empowered [[Naddist|Naddists]] against the Jedi Order and Beast Riders. The Naddists [[Funeral of Amanoa|interrupt]] Amanoa's [[Funeral of Amanoa|funeral]] and capture Arca Jeth, and also succeed in recovering the sarcophagi of both Amanoa and Freedon Nadd.[^NEC-15]
   - The Galactic Republic and additional Jedi Knights arrive on Onderon and [[Second Battle of Onderon|engage]] Ommin's army, and the Jedi ultimately defeat Ommin and liberate Arca Jeth. At the same time, the Tetan nobles [[Aleema Keto]] and [[Satal Keto - Legends|Satal Keto]], who were visiting Ommin and learning Sith lore from the king, escape back to their home system of Empress Teta and become Freedon Nadd's new apprentices.[^NEC-15]
@@ -3347,7 +3368,7 @@ This is a **timeline of galactic history** recording [[The galaxy - Legends|the 
 [^Player-Tapani-118]: *[[Player's Guide to Tapani]]*
 [^UltimateAlienAnthology-119]: *[[Ultimate Alien Anthology]]*
 [^Flashpoint-120]: *[[The Complete Star Wars Encyclopedia]]*, Vol. I, p. 279 ("Flashpoint")
-[^Saga-121]: *[[Star Wars - Tales of the Jedi – The Saga of Nomi Sunrider|Star Wars: Tales of the Jedi – The Saga of Nomi Sunrider]]*
+[^TOTJ3-121]: [[Tales of the Jedi 3|*Tales of the Jedi* 3]]
 [^DLS-1-122]: [[Tales of the Jedi – Dark Lords of the Sith 1|*Tales of the Jedi – Dark Lords of the Sith* 1]]
 [^DLS-2-123]: [[Tales of the Jedi – Dark Lords of the Sith 2|*Tales of the Jedi – Dark Lords of the Sith* 2]]
 [^DLS-3-124]: [[Tales of the Jedi – Dark Lords of the Sith 3|*Tales of the Jedi – Dark Lords of the Sith* 3]]

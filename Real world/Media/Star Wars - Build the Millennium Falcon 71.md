@@ -3,8 +3,8 @@ title: "Star Wars: Build the Millennium Falcon 71"
 aliases:
   - "Star Wars: Build the Millennium Falcon 71"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_71"
-revision: 15510986
-archived: 2026-12-03
+revision: 15913810
+archived: 2026-12-31
 categories:
   - "[[Category - 2016 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -22,7 +22,7 @@ tags:
 > | Editor(s) | [[Continuo Creative]] |
 > | Contributor(s) | [[Mark Newbold]] (Partial)[^Newbold-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[May 11]], [[2016]][^BMFdate-2] |
 > | Pages | 14 |
 > | **General information** | |
@@ -64,7 +64,7 @@ Droid models
 
 Events
 
-| - [[Clone Wars]]   - [[Battle of Kamino]]   - [[Escape from Abafar]] - [[Galactic Civil War]] |
+| - [[Clone Wars]]   - [[Battle of Kamino]]   - [[Mission on Abafar\|Escape from Abafar]] - [[Galactic Civil War]] |
 | --- |
 
 Locations
@@ -84,7 +84,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[LO-KD57]] (Picture only)     - *[[Khetanna]]* - [[Starship]]   - [[Assault ship]]     - [[Trident-class assault ship\|*Trident*-class assault ship]]       - [[Trident (starship)\|*Trident*]] (Indirect mention only)   - [[Frigate]]     - [[Munificent-class star frigate\|*Munificent*-class star frigate]]   - [[Gunship]] |
+| - [[Repulsorcraft]]   - [[LO-KD57 sail barge]] (Picture only)     - *[[Khetanna]]* - [[Starship]]   - [[Assault ship]]     - [[Trident-class assault ship\|*Trident*-class assault ship]]       - [[Trident (starship)\|*Trident*]] (Indirect mention only)   - [[Frigate]]     - [[Munificent-class star frigate\|*Munificent*-class star frigate]]   - [[Gunship]] |
 | --- |
 
 Weapons and technology
@@ -100,7 +100,7 @@ Miscellanea
 ## Notes and references
 
 [^Newbold-1]: Direct message from [[Mark Newbold]] — Used with permission
-[^BMFdate-2]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, ***Star Wars: Build the Millennium Falcon* 71** was published around [[May 11]], [[2016]].
+[^BMFdate-2]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, ***Star Wars: Build the Millennium Falcon* 71** was published around [[May 11]], [[2016]].
 
 \
 

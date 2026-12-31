@@ -16,7 +16,7 @@ Locations in the [[Skine sector - Legends|Skine sector]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
 - [[Lucrenn]]
 - [[Lucrenn system]]
@@ -24,6 +24,7 @@ Locations in the [[Skine sector - Legends|Skine sector]].
 - [[Moraysi system]]
 - [[Moraysian sector]]
 - [[Skine]]
+- [[Skine cantina]]
 - [[Skine system]]
 - [[Skine system - Legends|Skine system/Legends]]
 - [[Skynara]]

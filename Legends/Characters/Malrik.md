@@ -1,8 +1,8 @@
 ---
 title: "Malrik"
 source: "https://starwars.fandom.com/wiki/Malrik"
-revision: 14403934
-archived: 2026-12-02
+revision: 15913642
+archived: 2026-12-31
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -18,7 +18,11 @@ tags:
 > | Species | [[Human - Legends\|Human]][^Fly-Casual-1] |
 > | Pronouns | He/him[^Fly-Casual-1] |
 
-**Malrik** was a [[Human - Legends|Human]] who lived during the [[Galactic Civil War - Legends|Galactic Civil War]]. One day, during a game of [[Sabacc - Legends|sabacc]] orchestrated by [[Bulsar]], his [[Falleen - Legends|Falleen]] partner, and the [[Quarren - Legends|Quarren]] [[Netek]], he quickly grew wary. Accusing Bulsar of cheating, Malrik ordered a search and later grew frustrated over stolen cargo, believing Bulsar had taken it. When tensions boiled over, Malrik confronted Netek, pointing his [[Blaster - Legends|blasters]] at the Quarren. However, Netek reacted swiftly, killing Malrik in the ensuing conflict.[^Fly-Casual-1]
+**Malrik** was a [[Human - Legends|Human]] starship captain who had stolen a cargo of spice from the Hutt Cartel. At some point during the [[Galactic Civil War - Legends|Galactic Civil War]], he became the target of a scheme by the human [[Bulsar]], his [[Falleen - Legends|Falleen]] partner, and the [[Quarren - Legends|Quarren]] gunslinger [[Netek]], who sought to swindle Malrik out of the stolen cargo.
+
+During a game of [[Sabacc - Legends|sabacc]] orchestrated by the group as a distraction, Malrik grew wary of Bulsar's winning ways, and accused him of cheating. After one of Malrik's drunken crewmen began picking a fight by the bar, chaos erupted. Malrik retreated to his ship with the Falleen charmer in tow, unaware of her part in the scheme.
+
+Upon arrival at the docking bay, Malrik encountered Netek exiting the human's ship, blasters drawn. When tensions boiled over, Malrik threatened Netek and pointed his [[Blaster - Legends|blasters]] at the Quarren. Netek reacted swiftly however, killing Malrik's crew in the ensuing conflict — though at the urging of Netek's Falleen partner, Malrik himself was left alive to suffer the blame for the lost cargo.[^Fly-Casual-1]
 
 ## Behind the scenes
 

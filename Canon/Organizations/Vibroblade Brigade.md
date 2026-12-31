@@ -1,9 +1,10 @@
 ---
 title: "Vibroblade Brigade"
 source: "https://starwars.fandom.com/wiki/Vibroblade_Brigade"
-revision: 15824305
-archived: 2026-12-03
+revision: 15913127
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Corporate Alliance military units]]"
   - "[[Category - Mercenary units]]"

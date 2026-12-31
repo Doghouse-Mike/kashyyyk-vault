@@ -1,8 +1,8 @@
 ---
 title: "Polyhedron"
 source: "https://starwars.fandom.com/wiki/Polyhedron"
-revision: 15835649
-archived: 2026-12-02
+revision: 15913580
+archived: 2026-12-31
 categories:
   - "[[Category - Unlicensed roleplaying magazines]]"
 kind: "Media"
@@ -63,7 +63,7 @@ The following articles were officially licensed:
 
 ## Notes and references
 
-[^P591991-1]: "[[The New Rogues Gallery - Unsung Heroes of the Rebellion|The New Rogues Gallery: Unsung Heroes of the Rebellion]]" — [[Polyhedron 59|*Polyhedron* 59]] (source) ([[List of unlicensed sources|Unlicensed]])
+[^P591991-1]: "[[The New Rogues Gallery - Unsung Heroes of the Rebellion|The New Rogues Gallery: Unsung Heroes of the Rebellion]]" — [[Polyhedron 59|*Polyhedron* 59]]
 [^P45-2]: *Polyhedron* 145
 [^Paizo-3]: [*Star Wars* in *Polyhedron* Magazine](https://web.archive.org/web/20080624032046/https://www.starwars.com/gaming/other/rpg/news20030319.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/gaming/other/rpg/news20030319.html) is defunct)
 [^First-issue-4]: *Polyhedron*, [Role Playing Game Association (RPGA)](https://en.wikipedia.org/wiki/RPGA), Summer 1981. ([web archive](https://archive.org/details/the-polyhedron/The_Polyhedron_Issue_001_Vol_01_01_1981_Summer%5Bocr%5D))
@@ -84,4 +84,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Polyhedron)
 
 - Related categories:
-- Polyhedron
+- [[Category - Polyhedron|Polyhedron]]

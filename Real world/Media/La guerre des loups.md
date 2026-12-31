@@ -1,8 +1,8 @@
 ---
 title: "La guerre des loups"
 source: "https://starwars.fandom.com/wiki/La_guerre_des_loups"
-revision: 14755746
-archived: 2026-12-02
+revision: 15913568
+archived: 2026-12-31
 categories:
   - "[[Category - 1995 miscellaneous releases]]"
   - "[[Category - Descartes - Le Supplément adventures]]"
@@ -110,5 +110,5 @@ Miscellanea
 ## Notes and references
 
 [^Descartes-9-1]: [[Descartes - Le Supplément 9|*Descartes: Le Supplément* 9]]
-[^D9Lgdl-2]: "**La guerre des loups**" — [[Descartes - Le Supplément 9|*Descartes: Le Supplément* 9]] ([[List of unlicensed sources|Unlicensed]])
-[^D7-3]: "[[Les Barons d'Acier - trois capitaines pirates|Les Barons d'Acier : trois capitaines pirates]]" — [[Descartes - Le Supplément 7|*Descartes: Le Supplément* 7]] (source) ([[List of unlicensed sources|Unlicensed]])
+[^D9Lgdl-2]: "**La guerre des loups**" — [[Descartes - Le Supplément 9|*Descartes: Le Supplément* 9]]
+[^D7-3]: "[[Les Barons d'Acier - trois capitaines pirates|Les Barons d'Acier : trois capitaines pirates]]" — [[Descartes - Le Supplément 7|*Descartes: Le Supplément* 7]]

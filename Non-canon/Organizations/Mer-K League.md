@@ -1,11 +1,11 @@
 ---
 title: "Mer-K League"
 source: "https://starwars.fandom.com/wiki/Mer-K_League"
-revision: 15912693
-archived: 2026-12-29
+revision: 15912990
+archived: 2026-12-31
 categories:
-  - "[[Category - Companies]]"
   - "[[Category - Non-canon Legends articles]]"
+  - "[[Category - Smuggling organizations]]"
 continuity: "Non-canon"
 kind: "Organizations"
 tags:

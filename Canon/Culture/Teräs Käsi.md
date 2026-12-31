@@ -4,8 +4,8 @@ aliases:
   - "Teras Kasi"
   - "Teraskasi"
 source: "https://starwars.fandom.com/wiki/Teräs_Käsi"
-revision: 15834718
-archived: 2026-12-03
+revision: 15913492
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Martial arts]]"
@@ -64,7 +64,7 @@ According to writer [[Gary Whitta]], cut content from the [[2016]] [[Star Wars A
 - *[[Star Wars - Timelines|Star Wars: Timelines]]*
 - [5 Behind-the-Pages Secrets of *Star Wars: Crimson Climb*](https://www.starwars.com/news/e-k-johnston-crimson-climb) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20231010151925/https://www.starwars.com/news/e-k-johnston-crimson-climb))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Qi'ra: Master of Teräs Käsi](https://starwarsunlimited.com/cards?cid=7886747371)  ([backup link](https://megalodon.jp/2026-1118-1903-37/https://starwarsunlimited.com:443/cards?cid=7886747371))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Qi'ra: Master of Teräs Käsi](https://starwarsunlimited.com/cards?cid=7886747371)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1903-37/https://starwarsunlimited.com:443/cards?cid=7886747371))
 - [Kyuzo petars](https://www.starwars.com/databank/kyuzo-petars) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910055411/https://www.starwars.com/databank/kyuzo-petars))
 
 ## Notes and references
@@ -90,4 +90,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A2%D0%B5%D1%80%D3%93%D1%81-%D0%BA%D3%93%D1%81%D1%96)
 
 - Related categories:
-- Teräs Käsi
+- [[Category - Teräs Käsi|Teräs Käsi]]

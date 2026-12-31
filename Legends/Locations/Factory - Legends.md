@@ -15,8 +15,8 @@ aliases:
   - "Trade Federation Mech Factory"
   - "Wookiee Mech Factory"
 source: "https://starwars.fandom.com/wiki/Factory/Legends"
-revision: 15886153
-archived: 2026-12-21
+revision: 15914096
+archived: 2026-12-31
 categories:
   - "[[Category - Building types]]"
   - "[[Category - Industrial facilities]]"
@@ -44,6 +44,7 @@ Weapons factories included the [[Geonosis droid factories - Legends|Geonosis dro
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (Mentioned only)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*

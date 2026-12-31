@@ -1,9 +1,10 @@
 ---
 title: "Bronzium Brigade"
 source: "https://starwars.fandom.com/wiki/Bronzium_Brigade"
-revision: 14909710
-archived: 2026-12-02
+revision: 15913112
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Mercenary units]]"
 continuity: "Legends"

@@ -1,8 +1,8 @@
 ---
 title: "Legends of the Alliance"
 source: "https://starwars.fandom.com/wiki/Legends_of_the_Alliance"
-revision: 15663335
-archived: 2026-12-02
+revision: 15913814
+archived: 2026-12-31
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -227,7 +227,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Airspeeder]]   - [[T-16 skyhopper]]   - [[T-47 airspeeder]]     - [[Snowspeeder]] - [[Repulsorcraft]]   - Mark III Repulsor Tank (First mentioned)   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]*   - [[Scout-class 2-M repulsor tank\|*Scout*-class 2-M repulsor tank]]   - [[Speeder]] - [[Starship]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - Sorin's Star Destroyer (First appearance)       - [[Victory-class Star Destroyer\|*Victory*-class Star Destroyer]]   - [[CORT-327]] (First appearance)   - [[Corvette]]     - [[CR90 corvette]]       - [[Strider (CR90 corvette)\|*Strider*]] (First appearance)   - [[Cruiser]]     - [[Gozanti-class cruiser]]       - [[Imperial Gozanti-class cruiser]]   - [[Freighter]]     - [[Light freighter]]       - [[YV-929 light freighter]] (First appearance)   - [[GR-75 medium transport]]     - *[[Freedom Fighter]]* (First appearance)   - [[Shuttle]]   - [[Starfighter]]     - [[A-wing starfighter]]     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]] - [[Walker]]   - [[All Terrain Armored Transport]]   - [[All Terrain Defense Pod]]   - [[All Terrain Scout Transport]]     - Weiss' AT-ST |
+| - [[Airspeeder]]   - [[T-16 skyhopper]]   - [[T-47 airspeeder]]     - [[Snowspeeder]] - [[Repulsorcraft]]   - Mark III Repulsor Tank (First mentioned)   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]*   - [[Scout-class 2-M repulsor tank\|*Scout*-class 2-M repulsor tank]]   - [[Speeder]] - [[Starship]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - Sorin's Star Destroyer (First appearance)       - [[Victory-class Star Destroyer\|*Victory*-class Star Destroyer]]   - [[CORT-327]] (First appearance)   - [[Corvette]]     - [[CR90 corvette]]       - [[Strider (CR90 corvette)\|*Strider*]] (First appearance)   - [[Cruiser]]     - [[Gozanti-class cruiser]]       - [[Imperial Gozanti-class cruiser]]   - [[Freighter]]     - [[Light freighter]]       - [[YV-929 light freighter]] (First appearance)   - [[GR-75 medium transport]]     - *[[Freedom Fighter]]* (First appearance)   - [[Shuttle]]   - [[Starfighter]]     - [[A-wing starfighter]]     - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]] - [[Walker]]   - [[All Terrain Armored Transport]]   - [[All Terrain Defense Pod]]   - [[All Terrain Scout Transport]]     - Weiss' AT-ST |
 | --- |
 
 Weapons and technology

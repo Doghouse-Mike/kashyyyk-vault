@@ -4,8 +4,8 @@ aliases:
   - "Bow (clone trooper)"
   - "Bow (clone)"
 source: "https://starwars.fandom.com/wiki/Bow_(clone_stormtrooper)"
-revision: 15905718
-archived: 2026-12-21
+revision: 15913485
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone stormtrooper officers of the Galactic Empire]]"
@@ -49,7 +49,7 @@ tags:
 > ―Bow introduces himself
 >
 
-[[Clone Lieutenant]] **Bow**, designated **CC-2201**, was a [[Clone trooper officer|clone trooper officer]] of the [[501st Legion]] who served during the [[Clone Wars]]. Following the [[Proclamation of the New Order]] that transitioned the [[Galactic Republic]] into the [[Galactic Empire]], Bow served as the second-in-command of [[Shadow Platoon]] under his old [[Commander|commander]], [[Clone Commander]] [[Appo]] and [[Lord]] [[Anakin Skywalker|Vader]].
+[[Clone Lieutenant]] **Bow**, designated **CC-2201**, was a [[Clone trooper officer|clone trooper officer]] of the [[501st Legion]] who served during the [[Clone Wars]]. Following the [[Proclamation of the New Order]] that transitioned the [[Galactic Republic]] into the [[Galactic Empire]], Bow served as the second-in-command of [[Shadow Platoon]] under his old [[Commander|commander]], [[Clone Commander]] [[Appo]] and [[Lord]] [[Anakin Skywalker|Vader]]. After the [[Death|death]] of Appo during a [[Mission to Kashyyyk (Appo)|mission]] to root out and kill a group of surviving [[Jedi]] on [[Kashyyyk]], Bow became the new commander of the 501st Legion.
 
 ## Biography
 
@@ -79,7 +79,7 @@ The 501st sacked the Temple, [[Death|killing]] all of its inhabitants.[^Episode-
 
 ### Imperial service
 
-Following the start of the [[Great Jedi Purge]] and the end of the Clone Wars, the Republic was [[Proclamation of the New Order|reorganized]] into the [[Galactic Empire|First Galactic Empire]], with Palpatine as its [[Galactic Emperor]] and [[Lord]] Vader as his [[Emissary|emissary]]. Several [[Standard week|weeks]] later, Vader specifically selected Bow and Appo to join [[Shadow Platoon]], a twenty-strong clone unit that were to accompany him on a personal mission to unlock secrets of the [[Dark side of the Force|dark side of the Force]]. Bow served as Appo's second-in-command of the unit.[^Master-of-Evil-2] During his service to the Empire, he eventually reached the rank of commander, and took over as leader of the 501st Legion after Appo's death during the [[Mission to Kashyyyk (Appo)|mission to Kashyyyk]].[^HC16-German-11]
+Following the start of the [[Great Jedi Purge]] and the end of the Clone Wars, the Republic was [[Proclamation of the New Order|reorganized]] into the [[Galactic Empire|First Galactic Empire]], with Palpatine as its [[Galactic Emperor]] and [[Lord]] Vader as his [[Emissary|emissary]]. Several [[Standard week|weeks]] later, Vader specifically selected Bow and Appo to join [[Shadow Platoon]], a twenty-strong clone unit that were to accompany him on a personal mission to unlock secrets of the [[Dark side of the Force|dark side of the Force]]. Bow served as Appo's second-in-command of the unit.[^Master-of-Evil-2] During his service to the Empire, he eventually reached the rank of commander and took over as leader of the 501st Legion after Appo's death during a [[Mission to Kashyyyk (Appo)|mission to Kashyyyk]].[^HC16-German-11]
 
 ## Behind the scenes
 

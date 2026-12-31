@@ -3,8 +3,8 @@ title: "Joint Chiefs of the Imperial Military"
 aliases:
   - "Joint Chiefs"
 source: "https://starwars.fandom.com/wiki/Joint_Chiefs_of_the_Imperial_Military"
-revision: 15904921
-archived: 2026-12-21
+revision: 15913948
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Military organizations]]"
@@ -39,7 +39,7 @@ tags:
 > ―Wilhuff Tarkin, on the Joint Chiefs' endless debates
 >
 
-The **Joint Chiefs of the Imperial Military**, also known as the **Joint Chiefs of the Galactic Empire**, was an [[Advisor|advisory]] board of senior [[General|generals]], [[Admiral|admirals]], and other [[Officer|military officers]] that advised the [[Galactic Emperor|Emperor]] on all [[Imperial Military|martial]]-related matters. The cabinet was composed of the chiefs of the [[Imperial Army]] and higher ranking members of the [[Naval chief|naval chiefs]]. Owing to the nature of their job, many were known to work closely with top [[Officer|officers]] of [[Commission for the Preservation of the New Order|COMPNOR]] and its sub-agency the [[Imperial Security Bureau]], [[Imperial Intelligence]] and the [[Naval Intelligence Agency]], along with members of the [[Imperial Ruling Council]].
+The **Joint Chiefs of the Imperial Military**, also known as the **Joint Chiefs of the Galactic Empire**, was an [[Advisor|advisory]] board of senior [[General|generals]], [[Admiral|admirals]], and other [[Officer|military officers]] that advised [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]] on all [[Imperial Military|martial]]-related matters. The cabinet was composed of the chiefs of the [[Imperial Army]] and higher ranking members of the [[Naval chief|naval chiefs]]. Owing to the nature of their job, many were known to work closely with top [[Officer|officers]] of [[Commission for the Preservation of the New Order|COMPNOR]] and its sub-agency the [[Imperial Security Bureau]], [[Imperial Intelligence]] and its sub-agency, the [[Naval Intelligence Agency]], along with members of the [[Imperial Ruling Council]].
 
 ## Description
 
@@ -103,27 +103,27 @@ Permanent and rotating members included:
 - [[Siward Cass]]— member until their death at the Battle of Yavin.[^Rise-and-Fall-6]
 - Admiral [[Barton Coburn]], Imperial Navy— member of the summit on Eriadu[^Rise-and-Fall-6] in 18 BBY,[^TBB-215-Date-28] which soon became the Joint Chiefs.[^Rise-and-Fall-6]
 - General [[Ire Falk]], Imperial Army— member by the Battle of Endor[^Rise-and-Fall-6] in [[4 ABY]].[^Timelines-13]
-- Vice Admiral [[Corf Ferno]], Imperial Navy— member during the reconstruction following the Battle of Yavin.[^Rise-and-Fall-6]
-- [[Chief Scientist]] [[Doctor]] [[Royce Hemlock]], [[Advanced Science Division]]— member of the summit on Eriadu which soon became the Joint Chiefs until his death in 18 BBY.[^Rise-and-Fall-6]
+- Vice Admiral [[Corf Ferno]], Imperial Navy— member during the reconstruction following the Battle of Yavin as the [[Commanding officer|commanding officer]] of the [[Seventh Fleet (Galactic Empire)|Seventh Fleet]].[^Rise-and-Fall-6]
+- [[Chief Scientist]] [[Doctor|Dr.]] [[Royce Hemlock]], [[Advanced Science Division]]— member of the summit on Eriadu which soon became the Joint Chiefs until his death in 18 BBY.[^Rise-and-Fall-6]
 - [[Chairman]] [[Armand Isard]], [[Director of COMPNOR]]— [[Intelligence chief|intelligence chief]] and member[^Rise-and-Fall-6] by [[14 BBY]].[^Tarkin-date-29]
 - [[Deputy Director]] [[Harus Ison]], [[Imperial Security Bureau]]— an intelligence chief and member[^Rise-and-Fall-6] by 14 BBY.[^Tarkin-date-29]
-- Moff [[Tiaan Jerjerrod]]— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a Rear Admiral. Rejoined the Joint Chiefs by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY until his death that year and battle.[^Timelines-13]
+- Moff [[Tiaan Jerjerrod]], [[Director of Imperial Energy Systems]]— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a Rear Admiral. Rejoined the Joint Chiefs by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY until his death that year and battle.[^Timelines-13]
 - Commander [[Orson Callan Krennic]], [[Director of Advanced Weapons Research]]— member of the summit on Eriadu that soon became the Joint Chiefs[^Rise-and-Fall-6] until[^Fully-12] his death in the Battle of Scarif.[^Rogue-One-30]
 - General [[Trech Molock]]— member until their death at the Battle of Yavin.[^Rise-and-Fall-6]
 - Admiral [[Jhared Montferrat]], Imperial Navy— member in the years prior to the Battle of Yavin. Rejoined the Joint Chiefs following the [[Cylo Hijacking]] during reconstruction.[^Rise-and-Fall-6]
-- [[Admiral of the Fleet|Admiral of the Navy]] [[Conan Antonio Motti]], Imperial Navy— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a rear admiral. Continued to serve as [[Chief of the Imperial Navy]] until his death in the Battle of Yavin.[^Timelines-13]
-- [[Fleet Admiral]][^Imperial-Officers-and-Agents-31] [[Kendal Ozzel]], Imperial Navy— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a rear admiral. Rejoined during reconstruction prior to his death in the [[Battle of Hoth]][^Rise-and-Fall-6] in [[3 ABY]].[^Timelines-13]
-- Fleet Admiral[^Rebel-Files-32] [[Firmus Piett]], Imperial Navy— member by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY until his death in that year and battle.[^Timelines-13]
-- Vice Admiral [[Dodd Rancit]], [[Naval Intelligence Agency]]— an intelligence chief and member[^Tarkin-1] by 14 BBY.[^Tarkin-date-29]
+- Vice Admiral[^ViceAdmiral-31] [[Conan Antonio Motti]], Imperial Navy— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a rear admiral. Continued to serve as [[Chief of the Imperial Navy]] and [[Admiral of the Fleet|Admiral of the Navy]] until his death in the Battle of Yavin.[^Timelines-13]
+- [[Fleet Admiral]][^Imperial-Officers-and-Agents-32] [[Kendal Ozzel]], Imperial Navy— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a rear admiral. Rejoined during reconstruction prior to his death in the [[Battle of Hoth]][^Rise-and-Fall-6] in [[3 ABY]].[^Timelines-13]
+- Fleet Admiral[^Rebel-Files-33] [[Firmus Piett]], Imperial Navy— member by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY until his death in that year and battle.[^Timelines-13]
+- Vice Admiral [[Dodd Rancit]], [[Deputy Director]] of the [[Naval Intelligence Agency]]— an intelligence chief and member[^Tarkin-1] by 14 BBY.[^Tarkin-date-29]
 - General [[Hurst Romodi]], Imperial Army[^The-Summit-9] — member of the summit on Eriadu[^Rise-and-Fall-6] in 18 BBY,[^TBB-215-Date-28] which soon became the Joint Chiefs[^Rise-and-Fall-6] as an Imperial Army General.[^The-Summit-9] Later rejoined the Joint Chiefs by the time of the Battle of Yavin.[^Rise-and-Fall-6]
 - Vice Admiral [[Terrinald Screed]], Naval Intelligence Agency— an intelligence chief and member[^Tarkin-1] by 14 BBY.[^Tarkin-date-29]
-- Admiral [[Rae Sloane]], Imperial Navy— member by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY.[^Timelines-13]
+- Vice Admiral[^Battlefront-II-34] [[Rae Sloane]], Imperial Navy— member by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY.[^Timelines-13]
 - [[Grand General]] [[Cassio Tagge]], Imperial Army— member[^Tarkin-1] by 14 BBY[^Tarkin-date-29] as a general and [[Chief of the Imperial Army]]. Eventually promoted to Grand General and [[Supreme Commander (Galactic Empire)|supreme commander of the Imperial military]] and was responsible for rebuilding the Joint Chiefs following the Battle of Yavin. Continued to serve until his death following the [[Cylo Hijacking]][^Rise-and-Fall-6] in [[0 ABY]].[^Timelines-13]
-- Vice Admiral [[Tallatz]], Imperial Navy— member[^Orientation-3] by 14 BBY.[^Galactic-Atlas-33]
+- Vice Admiral [[Tallatz]], Imperial Navy— member[^Orientation-3] by 14 BBY.[^Galactic-Atlas-35]
 - Admiral [[Nils Tenant]], Imperial Navy— member[^Tarkin-1] by 14 BBY.[^Tarkin-date-29]
 - General [[Maximilian Veers]], Imperial Army— member by the Battle of Endor[^Rise-and-Fall-6] in 4 ABY.[^Timelines-13]
 - [[Colonel]] [[Wullf Yularen]], director of the Imperial Security Bureau and deputy director of the Naval Intelligence Agency[^Tarkin-1]— an intelligence chief and member[^Rise-and-Fall-6] by 14 BBY.[^Tarkin-date-29] Continued to serve until his death at the Battle of Yavin.[^Rise-and-Fall-6]
-- Three [[Gender|female]] [[Naval chief|naval chiefs]] who held the rank of Admiral were members[^Orientation-3] by 14 BBY.[^Galactic-Atlas-33]
+- Three [[Gender|female]] [[Naval chief|naval chiefs]] who held the rank of Admiral were members[^Orientation-3] by 14 BBY.[^Galactic-Atlas-35]
 
 ## Appearances
 
@@ -190,9 +190,11 @@ Permanent and rotating members included:
 [^TBB-215-Date-28]: "[[Truth and Consequences]]" features the official formation of the [[Stormtrooper Corps]], which *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* dates to [[18 BBY]]. Since "[[The Summit]]" takes place after "Truth and Consequences," it must occur during or after 18 [['ABY-BBY' dating system|BBY]].
 [^Tarkin-date-29]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Tarkin (novel)|*Tarkin*]] to [[14 BBY]].
 [^Rogue-One-30]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
-[^Imperial-Officers-and-Agents-31]: "[[Imperial Officers and Agents]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
-[^Rebel-Files-32]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
-[^Galactic-Atlas-33]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* places *[[Lords of the Sith]]*, which "Orientation" takes place concurrently to, in [[14 BBY]].
+[^ViceAdmiral-31]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]* identifies the [[Rank insignia plaque]] that Motti wears in [[Star Wars - Episode IV A New Hope|Star Wars: Episode IV A New Hope]] as the Rank insignia plaque of a [[Vice Admiral]]. Therefore, Motti must be a Vice Admiral
+[^Imperial-Officers-and-Agents-32]: "[[Imperial Officers and Agents]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
+[^Rebel-Files-33]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
+[^Battlefront-II-34]: *[[Star Wars Battlefront II]]*
+[^Galactic-Atlas-35]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* places *[[Lords of the Sith]]*, which "Orientation" takes place concurrently to, in [[14 BBY]].
 
 In other languages
 

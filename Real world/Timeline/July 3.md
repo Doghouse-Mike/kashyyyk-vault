@@ -3,8 +3,8 @@ title: "July 3"
 aliases:
   - "Jul 3"
 source: "https://starwars.fandom.com/wiki/July_3"
-revision: 15911433
-archived: 2026-12-29
+revision: 15913212
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

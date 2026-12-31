@@ -1,8 +1,8 @@
 ---
 title: "Iridik'k-stallu"
 source: "https://starwars.fandom.com/wiki/Iridik'k-stallu"
-revision: 15910403
-archived: 2026-12-27
+revision: 15914122
+archived: 2026-12-31
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -24,7 +24,7 @@ tags:
 
 > "*What about Iridik'k-stallu? Her hearts are in the right place.*"
 >
-> ―[[Mon Mothma - Legends|Mon Mothma]] to [[Bail Prestor Organa - Legends|Bail Organa]]
+> ―Mon Mothma to Bail Organa
 >
 
 **Iridik'k-stallu** was a non-[[Human - Legends|Human]][^CSWE-2] [[Senator - Legends|senator]] of the [[Galactic Republic - Legends|Galactic Republic]][^ROTS-1] in [[19 BBY - Legends|19 BBY]][^Date-3] who had multiple [[Heart - Legends|hearts]].[^ROTS-1] She believed that [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]] was overstepping his bounds,[^CSWE-2] and was considered a possible ally by [[Bail Prestor Organa - Legends|Bail Organa]] and [[Mon Mothma - Legends|Mon Mothma]] in their efforts to limit the [[Chancellor - Legends|Chancellor's]] powers.[^ROTS-1] Senator Iridik'k-stallu was invited to sign the [[Petition of 2000]] by Organa and Mothma,[^CSWE-2] but was not immediately brought into their inner circle as they were not certain they could trust her.[^ROTS-1]

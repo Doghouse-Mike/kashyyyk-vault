@@ -1,8 +1,8 @@
 ---
 title: "Bosbit Matarcher"
 source: "https://starwars.fandom.com/wiki/Bosbit_Matarcher"
-revision: 15689273
-archived: 2026-12-02
+revision: 15914280
+archived: 2026-12-31
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -66,7 +66,7 @@ Matarcher wore yellow-and-black colored [[Clothing - Legends|clothing]].[^HNN-1]
 
 ## Behind the scenes
 
-Bosbit Matarcher was first mentioned in "225-year Old Man's Secret? Time Dilation," an article[^HNN-1] written by [[Pablo Hidalgo]] and [[Paul Ens]][^credits-4] and published in [[HoloNet News Vol. 531 48|*HoloNet News Vol. 531* #48]] on the [[HoloNet News (original website)|HoloNet News website]][^HNN-1] on [[March 21]], [[2002]].[^HNN48-date-5] According to Hidalgo, his creation was made as a reference to "134-Year-Old Man Attributes Longevity To Typographical Error," an article published in the real-world satirical publication *[The Onion](https://en.wikipedia.org/wiki/The_Onion)*.[^Hidalgo-tweet-6]
+Bosbit Matarcher was first mentioned in "225-year Old Man's Secret? Time Dilation," an article[^HNN-1] written by [[Pablo Hidalgo]] and [[Paul Ens]][^credits-4] and published in [[HoloNet News Vol. 531 48|*HoloNet News Vol. 531* #48]] on the [[HoloNet News (original website)|HoloNet News website]][^HNN-1] on [[March 21]], [[2002]].[^HNN48-date-5] According to Hidalgo, his creation was made as a reference to "[134-Year-Old Man Attributes Longevity To Typographical Error](https://theonion.com/134-year-old-man-attributes-longevity-to-typographical-1819564555/)," a 1997 article published in the real-world satirical publication *[The Onion](https://en.wikipedia.org/wiki/The_Onion)*.[^Hidalgo-tweet-6][^Typographical-7]
 
 ## Appearances
 
@@ -86,6 +86,7 @@ Bosbit Matarcher was first mentioned in "225-year Old Man's Secret? Time Dilatio
 [^credits-4]: ![HNNsmall|46](https://static.wikia.nocookie.net/starwars/images/a/a2/HNNsmall.jpg/revision/latest/scale-to-width-down/800) [Credits](https://web.archive.org/web/20130728122554/http://www.holonetnews.com/credits.html) — [[HoloNet News Vol. 531|*HoloNet News Vol. 531*]]  ([original site](http://www.holonetnews.com/credits.html) is defunct)
 [^HNN48-date-5]: [The Official HoloNetNews Discussion Thread](http://boards.theforce.net/posts/6128630) (post by PrinceXizor) on the [[Jedi Council Forums]]' Literature board ([[March 21]], [[2002]]) ([backup link](https://web.archive.org/web/20200305125429/http://boards.theforce.net/posts/6128630))
 [^Hidalgo-tweet-6]: [[Pablo Hidalgo]] ([@pabl0hidalgo](https://twitter.com/pabl0hidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/pabl0hidalgo/status/1724844794856546805)): "That HNN story was my nod to this:" (screenshot) (content now obsolete)
+[^Typographical-7]: [134-Year-Old Man Attributes Longevity To Typographical Error](https://theonion.com/134-year-old-man-attributes-longevity-to-typographical-1819564555/) on [theonion.com](https://theonion.com) ([[December 16]], [[1997]]) ([backup link](https://web.archive.org/web/20210614223448/https://theonion.com/134-year-old-man-attributes-longevity-to-typographical-1819564555/))
 
 In other languages
 

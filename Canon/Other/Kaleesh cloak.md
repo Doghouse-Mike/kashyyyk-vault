@@ -1,11 +1,11 @@
 ---
 title: "Kaleesh cloak"
 source: "https://starwars.fandom.com/wiki/Kaleesh_cloak"
-revision: 15814092
-archived: 2026-12-02
+revision: 15913100
+archived: 2026-12-31
 categories:
+  - "[[Category - Apparel of the Kaleesh]]"
   - "[[Category - Canon articles]]"
-  - "[[Category - Kaleesh culture]]"
   - "[[Category - Robes and cloaks]]"
 counterpart: "[[Kaleesh cloak - Legends]]"
 continuity: "Canon"

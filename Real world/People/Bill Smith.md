@@ -1,8 +1,8 @@
 ---
 title: "Bill Smith"
 source: "https://starwars.fandom.com/wiki/Bill_Smith"
-revision: 15697894
-archived: 2026-12-02
+revision: 15914067
+archived: 2026-12-31
 categories:
   - "[[Category - Editors]]"
   - "[[Category - Reference work authors]]"
@@ -23,12 +23,6 @@ tags:
 > | Official website | [billsmithbooks.com](http://www.billsmithbooks.com) |
 
 **Bill Smith** has many *Star Wars* writing credits including books from the [[Star Wars - Essential Guides|Essential Guides]] and from the [[West End Games]] *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*.
-
-## Biography
-
-BBy the eighth grade, Bill Smith was an avid [[Roleplaying game|roleplaying gamer]]. He received a bachelor's degree from the College of St. Rose in Albany, New York, and became an editor for a trade magazine. In November of [[1990]], Smith submitted his résumé to West End Games at the suggestion of a friend, and his editing and gaming experience earned him a spot on the West End Games staff.
-
-He immediately set to work designing adventures for [*Torg*](https://en.wikipedia.org/wiki/Torg), another West End Games product, then [[Cracken's Rebel Field Guide (sourcebook)|*Cracken's Rebel Field Guide*]] and quickly became the *Star Wars* roleplaying game line editor in [[1991]]. After Smith had worked at West End Games for a year, he got the opportunity to create the Second Edition, which saw publication in [[1992]]. During his time at West End Games, in 1995, he was voted "Favorite Designer" by the Role-Playing Game Association "Gamers' Choice - Hall of Fame" Awards. (The [[RPGA]] is the world's largest organization for role-playing game enthusiasts.) He left West End Games in [[1997]].
 
 ## Works
 
@@ -109,7 +103,7 @@ He immediately set to work designing adventures for [*Torg*](https://en.wikipedi
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[ISB Intercepts]]" — [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]]
-- *[[The Essential Guide to Weapons and Technology]]*, "About the Author"
+- *[[The Essential Guide to Weapons and Technology]]*
 
 ## External links
 

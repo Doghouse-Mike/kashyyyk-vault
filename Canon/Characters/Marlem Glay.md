@@ -1,8 +1,8 @@
 ---
 title: "Marlem Glay"
 source: "https://starwars.fandom.com/wiki/Marlem_Glay"
-revision: 15261206
-archived: 2026-12-02
+revision: 15913917
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -48,3 +48,7 @@ Glay was able to pilot a starship.[^ITL-1]
 
 [^ITL-1]: *[[The High Republic - Into the Light|The High Republic: Into the Light]]*
 [^Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates [[Destruction of Starlight Beacon|Starlight Beacon's destruction]] to [[230 BBY]]. The implementation of the [[Guardian Protocols]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* places in [[229 BBY]], took place one [[Standard week|week]] after [[Starlight Beacon]]'s fall according to [[The High Republic – Shadows of Starlight 1|*The High Republic – Shadows of Starlight* 1]]. As [[The High Republic Adventures (2023) 16|*The High Republic Adventures* (2023) 16]], which features the [[Stormwall]] going down, takes place one [[Standard year|year]] and a few [[Standard month|months]] after the destruction of Starlight Beacon, it must be set in [[228 BBY]]. The events of *[[The High Republic - Tears of the Nameless|The High Republic: Tears of the Nameless]]* also take place in 228 BBY per the reasoning here. As *[[The High Republic - Into the Light|The High Republic: Into the Light]]* states its events occur after the events of *Tears of the Nameless* and before the Stormwall goes down, they must also take place in that year.
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Marlem_Glay)

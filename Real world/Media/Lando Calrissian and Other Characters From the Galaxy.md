@@ -1,8 +1,8 @@
 ---
 title: "Lando Calrissian and Other Characters From the Galaxy"
 source: "https://starwars.fandom.com/wiki/Lando_Calrissian_and_Other_Characters_From_the_Galaxy"
-revision: 15815050
-archived: 2026-12-02
+revision: 15913824
+archived: 2026-12-31
 categories:
   - "[[Category - 2022 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -19,12 +19,12 @@ tags:
 > | **Attribution information** | |
 > | Contributor(s) | [[Tim Veekhoven]] (Partial)[^SM-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[July 22]], [[2022]][^Altaya-2] |
 > | **General information** | |
 > | Series | [[Star Wars Encyclopedia (series)\|*Star Wars Encyclopedia*]] |
 
-"**Lando Calrissian and Other Characters From the Galaxy**" is a volume in the [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] series of reference books published by [[De Agostini]]. It was published on [[July 22]], [[2022]].[^Altaya-2]
+"**Lando Calrissian and Other Characters From the Galaxy**" is a volume in the [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] series of reference books published by [[DeAgostini|De Agostini]]. It was published on [[July 22]], [[2022]].[^Altaya-2]
 
 ## Publisher's summary
 
@@ -117,7 +117,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Escape pod]] - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57]] (Indirect mention only)       - *[[Khetanna]]*   - [[Skiff]]     - [[Bantha-II cargo skiff]] (Indirect mention only) - [[Sandcrawler]]   - [[Unidentified sandcrawler]] (Indirect mention only) - [[Space station]]   - [[Battle station - Legends\|Battle station]]     - [[Death Star]]       - [[DS-2 Death Star II Mobile Battle Station]]   - [[The Roost\|Roost]] - [[Speeder]]   - [[Landspeeder]]     - [[Mok Shaiz's luxury speeder]]   - [[Speeder bike]]     - [[Grav scoot]] (Indirect mention only)       - [[Mod scooter]] (Indirect mention only) - [[Starship]]   - [[Capital ship]]     - [[Cruiser]]       - [[Gideon's light cruiser]]       - [[MC80 Star Cruiser]] (Picture only)         - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)           - *[[Home One]]* (Picture only)     - [[Star Destroyer]]   - [[Corvette]]     - [[Cosinga-class Heavy Corvette\|*Cosinga*-class Heavy Corvette]]       - *[[Imperialis]]*   - [[Freighter]]     - [[Light freighter]]       - [[VCX-100 light freighter]]         - *[[Ghost]]*       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Gunship]]     - *[[Razor Crest]]*   - [[Prison ship]]     - *[[Bothan-5]]*       - [[Cell two-two-one]] (First identified as Cell 2-2-1)   - [[Starfighter]]     - [[N-1 starfighter]]       - [[Din Djarin's N-1 starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[Outland TIE fighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]] (Indirect mention only)         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]] (Indirect mention only)   - [[Yacht]]     - [[Personal Luxury Yacht 3000\|Luxury 3000 space yacht]]       - *[[Lady Luck]]* |
+| - [[Escape pod]] - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57 sail barge]] (Indirect mention only)       - *[[Khetanna]]*   - [[Skiff]]     - [[Bantha-II cargo skiff]] (Indirect mention only) - [[Sandcrawler]]   - [[Unidentified sandcrawler]] (Indirect mention only) - [[Space station]]   - [[Battle station - Legends\|Battle station]]     - [[Death Star]]       - [[DS-2 Death Star II Mobile Battle Station]]   - [[The Roost\|Roost]] - [[Speeder]]   - [[Landspeeder]]     - [[Mok Shaiz's luxury speeder]]   - [[Speeder bike]]     - [[Grav scoot]] (Indirect mention only)       - [[Mod scooter]] (Indirect mention only) - [[Starship]]   - [[Capital ship]]     - [[Cruiser]]       - [[Gideon's light cruiser]]       - [[MC80 Star Cruiser]] (Picture only)         - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)           - *[[Home One]]* (Picture only)     - [[Star Destroyer]]   - [[Corvette]]     - [[Cosinga-class Heavy Corvette\|*Cosinga*-class Heavy Corvette]]       - *[[Imperialis]]*   - [[Freighter]]     - [[Light freighter]]       - [[VCX-100 light freighter]]         - *[[Ghost]]*       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Gunship]]     - *[[Razor Crest]]*   - [[Prison ship]]     - *[[Bothan-5]]*       - [[Cell two-two-one]] (First identified as Cell 2-2-1)   - [[Starfighter]]     - [[N-1 starfighter]]       - [[Din Djarin's N-1 starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[Outland TIE fighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]] (Indirect mention only)         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]] (Indirect mention only)   - [[Yacht]]     - [[Personal Luxury Yacht 3000\|Luxury 3000 space yacht]]       - *[[Lady Luck]]* |
 | --- |
 
 Weapons and technology
@@ -133,11 +133,11 @@ Miscellanea
 ## Notes and references
 
 [^SM-1]: Direct message from [[Tim Veekhoven]] — Used with permission
-[^Altaya-2]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-2]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 
 ## External links
 
-- [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+- [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 
 \
 

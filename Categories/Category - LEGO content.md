@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,021)
+## Pages in this category (1,022)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [[10 Ways the Corruption Will RUIN Your Life!]]
@@ -875,6 +875,7 @@ In other languages
 - [[Unidentified B1 battle droid (Asajj Ventress)]]
 - [[Unidentified bartender (Maz Kanata's castle)]]
 - [[Unidentified bird (Azen)]]
+- [[Unidentified bird (D'Qar)]]
 - [[Unidentified bird (Hadlyn)]]
 - [[Unidentified Bith pilot]]
 - [[Unidentified book]]
@@ -1018,6 +1019,5 @@ In other languages
 - [[XP-Resso]]
 - [[Yad Grelin]]
 - [[Yaun]]
-- [[Yeppau]]
 
-*…and 21 more — see this note's backlinks.*
+*…and 22 more — see this note's backlinks.*

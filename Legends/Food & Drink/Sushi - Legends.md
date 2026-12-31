@@ -3,8 +3,8 @@ title: "Sushi/Legends"
 aliases:
   - "Sushi/Legends"
 source: "https://starwars.fandom.com/wiki/Sushi/Legends"
-revision: 15789361
-archived: 2026-12-03
+revision: 15912989
+archived: 2026-12-31
 categories:
   - "[[Category - Food]]"
   - "[[Category - Legends articles]]"
@@ -34,6 +34,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Senate Spy]]" (First appearance)
+- "[[Les Ombres de Silure]]" — [[Casus Belli Volume 4 Issue 22|*Casus Belli* Volume 4 Issue 22]] (Mentioned only)
 
 ## Sources
 

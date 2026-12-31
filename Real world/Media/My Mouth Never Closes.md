@@ -3,8 +3,8 @@ title: "My Mouth Never Closes"
 aliases:
   - "Untitled sarlacc short story"
 source: "https://starwars.fandom.com/wiki/My_Mouth_Never_Closes"
-revision: 15785331
-archived: 2026-12-02
+revision: 15913827
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -84,7 +84,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* |
 | --- |
 
 Weapons and technology

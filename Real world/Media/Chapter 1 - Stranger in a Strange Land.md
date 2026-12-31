@@ -4,8 +4,8 @@ aliases:
   - "Chapter 1: Stranger in a Strange Land"
   - "Stranger in a Strange Land"
 source: "https://starwars.fandom.com/wiki/Chapter_1:_Stranger_in_a_Strange_Land"
-revision: 15909220
-archived: 2026-12-25
+revision: 15913817
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -193,7 +193,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Litter]] (Mentioned only) - [[Repulsorcraft]] (In flashback(s))   - [[Bantha-II cargo skiff]] (Wreckage only) (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Speeder bike]] (In flashback(s))       - [[Kintan Strider speeder bike]] (First appearance) (In flashback(s)) - [[Sail barge]] (Wreckage only) (In flashback(s))   - [[LO-KD57]] (Wreckage only) (In flashback(s))     - *[[Khetanna]]* (Wreckage only) (In flashback(s)) - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]] (In flashback(s))     - *[[Slave I]]* (In flashback(s))   - [[Light cruiser]]     - [[Gozanti-class cruiser]] - [[Transport]] (In flashback(s))   - [[Sandcrawler]] (In flashback(s)) |
+| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Litter]] (Mentioned only) - [[Repulsorcraft]] (In flashback(s))   - [[Bantha-II cargo skiff]] (Wreckage only) (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Speeder bike]] (In flashback(s))       - [[Kintan Strider speeder bike]] (First appearance) (In flashback(s)) - [[Sail barge]] (Wreckage only) (In flashback(s))   - [[LO-KD57 sail barge]] (Wreckage only) (In flashback(s))     - *[[Khetanna]]* (Wreckage only) (In flashback(s)) - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]] (In flashback(s))     - *[[Slave I]]* (In flashback(s))   - [[Light cruiser]]     - [[Gozanti-class cruiser]] - [[Transport]] (In flashback(s))   - [[Sandcrawler]] (In flashback(s)) |
 | --- |
 
 Weapons and technology

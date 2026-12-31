@@ -6,8 +6,8 @@ aliases:
   - "Wicket W. Warrick"
   - "Wicket Warrick"
 source: "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"
-revision: 15908406
-archived: 2026-12-25
+revision: 15913462
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Bright Tree tribe]]"
@@ -264,6 +264,13 @@ Concurrent to the shooting of *Return of the Jedi*, first assistant director [[D
 
 ### Other appearances
 
+![Art of Wicket the Ewok on Endor by artist .|250](https://static.wikia.nocookie.net/starwars/images/1/1d/Acme-WickettheEwok.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Art of Wicket the Ewok on Endor by artist .
+
+Art of Wicket the Ewok on Endor by artist Kim Gromoll.
+
 Davis reprised his role for the [[Star Wars Legends|Legends]] TV movies *[[Caravan of Courage - An Ewok Adventure|Caravan of Courage: An Ewok Adventure]]* ([[1984]]) and *[[Ewoks - The Battle for Endor|Ewoks: The Battle for Endor]]* ([[1985]]), and later for the [[Canon|canon]] film [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]] ([[2019]]). For the latter, a new Wicket costume had to be built, since the original costume and design had been lost. Costume designers used Davis' personal photos for reference in recreating the costume.[^27]
 
 Wicket was also a main character in the Legends animated TV series [[Ewoks (television series)|*Ewoks*]] from 1985–[[1986]], a related [[Star Wars - Ewoks (1985)|14-issue comic book series]] from [[Marvel Comics|Marvel's]] [[Star Comics]] imprint, and a number of [[Category - Ewok Adventure books|children's books]]. The animated series and comics introduced Wicket's family and friends, including his love interest Princess Kneesaa, although they would not enter canon until much later. *[[The Essential Guide to Characters]]* established that Wicket's middle name is Wystri.
@@ -295,6 +302,7 @@ When Wicket and several other Ewoks were given Cosbaby merchandize by [[Hot Toys
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 

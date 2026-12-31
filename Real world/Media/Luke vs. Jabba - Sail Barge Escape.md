@@ -1,8 +1,8 @@
 ---
 title: "Luke vs. Jabba - Sail Barge Escape"
 source: "https://starwars.fandom.com/wiki/Luke_vs._Jabba_-_Sail_Barge_Escape"
-revision: 15576084
-archived: 2026-12-02
+revision: 15913789
+archived: 2026-12-31
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -85,7 +85,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] |
 | --- |
 
 Weapons and technology

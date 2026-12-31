@@ -1,8 +1,8 @@
 ---
 title: "Roland Wann"
 source: "https://starwars.fandom.com/wiki/Roland_Wann"
-revision: 15667259
-archived: 2026-12-03
+revision: 15914285
+archived: 2026-12-31
 categories:
   - "[[Category - Diplomats]]"
   - "[[Category - Galactic Republic bureaucrats]]"
@@ -38,6 +38,10 @@ tags:
 ## Biography
 
 In [[3956 BBY]], he was serving as the Republic's ambassador to [[Manaan - Legends|Manaan]]. When the amnesiac [[Revan - Legends|Revan]] arrived on that [[Planet - Legends|world]], he eventually sought out the Republic enclave, having been advised by a Republic soldier he met at the [[Ahto City - Legends|Ahto City]] [[Spaceport - Legends|spaceport]] that further information on the planet could be had there. When Revan asked Wann about the star map, the diplomat was evasive at first, reluctant to reveal what he knew about Republic operations on Manaan. However, once pressed, Wann admitted that he might know something, but instead asked Revan and his companions to do a favor for him: break into the Sith Embassy to locate and retrieve the memory core of a damaged submersible [[Droid - Legends|droid]] that the Sith had captured. After returning the droid's memory unit to the [[Republic Embassy (Manaan)|Republic Embassy]], Wann explained the situation in full: something had happened at a secret [[Hrakert Station|kolto harvesting station]]; contact was lost and none of the Republic's investigation teams, which included a number of [[Mercenary - Legends|mercenaries]], had returned.
+
+![Roland speaking with Revan.|180](https://static.wikia.nocookie.net/starwars/images/6/65/Talking_with_Wann.png/revision/latest/scale-to-width-down/800)
+
+Roland speaking with Revan.
 
 Wann explained that the situation had occurred shortly after construction crews had reported finding a mysterious artifact along the seabed just on the other side of the [[Hrakert Rift]] from the station, possibly the Star Map that Revan had been looking for. In exchange for the [[Jedi - Legends|Jedi]] finding out the fate of the station, the ambassador allowed Revan to use a submersible to descend to the ocean floor and discover the fate of the Republic's [[Kolto - Legends|kolto]]-harvesting station. When Revan returned, Wann thought that he too had been lost, however he was relieved to hear that some of the scientists, notably [[Kono Nolan]] and [[Sami (Human)|Sami]], had survived. He seemed genuinely shocked when Revan explained what had happened; that the construction crews had awoken the [[Progenitor]] that had subsequently turned the [[Selkath - Legends|Selkath]] workers at the station feral, and that the harvesting machinery had to be destroyed as a result. Resigned to the loss of the station, Wann nonetheless rewarded the Jedi for his efforts to discover the truth.
 

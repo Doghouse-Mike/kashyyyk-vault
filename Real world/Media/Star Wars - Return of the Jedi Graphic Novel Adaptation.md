@@ -3,8 +3,8 @@ title: "Star Wars: Return of the Jedi Graphic Novel Adaptation"
 aliases:
   - "Star Wars: Return of the Jedi Graphic Novel Adaptation"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Return_of_the_Jedi_Graphic_Novel_Adaptation"
-revision: 15581152
-archived: 2026-12-03
+revision: 15913787
+archived: 2026-12-31
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -84,7 +84,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]*   - [[Skiff]]     - [[Bantha-II cargo skiff]]   - [[Speeder bike]]     - [[74-Z speeder bike]]   - [[T-16 skyhopper]] - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-2 Death Star II Mobile Battle Station]] - [[Starship]]   - [[Capital ship]]     - [[MC80 Star Cruiser]]       - *[[Home One]]*     - [[Star Destroyer]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]         - *[[Executor]]*       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Corvette]]     - [[CR90 corvette]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]       - [[Emperor's personal shuttle\|Emperor Palpatine's shuttle]]       - [[ST 321]]       - *[[Tydirium]]*   - [[Starfighter]]     - [[RZ-1 A-wing interceptor]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[X-wing starfighter]]     - [[T-65B X-wing starfighter]]   - [[Transport]]     - [[GR-75 medium transport]] - [[Walker]]   - [[All Terrain Scout Transport]] |
+| - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]*   - [[Skiff]]     - [[Bantha-II cargo skiff]]   - [[Speeder bike]]     - [[74-Z speeder bike]]   - [[T-16 skyhopper]] - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-2 Death Star II Mobile Battle Station]] - [[Starship]]   - [[Capital ship]]     - [[MC80 Star Cruiser]]       - *[[Home One]]*     - [[Star Destroyer]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]         - *[[Executor]]*       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Corvette]]     - [[CR90 corvette]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]       - [[Emperor's personal shuttle\|Emperor Palpatine's shuttle]]       - [[ST 321]]       - *[[Tydirium]]*   - [[Starfighter]]     - [[RZ-1 A-wing interceptor]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]   - [[X-wing starfighter]]     - [[T-65B X-wing starfighter]]   - [[Transport]]     - [[GR-75 medium transport]] - [[Walker]]   - [[All Terrain Scout Transport]] |
 | --- |
 
 Weapons and technology

@@ -1,8 +1,8 @@
 ---
 title: "Andy Lister"
 source: "https://starwars.fandom.com/wiki/Andy_Lister"
-revision: 15911531
-archived: 2026-12-29
+revision: 15913643
+archived: 2026-12-31
 categories:
   - "[[Category - Star Wars actors]]"
 kind: "People"
@@ -15,9 +15,9 @@ tags:
 > | | |
 > |---|---|
 > | **Career** | |
-> | Occupation | Actor[^Esquire-1] |
+> | Occupation | [Actor](https://en.wikipedia.org/wiki/Actor)[^Esquire-1] |
 
-**Andy Lister** is an actor who will be portraying the character [[Lokan]] in the upcoming [[2027]] live-action series [[Ahsoka Season 2|*Ahsoka* Season 2]].[^Esquire-1]
+**Andy Lister** is an [actor](https://en.wikipedia.org/wiki/Actor) who will be portraying the character [[Lokan]] in the upcoming [[2027]] live-action series [[Ahsoka Season 2|*Ahsoka* Season 2]].[^Esquire-1]
 
 ## Notes and references
 

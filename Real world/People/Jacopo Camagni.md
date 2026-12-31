@@ -1,8 +1,8 @@
 ---
 title: "Jacopo Camagni"
 source: "https://starwars.fandom.com/wiki/Jacopo_Camagni"
-revision: 15863695
-archived: 2026-12-02
+revision: 15913070
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -66,7 +66,7 @@ tags:
 ## External links
 
 - Jacopo Camagni ([@dronio](https://www.artstation.com/dronio)) on [ArtStation](https://www.artstation.com) ([backup link](https://web.archive.org/web/20240722070912/https://www.artstation.com/dronio))
-- Jacopo Camagni ([@jacopocamagni.bsky.social](https://bsky.app/profile/jacopocamagni.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([backup link](https://web.archive.org/web/20251021174958/https://bsky.app/profile/jacopocamagni.bsky.social))
+- Jacopo Camagni ([@jacopocamagni.bsky.social](https://bsky.app/profile/jacopocamagni.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([backup link](https://web.archive.org/web/20251021174958/https://bsky.app/profile/jacopocamagni.bsky.social))
 - Jacopo Camagni ([@dronio](https://www.facebook.com/dronio)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://web.archive.org/web/20240702233002/https://www.facebook.com/dronio))
 - [Marco and Jacopo](https://www.flickr.com/photos/dronio) on [Flickr](https://en.wikipedia.org/wiki/Flickr) ([backup link](https://web.archive.org/web/20241208214947/https://www.flickr.com/photos/dronio))
 - Jacopo Camagni ([@jacopo\_camagni](https://instagram.com/jacopo_camagni)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1111-1837-42/https://www.instagram.com:443/jacopo_camagni))
@@ -81,4 +81,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Jacopo_Camagni)
 - [Türkçe](https://starwarsturkiye.com/wiki/Jacopo_Camagni)

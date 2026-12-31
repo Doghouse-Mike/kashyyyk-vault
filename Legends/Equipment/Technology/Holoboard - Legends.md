@@ -6,8 +6,8 @@ aliases:
   - "Holo-board"
   - "Hologram billboard"
 source: "https://starwars.fandom.com/wiki/Holoboard/Legends"
-revision: 15731997
-archived: 2026-12-02
+revision: 15914001
+archived: 2026-12-31
 categories:
   - "[[Category - Holographic technology]]"
   - "[[Category - Legends articles]]"
@@ -25,6 +25,10 @@ tags:
 >
 
 A **holoboard** was an advertising platform. They were prevalent throughout the [[Corporate Sector - Legends|Corporate Sector]], and on [[Planet - Legends|planets]] such as [[Celanon - Legends|Celanon]], [[Nar Shaddaa - Legends|Nar Shaddaa]], and [[Ixtlar - Legends|Ixtlar]].
+
+## Appearanes
+
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (as holo-billboard)
 
 ## Sources
 

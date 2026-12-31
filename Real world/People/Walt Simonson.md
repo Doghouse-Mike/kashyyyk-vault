@@ -3,8 +3,8 @@ title: "Walt Simonson"
 aliases:
   - "Walter Simonson"
 source: "https://starwars.fandom.com/wiki/Walt_Simonson"
-revision: 15910136
-archived: 2026-12-27
+revision: 15914253
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Comic book cover artists]]"
@@ -84,3 +84,7 @@ Before he became the regular penciller on [[Star Wars]], he worked on a single i
 
 - [Walt Simonson](https://en.wikipedia.org/wiki/Walt_Simonson) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Walt Simonson](http://www.lambiek.net/artists/s/simonson_walt.htm) on Comiclopedia ([backup link](https://web.archive.org/web/20061008211013/http://www.lambiek.net/artists/s/simonson_walt.htm))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Walter_Simonson)

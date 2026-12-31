@@ -3,8 +3,8 @@ title: "January 9"
 aliases:
   - "Jan 9"
 source: "https://starwars.fandom.com/wiki/January_9"
-revision: 15911426
-archived: 2026-12-29
+revision: 15913214
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -34,7 +34,7 @@ tags:
 
 ## Notes and references
 
-[^Date-1]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20020118193109/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on January 18, 2002; content not present on [current version](http://www.oswfc.de:80))
+[^Date-1]: [Homepage](https://web.archive.org/web/20020118193109/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on January 18, 2002; content not present on [current version](http://www.oswfc.de:80))
 [^DOM44-2]: [Das Offizielle Magazin #44](https://web.archive.org/web/20080517003636/https://www.starwars.com/community/fanclub/mag/news20070109.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20070109.html) is defunct)
 
 ## External links

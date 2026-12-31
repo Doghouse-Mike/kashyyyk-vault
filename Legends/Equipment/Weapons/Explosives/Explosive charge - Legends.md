@@ -6,10 +6,11 @@ aliases:
   - "Detonation charge"
   - "Explosive"
   - "Explosive Charge"
+  - "Explosive device"
   - "Explosive pack"
 source: "https://starwars.fandom.com/wiki/Explosive_charge/Legends"
-revision: 15793507
-archived: 2026-12-02
+revision: 15914252
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Technology]]"
@@ -46,6 +47,7 @@ An **explosive charge** was a demolition device. They were sold throughout [[The
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (as explosive device) (Mentioned only)
 - *[[The Clone Wars - The Enemy Within|The Clone Wars: The Enemy Within]]*
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
@@ -92,4 +94,4 @@ An **explosive charge** was a demolition device. They were sold throughout [[The
 [^The-Clone-Wars-The-Enemy-Within-1]: *[[The Clone Wars - The Enemy Within|The Clone Wars: The Enemy Within]]*
 
 - Related categories:
-- Explosive charges
+- [[Category - Explosive charges|Explosive charges]]

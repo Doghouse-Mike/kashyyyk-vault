@@ -3,8 +3,8 @@ title: "Liter/Legends"
 aliases:
   - "Liter/Legends"
 source: "https://starwars.fandom.com/wiki/Liter/Legends"
-revision: 15871669
-archived: 2026-12-02
+revision: 15914196
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Units of amount measurement]]"
@@ -20,6 +20,7 @@ A **liter** was a fluid measurement. The [[Hadrassi Emergency Medical Systems Te
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Lumrunners]]" — [[Star Wars Adventure Journal 9|*Star Wars Adventure Journal* 9]]

@@ -3,8 +3,8 @@ title: "Princess Leia – The Rescue"
 aliases:
   - "Princess Leia - The Rescue"
 source: "https://starwars.fandom.com/wiki/Princess_Leia_–_The_Rescue"
-revision: 15330997
-archived: 2026-12-02
+revision: 15913786
+archived: 2026-12-31
 categories:
   - "[[Category - 2019 releases]]"
   - "[[Category - Canon media]]"
@@ -77,7 +77,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Speeder]]     - [[Airspeeder]]       - [[T-47 airspeeder]]         - [[Snowspeeder]]     - [[Speeder bike]]       - [[74-Z speeder bike]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]         - [[Detention Level]]           - [[Detention Block AA-23]]             - [[Cell 2187]]           - [[Garbage masher 3263827]] |
+| - [[Repulsorcraft]]   - [[Speeder]]     - [[Airspeeder]]       - [[T-47 airspeeder]]         - [[Snowspeeder]]     - [[Speeder bike]]       - [[74-Z speeder bike]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]         - [[Detention Level]]           - [[Detention Block AA-23]]             - [[Cell 2187]]           - [[Garbage masher 3263827]] |
 | --- |
 
 Weapons and technology

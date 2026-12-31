@@ -1,8 +1,8 @@
 ---
 title: "Lyra Erso"
 source: "https://starwars.fandom.com/wiki/Lyra_Erso"
-revision: 15713371
-archived: 2026-12-02
+revision: 15913255
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Farmers]]"
@@ -175,6 +175,10 @@ Lyra Erso appears in both the [[2016]] novel *[[Catalyst - A Rogue One Novel|Cat
 
 | - [Rogue One: A Star Wars Story "Trust"](https://www.youtube.com/watch?v=YWNvdoRnNv8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200125001739/https://www.youtube.com/watch?v=YWNvdoRnNv8)) - *[[Star Wars - Rogue One - Rebel Dossier\|Star Wars: Rogue One: Rebel Dossier]]* - *[[Star Wars - Rogue One - Secret Mission\|Star Wars: Rogue One: Secret Mission]]* - *[[Star Wars - Rogue One - The Ultimate Visual Guide\|Star Wars: Rogue One: The Ultimate Visual Guide]]* - *[[Star Wars - Rogue One - Ultimate Sticker Encyclopedia\|Star Wars: Rogue One: Ultimate Sticker Encyclopedia]]* - [[Where in the Galaxy Are the Worlds of Rogue One_\|Where in the Galaxy Are the Worlds of *Rogue One*?]] on [[StarWars.com]] ([article](https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one)) ([backup link](https://web.archive.org/web/20191010040646/https://www.starwars.com/news/where-in-the-galaxy-are-the-worlds-of-rogue-one)) - [[Star Wars Helmet Collection 49\|*Star Wars Helmet Collection*: Shoretrooper]] Weapons & Uniforms: Creators of the Death Star - [[Star Wars Helmet Collection 56\|*Star Wars Helmet Collection*: Imperial Ground Crew]] Weapons & Uniforms: Rogue One Commandos - [[Star Wars Helmet Collection 62\|*Star Wars Helmet Collection*: Scarif Rebel Trooper]] Highlights of the Saga: Leaving Wobani - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded\|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* - *[[Forces of Destiny - Tales of Hope & Courage\|Forces of Destiny: Tales of Hope & Courage]]* - *[[Star Wars - Geektionary - The Galaxy from A - Z\|Star Wars: Geektionary: The Galaxy from A - Z]]* - *[[Star Wars - The Rebel Files\|Star Wars: The Rebel Files]]* - *[[Star Wars - Women of the Galaxy\|Star Wars: Women of the Galaxy]]* - *[[Ultimate Star Wars, New Edition]]* - [[2020 Topps Women of Star Wars\|2020 Topps Women of *Star Wars*]] Card: [#45: Lyra Erso](https://www.tcdb.com/ViewCard.cfm/sid/216003/cid/14374538/2020-Topps-Women-of-Star-Wars-45-Lyra-Erso) (backup link not available) - [[Star Wars - Card Trader\|*Star Wars*: Card Trader]] Set: [2020 Base Series 2](https://starwarscardtrader.fandom.com/wiki/2020_Base_Series_2), Card: [Lyra Erso](https://starwarscardtrader.fandom.com/wiki/Lyra_Erso_-_2020_Base_Series_2) - "[[Imperial Troops]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* - "[[The Heroes of Rogue One]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* - *[[Star Wars Galaxy of Sounds]]* — "[[Connections (Star Wars Galaxy of Sounds)\|Connections]]" - *[[Star Wars - Character Encyclopedia, Updated and Expanded Edition\|Star Wars: Character Encyclopedia, Updated and Expanded Edition]]* - *[[Star Wars 100 Objects]]* - *[[Star Wars - Timelines\|Star Wars: Timelines]]* - *[[Star Wars - The Rise and Fall of the Galactic Empire\|Star Wars: The Rise and Fall of the Galactic Empire]]* - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy\|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* - [Lyra Erso](https://www.starwars.com/databank/lyra-erso) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190910043053/https://www.starwars.com/databank/lyra-erso)) |
 | --- |
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

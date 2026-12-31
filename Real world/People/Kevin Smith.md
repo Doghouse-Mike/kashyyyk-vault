@@ -1,8 +1,8 @@
 ---
 title: "Kevin Smith"
 source: "https://starwars.fandom.com/wiki/Kevin_Smith"
-revision: 15721896
-archived: 2026-12-02
+revision: 15914228
+archived: 2026-12-31
 categories:
   - "[[Category - Star Wars - Episode IX The Rise of Skywalker actors]]"
   - "[[Category - Star Wars - Episode VII The Force Awakens voice actors]]"
@@ -68,3 +68,4 @@ Smith is writing the upcoming Marvel/*Star Wars* crossover comic *[[Star Wars - 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Kevin_Smith)
+- [français](https://starwars.fandom.com/fr/wiki/Kevin_Smith)

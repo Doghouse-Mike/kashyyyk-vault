@@ -3,8 +3,8 @@ title: "The Battle of Hoth and the Second Death Star"
 aliases:
   - "Battle of Hoth and the Second Death Star"
 source: "https://starwars.fandom.com/wiki/The_Battle_of_Hoth_and_the_Second_Death_Star"
-revision: 14925372
-archived: 2026-12-03
+revision: 15913804
+archived: 2026-12-31
 categories:
   - "[[Category - 2020 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -19,12 +19,12 @@ tags:
 > | | |
 > |---|---|
 > | **Publication information** | |
-> | Publisher | • [[De Agostini\|Altaya]][^Altaya-1]<br>• De Agostini[^De-Agostini-2] |
+> | Publisher | • [[DeAgostini\|Altaya]][^Altaya-1]<br>• De Agostini[^De-Agostini-2] |
 > | First released | • [[December 11]], [[2020]][^Altaya-1] (Altaya)<br>• [[December 29]], 2020[^De-Agostini-2] (De Agostini) |
 > | **General information** | |
 > | Series | [[Star Wars Encyclopedia (series)\|*Star Wars Encyclopedia*]][^De-Agostini-2] |
 
-"**The Battle of Hoth and the Second Death Star**" is the tenth issue in the [[Canon|canon]] reference book series [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]], published by [[De Agostini]] in [Spain](https://en.wikipedia.org/wiki/Spain) and [Mexico](https://en.wikipedia.org/wiki/Mexico). It focuses on the [[Battle of Hoth]] and the subsequent events leading up to the [[Battle of Endor]].[^De-Agostini-2]
+"**The Battle of Hoth and the Second Death Star**" is the tenth issue in the [[Canon|canon]] reference book series [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]], published by [[DeAgostini|De Agostini]] in [Spain](https://en.wikipedia.org/wiki/Spain) and [Mexico](https://en.wikipedia.org/wiki/Mexico). It focuses on the [[Battle of Hoth]] and the subsequent events leading up to the [[Battle of Endor]].[^De-Agostini-2]
 
 ## Publisher's summary
 
@@ -109,7 +109,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hyperdrive pod]] - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]*   - [[Skiff]]     - [[Bantha-II cargo skiff]]   - [[Speeder]]     - [[Landspeeder]]       - [[Skyhopper]]         - [[T-16 skyhopper]]     - [[T-47 airspeeder]]       - [[Snowspeeder]] - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]       - [[DS-2 Death Star II Mobile Battle Station]] - [[Starship]]   - [[Bomber]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]] (Super Class)         - *[[Executor]]*       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - [[Imperial II-class Star Destroyer\|*Imperial II*-class Star Destroyer]] (Class II Star Destroyer)           - *[[Avenger]]*           - *[[Tyrant]]* (Indirect mention only)   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]       - *[[Redemption]]*   - [[GR-75 medium transport]]     - *[[Bright Hope]]*   - [[Patrol ship]]     - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]       - *[[Slave I]]*   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]   - [[Starfighter]]     - [[A-wing starfighter]]       - [[RZ-1 A-wing interceptor]] (Indirect mention only)     - [[BTL Y-wing starfighter]]     - [[B-wing heavy assault starfighter]]       - [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighter]]       - [[Prototype B6]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[TIE - sa tactical bomber\|TIE/sa bomber]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]] - [[Transport]]   - [[Troop transport]] - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Armored Transport]]       - [[All Terrain Armored Transport (Galactic Civil War)]]         - *[[Blizzard 4]]*     - [[All Terrain Scout Transport]] |
+| - [[Hyperdrive pod]] - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]*   - [[Skiff]]     - [[Bantha-II cargo skiff]]   - [[Speeder]]     - [[Landspeeder]]       - [[Skyhopper]]         - [[T-16 skyhopper]]     - [[T-47 airspeeder]]       - [[Snowspeeder]] - [[Space station]]   - [[Battle station]]     - [[Death Star]]       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]       - [[DS-2 Death Star II Mobile Battle Station]] - [[Starship]]   - [[Bomber]]   - [[Capital ship]]     - [[Star Destroyer]]       - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]] (Super Class)         - *[[Executor]]*       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - [[Imperial II-class Star Destroyer\|*Imperial II*-class Star Destroyer]] (Class II Star Destroyer)           - *[[Avenger]]*           - *[[Tyrant]]* (Indirect mention only)   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]       - *[[Redemption]]*   - [[GR-75 medium transport]]     - *[[Bright Hope]]*   - [[Patrol ship]]     - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]       - *[[Slave I]]*   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]   - [[Starfighter]]     - [[A-wing starfighter]]       - [[RZ-1 A-wing interceptor]] (Indirect mention only)     - [[BTL Y-wing starfighter]]     - [[B-wing heavy assault starfighter]]       - [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighter]]       - [[Prototype B6]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[TIE - sa tactical bomber\|TIE/sa bomber]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]] - [[Transport]]   - [[Troop transport]] - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Armored Transport]]       - [[All Terrain Armored Transport (Galactic Civil War)]]         - *[[Blizzard 4]]*     - [[All Terrain Scout Transport]] |
 | --- |
 
 Weapons and technology
@@ -124,14 +124,14 @@ Miscellanea
 
 ## Notes and references
 
-[^Altaya-1]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
-[^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^Altaya-1]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 [^Twenty-3]: *[[IncrediBuilds - Star Wars - Rogue One - AT-ACT|Star Wars: Rogue One: AT-ACT Deluxe Book and 3D Wood Model]]*
-[^Encyclopedia-4]:  [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
+[^Encyclopedia-4]: [All Terrain Armored Transport](https://web.archive.org/web/20131229054937/http://starwars.com/explore/encyclopedia/technology/atatwalker) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/atatwalker) is defunct)
 
 ## External links
 
-- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 \
 

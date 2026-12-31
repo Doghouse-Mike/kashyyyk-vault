@@ -3,9 +3,10 @@ title: "Telerath 2nd"
 aliases:
   - "Telerath 2nd Group"
 source: "https://starwars.fandom.com/wiki/Telerath_2nd"
-revision: 15893619
-archived: 2026-12-21
+revision: 15913140
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Ralltiir Corps units]]"
 affiliation:

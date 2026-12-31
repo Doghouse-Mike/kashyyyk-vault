@@ -1,8 +1,8 @@
 ---
 title: "Baylan Skoll's lightsaber"
 source: "https://starwars.fandom.com/wiki/Baylan_Skoll's_lightsaber"
-revision: 15809518
-archived: 2026-12-02
+revision: 15914281
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Orange lightsabers]]"
@@ -57,7 +57,7 @@ tags:
 
 Baylan Skoll wields his blade against Ahsoka Tano
 
-Baylan Skoll's lightsaber[^SW-4] was constructed by the [[Human|human]] [[Baylan Skoll]] during his days as a student within the [[Jedi Order]][^Part-One-1] during the late [[Republic Era]]. As a [[Jedi]], Skoll fought in the [[Clone Wars]] as a [[Jedi General]][^Part-Six-3] and managed to survive the [[Great Jedi Purge]], taking up the life of a [[Mercenary|mercenary]] instead. At least during his days as a mercenary, Skoll's blade had a [[Color|orange-red]] blade.[^Part-Four-5] Skoll also took on the human [[Shin Hati]] as his apprentice, training her to be more than the Jedi of old, at least in his opinion. In her capacity as his apprentice, she also wielded an orange-red blade.[^Part-Six-3]
+Baylan Skoll's lightsaber[^SW-4] was constructed by the [[Human|human]] [[Baylan Skoll]] during his days as a student within the [[Jedi Order]][^Part-One-1] during the late [[Republic Era]]. As a [[Jedi]], Skoll fought in the [[Clone Wars]] as a [[Jedi General]][^Part-Six-3] and managed to survive the [[Great Jedi Purge]], taking up the life of a [[Mercenary|mercenary]] instead. At least during his days as a mercenary, Skoll's blade had an [[Color|orange]] blade.[^Part-Four-5] Skoll also took on the human [[Shin Hati]] as his apprentice, training her to be more than the Jedi of old, at least in his opinion. In her capacity as his apprentice, she also wielded an orange-red blade.[^Part-Six-3]
 
 Around [[9 ABY]],[^Date-6] Skoll wielded his lightsaber throughout the [[Quest to find Ezra Bridger|search]] for the missing [[Grand Admiral]] [[Mitth'raw'nuruodo]] "Thrawn,"[^Part-Four-5] who was lost on the [[Extragalactic|extragalactic]] [[Planet|planet]] [[Peridea]], where Skoll believed a great power was hiding.[^Part-Six-3] First, in the [[Attack on the Vesper|attack]] on the [[New Republic]] [[Starship|starship]] *[[Vesper]]* he and Hati embarked upon to rescue[^Part-One-1] his employer and Thrawn's rescuer-to-be[^Part-Six-3] [[Morgan Elsbeth]], he used it to [[Death|kill]] New Republic [[Captain]] [[Hayle]] and many [[New Republic soldier|Republic soldiers]]. [[Huyang]], the [[Architect droid|architect droid]] who originally helped Skoll build his lightsaber, was able to identify the owner by a hologram of the hilt.[^Part-One-1] Skoll later used his lightsaber to [[Incident on Seatos|duel]] [[Ahsoka Tano]].[^Part-Four-5] On Peridea, Skoll briefly wielded his lightsaber against Tano again before continuing on his own quest.[^Part-Seven-7]
 
@@ -65,7 +65,7 @@ Around [[9 ABY]],[^Date-6] Skoll wielded his lightsaber throughout the [[Quest t
 
 Baylan Skoll's lightsaber first appeared in the teaser trailer of the *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* television series, which debuted in [[August]] [[2023]].[^Trailer-8]
 
-According to showrunner [[Dave Filoni]], Skoll's lightsaber being orange-red instead of the traditional [[Sith]] red blade was intentional because he always felt as a kid that [[Darth Vader's lightsaber]] seemed to fluctuate from visual effects to being a little bit more orange, so he wished to not make a straight-up orange lightsaber, but a double-colored lightsaber so kids who watch the show may not come up with quick conclusions about Baylan Skoll's real allegiances.[^Screen-Rant-9]
+According to showrunner [[Dave Filoni]], Skoll's lightsaber being orange instead of the traditional [[Sith]] red blade was intentional because he always felt as a kid that [[Darth Vader's lightsaber]] seemed to fluctuate from visual effects to being a little bit more orange, so he wished to not make a straight-up orange lightsaber, but a double-colored lightsaber so kids who watch the show may not come up with quick conclusions about Baylan Skoll's real allegiances.[^Screen-Rant-9]
 
 ## Appearances
 

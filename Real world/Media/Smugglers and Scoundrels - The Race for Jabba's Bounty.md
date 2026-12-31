@@ -4,8 +4,8 @@ aliases:
   - "Smugglers and Scoundrels: The Race for Jabba's Bounty"
   - "The Race for Jabba's Bounty"
 source: "https://starwars.fandom.com/wiki/Smugglers_and_Scoundrels:_The_Race_for_Jabba's_Bounty"
-revision: 15906081
-archived: 2026-12-21
+revision: 15913250
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon graphic novels]]"
@@ -135,7 +135,7 @@ Characters
 
 Organisms
 
-| - [[Astrolouse]] (First appearance) - [[Bantha]] - [[Flea]] (Mentioned only) - [[Giant Octopoid of Mannius Nine]] (First mentioned) - [[Mynock]] (First mentioned) - [[Rancor]] (Mentioned only) - [[Sarlacc]] (Mentioned only) - [[Slug (creature)\|Slug]] (Mentioned only) - [[Womp rat]] (Mentioned only) |
+| - [[Astrolouse]] (First appearance) - [[Bantha]] - [[Flea]] (Mentioned only) - [[Giant Octopoid of Mannius Nine]] (First mentioned) - [[Mynock]] (Mentioned only) - [[Rancor]] (Mentioned only) - [[Sarlacc]] (Mentioned only) - [[Slug (creature)\|Slug]] (Mentioned only) - [[Womp rat]] (Mentioned only) |
 | --- |
 
 Droid models

@@ -5,8 +5,8 @@ aliases:
   - "Galaxy's dark age"
   - "Republic Dark Ages"
 source: "https://starwars.fandom.com/wiki/Republic_Dark_Age"
-revision: 15791817
-archived: 2026-12-03
+revision: 15913755
+archived: 2026-12-31
 categories:
   - "[[Category - Culture of the Galactic Republic]]"
   - "[[Category - Events during the New Sith Wars]]"
@@ -129,6 +129,7 @@ Presumably, the Dark Age was considered over by either the Sith defeat at the [[
 
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]] ([[Retroactive continuity|Retcon]])
 - *[[The New Essential Guide to Characters]]* ([[Retroactive continuity|Retcon]])
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (as Dark Times) ([[Retroactive continuity|Retcon]])
 - *[[Vader - The Ultimate Guide|Vader: The Ultimate Guide]]* ([[Retroactive continuity|Retcon]])
 - *[[The New Essential Chronology]]* (First identified as Republic Dark Age) (First mention before [[Retroactive continuity|retcon]])
 - *[[The Complete Star Wars Encyclopedia]]*

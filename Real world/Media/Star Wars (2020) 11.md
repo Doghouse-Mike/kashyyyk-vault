@@ -1,8 +1,8 @@
 ---
 title: "Star Wars (2020) 11"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(2020)_11"
-revision: 15541744
-archived: 2026-12-03
+revision: 15913803
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -126,7 +126,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]] - [[Starship]]   - [[Bomber]] (Cover only)   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - [[Imperial II-class Star Destroyer\|*Imperial II*-class Star Destroyer]]           - *[[Tarkin's Will]]*   - [[Corvette]]     - [[CR-series\|Alderaanian diplomatic cruiser]]       - [[CR90 corvette]]   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Starfighter]]     - [[A-wing starfighter]]       - [[RZ-1 A-wing interceptor]]         - [[L'ulo L'ampar's A-wing]]         - [[Shara Bey's A-wing]]     - [[BTL Y-wing starfighter]] (Cover only)       - [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] (Cover only)     - [[TIE series\|TIE fighter series]]       - [[TIE - IN interceptor\|TIE/IN interceptor]] (Cover only)       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Wedge Antilles' X-wing]]   - [[Transport]]     - [[GR-75 medium transport]] - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Scout Transport]] |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]] - [[Starship]]   - [[Bomber]] (Cover only)   - [[Capital ship]]     - [[Star Destroyer]]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]         - [[Imperial II-class Star Destroyer\|*Imperial II*-class Star Destroyer]]           - *[[Tarkin's Will]]*   - [[Corvette]]     - [[CR-series\|Alderaanian diplomatic cruiser]]       - [[CR90 corvette]]   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Starfighter]]     - [[A-wing starfighter]]       - [[RZ-1 A-wing interceptor]]         - [[L'ulo L'ampar's A-wing]]         - [[Shara Bey's A-wing]]     - [[BTL Y-wing starfighter]] (Cover only)       - [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] (Cover only)     - [[TIE series\|TIE fighter series]]       - [[TIE - IN interceptor\|TIE/IN interceptor]] (Cover only)       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Wedge Antilles' X-wing]]   - [[Transport]]     - [[GR-75 medium transport]] - [[Walker]]   - [[AT-series\|All-terrain vehicle]]     - [[All Terrain Scout Transport]] |
 | --- |
 
 Weapons and technology

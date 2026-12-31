@@ -19,6 +19,6 @@ In other languages
 ## Pages in this category (4)
 
 - [[Eclipse (sail barge)]]
-- [[LO-KD57]]
+- [[LO-KD57 sail barge]]
 - [[Luxury-class sail barge]]
 - [[Separatist sail barge]]

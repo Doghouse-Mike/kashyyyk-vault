@@ -3,8 +3,8 @@ title: "E.M. Gist"
 aliases:
   - "E. M. Gist"
 source: "https://starwars.fandom.com/wiki/E.M._Gist"
-revision: 14232284
-archived: 2026-12-02
+revision: 15914180
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -30,3 +30,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/E.M._Gist)
+- [français](https://starwars.fandom.com/fr/wiki/E.M._Gist)

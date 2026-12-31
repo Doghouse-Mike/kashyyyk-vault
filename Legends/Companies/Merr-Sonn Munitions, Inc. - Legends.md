@@ -11,8 +11,8 @@ aliases:
   - "Merr-Sonn Munition, Inc."
   - "Merr-Sonn Munitions, Inc"
 source: "https://starwars.fandom.com/wiki/Merr-Sonn_Munitions,_Inc./Legends"
-revision: 15779254
-archived: 2026-12-02
+revision: 15913911
+archived: 2026-12-31
 categories:
   - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Legends articles]]"
@@ -31,7 +31,7 @@ tags:
 > |---|---|
 > | **Organizational information** | |
 > | Parent company | [[Merr-Sonn Mil - Sci\|Merr-Sonn Mil/Sci]][^HSCS-1] |
-> | Location(s) | • [[Rodia - Legends\|Rodia]][^Shadows-of-the-Empire-Planets-Guide-2] |
+> | Location(s) | [[Rodia - Legends\|Rodia]][^Shadows-of-the-Empire-Planets-Guide-2] |
 > | Primary role(s) | Weapons manufacturer |
 
 > "*For the best mines in the galaxy, buy Merr-Sonn!*"
@@ -184,4 +184,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%90%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%D0%B8_%D0%9C%D0%B5%D1%80-%D0%A1%D0%BE%D0%BD/%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B8)
 
 - Related categories:
-- Merr-Sonn Munitions, Inc. products
+- [[Category - Merr-Sonn Munitions, Inc. products|Merr-Sonn Munitions, Inc. products]]

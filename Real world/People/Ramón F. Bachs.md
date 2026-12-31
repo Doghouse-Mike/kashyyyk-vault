@@ -4,8 +4,8 @@ aliases:
   - "Ramon Bachs"
   - "Ramon F. Bachs"
 source: "https://starwars.fandom.com/wiki/Ramón_F._Bachs"
-revision: 15834188
-archived: 2026-12-02
+revision: 15914144
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -44,3 +44,4 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Ram%C3%B3n_F._Bachs)
 - [español](https://starwars.fandom.com/es/wiki/Ram%C3%B3n_F._Bachs)
+- [français](https://starwars.fandom.com/fr/wiki/Ram%C3%B3n_Bachs)

@@ -3,8 +3,8 @@ title: "Voyages SF 7"
 aliases:
   - "Voyages 7"
 source: "https://starwars.fandom.com/wiki/Voyages_SF_7"
-revision: 15835193
-archived: 2026-12-03
+revision: 15913582
+archived: 2026-12-31
 categories:
   - "[[Category - 1989 miscellaneous releases]]"
   - "[[Category - Unlicensed media and sources]]"
@@ -52,4 +52,4 @@ Vehicles and vessels
 ## Notes and references
 
 [^Voyages-1]: *[[Voyages SF]]* was published quarterly in [[January]], [[April]], [[July]], and [[October]] of each year.
-[^TT-2]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]] (source) ([[List of unlicensed sources|Unlicensed]]) clarifies that "Bassadiir located in this system".
+[^TT-2]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]] clarifies that "Bassadiir located in this system".

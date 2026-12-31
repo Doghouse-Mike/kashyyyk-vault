@@ -1,8 +1,8 @@
 ---
 title: "Imperial officer's uniform"
 source: "https://starwars.fandom.com/wiki/Imperial_officer's_uniform"
-revision: 15809752
-archived: 2026-12-02
+revision: 15912999
+archived: 2026-12-31
 categories:
   - "[[Category - Apparel of the Galactic Empire]]"
   - "[[Category - Canon articles]]"
@@ -115,3 +115,7 @@ Outside of combat and security details, stormtrooper officers wore distinctive b
 [^TIE-Fighter-14]: [[TIE Fighter 1|*TIE Fighter* 1]]
 [^Chapter-11-15]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 11 - The Heiress|Chapter 11: The Heiress]]"
 [^Stealth-Strike-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Stealth Strike]]"
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%9B%E1%83%9E%E1%83%94%E1%83%A0%E1%83%98%E1%83%94%E1%83%9A%E1%83%98_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%AA%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A3%E1%83%9C%E1%83%98%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90)

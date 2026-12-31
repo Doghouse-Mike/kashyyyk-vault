@@ -5,8 +5,8 @@ aliases:
   - "Salacious Crumb"
   - "Salicious b. crumb"
 source: "https://starwars.fandom.com/wiki/Salacious_B._Crumb"
-revision: 15717831
-archived: 2026-12-03
+revision: 15913243
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -177,6 +177,7 @@ Salacious Crumb appeared in concept art for "[[Chapter 16 - The Rescue|Chapter 1
 ### Non-canon sources
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - [*LEGO Star Wars: Rebuild the Galaxy*'s Most Outrageous Character Mashups](https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-favorite-mashups) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250923140552/https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-favorite-mashups))
 
 ## Notes and references

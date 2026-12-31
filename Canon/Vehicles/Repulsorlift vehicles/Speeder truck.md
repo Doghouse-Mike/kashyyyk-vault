@@ -5,8 +5,8 @@ aliases:
   - "Repulsortruck"
   - "Truckspeeder"
 source: "https://starwars.fandom.com/wiki/Speeder_truck"
-revision: 15461679
-archived: 2026-12-03
+revision: 15912997
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Speeder types]]"
@@ -73,7 +73,8 @@ In other languages
 
 - [čeština](https://starwars.fandom.com/cs/wiki/N%C3%A1kladn%C3%AD_sp%C3%ADdr)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%90%E1%83%A2%E1%83%95%E1%83%98%E1%83%A0%E1%83%97%E1%83%9D_%E1%83%A1%E1%83%9E%E1%83%98%E1%83%93%E1%83%94%E1%83%A0%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%80%E3%83%BC%E3%83%BB%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF)
 - [Türkçe](https://starwarsturkiye.com/wiki/S%C3%BCrat%C3%A7i_kamyon)
 
 - Related categories:
-- Speeder truck models
+- [[Category - Speeder truck models|Speeder truck models]]

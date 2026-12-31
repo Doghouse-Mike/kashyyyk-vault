@@ -1,8 +1,8 @@
 ---
 title: "Erica Schultz"
 source: "https://starwars.fandom.com/wiki/Erica_Schultz"
-revision: 14644806
-archived: 2026-12-02
+revision: 15914171
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -17,3 +17,7 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad]]" — [[Star Wars Insider 231|*Star Wars Insider* 231]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Erica_Schultz)

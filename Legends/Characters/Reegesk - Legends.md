@@ -3,8 +3,8 @@ title: "Reegesk/Legends"
 aliases:
   - "Reegesk/Legends"
 source: "https://starwars.fandom.com/wiki/Reegesk/Legends"
-revision: 15789902
-archived: 2026-12-02
+revision: 15913001
+archived: 2026-12-31
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ tags:
 
 **Reegesk** was a [[Ranat - Legends|Ranat]] [[Gender - Legends|male]] [[Scavenger - Legends|scavenger]] and [[Thief - Legends|thief]] [[Homeworld - Legends|native]] to the[^CSWE-1] tropical [[Planet - Legends|planet]][^Aralia-3] [[Aralia - Legends|Aralia]]. He regularly traded with the [[Jawa - Legends|Jawas]] on the[^CSWE-1] [[Outer Rim Territories - Legends|Outer Rim]] planet[^Complete-Locations-4] [[Tatooine - Legends|Tatooine]] and visited [[Chalmun's Spaceport Cantina - Legends|Chalmun's Spaceport Cantina]][^CSWE-1] in the [[Spaceport - Legends|spaceport]] [[City - Legends|city]] [[Mos Eisley - Legends|Mos Eisley]].[^Mos-Eisley-5]
 
-Reegesk known as a fair trader. He regularly traded with [[Jawa - Legends|Jawas]] such as [[Het Nkik - Legends|Het Nkik]]. Reegesk was not picky, and was willing to steal anything, even trash. His tribe needed power for their bootleg [[Moisture vaporator - Legends|vaporator]] unit, so he went into [[Mos Eisley - Legends|Mos Eisley]] to look for a power source. He attempted to trade a [[Tusken Raider - Legends|Sand People]] battle idol to Nkik in [[Chalmun's Spaceport Cantina - Legends|Chalmun's Spaceport Cantina]], during which he quietly stole the power source of Nkik's [[BlasTech Industries - Legends|BlasTech Industries]] [[DL-44 heavy blaster pistol - Legends|DL-44]] for use with his tribe's vaporator, leading to the death of Nkik, not knowing his gun had no power during a shootout with [[Stormtrooper - Legends|stormtroopers]].
+Reegesk was known as a fair trader. He regularly traded with [[Jawa - Legends|Jawas]] such as [[Het Nkik - Legends|Het Nkik]]. Reegesk was not picky, and was willing to steal anything, even trash. His tribe needed power for their bootleg [[Moisture vaporator - Legends|vaporator]] unit, so he went into [[Mos Eisley - Legends|Mos Eisley]] to look for a power source. He attempted to trade a [[Tusken Raider - Legends|Sand People]] battle idol to Nkik in [[Chalmun's Spaceport Cantina - Legends|Chalmun's Spaceport Cantina]], during which he quietly stole the power source of Nkik's [[BlasTech Industries - Legends|BlasTech Industries]] [[DL-44 heavy blaster pistol - Legends|DL-44]] for use with his tribe's vaporator, leading to the death of Nkik, not knowing his gun had no power during a shootout with [[Stormtrooper - Legends|stormtroopers]].
 
 ## Behind the scenes
 

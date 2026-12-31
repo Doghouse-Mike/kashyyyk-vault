@@ -3,8 +3,8 @@ title: "Cularin Government"
 aliases:
   - "Cularin government"
 source: "https://starwars.fandom.com/wiki/Cularin_Government"
-revision: 15797956
-archived: 2026-12-02
+revision: 15913925
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Planetary governments]]"
@@ -37,7 +37,8 @@ Following a [[Cularin Question|debate]] by the [[Galactic Senate - Legends|Galac
 
 ## Appearances
 
-- "[[Oblivion's Kiss]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
+- "[[Oblivion's Kiss]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Shadows in Green]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only) (First identified as Cularin Government)
 - "[[Metatheran Caution - Belly of the Beaast|Metatheran Caution: Belly of the Beaast]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[At Your Service]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)

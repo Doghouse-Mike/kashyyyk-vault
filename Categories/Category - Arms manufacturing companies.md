@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (277)
+## Pages in this category (278)
 
 - [[Adostic Arms]]
 - [[Adostic Arms - Legends|Adostic Arms/Legends]]
@@ -277,6 +277,7 @@ In other languages
 - [[Tonena Munitions Corporation]]
 - [[Tostovin Munitions]]
 - [[Tral-tech]]
+- [[Troida]]
 - [[Ubrikkian Arms]]
 - [[Ulban Arms - Legends|Ulban Arms/Legends]]
 - [[Vacutech Combine]]

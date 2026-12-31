@@ -1,8 +1,8 @@
 ---
 title: "Lythia system"
 source: "https://starwars.fandom.com/wiki/Lythia_system"
-revision: 15175080
-archived: 2026-12-02
+revision: 15913729
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square S-8]]"

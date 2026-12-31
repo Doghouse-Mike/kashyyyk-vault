@@ -1,8 +1,8 @@
 ---
 title: "Talofan"
 source: "https://starwars.fandom.com/wiki/Talofan"
-revision: 15390618
-archived: 2026-12-02
+revision: 15913172
+archived: 2026-12-31
 categories:
   - "[[Category - Bajic sector locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -51,5 +51,4 @@ tags:
 
 ## Sources
 
-- *[[Shadows of the Empire Sourcebook]]*
-- *[[The Essential Atlas]]*
+- *[[Shadows of the Empire Sourcebook]]* (First mentioned)

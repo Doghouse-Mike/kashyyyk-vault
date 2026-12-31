@@ -6,11 +6,12 @@ aliases:
   - "Huk war"
   - "Yam'rii crisis"
 source: "https://starwars.fandom.com/wiki/Huk_War"
-revision: 15801645
-archived: 2026-12-02
+revision: 15913096
+archived: 2026-12-31
 categories:
   - "[[Category - Conflicts during the Great Peace of the Republic]]"
   - "[[Category - Conflicts of Wild Space]]"
+  - "[[Category - Kaleesh culture]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Kaleesh-Yam'rii war]]"
 continuity: "Legends"
@@ -119,4 +120,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Wojna_z_Hukami)
 
 - Related categories:
-- Battles of the Huk War
+- [[Category - Battles of the Huk War|Battles of the Huk War]]

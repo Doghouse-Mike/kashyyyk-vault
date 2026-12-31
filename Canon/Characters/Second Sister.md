@@ -4,8 +4,8 @@ aliases:
   - "Trilla"
   - "Trilla Suduri"
 source: "https://starwars.fandom.com/wiki/Second_Sister"
-revision: 15911681
-archived: 2026-12-29
+revision: 15913472
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -63,7 +63,7 @@ Years after her death, the memory of the Second Sister continued to haunt both K
 > ―The Second Sister talking about her former Master Cere Junda to Tel-Rea Vokoss on Dantooine
 >
 
-As a [[Jedi Initiate]], Trilla Suduri was one of few friend of the [[Tognath]] youngling [[Tel-Rea Vokoss]] and the two once hid in the roots of the [[Great Tree (Coruscant)|Great Tree]] at the [[Imperial Palace|Jedi Temple]] on [[Coruscant]].[^SWZC-4] Before the [[Mission to Mustafar|end]] of the [[Clone Wars]], Trilla Suduri was taken as a [[Padawan]] by [[Jedi Knight]] [[Cere Junda]].[^Fallen-Order-2] Vokoss also came to know her Master.[^SWZC-4]
+As a [[Jedi Initiate]], Trilla Suduri was one of the few friends of the [[Tognath]] youngling [[Tel-Rea Vokoss]] and the two once hid in the roots of the [[Great Tree (Coruscant)|Great Tree]] at the [[Imperial Palace|Jedi Temple]] on [[Coruscant]].[^SWZC-4] Before the [[Mission to Mustafar|end]] of the [[Clone Wars]], Trilla Suduri was taken as a [[Padawan]] by [[Jedi Knight]] [[Cere Junda]].[^Fallen-Order-2] Vokoss also came to know her Master.[^SWZC-4]
 
 ### Capture and fall
 

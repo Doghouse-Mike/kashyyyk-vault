@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Wookiee Elder"
 source: "https://starwars.fandom.com/wiki/Unidentified_Wookiee_Elder"
-revision: 15912073
-archived: 2026-12-29
+revision: 15913649
+archived: 2026-12-31
 categories:
   - "[[Category - Kashyyyk residents]]"
   - "[[Category - Legends articles]]"
@@ -36,4 +36,4 @@ An **unidentified Wookiee elder** led a village on the [[Wookiee - Legends|Wooki
 ## Notes and references
 
 [^TKD-1]: *[[The Kashyyyk Depths]]*
-[^The-Essential-Guide-to-Characters-2]: *[[The Essential Guide to Characters]]*: "Chewbacca" (p32–33) places the events of *The Kashyyyk Depths* "shortly before the Rebels relocated to Hoth (2–3 ABY), with the Battle of Hoth occurring "soon thereafter".
+[^The-Essential-Guide-to-Characters-2]: *[[The Essential Guide to Characters]]* places the events of "[[The Kashyyyk Depths]]" to shortly before the [[Alliance to Restore the Republic - Legends|Rebels]] relocated to [[Hoth - Legends|Hoth]], with the [[Battle of Hoth - Legends|Battle of Hoth]], which *[[The New Essential Chronology]]* dates to [[3 ABY - Legends|3 ABY]], occurring soon thereafter. Therefore, the events of the story must occur around 3 [['ABY-BBY' dating system - Legends|ABY]].

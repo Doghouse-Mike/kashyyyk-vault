@@ -1,11 +1,11 @@
 ---
 title: "Horde"
 source: "https://starwars.fandom.com/wiki/Horde"
-revision: 14555691
-archived: 2026-12-02
+revision: 15913083
+archived: 2026-12-31
 categories:
+  - "[[Category - Kolkpravis organizational military units]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
 kind: "Organizations"
 tags:

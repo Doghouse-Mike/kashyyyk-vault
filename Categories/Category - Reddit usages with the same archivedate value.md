@@ -3,13 +3,13 @@ title: "Category:Reddit usages with the same archivedate value"
 aliases:
   - "Category:Reddit usages with the same archivedate value"
 source: "https://starwars.fandom.com/wiki/Category:Reddit_usages_with_the_same_archivedate_value"
-revision: 15787140
-archived: 2026-12-22
+revision: 15913500
+archived: 2026-12-31
 categories:
-  - "[[Category - ArchiveAccess tracking categories - Empty]]"
+  - "[[Category - ArchiveAccess tracking categories]]"
   - "[[Category - Hidden categories]]"
   - "[[Category - Reddit archive usages]]"
-  - "[[Category - Same archivedate usages - Empty]]"
+  - "[[Category - Same archivedate usages]]"
 tags:
   - fandom/starwars
 ---

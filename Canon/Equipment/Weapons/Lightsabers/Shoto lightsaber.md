@@ -5,8 +5,8 @@ aliases:
   - "Short lightsaber"
   - "Shoto"
 source: "https://starwars.fandom.com/wiki/Shoto_lightsaber"
-revision: 15718461
-archived: 2026-12-03
+revision: 15912911
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lightsaber variations]]"
@@ -107,7 +107,14 @@ The Imperial [[Inquisitorius|Inquisitor]] known as the [[Tenth Brother]], former
 > ―Ashley Eckstein, voice of Ahsoka Tano
 >
 
-A shoto lightsaber first appeared in [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] through Yoda's lightsaber.[^AOTC-1] The weapon's name was first given in [[Canon|canon]] via the mobile game *[[Star Wars Journeys - Beginnings|Star Wars Journeys: Beginnings]]*,[^Beginnings-27] while the alternate name "lightdagger" was given in the [[Disney+]] audio description for *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* episode "[[Night]]."[^Night-AD-28] In the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* animated series, the character of Ahsoka Tano was given a shoto lightsaber as her second blade for her redesign in the show's [[The Clone Wars - Season Three|third season]]. Tano's voice actress [[Ashley Eckstein]] was quite pleased with the new weapon, describing it as a "lightsaber dagger" that she thought was very cool.[^Insider-123-26]
+![Ahsoka Tano makes use of a shoto lightsaber in Star Wars: The Clone Wars.|300](https://static.wikia.nocookie.net/starwars/images/1/17/Ahsoka2-SWE.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Ahsoka Tano makes use of a shoto lightsaber in Star Wars: The Clone Wars.
+
+Ahsoka Tano makes use of a shoto lightsaber in *Star Wars: The Clone Wars*.
+
+A shoto lightsaber first appeared in the [[2002]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] through Yoda's lightsaber.[^AOTC-1] The weapon's name was first given in [[Canon|canon]] via the [[2014]] mobile game *[[Star Wars Journeys - Beginnings|Star Wars Journeys: Beginnings]]*,[^Beginnings-27] while the alternate name "lightdagger" was given in the [[Disney+]] audio description for *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* episode "[[Night]],"[^Night-AD-28] which debuted on [[June 25]], [[2024]].[^Press-29] In the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* animated series, the character of Ahsoka Tano was given a shoto lightsaber as her second blade for her redesign in the show's [[The Clone Wars - Season Three|third season]]. Tano's voice actress [[Ashley Eckstein]] was quite pleased with the new weapon, describing it as a "lightsaber dagger" that she thought was very cool.[^Insider-123-26]
 
 ## Appearances
 
@@ -173,6 +180,7 @@ A shoto lightsaber first appeared in [[Star Wars - Episode II Attack of the Clon
 [^Insider-123-26]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Coming of Age]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]]
 [^Beginnings-27]: *[[Star Wars Journeys - Beginnings|Star Wars Journeys: Beginnings]]*
 [^Night-AD-28]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]* — "[[Night]]" (Audio description from [[Disney+]])
+[^Press-29]: [Next on Disney+: June 2024](https://press.disneyplus.com/news/next-on-disney-plus-june-2024) on [[Disney+]] ([backup link](https://web.archive.org/web/20240607174601/https://press.disneyplus.com/news/next-on-disney-plus-june-2024))
 
 In other languages
 

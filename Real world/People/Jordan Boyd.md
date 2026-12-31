@@ -1,8 +1,8 @@
 ---
 title: "Jordan Boyd"
 source: "https://starwars.fandom.com/wiki/Jordan_Boyd"
-revision: 15877941
-archived: 2026-12-02
+revision: 15914146
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -48,3 +48,7 @@ tags:
 - Jordan Boyd ([@jordantboyd](https://twitter.com/jordantboyd)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20140212091143/https://twitter.com/jordantboyd))
 - [Jordan Boyd](http://www.monkeybraincomics.com/creators/jordan-boyd) on MonkeyBrain Comics ([backup link](https://web.archive.org/web/20150509135547/http://www.monkeybraincomics.com/creators/jordan-boyd))
 - [Jordan Boyd](http://www.wizardworld.com/jordanboyd.html) on [www.wizardworld.com](http://www.wizardworld.com) ([backup link](https://web.archive.org/web/20140722204204/http://www.wizardworld.com/jordanboyd.html))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Jordan_Boyd)

@@ -1,8 +1,8 @@
 ---
 title: "Charhound Chase"
 source: "https://starwars.fandom.com/wiki/Charhound_Chase"
-revision: 15770680
-archived: 2026-12-02
+revision: 15913596
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -76,7 +76,7 @@ While the Gangul chased the log, the two Jedi reunited with Ember and her new sc
 
 Back at the Temple training grounds, several younglings had been waiting for Master Greatstorms' class to begin. Solay reassured Nubs, who had noticed Brightstar and Zettifar were absent. Soon a muddy Brightstar and Zettifar arrived. A concerned Master Zia asked what had happened. Brightstar began to recount their adventure in the forest, but Zettifar explained that Brightstar had helped him find Ember after she had gotten lost. Zettifar added that he couldn't have done it without Brightstar. While Brightstar reunited with Solay and Nubs, Greatstorm welcomed him to his class.[^Charhound-Chase-3]
 
-Greatstorm had the younglings, as well as Zettifar, ignite their [[Lightsaber|lightsabers]] and promised to teach them a lesson that his [[Loden Greatstorm's Jedi Master|master]] had taught him a long time ago. Zettifar then thanked Brightstar for helping to find Ember. Greatstorm then led the younglings in practicing various lightsaber movements.[^Charhound-Chase-3]
+Greatstorm had the younglings, as well as Zettifar, ignite their [[Lightsaber|lightsabers]] and promised to teach them some [[Form|forms]] that his [[Loden Greatstorm's Jedi Master|master]] had taught him a long time ago. Zettifar then thanked Brightstar for helping to find Ember. Greatstorm then led the younglings in practicing various lightsaber movements.[^Charhound-Chase-3]
 
 ## Development
 
@@ -137,7 +137,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Clothing]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[Galaxy]] - [[Language]]   - [[Galactic Basic Standard]]   - [[Poobian]] - [[Meditation]] - [[The Force]]   - [[Force power\|Force powers]]     - [[Force jump\|Force Jump]]     - [[Telekinesis]] - [[Plant]]   - [[Tree]]     - [[Tenoo tree]] - [[Plasma]] |
+| - [[Clothing]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[Galaxy]] - [[Language]]   - [[Galactic Basic Standard]]   - [[Poobian]] - [[Meditation]] - [[The Force]]   - [[Force power\|Force powers]]     - [[Force jump\|Force Jump]]     - [[Telekinesis]] - [[Plant]]   - [[Tree]]     - [[Tenoo tree]] - [[Plasma]] - [[Jedi Training]]   - [[Form]] |
 | --- |
 
 ## Sources

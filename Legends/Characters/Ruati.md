@@ -1,8 +1,8 @@
 ---
 title: "Ruati"
 source: "https://starwars.fandom.com/wiki/Ruati"
-revision: 15791369
-archived: 2026-12-03
+revision: 15913537
+archived: 2026-12-31
 categories:
   - "[[Category - Individuals of unidentified species]]"
   - "[[Category - Individuals of unspecified gender]]"

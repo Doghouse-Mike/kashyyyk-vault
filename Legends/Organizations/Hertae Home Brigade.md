@@ -1,9 +1,10 @@
 ---
 title: "Hertae Home Brigade"
 source: "https://starwars.fandom.com/wiki/Hertae_Home_Brigade"
-revision: 14904861
-archived: 2026-12-02
+revision: 15913115
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Planetary Security Forces]]"
 continuity: "Legends"

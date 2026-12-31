@@ -4,8 +4,8 @@ aliases:
   - "Pathfinders 2"
   - "The High Republic Adventures: Pathfinders 2"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_2"
-revision: 15886396
-archived: 2026-12-21
+revision: 15912947
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -109,7 +109,7 @@ Locations
 
 Organizations and titles
 
-| - [[Galactic Republic]]   - [[Communications team]] (Mentioned only)   - [[Office of the Frontier]] (Mentioned only)   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - Pathfinder team - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
+| - [[Galactic Republic]]   - [[Communications team]] (Mentioned only)   - [[Office of the Frontier]] (Mentioned only)   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - [[Pathfinder team (Lightbringer)\|Pathfinder team]] - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
 | --- |
 
 Sentient species
@@ -146,7 +146,7 @@ Miscellanea
 
 [^Dark-Horse-1]: [Star Wars: The High Republic Adventures--Pathfinders #2](https://www.darkhorse.com/comics/3017-564/star-wars-the-high-republic-adventures-pathfinders-2) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260219213455/https://www.darkhorse.com/comics/3017-564/star-wars-the-high-republic-adventures-pathfinders-2))
 [^Issue-2]: ***The High Republic Adventures – Pathfinders* 2**
-[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the ***The High Republic Adventures – Pathfinders* 2** must occur around [[362 BBY]].
 [^Penguin-old-1-4]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders #2 (CVR A) (Jake Bartok)](https://web.archive.org/web/20260210044739/https://www.prhcomics.com/book/?isbn=76156801489100211) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) (recorded on February 10, 2026; content not present on [current version](https://www.prhcomics.com/book/?isbn=76156801489100211))
 [^Penguin-old-2-5]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders #2 (CVR A) (Jake Bartok)](https://web.archive.org/web/20260321070816/https://www.prhcomics.com/book/?isbn=76156801489100211) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) (recorded on March 21, 2026; content not present on [current version](https://www.prhcomics.com/book/?isbn=76156801489100211))
 [^Penguin-6]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders #2 (CVR A) (Jake Bartok)](https://www.prhcomics.com/book/?isbn=76156801489100211) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20260404052835/https://www.prhcomics.com/book/?isbn=76156801489100211))

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (164)
+## Pages in this category (163)
 
 - [[Absolutists]]
 - [[Aggregate Civil Liberties Organization]]
@@ -68,7 +68,6 @@ In other languages
 - [[Drallist Front]]
 - [[Drayvos League]]
 - [[Dugs-for-Democracy]]
-- [[Duros Red Credit Brigade]]
 - [[Ebrahi's loyalists]]
 - [[Empire Reborn]]
 - [[Esselian New Order Party]]

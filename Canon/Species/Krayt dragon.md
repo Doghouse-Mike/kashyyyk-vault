@@ -6,8 +6,8 @@ aliases:
   - "Krayt Dragons"
   - "Kraytdraco spectatus"
 source: "https://starwars.fandom.com/wiki/Krayt_dragon"
-revision: 15815503
-archived: 2026-12-02
+revision: 15913845
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carnivorous creatures]]"
@@ -97,7 +97,7 @@ A leviathan krayt dragon chased Vess and her pet merqaal.
 
 In [[3 ABY]], a [[Leviathan krayt dragon|leviathan krayt dragon]] pearl was stolen from Tusken Raiders by bandits. Criminal [[Kay Vess]] recovered the pearl for the Tuskens in exchange for [[Sullustan]] [[Hoss]], who was held hostage by the Tuskens. During her search for a tooth coming from a [[Sarlacc|sarlacc]]'s second mouth, Vess found a krayt dragon of the same subspecies. Soldiers of the [[Galactic Empire]] began advancing into the dragons' territory, which wasn't exactly considered bad for the inhabitants of Tatooine, as the dragons could kill many of them.[^Star-Wars-Outlaws-20]
 
-Prior to the [[Death|death]] of [[Jabba Desilijic Tiure]] in [[4 ABY]],[^Date-21] the [[Hutt]] owned a young dragon on his [[LO-KD57]] [[Sail barge|sail barge]], the *[[Khetanna]]*. The [[Gran]] [[Ree-Yees]] distracted the dragon with a bone while he looked for Jabba's [[Frog-dog|frog-dog]], [[Buboicullaar]].[^Dirty-22]
+Prior to the [[Death|death]] of [[Jabba Desilijic Tiure]] in [[4 ABY]],[^Date-21] the [[Hutt]] owned a young dragon on his [[LO-KD57 sail barge|LO-KD57]] [[Sail barge|sail barge]], the *[[Khetanna]]*. The [[Gran]] [[Ree-Yees]] distracted the dragon with a bone while he looked for Jabba's [[Frog-dog|frog-dog]], [[Buboicullaar]].[^Dirty-22]
 
 ### New Republic Era
 

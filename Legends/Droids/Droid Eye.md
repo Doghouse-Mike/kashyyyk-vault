@@ -1,8 +1,8 @@
 ---
 title: "Droid Eye"
 source: "https://starwars.fandom.com/wiki/Droid_Eye"
-revision: 15911948
-archived: 2026-12-29
+revision: 15913935
+archived: 2026-12-31
 categories:
   - "[[Category - Droids with unspecified gender programming]]"
   - "[[Category - Droids with unspecified pronouns]]"

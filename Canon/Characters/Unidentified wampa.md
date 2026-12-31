@@ -1,8 +1,8 @@
 ---
 title: "Unidentified wampa"
 source: "https://starwars.fandom.com/wiki/Unidentified_wampa"
-revision: 15723914
-archived: 2026-12-03
+revision: 15913460
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -114,6 +114,7 @@ While the [[Star Wars Day-at-a-Time Calendar 2020|*Star Wars* Day-at-a-Time Cale
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 
 ## Notes and references

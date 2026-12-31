@@ -3,8 +3,8 @@ title: "April 6"
 aliases:
   - "Apr 6"
 source: "https://starwars.fandom.com/wiki/April_6"
-revision: 15911411
-archived: 2026-12-29
+revision: 15913195
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Helmet Collection 19"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_19"
-revision: 15254343
-archived: 2026-12-03
+revision: 15913795
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -20,7 +20,7 @@ tags:
 > | Editor(s) | [[Andrew Kemp]][^HC-Credits-1] |
 > | Contributor(s) | • [[Iain Lowson]] (author)[^HC-Credits-1]<br>• [[Graham Miller]] (designer)[^HC-Credits-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[May 6]], [[2015]] (France)[^France-2] |
 > | International releases | [[September 21]], [[2016]] (UK)[^Date-3] |
 > | Pages | 20 |
@@ -30,7 +30,7 @@ tags:
 > | Previous | [[Star Wars Helmet Collection 18\|Issue 18]] |
 > | Next | [[Star Wars Helmet Collection 20\|Issue 20]] |
 
-***Star Wars Helmet Collection* 19** is the nineteenth issue of *[[Star Wars Helmet Collection]]*, published by [[De Agostini]]. The issue includes a 1:5 scale replica of [[Landonis Balthazar Calrissian|Lando Calrissian's]] [[Skiff|skiff]] guard [[Helmet|helmet]]. It was published on [[May 6]], [[2015]] in France by the Altaya brand, and on [[September 21]], [[2016]] in the United Kingdom.
+***Star Wars Helmet Collection* 19** is the nineteenth issue of *[[Star Wars Helmet Collection]]*, published by [[DeAgostini|De Agostini]]. The issue includes a 1:5 scale replica of [[Landonis Balthazar Calrissian|Lando Calrissian's]] [[Skiff|skiff]] guard [[Helmet|helmet]]. It was published on [[May 6]], [[2015]] in France by the Altaya brand, and on [[September 21]], [[2016]] in the United Kingdom.
 
 ## Contents
 
@@ -68,7 +68,7 @@ Droid models
 
 Events
 
-| - [[Battle of Takodana]] - [[Gathering\|The Gathering]] - [[Imperial Era]]   - [[Assault on Cymoon]]   - [[Battle of Endor]]   - [[Battle of Taanab]]   - [[Battle of Yavin]]   - [[Escape from Cloud City]]   - [[Mission to investigate Geonosis]]   - [[Mission to steal Imperial weapons]]   - [[Rescue of Han Solo]]   - [[Secret mission to Geonosis]] - [[Republic Era]]   - [[Attack on Jabba's Palace]]   - [[Clone Wars]]     - [[Battle of Ryloth]]     - [[Battle of Saleucami]]     - [[Battle of Teth]] (Indirect mention only)     - [[Carida incident (2)\|Carida incident]]     - [[Escape from Abafar]]     - [[First Battle of Geonosis]]     - [[Fourth Battle of Mygeeto]]     - [[Mission to Jabba's Palace (Clone Wars)\|Mission to Jabba's Palace]] (Indirect mention only)     - [[Mission to steal a Separatist encryption module]]     - [[Republic strategy conference]]     - [[Skirmish on Florrum]] |
+| - [[Battle of Takodana]] - [[Gathering\|The Gathering]] - [[Imperial Era]]   - [[Assault on Cymoon]]   - [[Battle of Endor]]   - [[Battle of Taanab]]   - [[Battle of Yavin]]   - [[Escape from Cloud City]]   - [[Mission to investigate Geonosis]]   - [[Mission to steal Imperial weapons]]   - [[Rescue of Han Solo]]   - [[Secret mission to Geonosis]] - [[Republic Era]]   - [[Attack on Jabba's Palace]]   - [[Clone Wars]]     - [[Battle of Ryloth]]     - [[Battle of Saleucami]]     - [[Battle of Teth]] (Indirect mention only)     - [[Carida incident (2)\|Carida incident]]     - [[Mission on Abafar\|Escape from Abafar]]     - [[First Battle of Geonosis]]     - [[Fourth Battle of Mygeeto]]     - [[Mission to Jabba's Palace (Clone Wars)\|Mission to Jabba's Palace]] (Indirect mention only)     - [[Mission to steal a Separatist encryption module]]     - [[Republic strategy conference]]     - [[Skirmish on Florrum]] |
 | --- |
 
 Locations
@@ -88,7 +88,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Space station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]     - [[DS-2 Death Star II Mobile Battle Station]]   - *[[Valor (space station)\|Valor]]* - [[Starship]]   - [[Aut-O's flagship]]   - [[Command ship]]   - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)     - *[[Home One]]* (Picture only)   - [[Starfighter]]   - [[Shuttle]]     - [[D-Squad's Maxillipede shuttle\|D-Squad's Neimoidian shuttle]]     - [[D-Squad's shuttle\|D-Squad's *Rho*-class transport shuttle]]   - *[[Renown]]*   - *[[Slave I]]*   - [[YT-1300 light freighter]] (Picture only)     - *[[Millennium Falcon]]* |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Space station]]   - [[Death Star]]     - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]]     - [[DS-2 Death Star II Mobile Battle Station]]   - *[[Valor (space station)\|Valor]]* - [[Starship]]   - [[Aut-O's flagship]]   - [[Command ship]]   - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)     - *[[Home One]]* (Picture only)   - [[Starfighter]]   - [[Shuttle]]     - [[D-Squad's Maxillipede shuttle\|D-Squad's Neimoidian shuttle]]     - [[D-Squad's shuttle\|D-Squad's *Rho*-class transport shuttle]]   - *[[Renown]]*   - *[[Slave I]]*   - [[YT-1300 light freighter]] (Picture only)     - *[[Millennium Falcon]]* |
 | --- |
 
 Weapons and technology
@@ -104,8 +104,8 @@ Miscellanea
 ## Notes and references
 
 [^HC-Credits-1]: Email from on [[July 26]], [[2025]] — Used with permission
-[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160608111954/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on June 8, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4))
-[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 19** was published on [[September 21]], [[2016]].
+[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160608111954/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on June 8, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4))
+[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 19** was published on [[September 21]], [[2016]].
 
 \
 

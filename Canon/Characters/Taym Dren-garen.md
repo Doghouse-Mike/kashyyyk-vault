@@ -1,8 +1,8 @@
 ---
 title: "Taym Dren-garen"
 source: "https://starwars.fandom.com/wiki/Taym_Dren-garen"
-revision: 15888403
-archived: 2026-12-21
+revision: 15913829
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -35,7 +35,7 @@ tags:
 
 **Taym Dren-garen** was a guard of the [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]], spending [[Time|time]] in the [[Hutt]]'s [[Boba Fett's Palace|Palace]] on the [[Planet|planet]] [[Tatooine]] in [[4 ABY]]. In the palace, Dren-garen witnessed Jabba feed the dancer [[Oola]] to his [[Rancor|rancor]], [[Pateesa]] during a performance by the [[Max Rebo Band]] and was then present for the arrival of a disguised [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] and the [[Wookiee]] [[Chewbacca]].
 
-When the [[Jedi Knight]] [[Luke Skywalker]] arrived to [[Rescue of Han Solo|rescue]] Organa, Chewbacca, and the former [[Smuggler|smuggler]] [[Han Solo]], Dren-garen stood behind Jabba's throne as the Hutt tried to feed Skywalker to the rancor, and then sentenced Skywalker, Solo, and Chewbacca to death at the [[Great Pit of Carkoon]]. Dren-garen then accompanied Jabba to the pit on the crime lord's [[LO-KD57|sail barge]], the *[[Khetanna]]*. At the pit, the [[Prisoner|prisoners]] freed themselves and Dren-garen was killed by Skywalker after shooting the Jedi in the [[Limb|hand]].
+When the [[Jedi Knight]] [[Luke Skywalker]] arrived to [[Rescue of Han Solo|rescue]] Organa, Chewbacca, and the former [[Smuggler|smuggler]] [[Han Solo]], Dren-garen stood behind Jabba's throne as the Hutt tried to feed Skywalker to the rancor, and then sentenced Skywalker, Solo, and Chewbacca to death at the [[Great Pit of Carkoon]]. Dren-garen then accompanied Jabba to the pit on the crime lord's [[LO-KD57 sail barge|sail barge]], the *[[Khetanna]]*. At the pit, the [[Prisoner|prisoners]] freed themselves and Dren-garen was killed by Skywalker after shooting the Jedi in the [[Limb|hand]].
 
 ## Biography
 
@@ -63,7 +63,7 @@ Organa and Chewbacca had arrived at the palace as part of a [[Rescue of Han Solo
 
 Dren-garen managed to shoot Skywalker's cybernetic hand but was soon killed.
 
-Dren-garen was among the court members who accompanied Jabba to the pit on board the crime lord's [[LO-KD57|sail barge]],[^ROTJ-3] the *[[Khetanna]]*.[^Geektionary-5] Once there, the court watched from the barge as the [[Bantha-II cargo skiff]] hovered over the pit, but before they could be pushed in, the prisoners freed themselves and fought back. After Organa killed Jabba, Skywalker boarded the *Khetanna* and began dispatching the guards on the top deck with his [[Luke Skywalker's green lightsaber|lightsaber]]. Dren-garen emerged from a hatch leading to the lower decks and fired at Skywalker, hitting the Jedi's [[Cybernetics|cybernetic]] right [[Limb|hand]] and burning off the [[Synthskin|synthskin]].[^ROTJ-3] As Skywalker's hand had [[Sensor|sensory]] wiring, the Jedi felt a stab of pain, but maintained his grip on his lightsaber[^Junior-4] and then bravely counterattacked,[^ROTJ-AD-7] slashing Dren-garen with his [[Lightsaber|lightsaber]] and killing the guard. Skywalker and his allies then destroyed the *Khetanna* and escaped from Tatooine.[^ROTJ-3]
+Dren-garen was among the court members who accompanied Jabba to the pit on board the crime lord's [[LO-KD57 sail barge|sail barge]],[^ROTJ-3] the *[[Khetanna]]*.[^Geektionary-5] Once there, the court watched from the barge as the [[Bantha-II cargo skiff]] hovered over the pit, but before they could be pushed in, the prisoners freed themselves and fought back. After Organa killed Jabba, Skywalker boarded the *Khetanna* and began dispatching the guards on the top deck with his [[Luke Skywalker's green lightsaber|lightsaber]]. Dren-garen emerged from a hatch leading to the lower decks and fired at Skywalker, hitting the Jedi's [[Cybernetics|cybernetic]] right [[Limb|hand]] and burning off the [[Synthskin|synthskin]].[^ROTJ-3] As Skywalker's hand had [[Sensor|sensory]] wiring, the Jedi felt a stab of pain, but maintained his grip on his lightsaber[^Junior-4] and then bravely counterattacked,[^ROTJ-AD-7] slashing Dren-garen with his [[Lightsaber|lightsaber]] and killing the guard. Skywalker and his allies then destroyed the *Khetanna* and escaped from Tatooine.[^ROTJ-3]
 
 ## Personality and traits
 

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (223)
+## Pages in this category (221)
 
 - [[Admiral (soldier)]]
 - [[Akk Guard]]
@@ -106,8 +106,6 @@ In other languages
 - [[Hunters]]
 - [[I'dreth]]
 - [[Imperial soldier]]
-- [[Izvoshra]]
-- [[Izvoshra - Legends|Izvoshra/Legends]]
 - [[Jacira Ako]]
 - [[Janissary]]
 - [[Janissary - Legends|Janissary/Legends]]

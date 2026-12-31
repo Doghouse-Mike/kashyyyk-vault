@@ -5,8 +5,8 @@ aliases:
   - "The Streets of Mos Eisley"
   - "The Streets of Mos Espa"
 source: "https://starwars.fandom.com/wiki/Chapter_3:_The_Streets_of_Mos_Espa"
-revision: 15909236
-archived: 2026-12-25
+revision: 15913818
+archived: 2026-12-31
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -192,7 +192,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Litter]] - [[Repulsorcart]] - [[Repulsorcraft]]   - [[Landspeeder]]     - [[M-350 landspeeder]]     - [[Mok Shaiz's luxury speeder\|Twi'lek majordomo's luxury speeder]] (First appearance)   - [[Rickshaw]]   - [[Speeder]]     - [[Grav scoot]] (First appearance)       - Zeta-150B (First appearance)         - [[Mod scooter]] (First appearance)     - [[Speeder bike]]       - [[Kintan Strider speeder bike]] (In flashback(s)) - [[Sail barge]] (Mentioned only)   - [[LO-KD57]] (Indirect mention only)     - *[[Khetanna]]* (Indirect mention only) - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]] (In flashback(s))     - *[[Slave I]]* (In flashback(s))   - [[Passenger liner]]     - [[Unidentified passenger starliner]] (First appearance) |
+| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Litter]] - [[Repulsorcart]] - [[Repulsorcraft]]   - [[Landspeeder]]     - [[M-350 landspeeder]]     - [[Mok Shaiz's luxury speeder\|Twi'lek majordomo's luxury speeder]] (First appearance)   - [[Rickshaw]]   - [[Speeder]]     - [[Grav scoot]] (First appearance)       - Zeta-150B (First appearance)         - [[Mod scooter]] (First appearance)     - [[Speeder bike]]       - [[Kintan Strider speeder bike]] (In flashback(s)) - [[Sail barge]] (Mentioned only)   - [[LO-KD57 sail barge]] (Indirect mention only)     - *[[Khetanna]]* (Indirect mention only) - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]] (In flashback(s))     - *[[Slave I]]* (In flashback(s))   - [[Passenger liner]]     - [[Unidentified passenger starliner]] (First appearance) |
 | --- |
 
 Weapons and technology

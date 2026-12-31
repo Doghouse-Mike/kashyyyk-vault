@@ -3,8 +3,8 @@ title: "Ben Kenobi's home"
 aliases:
   - "Obi-Wan's hut"
 source: "https://starwars.fandom.com/wiki/Ben_Kenobi's_home"
-revision: 15703819
-archived: 2026-12-02
+revision: 15913897
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Residential buildings]]"
@@ -74,6 +74,9 @@ In the original script of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episo
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[The Short Memory]]" — [[LEGO Star Wars 31|*LEGO Star Wars* 31]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Luke's First Test]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Visions|Star Wars: Visions]]* — "[[Tatooine Rhapsody]]"

@@ -3,11 +3,11 @@ title: "Category:Usages of archiveurl with Wayback URLs"
 aliases:
   - "Category:Usages of archiveurl with Wayback URLs"
 source: "https://starwars.fandom.com/wiki/Category:Usages_of_archiveurl_with_Wayback_URLs"
-revision: 15846808
-archived: 2026-12-22
+revision: 15912859
+archived: 2026-12-31
 categories:
   - "[[Category - Hidden categories]]"
-  - "[[Category - High-priority template and page issues - Empty]]"
+  - "[[Category - High-priority template and page issues]]"
   - "[[Category - Web citation archive template usages]]"
 tags:
   - fandom/starwars

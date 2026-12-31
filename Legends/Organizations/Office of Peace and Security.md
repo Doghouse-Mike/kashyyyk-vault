@@ -3,8 +3,8 @@ title: "Office of Peace and Security"
 aliases:
   - "OPS"
 source: "https://starwars.fandom.com/wiki/Office_of_Peace_and_Security"
-revision: 15064628
-archived: 2026-12-02
+revision: 15913041
+archived: 2026-12-31
 categories:
   - "[[Category - Bureaucratic and government organizations]]"
   - "[[Category - Law enforcement agencies]]"
@@ -22,7 +22,7 @@ The uniform for OPS [[Police officer - Legends|officers]] consisted of pressed w
 
 ## Appearances
 
-- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Trade Wars - Consignment|Trade Wars: Consignment]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Trade Wars - Mix 'n Match|Trade Wars: Mix 'n Match]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
@@ -52,4 +52,4 @@ The uniform for OPS [[Police officer - Legends|officers]] consisted of pressed w
 [^ACP-1]: "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 - Related categories:
-- Office of Peace and Security officers
+- [[Category - Office of Peace and Security officers|Office of Peace and Security officers]]

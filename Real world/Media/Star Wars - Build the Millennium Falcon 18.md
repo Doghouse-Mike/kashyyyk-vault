@@ -3,8 +3,8 @@ title: "Star Wars: Build the Millennium Falcon 18"
 aliases:
   - "Star Wars: Build the Millennium Falcon 18"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_18"
-revision: 15458352
-archived: 2026-12-03
+revision: 15913809
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -21,7 +21,7 @@ tags:
 > | **Attribution information** | |
 > | Editor(s) | [[Continuo Creative]] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[May 6]], [[2015]][^BMFdate-1] |
 > | Pages | 14 |
 > | **General information** | |
@@ -74,7 +74,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Escape pod]] - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]* - [[Starship]]   - [[Corvette]]     - [[CR90 corvette]]       - *[[Tantive IV]]*   - [[Cruiser]]     - [[Star Cruiser]]       - [[MC80 Star Cruiser]]         - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]]           - *[[Home One]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]* |
+| - [[Escape pod]] - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]* - [[Starship]]   - [[Corvette]]     - [[CR90 corvette]]       - *[[Tantive IV]]*   - [[Cruiser]]     - [[Star Cruiser]]       - [[MC80 Star Cruiser]]         - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]]           - *[[Home One]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]* |
 | --- |
 
 Weapons and technology
@@ -89,7 +89,7 @@ Miscellanea
 
 ## Notes and references
 
-[^BMFdate-1]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, ***Star Wars: Build the Millennium Falcon* 18** was published around [[May 6]], 2015.
+[^BMFdate-1]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, ***Star Wars: Build the Millennium Falcon* 18** was published around [[May 6]], 2015.
 
 \
 

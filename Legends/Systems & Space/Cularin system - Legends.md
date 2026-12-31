@@ -6,8 +6,8 @@ aliases:
   - "Reidi Artom VI"
   - "Reidi Artom VI system"
 source: "https://starwars.fandom.com/wiki/Cularin_system/Legends"
-revision: 15763288
-archived: 2026-12-02
+revision: 15913033
+archived: 2026-12-31
 categories:
   - "[[Category - Binary star systems]]"
   - "[[Category - Galactic Empire star systems]]"
@@ -92,9 +92,9 @@ The [[Cularin Licensing and Regulatory Bureau]] operated in this system during t
 
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]]) (Mentioned only)
 - [[Head Trip]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091015131221/http://www.wizards.com/default.asp?x=starwars/article/sw20010419a)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010419a) is defunct)
-- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
-- "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
+- "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[The Price of Business]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Between the Worlds - TopWorld|Between the Worlds: TopWorld]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Between the Worlds - MidWorld|Between the Worlds: MidWorld]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
@@ -140,4 +140,4 @@ In other languages
 - [italiano](https://starwars.fandom.com/it/wiki/Sistema_Cularin)
 
 - Related categories:
-- Cularin system locations
+- [[Category - Cularin system locations|Cularin system locations]]

@@ -5,8 +5,8 @@ aliases:
   - "Commander Appo"
   - "Sergeant Appo"
 source: "https://starwars.fandom.com/wiki/Appo"
-revision: 15912754
-archived: 2026-12-29
+revision: 15913913
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clone stormtrooper officers of the Galactic Empire]]"
@@ -64,7 +64,7 @@ As with all troopers in the Grand [[Army]], Appo was [[Cloning|cloned]] on the [
 
 In the final [[Standard day|days]] of the war, Chancellor Palpatine had put [[Order 66]] into effect, declaring that all Jedi were enemies of the Republic. As a result, Appo, serving as the commander of the force of the 501st active on Coruscant, accompanied the [[Sith Lord]] [[Darth]] Vader as the 501st participated in [[Operation - Knightfall|Operation: Knightfall]], invading the [[Jedi Order]]'s home on Coruscant as part of a [[Great Jedi Purge|systematic purge]] that occurred across [[The galaxy|the galaxy]]. He encountered [[Senator]] [[Bail Prestor Organa|Bail Organa]] during the attack, and used the threat of force to keep the [[Alderaanian]] [[Politics|politician]] at bay. But as Organa tried to leave, [[Padawan]] [[Zett Jukassa]] ambushed Appo's contingent. The young Jedi struck down the commander, wounding him in the [[Limb|lower leg]], and several troopers until Clone Lieutenant Bow [[Death|killed]] the Padawan.
 
-In the aftermath of Order 66 and the [[Proclamation of the New Order|rise]] of the [[Galactic Empire]], Appo retained his position as Commander of the 501st Legion and continued his military service in the [[Imperial Army|army]] of the new regime. Into the early weeks of the [[Imperial Era]], Appo, along with twenty other clone troopers, was handpicked by the newly christened Darth Vader to serve in an elite unit known as [[Shadow Platoon]]. Appo would eventually meet his end while leading the 501st on a [[Mission to Kashyyyk (Appo)|mission]] on [[Kashyyyk]] to root out a group of surviving Jedi, in which he would be beheaded by the Jedi [[Roan Shryne (2)|Roan Shyrne]].
+In the aftermath of Order 66 and the [[Proclamation of the New Order|rise]] of the [[Galactic Empire]], Appo retained his position as Commander of the 501st Legion and continued his military service in the [[Imperial Army|army]] of the new regime. Into the early weeks of the [[Imperial Era]], Appo, along with twenty other clone troopers, was handpicked by the newly christened Darth Vader to serve in an elite unit known as [[Shadow Platoon]]. Appo would eventually meet his end while leading the 501st on a [[Mission to Kashyyyk (Appo)|mission]] on [[Kashyyyk]] to root out a group of surviving Jedi, in which he would be beheaded by the Jedi [[Roan Shryne (2)|Roan Shryne]].
 
 ## Biography
 

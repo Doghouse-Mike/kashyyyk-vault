@@ -1,8 +1,8 @@
 ---
 title: "Oddy Muva"
 source: "https://starwars.fandom.com/wiki/Oddy_Muva"
-revision: 15715029
-archived: 2026-12-02
+revision: 15913705
+archived: 2026-12-31
 categories:
   - "[[Category - Abednedo]]"
   - "[[Category - Black Squadron (Resistance) personnel]]"
@@ -81,7 +81,7 @@ As the Resistance and Terex's Ranc Gang fought on land and space, Muva and the s
 
 Despite Black Squadron's efforts to protect the escape pods, one of the escape pods was shot down by an "Ugly." In response, L'ulo shot down the fighter. When Chuan asked her husband whether they were going to make it, he reassured her that they were together. Despite the death of L'ulo shortly later, the tide of the battle turned in the Resistance's favor when a First Order [[Maxima-A-class heavy cruiser|Maxima-A class heavy cruiser]] and its [[TIE - fo space superiority fighter|TIE/fo space superiority fighters]] exited hyperspace and attacked Ranc's fleet, destroying the *Carrion Spike* and the "Uglies." Shortly later, the battle came to an end when Dameron handed Terex over to his First Order superiors, who were displeased that Terex had embarked on an unsanctioned mission.[^Poe13-11]
 
-### The story of Oddy Muva
+### Self-Sacrifice
 
 > "*Tell my wife I died as a pilot.*"
 >
@@ -96,7 +96,9 @@ At the same time, Dameron and Wexley had met his wife, who sent them after him. 
 
 As Malarus ordered her [[First Order TIE fighter pilot|TIE pilots]] to chase them, Muva stole a [[TIE - fo space superiority fighter|First Order TIE fighter]]. He engaged the other TIEs, shooting several down and allowing the other pilots to escape. As his ship took damage, he steered it towards the *Enshado*'s [[Hangar|hanger bay]], sharing a final message with Black Squadron. With his death, he ensured the destruction of the cruiser and the escape of the Resistance pilots.[^Poe-Dameron-19-12]
 
-Javos was inspired by his sacrifice, and intended to share his story as "Oddy Muva, Resistance hero" as part of her mission to find [[Propaganda|propaganda]].[^Poe-Dameron-19-12]
+## Legacy
+
+Inspired by his sacrifice, Javos intended to share his story as "Oddy Muva, Resistance hero" as part of her mission to find [[Propaganda|propaganda]].[^Poe-Dameron-19-12]Following the victory after Battle of Exegol in 35 ABY，Muva was mentioned among the members of the Black Squadron who perished，along with L'ampar and Wexley.
 
 ## Personality and traits
 

@@ -4,8 +4,8 @@ aliases:
   - "Brigade/Legends"
   - "Brigades"
 source: "https://starwars.fandom.com/wiki/Brigade/Legends"
-revision: 15759732
-archived: 2026-12-02
+revision: 15913107
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Organizational military units]]"
@@ -62,3 +62,6 @@ Brigade was used in the [[Star Wars - Revenge of the Sith (novelization)|noveliz
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Brigada/Leyendas)
+
+- Related categories:
+- [[Category - Brigades|Brigades]]

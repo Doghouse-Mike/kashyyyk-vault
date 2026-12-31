@@ -7,8 +7,8 @@ aliases:
   - "Untitled Star Wars film (2027)"
   - "Untitled Star Wars film (Shawn Levy)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Starfighter"
-revision: 15911050
-archived: 2026-12-27
+revision: 15912873
+archived: 2026-12-31
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon films]]"
@@ -147,7 +147,7 @@ Teaser poster
 
 Cast
 
-| - [[Ryan Gosling]] as [[Kade Auberon]][^D23-2026-24] - [[Flynn Gray]][^Cast-Announcement-2] as [[Rone Acroline]][^Rone-Getty-26] - [[Matt Smith]][^Cast-Announcement-2] - [[Mia Goth]][^Cast-Announcement-2] - [[Aaron Pierre]][^Cast-Announcement-2] - [[Simon Bird]][^Cast-Announcement-2] - [[Jamael Westman]][^Cast-Announcement-2] - [[Daniel Ings]][^Cast-Announcement-2] - [[Amy Adams]][^Cast-Announcement-2] - [[Dave Bautista]] as [[Derk]] (Voice)[^Bautista-17] |
+| - [[Ryan Gosling]] as [[Kade Auberon]][^D23-2026-24] - [[Flynn Gray]][^Cast-Announcement-2] as [[Rone Acroline]][^Rone-Getty-26] - [[Matt Smith]][^Cast-Announcement-2] - [[Mia Goth]][^Cast-Announcement-2] - [[Aaron Pierre]][^Cast-Announcement-2] - [[Simon Bird]][^Cast-Announcement-2] - [[Jamael Westman]][^Cast-Announcement-2] - [[Daniel Ings]][^Cast-Announcement-2] - [[Amy Adams]][^Cast-Announcement-2] - [[Dave Bautista]] as [[Derk]][^Bautista-17] |
 | --- |
 
 Crew
@@ -185,7 +185,7 @@ Events
 
 Locations
 
-| - Unidentified city (Kade Auberon)[^Teaser-25] - Unidentified ocean[^Teaser-25] |
+| - Unidentified city[^Teaser-25] - Unidentified ocean[^Teaser-25] |
 | --- |
 
 Organizations and titles

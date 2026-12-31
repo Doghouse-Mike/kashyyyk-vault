@@ -6,8 +6,8 @@ aliases:
   - "Hux"
   - "Nux"
 source: "https://starwars.fandom.com/wiki/Armitage_Hux"
-revision: 15911259
-archived: 2026-12-29
+revision: 15913266
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order admirals and generals]]"
@@ -724,6 +724,7 @@ General Hux was introduced as a playable character of the same name in the 2015 
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [[LEGO Kids Memory Game]]
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 

@@ -5,8 +5,8 @@ aliases:
   - "Return of the Jedi - Jabba's Palace 1"
   - "Return of the Jedi – Jabba's Palace"
 source: "https://starwars.fandom.com/wiki/Return_of_the_Jedi_–_Jabba's_Palace_1"
-revision: 15810245
-archived: 2026-12-03
+revision: 15913826
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -171,7 +171,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]] (In flashback(s))   - [[Jabba the Hutt's dais]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Skiff]] (In flashback(s))   - [[Bantha-II cargo skiff]] (In flashback(s)) |
+| - [[Hoversled]] (In flashback(s))   - [[Jabba the Hutt's dais]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57 sail barge]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Skiff]] (In flashback(s))   - [[Bantha-II cargo skiff]] (In flashback(s)) |
 | --- |
 
 Weapons and technology

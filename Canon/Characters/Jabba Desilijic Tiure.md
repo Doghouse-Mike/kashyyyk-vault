@@ -7,8 +7,8 @@ aliases:
   - "Jabba the hutt"
   - "Yabba"
 source: "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure"
-revision: 15897078
-archived: 2026-12-21
+revision: 15913251
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Collectors]]"
@@ -469,6 +469,7 @@ Between [[May]], [[2016]] and mid-[[2023]], the [[Databank (2014-)|Databank]] en
 ### Non-canon sources
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - [STAR WARS: VISIONS | SPECIAL LOOK | DISNEY+](https://www.youtube.com/watch?v=b9Gr9gKFxpE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210703230610/https://www.youtube.com/watch?v=b9Gr9gKFxpE)) ([Posted on StarWars.com](https://web.archive.org/web/20210704000944/https://www.starwars.com/video/special-look-star-wars-visions))
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 

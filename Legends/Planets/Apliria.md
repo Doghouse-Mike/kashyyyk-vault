@@ -1,8 +1,8 @@
 ---
 title: "Apliria"
 source: "https://starwars.fandom.com/wiki/Apliria"
-revision: 15909100
-archived: 2026-12-25
+revision: 15913397
+archived: 2026-12-31
 categories:
   - "[[Category - Astronomical objects in Wild Space]]"
   - "[[Category - Legends articles]]"

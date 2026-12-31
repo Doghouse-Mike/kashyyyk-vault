@@ -3,9 +3,10 @@ title: "Stomper Brigade"
 aliases:
   - "Bugcruncher Brigade"
 source: "https://starwars.fandom.com/wiki/Stomper_Brigade"
-revision: 12920726
-archived: 2026-12-03
+revision: 15913122
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Galactic Alliance military units]]"
   - "[[Category - Legends articles]]"
 affiliation:

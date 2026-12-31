@@ -1,8 +1,8 @@
 ---
 title: "Star Wars (2020) 39"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(2020)_39"
-revision: 15810284
-archived: 2026-12-03
+revision: 15913833
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -164,7 +164,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - *[[Home One]]* (Mentioned only; in the opening crawl) |
+| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - *[[Home One]]* (Mentioned only; in the opening crawl) |
 | --- |
 
 Weapons and technology

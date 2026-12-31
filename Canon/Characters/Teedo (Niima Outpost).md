@@ -1,8 +1,8 @@
 ---
 title: "Teedo (Niima Outpost)"
 source: "https://starwars.fandom.com/wiki/Teedo_(Niima_Outpost)"
-revision: 15764797
-archived: 2026-12-03
+revision: 15913447
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -78,6 +78,7 @@ Teedo is portrayed by [[Kiran Shah]] and voiced by [[David Acord]] in the 2015 f
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [[LEGO Kids Memory Game]]
 

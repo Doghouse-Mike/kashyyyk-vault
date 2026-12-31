@@ -1,8 +1,8 @@
 ---
 title: "Goss Toowers"
 source: "https://starwars.fandom.com/wiki/Goss_Toowers"
-revision: 15181856
-archived: 2026-12-02
+revision: 15913459
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -65,6 +65,10 @@ Goss Toowers was created for the [[2015]] film [[Star Wars - Episode VII The For
 - *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
 - *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 - [Goss Toowers](https://www.starwars.com/databank/goss-toowers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20161216124705/https://www.starwars.com/databank/goss-toowers))
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

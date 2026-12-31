@@ -38,13 +38,15 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (51)
+## Pages in this category (55)
 
 - [[Category - Acme usages with the same archivedate value|Category:Acme usages with the same archivedate value]]
 - [[Category - Amazon usages with the same archivedate value|Category:Amazon usages with the same archivedate value]]
 - [[Category - ArtStation usages with archived URLs not in Archive|Category:ArtStation usages with archived URLs not in Archive]]
 - [[Category - ArtStation usages with the same archivedate value|Category:ArtStation usages with the same archivedate value]]
+- [[Category - Asmodee usages with custom archivedate|Category:Asmodee usages with custom archivedate]]
 - [[Category - Asmodee usages with the same archivedate value|Category:Asmodee usages with the same archivedate value]]
+- [[Category - AtomicMassGames usages with custom archivedate|Category:AtomicMassGames usages with custom archivedate]]
 - [[Category - AtomicMassGames usages with the same archivedate value|Category:AtomicMassGames usages with the same archivedate value]]
 - [[Category - Audible usages with the same archivedate value|Category:Audible usages with the same archivedate value]]
 - [[Category - Blog usages with archived URLs not in Archive|Category:Blog usages with archived URLs not in Archive]]
@@ -71,6 +73,7 @@ In other languages
 - [[Category - Panini usages with the same archivedate value|Category:Panini usages with the same archivedate value]]
 - [[Category - PenguinRandomHouse usages with the same archivedate value|Category:PenguinRandomHouse usages with the same archivedate value]]
 - [[Category - PlayStationWeb usages with the same archivedate value|Category:PlayStationWeb usages with the same archivedate value]]
+- [[Category - Reddit usages with the same archivedate value|Category:Reddit usages with the same archivedate value]]
 - [[Category - Steam usages with archived URLs not in Archive|Category:Steam usages with archived URLs not in Archive]]
 - [[Category - Substack usages with the same archivedate value|Category:Substack usages with the same archivedate value]]
 - [[Category - SW usages with the same archivedate value|Category:SW usages with the same archivedate value]]
@@ -79,6 +82,7 @@ In other languages
 - [[Category - SWMusicWeb usages with the same archivedate value|Category:SWMusicWeb usages with the same archivedate value]]
 - [[Category - SWU usages with custom archivedate|Category:SWU usages with custom archivedate]]
 - [[Category - SWU usages with the same archivedate value|Category:SWU usages with the same archivedate value]]
+- [[Category - Target usages with the same archivedate value|Category:Target usages with the same archivedate value]]
 - [[Category - Topps usages with the same archivedate value|Category:Topps usages with the same archivedate value]]
 - [[Category - TORweb usages with the same archivedate value|Category:TORweb usages with the same archivedate value]]
 - [[Category - Twitter usages with archived URLs not in Archive|Category:Twitter usages with archived URLs not in Archive]]

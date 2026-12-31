@@ -3,8 +3,8 @@ title: "Star Wars: The Fall of Kylo Ren"
 aliases:
   - "Star Wars: The Fall of Kylo Ren"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Fall_of_Kylo_Ren"
-revision: 15884733
-archived: 2026-12-03
+revision: 15912904
+archived: 2026-12-31
 categories:
   - "[[Category - Canon comic miniseries]]"
   - "[[Category - Canon media]]"
@@ -87,4 +87,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%9D%E1%83%9B%E1%83%94%E1%83%91%E1%83%98:_%E1%83%99%E1%83%90%E1%83%98%E1%83%9A%E1%83%9D_%E1%83%A0%E1%83%94%E1%83%9C%E1%83%98%E1%83%A1_%E1%83%93%E1%83%90%E1%83%AA%E1%83%94%E1%83%9B%E1%83%90)
 
 - Related categories:
-- Star Wars: The Fall of Kylo Ren issues
+- [[Category - Star Wars - The Fall of Kylo Ren issues|Star Wars: The Fall of Kylo Ren issues]]

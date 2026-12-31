@@ -1,8 +1,8 @@
 ---
 title: "Chief of the Imperial Navy"
 source: "https://starwars.fandom.com/wiki/Chief_of_the_Imperial_Navy"
-revision: 15537795
-archived: 2026-12-02
+revision: 15913493
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Navy ranks]]"
@@ -14,7 +14,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|title] Chief of the Imperial Navy
-> ![Admiral Motti|250](https://static.wikia.nocookie.net/starwars/images/b/b6/Admiral_Motti.png/revision/latest/scale-to-width-down/800)
+> ![SWUnlimited-AdmiralMotti|250](https://static.wikia.nocookie.net/starwars/images/d/da/SWUnlimited-AdmiralMotti.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -22,7 +22,7 @@ tags:
 > | Government | [[Galactic Empire]][^AEYNTK-1] |
 > | Organization | • [[Imperial Navy]][^AEYNTK-1]<br>• [[Joint Chiefs of the Imperial Military\|Joint Chiefs]][^AEYNTK-1] |
 
-The **Chief of the Imperial Navy**,[^AEYNTK-1] also known as the **head of naval operations**,[^Databank-2] was one of the [[Galactic Empire]]'s [[Joint Chiefs of the Imperial Military|Joint Chiefs]] in the [[Imperial Navy]]. [[Admiral]] [[Conan Antonio Motti]] held the position until his [[Death|death]] at the [[Battle of Yavin]].[^AEYNTK-1] Additionally, the [[DS-1 Orbital Battle Station|Death Star I's]] [[Death Star's Imperial Navy garrison|Imperial Navy garrison]] was led by Chief Motti.[^Inside-Intel-3]
+The **Chief of the Imperial Navy**,[^AEYNTK-1] also known as the **head of naval operations**,[^Databank-2] was one of the [[Galactic Empire]]'s [[Joint Chiefs of the Imperial Military|Joint Chiefs]] in the [[Imperial Navy]]. [[Vice Admiral]] [[Conan Antonio Motti]] held the position until his [[Death|death]] at the [[Battle of Yavin]].[^AEYNTK-1] Additionally, the [[DS-1 Orbital Battle Station|Death Star I's]] [[Death Star's Imperial Navy garrison|Imperial Navy garrison]] was led by Chief Motti.[^Inside-Intel-3]
 
 ## Appearances
 
@@ -60,4 +60,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/%C4%B0mparatorluk_Donanmas%C4%B1_%C5%9Eefi)
 
 - Related categories:
-- Joint Chiefs of the Imperial Military
+- [[Category - Joint Chiefs of the Imperial Military|Joint Chiefs of the Imperial Military]]

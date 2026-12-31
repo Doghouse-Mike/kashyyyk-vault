@@ -1,8 +1,8 @@
 ---
 title: "Republic Pathfinder"
 source: "https://starwars.fandom.com/wiki/Republic_Pathfinder"
-revision: 15769774
-archived: 2026-12-03
+revision: 15912982
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic]]"
@@ -79,6 +79,7 @@ During the same year, [[Alonso San Tekka]] and [[Yarli Yren]] served as Republic
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Rastreadores_de_la_Rep%C3%BAblica)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A0%E1%83%94%E1%83%A1%E1%83%9E%E1%83%A3%E1%83%91%E1%83%9A%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%94%E1%83%99%E1%83%95%E1%83%9A%E1%83%94)
 
 - Related categories:
-- Republic Pathfinders
+- [[Category - Republic Pathfinders|Republic Pathfinders]]

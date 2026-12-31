@@ -3,8 +3,8 @@ title: "The Paths to Power"
 aliases:
   - "Paths to Power"
 source: "https://starwars.fandom.com/wiki/The_Paths_to_Power"
-revision: 15911126
-archived: 2026-12-27
+revision: 15913353
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Political books]]"
@@ -26,7 +26,7 @@ tags:
 > | **General information** | |
 > | Genre | [[Politics - Legends\|Political]][^Special-Inaugural-Edition-1] |
 
-***The Paths to Power*** was a [[Politics - Legends|political]] [[Book - Legends|treatise]][^Imperial-Warlords-3] written by [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]].[^Special-Inaugural-Edition-1] The text topped the best–seller lists in [[30 BBY - Legends|30 BBY]], two [[Standard year - Legends|years]] after[^Date-2] Palpatine's [[Supreme Chancellor election, 32 BBY - Legends|election]] to the [[Office of the Supreme Chancellor - Legends|office of the Supreme Chancellor]]. The release of *The Paths to Power* was later included in a list of Palpatine's triumphs within the [[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Inaugural Edition]] of [[HoloNet News - Legends|HoloNet News]], celebrating Palpatine's [[Declaration of a New Order|ascension]] as [[Galactic Emperor - Legends|Galactic Emperor]][^Special-Inaugural-Edition-1] in [[19 BBY - Legends|19 BBY]].[^Date-2] The text was considered a modern masterpiece in the [[Time - Legends|time]] following Palpatine's [[Death - Legends|death]][^Imperial-Warlords-3] in [[4 ABY - Legends|4 ABY]]. During that time,[^NEC-4] [[Galactic Empire - Legends|Imperial]] [[Admiral - Legends|Admiral]] [[Gaen Drommel]] had the treatise highly ranked on his reading list.[^Imperial-Warlords-3]
+***The Paths to Power*** was a [[Politics - Legends|political]] [[Book - Legends|treatise]][^Imperial-Warlords-3] [[Author - Legends|written]] by [[Supreme Chancellor - Legends|Supreme Chancellor]] [[Palpatine - Legends|Palpatine]].[^Special-Inaugural-Edition-1] The text topped the best–seller lists in [[30 BBY - Legends|30 BBY]], two [[Standard year - Legends|years]] after[^Date-2] Palpatine's [[Supreme Chancellor election, 32 BBY - Legends|election]] to the [[Office of the Supreme Chancellor - Legends|office of the Supreme Chancellor]]. The release of *The Paths to Power* was later included in a list of Palpatine's triumphs within the [[Republic HoloNet News Special Inaugural Edition 16 - 5 - 241|Inaugural Edition]] of [[HoloNet News - Legends|HoloNet News]], celebrating Palpatine's [[Declaration of a New Order|ascension]] as [[Galactic Emperor - Legends|Galactic Emperor]][^Special-Inaugural-Edition-1] in [[19 BBY - Legends|19 BBY]].[^Date-2] The text was considered a modern masterpiece in the [[Time - Legends|time]] following Palpatine's [[Death - Legends|death]][^Imperial-Warlords-3] in [[4 ABY - Legends|4 ABY]]. During that time,[^NEC-4] [[Galactic Empire - Legends|Imperial]] [[Admiral - Legends|Admiral]] [[Gaen Drommel]] had the treatise highly ranked on his reading list.[^Imperial-Warlords-3]
 
 ## Behind the scenes
 

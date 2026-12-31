@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (539)
+## Pages in this category (538)
 
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
 - [[0-1B]]
@@ -361,7 +361,6 @@ In other languages
 - [[Unidentified AAT driver battle droid]]
 - [[Unidentified AAT driver battle droid - Legends|Unidentified AAT driver battle droid/Legends]]
 - [[Unidentified announcer droid]]
-- [[Unidentified assassin droid (Knights of Ren)]]
 - [[Unidentified astromech droid]]
 - [[Unidentified astromech droid (Makoma Ko)]]
 - [[Unidentified astromech droid (Saleucami)]]

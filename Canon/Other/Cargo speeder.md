@@ -1,8 +1,8 @@
 ---
 title: "Cargo speeder"
 source: "https://starwars.fandom.com/wiki/Cargo_speeder"
-revision: 15736892
-archived: 2026-12-02
+revision: 15912979
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Speeder types]]"

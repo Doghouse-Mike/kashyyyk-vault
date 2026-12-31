@@ -1,8 +1,8 @@
 ---
 title: "Miridio IV"
 source: "https://starwars.fandom.com/wiki/Miridio_IV"
-revision: 15898098
-archived: 2026-12-21
+revision: 15913669
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Terrestrial astronomical objects]]"
@@ -40,7 +40,7 @@ Miridio IV was mentioned in the [[The High Republic Adventures – Pathfinders 6
 ## Notes and references
 
 [^Pathfinders-6-1]: [[The High Republic Adventures – Pathfinders 6|*The High Republic Adventures – Pathfinders* 6]]
-[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the [[The High Republic Adventures – Pathfinders 6|*The High Republic Adventures – Pathfinders* 6]] must occur around [[362 BBY]].
 [^Encyclopedia-3]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Pathfinders-2-4]: [[The High Republic Adventures – Pathfinders 2|*The High Republic Adventures – Pathfinders* 2]]
 [^Dark-Horse-5]: [Star Wars: The High Republic Adventures--Pathfinders #6](https://www.darkhorse.com/comics/3017-568/star-wars-the-high-republic-adventures-pathfinders-6) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260619194006/https://www.darkhorse.com/comics/3017-568/star-wars-the-high-republic-adventures-pathfinders-6))

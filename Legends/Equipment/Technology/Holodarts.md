@@ -1,8 +1,11 @@
 ---
 title: "Holodarts"
+aliases:
+  - "Dart board"
+  - "Darts (game)"
 source: "https://starwars.fandom.com/wiki/Holodarts"
-revision: 15770270
-archived: 2026-12-02
+revision: 15914272
+archived: 2026-12-31
 categories:
   - "[[Category - Hologames]]"
   - "[[Category - Legends articles]]"
@@ -33,6 +36,10 @@ Holodarts first appeared in *[[Preparing for War]]*, an adventure scenario in [[
 ## Appearances
 
 - "[[Preparing for War]]" — *[[The Far Orbit Project]]* (First appearance)
+
+### Non-canon appearences
+
+- *[[LEGO Star Wars - Revenge of the Brick|LEGO Star Wars: Revenge of the Brick]]*
 
 ## Notes and references
 

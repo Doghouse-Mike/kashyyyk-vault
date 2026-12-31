@@ -1,8 +1,8 @@
 ---
 title: "Huttese phrase book"
 source: "https://starwars.fandom.com/wiki/Huttese_phrase_book"
-revision: 15909832
-archived: 2026-12-27
+revision: 15913636
+archived: 2026-12-31
 categories:
   - "[[Category - Books]]"
   - "[[Category - Canon articles]]"
@@ -26,3 +26,7 @@ The Huttese phrase book was mentioned in *[[Star Wars - Smuggler's Guide|Star Wa
 ## Notes and references
 
 [^Smugglers-Guide-1]: *[[Star Wars - Smuggler's Guide|Star Wars: Smuggler's Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8F%E3%83%83%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BA%E8%AA%9E%E3%83%95%E3%83%AC%E3%83%BC%E3%82%BA%E3%83%BB%E3%83%96%E3%83%83%E3%82%AF)

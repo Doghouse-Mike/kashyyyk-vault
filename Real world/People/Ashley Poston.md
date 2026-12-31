@@ -1,8 +1,8 @@
 ---
 title: "Ashley Poston"
 source: "https://starwars.fandom.com/wiki/Ashley_Poston"
-revision: 15631696
-archived: 2026-12-02
+revision: 15914230
+archived: 2026-12-31
 categories:
   - "[[Category - Novel authors]]"
 kind: "People"
@@ -39,3 +39,7 @@ tags:
 ## External links
 
 - [Official website](https://www.ashposton.com/) ([backup link](https://web.archive.org/web/20251003001716/https://www.ashposton.com/))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Ashley_Poston)

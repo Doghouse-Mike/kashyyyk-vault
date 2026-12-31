@@ -4,8 +4,8 @@ aliases:
   - "Abyss Compass"
   - "Wayfinder compass"
 source: "https://starwars.fandom.com/wiki/Abyss_compass"
-revision: 15421429
-archived: 2026-12-02
+revision: 15912970
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Compasses]]"
@@ -62,9 +62,9 @@ Some time later, an [[Emergences|Emergence]] shattered Koboh's moon and began to
 
 ### Age of the Empire
 
-In [[9 BBY]][^SurvivorDate-3], after [[Cal Kestis]] crash-landed on Koboh, he discovered Zee under the [[Rambler's Reach Valley|Rambler's Reach Outpost]], who entrusted him with her mission. Kestis subsequently awakened Gera, who resumed his quest to return to Tanalorr.[^Survivor-1]
+In [[9 BBY]],[^SurvivorDate-3] after [[Cal Kestis]] crash-landed on Koboh, he discovered Zee under the [[Rambler's Reach Valley|Rambler's Reach Outpost]], who entrusted him with her mission. Kestis subsequently awakened Gera, who resumed his quest to return to Tanalorr.[^Survivor-1]
 
-Gera soon discovered the final compass's location and traveled to Khri's observatory, but was closely pursued by Kestis and his friend [[Bode Akuna]], who killed the fallen Jedi in a final [[Lightsaber duel|confrontation]] in the observatory's Grand Oculus. While the compass was damaged during the duel, it was not beyond repair. Kestis and Akuna set out for [[Jedha]] to enlist the help of Jedi Master [[Eno Cordova]], who they believed could repair the compass.[^Survivor-1]
+Gera soon discovered the final compass's location and traveled to Khri's observatory, but was closely pursued by Kestis and his friend [[Bode Akuna]], who killed the fallen Jedi in a final [[Battle at the Koboh Observatory|confrontation]] in the observatory's Grand Oculus. While the compass was damaged during the duel, it was not beyond repair. Kestis and Akuna set out for [[Jedha]] to enlist the help of Jedi Master [[Eno Cordova]], who they believed could repair the compass.[^Survivor-1]
 
 While Cordova succeeded in repairing the compass, Akuna [[Raid on the Archive|betrayed]] Kestis and the [[Stinger Mantis crew|crew]] of the *[[Stinger Mantis]]* to the [[Galactic Empire]] and murdered Cordova, stealing the compass. Akuna planned to use Tanalorr as a refuge for him and his daughter [[Kata Akuna|Kata]], and was simultaneously a former Jedi and a reluctant mole from the [[Imperial Security Bureau]] who disagreed with Kestis and the *Mantis* crew planning to use the planet as an endpoint for the [[Hidden Path]], as he believed it would endanger Kata. After retrieving his daughter from the [[II-0810 Satellite Station|ISB base]] in the Nova Garon system, Akuna set off for Tanalorr, pursued by Kestis and the *Mantis* crew. After Kestis found an alternative way to reach Tanalorr, he and Akuna fought one [[Duel on Tanalorr|final duel]] in the ruins of the [[Jedi temple (Tanalorr)|Jedi temple]] on the planet, resulting in Akuna's death.[^Survivor-1]
 

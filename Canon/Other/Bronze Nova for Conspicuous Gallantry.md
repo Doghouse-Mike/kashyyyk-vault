@@ -1,8 +1,8 @@
 ---
 title: "Bronze Nova for Conspicuous Gallantry"
 source: "https://starwars.fandom.com/wiki/Bronze_Nova_for_Conspicuous_Gallantry"
-revision: 15033357
-archived: 2026-12-02
+revision: 15912900
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance to Restore the Republic awards]]"
   - "[[Category - Canon articles]]"
@@ -31,7 +31,7 @@ The Bronze Nova was first mentioned in the [[2015]] novel *[[Before the Awakenin
 ## Notes and references
 
 [^Before-the-Awakening-1]: *[[Before the Awakening]]*
-[^5-ABY-2]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[[Before the Awakening]]* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* to [[5 ABY]].
 [^Shadow-Fall-3]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
 
 In other languages

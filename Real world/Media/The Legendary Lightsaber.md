@@ -1,8 +1,8 @@
 ---
 title: "The Legendary Lightsaber"
 source: "https://starwars.fandom.com/wiki/The_Legendary_Lightsaber"
-revision: 15907309
-archived: 2026-12-25
+revision: 15913456
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 articles and stories]]"
   - "[[Category - LEGO Star Wars (magazine) comics]]"
@@ -29,7 +29,7 @@ tags:
 
 ## Plot summary
 
-After defeating [[Droid|droids]] on [[Coruscant]] during a training session, [[Maul|Darth Maul]] is told by Darth Sidious that failed because she showed mercy to a droid which surrendered. Sidious then says that Maul he needs more training, and to have his cake and tea ready when he finishes. Sidious then sends Maul on a mission to retrieve a lightsaber from a pirate named [[Klose Dall]] on a planet known as [[Vawa]], with Dall allegedly having taken the lightsaber from a [[Jedi]] he defeated in a duel. Maul arrives on the planet, and his [[Probe droid|probe droid]] quickly locates Dall. Maul then quickly defeats Dall's droids in an arena, before engaging Dall in a lightsaber duel. Sidious then arrives and helps Maul duel Dall, who gives up and surrenders, explaining that he took the lightsaber after the Jedi tripped and fell off a cliff rather than defeating them in a duel. Maul then tells Sidious that he has passed the test he failed earlier, and Sidious then tells Maul to finish Dall, but Dall escapes though a trap door. After Dall flees Vawa in his starship, Maul tells Sidious they will recover all his stolen cargo, and Sidious and Maul enjoy [[Tea|tea]] and [[Cake|cake]] on the planet.
+After defeating [[IG-series]] [[Droid|droids]] on [[Coruscant]] during a training session, [[Maul|Darth Maul]] is told by Darth Sidious that he failed because he showed mercy to a droid which surrendered. Sidious then says that Maul he needs more training, and to have his cake and tea ready when he finishes. Sidious then sends Maul on a mission to retrieve a lightsaber from a pirate named [[Klose Dall]] on a planet known as [[Vawa]], with Dall allegedly having taken the lightsaber from a [[Jedi]] he defeated in a duel. Maul arrives on the planet, and his [[Probe droid|probe droid]] quickly locates Dall. Maul then quickly defeats Dall's droids in an arena, before engaging Dall in a lightsaber duel. Sidious then arrives and helps Maul duel Dall, who gives up and surrenders, explaining that he took the lightsaber after the Jedi tripped and fell off a cliff rather than defeating them in a duel. Maul then tells Sidious that he has passed the test he failed earlier, and Sidious then tells Maul to finish Dall, but Dall escapes though a trap door. After Dall flees Vawa in his starship, Maul tells Sidious they will recover all his stolen cargo, and Sidious and Maul enjoy [[Tea|tea]] and [[Cake|cake]] on the planet.
 
 ## Media
 

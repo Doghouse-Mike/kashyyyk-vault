@@ -7,8 +7,8 @@ aliases:
   - "Bobba Fett"
   - "Supertrooper"
 source: "https://starwars.fandom.com/wiki/Boba_Fett"
-revision: 15912263
-archived: 2026-12-29
+revision: 15913256
+archived: 2026-12-31
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
@@ -1396,6 +1396,7 @@ Although *[[Ultimate Star Wars, New Edition]]* stated that Fett and Bossk escape
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure|LEGO Star Wars: Build Your Own Adventure]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [Stunning New *Star Wars: Visions* Trailer Debuts](https://www.starwars.com/news/star-wars-visions-trailer-and-cast) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210817142848/https://www.starwars.com/news/star-wars-visions-trailer-and-cast))
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)

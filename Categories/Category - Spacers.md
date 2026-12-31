@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (172)
+## Pages in this category (171)
 
 - [[Adriav Kavos]]
 - [[Affie Hollow]]
@@ -71,7 +71,6 @@ In other languages
 - [[Gideon (spacer)]]
 - [[Gillon]]
 - [[Gossam Courivers]]
-- [[Gossam Courivers - Legends|Gossam Courivers/Legends]]
 - [[Grasheel]]
 - [[Grumme Vinn]]
 - [[H'nib Statermast]]

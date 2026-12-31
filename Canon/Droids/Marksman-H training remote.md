@@ -3,8 +3,8 @@ title: "Marksman-H training remote"
 aliases:
   - "Training remote"
 source: "https://starwars.fandom.com/wiki/Marksman-H_training_remote"
-revision: 15889028
-archived: 2026-12-21
+revision: 15913893
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Galactic Empire]]"
@@ -109,6 +109,9 @@ According to [[Star Wars Insider 215|*Star Wars* Insider 215]], the original tra
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
 - *[[LEGO Star Wars - Han Solo's Adventures|LEGO Star Wars: Han Solo's Adventures]]*
 - *[[Fortnite]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Luke's First Test]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - *[[The Sims 4 Star Wars - Journey to Batuu|The Sims 4 Star Wars: Journey to Batuu]]*
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[All I Want For Life Day]]"
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[Wrapping Up The Falcon]]" (As ornament)

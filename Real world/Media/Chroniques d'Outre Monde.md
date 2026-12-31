@@ -1,8 +1,8 @@
 ---
 title: "Chroniques d'Outre Monde"
 source: "https://starwars.fandom.com/wiki/Chroniques_d'Outre_Monde"
-revision: 15835624
-archived: 2026-12-02
+revision: 15913587
+archived: 2026-12-31
 categories:
   - "[[Category - Unlicensed roleplaying magazines]]"
 kind: "Media"
@@ -39,7 +39,7 @@ tags:
 ## Notes and references
 
 [^JDP5-1]: "[[Aobys - Monde d'aventures|Aobys : Monde d'aventures]]" — *Jeux Descartes Plus* 5
-[^D1-2]: "[[Le crime dans Star Wars]]" — [[Descartes - Le Supplément 1|*Descartes: Le Supplément* 1]] (source)
+[^D1-2]: "[[Le crime dans Star Wars]]" — [[Descartes - Le Supplément 1|*Descartes: Le Supplément* 1]]
 
 - Related categories:
-- Chroniques d'Outre Monde
+- [[Category - Chroniques d'Outre Monde|Chroniques d'Outre Monde]]

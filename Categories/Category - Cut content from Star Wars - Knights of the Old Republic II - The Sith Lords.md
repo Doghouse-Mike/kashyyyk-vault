@@ -12,7 +12,7 @@ Cut content from *[[Star Wars - Knights of the Old Republic II - The Sith Lords|
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (14)
+## Pages in this category (15)
 
 - [[12th Engineering Division]]
 - [[Atallo]]
@@ -26,5 +26,6 @@ Cut content from *[[Star Wars - Knights of the Old Republic II - The Sith Lords|
 - [[Opelle]]
 - [[P1-DK]]
 - [[SC-21]]
+- [[Solemn Oath]]
 - [[Tourath]]
 - [[Valiant (Opelle)]]

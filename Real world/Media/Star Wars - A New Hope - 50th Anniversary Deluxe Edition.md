@@ -3,8 +3,8 @@ title: "Star Wars: A New Hope - 50th Anniversary Deluxe Edition"
 aliases:
   - "Star Wars: A New Hope - 50th Anniversary Deluxe Edition"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_A_New_Hope_-_50th_Anniversary_Deluxe_Edition"
-revision: 15761814
-archived: 2026-12-03
+revision: 15912876
+archived: 2026-12-31
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future hardcover collections]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Star Wars: A New Hope - 50th Anniversary Deluxe Edition
-> ![SW-ANewHope-50th-Anniversary-Cover|250](https://static.wikia.nocookie.net/starwars/images/4/47/SW-ANewHope-50th-Anniversary-Cover.jpg/revision/latest/scale-to-width-down/800)
+> ![SW-ANewHope-50th-Anniversary-Final-Cover|250](https://static.wikia.nocookie.net/starwars/images/1/1c/SW-ANewHope-50th-Anniversary-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -59,6 +59,10 @@ tags:
 - ISBN 9781302972967; [[April 27]], [[2027]]; [[Marvel Comics]]; US hardcover,[^Penguin-1]
 
 ### Cover gallery
+
+![Final cover|185](https://static.wikia.nocookie.net/starwars/images/1/1c/SW-ANewHope-50th-Anniversary-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
+
+Final cover
 
 ![Solicitation cover|185](https://static.wikia.nocookie.net/starwars/images/4/47/SW-ANewHope-50th-Anniversary-Cover.jpg/revision/latest/scale-to-width-down/800)
 

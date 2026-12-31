@@ -1,8 +1,8 @@
 ---
 title: "Asth-korr"
 source: "https://starwars.fandom.com/wiki/Asth-korr"
-revision: 15901584
-archived: 2026-12-21
+revision: 15913549
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Martial arts]]"

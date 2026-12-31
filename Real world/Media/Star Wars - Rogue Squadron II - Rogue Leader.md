@@ -8,8 +8,8 @@ aliases:
   - "Rouge Squadron 2"
   - "Star Wars: Rogue Squadron 2: Rogue Leader"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Rogue_Squadron_II:_Rogue_Leader"
-revision: 15815891
-archived: 2026-12-03
+revision: 15914152
+archived: 2026-12-31
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Legends console and computer games]]"
@@ -152,7 +152,7 @@ In May 2003, Nintendo added Rogue Leader to its best-selling Player's Choice col
 
 Characters
 
-| - [[Gial Ackbar - Legends\|Gial Ackbar]] - [[Wedge Antilles - Legends\|Wedge Antilles]] - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] - [[Biggs Darklighter - Legends\|Biggs Darklighter]] - [[Garven Dreis - Legends\|Garven Dreis]] - [[Crix Madine - Legends\|Crix Madine]] - [[Karie Neth - Legends\|Karie Neth]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[R2-D2 - Legends\|R2-D2]] - [[Redemption captain]] (First appearance) - [[Carlist Rieekan - Legends\|Carlist Rieekan]] - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Anakin Skywalker - Legends\|Darth Vader]] |
+| - [[Gial Ackbar - Legends\|Gial Ackbar]] - [[Wedge Antilles - Legends\|Wedge Antilles]] - [[C-3PO - Legends\|C-3PO]] - [[Wenton Chan - Legends\|Wenton Chan]] (Voice only) - [[Chewbacca - Legends\|Chewbacca]] - [[Biggs Darklighter - Legends\|Biggs Darklighter]] - [[Garven Dreis - Legends\|Garven Dreis]] - [[Crix Madine - Legends\|Crix Madine]] - [[Nozzo Naytaan - Legends\|Nozzo Naytaan]] (Voice only) - [[Karie Neth - Legends\|Karie Neth]] - [[Theron Nett - Legends\|Theron Nett]] (Voice only) - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Jek Tono Porkins - Legends\|Jek Tono Porkins]] (Voice only) - [[R2-D2 - Legends\|R2-D2]] - [[Redemption captain]] (First appearance) - [[Carlist Rieekan - Legends\|Carlist Rieekan]] - [[Elyhek Rue - Legends\|Elyhek Rue]] (Voice only) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Anakin Skywalker - Legends\|Darth Vader]] |
 | --- |
 
 Organisms

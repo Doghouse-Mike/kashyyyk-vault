@@ -4,8 +4,8 @@ aliases:
   - "Wicket Wystri Warrick's mother"
   - "Wicket's mother"
 source: "https://starwars.fandom.com/wiki/Shodu"
-revision: 15879798
-archived: 2026-12-03
+revision: 15912849
+archived: 2026-12-31
 categories:
   - "[[Category - Bright Tree tribe]]"
   - "[[Category - Canon articles]]"
@@ -67,7 +67,7 @@ On Endor, the Ewok donned a red [[Clothing|cowl]].[^Ewoks4-3] She had some techn
 
 ## Behind the scenes
 
-Shodu was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the [[StarWars.com]] article "Imagining a Summer Day on Endor" by author [[Adam Bray]], published on [[August 15]], [[2015]].[^Imagining-2] The mother then made their first appearance in the [[Ewoks (2024) 4|fourth issue]] of the [[2024]] [[Star Wars - Ewoks (2024)|*Star Wars: Ewoks*]] [[Star Wars comic books|comic-book]] series, which was written by [[Steve Orlando]], illustrated by [[Laura Braga]] and [[Álvaro López]],[^Ewoks4-3] and published on [[January 29]], [[2025]].[^Marvel-9] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Wicket Wystri Warrick - Legends|Wicket Wystri Warrick's]] [[Parent - Legends|mother]] was named [[Shodu Warrick|Shodu]] and first appeared in the [[1984]] television film *[[Caravan of Courage - An Ewok Adventure|Caravan of Courage: An Ewok Adventure]]*.[^CoC-10] She was then given the last name "Warrick" in [[2008]]'s *[[The Complete Star Wars Encyclopedia]]*.[^cswe-11]
+Shodu was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the [[StarWars.com]] article "Imagining a Summer Day on Endor" by author [[Adam Bray]], published on [[August 15]], [[2015]].[^Imagining-2] She then made her first appearance in the [[Ewoks (2024) 4|fourth issue]] of the [[2024]] [[Star Wars - Ewoks (2024)|*Star Wars: Ewoks*]] [[Star Wars comic books|comic-book]] series, which was written by [[Steve Orlando]], illustrated by [[Laura Braga]] and [[Álvaro López]],[^Ewoks4-3] and published on [[January 29]], [[2025]].[^Marvel-9] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Wicket Wystri Warrick - Legends|Wicket Wystri Warrick's]] [[Parent - Legends|mother]] was named [[Shodu Warrick|Shodu]] and first appeared in the [[1984]] television film *[[Caravan of Courage - An Ewok Adventure|Caravan of Courage: An Ewok Adventure]]*.[^CoC-10] She was then given the last name "Warrick" in [[2008]]'s *[[The Complete Star Wars Encyclopedia]]*.[^cswe-11]
 
 ## Appearances
 

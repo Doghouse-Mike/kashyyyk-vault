@@ -8,8 +8,8 @@ aliases:
   - "Qymaen"
   - "Qymaen jai Sheelal"
 source: "https://starwars.fandom.com/wiki/Grievous"
-revision: 15910868
-archived: 2026-12-27
+revision: 15913264
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Confederacy of Independent Systems admirals and generals]]"
@@ -1852,6 +1852,7 @@ The [[2023]] reference magazine [[Star Wars Starships & Vehicles 55|*Star Wars S
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Visual Dictionary, New Edition]]*
 - *[[LEGO Star Wars Character Encyclopedia - New Edition|LEGO Star Wars Character Encyclopedia: New Edition]]*
 - [5 Haunting Highlights in the New LEGO *Star Wars Terrifying Tales* Trailer](https://www.starwars.com/news/5-haunting-highlights-in-the-new-lego-star-wars-terrifying-tales-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210909101928/https://www.starwars.com/news/5-haunting-highlights-in-the-new-lego-star-wars-terrifying-tales-trailer))

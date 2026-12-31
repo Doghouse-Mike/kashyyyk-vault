@@ -5,8 +5,8 @@ aliases:
   - "Mission to Jabba the Hutt's palace (Galactic Civil War)"
   - "Mission to steal from Jabba"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Han_Solo"
-revision: 15909963
-archived: 2026-12-27
+revision: 15913847
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Canon articles]]"

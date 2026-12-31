@@ -3,8 +3,8 @@ title: "Supply ship/Legends"
 aliases:
   - "Supply ship/Legends"
 source: "https://starwars.fandom.com/wiki/Supply_ship/Legends"
-revision: 15793352
-archived: 2026-12-03
+revision: 15913980
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship types]]"
@@ -26,6 +26,7 @@ A **supply ship** was a [[Starship - Legends|starship]] carrying a variety of su
 ## Appearances
 
 - *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Plan of Dissent]]"
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (Mentioned only)
 - [[Star Wars (1977) 29|*Star Wars* (1977) 29]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 2 - Dark Encounters|Star Wars: A Long Time Ago... Volume 2: Dark Encounters]]*) (Mentioned only)
@@ -54,8 +55,7 @@ A **supply ship** was a [[Starship - Legends|starship]] carrying a variety of su
 - *[[The Truce at Bakura Sourcebook]]*
 - *[[TIE Fighter Collector's CD-ROM - The Official Strategy Guide|TIE Fighter Collector's CD-ROM: The Official Strategy Guide]]*
 - [[The Essential Chronology (real-world book)|*The Essential Chronology*]]
-
-   [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
+- [Separatist supply ship](https://web.archive.org/web/20140222212924/http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/separatistsuppyship) is defunct)
 - *[[Strongholds of Resistance]]*
 
 In other languages

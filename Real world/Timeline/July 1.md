@@ -3,8 +3,8 @@ title: "July 1"
 aliases:
   - "Jul 1"
 source: "https://starwars.fandom.com/wiki/July_1"
-revision: 15911441
-archived: 2026-12-29
+revision: 15913209
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -54,7 +54,7 @@ tags:
 ## Notes and references
 
 [^This-Week-1]: *[[This Week! in Star Wars]]* [San Diego Comic-Con Exclusives, Brand New LEGO Art, and More!](https://www.youtube.com/watch?v=-BZX-WxjhFE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200703022849/https://www.youtube.com/watch?v=-BZX-WxjhFE))
-[^Date-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090302081405/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on March 2, 2009; content not present on [current version](http://www.oswfc.de:80))
+[^Date-2]: [Homepage](https://web.archive.org/web/20090302081405/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on March 2, 2009; content not present on [current version](http://www.oswfc.de:80))
 
 ## External links
 

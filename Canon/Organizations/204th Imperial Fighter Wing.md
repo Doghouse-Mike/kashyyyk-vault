@@ -3,8 +3,8 @@ title: "204th Imperial Fighter Wing"
 aliases:
   - "204th"
 source: "https://starwars.fandom.com/wiki/204th_Imperial_Fighter_Wing"
-revision: 15771632
-archived: 2026-12-02
+revision: 15913296
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial fighter wings]]"
@@ -21,7 +21,7 @@ tags:
 **Other version:** [[Shadow wing (2)|Legends]]
 
 > [!infobox|group] 204th Imperial Fighter Wing "Shadow Wing"
-> ![204thLegion-TIEFighter1|250](https://static.wikia.nocookie.net/starwars/images/a/a8/204thLegion-TIEFighter1.png/revision/latest/scale-to-width-down/800)
+> ![TIEFighter5-CoverArt|250](https://static.wikia.nocookie.net/starwars/images/7/73/TIEFighter5-CoverArt.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -29,7 +29,7 @@ tags:
 > | Military unit type | [[Law enforcement agency\|Security force]], [[Special forces\|special forces]][^Alphabet-Squadron-1] |
 > | Formation type | [[Fighter wing]][^TIE-Fighter-1-2] |
 > | **Organizational information** | |
-> | Commanding officer(s) | • [[Grand General]] [[Kenner Loring]][^Alphabet-Squadron-1]<br>• [[Colonel]] [[Shakara Nuress]][^TIE-Fighter-1-2]<br>• Colonel [[Soran Keize]][^Shadow-Fall-3]<br>• [[Major]] [[Teso Broosh]][^Victory-s-Price-4] |
+> | Commanding officer(s) | • [[Kenner Loring]][^Alphabet-Squadron-1]<br>• [[Colonel]] [[Shakara Nuress]][^TIE-Fighter-1-2]<br>• Colonel [[Soran Keize]][^Shadow-Fall-3]<br>• [[Major]] [[Teso Broosh]][^Victory-s-Price-4] |
 > | Staff officer(s) | • Major [[Rassus]][^Alphabet-Squadron-1]<br>• [[Captain]] [[Armenauth]][^Victory-s-Price-4]<br>• Captain [[Darita]][^Shadow-Fall-3]<br>• Captain [[Jothal Gablerone]][^Alphabet-Squadron-1]<br>• Captain [[Samran Phesh]][^Shadow-Fall-3]<br>• Captain [[Wisp]][^Victory-s-Price-4]<br>• [[Senior Lieutenant]] [[Jeela Brebtin]][^TIE-Fighter-1-2]<br>• [[Lieutenant]] [[Lyttan Dree]][^TIE-Fighter-1-2]<br>• Lieutenant [[Nord Kandende]][^Shadow-Fall-3]<br>• Lieutenant [[Yrica Quell]][^Alphabet-Squadron-1]<br>• Lieutenant [[Palal Seedia]][^Shadow-Fall-3]<br>• [[Flight officer\|Flight Officer]] [[Zin Graw]][^TIE-Fighter-1-2]<br>• Flight [[Officer]] [[Ganem Kahi]][^TIE-Fighter-1-2] |
 > | Sub-units | • [[Soran Keize's squadron]][^Alphabet-Squadron-1]<br>• [[Squadron One (Shadow Wing)\|Squadron One]][^Victory-s-Price-4]<br>• [[Squadron Two (Shadow Wing)\|Squadron Two]][^Shadow-Fall-3]<br>• [[Squadron Three (Shadow Wing)\|Squadron Three]][^Shadow-Fall-3]<br>• [[Squadron Four (Shadow Wing)\|Squadron Four]][^Alphabet-Squadron-1]<br>• [[Squadron Five (Shadow Wing)\|Squadron Five]][^Alphabet-Squadron-1]<br>• [[Squadron Six]][^Shadow-Fall-3] |
 > | Strength | • [[Imperial officer\|Imperial officers]][^TIE-Fighter-1-2]<br>• [[Imperial Starfighter Pilot\|TIE fighter pilots]][^TIE-Fighter-1-2] |
@@ -216,4 +216,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/204_Pu%C5%82k_Imperialnych_My%C5%9Bliwc%C3%B3w)
 
 - Related categories:
-- 204th Imperial Fighter Wing members
+- [[Category - 204th Imperial Fighter Wing members|204th Imperial Fighter Wing members]]

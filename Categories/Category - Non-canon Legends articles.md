@@ -687,7 +687,6 @@ In other languages
 - [[Emperor (The Star Wars)]]
 - [[Endor-la]]
 - [[Energizer Bunny]]
-- [[Energy crossbow - Legends|Energy crossbow/Legends]]
 - [[Enowyn]]
 - [[Ensi]]
 - [[Entooine]]
@@ -1023,5 +1022,6 @@ In other languages
 - [[INS Intimidator]]
 - [[Insta-Lift 2000 SE]]
 - [[Instant camera]]
+- [[Interdimensional kidnapping]]
 
 *…and 1,632 more — see this note's backlinks.*

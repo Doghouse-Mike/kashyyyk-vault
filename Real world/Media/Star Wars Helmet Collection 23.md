@@ -1,8 +1,8 @@
 ---
 title: "Star Wars Helmet Collection 23"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_23"
-revision: 15115309
-archived: 2026-12-03
+revision: 15913793
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 miscellaneous releases]]"
   - "[[Category - Canon media]]"
@@ -20,7 +20,7 @@ tags:
 > | Editor(s) | [[Andrew Kemp]][^HC-Credits-1] |
 > | Contributor(s) | • [[Iain Lowson]] (author)[^HC-Credits-1]<br>• [[Graham Miller]] (designer)[^HC-Credits-1] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini\|De Agostini]] |
 > | First released | [[July 1]], [[2015]] (France)[^France-2] |
 > | International releases | [[November 16]], [[2016]] (UK)[^Date-3] |
 > | **General information** | |
@@ -29,7 +29,7 @@ tags:
 > | Previous | [[Star Wars Helmet Collection 22\|Issue 22]] |
 > | Next | [[Star Wars Helmet Collection 24\|Issue 24]] |
 
-***Star Wars Helmet Collection* 23** is the twenty-third issue of *[[Star Wars Helmet Collection]]*, published by [[De Agostini]]. The issue includes a 1:5 scale replica of a [[Rebel Alliance Special Forces|Rebel commando]] [[Armor|helmet]]. It was published on [[July 1]], [[2015]] in France by the Altaya brand, and on [[November 16]], [[2016]] in the United Kingdom.
+***Star Wars Helmet Collection* 23** is the twenty-third issue of *[[Star Wars Helmet Collection]]*, published by [[DeAgostini|De Agostini]]. The issue includes a 1:5 scale replica of a [[Rebel Alliance Special Forces|Rebel commando]] [[Armor|helmet]]. It was published on [[July 1]], [[2015]] in France by the Altaya brand, and on [[November 16]], [[2016]] in the United Kingdom.
 
 ## Contents
 
@@ -87,7 +87,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[74-Z speeder bike]] (Picture only) - [[All Terrain Scout Transport]] - [[Podracer]]   - [[9T9-B Wasp]] - [[Sail barge]]   - [[LO-KD57]] (Picture only)     - *[[Khetanna]]* - [[Space station]]   - [[Death Star]]     - [[DS-2 Death Star II Mobile Battle Station]]   - [[Haven-class medical station\|*Haven*-class medical station]]     - [[Unidentified Haven-class medical station\|Unidentified *Haven*-class medical station]] - [[Starship]]   - [[Capital ship]]     - [[Providence-class Dreadnought\|*Providence*-class Dreadnought]] (Picture only)       - *[[Invisible Hand]]* (Picture only)   - [[Corvette]]     - [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]]       - *[[Lightmaker]]* (Indirect mention only)       - [[P1]] (Picture only)       - [[P2]] (Indirect mention only)       - [[P3]] (Indirect mention only)   - [[Dropship]]   - [[Frigate]]     - [[Pelta-class frigate\|*Pelta*-class frigate]]   - [[Lancer-class pursuit craft\|*Lancer*-class pursuit craft]] (Picture only)     - *[[Shadow Caster]]* (Picture only)   - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)     - *[[Home One]]* (Picture only)   - *[[Millennium Falcon]]*   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]       - *[[Tydirium]]*   - [[Starfighter]]     - [[RZ-1 A-wing interceptor]]   - [[Transport]] - [[Tank]]   - [[HAVw A6 Juggernaut]] |
+| - [[74-Z speeder bike]] (Picture only) - [[All Terrain Scout Transport]] - [[Podracer]]   - [[9T9-B Wasp]] - [[Sail barge]]   - [[LO-KD57 sail barge]] (Picture only)     - *[[Khetanna]]* - [[Space station]]   - [[Death Star]]     - [[DS-2 Death Star II Mobile Battle Station]]   - [[Haven-class medical station\|*Haven*-class medical station]]     - [[Unidentified Haven-class medical station\|Unidentified *Haven*-class medical station]] - [[Starship]]   - [[Capital ship]]     - [[Providence-class Dreadnought\|*Providence*-class Dreadnought]] (Picture only)       - *[[Invisible Hand]]* (Picture only)   - [[Corvette]]     - [[Sphyrna-class Hammerhead corvette\|*Sphyrna*-class Hammerhead corvette]]       - *[[Lightmaker]]* (Indirect mention only)       - [[P1]] (Picture only)       - [[P2]] (Indirect mention only)       - [[P3]] (Indirect mention only)   - [[Dropship]]   - [[Frigate]]     - [[Pelta-class frigate\|*Pelta*-class frigate]]   - [[Lancer-class pursuit craft\|*Lancer*-class pursuit craft]] (Picture only)     - *[[Shadow Caster]]* (Picture only)   - [[MC80A Home One Type Heavy Star Cruiser\|MC80A *Home One* Type Heavy Star Cruiser]] (Picture only)     - *[[Home One]]* (Picture only)   - *[[Millennium Falcon]]*   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]       - *[[Tydirium]]*   - [[Starfighter]]     - [[RZ-1 A-wing interceptor]]   - [[Transport]] - [[Tank]]   - [[HAVw A6 Juggernaut]] |
 | --- |
 
 Weapons and technology
@@ -103,8 +103,8 @@ Miscellanea
 ## Notes and references
 
 [^HC-Credits-1]: Email from on [[July 26]], [[2025]] — Used with permission
-[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160608111954/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4) on [[De Agostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on June 8, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4))
-[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[De Agostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 23** was published on [[November 16]], [[2016]].
+[^France-2]: [Star Wars Casques de Collection](https://web.archive.org/web/20160608111954/https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4) on [[DeAgostini|Altaya]]'s [official French website](https://www.altaya.fr) (recorded on June 8, 2016; content not present on [current version](https://www.altaya.fr/miniatures/casques-star-wars/numeros-2284956/p4))
+[^Date-3]: [*Star Wars* Helmets Collection Announcement](https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2) on [Jedi News](https://jedinews.com) ([backup link](https://web.archive.org/web/20230707023323/https://www.jedinews.com/misc/articles/star-wars-helmets-collection-2)) states that *[[Star Wars Helmet Collection]]* began publication on [[January 13]], [[2016]], and per the [subscription listing](https://web.archive.org/web/20160117002311/http://shop.deagostini.co.uk/star-wars-helmets-collection.html) on [[DeAgostini]]'s website, new issues were published every two weeks. Therefore, it can be determined that ***Star Wars Helmet Collection* 23** was published on [[November 16]], [[2016]].
 [^Aliens-of-the-Galaxy-4]: *[[Star Wars - Aliens of the Galaxy|Star Wars: Aliens of the Galaxy]]*
 
 \

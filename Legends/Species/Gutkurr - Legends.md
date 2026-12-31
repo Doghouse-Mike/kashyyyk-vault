@@ -5,8 +5,8 @@ aliases:
   - "Gatkurr"
   - "Gutkurr chick"
 source: "https://starwars.fandom.com/wiki/Gutkurr/Legends"
-revision: 15801330
-archived: 2026-12-02
+revision: 15913130
+archived: 2026-12-31
 categories:
   - "[[Category - Blaster-resistant creatures]]"
   - "[[Category - Creatures of Ryloth]]"
@@ -80,6 +80,7 @@ In [[22 BBY - Legends|22 BBY]][^The-Official-Star-Wars-Fact-File-Part-24-6] gutk
 
 ## Appearances
 
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Mentioned only)
 - *[[The Clone Wars - Curfew|The Clone Wars: Curfew]]*
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Innocents of Ryloth]]" (First appearance)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A War on Two Fronts]]"

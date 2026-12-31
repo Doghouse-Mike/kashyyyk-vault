@@ -3,8 +3,8 @@ title: "Destiny"
 aliases:
   - "Fate"
 source: "https://starwars.fandom.com/wiki/Destiny"
-revision: 15901423
-archived: 2026-12-21
+revision: 15912882
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phrases]]"
@@ -48,6 +48,8 @@ In the end, the Naboo Crisis came to its close when Skywalker took control of an
 
 #### Clone Wars
 
+##### Fall of Anakin Skywalker
+
 > "*Your destiny can change just as quickly as the love in one's heart can fade. Nothing is set in stone.*"
 >
 > ―The Father, to Anakin Skywalker
@@ -62,21 +64,40 @@ Ten years after the Naboo Crisis,[^Timelines-3] when forced into hiding during t
 
 In a showdown between Mace Windu and Darth Sidious, Anakin Skywalker faces his destiny to turn to the dark side of the Force.
 
-Near the end of the [[Clone Wars]] in [[19 BBY]], during the [[Battle of Coruscant|battle of Coruscant]], Chancellor Palpatine told [[Jedi Knight]] Anakin Skywalker that they should leave his master Obi-Wan Kenobi or they'll never make it out of [[General]] [[Grievous]]'s ship, the *[[Invisible Hand]]*, only for Anakin to say Obi-Wan's fate would be the same as theirs. Later, after the [[Death|death]] of Grievous, [[Mace Windu]] took a group of Jedi to [[Duel in Palpatine's office|arrest]] Palpatine, revealed to be the [[Dark Lord of the Sith]] Darth Sidious, with Windu saying that the Senate would decide the [[Sith Lord]]'s fate. However, due to the intervention of Anakin Skywalker, Palpatine blasted Windu with [[Force lightning]] and sent him through the window—to his death. While Anakin was ashamed of his actions, Palpatine said Skywalker was fulfilling his destiny, with Sidious dubbing the fallen Jedi as his new Sith apprentice, Darth Vader.[^Star-Wars-Episode-III-Revenge-of-the-Sith-8]
+Near the end of the [[Clone Wars]] in [[19 BBY]], during the [[Battle of Coruscant|battle of Coruscant]], Chancellor Palpatine told [[Jedi Knight]] Anakin Skywalker that they should leave his master Obi-Wan Kenobi or they'll never make it out of [[General]] [[Grievous]]'s ship, the *[[Invisible Hand]]*, only for Anakin to say Obi-Wan's fate would be the same as theirs. Later, after the [[Death|death]] of Grievous, [[Mace Windu]] took a group of Jedi to [[Duel in Palpatine's office|arrest]] Palpatine, revealed to be the [[Dark Lord of the Sith]] Darth Sidious, with Windu saying that the Senate would decide the [[Sith Lord]]'s fate. However, due to the intervention of Anakin Skywalker, Palpatine blasted Windu with [[Force lightning]] and sent him through the window—to his death. While Anakin was ashamed of his actions, Palpatine said Skywalker was fulfilling his destiny, with Sidious dubbing the fallen Jedi as his new Sith apprentice, Darth Vader.[^Revenge-of-the-Sith-8]
+
+##### Crossing of fates on Mandalore
+
+> "*We could have destroyed Sidious!*"\
+> "*Only for you to take his place!*"
+>
+> ―Maul and Ahsoka Tano clash on Mandalore
+>
+
+![Fates cross as two former apprentices confront one another on Mandalore.|300](https://static.wikia.nocookie.net/starwars/images/3/36/DarkInk-OneLastLesson.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Fates cross as two former apprentices confront one another on Mandalore.
+
+Fates cross as two former apprentices confront one another on Mandalore.
+
+Meanwhile to Skywalker's troubles at the end of the Clone Wars,[^Timelines-3] his former apprentice [[Ahsoka Tano]], who had left the Jedi Order after losing faith in the organization, returned to the fold and clashed with the former Sith Lord Maul on the planet [[Mandalore]], where Maul had hoped to lure Skywalker and Kenobi after having a vision of Skywalker's future as the Sidious's new apprentice. Maul was certain of Skywalker's fate and, bitter at having been abandoned by Sidious, hoped to kill the Jedi Knight so as to deprive Sidious of his long-sought pupil.[^The-Phantom-Apprentice-9] To his surprise, however, he was confronted by Tano instead as Skywalker and Kenobi had been busy with the Battle of Coruscant.[^Old-Friends-10]
+
+The ensuing [[Siege of Mandalore]] proved to be a crossing of fates for Tano and Maul,[^Crossing-Fates-11] who attempted to lure Tano to his side after seeing shades of himself in the former Padawan. While Tano considered his offer as a means of defeating Sidious, she was unable to fathom the idea that Skywalker could fall to the dark side as Maul claimed, leading to a duel between the two [[Force-Sensitive Outcast|Force-Sensitive Outcasts]].[^The-Phantom-Apprentice-9] On her journey back to Coruscant with the captured Maul, however, she sensed Skywalker's fall to the dark side aboard the [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] *[[Tribunal]]*, after which she was [[Skirmish aboard the Tribunal|caught]] in the execution of [[Order 66]].[^Shattered-12]
 
 ### Imperial Era
 
 #### Destiny amid the Empire's reign
 
-Five years following the [[Proclamation of the New Order|rise]] of the [[Galactic Empire]], fate was still at work throughout the [[Great Jedi Purge]], which saw the remaining Jedi Knights being hunted down and destroyed by the Empire's [[Jedi hunter|Jedi hunters]] and [[Inquisitorius]]. [[Cal Kestis]], a former Jedi Padawan in hiding, befriended a [[Scrapper Guild|scrapper]] named [[Prauf]], who was unaware of his friend's true nature but believed that Kestis deserved better than a life as a scrapper. After [[Escape from Bracca|escaping]] from the Inquisitors with newfound allies aboard the *[[Stinger Mantis]]*, Cal dreamed of what Prauf told him about moving on with his life and finding his destiny before joining [[Cere Junda]]'s [[Secret mission to rebuild the Jedi Order|mission to rebuild the Jedi Order]].[^Fallen-Order-9]
+Five years following the [[Proclamation of the New Order|rise]] of the [[Galactic Empire]], fate was still at work throughout the [[Great Jedi Purge]], which saw the remaining Jedi Knights being hunted down and destroyed by the Empire's [[Jedi hunter|Jedi hunters]] and [[Inquisitorius]]. [[Cal Kestis]], a former Jedi Padawan in hiding, befriended a [[Scrapper Guild|scrapper]] named [[Prauf]], who was unaware of his friend's true nature but believed that Kestis deserved better than a life as a scrapper. After [[Escape from Bracca|escaping]] from the Inquisitors with newfound allies aboard the *[[Stinger Mantis]]*, Cal dreamed of what Prauf told him about moving on with his life and finding his destiny before joining [[Cere Junda]]'s [[Secret mission to rebuild the Jedi Order|mission to rebuild the Jedi Order]].[^Fallen-Order-13]
 
-Years later, following the death of [[Kanan Jarrus]], his Padawan [[Ezra Bridger]] entered the mystical realm connecting all of [[Time|time]] and [[Realspace|space]], known as the [[World Between Worlds]], where he saved [[Ahsoka Tano]] from a duel with Darth Vader in the past by pulling her into the realm. Bridger then became adamant in also changing the fate of his now-deceased master, [[Kanan Jarrus]], only to be dissuaded after Tano reasoned with the Padawan that they would all be dead without Jarrus' selfless sacrifice.[^World-10]
+Years later, following the death of [[Kanan Jarrus]], his Padawan [[Ezra Bridger]] entered the mystical realm connecting all of [[Time|time]] and [[Realspace|space]], known as the [[World Between Worlds]], where he saved [[Ahsoka Tano]] from a duel with Darth Vader in the past by pulling her into the realm. Bridger then became adamant in also changing the fate of his now-deceased master, [[Kanan Jarrus]], only to be dissuaded after Tano reasoned with the Padawan that they would all be dead without Jarrus' selfless sacrifice.[^World-14]
 
 #### Questions of destiny
 
 Nineteen years after the end of the Clone Wars and the rise of the Empire,[^Timelines-3] at a time when the Jedi were all but extinct, [[Han Solo]] claimed to have flown from one side of [[The galaxy|the galaxy]] to the other and never seen anything to make him believe in the Force as a mystical energy field controlling his destiny, saying it was a lot of simple tricks and nonsense. During the [[Rescue of Princess Leia|rescue]] of [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] aboard the [[DS-1 Orbital Battle Station|Death Star]], Obi-Wan told [[Luke Skywalker]] to watch over the [[Droid|droids]] [[R2-D2]] and [[C-3PO]] and deliver them safely to the [[Alliance to Restore the Republic|Rebel Alliance]] or other [[Star system|star systems]] would suffer the same fate as [[Alderaan]]. Obi-Wan added that Luke's destiny lied along a different path from his, saying the Force would be with him, prior to his death in the Jedi Master's final duel with Darth Vader.[^A-New-Hope-1]
 
-The [[Ezaraa]] [[Species|species]], who controlled the [[Dominion of the Ezaraa]] government on two mere [[Ezaraa continents|continents]] of their [[Homeworld|homeworld]] [[Ezaraa (planet)|Ezaraa]],[^Aphra-10-11] dreamed of overthrowing the Empire to replace it with the Dominion,[^Screaming-Citadel-12] ultimately seeing control over the entire [[Universe|universe]] as their destiny. To that end, several Ezaraa wished to buy the [[Eternal Rur]] [[Crystal|crystal]] from [[Doctor]] [[Chelli Lona Aphra]], who believed the Ezaraa were fools for trying to expand across the stars when they currently ruled over so little.[^Aphra-10-11]
+The [[Ezaraa]] [[Species|species]], who controlled the [[Dominion of the Ezaraa]] government on two mere [[Ezaraa continents|continents]] of their [[Homeworld|homeworld]] [[Ezaraa (planet)|Ezaraa]],[^Aphra-10-15] dreamed of overthrowing the Empire to replace it with the Dominion,[^Screaming-Citadel-16] ultimately seeing control over the entire [[Universe|universe]] as their destiny. To that end, several Ezaraa wished to buy the [[Eternal Rur]] [[Crystal|crystal]] from [[Doctor]] [[Chelli Lona Aphra]], who believed the Ezaraa were fools for trying to expand across the stars when they currently ruled over so little.[^Aphra-10-15]
 
 #### The Skywalker destiny
 
@@ -85,13 +106,13 @@ The [[Ezaraa]] [[Species|species]], who controlled the [[Dominion of the Ezaraa]
 > ―[[Yoda]]
 >
 
-While Luke trained with [[Yoda]] on [[Dagobah]], the Jedi Master warns the young Jedi to beware the [[Dark side of the Force|dark side of the Force]] or it would dominate his destiny and consume him like Darth Vader. Although Luke tried to leave Dagobah, due to having a vision of Han and Leia in danger, Yoda tried to convince Luke to stay and complete his training, with the [[Force spirit]] of Obi-Wan saying even Yoda cannot see their fate. In their [[Duel on Cloud City|duel]] on [[Cloud City]], Vader revealed to Luke that he was his father, claimed that his destiny lied with him, and tried to tempt him to join him to rule the galaxy together as father and son. Later, during the *[[Millennium Falcon]]*'s escape, Vader contacted Luke, telling him to come with him and that it is his destiny.[^Empire-Strikes-Back-14]
+While Luke trained with [[Yoda]] on [[Dagobah]], the Jedi Master warns the young Jedi to beware the [[Dark side of the Force|dark side of the Force]] or it would dominate his destiny and consume him like Darth Vader. Although Luke tried to leave Dagobah, due to having a vision of Han and Leia in danger, Yoda tried to convince Luke to stay and complete his training, with the [[Force spirit]] of Obi-Wan saying even Yoda cannot see their fate. In their [[Duel on Cloud City|duel]] on [[Cloud City]], Vader revealed to Luke that he was his father, claimed that his destiny lied with him, and tried to tempt him to join him to rule the galaxy together as father and son. Later, during the *[[Millennium Falcon]]*'s escape, Vader contacted Luke, telling him to come with him and that it is his destiny.[^Empire-Strikes-Back-18]
 
-About one year later,[^PrincessScoundrel-15] Luke Skywalker returned to Dagobah, where Yoda revealed Darth Vader's revelation as his father to be true, and then warned the young Jedi to not underestimate the powers of [[Emperor]] Palpatine or Luke would suffer his father's fate. Shortly afterwards, Obi-Wan told Luke he couldn't escape his destiny to face Darth Vader again, saying that if he chose not to kill his father, the Emperor had already won. While on the planet [[Endor]] and the [[DS-2 Death Star II Mobile Battle Station|second Death Star]], Luke was tempted by Vader and the Emperor to fulfill his destiny or be killed. Although he defeated Vader in a duel, Luke told the Emperor he would never turn to the dark side and that he was a Jedi like his father.[^Return-of-the-Jedi-13]
+About one year later,[^PrincessScoundrel-19] Luke Skywalker returned to Dagobah, where Yoda revealed Darth Vader's revelation as his father to be true, and then warned the young Jedi to not underestimate the powers of [[Emperor]] Palpatine or Luke would suffer his father's fate. Shortly afterwards, Obi-Wan told Luke he couldn't escape his destiny to face Darth Vader again, saying that if he chose not to kill his father, the Emperor had already won. While on the planet [[Endor]] and the [[DS-2 Death Star II Mobile Battle Station|second Death Star]], Luke was tempted by Vader and the Emperor to fulfill his destiny or be killed. Although he defeated Vader in a duel, Luke told the Emperor he would never turn to the dark side and that he was a Jedi like his father.[^Return-of-the-Jedi-17]
 
 ### First Order-Resistance War
 
-During the [[First Order-Resistance War]] over thirty years after the Battle of Endor,[^Timelines-3] after toying with the young Jedi [[Rey Skywalker|Rey]] over her association with Jedi Master Luke Skywalker and the [[Resistance]], [[Supreme Leader]] [[Snoke]] ordered his apprentice [[Ben Solo]], known as Kylo Ren, to fulfill his destiny by killing Rey as a means to complete his training. However, Ben killed Snoke and became the new Supreme Leader of the [[First Order]].[^Star-Wars-Episode-VIII-The-Last-Jedi-16] After the revelation that Rey was Emperor Palpatine's granddaughter, Luke's Force spirit told Rey that confronting fear was the destiny of a Jedi, and that if she did not face Palpatine on [[Exegol]] it will mean the end of the Jedi and the war would be lost.[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-17]
+During the [[First Order-Resistance War]] over thirty years after the Battle of Endor,[^Timelines-3] after toying with the young Jedi [[Rey Skywalker|Rey]] over her association with Jedi Master Luke Skywalker and the [[Resistance]], [[Supreme Leader]] [[Snoke]] ordered his apprentice [[Ben Solo]], known as Kylo Ren, to fulfill his destiny by killing Rey as a means to complete his training. However, Ben killed Snoke and became the new Supreme Leader of the [[First Order]].[^Star-Wars-Episode-VIII-The-Last-Jedi-20] After the revelation that Rey was Emperor Palpatine's granddaughter, Luke's Force spirit told Rey that confronting fear was the destiny of a Jedi, and that if she did not face Palpatine on [[Exegol]] it will mean the end of the Jedi and the war would be lost.[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-21]
 
 ## Behind the scenes
 
@@ -100,7 +121,7 @@ During the [[First Order-Resistance War]] over thirty years after the Battle of 
 > ―[[George Lucas]]
 >
 
-According to [[George Lucas]], destiny is a central theme in the *[[Star Wars]]* saga.[^BM-18]
+According to [[George Lucas]], destiny is a central theme in the *[[Star Wars]]* saga.[^BM-22]
 
 ## Appearances
 
@@ -120,14 +141,20 @@ According to [[George Lucas]], destiny is a central theme in the *[[Star Wars]]*
 [^FamilyatWar-5]: *[[Skywalker - A Family at War|Skywalker: A Family at War]]*
 [^Ghosts-of-Mortis-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Ghosts of Mortis]]"
 [^Attack-of-the-Clones-7]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
-[^Star-Wars-Episode-III-Revenge-of-the-Sith-8]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^Fallen-Order-9]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
-[^World-10]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A World Between Worlds]]"
-[^Aphra-10-11]: [[Doctor Aphra (2016) 10|*Doctor Aphra* (2016) 10]]
-[^Screaming-Citadel-12]: [[The Screaming Citadel 1|*The Screaming Citadel* 1]]
-[^Return-of-the-Jedi-13]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^Empire-Strikes-Back-14]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-[^PrincessScoundrel-15]: *[[The Princess and the Scoundrel]]*
-[^Star-Wars-Episode-VIII-The-Last-Jedi-16]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
-[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-17]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
-[^BM-18]: [The Mythology of 'Star Wars' with George Lucas](https://billmoyers.com/content/mythology-of-star-wars-george-lucas) on [billmoyers.com](https://billmoyers.com) ([[June 18]], [[1999]]) ([backup link](https://web.archive.org/web/20230321075932/https://billmoyers.com/content/mythology-of-star-wars-george-lucas))
+[^Revenge-of-the-Sith-8]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^The-Phantom-Apprentice-9]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Phantom Apprentice]]"
+[^Old-Friends-10]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Old Friends Not Forgotten]]"
+[^Crossing-Fates-11]: [Crossing Fates of Red and Blue](https://www.acmearchivesdirect.com/products/crossing-fates-of-red-and-blue-kayo-takahata) on [[Acme Archives Direct]]'s [official website](https://www.acmearchivesdirect.com) (**[backup link](https://web.archive.org/web/20261229045318/https://www.acmearchivesdirect.com/products/crossing-fates-of-red-and-blue-kayo-takahata)**)
+[^Shattered-12]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
+[^Fallen-Order-13]: *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*
+[^World-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[A World Between Worlds]]"
+[^Aphra-10-15]: [[Doctor Aphra (2016) 10|*Doctor Aphra* (2016) 10]]
+[^Screaming-Citadel-16]: [[The Screaming Citadel 1|*The Screaming Citadel* 1]]
+[^Return-of-the-Jedi-17]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Empire-Strikes-Back-18]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^PrincessScoundrel-19]: *[[The Princess and the Scoundrel]]*
+[^Star-Wars-Episode-VIII-The-Last-Jedi-20]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
+[^Star-Wars-Episode-IX-The-Rise-of-Skywalker-21]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^BM-22]: [The Mythology of 'Star Wars' with George Lucas](https://billmoyers.com/content/mythology-of-star-wars-george-lucas) on [billmoyers.com](https://billmoyers.com) ([[June 18]], [[1999]]) ([backup link](https://web.archive.org/web/20230321075932/https://billmoyers.com/content/mythology-of-star-wars-george-lucas))
+
+## External links

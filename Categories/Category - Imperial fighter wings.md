@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (23)
+## Pages in this category (22)
 
 - [[181st Imperial Fighter Wing]]
 - [[181st Imperial Fighter Wing - Legends|181st Imperial Fighter Wing/Legends]]
@@ -42,4 +42,3 @@ In other languages
 - [[The Emperor's Sword]]
 - [[Unidentified fighter wing (Jekara system)]]
 - [[Unidentified fighter wing (Ultima II)]]
-- [[United Warlord Fleets]]

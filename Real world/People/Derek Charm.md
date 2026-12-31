@@ -1,8 +1,8 @@
 ---
 title: "Derek Charm"
 source: "https://starwars.fandom.com/wiki/Derek_Charm"
-revision: 15877946
-archived: 2026-12-02
+revision: 15914260
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -62,6 +62,7 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Derek_Charm)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%94%E1%83%A0%E1%83%94%E1%83%99_%E1%83%A9%E1%83%90%E1%83%A0%E1%83%9B%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%83%AC%E3%82%AF%E3%83%BB%E3%83%81%E3%83%A3%E3%83%BC%E3%83%A0)
 - [Türkçe](https://starwarsturkiye.com/wiki/Derek_Charm)

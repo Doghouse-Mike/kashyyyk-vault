@@ -3,11 +3,10 @@ title: "United Warlord Fleets"
 aliases:
   - "Deep Core Empire"
 source: "https://starwars.fandom.com/wiki/United_Warlord_Fleets"
-revision: 15777724
-archived: 2026-12-03
+revision: 15913286
+archived: 2026-12-31
 categories:
-  - "[[Category - Fleets]]"
-  - "[[Category - Imperial fighter wings]]"
+  - "[[Category - Imperial fleets]]"
   - "[[Category - Legends articles]]"
 type: "Fleet"
 continuity: "Legends"

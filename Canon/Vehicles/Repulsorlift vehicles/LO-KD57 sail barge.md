@@ -1,8 +1,10 @@
 ---
-title: "LO-KD57"
-source: "https://starwars.fandom.com/wiki/LO-KD57"
-revision: 15815986
-archived: 2026-12-02
+title: "LO-KD57 sail barge"
+aliases:
+  - "LO-KD57"
+source: "https://starwars.fandom.com/wiki/LO-KD57_sail_barge"
+revision: 15914116
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sail barge models]]"
@@ -30,7 +32,7 @@ tags:
 ---
 **Other version:** [[Luxury-class sail barge|Legends]]
 
-> [!infobox|repulsorlift-vehicle] LO-KD57
+> [!infobox|repulsorlift-vehicle] LO-KD57 sail barge
 > ![SailBarge-SWSVguide|250](https://static.wikia.nocookie.net/starwars/images/6/60/SailBarge-SWSVguide.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
@@ -49,7 +51,7 @@ tags:
 > | Role(s) | [[Transport]][^Rebel-Files-1] |
 > | Affiliation | • [[Hutt Clan]][^ROTJ-3]<br>• [[Jabba's criminal empire]][^ROTJ-3] |
 
-The **LO-KD57** was a model of luxury [[Sail barge|sail barge]] manufactured by [[Ubrikkian Industries]].[^Rebel-Files-1] It could carry a crew of twenty-six individuals and up to three hundred passengers.[^Starships-2] The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] owned one such [[Repulsorcraft|repulsorcraft]], the *[[Khetanna]]*, which underwent armament modifications to suit the [[Gangster|gangster]]'s needs[^Rebel-Files-1] before it was destroyed during the [[Rescue of Han Solo]][^ROTJ-3] in [[4 ABY]].[^Timelines-4]
+The **LO-KD57 sail barge**[^Starships-2] was a model of luxury [[Sail barge|sail barge]] manufactured by [[Ubrikkian Industries]].[^Rebel-Files-1] It could carry a crew of twenty-six individuals and up to three hundred passengers.[^Starships-2] The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] owned one such [[Repulsorcraft|repulsorcraft]], the *[[Khetanna]]*, which underwent armament modifications to suit the [[Gangster|gangster]]'s needs[^Rebel-Files-1] before it was destroyed during the [[Rescue of Han Solo]][^ROTJ-3] in [[4 ABY]].[^Timelines-4]
 
 ## Appearances
 
@@ -71,7 +73,7 @@ The **LO-KD57** was a model of luxury [[Sail barge|sail barge]] manufactured by 
 - [[Star Wars Helmet Collection 28|*Star Wars Helmet Collection*: Coruscant Emergency Crew]] Databank A-Z: Queen Jamillia–Jedi Temples (Picture only)
 - [[Star Wars Helmet Collection 32|*Star Wars Helmet Collection*: Hoth Rebel Soldier]] Databank A-Z: Kel Dor–Ki-Adi-Mundi
 - *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]* (First identified as LO-KD57)
-- *[[Starships and Speeders]]*
+- *[[Starships and Speeders]]* (First identified as LO-KD57 sail barge)
 - ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
    *[[Disney Gallery - The Mandalorian|Disney Gallery: The Mandalorian]]* — "[[Legacy (Disney Gallery - The Mandalorian)|Legacy]]"
@@ -97,6 +99,6 @@ The **LO-KD57** was a model of luxury [[Sail barge|sail barge]] manufactured by 
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/LO-KD57)
-- [ქართული](https://starwars.fandom.com/ka/wiki/LO-KD57)
-- [日本語](https://starwars.fandom.com/ja/wiki/LO-KD57)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%98%E1%83%90%E1%83%9A%E1%83%A5%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%91%E1%83%90%E1%83%A0%E1%83%9F%E1%83%90_LO-KD57)
+- [日本語](https://starwars.fandom.com/ja/wiki/LO-KD57%E3%82%BB%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%90%E3%83%BC%E3%82%B8)
 - [polski](https://www.ossus.pl/biblioteka/LO-KD57)

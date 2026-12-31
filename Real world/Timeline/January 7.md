@@ -3,8 +3,8 @@ title: "January 7"
 aliases:
   - "Jan 7"
 source: "https://starwars.fandom.com/wiki/January_7"
-revision: 15911446
-archived: 2026-12-29
+revision: 15913207
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -32,7 +32,7 @@ tags:
 ## Notes and references
 
 [^Date-1]: [Ford, McGregor and More in Das Offizielle Magazin #32](https://web.archive.org/web/20070814181150/https://www.starwars.com/community/fanclub/mag/news20040106.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040106.html) is defunct)
-[^DOM56-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 56|*Star Wars - Das offizielle Magazin* 56]] was published on **January 7**, [[2010]].
+[^DOM56-2]: [Homepage](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 56|*Star Wars - Das offizielle Magazin* 56]] was published on **January 7**, [[2010]].
 
 ## External links
 

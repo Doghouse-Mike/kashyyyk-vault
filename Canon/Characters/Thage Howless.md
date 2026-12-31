@@ -1,8 +1,8 @@
 ---
 title: "Thage Howless"
 source: "https://starwars.fandom.com/wiki/Thage_Howless"
-revision: 15320543
-archived: 2026-12-03
+revision: 15912929
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -27,7 +27,7 @@ tags:
 > ―Gorgeous Su
 >
 
-**Thage Howless** was the [[Marriage|husband]] of [[Gorgeous Su]], a [[Soldier|soldier]] in the [[New Republic]]'s [[61st Mobile Infantry]]. At some point by the [[Galactic Civil War]], the pair became separated.[^Shadow-Fall-1] Around [[5 ABY]],[^5-ABY-2] Su, while deployed on the [[Planet|planet]] [[Troithe]], played *[[Who_ What_ Where_|Who? What? Where?]]*—a game in which each participant explained out who they wanted to be informed first of their [[Death|death]], their cause of death, and where it would happen— with the other members of a [[Wyl Lark's squadron|squadron]] of Sixty-First soldiers with partial flight experience which she had joined. During this game, Su chose Howless to be the first to know about her death, considering her husband to have a black heart.[^Shadow-Fall-1]
+**Thage Howless** was the [[Marriage|husband]] of [[Gorgeous Su]], a [[Soldier|soldier]] in the [[New Republic]]'s [[61st Mobile Infantry]]. At some point by the [[Galactic Civil War]], the pair became separated.[^Shadow-Fall-1] In [[5 ABY]],[^5-ABY-2] Su, while deployed on the [[Planet|planet]] [[Troithe]], played *[[Who_ What_ Where_|Who? What? Where?]]*—a game in which each participant explained out who they wanted to be informed first of their [[Death|death]], their cause of death, and where it would happen— with the other members of a [[Wyl Lark's squadron|squadron]] of Sixty-First soldiers with partial flight experience which she had joined. During this game, Su chose Howless to be the first to know about her death, considering her husband to have a black heart.[^Shadow-Fall-1]
 
 ## Behind the scenes
 
@@ -40,4 +40,4 @@ Thage Howless was mentioned in the [[2020]] novel [[Shadow Fall - An Alphabet Sq
 ## Notes and references
 
 [^Shadow-Fall-1]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
-[^5-ABY-2]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that [[Shadow Fall - An Alphabet Squadron Novel|*Shadow Fall*]] takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[[Before the Awakening]]* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* to [[5 ABY]].

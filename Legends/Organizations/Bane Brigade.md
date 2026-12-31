@@ -1,9 +1,10 @@
 ---
 title: "Bane Brigade"
 source: "https://starwars.fandom.com/wiki/Bane_Brigade"
-revision: 15532482
-archived: 2026-12-02
+revision: 15913111
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Military units and formations of the Imperial Army (Sith Empire)]]"
 affiliation:

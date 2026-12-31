@@ -5,14 +5,14 @@ aliases:
   - "Luxury sail barge"
   - "Ubrikkian Luxury sail barge"
 source: "https://starwars.fandom.com/wiki/Luxury-class_sail_barge"
-revision: 15803359
-archived: 2026-12-02
+revision: 15913854
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sail barge models]]"
   - "[[Category - Ubrikkian Industries products]]"
   - "[[Category - Vehicle classes of the Hutt Cartel]]"
-counterpart: "[[LO-KD57]]"
+counterpart: "[[LO-KD57 sail barge]]"
 affiliation:
   - "[[Hutt - Legends]]"
 type: "Sail barge"
@@ -31,7 +31,7 @@ kind: "Repulsorlift vehicles"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[LO-KD57|Canon]]
+**Other version:** [[LO-KD57 sail barge|Canon]]
 
 > [!infobox|repulsorlift-vehicle] Luxury -class sail barge
 > ![Sailbarge negvv|250](https://static.wikia.nocookie.net/starwars/images/d/db/Sailbarge_negvv.png/revision/latest/scale-to-width-down/800)
@@ -65,7 +65,7 @@ The ***Luxury*-class sail barge** was a large [[Repulsorlift - Legends|repulsorl
 
 ![Sail barge|180](https://static.wikia.nocookie.net/starwars/images/4/47/Sailbarge_schem.jpg/revision/latest/scale-to-width-down/800)
 
-Sail barge schematics
+Sail barge [[Category - Technical drawing images|schematics]]
 
 The *Luxury*-class sail barge had a top speed of one hundred kilometers per hour over a variety of relatively flat terrain, including water or sand, or a speed of thirty kilometers per hour relying solely on its large sails for propulsion.[^SWTJ-3] The primary propulsion system was generally a three-chambered [[Repulsorlift - Legends|repulsorlift]] engine. A pair of decorate steering vanes at the stern of the vessel provided the vessel with its maneuvering capabilities. The entire vessel was powered by a series of batteries and power cells at the forward part of the vessel.[^SWTJ-3][^Incredible-Cross-Sections-4]
 

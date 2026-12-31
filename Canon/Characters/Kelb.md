@@ -1,8 +1,8 @@
 ---
 title: "Kelb"
 source: "https://starwars.fandom.com/wiki/Kelb"
-revision: 15711204
-archived: 2026-12-02
+revision: 15913519
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -11,6 +11,8 @@ categories:
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Members of Magna Tolvan's crew]]"
   - "[[Category - Navigators]]"
+skin_color:
+  - "Light"
 continuity: "Canon"
 kind: "Characters"
 tags:
@@ -25,6 +27,9 @@ tags:
 > | Died | Between [[3 ABY]] and [[4 ABY]][^Aphra-Date-1][^Death-Twitter-2] |
 > | **Descriptive information** | |
 > | Species | [[Human]][^Aphra-36-3] |
+> | Hair color | [[Color\|Blond]] |
+> | Eye color | Blue |
+> | Skin color | Light |
 > | Cybernetics | [[Cybernetics\|Right arm]][^Aphra-36-3] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Alliance to Restore the Republic]][^Aphra-36-3]<br>• [[Magna Tolvan's crew]][^Aphra-36-3] |

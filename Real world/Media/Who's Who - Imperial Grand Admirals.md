@@ -4,8 +4,8 @@ aliases:
   - "Who's Who: Imperial Grand Admirals"
   - "Who's Who: The Imperial Grand Admirals"
 source: "https://starwars.fandom.com/wiki/Who's_Who:_Imperial_Grand_Admirals"
-revision: 14760107
-archived: 2026-12-03
+revision: 15913507
+archived: 2026-12-31
 categories:
   - "[[Category - 2003 articles and stories]]"
   - "[[Category - Legends media]]"
@@ -27,7 +27,7 @@ tags:
 > | Release date | [[March 4]], [[2003]][^SW-com-1] |
 > | Published in | [[Star Wars Insider 66\|*Star Wars Insider* 66]] |
 
-"**Who's Who: Imperial Grand Admirals**" was an article appearing in [[Star Wars Insider 66|*Star Wars Insider* 66]]. Written by [[Daniel Wallace]] and [[Abel G. Peña]], it covered the original thirteen [[Imperial Navy - Legends|Imperial]] [[Grand Admiral - Legends|Grand Admirals]]. It was [[Dirty Dozen - The Imperial Grand Admirals|originally]] going to be in an issue of *[[Star Wars Gamer]]* before the magazine was canceled.
+"**Who's Who: Imperial Grand Admirals**" was an article appearing in [[Star Wars Insider 66|*Star Wars Insider* 66]]. Written by [[Daniel Wallace]] and [[Abel G. Peña]], it covered the original thirteen [[Imperial Navy - Legends|Imperial]] [[Grand Admiral - Legends|Grand Admirals]]. It was [[Dirty Dozen - The Imperial Grand Admirals|originally]] going to be in an issue of *[[Star Wars Gamer]]* before the magazine was canceled. A shortened version of the article was eventually published in *[[Star Wars - The Official Starships & Vehicles Collection 67|Star Wars: The Official Starships & Vehicles Collection 67]]*.
 
 ## Contents
 

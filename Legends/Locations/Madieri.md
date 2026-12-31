@@ -1,8 +1,8 @@
 ---
 title: "Madieri"
 source: "https://starwars.fandom.com/wiki/Madieri"
-revision: 15656310
-archived: 2026-12-02
+revision: 15913176
+archived: 2026-12-31
 categories:
   - "[[Category - Continents]]"
   - "[[Category - Islands]]"
@@ -30,6 +30,7 @@ tags:
 ## Sources
 
 - *[[Star Wars Encyclopedia]]*
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Kabaira")
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "July 4"
 aliases:
   - "Jul 4"
 source: "https://starwars.fandom.com/wiki/July_4"
-revision: 15911419
-archived: 2026-12-29
+revision: 15913190
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

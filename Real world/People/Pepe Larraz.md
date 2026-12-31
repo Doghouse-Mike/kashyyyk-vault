@@ -1,8 +1,8 @@
 ---
 title: "Pepe Larraz"
 source: "https://starwars.fandom.com/wiki/Pepe_Larraz"
-revision: 15829835
-archived: 2026-12-02
+revision: 15913069
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -62,3 +62,7 @@ tags:
 - [Pepe Larraz Blog](https://jldrawings.blogspot.com) on [Blogspot](https://en.wikipedia.org/wiki/Blogger_(service%29) ([backup link](https://web.archive.org/web/20111009172528/https://jldrawings.blogspot.com))
 - Pepe Larraz ([@pages/Pepe-Larraz/258540280864527](https://www.facebook.com/pages/Pepe-Larraz/258540280864527)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://archive.is/xbmeX))
 - Pepe Larraz ([@PepeLarraz](https://twitter.com/PepeLarraz)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20141017110417/https://twitter.com/PepeLarraz))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Pepe_Larraz)

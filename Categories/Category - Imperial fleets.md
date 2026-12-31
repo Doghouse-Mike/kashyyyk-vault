@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (28)
+## Pages in this category (29)
 
 - [[6783rd Troop Line]]
 - [[Admiral Kohrin's second fleet]]
@@ -49,5 +49,6 @@ In other languages
 - [[Shu-Torun Loyalist - Imperial Delving Fleet|Shu-Torun Loyalist/Imperial Delving Fleet]]
 - [[Swift Wing]]
 - [[Thrawn's fleet (Galactic Empire)]]
+- [[United Warlord Fleets]]
 - [[Veltnor]]
 - [[Zaarin's fleet]]

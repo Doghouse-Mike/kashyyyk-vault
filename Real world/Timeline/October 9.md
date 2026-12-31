@@ -3,8 +3,8 @@ title: "October 9"
 aliases:
   - "Oct 9"
 source: "https://starwars.fandom.com/wiki/October_9"
-revision: 15911387
-archived: 2026-12-29
+revision: 15913178
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -43,7 +43,7 @@ tags:
 
 [^Jason-Wingreen-1]: [Jason Wingreen, 'All in the Family' Bartender and Voice of Boba Fett in 'Star Wars,' Dies at 95](http://www.hollywoodreporter.com/news/jason-wingreen-dead-all-family-851697) by Mike Barnes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[January 1]], [[2016]]) ([backup link](https://web.archive.org/web/20170730200300/http://www.hollywoodreporter.com/news/jason-wingreen-dead-all-family-851697))
 [^Guillermo-del-Toro-2]: [Guillermo del Toro](https://www.britannica.com/biography/Guillermo-del-Toro) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20240512043316/https://www.britannica.com/biography/Guillermo-del-Toro))
-[^Date-3]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20020929211341/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on September 29, 2002; content not present on [current version](http://www.oswfc.de:80))
+[^Date-3]: [Homepage (September 2002)](https://web.archive.org/web/20020929211341/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on September 29, 2002; content not present on [current version](http://www.oswfc.de:80))
 
 ## External links
 

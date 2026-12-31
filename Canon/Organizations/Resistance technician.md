@@ -1,8 +1,8 @@
 ---
 title: "Resistance technician"
 source: "https://starwars.fandom.com/wiki/Resistance_technician"
-revision: 15818285
-archived: 2026-12-03
+revision: 15913869
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Resistance organizations]]"
@@ -45,6 +45,9 @@ tags:
 ### Non-canon appearances
 
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Bumps and Scratches]]" — [[LEGO Star Wars 73|*LEGO Star Wars* 73]]

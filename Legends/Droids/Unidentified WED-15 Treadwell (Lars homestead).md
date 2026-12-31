@@ -1,8 +1,8 @@
 ---
 title: "Unidentified WED-15 Treadwell (Lars homestead)"
 source: "https://starwars.fandom.com/wiki/Unidentified_WED-15_Treadwell_(Lars_homestead)"
-revision: 15901994
-archived: 2026-12-21
+revision: 15912847
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - WED-15 Treadwell droids]]"
@@ -65,7 +65,7 @@ The model used for the as-yet unnamed WED-15 Treadwell was designed in [[1975]] 
 
 The Treadwell droid first appeared in *Star Wars Episode IV: A New Hope*, written and directed by [[George Lucas]] and released on [[May 25]], [[1977]]. [[Dorling Kindersley]]'s *[[Inside the Worlds of Star Wars Trilogy]]* incorrectly identified this droid as "[[WED 15 Septoid 2]],"[^locations-4] which is another type of Treadwell droid.[^VD-6]
 
-The meltdown of WED-15-77, a Treadwell similar to this droid, is depicted in a [[Content cut from Star Wars|deleted scene]] occurring before the appearance of the unidentified Treadwell in the film.[^DB-1] In the film's [[Star Wars (radio)|radio adaptation]], the same scene implies that WED-15-77 has malfunctioned but not melted down completely. Owen Lars then tells [[Jawa - Legends|Jawa]] traders in a later scene that "I've already got a Treadwell... don't need [[WED-15-ST68 - Legends|another]]." This suggests that the unidentified droid was intended to be WED-15-77[^radio-drama-7] and not another droid of the same line. However, the [[StarWars.com]] [[Databank (original)|Databank]] that WED-15-77's meltdown was final and the two droids are separate characters; therefore, Owen's remark must be referring to this unidentified Treadwell droid.[^DB-1]
+The meltdown of WED-15-77, a Treadwell similar to this droid, is depicted in a [[Content cut from Star Wars|deleted scene]] occurring before the appearance of the unidentified Treadwell in the film.[^DB-1] In the film's [[Star Wars (radio)|radio adaptation]], the same scene implies that WED-15-77 has malfunctioned but not melted down completely. Owen Lars then tells [[Jawa - Legends|Jawa]] traders in a later scene that "I've already got a Treadwell... don't need [[WED-15-ST68 - Legends|another]]." This suggests that the unidentified droid was intended to be WED-15-77[^radio-drama-7] and not another droid of the same line. However, the [[StarWars.com]] [[Databank (original)|Databank]] states that WED-15-77's meltdown was final and the two droids are separate characters; therefore, Owen's remark must be referring to this unidentified Treadwell droid.[^DB-1]
 
 ## Appearances
 

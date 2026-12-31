@@ -3,8 +3,8 @@ title: "Matteo Buffagni"
 aliases:
   - "Matteo Buffangi"
 source: "https://starwars.fandom.com/wiki/Matteo_Buffagni"
-revision: 15874391
-archived: 2026-12-02
+revision: 15914126
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book pencillers]]"
 kind: "People"
@@ -30,3 +30,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Matteo_Buffagni)
+- [français](https://starwars.fandom.com/fr/wiki/Matteo_Buffagni)

@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (516)
+## Pages in this category (518)
 
 - [['Arc of Fire' Bar & Grill|"Arc of Fire" Bar & Grill]]
 - [[7-Gee Lounge]]
@@ -361,6 +361,7 @@ In other languages
 - [[Siltshift cantina]]
 - [[Silver Cloud]]
 - [[Skann spacers' bar]]
+- [[Skine cantina]]
 - [[Skrag's Cantina]]
 - [[Slag Pit]]
 - [[Slag Pit - Legends|Slag Pit/Legends]]
@@ -494,6 +495,8 @@ In other languages
 - [[Unidentified cantina (Telerath)]]
 - [[Unidentified cantina (Yellowblade's Landing)]]
 - [[Unidentified cantina (Zenarita)]]
+- [[Unidentified cantina 1 (Katraasii)]]
+- [[Unidentified cantina 2 (Katraasii)]]
 - [[Unidentified Coronet cantina]]
 - [[Unidentified Coruscant cantina]]
 - [[Unidentified Coruscant cantina (CSF chase)]]
@@ -501,7 +504,6 @@ In other languages
 - [[Unidentified diner (Ganzer)]]
 - [[Unidentified Dreshdae cantina]]
 - [[Unidentified Iziz cantina]]
-- [[Unidentified Katraasii cantina]]
 - [[Unidentified Level 5 cantina]]
 - [[Unidentified Mos Eisley cantina]]
 - [[Unidentified Muunilinst cantina]]

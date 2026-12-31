@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (179)
+## Pages in this category (180)
 
 - [[0-0-0]]
 - [[10-4TO]]
@@ -158,6 +158,7 @@ In other languages
 - [[Two-ton]]
 - [[UK2-B]]
 - [[Unidentified air taxi driver droid]]
+- [[Unidentified assassin droid (Knights of Ren)]]
 - [[Unidentified astromech droid (listen carefully)]]
 - [[Unidentified B1-series battle droid commander]]
 - [[Unidentified black slayer droid]]

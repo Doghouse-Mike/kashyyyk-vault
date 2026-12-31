@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (401)
+## Pages in this category (402)
 
 - [[1729]]
 - [[Aayla Secura's Acclamator-class assault ship]]
@@ -309,6 +309,7 @@ In other languages
 - [[Skorp-Ion]]
 - [[Sojourn (Hammerhead-class)]]
 - [[Sojourner]]
+- [[Solemn Oath]]
 - [[Solidarity (Venator-class)]]
 - [[Spirit of the Republic]]
 - [[Spotrunner]]

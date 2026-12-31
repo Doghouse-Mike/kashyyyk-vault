@@ -1,8 +1,8 @@
 ---
 title: "Jakku"
 source: "https://starwars.fandom.com/wiki/Jakku"
-revision: 15899722
-archived: 2026-12-21
+revision: 15913863
+archived: 2026-12-31
 categories:
   - "[[Category - Arboreal planets]]"
   - "[[Category - Canon articles]]"
@@ -360,6 +360,9 @@ The comic [[The High Republic — The Blade 1|*The High Republic — The Blade* 
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[The Attempted Escape]]" — [[LEGO Star Wars 37|*LEGO Star Wars* 37]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]] (Mentioned only)
 - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[[LEGO Star Wars - All-Stars|LEGO Star Wars: All-Stars]]* — "[[From Trenches to Wrenches - The Roger Story (episode)|From Trenches to Wrenches: The Roger Story]]" (In flashback(s))

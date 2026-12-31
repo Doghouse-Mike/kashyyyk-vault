@@ -3,8 +3,8 @@ title: "Ben Solo"
 aliases:
   - "Kylo Ren"
 source: "https://starwars.fandom.com/wiki/Ben_Solo"
-revision: 15906259
-archived: 2026-12-21
+revision: 15913429
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chandrilans]]"
@@ -2633,6 +2633,7 @@ In *The Last Jedi*, Kylo Ren is briefly featured shirtless in one of his convers
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 

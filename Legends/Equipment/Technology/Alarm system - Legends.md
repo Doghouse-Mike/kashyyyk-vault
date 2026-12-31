@@ -4,8 +4,8 @@ aliases:
   - "Alarm system/Legends"
   - "Alarm"
 source: "https://starwars.fandom.com/wiki/Alarm_system/Legends"
-revision: 15755675
-archived: 2026-12-02
+revision: 15913981
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Technology]]"
@@ -28,6 +28,7 @@ Networks of [[Sensor beacon - Legends|sensor beacons]] were set up as a type of 
 
    "[[The Starfighter Trap]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - [[Star Wars (1977) 3|*Star Wars* (1977) 3]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld|Star Wars: A Long Time Ago... Volume 1: Doomworld]]* and [[Star Wars - Episode IV — A New Hope (hardcover)|*Star Wars: Episode IV — A New Hope*]])
 - *[[Winner Lose All]]*
 - *[[Battle for the Golden Sun]]*
@@ -56,4 +57,4 @@ Networks of [[Sensor beacon - Legends|sensor beacons]] were set up as a type of 
 [^CCG-2]: [[Star Wars Customizable Card Game|*Star Wars* Customizable Card Game]] — *[[Premiere Limited]]* Card: [2X-3KPR (Tooex)](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/2x3kpr.gif) ([backup link](https://web.archive.org/web/20210825220756/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Light/large/2x3kpr.gif))
 
 - Related categories:
-- Alarm systems
+- [[Category - Alarm systems|Alarm systems]]

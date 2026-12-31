@@ -29,7 +29,7 @@ In other languages
 - [[Category - Hutt starship classes|Category:Hutt starship classes]]
 - [[HF-2]]
 - [[Hutt floater]]
-- [[LO-KD57]]
+- [[LO-KD57 sail barge]]
 - [[Luxury-class sail barge]]
 - [[Nimbus Rider 2000]]
 - [[Pongeeta-class speeder]]

@@ -9,8 +9,8 @@ aliases:
   - "IM-series medical droid"
   - "Med Droid IM-6"
 source: "https://starwars.fandom.com/wiki/IM-6_Battlefield_Medical_Droid/Legends"
-revision: 15368914
-archived: 2026-12-02
+revision: 15913010
+archived: 2026-12-31
 categories:
   - "[[Category - Cybot Galactica products]]"
   - "[[Category - Droid models of the Galactic Republic]]"

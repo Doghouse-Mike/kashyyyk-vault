@@ -1,8 +1,8 @@
 ---
 title: "Training droid"
 source: "https://starwars.fandom.com/wiki/Training_droid"
-revision: 15721500
-archived: 2026-12-03
+revision: 15913892
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Class four droid models]]"
@@ -81,6 +81,9 @@ Training droids are used to advance character levels in the [[Canon|canon]] [[St
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
 - *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Duel of Destiny]]"
 - *[[LEGO Star Wars - Han Solo's Adventures|LEGO Star Wars: Han Solo's Adventures]]*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[Luke's First Test]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[All I Want For Life Day]]"
 - *[[LEGO STAR WARS - Celebrate the Season|LEGO STAR WARS: Celebrate the Season]]* — "[[Wrapping Up The Falcon]]" (As ornament)
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
@@ -148,5 +151,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
 
 - Related categories:
-- Training droid models
-- Training droids
+- [[Category - Training droid models|Training droid models]]
+- [[Category - Training droids|Training droids]]

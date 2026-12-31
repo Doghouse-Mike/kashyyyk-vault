@@ -3,12 +3,12 @@ title: "First Brigade"
 aliases:
   - "Restuss Brigade"
 source: "https://starwars.fandom.com/wiki/First_Brigade"
-revision: 15800578
-archived: 2026-12-02
+revision: 15913114
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Law enforcement agencies]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
 kind: "Organizations"
 tags:

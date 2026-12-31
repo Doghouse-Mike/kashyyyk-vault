@@ -1,8 +1,8 @@
 ---
 title: "Sail barge"
 source: "https://starwars.fandom.com/wiki/Sail_barge"
-revision: 15818596
-archived: 2026-12-03
+revision: 15913846
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft types]]"
@@ -34,7 +34,7 @@ tags:
 > ―[[EV-9D9]] to [[R2-D2]]
 >
 
-**Sail barges** were a class of large atmospheric transport. The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] owned[^ROTJ-3] a modified [[LO-KD57]] sail barge,[^Rebel-Files-5] the *[[Khetanna]]*, manufactured by [[Ubrikkian Industries]],[^Ultimate-1] which he used to travel to the [[Great Pit of Carkoon]].[^ROTJ-3]
+**Sail barges** were a class of large atmospheric transport. The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] owned[^ROTJ-3] a modified [[LO-KD57 sail barge|LO-KD57]] sail barge,[^Rebel-Files-5] the *[[Khetanna]]*, manufactured by [[Ubrikkian Industries]],[^Ultimate-1] which he used to travel to the [[Great Pit of Carkoon]].[^ROTJ-3]
 
 The [[Warbird gang]] of [[Pirate|pirates]] used a sail barge called the *[[Galleon]]*, built from the wrecks of various old vehicles from the [[Galactic Empire]], as their headquarters.[^The-Doza-Dilemma-4]
 
@@ -75,5 +75,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Yelkenli_mavna)
 
 - Related categories:
-- Sail barge models
-- Sail barges
+- [[Category - Sail barge models|Sail barge models]]
+- [[Category - Sail barges|Sail barges]]

@@ -1,8 +1,8 @@
 ---
 title: "Zenith"
 source: "https://starwars.fandom.com/wiki/Zenith"
-revision: 15887961
-archived: 2026-12-21
+revision: 15913947
+archived: 2026-12-31
 categories:
   - "[[Category - Balmorran resistance members]]"
   - "[[Category - Freedom fighters]]"
@@ -35,7 +35,7 @@ tags:
 > | Eye color | [[Color - Legends\|Violet]] |
 > | Skin color | Yellow |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Balmorran resistance]]<br>• [[Galactic Republic - Legends\|Galactic Republic]] |
+> | Affiliation(s) | • [[Balmorran resistance]]<br>• [[Galactic Republic - Legends\|Galactic Republic]]<br>• [[Alemawa'ran's resistance]][^A-Stone-That-Sings-2] |
 
 > "*More meddling in my affairs. This is beyond tiresome, 'Zenith'.*"
 >
@@ -60,7 +60,7 @@ Zenith would later run in the election for the leader of the opposition to [[Tai
 
 Zenith fighting on Balmorra
 
-Years later in [[3626 BBY]][^Date2-3], following the [[Eternal Empire conquest|Zakuulan Conquests]], the rise and fall of the [[Eternal Alliance]], the start of the [[Third Galactic War|third Galactic War]], and the creation of [[Task Force Nova]], [[Lana Beniko]] informed the [[Alliance Commander]] of a shipment of [[Turbolaser - Legends|turbolasers]] being produced on Balmorra that were to be shipped to a Republic base on [[Corellia - Legends|Corellia]]. However, the Empire had found out about the shipment, and intended to ambush it. Beniko suggested that the Alliance contact Zenith, who had been at odds with the Empire for years, and work with him to ensure that the shipment made its way to Corellia undeterred.[^Conflicting-Priorities-4]
+Years later in [[3626 BBY]][^Date2-4], following the [[Eternal Empire conquest|Zakuulan Conquests]], the rise and fall of the [[Eternal Alliance]], the start of the [[Third Galactic War|third Galactic War]], and the creation of [[Task Force Nova]], [[Lana Beniko]] informed the [[Alliance Commander]] of a shipment of [[Turbolaser - Legends|turbolasers]] being produced on Balmorra that were to be shipped to a Republic base on [[Corellia - Legends|Corellia]]. However, the Empire had found out about the shipment, and intended to ambush it. Beniko suggested that the Alliance contact Zenith, who had been at odds with the Empire for years, and work with him to ensure that the shipment made its way to Corellia undeterred.[^Conflicting-Priorities-5]
 
 Assumption ends here.
 
@@ -70,7 +70,7 @@ He is a companion to the [[Jedi Consular]]. He resides on [[Balmorra - Legends|B
 
 He is voiced by [[Troy Baker]], who also voiced SIS agent [[Theron Shan]] in [[Star Wars - The Old Republic - Shadow of Revan|*Shadow of Revan*]], [[Star Wars - The Old Republic - Knights of the Fallen Empire|*Knights of the Fallen Empire*]] and [[Star Wars - The Old Republic - Knights of the Eternal Throne|*Knights of the Eternal Throne*]].
 
-In game update 6.2.1 for [[Star Wars - The Old Republic - Onslaught|*Onslaught*]], Lana Beniko discusses a shipment of turbolasers being produced on Balmorra for a Republic base on Corellia with the player. If the player character is an Imperial, the conversation is slightly different than how it is for Republic players. Instead of Lana suggesting bringing Zenith in to help protect the shipment, she suggests tricking Zenith into believing that the shipment is actually intended for the Empire, thus setting him upon it.[^Conflicting-Priorities-4]
+In game update 6.2.1 for [[Star Wars - The Old Republic - Onslaught|*Onslaught*]], Lana Beniko discusses a shipment of turbolasers being produced on Balmorra for a Republic base on Corellia with the player. If the player character is an Imperial, the conversation is slightly different than how it is for Republic players. Instead of Lana suggesting bringing Zenith in to help protect the shipment, she suggests tricking Zenith into believing that the shipment is actually intended for the Empire, thus setting him upon it.[^Conflicting-Priorities-5]
 
 ## Appearances
 
@@ -101,9 +101,10 @@ In game update 6.2.1 for [[Star Wars - The Old Republic - Onslaught|*Onslaught*]
 ## Notes and references
 
 [^Encyclopedia-1]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
-[^TOR-2]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
-[^Date2-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)), Game Update 6.1 takes place at the very beginning of [[3626 BBY]], and the next Game Update occurs within a couple of [[Standard week - Legends|weeks]]. Therefore, the events of Game Update 6.2: Echoes of Vengeance take place within the first two weeks of 3626 [[Galactic Standard Calendar|BBY]].
-[^Conflicting-Priorities-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Mission: "Conflicting Priorities" on Odessen
+[^A-Stone-That-Sings-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "A Stone That Sings" on [[Ryloth - Legends|Ryloth]]
+[^TOR-3]: *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+[^Date2-4]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Forums: Dear Story Team, What Year Are We Currently In?](https://www.swtor.com/community/showthread.php?p=9852711#edit9852711) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?p=9852711#edit9852711)), Game Update 6.1 takes place at the very beginning of [[3626 BBY]], and the next Game Update occurs within a couple of [[Standard week - Legends|weeks]]. Therefore, the events of Game Update 6.2: Echoes of Vengeance take place within the first two weeks of 3626 [[Galactic Standard Calendar|BBY]].
+[^Conflicting-Priorities-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* — Mission: "Conflicting Priorities" on Odessen
 
 In other languages
 

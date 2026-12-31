@@ -16,8 +16,9 @@ This is a category for [[Starship|starships]] used by the [[Adelphi Rangers]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3)
+## Pages in this category (4)
 
 - [[Carson Teva's X-wing]]
 - [[Red Jammer]]
 - [[Unidentified New Republic U-wing]]
+- [[Ward's X-wing]]

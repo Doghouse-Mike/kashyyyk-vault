@@ -3,9 +3,10 @@ title: "Strike force Alpha"
 aliases:
   - "Strike Force Alpha"
 source: "https://starwars.fandom.com/wiki/Strike_force_Alpha"
-revision: 15532224
-archived: 2026-12-03
+revision: 15913139
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Imperial military units]]"
   - "[[Category - Legends articles]]"
 affiliation:

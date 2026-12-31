@@ -3,8 +3,8 @@ title: "Reputation (Boba Fett)"
 aliases:
   - "Reputation (Tara Sim)"
 source: "https://starwars.fandom.com/wiki/Reputation_(Boba_Fett)"
-revision: 15741832
-archived: 2026-12-03
+revision: 15913835
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -85,7 +85,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]] (In flashback(s))   - [[Jabba the Hutt's dais]] (In flashback(s)) - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]] |
+| - [[Hoversled]] (In flashback(s))   - [[Jabba the Hutt's dais]] (In flashback(s)) - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]] |
 | --- |
 
 Weapons and technology

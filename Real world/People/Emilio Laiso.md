@@ -1,8 +1,8 @@
 ---
 title: "Emilio Laiso"
 source: "https://starwars.fandom.com/wiki/Emilio_Laiso"
-revision: 14434340
-archived: 2026-12-02
+revision: 15914127
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book inkers]]"
   - "[[Category - Comic book pencillers]]"
@@ -34,4 +34,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Emilio_Laiso)
+- [français](https://starwars.fandom.com/fr/wiki/Emilio_Laiso)
 - [polski](https://www.ossus.pl/biblioteka/Emilio_Laiso)

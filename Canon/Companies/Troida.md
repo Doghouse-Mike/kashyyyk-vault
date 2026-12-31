@@ -1,11 +1,11 @@
 ---
 title: "Troida"
 source: "https://starwars.fandom.com/wiki/Troida"
-revision: 15911622
-archived: 2026-12-29
+revision: 15912987
+archived: 2026-12-31
 categories:
+  - "[[Category - Arms manufacturing companies]]"
   - "[[Category - Canon articles]]"
-  - "[[Category - Companies]]"
 counterpart: "[[Troida Corporation]]"
 continuity: "Canon"
 kind: "Companies"
@@ -20,7 +20,7 @@ tags:
 > | **Organizational information** | |
 > | Major product(s) | [[LT998 Armor Incinerator\|LT998 armor incinerator]][^Smugglers-Guide-1] |
 
-**Troida** was a entity that manufactured the [[LT998 Armor Incinerator|LT998 armor incinerator]].[^Smugglers-Guide-1]
+**Troida** was the entity that manufactured the [[LT998 Armor Incinerator|LT998 armor incinerator]].[^Smugglers-Guide-1]
 
 ## Behind the scenes
 

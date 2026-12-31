@@ -5,8 +5,8 @@ aliases:
   - "Dawn raids on Endor"
   - "Evacuation of Endor"
 source: "https://starwars.fandom.com/wiki/Battle_of_Endor"
-revision: 15912502
-archived: 2026-12-29
+revision: 15913258
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 4 ABY]]"
   - "[[Category - Battles of Endor]]"

@@ -1,8 +1,8 @@
 ---
 title: "Naka Iit"
 source: "https://starwars.fandom.com/wiki/Naka_Iit"
-revision: 15619248
-archived: 2026-12-02
+revision: 15913857
+archived: 2026-12-31
 categories:
   - "[[Category - Blarina]]"
   - "[[Category - Canon articles]]"
@@ -121,6 +121,9 @@ Unlike the novel, the game then depicts Iit and Dameron's arrival at Blowback To
 ### Non-canon appearances
 
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]* (First pictured)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]] (Mentioned only)
 
 ## Sources
 

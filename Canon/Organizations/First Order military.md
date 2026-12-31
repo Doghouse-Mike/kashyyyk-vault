@@ -3,8 +3,8 @@ title: "First Order military"
 aliases:
   - "First Order Military"
 source: "https://starwars.fandom.com/wiki/First_Order_military"
-revision: 15880944
-archived: 2026-12-02
+revision: 15912978
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order military]]"
@@ -56,14 +56,14 @@ Organized into formal military structures with established command hierarchies b
 > ―Beaumont Kin, The Rise and Fall of the Galactic Empire
 >
 
-![The forces of the First Order came from the Imperial Military that fled into the Unknown Regions as part of the Contingency.|250](https://static.wikia.nocookie.net/starwars/images/3/34/DarkInk-DisciplesoftheEmpire.png/revision/latest/scale-to-width-down/800)
+![The forces of the First Order were forged the remnants of the fallen Galactic Empire.|250](https://static.wikia.nocookie.net/starwars/images/3/34/DarkInk-DisciplesoftheEmpire.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The forces of the First Order came from the Imperial Military that fled into the Unknown Regions as part of the Contingency.
+> The forces of the First Order were forged the remnants of the fallen Galactic Empire.
 
-The forces of the First Order came from the Imperial Military that fled into the Unknown Regions as part of the Contingency.
+The forces of the First Order were forged the remnants of the fallen Galactic Empire.
 
-Over the years following the [[Battle of Jakku|defeat]] of the [[Galactic Empire]], former [[Officer|officers]], [[Noble|nobles]], [[Scientist|technologists]] founded the [[First Order]], located in the far corners of the [[Unknown Regions]],[^Before-the-Awakening-5] and began rapidly rearming—intending to eventually reclaim [[The galaxy|the galaxy]] from the [[New Republic]]—in clear violation of the [[Galactic Concordance]] and Republic laws.[^TFA-Visual-Dictionary-1] Keeping its build up secret within the Unknown Regions,[^POV-220-11] military bases and [[Shipyard|shipyards]] were constructed in those regions to churn out some of the technologically superior weapons and [[Starfighter|starfighters]] utilized by the military, with many of the Old Empire's greatest secrets falling into the hands of the First Order.[^TFA-Visual-Dictionary-1]
+Over the years following the [[Battle of Jakku|fall]] of the [[Galactic Empire]], former [[Officer|officers]], [[Noble|nobles]], [[Scientist|technologists]] founded the [[First Order]], located in the far corners of the [[Unknown Regions]],[^Before-the-Awakening-5] and began rapidly rearming—intending to eventually reclaim [[The galaxy|the galaxy]] from the [[New Republic]]—in clear violation of the [[Galactic Concordance]] and Republic laws.[^TFA-Visual-Dictionary-1] Keeping its build up secret within the Unknown Regions,[^POV-220-11] military bases and [[Shipyard|shipyards]] were constructed in those regions to churn out some of the technologically superior weapons and [[Starfighter|starfighters]] utilized by the military, with many of the Old Empire's greatest secrets falling into the hands of the First Order.[^TFA-Visual-Dictionary-1]
 
 To avoid treaty restrictions banning the sale of weaponry to the First Order, galactic arms manufacturers [[BlasTech Industries]] and [[Merr-Sonn Munitions, Inc|Merr-Sonn Munitions, Inc.]] spun off a subsidiary known as the [[Sonn-Blas Corporation]], which manufactured much of the First Order's weaponry within First Order [[Realspace|space]], while [[Sienar-Jaemus Army Systems]] and [[Aratech-Loratus Corporation]] provided spacecraft and vehicles to the Order.[^TFA-Visual-Dictionary-1] As the regime lacked the same resources of the Old Empire, the First Order defined its military focus on mobility and increased firepower per [[Starship|starship]].[^POV-220-11]
 

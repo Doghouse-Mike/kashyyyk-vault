@@ -1,8 +1,8 @@
 ---
 title: "Third Pius Dea Crusade"
 source: "https://starwars.fandom.com/wiki/Third_Pius_Dea_Crusade"
-revision: 15910678
-archived: 2026-12-27
+revision: 15913345
+archived: 2026-12-31
 categories:
   - "[[Category - Conflicts of Hutt Space]]"
   - "[[Category - Conflicts of the Mid Rim]]"
@@ -23,7 +23,7 @@ tags:
 > | Beginning | [[11,939 BBY]][^Guide-to-Warfare-1] |
 > | Place | • [[Sneeve system - Legends\|Sneeve system]] - [[Chalacta system - Legends\|Chalacta system]][^Guide-to-Warfare-1]<br>• [[Cyborrea system - Legends\|Cyborrea system]][^Guide-to-Warfare-1]<br>• [[Nimban system - Legends\|Nimban system]][^Guide-to-Warfare-1] |
 
-The **Third Pius Dea Crusade** was a religious [[Pius Dea Crusades|crusade]] against [[Hutt Space - Legends|Hutt Space]] that was orchestrated by the [[Pius Dea]] [[Humanocentrism|Humanocentric]] cult, which ruled the [[Galactic Republic - Legends|Galactic Republic]] in [[11,939 BBY]]. Under the direction of the Pius Dea, the [[Republic Military - Legends|Republic Military]] invaded [[Hutt - Legends|Hutt]]-controlled [[Realspace - Legends|space]], with forces moving from the Republic's [[Ord Gustald system - Legends|Ord Gustald system]] to the [[Sneeve system - Legends|Sneeve system]] and then to the [[Chalacta system - Legends|Chalacta system]]. Additional Republic forces were launched from the [[Ord Thabl system - Legends|Ord Thabl system]] against the Hutt-controlled [[Cyborrea system - Legends|Cyborrea system]] and another section of Hutt Space. Republic forces also invaded the [[Nimban system - Legends|Nimban system]] from the [[Kwenn system - Legends|Kwenn system]], which the Republic had previously captured from the Hutts during the [[Pius Dea Era]]'s [[First Pius Dea Crusade|first crusade]] in [[11,965 BBY]]. The Third Crusade would be followed nineteen [[Standard year - Legends|years]] later in [[11,920 BBY]] by a [[Fourth Pius Dea Crusade|fourth crusade]] against the Hutts, continuing a trend of religious persecution of non-[[Human - Legends|Humans]].[^Guide-to-Warfare-1]
+The **Third Pius Dea Crusade** was a religious [[Pius Dea Crusades|crusade]] against [[Hutt Space - Legends|Hutt Space]] orchestrated by the [[Pius Dea]] [[Humanocentrism|Humanocentric]] cult, which ruled the [[Galactic Republic - Legends|Galactic Republic]] in [[11,939 BBY]]. Under the direction of the Pius Dea, the [[Republic Military - Legends|Republic Military]] invaded [[Hutt - Legends|Hutt]]-controlled [[Realspace - Legends|space]], with forces moving from the Republic's [[Ord Gustald system - Legends|Ord Gustald system]] to the [[Sneeve system - Legends|Sneeve system]] and then to the [[Chalacta system - Legends|Chalacta system]]. Additional Republic forces were launched from the [[Ord Thabl system - Legends|Ord Thabl system]] against the Hutt-controlled [[Cyborrea system - Legends|Cyborrea system]] and another section of Hutt Space. Republic forces also invaded the [[Nimban system - Legends|Nimban system]] from the [[Kwenn system - Legends|Kwenn system]], which the Republic had previously captured from the Hutts during the [[Pius Dea Era]]'s [[First Pius Dea Crusade|first crusade]] in [[11,965 BBY]]. The Third Crusade was followed nineteen [[Standard year - Legends|years]] later in [[11,920 BBY]] by a [[Fourth Pius Dea Crusade|fourth crusade]] against the Hutts, continuing a trend of religious persecution of non-[[Human - Legends|Humans]].[^Guide-to-Warfare-1]
 
 ## Behind the scenes
 

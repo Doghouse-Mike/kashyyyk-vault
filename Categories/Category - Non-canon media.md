@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (906)
+## Pages in this category (908)
 
 - [['The Last Jedi' 360 Experience|"The Last Jedi" 360 Experience]]
 - [[25 Years]]
@@ -530,6 +530,7 @@ In other languages
 - [[Lop & Ochō]]
 - [[Lop & Ochō (manga)]]
 - [[Lost on Tatooine]]
+- [[Luke's First Test]]
 - [[Making Rogue One - A Star Wars Story - A Behind-the-scenes Photo Journal|Making Rogue One: A Star Wars Story: A Behind-the-scenes Photo Journal]]
 - [[Mandoween]]
 - [[Maul's Mayhem]]
@@ -764,6 +765,7 @@ In other languages
 - [[The Embersteel Blade]]
 - [[The Emperor's New Cloaks]]
 - [[The Empire Attacks]]
+- [[The Escape of BB-8]]
 - [[The Falcon Gambit!]]
 - [[The First Jedi]]
 - [[The First Order Flyers]]

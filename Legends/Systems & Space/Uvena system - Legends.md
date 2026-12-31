@@ -6,8 +6,8 @@ aliases:
   - "Uvena II"
   - "Uvena star system"
 source: "https://starwars.fandom.com/wiki/Uvena_system/Legends"
-revision: 15868545
-archived: 2026-12-03
+revision: 15913051
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square M-18]]"
@@ -41,10 +41,10 @@ tags:
 > | Grid square | M-18[^Atlas-1] |
 > | Orbiting bodies | • [[Uvena III]]<br>• [[Uvena Prime - Legends\|Uvena Prime]] |
 > | **Societal information** | |
-> | Native species | [[Shistavanen - Legends\|Shistavanen]] |
+> | Native species | [[Shistavanen - Legends\|Shistavanen]][^GG1-3] |
 > | Language | [[Shistavanen (language)\|Shistavanen]] |
 
-The **Uvena system** was a [[Star system - Legends|star system]] located in the [[Seswenna sector - Legends|Seswenna sector]], and the home system of the [[Shistavanen - Legends|Shistavanens]], containing the [[Planet - Legends|planets]] of [[Uvena Prime - Legends|Uvena Prime]] and [[Uvena III]].[^MedStar-I-3]
+The **Uvena system** was a [[Star system - Legends|star system]][^GG1-3] located in the [[Seswenna sector - Legends|Seswenna sector]], containing the [[Planet - Legends|planets]] of [[Uvena Prime - Legends|Uvena Prime]] and [[Uvena III]]. It was the home system of the [[Shistavanen - Legends|Shistavanens]], who exclusively ruled their group of planets.[^GG1-3]
 
 ## Appearances
 
@@ -90,7 +90,7 @@ The **Uvena system** was a [[Star system - Legends|star system]] located in the 
 
 [^Atlas-1]: *[[The Essential Atlas]]*
 [^SWR-2]: [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]]
-[^MedStar-I-3]: *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]*
+[^GG1-3]: *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]*
 
 In other languages
 

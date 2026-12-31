@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (460)
+## Pages in this category (461)
 
 - [[Ag'Tra]]
 - [[Agatha]]
@@ -321,6 +321,7 @@ In other languages
 - [[Rodas Borgin's father]]
 - [[Rodin Hlian Verpalion]]
 - [[Ronnan Tyla Vedij]]
+- [[Rook Kast]]
 - [[Roric V`lia]]
 - [[Rovan Tresario]]
 - [[Royal Octans]]

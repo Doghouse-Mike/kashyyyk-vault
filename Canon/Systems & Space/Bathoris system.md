@@ -1,8 +1,8 @@
 ---
 title: "Bathoris system"
 source: "https://starwars.fandom.com/wiki/Bathoris_system"
-revision: 15702136
-archived: 2026-12-02
+revision: 15913662
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Star systems in the Inner Rim]]"
@@ -44,4 +44,4 @@ The **Bathoris system** was an [[Outer Rim Territories]][^Pathfinders-3-1] [[Sta
 [^The-Gilded-Cage-2]: "[[The Gilded Cage]]" — *[[Dark Legends]]*
 [^Pathfinders-2-3]: [[The High Republic Adventures – Pathfinders 2|*The High Republic Adventures – Pathfinders* 2]]
 [^Appendix-4]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
-[^Date-5]: The events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-5]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the [[Star Wars comic books|comic book]] miniseries must occur around [[362 BBY]].

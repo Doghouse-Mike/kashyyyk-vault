@@ -1,8 +1,8 @@
 ---
 title: "Onyx Cinder"
 source: "https://starwars.fandom.com/wiki/Onyx_Cinder"
-revision: 15880751
-archived: 2026-12-02
+revision: 15913283
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pirate starships]]"
@@ -51,7 +51,7 @@ tags:
 > | Other systems | [[Emergency hull demolition sequencer]][^Astrogation-Problem-4] |
 > | **Usage** | |
 > | Role(s) | [[Transport]][^Lot-to-Learn-5] |
-> | Affiliation | • [[Galactic Republic]] (originally)[^We-re-Gonna-Be-In-So-Much-Trouble-6]<br>• [[Tak Rennod's pirates]][^Lot-to-Learn-5]<br>• [[Silvo's pirates]] (briefly)[^Real-Good-Guys-7]<br>• [[Skeleton Crew]][^Real-Adventure-1] |
+> | Affiliation | • [[Galactic Republic]][^We-re-Gonna-Be-In-So-Much-Trouble-6]<br>• [[Tak Rennod's pirates]][^Lot-to-Learn-5]<br>• [[Silvo's pirates]] (briefly)[^Real-Good-Guys-7]<br>• [[Skeleton Crew]][^Real-Adventure-1] |
 > | Commander(s) | • [[Tak Rennod]][^Real-Adventure-1]<br>• [[Fern]][^Real-Adventure-1]<br>• [[Jod Na Nawood]] (briefly)[^Lot-to-Learn-5] |
 
 > "*This ship is the* Onyx Cinder*. You don't appreciate how incredible this is. Tak Rennod's the most infamous pirate the galaxy's ever known. For years, he roamed the skies, plundering, terrorizing whole star systems. Anything he wanted… he took it. The story goes, he was after the treasure of At Attin aboard the mysterious ship the* Onyx Cinder *when he just… \[blows air sharply\] disappeared. Crew, ship. All.*"

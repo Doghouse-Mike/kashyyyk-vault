@@ -1,8 +1,8 @@
 ---
 title: "Unidentified New Republic commander (Corvette)"
 source: "https://starwars.fandom.com/wiki/Unidentified_New_Republic_commander_(Corvette)"
-revision: 15912722
-archived: 2026-12-29
+revision: 15914153
+archived: 2026-12-31
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "ADGT-1500 engine"
 source: "https://starwars.fandom.com/wiki/ADGT-1500_engine"
-revision: 13810714
-archived: 2026-12-02
+revision: 15912995
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Engines]]"
@@ -35,3 +35,7 @@ The **ADGT-1500 engine** was an [[Engine|engine]] block used on the [[TX-225 Occ
 ## Notes and references
 
 [^SWROVSG-1]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/ADGT-1500%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3)

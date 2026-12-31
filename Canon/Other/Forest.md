@@ -3,8 +3,8 @@ title: "Forest"
 aliases:
   - "Rainforest"
 source: "https://starwars.fandom.com/wiki/Forest"
-revision: 15884847
-archived: 2026-12-02
+revision: 15913877
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Terrestrial biomes]]"
@@ -56,6 +56,9 @@ Forests first appeared as a whole in [[Star Wars - Episode VI Return of the Jedi
 - *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
    "[[Fighter Flight (comic story)|Fighter Flight]]" — [[LEGO Star Wars 96|*LEGO Star Wars* 96]]
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
@@ -105,5 +108,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Orman)
 
 - Related categories:
-- Arboreal astronomical objects
-- Forests and woods
+- [[Category - Arboreal astronomical objects|Arboreal astronomical objects]]
+- [[Category - Forests and woods|Forests and woods]]

@@ -5,8 +5,8 @@ aliases:
   - "Eyegee-Eightyeight"
   - "IG-88"
 source: "https://starwars.fandom.com/wiki/IG-88B"
-revision: 15907886
-archived: 2026-12-25
+revision: 15912846
+archived: 2026-12-31
 categories:
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
   - "[[Category - Canon articles]]"
@@ -555,6 +555,11 @@ Per IG-88's instructions, the player speaks to locals to find a lead on Malakili
 [^RTTW-68]: *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* — "[[Return to the Wheel]]"
 [^LSWTSS-69]: *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]* |
 | --- |
+
+## External links
+
+- [*Star Wars Legion* December 7, 2026 2026 Update Reference (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2026/12/DOC61_1226_DevUpdateCards_12_07_26.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) (**[backup link](https://web.archive.org/web/20261229040911/https://cdn.svc.asmodee.net/production-amgcom/uploads/2026/12/DOC61_1226_DevUpdateCards_12_07_26.pdf)**)
+- [*Star Wars Legion* December 7, 2026 Mercenary Cards (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2026/12/DOC61_MercenaryCards_12_07_26.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) (**[backup link](https://web.archive.org/web/20261229042024/https://cdn.svc.asmodee.net/production-amgcom/uploads/2026/12/DOC61_MercenaryCards_12_07_26.pdf)**)
 
 In other languages
 

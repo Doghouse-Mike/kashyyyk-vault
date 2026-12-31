@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (118)
+## Pages in this category (119)
 
 - [[Admiralty (disambiguation)]]
 - [[Alliance Army Regiment]]
@@ -47,6 +47,7 @@ In other languages
 - [[Category - Imperial Navy lines|Category:Imperial Navy lines]]
 - [[Category - Imperial Navy organizational fleets|Category:Imperial Navy organizational fleets]]
 - [[Category - Imperial Navy squadrons|Category:Imperial Navy squadrons]]
+- [[Category - Kolkpravis organizational military units|Category:Kolkpravis organizational military units]]
 - [[Class-seven retrieval team]]
 - [[Cluster (military unit)]]
 - [[Cluster (Yuuzhan Vong)]]

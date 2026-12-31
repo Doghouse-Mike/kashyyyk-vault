@@ -9,8 +9,8 @@ aliases:
   - "Kay-Tuesso"
   - "Kaytoo Esso"
 source: "https://starwars.fandom.com/wiki/K-2SO"
-revision: 15899977
-archived: 2026-12-21
+revision: 15913268
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Intelligence members]]"
   - "[[Category - Canon articles]]"
@@ -343,6 +343,7 @@ Gilroy later admitted that he was aware of the story told in the *Cassian & K-2S
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [[LEGO Kids Memory Game]]
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 - [A Giant Chewbacca Joins the Fight in New *LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past* Trailer](https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250815151735/https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-trailer))

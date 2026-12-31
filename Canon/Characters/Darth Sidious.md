@@ -19,8 +19,8 @@ aliases:
   - "Sidious"
   - "Supreme Chancellor Palpatine"
 source: "https://starwars.fandom.com/wiki/Darth_Sidious"
-revision: 15912796
-archived: 2026-12-29
+revision: 15913434
+archived: 2026-12-31
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Blind individuals]]"
@@ -2480,6 +2480,7 @@ Following a [[Skirmish on Shantipole|skirmish]] on Shantipole, Rowan convinces M
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure|LEGO Star Wars: Build Your Own Adventure]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - [[LEGO Star Wars 69|*LEGO Star Wars* 69]] (Free Gift)
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [LEGO Star Wars Summer Vacation | Official Trailer | Disney+](https://www.youtube.com/watch?v=RZnXjJqJp8g) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220621140442/https://www.youtube.com/watch?v=RZnXjJqJp8g)) ([Posted on StarWars.com](https://web.archive.org/web/20220621162626/https://www.starwars.com/video/official-trailer-lego-star-wars-summer-vacation))

@@ -4,8 +4,8 @@ aliases:
   - "Tales from Wild Space: The Blue Brothers"
   - "The Blue Brothers"
 source: "https://starwars.fandom.com/wiki/Tales_from_Wild_Space:_The_Blue_Brothers"
-revision: 15581101
-archived: 2026-12-03
+revision: 15913782
+archived: 2026-12-31
 categories:
   - "[[Category - 2018 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -79,7 +79,7 @@ Organisms
 
 Droid models
 
-| - [[Architect droid]] (Head only)   - [[Mark IV architect droid]] (Head only) - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[R1-series astromech droid]] (In flashback(s))   - [[R2-series astromech droid]] (In flashback(s))   - [[R4 astromech droid]] (In flashback(s)) - [[Power droid]] (In flashback(s))   - [[GNK-series power droid]] (In flashback(s)) - [[Probe droid]] (As a monster droid)   - [[Viper probe droid]] (As a monster droid) - [[Protocol droid]] (In flashback(s))   - [[3PO-series protocol droid]] (In flashback(s)) |
+| - [[Architect droid]] (Head only)   - [[Mark IV architect droid]] (Head only) - [[Astromech droid]]   - [[BB-series astromech droid]]   - [[R1-series astromech droid]] (In flashback(s))   - [[R2-series astromech droid]] (In flashback(s))   - [[R4-series astromech droid\|R4 astromech droid]] (In flashback(s)) - [[Power droid]] (In flashback(s))   - [[GNK-series power droid]] (In flashback(s)) - [[Probe droid]] (As a monster droid)   - [[Viper probe droid]] (As a monster droid) - [[Protocol droid]] (In flashback(s))   - [[3PO-series protocol droid]] (In flashback(s)) |
 | --- |
 
 Locations
@@ -99,7 +99,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]] (In flashback(s))   - [[Landspeeder]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Starship]]   - [[Scout ship]]     - *[[Star Herald]]* |
+| - [[Repulsorcraft]] (In flashback(s))   - [[Landspeeder]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57 sail barge]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Starship]]   - [[Scout ship]]     - *[[Star Herald]]* |
 | --- |
 
 Weapons and technology

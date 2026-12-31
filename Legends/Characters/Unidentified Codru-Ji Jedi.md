@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Codru-Ji Jedi"
 source: "https://starwars.fandom.com/wiki/Unidentified_Codru-Ji_Jedi"
-revision: 15911611
-archived: 2026-12-29
+revision: 15913560
+archived: 2026-12-31
 categories:
   - "[[Category - Codru-Ji]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -28,7 +28,7 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[New Jedi Order]][^Legacy-Era-1] |
 
-A [[Codru-Ji]] **Jedi** with fair skin and [[Color - Legends|brown]] [[Hair - Legends|hair]] served the [[New Jedi Order]].[^Legacy-Era-1] At some point after [[19 ABY - Legends|19 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] was cornered by a [[BL-39 interrogator droid]] while wielding a white-bladed [[Shoto lightsaber - Legends|lightsaber shoto]] in each of their two upper [[Limb - Legends|hands]]. During the encounter, they wore brown [[Jedi apparel - Legends|Jedi robes]] and brown [[Boot - Legends|boots]]. As a [[Jedi training - Legends|trained]] Jedi, the Codru-Ji indiviudal was [[Force-sensitive - Legends|force sensitive]].[^Legacy-Era-1]
+A [[Codru-Ji]] **Jedi** with fair skin and [[Color - Legends|brown]] [[Hair - Legends|hair]] served the [[New Jedi Order]].[^Legacy-Era-1] At some point after [[19 ABY - Legends|19 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] was cornered by a [[BL-39 interrogator droid]] while wielding a white-bladed [[Shoto lightsaber - Legends|lightsaber shoto]] in each of their two upper [[Limb - Legends|hands]]. During the encounter, they wore brown [[Jedi apparel - Legends|Jedi robes]] and brown [[Boot - Legends|boots]]. As a [[Jedi training - Legends|trained]] Jedi, the Codru-Ji indiviudal was [[Force-sensitive - Legends|Force-sensitive]].[^Legacy-Era-1]
 
 ## Behind the scenes
 

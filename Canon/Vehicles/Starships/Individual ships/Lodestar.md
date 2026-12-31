@@ -1,8 +1,8 @@
 ---
 title: "Lodestar"
 source: "https://starwars.fandom.com/wiki/Lodestar"
-revision: 15447688
-archived: 2026-12-02
+revision: 15912920
+archived: 2026-12-31
 categories:
   - "[[Category - Acclamator-class assault ships]]"
   - "[[Category - Canon articles]]"
@@ -26,7 +26,7 @@ roles:
 navy:
   - "[[Republic Navy]]"
   - "[[New Republic Defense Fleet]]"
-destroyed: "c. 5 ABY, Cerberon system"
+destroyed: "5 ABY, Cerberon system"
 commanders:
   - "[[Hera Syndulla]]"
   - "[[Giginivek]]"
@@ -46,7 +46,7 @@ tags:
 > | Complement | • [[X-wing starfighter\|X-wing starfighters]][^Alphabet-Squadron-1]<br>• [[BTL Y-wing starfighter\|BTL Y-wing starfighters]][^Alphabet-Squadron-1]<br>• 1 [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighter]][^Alphabet-Squadron-1]<br>• 1 [[RZ-1 A-wing interceptor]][^Alphabet-Squadron-1]<br>• 1 [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support craft]][^Alphabet-Squadron-1] |
 > | **Usage** | |
 > | Role(s) | [[Flagship]][^Alphabet-Squadron-1] |
-> | Destroyed | c. [[5 ABY]],[^5-ABY-2] [[Cerberon system]][^Shadow-Fall-3] |
+> | Destroyed | [[5 ABY]],[^5-ABY-2] [[Cerberon system]][^Shadow-Fall-3] |
 > | Affiliation | • [[Galactic Republic]][^Alphabet-Squadron-1]<br>• [[New Republic]][^Alphabet-Squadron-1] |
 > | Navy | • [[Republic Navy\|Galactic Republic Navy]][^Alphabet-Squadron-1]<br>• [[New Republic Defense Fleet]][^Alphabet-Squadron-1] |
 > | Fleet | [[Barma Battle Group]][^Alphabet-Squadron-1] |
@@ -87,10 +87,10 @@ The *Lodestar* later took part in defending [[Troithe]] during the [[204th Imper
 ## Notes and references
 
 [^Alphabet-Squadron-1]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]]
-[^5-ABY-2]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[[Before the Awakening]]* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* to [[5 ABY]].
 [^Shadow-Fall-3]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
 [^Squadrons-4]: *[[Star Wars - Squadrons|Star Wars: Squadrons]]*
 [^Timelines-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 
 - Related categories:
-- Lodestar locations
+- [[Category - Lodestar locations|Lodestar locations]]

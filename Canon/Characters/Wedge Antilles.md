@@ -6,8 +6,8 @@ aliases:
   - "Wedge"
   - "Wedginald Antilles"
 source: "https://starwars.fandom.com/wiki/Wedge_Antilles"
-revision: 15896656
-archived: 2026-12-21
+revision: 15913222
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Starfighter Corps commanders]]"
   - "[[Category - Antilles family]]"
@@ -621,6 +621,7 @@ For the [[2016]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars St
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [SWCE 2023: *Star Wars: Visions* Volume 2 Trailer, Key Art, and Cast Revealed](https://www.starwars.com/news/swce-2023-star-wars-visions) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230410140738/https://www.starwars.com/news/swce-2023-star-wars-visions))
 - [Meet the Visionaries: Magdalena Osinska on the Personal Story of "I Am Your Mother"](https://www.starwars.com/news/star-wars-visions-i-am-your-mother-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230519162040/https://www.starwars.com/news/star-wars-visions-i-am-your-mother-interview))
 - [*Visions* Revisited: 5 Highlights from "I Am Your Mother"](https://www.starwars.com/news/star-wars-visions-highlights-i-am-your-mother) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230522153029/https://www.starwars.com/news/star-wars-visions-highlights-i-am-your-mother))

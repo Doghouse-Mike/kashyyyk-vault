@@ -3,8 +3,8 @@ title: "Musmuris Reetgeet"
 aliases:
   - "Reetgeet"
 source: "https://starwars.fandom.com/wiki/Musmuris_Reetgeet"
-revision: 15045643
-archived: 2026-12-02
+revision: 15913003
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Military members]]"
   - "[[Category - Canon articles]]"
@@ -37,7 +37,7 @@ Reetgeet's fellow [[Squad|squad]] members were former Imperial personnel. Reetge
 
 ## Personality and traits
 
-As a Ranat, Musmuris Reetgeet had small infrared eyes, large incisors, and sharp teeth. Reetgeet joined the Rebel Alliance and the New Republic but also encountered prejudice there and was sidelined until the Battle of Jakku. Reetgeet used their sharp sense of smell to make their way through the Immobilizer 418 cruiser *Glaciate* and disable the ship's reactor governor, allowing the New Republic to capture the vessel. Reetgeet had hopes of becoming a captain.[^On-the-Front-Lines-1]
+As a Ranat, Musmuris Reetgeet had small infrared [[Eye|eyes]], large [[Tooth|incisors]], and sharp teeth. Reetgeet joined the Rebel Alliance and the New Republic but also encountered prejudice there, and was sidelined until the Battle of Jakku. Reetgeet used their sharp sense of smell to make their way through the Immobilizer 418 cruiser *Glaciate* and disable the ship's reactor governor, allowing the New Republic to capture the vessel. Reetgeet had hopes of becoming a captain.[^On-the-Front-Lines-1]
 
 ## Behind the scenes
 

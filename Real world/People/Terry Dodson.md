@@ -1,8 +1,8 @@
 ---
 title: "Terry Dodson"
 source: "https://starwars.fandom.com/wiki/Terry_Dodson"
-revision: 15877936
-archived: 2026-12-03
+revision: 15914150
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -74,5 +74,6 @@ Dodson frequently collaborates with inker [[Rachel Dodson]], his wife. They are 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Terry_Dodson)
+- [français](https://starwars.fandom.com/fr/wiki/Terry_Dodson)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%89%E3%83%83%E3%83%89%E3%82%BD%E3%83%B3)
 - [polski](https://www.ossus.pl/biblioteka/Terry_Dodson)

@@ -3,8 +3,8 @@ title: "The Art of Solo: A Star Wars Story"
 aliases:
   - "The Art of Solo: A Star Wars Story"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Solo:_A_Star_Wars_Story"
-revision: 15826746
-archived: 2026-12-03
+revision: 15913780
+archived: 2026-12-31
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon art books]]"
@@ -83,7 +83,7 @@ Droid models
 
 Canon droids
 
-| - [[Astromech droid]]   - [[C1-series astromech droid]]   - [[R2-series astromech droid]]   - [[R4 astromech droid]]   - [[R5 series astromech droid]] - [[Gladiator droid]] - [[Power droid]] - [[Probe droid]]   - [[11-3K viper probe droid]] - [[Protocol droid]] |
+| - [[Astromech droid]]   - [[C1-series astromech droid]]   - [[R2-series astromech droid]]   - [[R4-series astromech droid\|R4 astromech droid]]   - [[R5 series astromech droid]] - [[Gladiator droid]] - [[Power droid]] - [[Probe droid]]   - [[11-3K viper probe droid]] - [[Protocol droid]] |
 | --- |
 
 Events
@@ -123,7 +123,7 @@ Vehicles and vessels
 
 Canon vehicles
 
-| - [[Death Star]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Sandcrawler]] - [[Speeder]]   - [[Airspeeder]]     - [[T-16 skyhopper]]     - [[V-4X-D ski speeder]]   - [[Landspeeder]]     - [[A-A4B truckspeeder]]     - [[M-68 landspeeder]]     - [[Rey's speeder]]   - [[Skyblade-330]]   - [[Speeder bike]]     - [[C-PH patrol speeder bike]] - [[Starship]]   - [[Corvette]]     - [[CR90 corvette]]   - [[Cruiser]]     - [[Cantwell-class Arrestor Cruiser\|*Cantwell*-class Arrestor Cruiser]]   - [[Freighter]]     - [[YT-series]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Gunship]]     - [[Braha'tok-class gunship\|*Braha'tok*-class gunship]] (Picture only)   - [[Shuttle]]     - [[Abecederian line]]       - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]         - *[[Tydirium]]*     - [[Upsilon-class command shuttle\|*Upsilon*-class command shuttle]]       - [[Kylo Ren's command shuttle]]   - [[Star Destroyer]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Starfighter]]     - [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighter]]     - [[BTL Y-wing starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[TIE - rb heavy starfighter\|TIE/rb heavy starfighter]]     - [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support craft]]     - [[X-wing starfighter]]   - [[Y-45 armored transport hauler]]   - [[Yacht]]     - [[Nau'ur-class yacht\|*Nau'ur*-class yacht]]       - *[[First Light]]* - [[Train]]   - [[20-T Railcrawler conveyex transport]] - [[Walker]]   - [[All Terrain Armored Transport]]   - [[All Terrain Defense Turret]]   - [[All Terrain Scout Transport]] |
+| - [[Death Star]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Sandcrawler]] - [[Speeder]]   - [[Airspeeder]]     - [[T-16 skyhopper]]     - [[V-4X-D ski speeder]]   - [[Landspeeder]]     - [[A-A4B truckspeeder]]     - [[M-68 landspeeder]]     - [[Rey's speeder]]   - [[Skyblade-330]]   - [[Speeder bike]]     - [[C-PH patrol speeder bike]] - [[Starship]]   - [[Corvette]]     - [[CR90 corvette]]   - [[Cruiser]]     - [[Cantwell-class Arrestor Cruiser\|*Cantwell*-class Arrestor Cruiser]]   - [[Freighter]]     - [[YT-series]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Gunship]]     - [[Braha'tok-class gunship\|*Braha'tok*-class gunship]] (Picture only)   - [[Shuttle]]     - [[Abecederian line]]       - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]         - *[[Tydirium]]*     - [[Upsilon-class command shuttle\|*Upsilon*-class command shuttle]]       - [[Kylo Ren's command shuttle]]   - [[Star Destroyer]]     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]]   - [[Starfighter]]     - [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighter]]     - [[BTL Y-wing starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]       - [[TIE - rb heavy starfighter\|TIE/rb heavy starfighter]]     - [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support craft]]     - [[X-wing starfighter]]   - [[Y-45 armored transport hauler]]   - [[Yacht]]     - [[Nau'ur-class yacht\|*Nau'ur*-class yacht]]       - *[[First Light]]* - [[Train]]   - [[20-T Railcrawler conveyex transport]] - [[Walker]]   - [[All Terrain Armored Transport]]   - [[All Terrain Defense Turret]]   - [[All Terrain Scout Transport]] |
 | --- |
 
 Weapons and technology

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,906)
+## Pages in this category (2,907)
 
 - [['Chip' Magnet|"Chip" Magnet]]
 - [['Honky Tonk' Gonk|"Honky Tonk" Gonk]]
@@ -1026,4 +1026,4 @@ In other languages
 - [[Howie (tauntaun)]]
 - [[Hsskhor]]
 
-*…and 1,906 more — see this note's backlinks.*
+*…and 1,907 more — see this note's backlinks.*

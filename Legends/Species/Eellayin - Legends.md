@@ -3,8 +3,8 @@ title: "Eellayin/Legends"
 aliases:
   - "Eellayin/Legends"
 source: "https://starwars.fandom.com/wiki/Eellayin/Legends"
-revision: 14984488
-archived: 2026-12-02
+revision: 15913722
+archived: 2026-12-31
 categories:
   - "[[Category - Extinct sentient species]]"
   - "[[Category - Legends articles]]"
@@ -26,13 +26,13 @@ tags:
 > | **Biological classification** | |
 > | Designation | [[Sentience - Legends\|Sentient]] |
 > | **Sociocultural characteristics** | |
-> | Point of origin | [[Polis Massa - Legends\|Polis Massa]] |
+> | Point of origin | [[Polis Massa - Legends\|Polis Massa]][^db-1] |
 
 The **Eellayin** were an ancient [[Species - Legends|species]] from the [[Planet - Legends|planet]] [[Polis Massa - Legends|Polis Massa]] before it was destroyed in a mysterious cataclysm, leaving an [[Asteroid field - Legends|asteroid belt]] behind and the Ellayin all but extinct.
 
 ## History
 
-The few details about the Eellayin or the disaster that destroyed their homeworld caused them to vanish from most known history.[^db-1]
+The Eellayin lived on [[Polis Massa - Legends|Polis Massa]] until a [[Polis Massa cataclysm|cataclysm]] destroyed their homeworld and wiped then out.[^db-1]
 
 Circa [[519 BBY - Legends|519 BBY]], long after their homeworld was destroyed, another species from the [[Subterrel sector - Legends|Subterrel sector]] investigated the remains of Polis Massa. These people, the [[Kallidahin - Legends|Kallidahin]], became so strongly associated with the archaeological investigation of Polis Massa that they became known as Polis Massans. The Polis Massans' main concern was uncovering what connection they may have had with the ancient Eellayin.[^db-1]
 

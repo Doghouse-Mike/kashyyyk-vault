@@ -1,10 +1,12 @@
 ---
 title: "Luggabeast Munitioneer"
 source: "https://starwars.fandom.com/wiki/Luggabeast_Munitioneer"
-revision: 15713310
-archived: 2026-12-02
+revision: 15912975
+archived: 2026-12-31
 categories:
+  - "[[Category - Alliance to Restore the Republic military units]]"
   - "[[Category - Canon articles]]"
+  - "[[Category - Imperial military units]]"
   - "[[Category - Mercenary units]]"
   - "[[Category - Outer Rim Territories organizations]]"
 affiliation:

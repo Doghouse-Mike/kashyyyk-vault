@@ -5,8 +5,8 @@ aliases:
   - "Dass"
   - "Jennir"
 source: "https://starwars.fandom.com/wiki/Dass_Jennir"
-revision: 15764300
-archived: 2026-12-02
+revision: 15913162
+archived: 2026-12-31
 categories:
   - "[[Category - Confederacy military personnel]]"
   - "[[Category - Humans]]"
@@ -360,6 +360,8 @@ Dass Jennir was created by [[Randy Stradley]], under the pen name Welles Hartley
 
 An early concept for Dark Times saw Dass Jennir with short hair, a decision that artist Doug Wheatley discarded at the last moment.[^PtN3-8] Later, during the *Blue Harvest* story arc, this design was reused, with Jennir having shorter hair and a beard.[^DHPBH2-3] Jennir has proved quite popular among fans, with many likening his physical appearance to that of [Legolas](https://en.wikipedia.org/wiki/Legolas), a character from [*The Lord of the Rings*](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_film_trilogy),[^Letters2-28] though Doug Wheatley has stated that this resemblance is not intentional.[^Wheatley-29] Through his appearances, Jennir became a popular character in the *[[Star Wars]]* fandom.[^German66-30]
 
+*Star Wars* creator [[George Lucas]] also evidently liked the comics character and when he sold [[Lucasfilm]] to [[The Walt Disney Company]] in [[2012]] he included Dass Jennir as part of short suggestions for potential *Star Wars* spin-off films.[^Celeb-31]
+
 ## Appearances
 
 | - [[Republic 79\|*Republic* 79]] (First appearance) - [[Republic 80\|*Republic* 80]] - [[Dark Times 1\|*Dark Times* 1]] - [[Dark Times 2\|*Dark Times* 2]] - [[Dark Times 3\|*Dark Times* 3]] - [[Dark Times 4\|*Dark Times* 4]] - [[Dark Times 5\|*Dark Times* 5]] - [[Dark Times 7\|*Dark Times* 7]] (Mentioned only) - [[Dark Times - Blue Harvest, Part 1\|*Dark Times: Blue Harvest*, Part 1]] - [[Dark Times - Blue Harvest, Part 2\|*Dark Times: Blue Harvest*, Part 2]] - [[Dark Times 13\|*Dark Times* 13]] - [[Dark Times 14\|*Dark Times* 14]] - [[Dark Times 15\|*Dark Times* 15]] - [[Dark Times 16\|*Dark Times* 16]] - [[Dark Times 17\|*Dark Times* 17]] - [[Dark Times—Out of the Wilderness 1\|*Dark Times—Out of the Wilderness* 1]] - [[Dark Times—Out of the Wilderness 2\|*Dark Times—Out of the Wilderness* 2]] - [[Dark Times—Out of the Wilderness 3\|*Dark Times—Out of the Wilderness* 3]] - [[Dark Times—Out of the Wilderness 4\|*Dark Times—Out of the Wilderness* 4]] - [[Dark Times—Out of the Wilderness 5\|*Dark Times—Out of the Wilderness* 5]] - [[Dark Times—Fire Carrier 1\|*Dark Times—Fire Carrier* 1]] (Mentioned only) - [[Dark Times—Fire Carrier 3\|*Dark Times—Fire Carrier* 3]] (Mentioned only) - [[Dark Times—A Spark Remains 1\|*Dark Times—A Spark Remains* 1]] - [[Dark Times—A Spark Remains 2\|*Dark Times—A Spark Remains* 2]] - [[Dark Times—A Spark Remains 3\|*Dark Times—A Spark Remains* 3]] - [[Dark Times—A Spark Remains 4\|*Dark Times—A Spark Remains* 4]] - [[Dark Times—A Spark Remains 5\|*Dark Times—A Spark Remains* 5]] |
@@ -398,6 +400,7 @@ An early concept for Dark Times saw Dass Jennir with short hair, a decision that
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 160|*Star Wars Insider* 160]]
+- *[[Star Wars - A Celebration|Star Wars: A Celebration]]*
 
 ## Notes and references
 
@@ -431,6 +434,7 @@ An early concept for Dark Times saw Dass Jennir with short hair, a decision that
 [^Letters2-28]: Various fan mail sent to Dark Horse and printed in issues of [[Star Wars - Dark Times - The Path to Nowhere|*Dark Times: The Path to Nowhere*]]
 [^Wheatley-29]: [New Comic Series: Dark Times!!!](http://boards.theforce.net/posts/24320350) (post by [[Douglas Wheatley|DougWheatley]]) on the [[Jedi Council Forums]]' Literature board ([[July 7]], [[2006]]) ([backup link](https://web.archive.org/web/20170723225432/http://boards.theforce.net/threads/new-comic-series-dark-times.24318968/page-2))
 [^German66-30]: "[[Database|Order 66]]" — [[Star Wars - Das offizielle Magazin 66|*Star Wars - Das offizielle Magazin* 66]]
+[^Celeb-31]: [Star Wars A Celebration](https://www.dk.com/products/9780241838532-star-wars-a-celebration) on [[Dorling Kindersley]]'s [official website](https://www.dk.com/) ([backup link](https://web.archive.org/web/https://www.dk.com/products/9780241838532-star-wars-a-celebration)  **not verified!** (products/9780241838532-star-wars-a-celebration))
 
 In other languages
 

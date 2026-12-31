@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,064)
+## Pages in this category (1,065)
 
 - [[Abdi-Badawzi]]
 - [[Adi'son]]
@@ -1032,4 +1032,4 @@ In other languages
 - [[Valdos Dofine]]
 - [[Valland]]
 
-*…and 64 more — see this note's backlinks.*
+*…and 65 more — see this note's backlinks.*

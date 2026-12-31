@@ -1,8 +1,8 @@
 ---
 title: "Termadus"
 source: "https://starwars.fandom.com/wiki/Termadus"
-revision: 15772454
-archived: 2026-12-03
+revision: 15913046
+archived: 2026-12-31
 categories:
   - "[[Category - Binary stars]]"
   - "[[Category - Cularin system locations]]"
@@ -36,6 +36,10 @@ tags:
 > | Class | [[White dwarf - Legends\|White dwarf]] / [[Binary star system - Legends\|Binary star]] |
 
 **Termadus** was the [[White dwarf - Legends|white dwarf]] companion to the main sequence star [[Morasil]] in the [[Cularin system - Legends|Cularin system]]. Termadus was a much younger star than its counterpart. A gaseous haze arose between the two due to Termadus drawing gases from Morasil's corona. Termadus, Morasil, and their haze gave off a combined light equivalent to a single bright star. Together, the two stars also created a much bigger [[Hyperspace - Legends|hyperspace]] shadow than their individual profiles would call for.
+
+## Appearances
+
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Indirect mention only)
 
 ## Sources
 

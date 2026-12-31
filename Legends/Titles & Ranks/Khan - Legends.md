@@ -3,10 +3,9 @@ title: "Khan/Legends"
 aliases:
   - "Khan/Legends"
 source: "https://starwars.fandom.com/wiki/Khan/Legends"
-revision: 15509758
-archived: 2026-12-02
+revision: 15913089
+archived: 2026-12-31
 categories:
-  - "[[Category - Kaleesh culture]]"
   - "[[Category - Kolkpravis ranks]]"
   - "[[Category - Legends articles]]"
 counterpart: "[[Khan]]"

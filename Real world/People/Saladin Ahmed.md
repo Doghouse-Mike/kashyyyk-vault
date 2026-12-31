@@ -1,8 +1,8 @@
 ---
 title: "Saladin Ahmed"
 source: "https://starwars.fandom.com/wiki/Saladin_Ahmed"
-revision: 15830818
-archived: 2026-12-03
+revision: 15914181
+archived: 2026-12-31
 categories:
   - "[[Category - Short story authors]]"
 kind: "People"
@@ -50,5 +50,6 @@ tags:
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Saladin_Ahmed)
+- [français](https://starwars.fandom.com/fr/wiki/Saladin_Ahmed)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B5%E3%83%A9%E3%83%87%E3%82%A3%E3%83%B3%E3%83%BB%E3%82%A2%E3%83%95%E3%83%A1%E3%83%89)
 - [Türkçe](https://starwarsturkiye.com/wiki/Saladin_Ahmed)

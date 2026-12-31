@@ -1,8 +1,8 @@
 ---
 title: "L'Arche d'Alliance"
 source: "https://starwars.fandom.com/wiki/L'Arche_d'Alliance"
-revision: 14755728
-archived: 2026-12-02
+revision: 15913561
+archived: 2026-12-31
 categories:
   - "[[Category - 1988 miscellaneous releases]]"
   - "[[Category - Dragon Radieux adventures]]"
@@ -88,4 +88,4 @@ Miscellanea
 
 ## Notes and references
 
-[^Dragon-Radieux-17-1]: "**L'Arche d'Alliance**" — [[Dragon Radieux 17|*Dragon Radieux* 17]] ([[List of unlicensed sources|Unlicensed]])
+[^Dragon-Radieux-17-1]: "**L'Arche d'Alliance**" — [[Dragon Radieux 17|*Dragon Radieux* 17]]

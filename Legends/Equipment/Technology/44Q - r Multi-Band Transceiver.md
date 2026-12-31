@@ -3,8 +3,8 @@ title: "44Q/r Multi-Band Transceiver"
 aliases:
   - "44Q/r Multi-Band Transceiver"
 source: "https://starwars.fandom.com/wiki/44Q/r_Multi-Band_Transceiver"
-revision: 14063509
-archived: 2026-12-02
+revision: 15913313
+archived: 2026-12-31
 categories:
   - "[[Category - Fabritech products]]"
   - "[[Category - Legends articles]]"
@@ -36,6 +36,7 @@ The **44Q/r Multi-Band Transceiver** was a model of [[Subspace transceiver - Leg
 ## Sources
 
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (First mentioned)
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 ## Notes and references
 

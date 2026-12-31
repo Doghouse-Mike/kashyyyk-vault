@@ -1,8 +1,8 @@
 ---
 title: "Takara"
 source: "https://starwars.fandom.com/wiki/Takara"
-revision: 15904708
-archived: 2026-12-21
+revision: 15913693
+archived: 2026-12-31
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -33,7 +33,7 @@ tags:
 
 Takara's cliffside headquarters
 
-In [[10 ABY - Legends|10 ABY]],[^Date-5] Takara stole [[Global Communications Transponder|surveillance equipment]] from Ka'Pa to spy on his rival's [[Ka'Pa's criminal empire|operations]]. The [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] agreed to [[Mission to negotiate supplies from Ka'Pa the Hutt|retrieve]] it for Ka'Pa if he opened a supply line with the [[New Republic - Legends|New Republic]]. On Katraasii, Jade fought Takara's men and chased Mar from a [[Unidentified Katraasii cantina|cantina]] across the [[Spaceport - Legends|spaceport]], eventually cornering Takara's [[Lieutenant - Legends|lieutenant]]—or so she thought. Mar's crew surrounded and [[Stun blaster - Legends|stunned]] her, delivering Jade to Takara for interrogation. However, upon awakening, Jade escaped her [[Prison - Legends|dungeon cell]]. She fought through Takara's guards and [[Rancor - Legends|rancor]], grabbed the device, and fled Takara's stronghold with Ka'Pa's [[Agent - Legends|agents]].[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^Date-5] Takara stole [[Global Communications Transponder|surveillance equipment]] from Ka'Pa to spy on his rival's [[Ka'Pa's criminal empire|operations]]. The [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] agreed to [[Mission to negotiate supplies from Ka'Pa the Hutt|retrieve]] it for Ka'Pa if he opened a supply line with the [[New Republic - Legends|New Republic]]. On Katraasii, Jade fought Takara's men and chased Mar from a [[Unidentified cantina 1 (Katraasii)|cantina]] across the [[Spaceport - Legends|spaceport]], eventually cornering Takara's [[Lieutenant - Legends|lieutenant]]—or so she thought. Mar's crew surrounded and [[Stun blaster - Legends|stunned]] her, delivering Jade to Takara for interrogation. However, upon awakening, Jade escaped her [[Prison - Legends|dungeon cell]]. She fought through Takara's guards and [[Rancor - Legends|rancor]], grabbed the device, and fled Takara's stronghold with Ka'Pa's [[Agent - Legends|agents]].[^MOTS-1]
 
 ## Behind the scenes
 

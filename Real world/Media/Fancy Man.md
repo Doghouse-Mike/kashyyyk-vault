@@ -1,8 +1,8 @@
 ---
 title: "Fancy Man"
 source: "https://starwars.fandom.com/wiki/Fancy_Man"
-revision: 15889315
-archived: 2026-12-21
+revision: 15913822
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -83,7 +83,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]] (In flashback(s))   - [[Speeder truck\|Hovertruck]] (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Landspeeder]] (In flashback(s))     - Speeder trike (First appearance) (In flashback(s))     - [[Speeder truck]] (In flashback(s))     - Double-decker Speeder bus (First appearance) (In flashback(s)) - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]] (Mentioned only)   - [[Transport]] (Mentioned only) (In flashback(s))   - [[Yacht]] (Mentioned only) - [[Swoop]] |
+| - [[Repulsorcraft]] (In flashback(s))   - [[Speeder truck\|Hovertruck]] (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Landspeeder]] (In flashback(s))     - Speeder trike (First appearance) (In flashback(s))     - [[Speeder truck]] (In flashback(s))     - Double-decker Speeder bus (First appearance) (In flashback(s)) - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]] (Mentioned only)   - [[Transport]] (Mentioned only) (In flashback(s))   - [[Yacht]] (Mentioned only) - [[Swoop]] |
 | --- |
 
 Weapons and technology

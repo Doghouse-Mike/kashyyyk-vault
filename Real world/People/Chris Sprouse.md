@@ -1,8 +1,8 @@
 ---
 title: "Chris Sprouse"
 source: "https://starwars.fandom.com/wiki/Chris_Sprouse"
-revision: 15165925
-archived: 2026-12-02
+revision: 15914120
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -47,5 +47,6 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Chris_Sprouse)
+- [français](https://starwars.fandom.com/fr/wiki/Chris_Sprouse)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%9E%E1%83%A0%E1%83%90%E1%83%A3%E1%83%96%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%B9%E3%83%97%E3%83%A9%E3%82%A6%E3%82%B9)

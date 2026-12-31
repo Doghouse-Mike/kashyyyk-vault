@@ -1,15 +1,16 @@
 ---
 title: "Katraasii Spaceport"
 source: "https://starwars.fandom.com/wiki/Katraasii_Spaceport"
-revision: 15802405
-archived: 2026-12-02
+revision: 15913712
+archived: 2026-12-31
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"
 points_of_interest:
   - "[[Katraasii Droid Ballet Studio]]"
   - "[[Abron Mar]]"
-  - "[[Unidentified Katraasii cantina]]"
+  - "[[Unidentified cantina 1 (Katraasii)]]"
+  - "[[Unidentified cantina 2 (Katraasii)]]"
 population:
   - "Humans"
   - "Ugnaughts"
@@ -31,7 +32,7 @@ tags:
 > |---|---|
 > | **Location information** | |
 > | Celestial body | [[Katraasii]][^MOTS-1] |
-> | Points of interest | • [[Katraasii Droid Ballet Studio]][^MOTS-1]<br>• [[Abron Mar]]'s favorite [[Unidentified Katraasii cantina\|cantina]][^MOTS-1] |
+> | Points of interest | • [[Katraasii Droid Ballet Studio]][^MOTS-1]<br>• [[Abron Mar]]'s favorite [[Unidentified cantina 1 (Katraasii)\|cantina]][^MOTS-1]<br>• A [[Unidentified cantina 2 (Katraasii)\|cantina]][^MOTS-1] |
 > | **Societal information** | |
 > | Population | • [[Human - Legends\|Humans]][^MOTS-1]<br>• [[Ugnaught - Legends\|Ugnaughts]][^MOTS-1]<br>• [[Gran - Legends\|Gran]][^MOTS-1]<br>• [[Trandoshan - Legends\|Trandoshans]][^MOTS-1]<br>• [[Weequay - Legends\|Weequay]][^MOTS-1] |
 > | Affiliation | • [[Takara's organization]][^MOTS-1]<br>• [[Dark Empire]][^MOTS-1] |
@@ -43,7 +44,7 @@ tags:
 
 **Katraasii Spaceport** was a [[Spaceport - Legends|spaceport]], located on the [[Planet - Legends|planet]] [[Katraasii]].[^MOTS-1]
 
-During the [[New Republic - Legends|New Republic]] era,[^TNEC-2] Katraasii Spaceport was known for its [[Pirate - Legends|pirate]] activity and frequented by criminals like [[Abron Mar]]. The city featured at least three [[Cantina - Legends|cantinas]], including Mar's [[Unidentified Katraasii cantina|favorite]], market places, and multiple [[Hangar - Legends|ship docks]]. A burgeoning art scene developed on the world through [[Ugnaught - Legends|ugnaught]] theater and an exclusive [[Katraasii Droid Ballet Studio|droid ballet studio]].
+During the [[New Republic - Legends|New Republic]] era,[^TNEC-2] Katraasii Spaceport was known for its [[Pirate - Legends|pirate]] activity and frequented by criminals like [[Abron Mar]]. The city featured at least three [[Cantina - Legends|cantinas]], including Mar's [[Unidentified cantina 1 (Katraasii)|favorite]], market places, and multiple [[Hangar - Legends|ship docks]]. A burgeoning art scene developed on the world through [[Ugnaught - Legends|ugnaught]] theater and an exclusive [[Katraasii Droid Ballet Studio|droid ballet studio]].
 
 In [[10 ABY - Legends|10 ABY]],[^TNEC-2] [[Mara Jade Skywalker|Mara Jade]] went there to look for Mar while seeking [[Takara]], but fell into a trap by [[Takara's organization|Takara's men]] with help from the local [[Dark Empire|Imperial]] [[Stormtrooper - Legends|stormtroopers]].[^MOTS-1]
 

@@ -4,8 +4,8 @@ aliases:
   - "Hindasar system/Legends"
   - "Hindsaar system"
 source: "https://starwars.fandom.com/wiki/Hindasar_system/Legends"
-revision: 15103778
-archived: 2026-12-02
+revision: 15913486
+archived: 2026-12-31
 categories:
   - "[[Category - Corpheli sector locations]]"
   - "[[Category - Legends articles]]"
@@ -30,26 +30,26 @@ tags:
 > | | |
 > |---|---|
 > | **Astrographical information** | |
-> | Region | • [[Expansion Region - Legends\|Expansion Region]][^EAOC-1]<br>• [[Northern Dependencies - Legends\|Northern Dependencies]][^Region-2] |
-> | Sector | [[Corpheli sector - Legends\|Corpheli sector]][^EAOC-1] |
-> | Grid square | M-8[^EAOC-1] |
-> | Orbiting bodies | [[Hindasar]][^SWTSE-3] |
+> | Region | • [[Expansion Region - Legends\|Expansion Region]][^TEA-1]<br>• [[Northern Dependencies - Legends\|Northern Dependencies]][^Region-2] |
+> | Sector | [[Corpheli sector - Legends\|Corpheli sector]][^EAOC-3] |
+> | Grid square | M-8[^TEA-1] |
+> | Orbiting bodies | [[Hindasar]][^SWTSE-4] |
+> | **Societal information** | |
+> | Socio-cultural group(s) | Hindasarian[^SWFF51-5] |
 
-The **Hindasar system** was a [[Star system - Legends|star system]] in the [[Expansion Region - Legends|Expansion Region]].[^TMTSB-4]
+The **Hindasar system** was a [[Star system - Legends|star system]][^GG1-6] in the [[Expansion Region - Legends|Expansion Region]].[^TEA-1]
 
 ## History
 
-Hindasar became a temporary hiding place for the notorious Doctor [[Cornelius Evazan - Legends|Cornelius Evazan]] after he escaped a prison on [[Delrian - Legends|Delrian]]. During his stay in the system, Evazan obtained a forged medical license and set up a medical practice as a cover for his grotesque activities.[^TMTSB-4] The victims of his surgeries later banded together to post a bounty on his head.[^DEITDB-5]
+Hindasar became a temporary hiding place for the notorious Doctor [[Cornelius Evazan - Legends|Cornelius Evazan]] after he escaped [[Prison - Legends|prison]] on [[Delrian - Legends|Delrian]]. During his stay in the system, Evazan obtained a forged medical license and set up a medical practice as a personal surgeon, as a cover for his grotesque activities. Known as "the doctor", he carried out private practice advertized as a "[[Droid - Legends|droid]]-less" surgery, and charged exorbitant fees to irreparably scar or even kill patients during procedures.[^GG1-6] Once aware of his atrocities, the Hindasarian authorities closed down his practice and arrested him, and the families[^SWFF51-5] of his surgical victims banded together to post a bounty on his head.[^DEITDB-7] However, Evazan proved to be a master of disguise, and escaped Hindasar.[^SWFF51-5]
 
 ## Behind the scenes
 
-Hindasar is one the "twelve systems" where Dr. Evazan has a death sentence, as he mentions to [[Luke Skywalker - Legends|Luke Skywalker]] in [[Chalmun's Spaceport Cantina - Legends|Chalmun's Spaceport Cantina]].
-
-In *[[The Essential Guide to Characters]]*, it is spelled **Hindsaar**.[^The-Essential-Guide-to-Characters-6]
+In *[[The Essential Guide to Characters]]*, the system is spelled "Hindsaar".[^The-Essential-Guide-to-Characters-8]
 
 ## Sources
 
-- *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]*
+- *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]* (First mentioned)
 - *[[The Movie Trilogy Sourcebook]]*
 - [[Galaxy Guide 1 - A New Hope (Second Edition)|*Galaxy Guide 1: A New Hope*, Second Edition]]
 - *[[The Essential Guide to Characters]]* (as Hindsaar system)
@@ -64,12 +64,14 @@ In *[[The Essential Guide to Characters]]*, it is spelled **Hindsaar**.[^The-Ess
 
 ## Notes and references
 
-[^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^TEA-1]: *[[The Essential Atlas]]*
 [^Region-2]: The Client States and Miscellaneous Regions map in *[[The Essential Atlas]]* places the portions of the [[Expansion Region - Legends|Expansion Region]] that fall in grid square M-8 in the [[Northern Dependencies - Legends|Northern Dependencies]].
-[^SWTSE-3]: *[[Star Wars Trilogy Sourcebook, Special Edition]]*
-[^TMTSB-4]: *[[The Movie Trilogy Sourcebook]]*
-[^DEITDB-5]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Evazan, Doctor](https://web.archive.org/web/20110825024929/http://starwars.com/databank/character/doctorevazan/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/doctorevazan/index.html) is defunct)
-[^The-Essential-Guide-to-Characters-6]: *[[The Essential Guide to Characters]]*
+[^EAOC-3]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^SWTSE-4]: *[[Star Wars Trilogy Sourcebook, Special Edition]]*
+[^SWFF51-5]: [[The Official Star Wars Fact File 51|*The Official Star Wars Fact File* 51]] CAN 11-14: Mos Eisley Cantina Characters
+[^GG1-6]: *[[Galaxy Guide 1 - A New Hope|Galaxy Guide 1: A New Hope]]*
+[^DEITDB-7]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Evazan, Doctor](https://web.archive.org/web/20110825024929/http://starwars.com/databank/character/doctorevazan/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/doctorevazan/index.html) is defunct)
+[^The-Essential-Guide-to-Characters-8]: *[[The Essential Guide to Characters]]*
 
 In other languages
 

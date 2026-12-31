@@ -5,8 +5,8 @@ aliases:
   - "Vibro dagger"
   - "Vibro-dagger"
 source: "https://starwars.fandom.com/wiki/Vibrodagger/Legends"
-revision: 15896585
-archived: 2026-12-21
+revision: 15914015
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Vibroknives]]"
@@ -69,6 +69,7 @@ During the [[New Jedi Order era (2)|New Jedi Order era]], the [[SD-X-series stea
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)
 
    "[[Reckonings]]" — [[Star Wars Gamer 7|*Star Wars Gamer* 7]]

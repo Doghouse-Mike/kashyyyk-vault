@@ -1,8 +1,8 @@
 ---
 title: "Enforcer (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Enforcer_(disambiguation)"
-revision: 15363298
-archived: 2026-12-02
+revision: 15913990
+archived: 2026-12-31
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -48,6 +48,7 @@ A Guavian Enforcer carrying a micro grenade launcher
 - **[[48-caliber Enforcer pistol|Enforcer]]**, a model of projectile pistol.
 - **[[K5 Enforcer Droid]]**
 - **[[Bogga's enforcer gang]]**, a group affiliated with [[Bogga|Bogga the Hutt]].
+- **[[Vuren Firith's enforcers]]**, a group formed by [[Vuren Firith]].
 
 ---
 

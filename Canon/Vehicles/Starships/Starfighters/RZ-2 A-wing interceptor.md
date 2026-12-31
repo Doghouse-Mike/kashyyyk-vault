@@ -5,8 +5,8 @@ aliases:
   - "RZ-2 A-wing starfighter"
   - "Resistance A-wing"
 source: "https://starwars.fandom.com/wiki/RZ-2_A-wing_interceptor"
-revision: 15818545
-archived: 2026-12-02
+revision: 15913872
+archived: 2026-12-31
 categories:
   - "[[Category - A-wing starfighter models]]"
   - "[[Category - Canon articles]]"
@@ -156,6 +156,9 @@ The first footage of the RZ-2 A-wing was shown in the [[Star Wars - Episode VIII
 
 ### Non-canon appearances
 
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[[The Escape of BB-8]]" — [[LEGO Star Wars 40|*LEGO Star Wars* 40]]
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Bumps and Scratches]]" — [[LEGO Star Wars 73|*LEGO Star Wars* 73]]

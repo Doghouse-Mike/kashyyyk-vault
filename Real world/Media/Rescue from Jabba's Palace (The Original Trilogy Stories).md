@@ -3,8 +3,8 @@ title: "Rescue from Jabba's Palace (The Original Trilogy Stories)"
 aliases:
   - "Rescue from Jabba's Palace (short story)"
 source: "https://starwars.fandom.com/wiki/Rescue_from_Jabba's_Palace_(The_Original_Trilogy_Stories)"
-revision: 15909899
-archived: 2026-12-27
+revision: 15913802
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -85,7 +85,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Hoversled]]     - [[Jabba the Hutt's dais]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]] |
+| - [[Repulsorcraft]]   - [[Hoversled]]     - [[Jabba the Hutt's dais]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]] |
 | --- |
 
 Weapons and technology

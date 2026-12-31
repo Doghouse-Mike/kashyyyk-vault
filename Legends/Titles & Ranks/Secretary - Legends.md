@@ -3,8 +3,8 @@ title: "Secretary/Legends"
 aliases:
   - "Secretary/Legends"
 source: "https://starwars.fandom.com/wiki/Secretary/Legends"
-revision: 14989367
-archived: 2026-12-03
+revision: 15913964
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"
@@ -21,6 +21,7 @@ A **secretary** was an occupation. [[Governor-General - Legends|Governor-General
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Tests of the Godking]]" — *[[Star Wars Campaign Pack]]* (reprinted in *[[Classic Campaigns]]*) (First mentioned)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

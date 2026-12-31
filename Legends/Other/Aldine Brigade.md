@@ -1,13 +1,12 @@
 ---
 title: "Aldine Brigade"
 source: "https://starwars.fandom.com/wiki/Aldine_Brigade"
-revision: 10861335
-archived: 2026-12-02
+revision: 15913110
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
-kind: "Organizations"
 tags:
   - fandom/starwars
 ---

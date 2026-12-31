@@ -3,8 +3,8 @@ title: "July 15"
 aliases:
   - "Jul 15"
 source: "https://starwars.fandom.com/wiki/July_15"
-revision: 15911332
-archived: 2026-12-29
+revision: 15913137
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

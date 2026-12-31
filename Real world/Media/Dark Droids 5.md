@@ -1,8 +1,8 @@
 ---
 title: "Dark Droids 5"
 source: "https://starwars.fandom.com/wiki/Dark_Droids_5"
-revision: 15804311
-archived: 2026-12-02
+revision: 15913832
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -150,7 +150,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starship]]   - *[[Acquisitor]]*   - [[IG-88's starship]]   - [[Passenger liner]]     - [[Unidentified passenger liner]]   - [[Scourge 01\|*Scourge* 01]]   - [[Shuttle]]     - [[Abecederian line]]       - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]] |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starship]]   - *[[Acquisitor]]*   - [[IG-88's starship]]   - [[Passenger liner]]     - [[Unidentified passenger liner]]   - [[Scourge 01\|*Scourge* 01]]   - [[Shuttle]]     - [[Abecederian line]]       - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]] |
 | --- |
 
 Weapons and technology

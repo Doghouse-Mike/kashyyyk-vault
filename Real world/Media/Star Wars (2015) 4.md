@@ -3,8 +3,8 @@ title: "Star Wars (2015) 4"
 aliases:
   - "Star Wars 4: Skywalker Strikes, Part IV"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(2015)_4"
-revision: 15592211
-archived: 2026-12-03
+revision: 15913771
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"
@@ -161,7 +161,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Bomber]] - [[Repulsorcraft]]   - [[Speeder]]     - [[Imperial combat speeder]] - [[Space station]] (Indirect mention only)   - [[Battle station]] (Indirect mention only)     - [[Death Star]] (Mentioned only)       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]] (Mentioned only) - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - [[Frigate]]     - [[Hospital ship]]       - [[EF76 Nebulon-B escort frigate]]   - [[Star Destroyer]] (Mentioned only)     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]] (Mentioned only)   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]]     - [[BTL Y-wing starfighter\|Y-wing starfighter]]       - [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] | - [[Transport]]   - [[Troop transport]]     - [[K79-S80 Imperial Troop Transport]] - [[Walker]] (Mentioned only)   - [[All Terrain Armored Transport]] (Mentioned only) |
+| - [[Bomber]] - [[Repulsorcraft]]   - [[Speeder]]     - [[Imperial combat speeder]] - [[Space station]] (Indirect mention only)   - [[Battle station]] (Indirect mention only)     - [[Death Star]] (Mentioned only)       - [[DS-1 Orbital Battle Station\|DS-1 Death Star Mobile Battle Station]] (Mentioned only) - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starship]]   - [[Freighter]]     - [[Light freighter]]       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*   - [[Frigate]]     - [[Hospital ship]]       - [[EF76 Nebulon-B escort frigate]]   - [[Star Destroyer]] (Mentioned only)     - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]] (Mentioned only)   - [[Starfighter]]     - [[TIE series\|TIE fighter series]]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]]     - [[X-wing starfighter]]       - [[T-65B X-wing starfighter]]         - [[Red Five (T-65B X-wing starfighter)\|*Red Five*]]     - [[BTL Y-wing starfighter\|Y-wing starfighter]]       - [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bomber]] | - [[Transport]]   - [[Troop transport]]     - [[K79-S80 Imperial Troop Transport]] - [[Walker]] (Mentioned only)   - [[All Terrain Armored Transport]] (Mentioned only) |
 | --- | --- |
 
 Weapons and technology

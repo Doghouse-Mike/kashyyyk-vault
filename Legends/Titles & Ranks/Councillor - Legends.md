@@ -3,8 +3,8 @@ title: "Councillor/Legends"
 aliases:
   - "Councillor/Legends"
 source: "https://starwars.fandom.com/wiki/Councillor/Legends"
-revision: 15892671
-archived: 2026-12-21
+revision: 15913924
+archived: 2026-12-31
 categories:
   - "[[Category - Government occupations]]"
   - "[[Category - Legends articles]]"
@@ -31,6 +31,7 @@ A **councillor** was an individual who was part of a [[Council (disambiguation)|
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Update]]" — [[Star Wars - The Clone Wars Comic 6.53|*Star Wars: The Clone Wars Comic* 6.53]]
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

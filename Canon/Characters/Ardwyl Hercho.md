@@ -1,8 +1,8 @@
 ---
 title: "Ardwyl Hercho"
 source: "https://starwars.fandom.com/wiki/Ardwyl_Hercho"
-revision: 15804132
-archived: 2026-12-02
+revision: 15913005
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -51,6 +51,6 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Ardwyl_Hercho)
 - [français](https://starwars.fandom.com/fr/wiki/Ardwyl_Hercho)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%A0%E1%83%93%E1%83%95%E1%83%98%E1%83%9A_%E1%83%B0%E1%83%94%E1%83%A0%E1%83%A9%E1%83%9D)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%A0%E1%83%93%E1%83%95%E1%83%98%E1%83%9A_%E1%83%B0%E1%83%94%E1%83%A0%E1%83%A9%E1%83%9D)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A3%E3%83%AB%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%81%E3%83%A7)
 - [polski](https://www.ossus.pl/biblioteka/Ardwyl_Hercho)

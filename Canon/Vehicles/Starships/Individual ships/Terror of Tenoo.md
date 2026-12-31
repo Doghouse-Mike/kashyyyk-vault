@@ -1,8 +1,8 @@
 ---
 title: "Terror of Tenoo"
 source: "https://starwars.fandom.com/wiki/Terror_of_Tenoo"
-revision: 15449234
-archived: 2026-12-03
+revision: 15914288
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cruisers]]"
@@ -19,6 +19,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|starship] Terror of Tenoo
+> ![TerrorofTenooYJA|250](https://static.wikia.nocookie.net/starwars/images/b/b2/TerrorofTenooYJA.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |
@@ -31,7 +33,7 @@ The ***Terror of Tenoo*** was a [[Cruiser|cruiser]] operated by the [[Pirate|pir
 
 ## Behind the scenes
 
-The Terror of Tenoo first appeared in the episode "[[The Terror of Tenoo]]" from the [[Young Jedi Adventures Season Two|second season]] of the animated series [[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]].[^Terror-1] The bridge of the ship is modeled by Baptiste Tomorszki.[^2]
+The *Terror of Tenoo* first appeared in the episode "[[The Terror of Tenoo]]" from the [[Young Jedi Adventures Season Two|second season]] of the animated series *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*.[^Terror-1] The bridge of the ship is modeled by Baptiste Tomorszki.[^2]
 
 ## Appearances
 

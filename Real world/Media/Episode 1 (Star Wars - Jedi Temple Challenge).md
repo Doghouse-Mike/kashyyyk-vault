@@ -4,8 +4,8 @@ aliases:
   - "Episode 1 (Star Wars: Jedi Temple Challenge)"
   - "Star Wars: Jedi Temple Challenge - Episode 1"
 source: "https://starwars.fandom.com/wiki/Episode_1_(Star_Wars:_Jedi_Temple_Challenge)"
-revision: 15250762
-archived: 2026-12-02
+revision: 15913800
+archived: 2026-12-31
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Star Wars - Jedi Temple Challenge]]"
@@ -164,7 +164,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]] (Display only)   - [[Podracer]] (Display only)   - [[Sail barge]] (Display only)     - [[LO-KD57]] (Display only) - [[Starship]]   - [[Frigate]]     - [[Pelta-class frigate\|*Pelta*-class frigate]]       - *[[Athylia]]* (First appearance) |
+| - [[Repulsorcraft]] (Display only)   - [[Podracer]] (Display only)   - [[Sail barge]] (Display only)     - [[LO-KD57 sail barge]] (Display only) - [[Starship]]   - [[Frigate]]     - [[Pelta-class frigate\|*Pelta*-class frigate]]       - *[[Athylia]]* (First appearance) |
 | --- |
 
 Weapons and technology

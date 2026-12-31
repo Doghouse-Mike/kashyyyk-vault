@@ -1,8 +1,8 @@
 ---
 title: "Unkar Plutt"
 source: "https://starwars.fandom.com/wiki/Unkar_Plutt"
-revision: 15821886
-archived: 2026-12-03
+revision: 15913301
+archived: 2026-12-31
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Canon articles]]"
@@ -161,6 +161,7 @@ In *The Force Awakens* novelization, Rey refuses Plutt's offer to purchase BB-8,
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure - Galactic Missions|LEGO Star Wars: Build Your Own Adventure: Galactic Missions]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [[LEGO Kids Memory Game]]

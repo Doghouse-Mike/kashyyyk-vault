@@ -1,9 +1,10 @@
 ---
 title: "Serroco Colonial"
 source: "https://starwars.fandom.com/wiki/Serroco_Colonial"
-revision: 15893620
-archived: 2026-12-21
+revision: 15913141
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Ralltiir Corps units]]"
 affiliation:

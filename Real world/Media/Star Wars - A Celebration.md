@@ -2,9 +2,10 @@
 title: "Star Wars: A Celebration"
 aliases:
   - "Star Wars: A Celebration"
+  - "A Celebration"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_A_Celebration"
-revision: 15815329
-archived: 2026-12-03
+revision: 15913135
+archived: 2026-12-31
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -64,6 +65,7 @@ Solicitation cover
 
 ## External links
 
+- [Star Wars A Celebration](https://www.dk.com/products/9780241838532-star-wars-a-celebration) on [[Dorling Kindersley]]'s [official website](https://www.dk.com/) ([backup link](https://web.archive.org/web/https://www.dk.com/products/9780241838532-star-wars-a-celebration)  **not verified!** (products/9780241838532-star-wars-a-celebration))
 - [Star Wars A Celebration](https://www.penguinrandomhouse.com/books/839688/star-wars-a-celebration-by-pablo-hidalgo) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20260819055813/https://www.penguinrandomhouse.com/books/839688/star-wars-a-celebration-by-pablo-hidalgo))
 
 In other languages

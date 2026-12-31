@@ -4,8 +4,8 @@ aliases:
   - "Bajic sector/Legends"
   - "Baji Sector"
 source: "https://starwars.fandom.com/wiki/Bajic_sector/Legends"
-revision: 15912456
-archived: 2026-12-29
+revision: 15913184
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square P-17]]"
@@ -49,6 +49,9 @@ The Bajic sector was also home to the [[Tenloss Syndicate - Legends|Tenloss Crim
 
 ## Appearances
 
+- ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
+
+   "[[Passages]]" — [[Star Wars Adventure Journal 7|*Star Wars Adventure Journal* 7]] (First appearance)
 - *[[Star Wars - Empire at War|Star Wars: Empire at War]]*
 - *[[Star Wars - Empire at War - Forces of Corruption|Star Wars: Empire at War: Forces of Corruption]]*
 - *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
@@ -56,7 +59,7 @@ The Bajic sector was also home to the [[Tenloss Syndicate - Legends|Tenloss Crim
 
    "[[Hunting the Hunters]]" — [[Star Wars Galaxy Magazine 6|*Star Wars Galaxy Magazine* 6]] (Mentioned only)
 - "[[Slave Raid]]" — *[[Shadows of the Empire Planets Guide]]*
-- [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book) (First identified as Baji sector)
+- [[Star Wars - Shadows of the Empire (novel)|*Star Wars: Shadows of the Empire* novel]] (and [[Star Wars - Shadows of the Empire (unabridged audiobook)|unabridged audiobook]]) (First identified as Baji sector)
 - [[Star Wars - Shadows of the Empire (abridged audiobook)|*Star Wars: Shadows of the Empire* abridged audiobook]] (Mentioned only)
 - [[Star Wars - Shadows of the Empire (junior novelization)|*Star Wars: Shadows of the Empire* junior novelization]] (Mentioned only)
 - [[Star Wars - Shadows of the Empire Ertl minicomic|*Star Wars: Shadows of the Empire* Ertl minicomic]]

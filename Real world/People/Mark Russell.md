@@ -1,8 +1,8 @@
 ---
 title: "Mark Russell"
 source: "https://starwars.fandom.com/wiki/Mark_Russell"
-revision: 14644810
-archived: 2026-12-02
+revision: 15914170
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -27,3 +27,7 @@ tags:
 ## Notes and references
 
 [^DM-BW-R-2-1]: [[Darth Maul – Black, White & Red 2|*Darth Maul – Black, White & Red* 2]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Mark_Russell)

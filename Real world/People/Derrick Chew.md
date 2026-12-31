@@ -1,8 +1,8 @@
 ---
 title: "Derrick Chew"
 source: "https://starwars.fandom.com/wiki/Derrick_Chew"
-revision: 15866390
-archived: 2026-12-02
+revision: 15914169
+archived: 2026-12-31
 categories:
   - "[[Category - Card game artists]]"
   - "[[Category - Comic book cover artists]]"
@@ -30,3 +30,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Derrick_Chew)
+- [français](https://starwars.fandom.com/fr/wiki/Derrick_Chew)

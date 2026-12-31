@@ -1,8 +1,8 @@
 ---
 title: "Benjamin Percy"
 source: "https://starwars.fandom.com/wiki/Benjamin_Percy"
-revision: 15751763
-archived: 2026-12-02
+revision: 15914166
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"
@@ -43,3 +43,7 @@ tags:
 [^Release-dates-2]: [First Look at the Haunting *Darth Maul – Black, White & Red* #1](https://www.starwars.com/news/darth-maul-black-white-and-red-1-preview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240320134628/https://www.starwars.com/news/darth-maul-black-white-and-red-1-preview))
 [^Boba-Fett-3]: [Put a Bounty on Marvel's *Star Wars: Boba Fett – Black, White & Red* - Exclusive Reveal](https://www.starwars.com/news/marvel-boba-fett-black-white-and-red-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250617144246/https://www.starwars.com/news/marvel-boba-fett-black-white-and-red-announce))
 [^Gizmodo-4]: [Marvel Is Celebrating 10 Years of 'Rogue One' With Some New Prequel Adventures (Exclusive)](https://gizmodo.com/marvel-rogue-one-10th-anniversary-comics-andor-star-wars-2000724123) by [James Whitbrook](https://gizmodo.com/author/ursus-veritas) on [*Gizmodo*](https://en.wikipedia.org/wiki/Gizmodo) ([[February 19]], [[2026]]) ([backup link](https://web.archive.org/web/20260219203526/https://gizmodo.com/marvel-rogue-one-10th-anniversary-comics-andor-star-wars-2000724123))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Benjamin_Percy)

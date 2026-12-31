@@ -18,8 +18,8 @@ aliases:
   - "The Galactic Empire"
   - "The Imperium"
 source: "https://starwars.fandom.com/wiki/Galactic_Empire"
-revision: 15910110
-archived: 2026-12-27
+revision: 15913651
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Empires]]"

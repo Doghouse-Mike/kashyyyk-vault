@@ -3,8 +3,8 @@ title: "Voyages SF 13"
 aliases:
   - "Voyages 13"
 source: "https://starwars.fandom.com/wiki/Voyages_SF_13"
-revision: 15835195
-archived: 2026-12-03
+revision: 15913586
+archived: 2026-12-31
 categories:
   - "[[Category - 1990 miscellaneous releases]]"
   - "[[Category - Unlicensed media and sources]]"
@@ -27,4 +27,4 @@ tags:
 ## Notes and references
 
 [^Voyages-1]: *[[Voyages SF]]* was published quarterly in [[January]], [[April]], [[July]], and [[October]] of each year.
-[^Twinkle-2]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — ***Voyages SF* 13** (source)
+[^Twinkle-2]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — ***Voyages SF* 13**

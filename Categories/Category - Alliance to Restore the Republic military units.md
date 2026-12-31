@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (115)
+## Pages in this category (116)
 
 - [[121 1]]
 - [[Alabard's Comets]]
@@ -93,6 +93,7 @@ In other languages
 - [[Legion of Alderaan]]
 - [[Lina Graf's crew]]
 - [[Lothal resistance group]]
+- [[Luggabeast Munitioneer]]
 - [[M.A.R. Corps]]
 - [[Mid Rim revolutionaries]]
 - [[Molos army]]

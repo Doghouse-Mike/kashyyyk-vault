@@ -1,8 +1,8 @@
 ---
 title: "Sebulba"
 source: "https://starwars.fandom.com/wiki/Sebulba"
-revision: 15904894
-archived: 2026-12-21
+revision: 15913432
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dugs]]"
@@ -253,6 +253,7 @@ Sebulba later re-appeared in the [[2025]] [[Star Wars video games|video game]] *
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [*LEGO Star Wars: Rebuild the Galaxy*'s Most Outrageous Character Mashups](https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-favorite-mashups) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250923140552/https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-favorite-mashups))
 
 ## Notes and references

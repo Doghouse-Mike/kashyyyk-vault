@@ -3,8 +3,8 @@ title: "October 10"
 aliases:
   - "Oct 10"
 source: "https://starwars.fandom.com/wiki/October_10"
-revision: 15911407
-archived: 2026-12-29
+revision: 15913200
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -39,7 +39,7 @@ tags:
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [Star Wars Reads Month, A Crash of Fate, and More!](https://www.youtube.com/watch?v=moxJ9PAfaC0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201008192933/https://www.youtube.com/watch?v=moxJ9PAfaC0))
 [^DOM3-2]: [*Offizielles Star Wars Magazin* #3](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-3) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241224050306/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-3))
 [^DOM11-3]: [*Offizielles Star Wars Magazin* #11](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-11) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-11))
-[^DOM23-4]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20011130045652/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on November 30, 2001; content not present on [current version](http://www.oswfc.de:80))
+[^DOM23-4]: [Homepage (November 2001)](https://web.archive.org/web/20011130045652/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on November 30, 2001; content not present on [current version](http://www.oswfc.de:80))
 [^DOM39-5]: [Das Offizielle Magazin #39](https://web.archive.org/web/20080419071619/https://www.starwars.com/community/fanclub/mag/news20051010.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20051010.html) is defunct)
 
 ## External links

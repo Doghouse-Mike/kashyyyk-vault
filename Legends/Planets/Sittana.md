@@ -1,8 +1,8 @@
 ---
 title: "Sittana"
 source: "https://starwars.fandom.com/wiki/Sittana"
-revision: 15096969
-archived: 2026-12-02
+revision: 15914262
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square L-9]]"
@@ -25,7 +25,7 @@ tags:
 > | System | [[Sittana system - Legends\|Sittana system]][^EAOC-1] |
 > | Grid square | L-9[^EAOC-1] |
 
-**Sittana** was a [[Planet - Legends|planet]] with [[River|rivers]] and falls of fire. [[Holograph|Holographic]] information of Sittana was stored in the [[Anywhere Room]] at [[Hologram Fun World]], so that visitors to the attraction could be virtually transported to the locale. Sittana [[Marble - Legends|marble]] was used as a building material.
+**Sittana** was a [[Planet - Legends|planet]] with [[River (disambiguation)|rivers]] and falls of fire. [[Holograph|Holographic]] information of Sittana was stored in the [[Anywhere Room]] at [[Hologram Fun World]], so that visitors to the attraction could be virtually transported to the locale. Sittana marble was sometimes used as a building material.
 
 ## Appearances
 

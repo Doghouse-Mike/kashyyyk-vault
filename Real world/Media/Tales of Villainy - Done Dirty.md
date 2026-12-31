@@ -6,8 +6,8 @@ aliases:
   - "Done Dirty"
   - "Tales of Villainy: Bubo's Adventure"
 source: "https://starwars.fandom.com/wiki/Tales_of_Villainy:_Done_Dirty"
-revision: 15562162
-archived: 2026-12-03
+revision: 15913813
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -80,7 +80,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starship]] |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starship]] |
 | --- |
 
 Weapons and technology

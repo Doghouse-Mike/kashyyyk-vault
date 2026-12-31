@@ -1,8 +1,8 @@
 ---
 title: "Ranger Long Range Transceiver"
 source: "https://starwars.fandom.com/wiki/Ranger_Long_Range_Transceiver"
-revision: 14982978
-archived: 2026-12-02
+revision: 15913309
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sienar Fleet Systems products]]"
@@ -34,6 +34,7 @@ The **Ranger Long Range Transceiver** was a model of [[Subspace transceiver - Le
 ## Sources
 
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]] (First mentioned)
+- [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 
 ## Notes and references
 

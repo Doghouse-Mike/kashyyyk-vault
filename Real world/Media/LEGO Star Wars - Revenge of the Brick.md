@@ -5,8 +5,8 @@ aliases:
   - "Revenge of the Brick"
   - "Revenge of the brick"
 source: "https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Revenge_of_the_Brick"
-revision: 15500390
-archived: 2026-12-02
+revision: 15914269
+archived: 2026-12-31
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Legends LEGO films]]"
@@ -140,7 +140,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Gimer stick - Legends\|Gimer stick]] - [[Darts (game)\|Darts]] |
+| - [[Gimer stick - Legends\|Gimer stick]] - [[Holodarts]] |
 | --- |
 
 ## Sources

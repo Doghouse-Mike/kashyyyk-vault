@@ -1,8 +1,10 @@
 ---
 title: "Estauril River"
+aliases:
+  - "Estauril"
 source: "https://starwars.fandom.com/wiki/Estauril_River"
-revision: 15890650
-archived: 2026-12-21
+revision: 15913036
+archived: 2026-12-31
 categories:
   - "[[Category - Cularin locations]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +18,7 @@ The **Estauril River** was a river on [[Cularin - Legends|Cularin]]. The towns o
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Indirect mention only)
 - "[[Oblivion's Kiss]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 ## Sources

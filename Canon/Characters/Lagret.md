@@ -1,8 +1,8 @@
 ---
 title: "Lagret"
 source: "https://starwars.fandom.com/wiki/Lagret"
-revision: 15712759
-archived: 2026-12-02
+revision: 15914024
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captains]]"
@@ -29,7 +29,7 @@ tags:
 > | Eye color | Blue[^Aldhani-1] |
 > | Skin color | Light[^Aldhani-1] |
 > | **Family information** | |
-> | Sibling(s) | A [[Lagret's brother\|brother]][^Who-Else-Knows--2] |
+> | Sibling(s) | [[Lagret's brother]][^Who-Else-Knows--2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^Aldhani-1]<br>• [[Investigations]][^Aldhani-1] |
 
@@ -84,11 +84,21 @@ Yularen later led another meeting which Lagret attended, in which Meero stated h
 
 ### Participation in the Sculdun soirée
 
-In BBY 3, Lagret participated in [[Davo Sculdun]] soirée, where he met ISB supervisors [[Lonni Jung]] and [[Avril Heert]] whom came to the event when Partagaz "tossed" them the invites due to an emergency, the three then drank [[Kali Cooler|Kali Coolers]] which Heert suggested was "amazing". Jung was then pulled out of the three when [[Kleya Marki]] approached him and pretended to flirt whilist Lagret and Heert left for the Sculdun Gallery. Lagret and Heert then joined Sculdun and Director [[Orson Callan Krennic|Orson Krennic]] alongside a few other guests, they approach different artifacts like a Carmeenian helmet and the Tinian Codex, explained by Senator [[Mon Mothma|Mothma]], Krennic and Jung as Lagret smiled nearby.
+In BBY 3, Lagret participated in [[Davo Sculdun]] soirée, where he met ISB supervisors [[Lonni Jung]] and [[Avril Heert]] whom came to the event when Partagaz "tossed" them the invites due to an emergency, the three then drank [[Kali Cooler|Kali Coolers]] which Heert suggested was "amazing". Jung was then pulled out of the three when [[Kleya Marki]] approached him and pretended to flirt whilist Lagret and Heert left for the Sculdun Gallery. Lagret and Heert then joined Sculdun and Director [[Orson Callan Krennic|Orson Krennic]] alongside a few other guests, they approach different artifacts like a Carmeenian helmet and the Tinian Codex, explained by Senator [[Mon Mothma|Mothma]], Krennic and Jung as Lagret smiled nearby.[^What-a-Festive-Evening-9]
+
+### The Supervisor, the Senator, and the Speech
+
+In 2 BBY, the day after the Ghorman Massacre, Senator Mon Mothma made the decision to denounce the incident as a genocide perpetuated by Emperor Palpatine and his Galactic Empire. After her assistant, Erskin Semaj found an ISB listening device, she destroyed it so she could prepare without scrutiny. Over at the ISB Central Office, an ISB Attendant, Felzonis realized the device had gone dead and around the same time received a call from Kloris, Mon Mothma's driver and ISB plant. During that time, Lagret was the supervisor on call because his colleague Supervisor Grandi had not yet arrived to take over. After receiving an alert from the attendant, Lagret entered the mission control room to investigate. When Felzonis mentioned Kloris' report, Lagret questioned him before wearily deciding the matter required further scrutiny.[^Welcome-10]
+
+Soon after, Lagret called Kloris, asking him to identify himself and provide information on Senator Mothma's whereabouts. When Lagret questioned whether Mothma could have returned home without Kloris, the ISB agent rebuffed this suggestion, to which the Supervisor told him to let him know if anything changed before hanging up. Later, as the senate hearing approached, Lagret took position in the mission control room's main podium as more attendants and ISB staff entered to perform surveillance activities. Felzonis soon approached with rumors senators planned to challenge the Imperial narrative on Ghorman. Lagret swiftly rebuked this, stating the morning agenda had been set and the Chairperson had no intention of letting anyone take the floor to do so.[^Welcome-10]
+
+Later, as the Senate hearing proceeded, Lagret was alerted by Felzonis that Supervisor Jung's agent, Beska was calling from the Senate requesting instructions. When Lagret answered the call, Beska was interrupted by Charval and could not answer until he was disposed of. Receiving no response, Lagret took off his headset until he was alerted that she was calling again, after which he conveyed instructions to her. Soon, Lagret realized Mon Mothma was about to take the floor and challenge the incident on Ghorman, to which he called Pono and ordered the Senate feed be shut down. As Mon Mothma began to speak, Lagret furiously called Pono and ordered she be taken off the air even if it meant cutting power to the main chamber. After the feed was shut down too little too late, Lagret called Felzonis over and ordered the Senate be locked down and Mon Mothma arrested.[^Welcome-10]
+
+As the situation became more desperate, Lagret found himself angrily shouting orders to his subordinates. Firstly, when the Senate Guard suggested evacuating the building, he snapped back that it needed to be locked down. Secondly, Kloris called in without anything of use to the Supervisor, to which he told him to standby and only call back if he had anything to report. Finally, when asking for an update on Beska, he was informed she had been killed. Soon after, Kloris was murdered by Cassian Andor after abandoning his post to try intervene in the situation. With Mothma safely away from the Senate building and her speech broadcast, Lagret was informed by Attendant Felzonis that Colonel Yularen wanted to speak to him, which he nervously agreed to do.[^Welcome-10]
 
 ### Arresting Major Partagaz
 
-In BBY 1, Lagret was approached by Avril Heert who was attending a meeting held by Partagaz regarding Dedra Meero's confrontation with Luthen Rael, only to be informed it was called off, Lagret then followed Heert when he was summoned into the meeting room as he desperately tries to inform the Major the news of Jung's death. After Krennic departed for Scarif, Lagret approached the meeting chamber with two stormtroopers to arrest Partagaz, only to find him listening to a recording of ***The Trail of Political Consciousness*** by Klaris Nemik who died 4 years ago, Partagaz then questioned Lagret on who he think the voice was, Lagret then pushed Partagaz to come with him but is asked if he could have a moment to think about it. Lagret then stood outside the chamber when he heard Partagaz shot himself unsurprised, calming the nearby troopers.
+In BBY 1, Lagret was still a member of the ISB Board despite the incident the previous year. He was approached by Avril Heert who was attending a meeting held by Partagaz regarding Dedra Meero's confrontation with Luthen Rael, only to be informed it was called off, Lagret then followed Heert when he was summoned into the meeting room as he desperately tries to inform the Major the news of Jung's death.[^Make-It-Stop-11] After Krennic departed for Scarif, Lagret approached the meeting chamber with two stormtroopers to arrest Partagaz, only to find him listening to a recording of *The Trail of Political Consciousness* by Klaris Nemik who died 4 years ago, Partagaz then questioned Lagret on who he think the voice was, Lagret then pushed Partagaz to come with him but is asked if he could have a moment to think about it. Lagret then stood outside the chamber when he heard Partagaz shot himself. Unsurprised, he gestured for the stormtroopers to stand down.[^Jedha-12]
 
 ## Personality and traits
 
@@ -115,7 +125,7 @@ Lagret wore a white [[Imperial officer's uniform]] with a [[Code cylinder|code c
 
 ## Behind the scenes
 
-Lagret was portrayed by [[Michael Jenn]] in "[[Aldhani (episode)|Aldhani]]," the fourth episode of the television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^Aldhani-1] which aired on [[September 28]], [[2022]].[^Release-dates-9] Prior to the episode's release, he was visually revealed in the teaser trailer for the show which aired on [[May 26]], 2022.[^Teaser-10]
+Lagret was portrayed by [[Michael Jenn]] in "[[Aldhani (episode)|Aldhani]]," the fourth episode of the television series *[[Star Wars - Andor|Star Wars: Andor]]*,[^Aldhani-1] which aired on [[September 28]], [[2022]].[^Release-dates-13] Prior to the episode's release, he was visually revealed in the teaser trailer for the show which aired on [[May 26]], 2022.[^Teaser-14]
 
 ## Appearances
 
@@ -177,8 +187,12 @@ Lagret was portrayed by [[Michael Jenn]] in "[[Aldhani (episode)|Aldhani]]," the
 [^Eye-6]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"
 [^Announcement-7]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Announcement]]"
 [^Narkina-5-8]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Narkina 5 (episode)|Narkina 5]]"
-[^Release-dates-9]: [[Star Wars]] ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1557442379975573504)): "This is what revolution looks like. Watch #Andor, a Star Wars Original Series, streaming only on @DisneyPlus September 21." ([backup link](https://web.archive.org/web/20220810191942/https://twitter.com/starwars/status/1557442379975573504))
-[^Teaser-10]: [Andor | Teaser Trailer | Disney+](https://www.youtube.com/watch?v=j5UX1Adanis) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221220164550/https://www.youtube.com/watch?v=j5UX1Adanis)) ([Posted on StarWars.com](https://web.archive.org/web/20220802001126/https://www.starwars.com/video/andor-teaser-trailer))
+[^What-a-Festive-Evening-9]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[What a Festive Evening]]"
+[^Welcome-10]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Welcome to the Rebellion]]"
+[^Make-It-Stop-11]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Make It Stop]]"
+[^Jedha-12]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]"
+[^Release-dates-13]: [[Star Wars]] ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1557442379975573504)): "This is what revolution looks like. Watch #Andor, a Star Wars Original Series, streaming only on @DisneyPlus September 21." ([backup link](https://web.archive.org/web/20220810191942/https://twitter.com/starwars/status/1557442379975573504))
+[^Teaser-14]: [Andor | Teaser Trailer | Disney+](https://www.youtube.com/watch?v=j5UX1Adanis) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20221220164550/https://www.youtube.com/watch?v=j5UX1Adanis)) ([Posted on StarWars.com](https://web.archive.org/web/20220802001126/https://www.starwars.com/video/andor-teaser-trailer))
 
 In other languages
 

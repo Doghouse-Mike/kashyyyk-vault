@@ -1,8 +1,8 @@
 ---
 title: "Azool Phantelle"
 source: "https://starwars.fandom.com/wiki/Azool_Phantelle"
-revision: 14315083
-archived: 2026-12-02
+revision: 15913783
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -35,7 +35,7 @@ tags:
 > ―Azool Phantelle taunts civilians while riding his speeder bike
 >
 
-**Azool Phantelle** was an [[Ortolan]] criminal and the [[Gender|brother]] of the [[Musician|musician]] [[Maximilian Rebo]]. During the [[Imperial Era|reign]] of the [[Galactic Empire]], Phantelle once [[Thief|swindled]] several of the inhabitants of the [[Mos Eisley]] [[Spaceport|spaceport]] on the [[Planet|planet]] [[Tatooine]]. After the victims mistook the musician for his thieving brother, Phantelle had to rescue Rebo, who threw the criminal's stolen [[Currency|money]] back into the crowd chasing them. The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] later learned of Phantelle's crimes, which had taken place within his [[Jabba's criminal empire|territory]], and punished Phantelle by forcing him to serve drinks aboard the Hutt's [[LO-KD57|sail barge]], the *[[Khetanna]]*.
+**Azool Phantelle** was an [[Ortolan]] criminal and the [[Gender|brother]] of the [[Musician|musician]] [[Maximilian Rebo]]. During the [[Imperial Era|reign]] of the [[Galactic Empire]], Phantelle once [[Thief|swindled]] several of the inhabitants of the [[Mos Eisley]] [[Spaceport|spaceport]] on the [[Planet|planet]] [[Tatooine]]. After the victims mistook the musician for his thieving brother, Phantelle had to rescue Rebo, who threw the criminal's stolen [[Currency|money]] back into the crowd chasing them. The [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] later learned of Phantelle's crimes, which had taken place within his [[Jabba's criminal empire|territory]], and punished Phantelle by forcing him to serve drinks aboard the Hutt's [[LO-KD57 sail barge|sail barge]], the *[[Khetanna]]*.
 
 ## Biography
 
@@ -74,7 +74,7 @@ As the pair sped away from the angry stormtroopers and locals, Rebo admonished P
 
 Jabba punished Azool Phantelle by making him serve drinks aboard the Hutt's sail barge.
 
-Upset by the loss of his ill-gotten goods, Phantelle stopped to watch the locals fighting over the scattered currency. As the brothers stood watching, Jabba and his entourage confronted the pair and demanded to know what was going on. Rebo informed the crime lord of what had happened, after which Jabba angrily threatened Phantelle. As the criminal was related to Rebo, Jabba chose to spare him and punished him by forcing him to work as a waiter aboard his personal [[LO-KD57|sail barge]],[^Blue-Brothers-1] the *[[Khetanna]]*.[^USWNE-4]
+Upset by the loss of his ill-gotten goods, Phantelle stopped to watch the locals fighting over the scattered currency. As the brothers stood watching, Jabba and his entourage confronted the pair and demanded to know what was going on. Rebo informed the crime lord of what had happened, after which Jabba angrily threatened Phantelle. As the criminal was related to Rebo, Jabba chose to spare him and punished him by forcing him to work as a waiter aboard his personal [[LO-KD57 sail barge|sail barge]],[^Blue-Brothers-1] the *[[Khetanna]]*.[^USWNE-4]
 
 Sometime later, the [[Cartographer|cartographer]] [[Emil Graf]] was reminded of Phantelle and Rebo's case of mistaken identity when he was falsely accused of stealing a pair of [[Laser-caliper|laser-calipers]] from his [[BB-series astromech droid]], [[BB-00]], when the true culprit was the [[Kowakian monkey-lizard]] [[Noni]]. Graf then told the story to BB-00, Noni, and the [[Droid|droid]] [[CR-8R]].[^Blue-Brothers-1] During the era of the [[First Order]],[^Adventures30-5] Graf imagined himself riding with Phantelle on the Ortolan's [[Speeder|speeder]] bike while experiencing a stream of disjointed memories that were being fed upon by a [[Unidentified Tarinna|Tarinna]] on the planet [[Nelgenam]].[^Adventures32-6]
 

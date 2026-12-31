@@ -3,8 +3,8 @@ title: "Nysillin"
 aliases:
   - "Nysillim"
 source: "https://starwars.fandom.com/wiki/Nysillin"
-revision: 15817149
-archived: 2026-12-02
+revision: 15913944
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pharmaceutical plants]]"
@@ -37,8 +37,7 @@ tags:
 > ―Ahsoka Tano and Obi-Wan Kenobi
 >
 
-**Nysillin**,[^BH-1] also known as **nysillim**[^VE-3] or **'s**
-illim**,[^CotR-2] was a healing herb[^BH-1] grown as a common crop [[Plant|plant]] across [[The galaxy|the galaxy]].[^VE-3] Nysillin was found to be a universal cure-all, capable of healing [[Disease|diseases]] for any [[Species|species]], leading to rumors that it was derived from the [[Living Force]], and giving it a reputation as a "miracle cure."[^CotR-2]**
+**Nysillin**,[^BH-1] also known as **nysillim**[^VE-3] or **'sillim**,[^CotR-2] was a healing herb[^BH-1] grown as a common crop [[Plant|plant]] across [[The galaxy|the galaxy]].[^VE-3] Nysillin was found to be a universal cure-all, capable of healing [[Disease|diseases]] for any [[Species|species]], leading to rumors that it was derived from the [[Living Force]], and giving it a reputation as a "miracle cure."[^CotR-2]
 
 On the [[Planet|planet]] [[Felucia]], it was harvested by [[Casiss Midagatis]]'s [[Farm|farming]] village [[Akira]] during the [[Clone Wars]]. [[Hondo Ohnaka]]'s [[Ohnaka Gang|gang]] of [[Pirate|pirates]] threatened the village into giving away a portion of the herbs, a portion they could not afford to give up, so Casiss hired a group of [[Bounty hunter|bounty hunters]] to fight them. They were soon joined by the [[Jedi]] [[Obi-Wan Kenobi]], [[Anakin Skywalker]] and [[Ahsoka Tano]], who trained the [[Felucian|Felucians]] to fight for themselves, prompting Ohnaka to give up.[^BH-1]
 

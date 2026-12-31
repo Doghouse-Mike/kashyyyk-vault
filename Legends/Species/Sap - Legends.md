@@ -3,8 +3,8 @@ title: "Sap/Legends"
 aliases:
   - "Sap/Legends"
 source: "https://starwars.fandom.com/wiki/Sap/Legends"
-revision: 15806154
-archived: 2026-12-03
+revision: 15914207
+archived: 2026-12-31
 categories:
   - "[[Category - Anatomy]]"
   - "[[Category - Legends articles]]"
@@ -23,6 +23,7 @@ tags:
 
 - [[Red Harvest (novel)|*Red Harvest*]] (and [[Red Harvest (audiobook)|audiobook]])
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 ## Notes and references
 

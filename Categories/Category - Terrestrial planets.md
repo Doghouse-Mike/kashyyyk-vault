@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,591)
+## Pages in this category (1,590)
 
 - [[Aaghra]]
 - [[Aaloth]]
@@ -685,7 +685,6 @@ In other languages
 - [[Jutrand]]
 - [[K'ath]]
 - [[Kaamui]]
-- [[Kabaira]]
 - [[Kabal - Legends|Kabal/Legends]]
 - [[Kaellin III]]
 - [[Kaisa]]
@@ -1024,5 +1023,6 @@ In other languages
 - [[Orin]]
 - [[Orinda]]
 - [[Oriolanis]]
+- [[Orleon]]
 
-*…and 591 more — see this note's backlinks.*
+*…and 590 more — see this note's backlinks.*

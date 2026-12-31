@@ -1,8 +1,8 @@
 ---
 title: "Droid Eye 2"
 source: "https://starwars.fandom.com/wiki/Droid_Eye_2"
-revision: 15912429
-archived: 2026-12-29
+revision: 15913341
+archived: 2026-12-31
 categories:
   - "[[Category - Droids with it - its pronouns]]"
   - "[[Category - Droids with unspecified gender programming]]"

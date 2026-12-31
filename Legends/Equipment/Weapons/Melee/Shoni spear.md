@@ -1,10 +1,9 @@
 ---
 title: "Shoni spear"
 source: "https://starwars.fandom.com/wiki/Shoni_spear"
-revision: 15342983
-archived: 2026-12-03
+revision: 15913093
+archived: 2026-12-31
 categories:
-  - "[[Category - Kaleesh culture]]"
   - "[[Category - Kaleesh weapons]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Spears]]"

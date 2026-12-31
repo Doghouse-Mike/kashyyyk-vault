@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (320)
+## Pages in this category (321)
 
 - [[Abandoned sarlacc pit]]
 - [[Acme Droid Service]]
@@ -59,6 +59,7 @@ In other languages
 - [[Bimmira Canyon]]
 - [[Boonta Training Course]]
 - [[Boorka's Palace]]
+- [[Bounty Hunters Guildhouse (Tatooine)]]
 - [[Buried Vault]]
 - [[Cad Bane's Tatooine hideout]]
 - [[Camp Can'ali]]

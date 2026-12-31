@@ -1,8 +1,8 @@
 ---
 title: "Dengar"
 source: "https://starwars.fandom.com/wiki/Dengar"
-revision: 15900955
-archived: 2026-12-21
+revision: 15913247
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellians]]"
@@ -378,6 +378,7 @@ Dengar resurfaces as a secondary antagonist in the [[LEGO Star Wars - The Freema
 ### Non-canon sources
 
 - [[LEGO Star Wars|LEGO *Star Wars*]] (Set: [75167 Bounty Hunter Speeder Bike Battle Pack](https://brickipedia.fandom.com/wiki/75167_Bounty_Hunter_Speeder_Bike_Battle_Pack))
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 
 ## Notes and references

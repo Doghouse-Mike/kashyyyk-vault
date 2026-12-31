@@ -6,8 +6,8 @@ aliases:
   - "Herbivore"
   - "Silicavore"
 source: "https://starwars.fandom.com/wiki/Diet/Legends"
-revision: 15907615
-archived: 2026-12-25
+revision: 15914092
+archived: 2026-12-31
 categories:
   - "[[Category - Biology]]"
   - "[[Category - Legends articles]]"
@@ -80,6 +80,7 @@ The [[Scientist - Legends|scientific]] term food chain designated the feeding re
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - [[Star Wars Episode I - The Gungan Frontier|*Star Wars* Episode I: *The Gungan Frontier*]]
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Empire Blues - The Devaronian's Tale|Empire Blues: The Devaronian's Tale]]" — *[[Tales from the Mos Eisley Cantina]]* (First identified as carnivore)
 - "[[Tests of the Godking]]" — *[[Star Wars Campaign Pack]]* (reprinted in *[[Classic Campaigns]]*)
 - *[[Star Wars Galaxies|Star Wars Galaxies:]]* [[Star Wars Galaxies#An Empire Divided|*An Empire Divided*]]

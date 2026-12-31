@@ -1,8 +1,8 @@
 ---
 title: "Battle of Mygeeto"
 source: "https://starwars.fandom.com/wiki/Battle_of_Mygeeto"
-revision: 15912702
-archived: 2026-12-29
+revision: 15913756
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles in 21 BBY]]"
@@ -128,6 +128,7 @@ In *[[To the Vanishing Point]]*, the battle in which [[Rivi-Anu]] perished was s
 
 ## Sources
 
+- *[[Star Wars - Revenge of the Sith - The Visual Dictionary|Star Wars: Revenge of the Sith: The Visual Dictionary]]* (Indirect mention only)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Guide to the Grand Army of the Republic]]" — [[Star Wars Insider 84|*Star Wars Insider* 84]]

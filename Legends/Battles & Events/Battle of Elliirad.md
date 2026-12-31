@@ -1,18 +1,21 @@
 ---
 title: "Battle of Elliirad"
 source: "https://starwars.fandom.com/wiki/Battle_of_Elliirad"
-revision: 15758066
-archived: 2026-12-02
+revision: 15913199
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 3 ABY]]"
-  - "[[Category - Battles in the Airam sector]]"
+  - "[[Category - Battles in the Elliirad system]]"
   - "[[Category - Battles of Operation - Quick Strike]]"
   - "[[Category - Legends articles]]"
+counterpart: "[[Battle of Elliirad - Canon]]"
 continuity: "Legends"
 kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[Battle of Elliirad - Canon|Canon]]
+
 > [!infobox|battle300] Battle of Elliirad
 > | | |
 > |---|---|

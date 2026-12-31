@@ -4,8 +4,8 @@ aliases:
   - "Admiral Raddus"
   - "General Raddus"
 source: "https://starwars.fandom.com/wiki/Raddus"
-revision: 15887194
-archived: 2026-12-21
+revision: 15913427
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Fleet admirals]]"
   - "[[Category - Alliance High Command personnel]]"
@@ -455,6 +455,7 @@ The [[August 2]], 2017[^Marvel-82] [[Rogue One Adaptation 5|fifth issue]] of [[M
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Visual Dictionary, New Edition]]*
 - [[LEGO Kids Memory Game]]
 - *[[LEGO Star Wars Visual Dictionary Updated Edition]]*
@@ -541,7 +542,7 @@ The [[August 2]], 2017[^Marvel-82] [[Rogue One Adaptation 5|fifth issue]] of [[M
 [^Green-Squadron-77]: [[LEGO Star Wars Movie Short|LEGO Star Wars Mini Movies]]: [A-wing Challenge](https://www.youtube.com/watch?v=IyTV39IbcdA) on the official [[The LEGO Group|LEGO]] [YouTube channel](https://www.youtube.com/c/LEGO) ([backup link](https://web.archive.org/web/20241006164528/https://www.youtube.com/watch?v=IyTV39IbcdA))
 [^Red-Squadron-78]: [[LEGO Star Wars Movie Short|LEGO Star Wars Mini Movies]]: [X-wing Challenge](https://www.youtube.com/watch?v=TLNL-H4NsY4) on the official [[The LEGO Group|LEGO]] [YouTube channel](https://www.youtube.com/c/LEGO) ([backup link](https://web.archive.org/web/20241006164348/https://www.youtube.com/watch?v=TLNL-H4NsY4))
 [^LEGOPAIRS-79]: [Find the pairs](https://web.archive.org/web/20211022205051/https://www.lego.com/en-us/kids/star-wars/find-the-pairs) on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com)  ([original link](https://www.lego.com/en-us/kids/star-wars/find-the-pairs) is obsolete)
-[^X-wing-date-80]: [Star Wars Build your own X-wing | 1:18 Model on De Agostini Model Space](https://www.model-space.com/us/build-star-wars-x-wing-model.html) on [[DeAgostini|De Agostini]]'s [Model Space website](https://web.archive.org/web/20200922003406/https://www.model-space.com/gb/) ([backup link](https://web.archive.org/web/20180819033322/https://www.model-space.com/us/build-star-wars-x-wing-model.html)) indicates that issues of *[[Star Wars - Build Your Own X-Wing|Star Wars: Build Your Own X-Wing]]* was shipped in sets of four every month starting in [[August]] [[2018]]. Thus issue 90 was released in [[June]] [[2020]].
+[^X-wing-date-80]: [Star Wars Build your own X-wing | 1:18 Model on De Agostini Model Space](https://www.model-space.com/us/build-star-wars-x-wing-model.html) on [[DeAgostini]]'s [Model Space website](https://web.archive.org/web/20200922003406/https://www.model-space.com/gb/) ([backup link](https://web.archive.org/web/20180819033322/https://www.model-space.com/us/build-star-wars-x-wing-model.html)) indicates that issues of *[[Star Wars - Build Your Own X-Wing|Star Wars: Build Your Own X-Wing]]* was shipped in sets of four every month starting in [[August]] [[2018]]. Thus issue 90 was released in [[June]] [[2020]].
 [^USWNE-SWE-81]: *[[Ultimate Star Wars, New Edition]]* uses the phrase "en route." This detail was removed in the [[2024]] updated edition, *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*.
 [^Marvel-82]: [Star Wars: Rogue One Adaptation (2017) #5](https://www.marvel.com/comics/issue/64287/star_wars_rogue_one_adaptation_2017_5) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190523022344/https://www.marvel.com/comics/issue/64287/star_wars_rogue_one_adaptation_2017_5))
 [^ANH-83]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]

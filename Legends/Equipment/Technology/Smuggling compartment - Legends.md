@@ -6,8 +6,8 @@ aliases:
   - "Sensor-shielded hold"
   - "Smuggler compartment"
 source: "https://starwars.fandom.com/wiki/Smuggling_compartment/Legends"
-revision: 15882614
-archived: 2026-12-03
+revision: 15913304
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship components]]"
@@ -29,13 +29,13 @@ tags:
 
 Smuggling compartments
 
-**Smuggling compartments** were hidden, hollow spaces in [[Starship - Legends|starships]] and other vehicles made to hide contraband from customs searches.
+**Smuggling compartments** were concealed hollow spaces, found in vehicles and particularly in [[Starship - Legends|starships]] such as [[Freighter - Legends|freighters]] and [[Transport - Legends|transports]], that let their users sneak illicit cargo, and sometimes even passengers, past customs officials and, in the days of the [[Galactic Empire - Legends|Galactic Empire]], Imperial authorities. To escape detection, they were made to look like a natural part of their environment, with common locations including the space under a ship's floor panels or the area behind bulky machinery.[^FDCR-2]
 
-The [[Millennium Falcon - Legends|*Millennium Falcon*]] was modified with smuggling compartments. Han Solo, Chewbacca, Luke Skywalker, C-3PO, R2-D2, and Obi-Wan Kenobi [[Rescue of Princess Leia - Legends|once]] utilized these compartments to avoid the initial searches, although a scanner crew was later brought aboard.[^2]
+The [[Millennium Falcon - Legends|*Millennium Falcon*]] was modified with smuggling compartments. Han Solo, Chewbacca, Luke Skywalker, C-3PO, R2-D2, and Obi-Wan Kenobi [[Rescue of Princess Leia - Legends|once]] utilized these compartments to avoid the initial searches, although a scanner crew was later brought aboard.[^Episode-4-1]
 
 Thousands of years previously, [[Revan - Legends|Revan]]'s ship, the [[Ebon Hawk]], gained a smuggling compartment among many other upgrades, during its time with the [[Exchange]].[^3] Later, while the ship was under the command of [[Meetra Surik]], [[Ratrin Vhek]] revealed the location of its smuggler compartment as part of an attempt to prove that he was it's owner and the ship had been stolen from him. [^4]
 
-The [[Narra]] was a [[Lambda-class T-4a shuttle - Legends|*Lambda*-class T-4a shuttle]] used by [[New Republic - Legends|New Republic]] [[Commando - Legends|commando]] [[Squadron - Legends|unit]] [[Wraith Squadron]] during the [[Hunt for Zsinj|campaign]] against [[Warlord - Legends|Warlord]] [[Zsinj]]. The shuttle had previously belonged to an [[Galactic Empire|Imperial]] [[Moff - Legends|Moff]] turned smuggler who had modified it for his needs. In addition to its conventional use, the Wraiths once used the compartment as the basis for the improvised [[Boarding craft - Legends|boarding craft]] nicknamed the [[Lunatic|Lunatic.]][^5]
+The [[Narra]] was a [[Lambda-class T-4a shuttle - Legends|*Lambda*-class T-4a shuttle]] used by [[New Republic - Legends|New Republic]] [[Commando - Legends|commando]] [[Squadron - Legends|unit]] [[Wraith Squadron]] during the [[Hunt for Zsinj|campaign]] against [[Warlord - Legends|Warlord]] [[Zsinj]]. The shuttle had previously belonged to an Imperial [[Moff - Legends|Moff]] turned smuggler who had modified it for his needs. In addition to its conventional use, the Wraiths once used the compartment as the basis for the improvised [[Boarding craft - Legends|boarding craft]] nicknamed the [[Lunatic|Lunatic.]][^5]
 
 ## Appearances
 
@@ -65,7 +65,7 @@ The [[Narra]] was a [[Lambda-class T-4a shuttle - Legends|*Lambda*-class T-4a sh
 ## Notes and references
 
 [^Episode-4-1]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^2]: *Star Wars*: Episode IV *A New Hope*
+[^FDCR-2]: [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]
 [^3]: *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 [^4]: *[[Star Wars - Knights of the Old Republic II - The Sith Lords|Star Wars: Knights of the Old Republic II: The Sith Lords]]*
 [^5]: *[[X-Wing - Wraith Squadron|X-Wing: Wraith Squadron]]*

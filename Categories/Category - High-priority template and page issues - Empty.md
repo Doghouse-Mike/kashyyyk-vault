@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (85)
+## Pages in this category (81)
 
 - [[Category - 1st usages with audiobook in parameter|Category:1st usages with audiobook in parameter]]
 - [[Category - 1stID usages without parameters|Category:1stID usages without parameters]]
@@ -38,7 +38,6 @@ In other languages
 - [[Category - Citation template usages with broken file links|Category:Citation template usages with broken file links]]
 - [[Category - Citation template usages with invalid child parameters|Category:Citation template usages with invalid child parameters]]
 - [[Category - Citation template usages with invalid issue parameters|Category:Citation template usages with invalid issue parameters]]
-- [[Category - Citation template usages with invalid parameter arguments|Category:Citation template usages with invalid parameter arguments]]
 - [[Category - Citation template usages with invalid parent parameters|Category:Citation template usages with invalid parent parameters]]
 - [[Category - Citation template usages without profile|Category:Citation template usages without profile]]
 - [[Category - Dedicated internet citation templates using work parameter|Category:Dedicated internet citation templates using work parameter]]
@@ -74,7 +73,6 @@ In other languages
 - [[Category - Pages with incorrect protection icons|Category:Pages with incorrect protection icons]]
 - [[Category - Pages with invalid special characters in title|Category:Pages with invalid special characters in title]]
 - [[Category - Pages with math render errors|Category:Pages with math render errors]]
-- [[Category - Pages with missing shared permanent archival links|Category:Pages with missing shared permanent archival links]]
 - [[Category - Pages with non-numeric formatnum arguments|Category:Pages with non-numeric formatnum arguments]]
 - [[Category - Pages with repeated references|Category:Pages with repeated references]]
 - [[Category - Pages with script errors|Category:Pages with script errors]]
@@ -93,12 +91,10 @@ In other languages
 - [[Category - Unrecognized listings found in external links|Category:Unrecognized listings found in external links]]
 - [[Category - Usages of archivedate with incorrect format|Category:Usages of archivedate with incorrect format]]
 - [[Category - Usages of archiveurl instead of archivedate|Category:Usages of archiveurl instead of archivedate]]
-- [[Category - Usages of archiveurl with Wayback URLs|Category:Usages of archiveurl with Wayback URLs]]
 - [[Category - Usages of oldversion without explicit archivedate or archiveurl|Category:Usages of oldversion without explicit archivedate or archiveurl]]
 - [[Category - Usages of Template - Ab with abridged audiobooks|Category:Usages of Template:Ab with abridged audiobooks]]
 - [[Category - Usages of Template - Dialogue with only two speakers|Category:Usages of Template:Dialogue with only two speakers]]
 - [[Category - Usages of Template - WP without parameters|Category:Usages of Template:WP without parameters]]
-- [[Category - Web citation template usages with custom archivedate and nolive flag|Category:Web citation template usages with custom archivedate and nolive flag]]
 - [[Category - Web citation template usages with invalid URL parameters|Category:Web citation template usages with invalid URL parameters]]
 - [[Category - Web citation template usages with positional parameters|Category:Web citation template usages with positional parameters]]
 - [[Category - Web citation template usages without text parameter|Category:Web citation template usages without text parameter]]

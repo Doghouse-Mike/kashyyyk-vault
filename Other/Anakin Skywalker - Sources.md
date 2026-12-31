@@ -3,8 +3,8 @@ title: "Anakin Skywalker/Sources"
 aliases:
   - "Anakin Skywalker/Sources"
 source: "https://starwars.fandom.com/wiki/Anakin_Skywalker/Sources"
-revision: 15912580
-archived: 2026-12-29
+revision: 15913437
+archived: 2026-12-31
 categories:
   - "[[Category - Sources subpages]]"
 tags:
@@ -1841,6 +1841,7 @@ tags:
 
 - *[[LEGO Star Wars - The Power of the Sith|LEGO Star Wars: The Power of the Sith]]*
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [Prepare Yourself For Haunted Happenings in *LEGO® Star Wars Terrifying Tales*](https://www.starwars.com/news/lego-star-wars-terrifying-tales-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210804001004/https://www.starwars.com/news/lego-star-wars-terrifying-tales-announce))
 - [5 Haunting Highlights in the New LEGO *Star Wars Terrifying Tales* Trailer](https://www.starwars.com/news/5-haunting-highlights-in-the-new-lego-star-wars-terrifying-tales-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210909101928/https://www.starwars.com/news/5-haunting-highlights-in-the-new-lego-star-wars-terrifying-tales-trailer))

@@ -1,8 +1,8 @@
 ---
 title: "Takara's organization"
 source: "https://starwars.fandom.com/wiki/Takara's_organization"
-revision: 15806704
-archived: 2026-12-03
+revision: 15913698
+archived: 2026-12-31
 categories:
   - "[[Category - Criminal organizations]]"
   - "[[Category - Legends articles]]"
@@ -48,7 +48,7 @@ The organization's fortified headquarters
 
 The [[Crime lord - Legends|crime lord]] [[Takara]] led a criminal organization headquartered at [[Takara's stronghold|his stronghold]],[^MOTS-1] and the organization rivaled the [[Ka'Pa's criminal empire|operation]] of [[Ka'Pa]] the [[Hutt - Legends|Hutt]], who was involved in [[Slavery - Legends|slavery]], [[Spice - Legends|spice]] trading, and arms dealing.[^CSWE-2] The organization influence covered the [[Planet - Legends|planet]] [[Katraasii]] and its [[Katraasii Spaceport|spaceport]], working alongside the world's [[Dark Empire|Imperial]] presence. Its personnel included lieutenant [[Abron Mar]],[^MOTS-1] Takara's right-hand man,[^Features-3] multiple [[Gran - Legends|Gran]], multiple [[Trandoshan - Legends|Trandoshans]], and multiple [[Weequay - Legends|Weequay]]. Several [[Gamorrean - Legends|Gamorreans]] guarded the stronghold. At some point, Takara's agents stole a [[Global Communications Transponder]] from Ka'Pa and took it to the stronghold to listen to the Hutt's plans. Meanwhile, Mar went to spend time at the [[Spaceport - Legends|spaceport's]] many [[Cantina - Legends|catinas]].[^MOTS-1]
 
-In [[10 ABY - Legends|10 ABY]],[^TNEC-4] Ka'Pa eventually enlisted the help of the [[New Republic - Legends|New Republic]] [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]], who in [[Mission to negotiate supplies from Ka'Pa the Hutt|exchange for supplies]] would retrieve the transponder. Ka'Pa's agents informed Jade that her best link to Takara was Mar, and Jade tracked the lieutenant to Katraasii. However, after a chase through a [[Unidentified Katraasii cantina|cantina]] and across the spaceport, Mar captured Jade and sent her back to the stronghold for interrogation. The Jedi escaped, however, and [[Death - Legends|killed]] [[Takara's rancor]]. Afterwards, Jade battled many of the organization's henchmen, recovered the Transponder, and was rescued by Ka'Pa's agents. The transponder was then handed over to the Hutt.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^TNEC-4] Ka'Pa eventually enlisted the help of the [[New Republic - Legends|New Republic]] [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]], who in [[Mission to negotiate supplies from Ka'Pa the Hutt|exchange for supplies]] would retrieve the transponder. Ka'Pa's agents informed Jade that her best link to Takara was Mar, and Jade tracked the lieutenant to Katraasii. However, after a chase through a [[Unidentified cantina 1 (Katraasii)|cantina]] and across the spaceport, Mar captured Jade and sent her back to the stronghold for interrogation. The Jedi escaped, however, and [[Death - Legends|killed]] [[Takara's rancor]]. Afterwards, Jade battled many of the organization's henchmen, recovered the Transponder, and was rescued by Ka'Pa's agents. The transponder was then handed over to the Hutt.[^MOTS-1]
 
 ## Behind the scenes
 

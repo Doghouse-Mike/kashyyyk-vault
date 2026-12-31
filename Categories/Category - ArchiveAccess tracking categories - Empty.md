@@ -16,7 +16,7 @@ This is a holding pen for these maintenance categories that are empty; they are 
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (533)
+## Pages in this category (529)
 
 - [[Category - Abrams usages with archived URLs not in Archive|Category:Abrams usages with archived URLs not in Archive]]
 - [[Category - Abrams usages with custom archivedate|Category:Abrams usages with custom archivedate]]
@@ -45,9 +45,7 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - ArenaNews usages with the same archivedate value|Category:ArenaNews usages with the same archivedate value]]
 - [[Category - ArtStation usages with custom archivedate|Category:ArtStation usages with custom archivedate]]
 - [[Category - Asmodee usages with archived URLs not in Archive|Category:Asmodee usages with archived URLs not in Archive]]
-- [[Category - Asmodee usages with custom archivedate|Category:Asmodee usages with custom archivedate]]
 - [[Category - AtomicMassGames usages with archived URLs not in Archive|Category:AtomicMassGames usages with archived URLs not in Archive]]
-- [[Category - AtomicMassGames usages with custom archivedate|Category:AtomicMassGames usages with custom archivedate]]
 - [[Category - Audible usages with archived URLs not in Archive|Category:Audible usages with archived URLs not in Archive]]
 - [[Category - Audible usages with custom archivedate|Category:Audible usages with custom archivedate]]
 - [[Category - BandaiCite usages with archived URLs not in Archive|Category:BandaiCite usages with archived URLs not in Archive]]
@@ -367,7 +365,6 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - Rebelscum usages with the same archivedate value|Category:Rebelscum usages with the same archivedate value]]
 - [[Category - Reddit usages with archived URLs not in Archive|Category:Reddit usages with archived URLs not in Archive]]
 - [[Category - Reddit usages with custom archivedate|Category:Reddit usages with custom archivedate]]
-- [[Category - Reddit usages with the same archivedate value|Category:Reddit usages with the same archivedate value]]
 - [[Category - RegalRobot usages with archived URLs not in Archive|Category:RegalRobot usages with archived URLs not in Archive]]
 - [[Category - RegalRobot usages with custom archivedate|Category:RegalRobot usages with custom archivedate]]
 - [[Category - RegalRobot usages with the same archivedate value|Category:RegalRobot usages with the same archivedate value]]
@@ -455,7 +452,6 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - SWU usages with archived URLs not in Archive|Category:SWU usages with archived URLs not in Archive]]
 - [[Category - Target usages with archived URLs not in Archive|Category:Target usages with archived URLs not in Archive]]
 - [[Category - Target usages with custom archivedate|Category:Target usages with custom archivedate]]
-- [[Category - Target usages with the same archivedate value|Category:Target usages with the same archivedate value]]
 - [[Category - Taschen usages with archived URLs not in Archive|Category:Taschen usages with archived URLs not in Archive]]
 - [[Category - Taschen usages with custom archivedate|Category:Taschen usages with custom archivedate]]
 - [[Category - Taschen usages with the same archivedate value|Category:Taschen usages with the same archivedate value]]

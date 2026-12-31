@@ -20,8 +20,10 @@ To place an article in this category, please use the following template:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3)
+## Pages in this category (5)
 
 - [[3621 BBY]]
+- [[44Q - r multi-band transceiver (2)|44Q/r multi-band transceiver]]
 - [[KR-7770 targeting computer]]
+- [[Ranger long-range transceiver]]
 - [[Spinning lightsaber]]

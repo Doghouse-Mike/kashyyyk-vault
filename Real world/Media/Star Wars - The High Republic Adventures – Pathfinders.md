@@ -3,8 +3,8 @@ title: "Star Wars: The High Republic Adventures – Pathfinders"
 aliases:
   - "Star Wars: The High Republic Adventures – Pathfinders"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders"
-revision: 15907020
-archived: 2026-12-25
+revision: 15912944
+archived: 2026-12-31
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Dark Horse Comics comic miniseries]]"
@@ -20,7 +20,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Writer(s) | [[George Mann]][^Dark-Horse-1] |
-> | Penciller(s) | • Partha Pratim (1-4, 6)[^Dark-Horse-1]<br>• [[Vincenzo Riccardi]] (5)[^Dark-Horse-1] |
+> | Penciller(s) | • [[Partha Pratim]] (1-4, 6)[^Dark-Horse-1]<br>• [[Vincenzo Riccardi]] (5)[^Dark-Horse-1] |
 > | Inker(s) | Jagdish Kumar[^Dark-Horse-1] |
 > | Letterer(s) | [[Comicraft]][^Dark-Horse-1] |
 > | Colorist(s) | [[Michael Atiyeh]][^Dark-Horse-1] |
@@ -34,7 +34,7 @@ tags:
 > | **General information** | |
 > | Timeline | c. [[362 BBY]][^Date-3] |
 
-***Star Wars: The High Republic Adventures – Pathfinders*** is a [[Canon|canon]] [[2026]] [[Star Wars comic books|comic book]] miniseries to be written by [[George Mann]] and illustrated by Partha Pratim, [[Vincenzo Riccardi]], Jagdish Kumar, and [[Michael Atiyeh]]. The [[The High Republic Adventures – Pathfinders 1|first issue]] was published by [[Dark Horse Comics]] on [[March 25]], 2026.
+***Star Wars: The High Republic Adventures – Pathfinders*** is a [[Canon|canon]] [[2026]] [[Star Wars comic books|comic book]] miniseries to be written by [[George Mann]] and illustrated by [[Partha Pratim]], [[Vincenzo Riccardi]], Jagdish Kumar, and [[Michael Atiyeh]]. The [[The High Republic Adventures – Pathfinders 1|first issue]] was published by [[Dark Horse Comics]] on [[March 25]], 2026.
 
 ## Media
 
@@ -65,7 +65,7 @@ tags:
 
 [^Dark-Horse-1]: [RETURN TO THE HIGH REPUBLIC AS GEORGE MANN AND PARTHA PRATIM EXPLORE "PATHFINDERS"](https://web.archive.org/web/20251011175904/https://www.darkhorse.com/Blog/4567/return-to-the-high-republic-as-george-mann-and-par) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Blog/4567/return-to-the-high-republic-as-george-mann-and-par) is obsolete)
 [^Issue-6-2]: [Star Wars: The High Republic Adventures--Pathfinders #6](https://www.darkhorse.com/comics/3017-568/star-wars-the-high-republic-adventures-pathfinders-6) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260619194006/https://www.darkhorse.com/comics/3017-568/star-wars-the-high-republic-adventures-pathfinders-6))
-[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *Star Wars: The High Republic Adventures – Pathfinders* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of ***Star Wars: The High Republic Adventures – Pathfinders*** take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the [[Star Wars comic books|comic book]] miniseries must occur around [[362 BBY]].
 [^TPB-4]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders](https://www.prhcomics.com/book/?isbn=9781506751528) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20260326053029/https://www.prhcomics.com/book/?isbn=9781506751528))
 [^Issue-2-5]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders #2 (CVR A) (Jake Bartok)](https://www.prhcomics.com/book/?isbn=76156801489100211) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20260404052835/https://www.prhcomics.com/book/?isbn=76156801489100211))
 [^Issue-3-6]: [Star Wars: The High Republic Adventures--Pathfinders #3](https://www.darkhorse.com/Comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260602180736/https://www.darkhorse.com/Comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3))

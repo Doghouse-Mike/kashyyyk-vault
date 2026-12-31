@@ -5,8 +5,8 @@ aliases:
   - "Fifth Fleet of the Open Circle Fleet"
   - "The Fifth Fleet of the Open Circle Fleet"
 source: "https://starwars.fandom.com/wiki/Fifth_Fleet/Legends"
-revision: 15176038
-archived: 2026-12-02
+revision: 15913147
+archived: 2026-12-31
 categories:
   - "[[Category - Fleets of the Open Circle Fleet]]"
   - "[[Category - Legends articles]]"
@@ -24,6 +24,11 @@ tags:
 > The ships of the Open Circle Armada the above .
 
 The ships of the Open Circle Armada [[Battle of Coruscant - Legends|engage]] the [[Confederate Navy - Legends|Separatist Fleet]] above [[Coruscant - Legends|Coruscant]].
+
+> "*They say Master Yoda referred to the war as the Clone War right after the Battle of Geonosis. It was the very first battle of the war. Why did he identify the war that way, by the clones who are fighting it? Have we ever said* the Fifth Fleet War *or* the Corellian Baji Brigade War*?*"
+>
+> ―[[Bardan Jusik]], to [[Arligan Zey]]
+>
 
 The **Fifth Fleet of the Open Circle Fleet** was one of the smaller [[Galactic Republic - Legends|Republic]] [[Sector fleet - Legends|sector fleets]] that operated under the banner of the [[Open Circle Fleet - Legends|Open Circle Fleet]]. In the closing days of the [[Clone Wars - Legends|Clone Wars]], a vanguard of the Fifth Fleet raced home from the [[Outer Rim Sieges - Legends|Outer Rim Sieges]] to defend [[Coruscant - Legends|Coruscant]] from the [[Confederacy of Independent Systems - Legends|Separatists']] surprise attack.
 
@@ -47,3 +52,5 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Quinta_Flota_del_C%C3%ADrculo_Abierto)
 - [français](https://starwars.fandom.com/fr/wiki/Cinqui%C3%A8me_Escadron_de_la_Flotte_Open_Circle)
+
+[^TC-1]: *[[Republic Commando - True Colors|Republic Commando: True Colors]]*

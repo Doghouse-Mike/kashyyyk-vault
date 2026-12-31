@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Rebel pilot (Barion Raner)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Rebel_pilot_(Barion_Raner)"
-revision: 15912222
-archived: 2026-12-29
+revision: 15913652
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Canon articles]]"
@@ -68,7 +68,7 @@ Barion Raner only learned later of the pilot's fate.
 
 [[Barion Raner]], a member of Blue Squadron, later learned of the lost pilot, who others theorized had either passed out or [[Death|died]] in her [[Cockpit|cockpit]] while waiting. He mentioned her during an interview with the [[Historian|historian]] [[Arhul Hextrophon]] which occurred shortly after the [[Battle of Jakku|end]] of the war[^StarPilots-1] in [[5 ABY]].[^Timelines-2] Hextrophon then made a note to see if they could use the Alliance's records to identify the lost pilot. The interview was part of preparation for the planned exhibition [[Star Pilots - A History of Space Combat (exhibition)|*Star Pilots: A History of Space Combat*]], which was to take place at the [[Museum for Galactic Conflict]] on the [[Planet|planet]] [[Coruscant]], but the event was cancelled before it opened.[^StarPilots-1]
 
-Prior to its cancellation, a [[Data-tape|datatape]] of Raner's interview was sent to the former Rebel [[Pilot|pilot]] [[Wedge Antilles]], who kept it stored on the planet [[Akiva]] until shortly after the [[Battle of Exegol]][^StarPilots-1] in [[35 ABY]],[^Timelines-2] when he used the portion mentioning the injured pilot during the creation of the [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] with the [[Military protocol droid|military protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^StarPilots-1]
+Prior to its cancellation, a [[Data-tape|datatape]] of Raner's interview was sent to the former Rebel pilot [[Wedge Antilles]], who kept it stored on the planet [[Akiva]] until shortly after the [[Battle of Exegol]][^StarPilots-1] in [[35 ABY]],[^Timelines-2] when he used the portion mentioning the injured pilot during the creation of the [[Book|book]] [[Star Pilots - A History of Space Combat (book)|*Star Pilots: A History of Space Combat*]] with the [[Military protocol droid|military protocol droid]] [[M-3PO (Emtrey)|M-3PO]].[^StarPilots-1]
 
 ## Behind the scenes
 

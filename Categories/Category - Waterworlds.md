@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (205)
+## Pages in this category (206)
 
 - [[Acquis]]
 - [[Adamastor]]
@@ -113,6 +113,7 @@ In other languages
 - [[Jomark - Legends|Jomark/Legends]]
 - [[Julsujod III]]
 - [[Kaal - Legends|Kaal/Legends]]
+- [[Kabaira]]
 - [[Kalarba - Legends|Kalarba/Legends]]
 - [[Kamino]]
 - [[Kamino - Legends|Kamino/Legends]]

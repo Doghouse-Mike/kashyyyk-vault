@@ -3,8 +3,8 @@ title: "Jorn Kulish"
 aliases:
   - "Jorn Kurlish"
 source: "https://starwars.fandom.com/wiki/Jorn_Kulish"
-revision: 15689148
-archived: 2026-12-02
+revision: 15913747
+archived: 2026-12-31
 categories:
   - "[[Category - Galactic Republic Starfighter Corps personnel]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -36,7 +36,7 @@ In the aftermath of the battle, Foxfire Squadron were sent to load their Headhun
 
 During the journey, Kulish took his helmet out to help explain to the two agents the reason why he quit. Kulish subsequently disembarked at [[Denon - Legends|Denon]] and accidentally left his helmet behind, though he did not regret the loss.[^rote-1]
 
-[[Standard decade - Legends|Decade]] later, during the [[Galactic Civil War - Legends|Galactic Civil War]],[^nec-2] the prospective [[Jedi - Legends|Jedi]] [[Luke Skywalker - Legends|Luke Skywalker]] used Kulish's helmet while [[Jedi training - Legends|training]] against [[Remote - Legends|remotes]] aboard the *Stellar Envoy*–then known as the *Millennium Falcon*.[^anh-3]
+[[Standard decade - Legends|Decades]] later, during the [[Galactic Civil War - Legends|Galactic Civil War]],[^nec-2] the prospective [[Jedi - Legends|Jedi]] [[Luke Skywalker - Legends|Luke Skywalker]] used Kulish's helmet while [[Jedi training - Legends|training]] against [[Remote - Legends|remotes]] aboard the *Stellar Envoy*–then known as the *Millennium Falcon*.[^anh-3]
 
 ## Behind the scenes
 

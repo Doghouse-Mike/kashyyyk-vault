@@ -5,8 +5,8 @@ aliases:
   - "Crumb"
   - "Salacious C. Crumb"
 source: "https://starwars.fandom.com/wiki/Salacious_B._Crumb/Legends"
-revision: 15890038
-archived: 2026-12-21
+revision: 15913138
+archived: 2026-12-31
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Individuals with he - him pronouns]]"

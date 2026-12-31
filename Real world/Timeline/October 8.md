@@ -3,8 +3,8 @@ title: "October 8"
 aliases:
   - "Oct 8"
 source: "https://starwars.fandom.com/wiki/October_8"
-revision: 15911394
-archived: 2026-12-29
+revision: 15913167
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

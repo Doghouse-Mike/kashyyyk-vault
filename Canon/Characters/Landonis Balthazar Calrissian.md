@@ -17,8 +17,8 @@ aliases:
   - "Tamtel Skreej"
   - "Zuberi Viktor"
 source: "https://starwars.fandom.com/wiki/Landonis_Balthazar_Calrissian"
-revision: 15897130
-archived: 2026-12-21
+revision: 15913239
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Starfighter Corps generals]]"
   - "[[Category - Baron Administrators]]"
@@ -902,6 +902,7 @@ Calrissian's original name in early drafts was Lando Kadar. Three options for th
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure - Galactic Missions|LEGO Star Wars: Build Your Own Adventure: Galactic Missions]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)

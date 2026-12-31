@@ -1,8 +1,8 @@
 ---
 title: "Ted Grossman"
 source: "https://starwars.fandom.com/wiki/Ted_Grossman"
-revision: 15912496
-archived: 2026-12-29
+revision: 15914056
+archived: 2026-12-31
 categories:
   - "[[Category - Star Wars - Episode VI Return of the Jedi actors]]"
   - "[[Category - Stunt performers]]"
@@ -31,5 +31,5 @@ tags:
 
 ## Notes and references
 
-[^Deadline-1]: [Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95](https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/) by Erik Pederson on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[December 26]], [[2026]]) ([backup link](https://web.archive.org/web/20261228213849/https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/))
+[^Deadline-1]: [Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95](https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667) by Erik Pederson on [*Deadline*](https://en.wikipedia.org/wiki/Deadline_Hollywood) ([[December 26]], [[2026]]) ([backup link](https://web.archive.org/web/20261228213849/https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667))
 [^ROTJ-2]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]

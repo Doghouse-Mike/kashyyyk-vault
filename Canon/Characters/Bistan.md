@@ -1,8 +1,8 @@
 ---
 title: "Bistan"
 source: "https://starwars.fandom.com/wiki/Bistan"
-revision: 15704366
-archived: 2026-12-02
+revision: 15913227
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Military enlisted personnel]]"
   - "[[Category - Alliance Special Forces personnel]]"
@@ -105,6 +105,7 @@ They first appeared prior to the release of the film, in the [[Star Wars video g
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [[LEGO Kids Memory Game]]
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 

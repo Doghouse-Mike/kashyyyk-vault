@@ -1,8 +1,8 @@
 ---
 title: "Old Friends Not Forgotten"
 source: "https://starwars.fandom.com/wiki/Old_Friends_Not_Forgotten"
-revision: 15612430
-archived: 2026-12-02
+revision: 15913002
+archived: 2026-12-31
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -289,7 +289,7 @@ Characters
 
 Droid models
 
-| - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid\|R2 series astromech droid]]     - [[R4 astromech droid]] - [[Battle droid]]   - [[B-series battle droid]]     - [[B1-series battle droid]]       - [[OOM-series battle droid]]         - [[OOM command battle droid]]     - [[B2-series super battle droid]]   - [[DSD1 dwarf spider droid]]   - [[Octuptarra tri-droid]] - [[Droid tank]]   - [[NR-N99 Persuader-class droid enforcer\|NR-N99 *Persuader*-class droid enforcer]] - [[Droid starfighter]]   - [[Droid tri-fighter]] - [[Tactical droid]]   - [[ST-series military strategic analysis and tactics droid]] |
+| - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid\|R2 series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]] - [[Battle droid]]   - [[B-series battle droid]]     - [[B1-series battle droid]]       - [[OOM-series battle droid]]         - [[OOM command battle droid]]     - [[B2-series super battle droid]]   - [[DSD1 dwarf spider droid]]   - [[Octuptarra tri-droid]] - [[Droid tank]]   - [[NR-N99 Persuader-class droid enforcer\|NR-N99 *Persuader*-class droid enforcer]] - [[Droid starfighter]]   - [[Droid tri-fighter]] - [[Tactical droid]]   - [[ST-series military strategic analysis and tactics droid]] |
 | --- |
 
 Events

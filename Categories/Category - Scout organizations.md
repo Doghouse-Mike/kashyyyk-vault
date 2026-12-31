@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (11)
+## Pages in this category (12)
 
 - [[224th Recon Patrol Squad]]
 - [[Alpha Team]]
@@ -28,6 +28,7 @@ In other languages
 - [[Ar'alani's inspection group]]
 - [[Bearers of the Claatuvac stacks]]
 - [[Eighth Nebulan Scout Corps]]
+- [[Gossam Courivers - Legends|Gossam Courivers/Legends]]
 - [[Junior Galaxy Scout]]
 - [[Lakhasa Caravan]]
 - [[Lightning Squadron - Legends|Lightning Squadron/Legends]]

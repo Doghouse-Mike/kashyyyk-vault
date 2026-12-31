@@ -1,8 +1,8 @@
 ---
 title: "Kilassin"
 source: "https://starwars.fandom.com/wiki/Kilassin"
-revision: 15906799
-archived: 2026-12-25
+revision: 15913018
+archived: 2026-12-31
 categories:
   - "[[Category - Creatures of Cularin]]"
   - "[[Category - Creatures of unspecified diet]]"
@@ -47,6 +47,7 @@ In about [[19 BBY - Legends|19 BBY]], the criminal [[Len Markus]] traveled to th
 
 ## Appearances
 
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Clouds of Genarius - Clouded Paths|Clouds of Genarius: Clouded Paths]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Broken Orbits - Depths of Dorumaa|Broken Orbits: Depths of Dorumaa]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Blinking Eyes - Holes|Blinking Eyes: Holes]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

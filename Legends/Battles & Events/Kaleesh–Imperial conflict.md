@@ -3,11 +3,12 @@ title: "Kaleesh–Imperial conflict"
 aliases:
   - "Kaleesh-Imperial conflict"
 source: "https://starwars.fandom.com/wiki/Kaleesh–Imperial_conflict"
-revision: 15773795
-archived: 2026-12-02
+revision: 15913097
+archived: 2026-12-31
 categories:
   - "[[Category - Conflicts during the Imperial Period]]"
   - "[[Category - Conflicts of Wild Space]]"
+  - "[[Category - Kaleesh culture]]"
   - "[[Category - Legends articles]]"
 continuity: "Legends"
 kind: "Battles & Events"
@@ -73,4 +74,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Conflicto_Kaleesh-Imperial)
 
 - Related categories:
-- Battles of the Kaleesh–Imperial conflict
+- [[Category - Battles of the Kaleesh–Imperial conflict|Battles of the Kaleesh–Imperial conflict]]

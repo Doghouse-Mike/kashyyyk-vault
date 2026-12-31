@@ -26,8 +26,8 @@ aliases:
   - "Star Wars: Episode III: Revenge of the Sith"
   - "Star Wars: Revenge of the Sith"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith"
-revision: 15912126
-archived: 2026-12-29
+revision: 15912945
+archived: 2026-12-31
 categories:
   - "[[Category - 2005 releases]]"
   - "[[Category - Canon media]]"
@@ -340,12 +340,12 @@ The Senate holds a special session where Palpatine deceives them by telling them
 > ―Obi-Wan Kenobi and Yoda
 >
 
-![Darth Vader his pregnant wife in front of Obi-Wan.|250](https://static.wikia.nocookie.net/starwars/images/d/d6/PregnantDyingPadme.png/revision/latest/scale-to-width-down/800)
+![Darth Vader his pregnant wife in front of Obi-Wan.|250](https://static.wikia.nocookie.net/starwars/images/d/da/Anakinchoke.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Darth Vader his pregnant wife in front of Obi-Wan.
 
-Darth Vader [[Force choke|Force choked]] his pregnant wife in front of Obi-Wan.
+Darth Vader [[Force choke|Force chokes]] his pregnant wife in front of Obi-Wan.
 
 Obi-Wan and Yoda recalibrate the Temple's signal to warn all surviving Jedi to keep away from the Temple. Obi-Wan, wanting to know the truth, checks the security hologram recordings; to his horror, one recording shows Vader slaughtering younglings and then kneeling before Sidious. Yoda says that the Sith must be destroyed, but Obi-Wan is reluctant to kill Anakin and wants to go after the Emperor instead. Yoda, however, deems that Obi-Wan is not strong enough to face Sidious. Yoda reaffirms that Anakin is gone, "consumed" by Vader; he sets out to confront Sidious, telling Obi-Wan to "use his feelings" to find Vader.
 

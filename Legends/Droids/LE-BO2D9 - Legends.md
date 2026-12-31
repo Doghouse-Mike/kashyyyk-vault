@@ -4,8 +4,8 @@ aliases:
   - "LE-BO2D9/Legends"
   - "Leebo"
 source: "https://starwars.fandom.com/wiki/LE-BO2D9/Legends"
-revision: 15888992
-archived: 2026-12-21
+revision: 15913744
+archived: 2026-12-31
 categories:
   - "[[Category - Droids with masculine programming]]"
   - "[[Category - LE-series repair droids]]"
@@ -74,7 +74,7 @@ Dash, who seemed to believe his new possession acquired his former master's dry 
 
 Leebo accompanied Dash during his trip to [[Hoth - Legends|Hoth]], piloting the *Outrider* away from [[Echo Base - Legends|Echo Base]] and into the [[Hoth asteroid field - Legends|Hoth asteroid field]] following the [[Galactic Empire - Legends|Imperial]] [[Battle of Hoth - Legends|attack]]. He later aided Dash during his escapades on [[Ord Mantell - Legends|Ord Mantell]], [[Gall - Legends|Gall]], on bodyguard mission to protect [[Luke Skywalker - Legends|Luke Skywalker]] given by [[Leia Organa Solo - Legends|Princess Leia]], the assault on Imperial [[Freighter - Legends|freighter]], *[[Suprosa]]*, and then the rescue of [[Leia Organa Solo - Legends|Leia Organa]] from [[Xizor's Palace]], always guarding *Outrider* while offering Dash advice during his travels.[^Star-Wars-Shadows-of-the-Empire-video-game--3]
 
-After the rescue of Princess Leia, he received Dash back to the *Outrider*.[^SE6-4] Leebo summoned the [[Rogue Squadron - Legends|Rogue Quadron]] for support for their escape from [[Coruscant - Legends|Imperial Center]],[^Secrets-5] and also piloted the ship at the [[Battle over Coruscant]], while Rendar was manning the [[Turret - Legends|gun turret]]. At the end of the [[Starfighter combat - Legends|dogfight]], Leebo was at the cockpit of the *Outrider* when Rendar made a last-second escape into [[Hyperspace - Legends|hyperspace]], avoiding destruction in the maelstrom of debris from the exploded *Falleen's Fist*.[^Star-Wars-Shadows-of-the-Empire-video-game--3] To everyone else, it seemed as if the *Outrider* was destroyed and everyone onboard were killed.[^Star-Wars-Shadows-of-the-Empire-novel-6][^SE6-4]
+After the rescue of Princess Leia, he received Dash back to the *Outrider*.[^SE6-4] Leebo summoned the [[Rogue Squadron - Legends|Rogue Squadron]] for support for their escape from [[Coruscant - Legends|Imperial Center]],[^Secrets-5] and also piloted the ship at the [[Battle over Coruscant]], while Rendar was manning the [[Turret - Legends|gun turret]]. At the end of the [[Starfighter combat - Legends|dogfight]], Leebo was at the cockpit of the *Outrider* when Rendar made a last-second escape into [[Hyperspace - Legends|hyperspace]], avoiding destruction in the maelstrom of debris from the exploded *Falleen's Fist*.[^Star-Wars-Shadows-of-the-Empire-video-game--3] To everyone else, it seemed as if the *Outrider* was destroyed and everyone onboard were killed.[^Star-Wars-Shadows-of-the-Empire-novel-6][^SE6-4]
 
 ## Characteristics
 

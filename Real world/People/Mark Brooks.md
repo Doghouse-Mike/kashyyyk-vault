@@ -1,8 +1,8 @@
 ---
 title: "Mark Brooks"
 source: "https://starwars.fandom.com/wiki/Mark_Brooks"
-revision: 15861089
-archived: 2026-12-02
+revision: 15913074
+archived: 2026-12-31
 categories:
   - "[[Category - Card game artists]]"
   - "[[Category - Comic book cover artists]]"
@@ -97,4 +97,5 @@ Combined Midtown variant covers of *Darth Vader* (2015) 1, *Star Wars* (2015) 1 
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Mark_Brooks)
+- [français](https://starwars.fandom.com/fr/wiki/Mark_Brooks)
 - [polski](https://www.ossus.pl/biblioteka/Mark_Brooks)

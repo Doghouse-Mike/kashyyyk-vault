@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (130)
+## Pages in this category (129)
 
 - [[Abeloth's fleet]]
 - [[Alderaan Flotilla]]
@@ -147,7 +147,6 @@ In other languages
 - [[Trade Federation fleet - Legends|Trade Federation fleet/Legends]]
 - [[Tytun Rings]]
 - [[Ugor salvage fleet]]
-- [[United Warlord Fleets]]
 - [[Vagaari slaver fleet]]
 - [[Veiled Sorority]]
 - [[Wookiee fleet]]

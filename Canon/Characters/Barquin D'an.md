@@ -1,8 +1,8 @@
 ---
 title: "Barquin D'an"
 source: "https://starwars.fandom.com/wiki/Barquin_D'an"
-revision: 15814775
-archived: 2026-12-02
+revision: 15913244
+archived: 2026-12-31
 categories:
   - "[[Category - Bith]]"
   - "[[Category - Canon articles]]"
@@ -121,6 +121,10 @@ The character's mask and costume were designed from the costumes used for the Mo
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Hit it, Max!]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]]
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

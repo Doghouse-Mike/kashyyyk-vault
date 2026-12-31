@@ -1,8 +1,8 @@
 ---
 title: "Phoebos"
 source: "https://starwars.fandom.com/wiki/Phoebos"
-revision: 15869308
-archived: 2026-12-02
+revision: 15913745
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Engineers]]"
@@ -23,7 +23,7 @@ The prototype was entered virtually untested into an event on the [[Planet|plane
 
 ## Behind the scenes
 
-In the current *[[Star Wars]]* [[Canon|canon]], Phoebos was first mentioned in "Podracing on Tatooine," an article[^BMF51-7] written by [[Tim Veekhoven]][^SM-8] in the "[[Guide to the Galaxy]]" department of the [[Star Wars - Build the Millennium Falcon 51|fifty-first issue]] of [[De Agostini]]'s *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* magazine series,[^BMF51-7] which was published around [[December 23]], [[2015]].[^BMFdate-9] The [[Phoebos - Legends|Phoebos]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where the character was first mentioned in the [[2000]] reference book *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*, which was written by [[Kristin Lund]].[^InsideEP1-10] The [[2016]] reference book [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] misspells the character's name as Phoebus.[^CL-2]
+In the current *[[Star Wars]]* [[Canon|canon]], Phoebos was first mentioned in "Podracing on Tatooine," an article[^BMF51-7] written by [[Tim Veekhoven]][^SM-8] in the "[[Guide to the Galaxy]]" department of the [[Star Wars - Build the Millennium Falcon 51|fifty-first issue]] of [[DeAgostini|De Agostini]]'s *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* magazine series,[^BMF51-7] which was published around [[December 23]], [[2015]].[^BMFdate-9] [[Phoebos - Legends|Phoebos]] originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity, where the character was first mentioned in the [[1999]] reference book *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*, which was written by [[David West Reynolds (real person)|David West Reynolds]].[^EP1ICS-10] The [[2016]] reference book [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] misspells the character's name as Phoebus.[^CL-2]
 
 ## Sources
 
@@ -44,8 +44,8 @@ In the current *[[Star Wars]]* [[Canon|canon]], Phoebos was first mentioned in "
 [^BVDate-6]: [*Star Wars: Beyond Victory - A Mixed Reality Playset* from ILM – Exclusive Reveal](https://www.starwars.com/news/star-wars-beyond-victory-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250327153130/https://www.starwars.com/news/star-wars-beyond-victory-announce)) establishes that [[Star Wars - Beyond Victory - A Mixed Reality Playset|*Star Wars: Beyond Victory* - A Mixed Reality Playset]] takes place around the time of the events of *[[Solo - A Star Wars Story|Solo: A Star Wars Story]]*, which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[10 BBY]]. Therefore, *Star Wars: Beyond Victory* must take place around 10 [['ABY-BBY' dating system|BBY]].
 [^BMF51-7]: [[Star Wars - Build the Millennium Falcon 51|*Star Wars: Build the Millennium Falcon* 51]] [[Guide to the Galaxy|Guide to the Galaxy: Podracing on Tatooine]]
 [^SM-8]: Direct message from [[Tim Veekhoven]] — Used with permission
-[^BMFdate-9]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 51|*Star Wars: Build the Millennium Falcon* 51]] was published around [[December 23]], 2015.
-[^InsideEP1-10]: *[[Inside the Worlds of Star Wars - Episode I|Inside the Worlds of Star Wars: Episode I]]*
+[^BMFdate-9]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 51|*Star Wars: Build the Millennium Falcon* 51]] was published around [[December 23]], 2015.
+[^EP1ICS-10]: *[[Star Wars - Episode I Incredible Cross-Sections|Star Wars: Episode I Incredible Cross-Sections]]*
 
 In other languages
 

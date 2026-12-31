@@ -14,8 +14,8 @@ aliases:
   - "Snips"
   - "Sudoku"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Tano"
-revision: 15911265
-archived: 2026-12-29
+revision: 15913442
+archived: 2026-12-31
 categories:
   - "[[Category - Blue Squadron (Galactic Republic) personnel]]"
   - "[[Category - Canon articles]]"
@@ -2955,6 +2955,7 @@ As a Padawan, Tano is featured on a variant cover for the [[Star Wars (2025) 6|s
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Visual Dictionary Updated Edition]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 - [*LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past* Will Feature LEGO BrickHeadz Ahsoka and… Jaxxon?!](https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250419061039/https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past))

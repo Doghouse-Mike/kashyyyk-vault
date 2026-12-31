@@ -1,8 +1,8 @@
 ---
 title: "La Bataille de Tannahäuser"
 source: "https://starwars.fandom.com/wiki/La_Bataille_de_Tannahäuser"
-revision: 14785313
-archived: 2026-12-02
+revision: 15913562
+archived: 2026-12-31
 categories:
   - "[[Category - 1989 miscellaneous releases]]"
   - "[[Category - Dragon Radieux adventures]]"
@@ -82,4 +82,4 @@ Weapons and technology
 
 [^Dragon-Radieux-HS3-1]: "**La Bataille de Tannahäuser**" — [[Dragon Radieux HS3|*Dragon Radieux* HS3]]
 [^BR-2]: *[Blade Runner](https://bladerunner.fandom.com/wiki/Blade_Runner) (1982)*
-[^CB94-3]: "[[Grand Moff, droïd assassin & vieux cristaux]]" — [[Casus Belli 94|*Casus Belli* 94]] ([[List of unlicensed sources|Unlicensed]])
+[^CB94-3]: "[[Grand Moff, droïd assassin & vieux cristaux]]" — [[Casus Belli 94|*Casus Belli* 94]]

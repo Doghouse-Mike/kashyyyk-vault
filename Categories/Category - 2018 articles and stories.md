@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (151)
+## Pages in this category (153)
 
 - [[2-1b or Not 2-1b - Writing Shakespeare's Star Wars|2-1b or Not 2-1b: Writing Shakespeare's Star Wars]]
 - [[A Jedi's Control]]
@@ -84,6 +84,7 @@ In other languages
 - [[Lock the Door!]]
 - [[Long Live Leia]]
 - [[Luke Skywalker - The Wizard's Journey|Luke Skywalker: The Wizard's Journey]]
+- [[Luke's First Test]]
 - [[May the Furs Be With You]]
 - [[Meet the Resistance]]
 - [[Menacing Merch]]
@@ -138,6 +139,7 @@ In other languages
 - [[The Beast Within]]
 - [[The Competitors]]
 - [[The Droid That Knew Too Much]]
+- [[The Escape of BB-8]]
 - [[The Falcon Gambit!]]
 - [[The Holocrons of Fate (comic story)]]
 - [[The Instructor]]

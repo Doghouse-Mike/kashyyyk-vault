@@ -1,8 +1,8 @@
 ---
 title: "Rescue from Jabba's Palace (World of Reading)"
 source: "https://starwars.fandom.com/wiki/Rescue_from_Jabba's_Palace_(World_of_Reading)"
-revision: 15909915
-archived: 2026-12-27
+revision: 15913770
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Adaptations that need plot summary]]"
@@ -112,7 +112,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorlift]]   - [[Hoversled]]     - [[Jabba the Hutt's dais]]   - [[Repulsorcraft]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]* |
+| - [[Repulsorlift]]   - [[Hoversled]]     - [[Jabba the Hutt's dais]]   - [[Repulsorcraft]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]* |
 | --- |
 
 Weapons and technology

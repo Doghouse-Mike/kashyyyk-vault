@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,904)
+## Pages in this category (1,905)
 
 - [[8t88 - Legends|8t88/Legends]]
 - [[A'jidre Skrigatov]]
@@ -1028,4 +1028,4 @@ In other languages
 - [[Naley Frifa]]
 - [[Namoi Kann]]
 
-*…and 904 more — see this note's backlinks.*
+*…and 905 more — see this note's backlinks.*

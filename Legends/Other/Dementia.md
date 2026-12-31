@@ -1,8 +1,8 @@
 ---
 title: "Dementia"
 source: "https://starwars.fandom.com/wiki/Dementia"
-revision: 15632743
-archived: 2026-12-02
+revision: 15914246
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mental conditions]]"
@@ -21,6 +21,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (First appearance)
+- *[[Underworld - The Yavin Vassilika 1|Underworld: The Yavin Vassilika 1]]* (Mentioned only)
 - *[[X-Wing - Mercy Kill|X-Wing: Mercy Kill]]* (and [[X-Wing - Mercy Kill (audiobook)|audiobook]]) (Mentioned only)
 
 ## Sources

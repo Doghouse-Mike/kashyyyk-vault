@@ -1,8 +1,8 @@
 ---
 title: "Almas"
 source: "https://starwars.fandom.com/wiki/Almas"
-revision: 15755835
-archived: 2026-12-02
+revision: 15913034
+archived: 2026-12-31
 categories:
   - "[[Category - Cularin system locations]]"
   - "[[Category - Galactic Empire planets]]"
@@ -153,7 +153,7 @@ Years were calculated on the planet and elsewhere in the Cularin system using th
 ## Appearances
 
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]]) (Mentioned only)
-- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[Clouds of Genarius - Clouded Paths|Clouds of Genarius: Clouded Paths]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Indirect mention only)
 - "[[Clouds of Genarius - Into the Storm Clouds|Clouds of Genarius: Into the Storm Clouds]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Indirect mention only)
 - "[[An Official Engagement]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
@@ -201,4 +201,4 @@ In other languages
 - [italiano](https://starwars.fandom.com/it/wiki/Almas)
 
 - Related categories:
-- Almas locations
+- [[Category - Almas locations|Almas locations]]

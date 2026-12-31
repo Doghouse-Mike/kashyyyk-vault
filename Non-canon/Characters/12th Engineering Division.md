@@ -1,8 +1,8 @@
 ---
 title: "12th Engineering Division"
 source: "https://starwars.fandom.com/wiki/12th_Engineering_Division"
-revision: 13694233
-archived: 2026-12-02
+revision: 15914026
+archived: 2026-12-31
 categories:
   - "[[Category - Cut content from Star Wars - Knights of the Old Republic II - The Sith Lords]]"
   - "[[Category - Galactic Republic military units]]"
@@ -12,6 +12,8 @@ kind: "Characters"
 tags:
   - fandom/starwars
 ---
+0
+
 The **12th Engineering Division** was a [[Division - Legends|division]] that participated in the [[Battle of Malachor V]], under the command of [[Jedi General - Legends|Jedi General]] [[Meetra Surik]].
 
 ## Behind the scenes

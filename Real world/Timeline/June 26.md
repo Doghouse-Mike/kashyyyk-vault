@@ -3,8 +3,8 @@ title: "June 26"
 aliases:
   - "Jun 26"
 source: "https://starwars.fandom.com/wiki/June_26"
-revision: 15911315
-archived: 2026-12-29
+revision: 15913163
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

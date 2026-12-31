@@ -3,8 +3,8 @@ title: "Tala"
 aliases:
   - "Tox's sister"
 source: "https://starwars.fandom.com/wiki/Tala"
-revision: 15687071
-archived: 2026-12-03
+revision: 15914042
+archived: 2026-12-31
 categories:
   - "[[Category - Cut content from Star Wars - The High Republic]]"
   - "[[Category - Females]]"

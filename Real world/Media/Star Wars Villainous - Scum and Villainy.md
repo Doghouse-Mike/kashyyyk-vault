@@ -3,8 +3,8 @@ title: "Star Wars Villainous: Scum and Villainy"
 aliases:
   - "Star Wars Villainous: Scum and Villainy"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Villainous:_Scum_and_Villainy"
-revision: 15910817
-archived: 2026-12-27
+revision: 15913597
+archived: 2026-12-31
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon board games]]"

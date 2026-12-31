@@ -1,8 +1,8 @@
 ---
 title: "Dan Goldman"
 source: "https://starwars.fandom.com/wiki/Dan_Goldman"
-revision: 15839726
-archived: 2026-12-02
+revision: 15913203
+archived: 2026-12-31
 categories:
   - "[[Category - Star Wars - Episode I The Phantom Menace production staff]]"
 kind: "People"
@@ -21,4 +21,4 @@ tags:
 
 ## Sources
 
-- [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]]
+- *[[Star Wars - The Making of Episode I The Phantom Menace|Star Wars: The Making of Episode I The Phantom Menace]]*

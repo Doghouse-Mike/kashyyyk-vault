@@ -2,9 +2,10 @@
 title: "Metatheran Cartel operations office"
 aliases:
   - "Metatheran Cartel Gadrin office"
+  - "Metatheran Cartel headquarters"
 source: "https://starwars.fandom.com/wiki/Metatheran_Cartel_operations_office"
-revision: 12892444
-archived: 2026-12-02
+revision: 15913039
+archived: 2026-12-31
 categories:
   - "[[Category - Commercial buildings]]"
   - "[[Category - Cularin locations]]"
@@ -24,7 +25,7 @@ At the time of the infiltration, the front room had only a single desk remaining
 
 ## Appearances
 
-- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Oblivion's Kiss]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 

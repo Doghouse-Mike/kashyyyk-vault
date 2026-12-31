@@ -3,16 +3,13 @@ title: "Izvoshra/Legends"
 aliases:
   - "Izvoshra/Legends"
 source: "https://starwars.fandom.com/wiki/Izvoshra/Legends"
-revision: 15584314
-archived: 2026-12-02
+revision: 15913090
+archived: 2026-12-31
 categories:
-  - "[[Category - Bodyguards]]"
   - "[[Category - Kaleesh culture]]"
-  - "[[Category - Kaleesh warriors]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Military units]]"
   - "[[Category - Phrases]]"
-  - "[[Category - Soldiers]]"
   - "[[Category - Wild Space organizations]]"
 counterpart: "[[Izvoshra]]"
 affiliation:

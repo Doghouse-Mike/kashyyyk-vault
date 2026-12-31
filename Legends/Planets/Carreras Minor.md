@@ -1,8 +1,8 @@
 ---
 title: "Carreras Minor"
 source: "https://starwars.fandom.com/wiki/Carreras_Minor"
-revision: 15119569
-archived: 2026-12-02
+revision: 15913918
+archived: 2026-12-31
 categories:
   - "[[Category - Carreras system locations]]"
   - "[[Category - Legends articles]]"
@@ -19,6 +19,8 @@ system:
 grid_square: "L-19"
 atmosphere:
   - "Type III (breath mask required)"
+fauna:
+  - "[[Unidentified Carreras Minor tentacled serpent]]"
 continuity: "Legends"
 kind: "Planets"
 tags:
@@ -30,14 +32,15 @@ tags:
 > | | |
 > |---|---|
 > | **Astrographical information** | |
-> | Region | [[Outer Rim Territories - Legends\|Outer Rim Territories]][^Legacy-1-1][^EAOC-2] |
+> | Region | [[Outer Rim Territories - Legends\|Outer Rim Territories]][^L1-1][^EAOC-2] |
 > | Sector | [[Atravis sector - Legends\|Atravis sector]][^EAOC-2] |
-> | System | [[Carreras system - Legends\|Carreras system]][^Legacy-1-1][^EAOC-2] |
+> | System | [[Carreras system - Legends\|Carreras system]][^L1-1][^EAOC-2] |
 > | Grid square | L-19[^EAOC-2] |
 > | **Physical information** | |
-> | Atmosphere | [[Atmosphere - Legends#Type III atmospheres\|Type III]] ([[Breath mask - Legends\|breath mask]] required)[^Legacy-2-3] |
+> | Atmosphere | [[Atmosphere - Legends#Type III atmospheres\|Type III]][^PG-3] ([[Breath mask - Legends\|breath mask]] required)[^L3-4] |
+> | Fauna | A [[Unidentified Carreras Minor tentacled serpent\|creature]][^L3-4] |
 
-**Carreras Minor** was a [[Planet - Legends|planet]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. In [[138 ABY]], an [[Water - Legends|ice]] [[Carreras Minor ice mining platform|mining platform]] was operational on the planet's [[Planetary ring - Legends|ring]].[^Legacy-1-1]
+**Carreras Minor** was a [[Planet - Legends|planet]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]]. In [[138 ABY]], an [[Water - Legends|ice]] [[Carreras Minor ice mining platform|mining platform]] was operational on the planet's [[Planetary ring - Legends|ring]].[^L1-1]
 
 ## Appearances
 
@@ -46,6 +49,7 @@ tags:
 
 ## Notes and references
 
-[^Legacy-1-1]: [[Legacy (2013) 1|*Legacy* (2013) 1]]
+[^L1-1]: [[Legacy (2013) 1|*Legacy* (2013) 1]]
 [^EAOC-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-[^Legacy-2-3]: [[Legacy (2013) 3|*Legacy* (2013) 3]]
+[^PG-3]: The sourcebook *[[Planets of the Galaxy, Volume One]]* classifies [[Planet - Legends|worlds]] with [[Atmosphere - Legends|atmospheres]] that are unbreathable without [[Breath mask - Legends|breath masks]] as «Type III».
+[^L3-4]: [[Legacy (2013) 3|*Legacy* (2013) 3]]

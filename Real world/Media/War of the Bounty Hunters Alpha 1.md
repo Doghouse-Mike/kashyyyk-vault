@@ -1,8 +1,8 @@
 ---
 title: "War of the Bounty Hunters Alpha 1"
 source: "https://starwars.fandom.com/wiki/War_of_the_Bounty_Hunters_Alpha_1"
-revision: 15545609
-archived: 2026-12-03
+revision: 15913806
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -125,7 +125,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starship]]   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]* |
+| - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starship]]   - [[Frigate]]     - [[EF76 Nebulon-B escort frigate]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]* |
 | --- |
 
 Weapons and technology

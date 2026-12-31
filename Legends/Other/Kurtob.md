@@ -1,8 +1,8 @@
 ---
 title: "Kurtob"
 source: "https://starwars.fandom.com/wiki/Kurtob"
-revision: 15005700
-archived: 2026-12-02
+revision: 15913750
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Podracer manufacturers]]"
@@ -10,7 +10,7 @@ continuity: "Legends"
 tags:
   - fandom/starwars
 ---
-**Kurtob** was the manufacturer of the [[KRT 410C - Legends|KRT 410C]] [[Podracer - Legends|Podracer]].
+**Kurtob** was the manufacturer of the [[Alliance (speeder)|Alliance]] [[Speeder - Legends|speeder]][^Speeder-1] and the [[KRT 410C - Legends|KRT 410C]] [[Podracer - Legends|Podracer]].
 
 ## Appearances
 
@@ -27,5 +27,9 @@ tags:
 
    [*Star Wars*: The Old Republic Friends Trial Reward](https://www.swtor.com/info/news/news-article/20120710) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20180330125148/https://www.swtor.com/info/news/news-article/20120710))
 
+## Notes and references
+
+[^Speeder-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [*Star Wars*: The Old Republic Friends Trial Reward](https://www.swtor.com/info/news/news-article/20120710) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20180330125148/https://www.swtor.com/info/news/news-article/20120710))
+
 - Related categories:
-- Kurtob products
+- [[Category - Kurtob products|Kurtob products]]

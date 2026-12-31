@@ -1,8 +1,8 @@
 ---
 title: "Barelia flower"
 source: "https://starwars.fandom.com/wiki/Barelia_flower"
-revision: 15566130
-archived: 2026-12-02
+revision: 15913973
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Flowers]]"
@@ -22,8 +22,15 @@ tags:
 > | **Biological classification** | |
 > | Classification | [[Flower]][^Uprooted-1] |
 > | Place of origin | [[Tenoo]][^Uprooted-1] |
+> | Found on | [[Tenoo tree forest]][^Uprooted-1] |
+> | Lifespan | A [[Standard year\|year]][^Uprooted-1] |
 
-The **barelia flower** was a rare [[Flower|flower]] native to [[Tenoo]] that only bloomed once a year when Tenoo's two [[Moon|moons]] are full.[^Uprooted-1]
+> "*Blooms only in its natural habitat outside and when Tenoo's two moons are full.*"
+>
+> ―The flower's datapad entry
+>
+
+The **barelia flower** was a rare [[Flower|flower]] native to [[Tenoo]] that only bloomed once a [[Standard year|year]] when Tenoo's two [[Moon|moons]] were full, sprouting one new [[Seed|seed]]. Only one such flower existed, which thrived in one specific spot of the [[Tenoo tree forest]] where its conditions were met.[^Uprooted-1]
 
 ## Appearances
 

@@ -13,8 +13,9 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8)
+## Pages in this category (9)
 
+- [[Baffian marble]]
 - [[Durosian marble]]
 - [[Ithorian marble]]
 - [[Kiliad marble]]

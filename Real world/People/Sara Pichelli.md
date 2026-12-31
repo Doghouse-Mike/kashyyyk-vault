@@ -1,8 +1,8 @@
 ---
 title: "Sara Pichelli"
 source: "https://starwars.fandom.com/wiki/Sara_Pichelli"
-revision: 14541694
-archived: 2026-12-03
+revision: 15914179
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -44,3 +44,7 @@ tags:
 
    "[[Launchpad]]" — [[Star Wars Insider 217|*Star Wars Insider* 217]]
 - [Star Wars' Doctor Aphra Navigates the New Republic in New Ongoing Comic Series](https://www.marvel.com/articles/comics/star-wars-doctor-aphra-chaos-agent-1-cover-the-new-republic) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20250930182556/https://www.marvel.com/articles/comics/star-wars-doctor-aphra-chaos-agent-1-cover-the-new-republic))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Sara_Pichelli)

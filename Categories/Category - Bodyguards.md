@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (193)
+## Pages in this category (191)
 
 - [[Adri Reenogga]]
 - [[Aldar Beedo - Legends|Aldar Beedo/Legends]]
@@ -85,8 +85,6 @@ In other languages
 - [[Hella Brün]]
 - [[Hunter]]
 - [[Imperial Elite Guard]]
-- [[Izvoshra]]
-- [[Izvoshra - Legends|Izvoshra/Legends]]
 - [[Jak (Nautolan)]]
 - [[Jally]]
 - [[Jarg (mercenary)]]

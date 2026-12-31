@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Givin driver"
 source: "https://starwars.fandom.com/wiki/Unidentified_Givin_driver"
-revision: 15909782
-archived: 2026-12-27
+revision: 15913639
+archived: 2026-12-31
 categories:
   - "[[Category - Confederacy of Independent Systems individuals]]"
   - "[[Category - Givin]]"
@@ -33,9 +33,7 @@ This **individual** was a [[Givin - Legends|Givin]] who worked as a drilling veh
 
 ## Behind the scenes
 
-The Givin appeared in author [[Terry Bisson]]'s [[2002]] novel *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*, the second volume in the *[[Star Wars - Boba Fett|Star Wars: Boba Fett]]* series.[^crossfire-1]
-
-In chapter five of the novel, the individual was initially identified as a Givin but was referred to as a [[Geonosian - Legends|Geonosian]] a few sentences later.[^crossfire-1]
+The Givin appeared in author [[Terry Bisson]]'s [[2002]] novel *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*, the second volume in the *[[Star Wars - Boba Fett|Star Wars: Boba Fett]]* series. In chapter five of the novel, the individual was initially identified as a Givin but was referred to as a [[Geonosian - Legends|Geonosian]] a few sentences later.[^crossfire-1]
 
 ## Appearances
 

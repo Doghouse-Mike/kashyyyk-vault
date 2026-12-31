@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Koorivar Nihil"
 source: "https://starwars.fandom.com/wiki/Unidentified_Koorivar_Nihil"
-revision: 15723178
-archived: 2026-12-03
+revision: 15914158
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -31,3 +31,7 @@ A [[Koorivar]] **individual** was a [[Strike]] working for the [[Nihil]] [[Cloud
 ## Notes and references
 
 [^ITL-1]: *[[The High Republic - Into the Light|The High Republic: Into the Light]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Nihil_Koorivar_non_identifi%C3%A9)

@@ -3,8 +3,8 @@ title: "The Book of Boba Fett Junior Novel"
 aliases:
   - "The Book of Boba Fett (junior novel)"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_Junior_Novel"
-revision: 15566360
-archived: 2026-12-03
+revision: 15913823
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -94,7 +94,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Sail barge]] (Wreckage only) (In flashback(s)) - [[Space station]]   - [[Glavis Ringworld]] - [[Litter]]   - [[LO-KD57]] (Wreckage only) (In flashback(s))     - *[[Khetanna]]* (Wreckage only) (In flashback(s)) - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]* - [[Transport]] (In flashback(s))   - [[Sandcrawler]] (In flashback(s)) |
+| - [[Sail barge]] (Wreckage only) (In flashback(s)) - [[Space station]]   - [[Glavis Ringworld]] - [[Litter]]   - [[LO-KD57 sail barge]] (Wreckage only) (In flashback(s))     - *[[Khetanna]]* (Wreckage only) (In flashback(s)) - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]* - [[Transport]] (In flashback(s))   - [[Sandcrawler]] (In flashback(s)) |
 | --- |
 
 Weapons and technology

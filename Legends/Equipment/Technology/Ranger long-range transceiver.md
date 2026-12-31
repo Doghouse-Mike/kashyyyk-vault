@@ -1,9 +1,10 @@
 ---
 title: "Ranger long-range transceiver"
 source: "https://starwars.fandom.com/wiki/Ranger_long-range_transceiver"
-revision: 13889642
-archived: 2026-12-02
+revision: 15913310
+archived: 2026-12-31
 categories:
+  - "[[Category - Candidates for speedy deletion]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Sienar Fleet Systems products]]"
   - "[[Category - Transceivers]]"

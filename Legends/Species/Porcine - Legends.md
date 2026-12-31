@@ -3,8 +3,8 @@ title: "Porcine/Legends"
 aliases:
   - "Porcine/Legends"
 source: "https://starwars.fandom.com/wiki/Porcine/Legends"
-revision: 15787649
-archived: 2026-12-02
+revision: 15913020
+archived: 2026-12-31
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Legends articles]]"
@@ -22,6 +22,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (Mentioned only)
 - "[[Dead in the Water]]" — [[Star Wars - Age of Rebellion Game Master's Kit|*Star Wars: Age of Rebellion* Game Master's Kit]]
 - *[[The Bounty Hunter]]* (Mentioned only)

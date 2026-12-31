@@ -4,9 +4,10 @@ aliases:
   - "Maya Pei's Neo-Republican Collective"
   - "Maya Pei's cell"
 source: "https://starwars.fandom.com/wiki/Maya_Pei_Brigade"
-revision: 15713702
-archived: 2026-12-02
+revision: 15913117
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Rebel cells]]"
 affiliation:

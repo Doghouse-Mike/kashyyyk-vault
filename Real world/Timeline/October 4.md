@@ -3,8 +3,8 @@ title: "October 4"
 aliases:
   - "Oct 4"
 source: "https://starwars.fandom.com/wiki/October_4"
-revision: 15911413
-archived: 2026-12-29
+revision: 15913193
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

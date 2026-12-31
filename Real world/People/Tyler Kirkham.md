@@ -1,8 +1,8 @@
 ---
 title: "Tyler Kirkham"
 source: "https://starwars.fandom.com/wiki/Tyler_Kirkham"
-revision: 15163535
-archived: 2026-12-03
+revision: 15914178
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -22,3 +22,7 @@ tags:
 
    "[[Launchpad]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
 - *[[The Art of Star Wars - The High Republic - Volume II|The Art of Star Wars: The High Republic: Volume II]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Tyler_Kirkham)

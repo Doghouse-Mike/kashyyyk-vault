@@ -1,8 +1,8 @@
 ---
 title: "Pine tree"
 source: "https://starwars.fandom.com/wiki/Pine_tree"
-revision: 15787135
-archived: 2026-12-02
+revision: 15913024
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Trees]]"
@@ -27,6 +27,7 @@ In *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*, p
 ## Appearances
 
 - *[[Star Wars - Galactic Battlegrounds|Star Wars: Galactic Battlegrounds]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - *[[How the Ewoks Saved the Trees - An Old Ewok Legend|How the Ewoks Saved the Trees: An Old Ewok Legend]]*
 - "[[Celestia Galactica Photografica]]" — *[[Star Wars - Visionaries|Star Wars: Visionaries]]*

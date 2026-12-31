@@ -1,8 +1,8 @@
 ---
 title: "Ne Ganna Dateel Jabba"
 source: "https://starwars.fandom.com/wiki/Ne_Ganna_Dateel_Jabba"
-revision: 15816976
-archived: 2026-12-02
+revision: 15913849
+archived: 2026-12-31
 categories:
   - "[[Category - Art]]"
   - "[[Category - Canon articles]]"
@@ -34,7 +34,7 @@ tags:
 
 ## History
 
-By [[4 ABY]],[^Galactic-Atlas-3] the bas-relief decorated one of the walls of the *[[Khetanna]]*, Jabba's [[LO-KD57]] luxury [[Sail barge|sail barge]]. When the barge was destroyed due to the [[Rescue of Han Solo|actions]] of [[Luke Skywalker]], [[Leia Skywalker Organa Solo|Leia Organa]], and [[Landonis Balthazar Calrissian|Lando Calrissian]] to rescue [[Han Solo]],[^RotJ-1] *Ne Ganna Dateel Jabba* was presumed lost. However, by the time of the [[Cold War]], the bas-relief still existed, and had fallen in the hands of the [[Ithorian]] [[Collector|collector]] [[Dok-Ondar]], who put it in his [[Dok-Ondar's Den of Antiquities|Den of Antiquities]] in [[Black Spire Outpost]], on the [[Planet|planet]] [[Batuu]].[^Galaxy-sEdge-2]
+By [[4 ABY]],[^Galactic-Atlas-3] the bas-relief decorated one of the walls of the *[[Khetanna]]*, Jabba's [[LO-KD57 sail barge|LO-KD57]] luxury [[Sail barge|sail barge]]. When the barge was destroyed due to the [[Rescue of Han Solo|actions]] of [[Luke Skywalker]], [[Leia Skywalker Organa Solo|Leia Organa]], and [[Landonis Balthazar Calrissian|Lando Calrissian]] to rescue [[Han Solo]],[^RotJ-1] *Ne Ganna Dateel Jabba* was presumed lost. However, by the time of the [[Cold War]], the bas-relief still existed, and had fallen in the hands of the [[Ithorian]] [[Collector|collector]] [[Dok-Ondar]], who put it in his [[Dok-Ondar's Den of Antiquities|Den of Antiquities]] in [[Black Spire Outpost]], on the [[Planet|planet]] [[Batuu]].[^Galaxy-sEdge-2]
 
 ## Appearances
 

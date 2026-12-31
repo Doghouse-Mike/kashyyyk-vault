@@ -1,8 +1,8 @@
 ---
 title: "Catherine Saunders"
 source: "https://starwars.fandom.com/wiki/Catherine_Saunders"
-revision: 14576228
-archived: 2026-12-02
+revision: 15914248
+archived: 2026-12-31
 categories:
   - "[[Category - Young Reader authors]]"
 kind: "People"
@@ -24,3 +24,7 @@ Other non-Star Wars related works include *Spider-Man: The Amazing Story*, *High
 
 - [JacketFlap.com](https://www.jacketflap.com/catherine-saunders/24111) on [www.jacketflap.com](https://www.jacketflap.com) ([backup link](https://web.archive.org/web/20210314084519/https://www.jacketflap.com/catherine-saunders/24111))
 - [LibraryThing.com](http://www.librarything.com/author/saunderscatherine) on [www.librarything.com](http://www.librarything.com) ([backup link](https://web.archive.org/web/20210314084528/http://www.librarything.com/author/saunderscatherine))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Catherine_Saunders)

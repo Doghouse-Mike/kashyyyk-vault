@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Alien Archive"
   - "Alien Archive"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Alien_Archive"
-revision: 15772272
-archived: 2026-12-03
+revision: 15913779
+archived: 2026-12-31
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - 2019 releases]]"
@@ -106,7 +106,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Death Star]]   - [[DS-2 Death Star II Mobile Battle Station]] - [[Tribubble bongo\|Gungan bongo submarine]] - [[One Man Submersible Devilfish]] - [[Podracer]]   - [[BT310 Quadra]]   - [[Ord Pedrovia]]   - [[Sebulba's Podracer]] - [[Repulsorcraft]]   - [[Airspeeder]]     - [[Air taxi]]     - [[Koro-2 all-environment Exodrive airspeeder]] (Picture only)     - [[Skiff]]   - [[Landspeeder]]     - [[A-A4B truckspeeder\|Truckspeeder]]     - [[V-35 Courier]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]* - [[Sandcrawler]] - [[Starship\|Starcraft]]   - [[Capital ship]]     - [[Cruiser]]       - [[MC80 Star Cruiser]]         - *[[Home One]]*     - [[Star Destroyer]]       - [[MC85 Star Cruiser]]         - [[Raddus (MC85 Star Cruiser)\|*Raddus*]]   - [[Freighter]]     - [[Light freighter]]       - [[VCX series]]         - [[VCX-100 light freighter]]           - *[[Ghost]]*       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*       - [[YV-series]]         - [[YV-666 light freighter]]           - *[[Hound's Tooth]]*     - *[[Scarlet Vertha]]* |
+| - [[Death Star]]   - [[DS-2 Death Star II Mobile Battle Station]] - [[Tribubble bongo\|Gungan bongo submarine]] - [[One Man Submersible Devilfish]] - [[Podracer]]   - [[BT310 Quadra]]   - [[Ord Pedrovia]]   - [[Sebulba's Podracer]] - [[Repulsorcraft]]   - [[Airspeeder]]     - [[Air taxi]]     - [[Koro-2 all-environment Exodrive airspeeder]] (Picture only)     - [[Skiff]]   - [[Landspeeder]]     - [[A-A4B truckspeeder\|Truckspeeder]]     - [[V-35 Courier]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]* - [[Sandcrawler]] - [[Starship\|Starcraft]]   - [[Capital ship]]     - [[Cruiser]]       - [[MC80 Star Cruiser]]         - *[[Home One]]*     - [[Star Destroyer]]       - [[MC85 Star Cruiser]]         - [[Raddus (MC85 Star Cruiser)\|*Raddus*]]   - [[Freighter]]     - [[Light freighter]]       - [[VCX series]]         - [[VCX-100 light freighter]]           - *[[Ghost]]*       - [[YT-series]]         - [[YT-1300 light freighter]]           - *[[Millennium Falcon]]*       - [[YV-series]]         - [[YV-666 light freighter]]           - *[[Hound's Tooth]]*     - *[[Scarlet Vertha]]* |
 | --- |
 
 Weapons and technology

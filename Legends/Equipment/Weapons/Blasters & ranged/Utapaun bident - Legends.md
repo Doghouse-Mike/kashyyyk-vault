@@ -4,8 +4,8 @@ aliases:
   - "Utapaun bident/Legends"
   - "Bident"
 source: "https://starwars.fandom.com/wiki/Utapaun_bident/Legends"
-revision: 15909200
-archived: 2026-12-25
+revision: 15913380
+archived: 2026-12-31
 categories:
   - "[[Category - Blaster weaponry]]"
   - "[[Category - Legends articles]]"

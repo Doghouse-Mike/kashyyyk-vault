@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 4"
 aliases:
   - "Pathfinders 4"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_4"
-revision: 15908339
-archived: 2026-12-25
+revision: 15912949
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -97,7 +97,7 @@ Locations
 
 Organizations and titles
 
-| - [[Engineer]]   - [[Communications engineer]] - [[Galactic Republic]]   - [[Communications team]]     - Communications team (Bathoris) (Mentioned only; in the opening crawl)     - [[Communications team (Zirtona Listening Station)]] (First appearance)   - [[Outer Rim Exploration Team]]     - Pathfinder team     - [[Republic Pathfinder]] - Iza's family (First appearance) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
+| - [[Engineer]]   - [[Communications engineer]] - [[Galactic Republic]]   - [[Communications team]]     - Communications team (Bathoris) (Mentioned only; in the opening crawl)     - [[Communications team (Zirtona Listening Station)]] (First appearance)   - [[Outer Rim Exploration Team]]     - [[Pathfinder team (Lightbringer)\|Pathfinder team]]     - [[Republic Pathfinder]] - Iza's family (First appearance) - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
 | --- |
 
 Sentient species
@@ -128,7 +128,7 @@ Miscellanea
 
 [^Dark-Horse-1]: [Star Wars: The High Republic Adventures--Pathfinders #4](https://www.darkhorse.com/comics/3017-566/star-wars-the-high-republic-adventures-pathfinders-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260330205402/https://www.darkhorse.com/comics/3017-566/star-wars-the-high-republic-adventures-pathfinders-4))
 [^Issue-2]: ***The High Republic Adventures – Pathfinders* 4**
-[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the ***The High Republic Adventures – Pathfinders* 4** must occur around [[362 BBY]].
 [^DH-old-1-4]: [Star Wars: The High Republic Adventures--Pathfinders #4](https://www.darkhorse.com/comics/3017-566/star-wars-the-high-republic-adventures-pathfinders-4) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260330205402/https://www.darkhorse.com/comics/3017-566/star-wars-the-high-republic-adventures-pathfinders-4))
 [^Penguin-old-2-5]: ![PenguinRandomHouseComicsRetail|64](https://static.wikia.nocookie.net/starwars/images/5/54/PenguinRandomHouseComicsRetail.png/revision/latest/scale-to-width-down/800) [Star Wars: The High Republic Adventures--Pathfinders #4 (CVR A) (Jake Bartok)](https://www.prhcomics.com/book/?isbn=76156801489100411) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [Comics Retail website](https://prhcomics.com) ([backup link](https://web.archive.org/web/20260617001732/https://www.prhcomics.com/book/?isbn=76156801489100411))
 

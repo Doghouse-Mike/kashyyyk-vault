@@ -18,8 +18,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (8)
 
+- [[Category - Asmodee usages with custom archivedate|Category:Asmodee usages with custom archivedate]]
+- [[Category - AtomicMassGames usages with custom archivedate|Category:AtomicMassGames usages with custom archivedate]]
 - [[Category - Custom archivedate usages - Empty|Category:Custom archivedate usages/Empty]]
 - [[Category - Instagram usages with custom archivedate|Category:Instagram usages with custom archivedate]]
 - [[Category - SWU usages with custom archivedate|Category:SWU usages with custom archivedate]]

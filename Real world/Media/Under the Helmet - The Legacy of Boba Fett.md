@@ -5,8 +5,8 @@ aliases:
   - "Under The Helmet: The Legacy Of Boba Fett"
   - "Under The Helmet: The Legacy of Boba Fett"
 source: "https://starwars.fandom.com/wiki/Under_the_Helmet:_The_Legacy_of_Boba_Fett"
-revision: 15906584
-archived: 2026-12-21
+revision: 15913816
+archived: 2026-12-31
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Disney+ Originals]]"
@@ -76,7 +76,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57]]       - *[[Khetanna]]* - [[Sandcrawler]] - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[CR-series\|Alderaanian diplomatic cruiser]]   - [[Capital ship]]     - [[Dreadnought]]       - [[Star Dreadnought]]         - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]           - *[[Executor]]*     - [[Star Destroyer]]       - [[Venator-class Star Destroyer\|*Venator*-class Star Destroyer]]         - *[[Endurance]]*   - [[Corvette]]     - [[CR70 corvette]]       - *[[Tantive III]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Patrol ship]]     - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]       - *[[Slave I]]*   - *[[The Rolling Gales]]*   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]       - [[Shuttle 2743]]   - [[Starfighter]]     - [[Interceptor]]       - [[Delta-7 Aethersprite-class light interceptor\|Delta-7 *Aethersprite*-class light interceptor]]         - [[Obi-Wan Kenobi's Delta-7 Aethersprite-class light interceptor\|Obi-Wan Kenobi's Delta-7 *Aethersprite*-class light interceptor]] |
+| - [[Repulsorcraft]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - *[[Khetanna]]* - [[Sandcrawler]] - [[Skiff]]   - [[Bantha-II cargo skiff]] - [[Starship]]   - [[CR-series\|Alderaanian diplomatic cruiser]]   - [[Capital ship]]     - [[Dreadnought]]       - [[Star Dreadnought]]         - [[Executor-class Star Dreadnought\|*Executor*-class Star Dreadnought]]           - *[[Executor]]*     - [[Star Destroyer]]       - [[Venator-class Star Destroyer\|*Venator*-class Star Destroyer]]         - *[[Endurance]]*   - [[Corvette]]     - [[CR70 corvette]]       - *[[Tantive III]]*   - [[Freighter]]     - [[Light freighter]]       - [[YT-1300 light freighter]]         - *[[Millennium Falcon]]*   - [[Patrol ship]]     - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]       - *[[Slave I]]*   - *[[The Rolling Gales]]*   - [[Shuttle]]     - [[Lambda-class T-4a shuttle\|*Lambda*-class T-4a shuttle]]       - [[Shuttle 2743]]   - [[Starfighter]]     - [[Interceptor]]       - [[Delta-7 Aethersprite-class light interceptor\|Delta-7 *Aethersprite*-class light interceptor]]         - [[Obi-Wan Kenobi's Delta-7 Aethersprite-class light interceptor\|Obi-Wan Kenobi's Delta-7 *Aethersprite*-class light interceptor]] |
 | --- |
 
 Weapons and technology

@@ -1,8 +1,8 @@
 ---
 title: "Dune Sea Songs of Salt and Moonlight"
 source: "https://starwars.fandom.com/wiki/Dune_Sea_Songs_of_Salt_and_Moonlight"
-revision: 15878698
-archived: 2026-12-02
+revision: 15913836
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -83,7 +83,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Death Star]] (Mentioned only) - [[Freighter]] - [[Hoversled]] - [[Sail barge]] (Mentioned only)   - [[LO-KD57]] (Mentioned only)     - *[[Khetanna]]* (Mentioned only) - [[Speeder]]   - [[Speeder bike]]     - [[Joben T-85 speeder bike]]     - [[Swoop]] bike (Mentioned only) |
+| - [[Death Star]] (Mentioned only) - [[Freighter]] - [[Hoversled]] - [[Sail barge]] (Mentioned only)   - [[LO-KD57 sail barge]] (Mentioned only)     - *[[Khetanna]]* (Mentioned only) - [[Speeder]]   - [[Speeder bike]]     - [[Joben T-85 speeder bike]]     - [[Swoop]] bike (Mentioned only) |
 | --- |
 
 Weapons and technology

@@ -3,8 +3,8 @@ title: "July 11"
 aliases:
   - "Jul 11"
 source: "https://starwars.fandom.com/wiki/July_11"
-revision: 15911361
-archived: 2026-12-29
+revision: 15913164
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

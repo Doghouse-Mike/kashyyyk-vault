@@ -3,8 +3,8 @@ title: "February 2"
 aliases:
   - "Feb 2"
 source: "https://starwars.fandom.com/wiki/February_2"
-revision: 15676005
-archived: 2026-12-02
+revision: 15914048
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -14,6 +14,7 @@ tags:
 **February 2** is the 33rd day of the year. There are 332 days remaining (333 in leap years).
 
 - [[1930s#1939|1939]] – [[Jackie Burroughs]] is born.[^Jackie-Burroughs-1]
+- [[1960s#1966|1966]] – [[D.C. Douglas]] is born.[^D-C-Douglas-2]
 - [[1978]] – [[Adam Christopher]] is born.
 - [[1985]] – [[Return of the Jedi Weekly 85|*Return of the Jedi Weekly* 85]] published.
 - [[1995]] – *[[Ambush at Corellia]]* published.
@@ -53,6 +54,7 @@ tags:
 ## Notes and references
 
 [^Jackie-Burroughs-1]: *[[This Week! in Star Wars]]* [Battlefront II Updates, A Look Into Poe Dameron's Past, and More!](https://www.youtube.com/watch?v=_xt_rQZaZSo) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501234349/https://www.youtube.com/watch?v=_xt_rQZaZSo))
+[^D-C-Douglas-2]: [Douglas, D.C. 1966–](https://www.encyclopedia.com/education/news-wires-white-papers-and-books/douglas-dc-1966) on [Encyclopedia.com](https://en.wikipedia.org/wiki/Encyclopedia.com) ([backup link](https://web.archive.org/web/20250815163212/https://www.encyclopedia.com/education/news-wires-white-papers-and-books/douglas-dc-1966))
 
 ## External links
 

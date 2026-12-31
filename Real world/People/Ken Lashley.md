@@ -1,8 +1,8 @@
 ---
 title: "Ken Lashley"
 source: "https://starwars.fandom.com/wiki/Ken_Lashley"
-revision: 14277118
-archived: 2026-12-02
+revision: 15914183
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
 kind: "People"
@@ -42,3 +42,7 @@ tags:
 
    "[[Sacks Appeal]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]]
 - [Marvel Comics and Star Wars Celebrate Black History Month With New Variant Covers](https://www.marvel.com/articles/comics/star-wars-black-history-month-new-variant-covers-2025) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20241207071123/https://www.marvel.com/articles/comics/star-wars-black-history-month-new-variant-covers-2025))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Ken_Lashley)

@@ -1,8 +1,8 @@
 ---
 title: "Filson Bood"
 source: "https://starwars.fandom.com/wiki/Filson_Bood"
-revision: 15911511
-archived: 2026-12-29
+revision: 15913290
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -100,5 +100,5 @@ Filson Bood appeared in the [[The High Republic Adventures – Pathfinders 1|fir
 ## Notes and references
 
 [^Pathfinders-1-1]: [[The High Republic Adventures – Pathfinders 1|*The High Republic Adventures – Pathfinders* 1]]
-[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
-[^Dark-Horse-3]: [RETURN TO THE HIGH REPUBLIC AS GEORGE MANN AND PARTHA PRATIM EXPLORE "PATHFINDERS"](https://web.archive.org/web/20251011175904/https://www.darkhorse.com/Blog/4567/return-to-the-high-republic-as-george-mann-and-par) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com)  ([original link](https://www.darkhorse.com/Blog/4567/return-to-the-high-republic-as-george-mann-and-par) is obsolete)
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the [[The High Republic Adventures – Pathfinders 1|*The High Republic Adventures – Pathfinders* 1]] must occur around [[362 BBY]].
+[^Dark-Horse-3]: [Star Wars: The High Republic Adventures--Pathfinders #1](https://www.darkhorse.com/comics/3017-563/star-wars-the-high-republic-adventures-pathfinders-1) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260127044740/https://www.darkhorse.com/comics/3017-563/star-wars-the-high-republic-adventures-pathfinders-1))

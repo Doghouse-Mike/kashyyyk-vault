@@ -1,10 +1,8 @@
 ---
 title: "R7 (Carson Teva)"
-aliases:
-  - "Unidentified New Republic astromech"
 source: "https://starwars.fandom.com/wiki/R7_(Carson_Teva)"
-revision: 15876364
-archived: 2026-12-02
+revision: 15913446
+archived: 2026-12-31
 categories:
   - "[[Category - Adelphi Rangers personnel]]"
   - "[[Category - Canon articles]]"

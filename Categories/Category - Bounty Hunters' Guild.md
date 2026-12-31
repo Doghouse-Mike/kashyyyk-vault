@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (31)
+## Pages in this category (34)
 
 - [[Armory Master]]
 - [[Associate Managing Director of Accounts]]
@@ -29,6 +29,9 @@ In other languages
 - [[Bounty Hunter Wars]]
 - [[Bounty Hunters Guild Handbook]]
 - [[Bounty Hunters Guild Social Club]]
+- [[Bounty Hunters Guildhouse (Port Haven)]]
+- [[Bounty Hunters Guildhouse (Tatooine)]]
+- [[Bounty Hunters Guildhouse (Terminus)]]
 - [[Bounty Hunters' Creed]]
 - [[Category - Bounty hunter houses|Category:Bounty hunter houses]]
 - [[Category - Bounty Hunters' Guild members|Category:Bounty Hunters' Guild members]]

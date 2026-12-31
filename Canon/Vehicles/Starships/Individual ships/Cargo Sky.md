@@ -1,14 +1,15 @@
 ---
 title: "Cargo Sky"
 source: "https://starwars.fandom.com/wiki/Cargo_Sky"
-revision: 15446093
-archived: 2026-12-02
+revision: 15913186
+archived: 2026-12-31
 categories:
   - "[[Category - Alderaanian starships]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Wayfarer-class medium freighters]]"
 affiliation:
   - "[[House of Organa]]"
+  - "[[Bail Organa's resistance movement]]"
 type: "Transport"
 model:
   - "[[Wayfarer-class medium freighter]]"
@@ -25,7 +26,7 @@ tags:
 > | Model | [[Wayfarer-class medium freighter\|*Wayfarer*-class medium freighter]][^Dawn-1] |
 > | Type | [[Transport]][^Dawn-1] |
 > | **Usage** | |
-> | Affiliation | [[House of Organa]][^Dawn-1] |
+> | Affiliation | • [[House of Organa]][^Dawn-1]<br>• [[Bail Organa's resistance movement]][^Dawn-1] |
 
 The ***Cargo Sky*** was a [[Wayfarer-class medium freighter|*Wayfarer*-class medium transport]] that was part of [[Senator]] [[Bail Prestor Organa|Bail Organa's]] resistance movement During the [[Blockade of Ibaar|blockade]] of the [[Planet|planet]] [[Ibaar]], Organa ordered the *Cargo Sky* and the *[[Cargo Comet]]* to be loaded with supplies and military equipment and to deliver it to the [[Ibaar rebel network|rebel network]] operating there.[^Dawn-1]
 

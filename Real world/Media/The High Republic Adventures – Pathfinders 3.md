@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 3"
 aliases:
   - "Pathfinders 3"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_3"
-revision: 15910427
-archived: 2026-12-27
+revision: 15912948
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -35,7 +35,7 @@ tags:
 > | Preceded by | [[The High Republic Adventures – Pathfinders 2\|*The High Republic Adventures – Pathfinders* 2]] |
 > | Followed by | [[The High Republic Adventures – Pathfinders 4\|*The High Republic Adventures – Pathfinders* 4]] |
 
-***The High Republic Adventures – Pathfinders* 3** is the third issue of the [[Star Wars comic books|comic]] book miniseries *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]*. The issue was written by [[George Mann]], illustrated by Partha Pratim, Jagdish Kumar, and [[Michael Atiyeh]], and published by [[Dark Horse Comics]] on [[July 8]], [[2026]].
+***The High Republic Adventures – Pathfinders* 3** is the third issue of the [[Star Wars comic books|comic]] book miniseries *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]*. The issue was written by [[George Mann]], illustrated by [[Partha Pratim]], Jagdish Kumar, and [[Michael Atiyeh]], and published by [[Dark Horse Comics]] on [[July 8]], [[2026]].
 
 ## Publisher's summary
 
@@ -100,7 +100,7 @@ Locations
 
 Organizations and titles
 
-| - [[Galactic Republic]]   - [[Communications team]]   - [[Environmental science team]] (First appearance) (First identified as environmantal science team)     - [[Environmental science team (Bathoris)]] (First appearance)   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - Pathfinder team - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
+| - [[Galactic Republic]]   - [[Communications team]]   - [[Environmental science team]] (First appearance) (First identified as environmantal science team)     - [[Environmental science team (Bathoris)]] (First appearance)   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - [[Pathfinder team (Lightbringer)\|Pathfinder team]] - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Knight]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] |
 | --- |
 
 Sentient species
@@ -130,7 +130,7 @@ Miscellanea
 ## Notes and references
 
 [^Dark-Horse-Current-1]: [Star Wars: The High Republic Adventures--Pathfinders #3](https://www.darkhorse.com/Comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260602180736/https://www.darkhorse.com/Comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3))
-[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the ***The High Republic Adventures – Pathfinders* 3** must occur around [[362 BBY]].
 [^DH-old-1-3]: [Star Wars: The High Republic Adventures--Pathfinders #3](https://web.archive.org/web/20260219213503/https://www.darkhorse.com/comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) (recorded on February 19, 2026; content not present on [current version](https://www.darkhorse.com/comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3))
 [^DH-old-2-4]: [Star Wars: The High Republic Adventures--Pathfinders #3](https://www.darkhorse.com/comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260602180736/https://www.darkhorse.com/comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3))
 [^DH-old-3-5]: [Star Wars: The High Republic Adventures--Pathfinders #3](https://web.archive.org/web/20260516062816/https://www.darkhorse.com/Comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) (recorded on May 16, 2026; content not present on [current version](https://www.darkhorse.com/Comics/3017-565/star-wars-the-high-republic-adventures-pathfinders-3))

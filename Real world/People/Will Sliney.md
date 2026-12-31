@@ -1,8 +1,8 @@
 ---
 title: "Will Sliney"
 source: "https://starwars.fandom.com/wiki/Will_Sliney"
-revision: 15762990
-archived: 2026-12-03
+revision: 15914123
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -115,5 +115,6 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Will_Sliney)
+- [français](https://starwars.fandom.com/fr/wiki/Will_Sliney)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A6%E3%82%A3%E3%83%AB%E3%83%BB%E3%82%B9%E3%83%AA%E3%83%8B%E3%83%BC)
 - [polski](https://www.ossus.pl/biblioteka/Will_Sliney)

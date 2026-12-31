@@ -3,8 +3,8 @@ title: "Everyone's a Critic (short story)"
 aliases:
   - "Everyone's a Critic"
 source: "https://starwars.fandom.com/wiki/Everyone's_a_Critic_(short_story)"
-revision: 15878682
-archived: 2026-12-02
+revision: 15913837
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -101,7 +101,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starship]] |
+| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starship]] |
 | --- |
 
 Weapons and technology

@@ -1,11 +1,11 @@
 ---
 title: "Kamen"
 source: "https://starwars.fandom.com/wiki/Kamen"
-revision: 15402385
-archived: 2026-12-02
+revision: 15913082
+archived: 2026-12-31
 categories:
+  - "[[Category - Kolkpravis organizational military units]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
 kind: "Organizations"
 tags:

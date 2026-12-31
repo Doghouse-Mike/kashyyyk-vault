@@ -3,8 +3,8 @@ title: "CSL-430 hover transport"
 aliases:
   - "Imperial ground troop transport"
 source: "https://starwars.fandom.com/wiki/CSL-430_hover_transport"
-revision: 15905203
-archived: 2026-12-21
+revision: 15913716
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft troop transport classes]]"
@@ -62,7 +62,7 @@ The CSL-430 was taken into service by the Galactic Empire as cargo and personnel
 
 The CSL-430 was operated by the Empire on the [[Mid Rim Territories|Mid-Rim]] [[Mining|minig]] [[Planet|planet]] [[Mapuzo]] where it was used by the Imperial [[Mapuzo battery|battery]] that protected the planetary operation. In [[9 BBY]], one single skiff transported a detachment of the local forces to an Imperial checkpoint in order to intervene the attack of [[Obi-Wan Kenobi]].[^DoRVG-2] The detachment riding on the CSL-430 consisted of three Imperial [[Stormtrooper|stormtroopers]] and was under the lead of [[Captain]] [[Tala Durith]] of the [[Imperial Army]]. Durith, however, had sevretly joined the underground network [[Hidden Path]] and came to rescue [[Obi-Wan Kenobi]] who was accompanied by young [[Leia Skywalker Organa Solo|Leia Organa]]. As the transport approached the checkpoint, it lowered the bow ramp and the stormtroopers stormed down, but were then swiftly taken out from behind by Durith.[^Part-III-1]
 
-Later during the reign of the Empire, four CSL-430 were deployed on the planet [[Harreld]] for a seaborne attack. During the operation, the four skiffs carried stormtroopers and shoretroopers under the commando of [[Anakin Skywalker|Darth Vader]] into [[Mission to Harreld|battle]].[^RO-DV1-3]
+Later during the reign of the Empire, four CSL-430 were deployed on the oceanic planet [[Harreld]] for a seaborne attack on the planet's only insular entrance to its inhabited cavernous inner layers. During the operation, the four skiffs carried stormtroopers and shoretroopers under the commando of [[Anakin Skywalker|Darth Vader]] into [[Mission to Harreld|battle]]. The transports were part of the forces on board of Director [[Orson Callan Krennic]]'s [[Imperial-class Star Destroyer|star destroyer]] which was orbiting Harreld. Krennic had previously traveled to the planet and carried out negotiations with Harreld's leader [[Harqque]], but these attempts had failed so far. When Krennic returned to his star destroyer with his personal [[Delta-class T-3c shuttle|shuttle]], [[ST-149]], he was bereft of the negotiations by [[Sith Lord]] [[Anakin Skywalker]]|Dart Vader\]\]. Vader had just arrived on the star destroyer, unknown to Krennic, after [[Galactic Emperor]] [[Darth Sidious|Palpatine]] had become impatient. Taking matters in his own hands, Vader ordered landing party to be readied. Using a [[Sentinel-class landing craft]], four CSL-430 hover transports were send to the planet's watery surface and dispatched in safe distance from Harreld's entrance island. Leaving the shuttle through its lowered loading ramp, the skiffs moved under full speed towards the island, carrying a squad comprised of stormtroopers and shoretroopers each. Darth Vader rode himself on one of the skiffs with its troopers. When nearing the heavily defended entrance island, the four transports got under heavy fire of the defending forces. The CSL-430s were unable to return fire or to fend of the enemy fire in lack of shields or strong armor. As a result, all four skiffs were hit and quickly destroyed.[^RO-DV1-3]
 
 ## Appearances
 

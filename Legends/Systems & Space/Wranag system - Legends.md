@@ -3,8 +3,8 @@ title: "Wranag system/Legends"
 aliases:
   - "Wranag system/Legends"
 source: "https://starwars.fandom.com/wiki/Wranag_system/Legends"
-revision: 15072782
-archived: 2026-12-03
+revision: 15913182
+archived: 2026-12-31
 categories:
   - "[[Category - Bajic sector locations]]"
   - "[[Category - Legends articles]]"
@@ -36,7 +36,7 @@ The **Wranag system** was a [[Star system - Legends|star system]] located within
 
 ## Sources
 
-- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First mentioned)
 
 ## Notes and references
 

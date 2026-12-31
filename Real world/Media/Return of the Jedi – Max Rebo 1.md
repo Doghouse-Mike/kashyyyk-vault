@@ -4,8 +4,8 @@ aliases:
   - "Max Rebo 1"
   - "Return of the Jedi - Max Rebo 1"
 source: "https://starwars.fandom.com/wiki/Return_of_the_Jedi_–_Max_Rebo_1"
-revision: 15873606
-archived: 2026-12-03
+revision: 15913828
+archived: 2026-12-31
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -142,7 +142,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]] (In flashback(s))   - [[Jabba the Hutt's dais]] (In flashback(s)) - [[Repulsorcraft]] (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Landspeeder]] (In flashback(s))     - [[Speeder bike]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Skiff]] (In flashback(s))   - [[Bantha-II cargo skiff]] (In flashback(s)) |
+| - [[Hoversled]] (In flashback(s))   - [[Jabba the Hutt's dais]] (In flashback(s)) - [[Repulsorcraft]] (In flashback(s))   - [[Speeder]] (In flashback(s))     - [[Landspeeder]] (In flashback(s))     - [[Speeder bike]] (In flashback(s)) - [[Sail barge]] (In flashback(s))   - [[LO-KD57 sail barge]] (In flashback(s))     - *[[Khetanna]]* (In flashback(s)) - [[Skiff]] (In flashback(s))   - [[Bantha-II cargo skiff]] (In flashback(s)) |
 | --- |
 
 Weapons and technology

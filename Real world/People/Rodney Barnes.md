@@ -1,8 +1,8 @@
 ---
 title: "Rodney Barnes"
 source: "https://starwars.fandom.com/wiki/Rodney_Barnes"
-revision: 15847507
-archived: 2026-12-03
+revision: 15914210
+archived: 2026-12-31
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Short story authors]]"
@@ -88,3 +88,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Rodney_Barnes)
+- [français](https://starwars.fandom.com/fr/wiki/Rodney_Barnes)

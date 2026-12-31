@@ -1,8 +1,8 @@
 ---
 title: "Ferroda"
 source: "https://starwars.fandom.com/wiki/Ferroda"
-revision: 15405736
-archived: 2026-12-02
+revision: 15914184
+archived: 2026-12-31
 categories:
   - "[[Category - Jedi Generals]]"
   - "[[Category - Jedi Purge victims]]"
@@ -66,7 +66,7 @@ After Master Ferroda's death his executioner, X2, regretted his decision of foll
 
 ## Behind the scenes
 
-Master Ferroda was originally created for the cancelled *[[Star Wars - Battlefront III|Star Wars: Battlefront III]]* from [[Free Radical Design]]. He would instead go on to be used in the [[2009]] [[Star Wars video games|video game]] *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*. His species is never stated in the game, though with blue skin and yellow markings he remarkably resembles the [[Pantoran - Legends|Pantoran]] (specifically [[Notluwiski Papanoida - Legends|Notluwiski Papanoida]]) this was also confirmed in 2021, when Rich May (Rebellion Developments' lead programmer in the development of *Elite Squadron*) stated that they didn't had an official word about it (his race), but that the original textures certainly had the yellow markings distinctive of a Pantoran.
+Master Ferroda was originally created for the cancelled *[[Star Wars - Battlefront III|Star Wars: Battlefront III]]* from [[Free Radical Design]]. He would instead go on to be used in the [[2009]] [[Star Wars video games|video game]] *[[Star Wars Battlefront - Elite Squadron|Star Wars Battlefront: Elite Squadron]]*. His species is never stated in the game, though with blue skin and yellow markings he closely resembles the [[Pantoran - Legends|Pantoran]] species (specifically [[Notluwiski Papanoida - Legends|Notluwiski Papanoida]]). This was later confirmed in 2021, when Rich May (Rebellion Developments' lead programmer in the development of *Elite Squadron*) stated that they didn't have an official name for his race, but that the original textures certainly had the yellow markings distinctive of a Pantoran.
 
 ## Appearances
 

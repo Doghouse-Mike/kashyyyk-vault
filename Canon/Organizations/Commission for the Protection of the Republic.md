@@ -3,8 +3,8 @@ title: "Commission for the Protection of the Republic"
 aliases:
   - "COMPOR"
 source: "https://starwars.fandom.com/wiki/Commission_for_the_Protection_of_the_Republic"
-revision: 15637253
-archived: 2026-12-02
+revision: 15914040
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic organizations]]"
@@ -65,7 +65,7 @@ Over [[Time|time]], COMPOR grew in membership and influence as the civil war spr
 
 ### Not a republic preserved, but transformed
 
-During the Clone Wars, the [[Unidentified director of COMPOR|Director of COMPOR]] was one of several Republic officials, such as [[Lieutenant Commander]] [[Orson Callan Krennic]], who attended a meeting held by the [[Strategic Advisory Cell]] in the [[Imperial Inspectorate HQ|Republic Center for Military Operations]]—a [[Republic Military|military]] complex located on the galactic [[Capital|capital]] [[Planet|world]] of [[Coruscant]]—prior to the first anniversary of the [[First Battle of Geonosis]]. Together, they discussed the [[Project Stardust|clandestine plan]] to create a [[Death Star|mobile battle station]].[^Catalyst-2]
+During the Clone Wars, the [[Unidentified director of COMPOR|Director of COMPOR]] was one of several Republic officials, such as [[Lieutenant Commander]] [[Orson Callan Krennic]] and the [[Unidentified chief of naval intelligence|chief of naval intelligence]], who attended a meeting held by the [[Strategic Advisory Cell]] in the [[Imperial Inspectorate HQ|Republic Center for Military Operations]]—a [[Republic Military|military]] complex located on the galactic [[Capital|capital]] [[Planet|world]] of [[Coruscant]]—prior to the first anniversary of the [[First Battle of Geonosis]]. Together, they discussed the [[Project Stardust|clandestine plan]] to create a [[Death Star|mobile battle station]].[^Catalyst-2]
 
 Although the war ended with the Confederacy's defeat, the Republic was also brought to an end by Chancellor Palpatine, who [[Proclamation of the New Order|declared]] himself [[Galactic Emperor]] of the [[Galactic Empire|First Galactic Empire]][^Episode-III-7] in [[19 BBY]].[^GA-8] As the [[New Order|new government]] rose in place of the old [[Democracy|democratic]] institution, COMPOR was subsequently reformed into the [[Commission for the Preservation of the New Order]] (COMPNOR).[^Tarkin-5] During the [[Imperial Era]], COMPNOR heavily relied on propaganda to support the Empire and its [[Emperor]], much as its predecessor had done for the Republic and its chancellor during the Clone Wars.[^Propaganda-1]
 

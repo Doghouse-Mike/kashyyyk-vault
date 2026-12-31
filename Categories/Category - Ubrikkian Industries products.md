@@ -66,7 +66,7 @@ In other languages
 - [[Khetanna - Legends|Khetanna/Legends]]
 - [[Kossak-class frigate]]
 - [[LD5 Land Speeder]]
-- [[LO-KD57]]
+- [[LO-KD57 sail barge]]
 - [[LuxurPort Zisparanza]]
 - [[Luxury-class sail barge]]
 - [[Minstrel-class space yacht]]

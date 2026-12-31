@@ -1,14 +1,15 @@
 ---
 title: "Cargo Comet"
 source: "https://starwars.fandom.com/wiki/Cargo_Comet"
-revision: 15446091
-archived: 2026-12-02
+revision: 15913185
+archived: 2026-12-31
 categories:
   - "[[Category - Alderaanian starships]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Wayfarer-class medium freighters]]"
 affiliation:
   - "[[House of Organa]]"
+  - "[[Bail Organa's resistance movement]]"
 type: "Transport"
 model:
   - "[[Wayfarer-class medium freighter]]"
@@ -25,7 +26,7 @@ tags:
 > | Model | [[Wayfarer-class medium freighter\|*Wayfarer*-class medium freighter]][^Dawn-1] |
 > | Type | [[Transport]][^Dawn-1] |
 > | **Usage** | |
-> | Affiliation | [[House of Organa]][^Dawn-1] |
+> | Affiliation | • [[House of Organa]][^Dawn-1]<br>• [[Bail Organa's resistance movement]][^Dawn-1] |
 
 The ***Cargo Comet*** was a [[Wayfarer-class medium freighter|*Wayfarer*-class medium freighter]] that was part of [[Senator]] [[Bail Prestor Organa|Bail Organa's]] secret resistance movement. During the [[Blockade of Ibaar|blockade of Ibaar]], Organa ordered the *Cargo Comet* and the *[[Cargo Sky]]* to be loaded with supplies and equipment and to deliver it past the [[Blockade|blockade]] to the [[Ibaar rebel network|rebel network]] operating there.[^Dawn-1]
 

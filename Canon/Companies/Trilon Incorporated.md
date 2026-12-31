@@ -3,8 +3,8 @@ title: "Trilon Incorporated"
 aliases:
   - "Trilon, Inc."
 source: "https://starwars.fandom.com/wiki/Trilon_Incorporated"
-revision: 15721842
-archived: 2026-12-03
+revision: 15912996
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Shipwrights]]"
@@ -41,5 +41,9 @@ In the new *[[Star Wars]]* [[Canon|canon]], Trilon Incorporated was first mentio
 [^A-Fistful-of-Credits-3]: [A Fistful of Credits](https://web.archive.org/web/20180828203010/https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) on [[Fantasy Flight Games]]' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) is obsolete)
 [^GG8-4]: *[[Galaxy Guide 8 - Scouts|Galaxy Guide 8: Scouts]]*
 
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%88%E3%83%AA%E3%83%AD%E3%83%B3%E7%A4%BE)
+
 - Related categories:
-- Trilon, Inc. products
+- [[Category - Trilon, Inc. products|Trilon, Inc. products]]

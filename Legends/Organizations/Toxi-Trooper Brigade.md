@@ -1,9 +1,10 @@
 ---
 title: "Toxi-Trooper Brigade"
 source: "https://starwars.fandom.com/wiki/Toxi-Trooper_Brigade"
-revision: 15532777
-archived: 2026-12-03
+revision: 15913125
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Military units and formations of the Imperial Army (Sith Empire)]]"
 affiliation:

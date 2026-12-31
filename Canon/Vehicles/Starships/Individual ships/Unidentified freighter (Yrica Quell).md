@@ -1,8 +1,8 @@
 ---
 title: "Unidentified freighter (Yrica Quell)"
 source: "https://starwars.fandom.com/wiki/Unidentified_freighter_(Yrica_Quell)"
-revision: 15506241
-archived: 2026-12-03
+revision: 15912914
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Freighters]]"
@@ -18,7 +18,7 @@ armament:
   - "Rotating single-cannon turret"
 navy:
   - "[[New Republic Defense Fleet]]"
-destroyed: "c. 5 ABY, a planetoid in the Cerberon system"
+destroyed: "5 ABY, a planetoid in the Cerberon system"
 continuity: "Canon"
 kind: "Starships"
 ship_class: "Individual ships"
@@ -38,7 +38,7 @@ tags:
 > | Life support | Equipped[^Shadow-Fall-1] |
 > | Other systems | • [[Temperature\|Heat]] shields[^Shadow-Fall-1]<br>• [[Tractor beam]][^Shadow-Fall-1] |
 > | **Usage** | |
-> | Destroyed | c. [[5 ABY]],[^SF-Date-2] a [[Unidentified planetoid (Cerberon system)\|planetoid]] in the [[Cerberon system]][^Shadow-Fall-1] |
+> | Destroyed | [[5 ABY]],[^SF-Date-2] a [[Unidentified planetoid (Cerberon system)\|planetoid]] in the [[Cerberon system]][^Shadow-Fall-1] |
 > | Affiliation | • [[New Republic]][^Shadow-Fall-1]<br>• [[New Republic Intelligence]][^Shadow-Fall-1] |
 > | Navy | [[New Republic Defense Fleet]][^Shadow-Fall-1] |
 
@@ -58,4 +58,4 @@ As Quell escaped in the freighter, which had taken further damage from her maneu
 ## Notes and references
 
 [^Shadow-Fall-1]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
-[^SF-Date-2]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that [[Shadow Fall - An Alphabet Squadron Novel|*Shadow Fall*]] takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[[Before the Awakening]]* states that [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of Endor. Given that *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^SF-Date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* to [[5 ABY]].

@@ -3,10 +3,10 @@ title: "Kaleesh cloak/Legends"
 aliases:
   - "Kaleesh cloak/Legends"
 source: "https://starwars.fandom.com/wiki/Kaleesh_cloak/Legends"
-revision: 15802334
-archived: 2026-12-02
+revision: 15913101
+archived: 2026-12-31
 categories:
-  - "[[Category - Kaleesh culture]]"
+  - "[[Category - Apparel of the Kaleesh]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Robes and cloaks]]"
 counterpart: "[[Kaleesh cloak]]"

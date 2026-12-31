@@ -5,8 +5,8 @@ aliases:
   - "Dosh language"
   - "Trandoshan language"
 source: "https://starwars.fandom.com/wiki/Dosh/Legends"
-revision: 15765216
-archived: 2026-12-02
+revision: 15914191
+archived: 2026-12-31
 categories:
   - "[[Category - Languages]]"
   - "[[Category - Legends articles]]"
@@ -55,6 +55,7 @@ Most Trandoshans were fluent in both Dosh and [[Galactic Basic Standard - Legend
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
 - *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Out Foxed]]"
 - *[[MedStar I - Battle Surgeons|MedStar I: Battle Surgeons]]*
 - *[[MedStar II - Jedi Healer|MedStar II: Jedi Healer]]*

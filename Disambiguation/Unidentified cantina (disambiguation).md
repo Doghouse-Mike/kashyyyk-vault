@@ -3,8 +3,8 @@ title: "Unidentified cantina (disambiguation)"
 aliases:
   - "Unidentified cantina"
 source: "https://starwars.fandom.com/wiki/Unidentified_cantina_(disambiguation)"
-revision: 15889924
-archived: 2026-12-21
+revision: 15913695
+archived: 2026-12-31
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -51,7 +51,7 @@ tags:
 - **[[Unidentified cantina (Coronet City)]]**
 - **Unidentified cantina (Grogen's territory)**
 - **[[Unidentified cantina (Isila Drutch)]]**
-- **[[Unidentified Katraasii cantina|Unidentified cantina (Katraasii)]]**
+- **[[Unidentified cantina 1 (Katraasii)]]**
 - **[[Unidentified cantina (Mari and Boba Fett)]]**
 - **Unidentified cantina (Mos Eisley)**
 - **[[Unidentified cantina (Phorliss)]]**

@@ -4,8 +4,8 @@ aliases:
   - "Nar Hida/Legends"
   - "Hida"
 source: "https://starwars.fandom.com/wiki/Nar_Hida/Legends"
-revision: 15911020
-archived: 2026-12-27
+revision: 15913663
+archived: 2026-12-31
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -72,6 +72,11 @@ Nar Hida would never balk at the prospect of a challenge, but his enthusiasm in 
 On the *Jendirian Valley*,[^aotc-2] Hida wore flowing, green [[Clothing - Legends|clothing]] that had [[Limb - Legends|tentacle]]-like appendages around the chest and shoulder area.[^cswe-5]
 
 ## Behind the scenes
+
+> "*I felt it was important to establish that Nar went on to help others in difficult situations. I like how this shows that Anakin and Padme's* \[sic\] *altruism on the freighter encouraged someone else to do good in the galaxy, which is something of an underlying theme in the movies, as well as a nice thought to end Nar's story on.*"
+>
+> ―Gregory Walker
+>
 
 ![Nar Hida was one of many extras in Star Wars: Episode II Attack of the Clones.|300](https://static.wikia.nocookie.net/starwars/images/1/18/Freighter_trampers.png/revision/latest/scale-to-width-down/800)
 

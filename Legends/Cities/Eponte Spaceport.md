@@ -3,8 +3,8 @@ title: "Eponte Spaceport"
 aliases:
   - "Eponte"
 source: "https://starwars.fandom.com/wiki/Eponte_Spaceport"
-revision: 15121418
-archived: 2026-12-02
+revision: 15913174
+archived: 2026-12-31
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Kabaira locations]]"
@@ -35,6 +35,7 @@ tags:
 ## Sources
 
 - *[[Star Wars Encyclopedia]]*
+- *[[The Complete Star Wars Encyclopedia]]*, Vol. II ("Kabaira")
 
 ## Notes and references
 

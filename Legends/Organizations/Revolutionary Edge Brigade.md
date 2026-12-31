@@ -1,10 +1,11 @@
 ---
 title: "Revolutionary Edge Brigade"
 source: "https://starwars.fandom.com/wiki/Revolutionary_Edge_Brigade"
-revision: 14313730
-archived: 2026-12-03
+revision: 15913118
+archived: 2026-12-31
 categories:
   - "[[Category - Anarchist groups]]"
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Organizations of Brentaal IV]]"
 continuity: "Legends"

@@ -1,8 +1,8 @@
 ---
 title: "Mapuzo"
 source: "https://starwars.fandom.com/wiki/Mapuzo"
-revision: 15884495
-archived: 2026-12-02
+revision: 15913471
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire planets]]"
@@ -63,7 +63,7 @@ tags:
 > | **Physical information** | |
 > | Class | Terrestrial[^Kenobi-III-3] |
 > | Atmosphere | [[Atmosphere\|Breathable]][^Kenobi-III-3] |
-> | Terrain | • Savannahs[^Kenobi-III-3]<br>• Plains[^Kenobi-III-3]<br>• [[Mountain\|Mountains]][^Kenobi-III-3]<br>• [[Rock]] formations[^Kenobi-III-3] |
+> | Terrain | • Savannahs[^Kenobi-III-3]<br>• Plains[^Kenobi-III-3]<br>• [[Mountain\|Mountains]][^Kenobi-III-3]<br>• [[Rock (disambiguation)\|Rock]] formations[^Kenobi-III-3] |
 > | Points of interest | • [[Unidentified Galactic Republic base]][^SWZC-4]<br>• [[Mapuzo checkpoint]][^Kenobi-III-3]<br>• [[Mapuzo mining village]][^Kenobi-III-3] |
 > | **Societal information** | |
 > | Other species | • [[Caskadag]][^Kenobi-III-3]<br>• [[Condluran]][^Kenobi-III-3]<br>• [[Human]][^Kenobi-III-3]<br>• [[Twi'lek]][^Kenobi-III-3]<br>• A [[Unidentified long-necked species\|long-necked species]][^Kenobi-III-3] |
@@ -141,4 +141,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Mapuzo)
 
 - Related categories:
-- Mapuzo locations
+- [[Category - Mapuzo locations|Mapuzo locations]]

@@ -3,8 +3,8 @@ title: "August 12"
 aliases:
   - "Aug 12"
 source: "https://starwars.fandom.com/wiki/August_12"
-revision: 15911321
-archived: 2026-12-29
+revision: 15913156
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7,939)
+## Pages in this category (7,941)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Deathfire'|"Deathfire"]]
@@ -1033,4 +1033,4 @@ In other languages
 - [[By't Distombe]]
 - [[Byph]]
 
-*…and 6,939 more — see this note's backlinks.*
+*…and 6,941 more — see this note's backlinks.*

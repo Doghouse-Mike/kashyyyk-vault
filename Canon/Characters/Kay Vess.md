@@ -3,8 +3,8 @@ title: "Kay Vess"
 aliases:
   - "Toren Valario Nupp"
 source: "https://starwars.fandom.com/wiki/Kay_Vess"
-revision: 15814680
-archived: 2026-12-02
+revision: 15913531
+archived: 2026-12-31
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Canon articles]]"
@@ -127,7 +127,7 @@ Upon waking up, Kay was confronted by the crime lord Sliro himself, who interrog
 
 Kay Vess fends off bandits with Waka after arriving on Toshara.
 
-With the ship heavily damaged, Kay crash-landed the *Trailblazer* on the surface of Toshara. Surviving the crash, Kay woke up seeing her partner Nix, along with finding and keeping a [[Jacket|jacket]] from the ship. After opening the rear door of the trailblazer, Kay sees a first Glimpse of the sun of Toshara, only to be immediately ambushed by the [[Rodian]] [[Technician|mechanic]] [[Waka]]. Waka missed, and denounced that he mistook Kay as "one of them," with the two soon being attacked by hired guns which Kay was able to [[Death|eliminate]]. After that, Waka suggested that he can repair the ship to get Kay off world. He directed her that the speeder can get her [[Mirogana]] City, where she could get the payment to the service by working for [[Gorak Palas]], the boss of the Pyke Syndicate. Kay accepted the deal, but warned Waka to keep the ship intact, or else, will hunt him down.[^Outlaws-1]
+With the ship heavily damaged, Kay crash-landed the *Trailblazer* on the surface of Toshara. Surviving the crash, Kay woke up seeing her partner Nix, along with finding and keeping a [[Jacket|jacket]] from the ship. After opening the rear door of the *Trailblazer*, Kay sees a first Glimpse of the sun of Toshara, only to be immediately ambushed by the [[Rodian]] [[Technician|mechanic]] [[Waka]]. Waka missed, and denounced that he mistook Kay as "one of them," with the two soon being attacked by hired guns which Kay was able to [[Death|eliminate]]. After that, Waka suggested that he can repair the ship to get Kay off world. He directed her that the speeder can get her [[Mirogana]] City, where she could get the payment to the service by working for [[Gorak Palas]], the boss of the Pyke Syndicate. Kay accepted the deal, but warned Waka to keep the ship intact, or else, will hunt him down.[^Outlaws-1]
 
 #### Working for the Syndicates
 
@@ -585,7 +585,7 @@ With the coordinates stolen, Calrissian transferred the payment and some other g
 
 Kay hears the message from the previously unknown Hondo Ohnaka.
 
-After receiving a message from the notorious pirate, former crime boss, and ex-leader of the [[Ohnaka Gang]], [[Hondo Ohnaka]], because Vess was now the owner of the Trailblazer, the starship formerly belonging to [[Jet Kordo]] (to whom Ohnaka sent the message seeking help), Kay, along with ND-5 and Nix, embarked on a journey alongside Ohnaka in search of a supposedly very valuable treasure. Although the journey did not have the desired outcome, it was not entirely useless, as it brought Vess closer to the [[Miyuki Trade League]], allowing her to be hired for various smuggling jobs, smuggling ion weapons, [[Bacta|bacta]], [[Rhydonium|rhydonium]], and [[Spice|spice]] for the Hutt Cartel, the Pyke Syndicate, the Crimson Dawn, and the Ashiga Clan.[^Outlaws-1]
+After receiving a message from the notorious pirate, former crime boss, and ex-leader of the [[Ohnaka Gang]], [[Hondo Ohnaka]], because Vess was now the owner of the *Trailblazer*, the starship formerly belonging to [[Jet Kordo]] (to whom Ohnaka sent the message seeking help), Kay, along with ND-5 and Nix, embarked on a journey alongside Ohnaka in search of a supposedly very valuable treasure. Although the journey did not have the desired outcome, it was not entirely useless, as it brought Vess closer to the [[Miyuki Trade League]], allowing her to be hired for various smuggling jobs, smuggling ion weapons, [[Bacta|bacta]], [[Rhydonium|rhydonium]], and [[Spice|spice]] for the Hutt Cartel, the Pyke Syndicate, the Crimson Dawn, and the Ashiga Clan.[^Outlaws-1]
 
 Assumption ends here.
 

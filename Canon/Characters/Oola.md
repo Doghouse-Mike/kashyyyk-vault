@@ -1,8 +1,8 @@
 ---
 title: "Oola"
 source: "https://starwars.fandom.com/wiki/Oola"
-revision: 15888410
-archived: 2026-12-21
+revision: 15913298
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dancers]]"
@@ -185,6 +185,7 @@ In an interview with the *Aggressive Negotiations* podcast, *[[Star Wars - The C
 ### Non-canon sources
 
 - *[[LEGO Star Wars - Chronicles of the Force|LEGO Star Wars: Chronicles of the Force]]*
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

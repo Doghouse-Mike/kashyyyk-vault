@@ -1,8 +1,8 @@
 ---
 title: "Mission to negotiate supplies from Ka'Pa the Hutt"
 source: "https://starwars.fandom.com/wiki/Mission_to_negotiate_supplies_from_Ka'Pa_the_Hutt"
-revision: 15779972
-archived: 2026-12-02
+revision: 15913697
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Katraasii]]"
@@ -75,7 +75,7 @@ Jade's ship, the *Shrike*, docked at Katraasii Spaceport
 > ―Mara Jade
 >
 
-On the behalf of the Hutt, Jade traveled to the planet [[Katraasii]] to apprehend [[Abron Mar]], Takara's right-hand man. She landed her ship, the [[Shrike (Alpha-52 starfighter)|*Shrike*]], and set off to find Mar, searching various [[Cantina - Legends|cantinas]] for [[Unidentified Katraasii cantina|Mar's favorite]]. Jade planned to secure information about Ka'Pa's stolen property, but she was instead subdued by Mar and sent to [[Takara's stronghold]], unconscious.[^MOTS-1]
+On the behalf of the Hutt, Jade traveled to the planet [[Katraasii]] to apprehend [[Abron Mar]], Takara's right-hand man. She landed her ship, the [[Shrike (Alpha-52 starfighter)|*Shrike*]], and set off to find Mar, searching various [[Cantina - Legends|cantinas]] for [[Unidentified cantina 1 (Katraasii)|Mar's favorite]]. Jade planned to secure information about Ka'Pa's stolen property, but she was instead subdued by Mar and sent to [[Takara's stronghold]], unconscious.[^MOTS-1]
 
 ## One last monstrous obstacle
 

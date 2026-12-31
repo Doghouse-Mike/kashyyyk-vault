@@ -4,8 +4,8 @@ aliases:
   - "Temperature/Legends"
   - "Centigrade"
 source: "https://starwars.fandom.com/wiki/Temperature/Legends"
-revision: 15901182
-archived: 2026-12-21
+revision: 15914222
+archived: 2026-12-31
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Physics]]"
@@ -29,6 +29,7 @@ tags:
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (Mentioned only)
 - [[Star Wars - A New Hope (novelization)|*Star Wars: A New Hope* novelization]] (and [[Star Wars - A New Hope (unabridged audiobook)|unabridged audiobook]]) (First appearance, in book)
 - *[[Under a Black Sun]]*

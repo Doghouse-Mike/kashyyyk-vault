@@ -1,8 +1,8 @@
 ---
 title: "Mission to Hutta"
 source: "https://starwars.fandom.com/wiki/Mission_to_Hutta"
-revision: 15901513
-archived: 2026-12-21
+revision: 15913536
+archived: 2026-12-31
 categories:
   - "[[Category - Battles in 3645 BBY]]"
   - "[[Category - Battles of Nal Hutta]]"
@@ -18,7 +18,7 @@ tags:
 > | | |
 > |---|---|
 > | Conflict | [[Cold War (Galactic Republic–Sith Empire)\|Cold War]][^Fatal-Alliance-1] |
-> | Date | c. [[3645 BBY]][^Fatal-Alliance-Date-2] |
+> | Date | Around [[3645 BBY]][^Fatal-Alliance-Date-2] |
 > | Place | [[Nal Hutta - Legends\|Hutta]][^Fatal-Alliance-1] |
 
 > "*Ever been to Hutta before?*"\
@@ -28,7 +28,7 @@ tags:
 > ―Larin Moxla and Shigar Konshi
 >
 
-Around [[3645 BBY]],[^Fatal-Alliance-Date-2] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], [[Republic Military - Legends|Republic forces]] undertook a **mission** to the [[Hutt - Legends|Hutt]] [[Homeworld - Legends|homeworld]] of [[Nal Hutta - Legends|Hutta]]. The operation saw [[Blackstar Squad]], a [[Republic Special Forces Division|Republic Special Forces]] team, dispatched to the independent [[Planet - Legends|planet]] to perform covert activities. During the operation the team ran into trouble and Special Forces [[Republic trooper|trooper]] [[Larin Moxla]] was barely able to make it out of Hutta.[^Fatal-Alliance-1] Two [[Standard year - Legends|years]] later, in [[3643 BBY]],[^Fatal-Alliance-Date-2] Moxla briefly recounted her previous experience on Hutta to [[Jedi - Legends|Jedi]] [[Padawan - Legends|Padawan]] [[Shigar Konshi]] before both were sent to the planet on another [[Skirmish in Tassaa Bareesh's palace|mission]].[^Fatal-Alliance-1]
+Around [[3645 BBY]],[^Fatal-Alliance-Date-2] during the [[Cold War (Galactic Republic–Sith Empire)|Cold War]] between the [[Galactic Republic - Legends|Galactic Republic]] and the [[Sith Empire (Post–Great Hyperspace War)|Sith Empire]], [[Republic Military - Legends|Republic forces]] undertook a **mission** to the [[Hutt - Legends|Hutt]] [[Homeworld - Legends|homeworld]] of [[Nal Hutta - Legends|Hutta]]. The operation saw [[Blackstar Squad]], a [[Republic Special Forces Division|Republic Special Forces]] team, dispatched to the independent [[Planet - Legends|planet]] to perform covert activities. During the operation, the team ran into trouble and Special Forces [[Republic trooper|trooper]] [[Larin Moxla]] was barely able to make it out of Hutta.[^Fatal-Alliance-1] Two [[Standard year - Legends|years]] later, in [[3643 BBY]],[^Fatal-Alliance-Date-2] Moxla briefly recounted her previous experience on Hutta to [[Jedi - Legends|Jedi]] [[Padawan - Legends|Padawan]] [[Shigar Konshi]] before both were sent to the planet on another [[Skirmish in Tassaa Bareesh's palace|mission]].[^Fatal-Alliance-1]
 
 ## Behind the scenes
 

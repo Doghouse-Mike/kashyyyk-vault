@@ -1,8 +1,8 @@
 ---
 title: "Tamra Bonvillain"
 source: "https://starwars.fandom.com/wiki/Tamra_Bonvillain"
-revision: 15877940
-archived: 2026-12-03
+revision: 15914145
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book colorists]]"
 kind: "People"
@@ -39,3 +39,7 @@ tags:
 - [[Age of Rebellion - Han Solo 1|*Age of Rebellion - Han Solo* 1]]
 - [[Age of Rebellion - Lando Calrissian 1|*Age of Rebellion - Lando Calrissian* 1]]
 - [[Age of Rebellion - Luke Skywalker 1|*Age of Rebellion - Luke Skywalker* 1]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Tamra_Bonvillain)

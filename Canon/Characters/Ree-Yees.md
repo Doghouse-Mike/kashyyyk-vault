@@ -3,8 +3,8 @@ title: "Ree-Yees"
 aliases:
   - "Ree Yees"
 source: "https://starwars.fandom.com/wiki/Ree-Yees"
-revision: 15818156
-archived: 2026-12-02
+revision: 15913775
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gran]]"
@@ -45,7 +45,7 @@ tags:
 > ―Jabba and Ree-Yees discuss the loss of Buboicullaar
 >
 
-**Ree-Yees** was a [[Gran]] [[Gender|male]] who worked for the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] and was responsible for watching [[Buboicullaar]], the Hutt's pet [[Frog-dog|frog-dog]]. On one occasion, Ree-Yees lost Buboicullaar on board Jabba's [[LO-KD57|sail barge]], the *[[Khetanna]]*, and was forced to clean the [[Repulsorcraft|vessel]] and search for the pet before Jabba revealed that he could summon the frog-dog with a simple call. The Gran was later part of a crowd that confronted the [[Bounty hunter|bounty hunter]] [[Boba Fett]] at the palace when Fett spoke with Jabba's [[Majordomo|majordomo]], [[Bib Fortuna]]; however Fett convinced Ree-Yees and the others to back down based on his reputation.
+**Ree-Yees** was a [[Gran]] [[Gender|male]] who worked for the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]] and was responsible for watching [[Buboicullaar]], the Hutt's pet [[Frog-dog|frog-dog]]. On one occasion, Ree-Yees lost Buboicullaar on board Jabba's [[LO-KD57 sail barge|sail barge]], the *[[Khetanna]]*, and was forced to clean the [[Repulsorcraft|vessel]] and search for the pet before Jabba revealed that he could summon the frog-dog with a simple call. The Gran was later part of a crowd that confronted the [[Bounty hunter|bounty hunter]] [[Boba Fett]] at the palace when Fett spoke with Jabba's [[Majordomo|majordomo]], [[Bib Fortuna]]; however Fett convinced Ree-Yees and the others to back down based on his reputation.
 
 Jabba's temporary [[Accountant|accountant]] [[Silvan Kaan]] fomented a rivalry between Ree-Yees and the [[Ithorian]] [[Charn Roondha]], whose position as "tax" and protection [[Currency|money]] collector for Jabba the Gran aspired to take. Kaan manipulated Roondha into attacking Ree-Yees in Jabba's throne room and the Ithorian defeated the Gran but was forced to spare him by the Hutt.
 
@@ -72,7 +72,7 @@ Once Skywalker himself arrived at the palace to free his various allies, Ree-Yee
 
 Jabba threatened to kill Ree-Yees after he lost Buboicullaar.
 
-The [[Gran]] [[Gender|male]] Ree-Yees was an exiled [[Thief|thief]][^Encyclopedia-3] from the [[Planet|planet]] [[Kinyen]][^Geektionary-French-1] who worked as an insignificant henchman in the [[Jabba's criminal empire|criminal empire]] of the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]].[^Geektionary-5] A part of the Hutt's entourage, he had the unglamorous job of looking after the crime lord's guard dog, the [[Frog-dog|frog-dog]] [[Buboicullaar]].[^CVD-7] On one occasion, Ree-Yees lost track of Buboicullaar on board Jabba's [[LO-KD57|sail barge]], the *[[Khetanna]]*. Angered, the Hutt had Ree-Yees brought before him by a pair of guards on the [[Sail barge|sail barge]]'s top deck while the vehicle hovered above a junkyard on the planet [[Tatooine]].[^Dirty-6]
+The [[Gran]] [[Gender|male]] Ree-Yees was an exiled [[Thief|thief]][^Encyclopedia-3] from the [[Planet|planet]] [[Kinyen]][^Geektionary-French-1] who worked as an insignificant henchman in the [[Jabba's criminal empire|criminal empire]] of the [[Hutt]] [[Crime lord|crime lord]] [[Jabba Desilijic Tiure]].[^Geektionary-5] A part of the Hutt's entourage, he had the unglamorous job of looking after the crime lord's guard dog, the [[Frog-dog|frog-dog]] [[Buboicullaar]].[^CVD-7] On one occasion, Ree-Yees lost track of Buboicullaar on board Jabba's [[LO-KD57 sail barge|sail barge]], the *[[Khetanna]]*. Angered, the Hutt had Ree-Yees brought before him by a pair of guards on the [[Sail barge|sail barge]]'s top deck while the vehicle hovered above a junkyard on the planet [[Tatooine]].[^Dirty-6]
 
 The crime lord claimed the Gran was not even worth feeding to his pet [[Krayt dragon|krayt dragon]] and threatened to have Ree-Yees thrown overboard into the junkyard below, but the dog watcher pleaded for his life and promised to both find Buboicullaar and clean the entire sail barge. Jabba agreed to give Ree-Yees the [[Time|time]] that it would take for the *Khetanna* to sail back to [[Boba Fett's Palace|Jabba's Palace]] in the [[Dune Sea]] to make good on both his promises. The Gran then began cleaning the barge while calling out for the frog-dog, searching under wires and leaving out a plate of Buboicullaar's favorite [[Foodstuff|food]]—steaming [[Fecal worm|fecal worms]]—as bait. Buboicullaar then ate the [[Worm|worms]] while Ree-Yees back was turned and moved elsewhere in the ship before the Gran noticed him.[^Dirty-6]
 

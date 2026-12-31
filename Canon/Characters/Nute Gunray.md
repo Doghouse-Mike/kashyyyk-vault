@@ -7,8 +7,8 @@ aliases:
   - "Viceroy Gunray"
   - "Viceroy Nute Gunray"
 source: "https://starwars.fandom.com/wiki/Nute_Gunray"
-revision: 15887496
-archived: 2026-12-21
+revision: 15913265
+archived: 2026-12-31
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Canon articles]]"
@@ -418,6 +418,7 @@ The canon comic [[Jedi Knights 5|*Jedi Knights* 5]][^JK5-39]—which was release
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 
 ## Notes and references

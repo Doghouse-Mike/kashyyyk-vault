@@ -1,13 +1,13 @@
 ---
 title: "Unidentified assassin droid (Knights of Ren)"
 source: "https://starwars.fandom.com/wiki/Unidentified_assassin_droid_(Knights_of_Ren)"
-revision: 15909949
-archived: 2026-12-27
+revision: 15913533
+archived: 2026-12-31
 categories:
   - "[[Category - Assassin droids]]"
   - "[[Category - Canon articles]]"
+  - "[[Category - Droids with it - its pronouns]]"
   - "[[Category - Droids with unspecified gender programming]]"
-  - "[[Category - Droids with unspecified pronouns]]"
 class:
   - "Assassin droid"
 continuity: "Canon"
@@ -25,6 +25,7 @@ tags:
 > | Date destroyed | • Between [[34 ABY]] and [[35 ABY]], a backwater world[^Issue-3-Date-1] (Later rebuilt)[^TFoKR-3-2]<br>• Between 34 [['ABY-BBY' dating system\|ABY]] and 35 ABY[^Issue-3-Date-1] (Later rebuilt)[^TFoKR-3-2]<br>• Between 34 ABY and 35 ABY[^Issue-3-Date-1] (Later rebuilt)[^TFoKR-3-2]<br>• Between 34 ABY and 35 ABY, [[Steadfast (Resurgent-class)\|*Steadfast*]][^Issue-2-Date-3] (Later rebuilt)[^TFoKR-3-2]<br>• Between 34 ABY and 35 ABY, *Steadfast*[^Issue-4-Date-4] (Later rebuilt)[^TFoKR-4-5]<br>• Between 34 ABY and 35 ABY, [[Zagrya]][^Issue-4-Date-4] |
 > | Class | [[Assassin droid]][^TFoKR-2-6] |
 > | **Technical specifications** | |
+> | Pronouns | It/its[^TFoKR-3-2] |
 > | Sensor color | [[Color\|Yellow]][^TFoKR-2-6] |
 > | Plating color | • Brownish-green and gray[^TFoKR-2-6]<br>• Red and gray[^TFoKR-3-2] |
 

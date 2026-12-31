@@ -4,8 +4,8 @@ aliases:
   - "Chapter 4: The Gathering Storm"
   - "The Gathering Storm"
 source: "https://starwars.fandom.com/wiki/Chapter_4:_The_Gathering_Storm"
-revision: 15909238
-archived: 2026-12-25
+revision: 15913819
+archived: 2026-12-31
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -209,7 +209,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Repulsorcraft]]   - [[Skiff]] (In flashback(s))     - [[Bantha-II cargo skiff]] (In flashback(s))   - [[Speeder]]     - [[Speeder bike]] (In flashback(s))       - [[Grav scoot\|Customized grav scoot]] (In flashback(s))       - [[Kintan Strider speeder bike]] (In flashback(s)) - [[Sail barge]] (Wreckage only) (In flashback(s))   - [[LO-KD57]] (Wreckage only) (In flashback(s))     - *[[Khetanna]]* (Wreckage only) (In flashback(s)) - [[Starship]] (In flashback(s))   - [[Firespray-31-class patrol and attack craft\|*Firespray*-31-class patrol and attack craft]] (In flashback(s)) (First identified as Firespray gunship)     - *[[Slave I]]* (In flashback(s))   - [[Gunship]] (In flashback(s)) |
+| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Repulsorcraft]]   - [[Skiff]] (In flashback(s))     - [[Bantha-II cargo skiff]] (In flashback(s))   - [[Speeder]]     - [[Speeder bike]] (In flashback(s))       - [[Grav scoot\|Customized grav scoot]] (In flashback(s))       - [[Kintan Strider speeder bike]] (In flashback(s)) - [[Sail barge]] (Wreckage only) (In flashback(s))   - [[LO-KD57 sail barge]] (Wreckage only) (In flashback(s))     - *[[Khetanna]]* (Wreckage only) (In flashback(s)) - [[Starship]] (In flashback(s))   - [[Firespray-31-class patrol and attack craft\|*Firespray*-31-class patrol and attack craft]] (In flashback(s)) (First identified as Firespray gunship)     - *[[Slave I]]* (In flashback(s))   - [[Gunship]] (In flashback(s)) |
 | --- |
 
 Weapons and technology

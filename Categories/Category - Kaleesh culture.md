@@ -14,7 +14,7 @@ This category is for elements of [[Kaleesh]] culture.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (27)
 
 - [[Bitthævrian War]]
 - [[Category - Apparel of the Kaleesh|Category:Apparel of the Kaleesh]]
@@ -25,23 +25,21 @@ This category is for elements of [[Kaleesh]] culture.
 - [[Category - Kaleesh|Category:Kaleesh]]
 - [[Category - Kaleesh food|Category:Kaleesh food]]
 - [[Category - Kaleesh weapons|Category:Kaleesh weapons]]
+- [[Category - Kolkpravis organizational military units|Category:Kolkpravis organizational military units]]
 - [[Category - Kolkpravis ranks|Category:Kolkpravis ranks]]
+- [[Category - Kolkpravis titles|Category:Kolkpravis titles]]
+- [[Huk War]]
 - [[Ithano (god)]]
 - [[Izvoshra]]
 - [[Izvoshra - Legends|Izvoshra/Legends]]
 - [[Kaleesh (language)]]
-- [[Kaleesh cloak]]
-- [[Kaleesh cloak - Legends|Kaleesh cloak/Legends]]
 - [[Kaleesh logo]]
 - [[Kaleesh martial arts]]
 - [[Kaleesh Resistance]]
 - [[Kaleesh warrior]]
-- [[Khagan]]
+- [[Kaleesh–Imperial conflict]]
 - [[Khan]]
-- [[Khan - Legends|Khan/Legends]]
 - [[Kolkpravis]]
-- [[Lig sword]]
 - [[Mumuu-fighting]]
 - [[Polygamy]]
-- [[Shoni spear]]
 - [[Shrupak]]

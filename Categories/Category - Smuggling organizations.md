@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (57)
 
 - [[Alya Aldrete's smuggler fleet]]
 - [[Amaxine warriors (New Republic Era)]]
@@ -58,6 +58,7 @@ In other languages
 - [[Leverby smuggling ring]]
 - [[Li-Suun Niik's Criminal Organization]]
 - [[Mazzic's organization]]
+- [[Mer-K League]]
 - [[Miyuki Trade League]]
 - [[Mooga smuggling ring]]
 - [[Mountaintop smugglers]]

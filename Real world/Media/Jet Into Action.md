@@ -1,8 +1,8 @@
 ---
 title: "Jet Into Action"
 source: "https://starwars.fandom.com/wiki/Jet_Into_Action"
-revision: 15738256
-archived: 2026-12-02
+revision: 15913843
+archived: 2026-12-31
 categories:
   - "[[Category - 2025 articles and stories]]"
   - "[[Category - Comics that need plot summary]]"
@@ -65,7 +65,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Sail barge]]   - [[LO-KD57]]     - *[[Khetanna]]* - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]* |
+| - [[Hoversled]]   - [[Jabba the Hutt's dais]] - [[Sail barge]]   - [[LO-KD57 sail barge]]     - *[[Khetanna]]* - [[Starship]]   - [[Firespray-31-class patrol and attack craft\|*Firespray-31*-class patrol and attack craft]]     - *[[Slave I]]* |
 | --- |
 
 Weapons and technology

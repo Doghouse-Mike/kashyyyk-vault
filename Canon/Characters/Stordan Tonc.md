@@ -4,8 +4,8 @@ aliases:
   - "Stordie"
   - "Tonc"
 source: "https://starwars.fandom.com/wiki/Stordan_Tonc"
-revision: 15820103
-archived: 2026-12-03
+revision: 15913458
+archived: 2026-12-31
 categories:
   - "[[Category - Alliance Military enlisted personnel]]"
   - "[[Category - Alliance Special Forces personnel]]"
@@ -72,6 +72,10 @@ Stordan Tonc, albeit unidentified, was portrayed by [[Jordan Stephens]] in the [
 - *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
 - "[[The Birth of the Rebellion]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - [Who Is Cassian Andor?](https://www.starwars.com/news/who-is-cassian-andor) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20241216161329/https://www.starwars.com/news/who-is-cassian-andor))
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Brett Northcutt"
 source: "https://starwars.fandom.com/wiki/Brett_Northcutt"
-revision: 15912570
-archived: 2026-12-29
+revision: 15914063
+archived: 2026-12-31
 categories:
   - "[[Category - Concept artists]]"
   - "[[Category - Industrial Light & Magic employees]]"
@@ -40,4 +40,4 @@ tags:
 
 ## External links
 
-- **Brett Northcutt** ([@bnorthcutt](https://www.artstation.com/bnorthcutt)) on [ArtStation](https://www.artstation.com) (*[backup link](https://web.archive.org/web/20210406200501/https://www.artstation.com/bnorthcutt)*)
+- **Brett Northcutt** ([@bnorthcutt](https://www.artstation.com/bnorthcutt)) on [ArtStation](https://www.artstation.com) ([backup link](https://web.archive.org/web/20210406200501/https://www.artstation.com/bnorthcutt))

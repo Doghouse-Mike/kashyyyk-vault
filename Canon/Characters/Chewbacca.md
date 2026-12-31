@@ -8,8 +8,8 @@ aliases:
   - "Greyfoul"
   - "Kiiruuk the Unbowed"
 source: "https://starwars.fandom.com/wiki/Chewbacca"
-revision: 15897077
-archived: 2026-12-21
+revision: 15913240
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Endor strike team personnel]]"
@@ -1103,6 +1103,7 @@ In the [[2019]] reference book *[[Star Wars - The Rise of Skywalker - The Visual
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure|LEGO Star Wars: Build Your Own Adventure]]* (Indirect mention only)
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 

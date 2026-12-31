@@ -1,8 +1,8 @@
 ---
 title: "Carlos Nieto"
 source: "https://starwars.fandom.com/wiki/Carlos_Nieto"
-revision: 14230186
-archived: 2026-12-02
+revision: 15914173
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book inkers]]"
@@ -26,3 +26,7 @@ tags:
 ## Notes and references
 
 [^DM-BW-R-2-1]: [[Darth Maul – Black, White & Red 2|*Darth Maul – Black, White & Red* 2]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Carlos_Nieto)

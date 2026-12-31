@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 6"
 aliases:
   - "Pathfinders 6"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_6"
-revision: 15886409
-archived: 2026-12-21
+revision: 15912951
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -91,7 +91,7 @@ Locations
 
 Organizations and titles
 
-| - [[Engineer]]   - [[Communications engineer]] - [[Galactic Republic]]   - [[Communications team]]     - Communications team (Bathoris) (Indirect mention only)     - Communications team (Zirtona listening station)   - [[Outer Rim Exploration Team]]     - [[Republic Pathfinder]]       - Pathfinder team - Iza's family - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] - [[Pirate]] (Mentioned only) |
+| - [[Engineer]]   - [[Communications engineer]] - [[Galactic Republic]]   - [[Communications team]]     - Communications team (Bathoris) (Indirect mention only)     - Communications team (Zirtona listening station)   - [[Outer Rim Exploration Team]]     - [[Republic Pathfinder]]       - [[Pathfinder team (Lightbringer)\|Pathfinder team]] - Iza's family - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] - [[Pilot]] - [[Pirate]] (Mentioned only) |
 | --- |
 
 Sentient species
@@ -122,7 +122,7 @@ Miscellanea
 
 [^Dark-Horse-1]: [Star Wars: The High Republic Adventures--Pathfinders #6](https://www.darkhorse.com/comics/3017-568/star-wars-the-high-republic-adventures-pathfinders-6) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260619194006/https://www.darkhorse.com/comics/3017-568/star-wars-the-high-republic-adventures-pathfinders-6))
 [^Issue-2]: ***The High Republic Adventures – Pathfinders* 6**
-[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the ***The High Republic Adventures – Pathfinders* 6** must occur around [[362 BBY]].
 
 ## External links
 

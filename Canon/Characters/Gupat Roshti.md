@@ -4,8 +4,8 @@ aliases:
   - "Governor Roshti"
   - "Roshti"
 source: "https://starwars.fandom.com/wiki/Gupat_Roshti"
-revision: 15912288
-archived: 2026-12-29
+revision: 15913294
+archived: 2026-12-31
 categories:
   - "[[Category - Artisans]]"
   - "[[Category - Canon articles]]"
@@ -250,6 +250,7 @@ which released on [[January 6]], [[2012]],[^Insider-130-Launch-Pad-17] Roshti an
 - [*The Clone Wars* Rewatch: "Kidnapped" And Enslaved](https://www.starwars.com/news/the-clone-wars-rewatch-kidnapped) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200110181736/https://www.starwars.com/news/the-clone-wars-rewatch-kidnapped))
 - [*The Clone Wars* Rewatch: Who are the Real "Slaves of the Republic"?](https://www.starwars.com/news/the-clone-wars-rewatch-slaves-of-the-republic) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200117173710/https://www.starwars.com/news/the-clone-wars-rewatch-slaves-of-the-republic)) (Indirect mention only)
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* (First identified as Gupat)
+- *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (Indirect mention only)
 - [Brezak](https://www.starwars.com/databank/brezak) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210628002430/https://www.starwars.com/databank/brezak)) (Indirect mention only)
 - [Clone Captain Rex](https://www.starwars.com/databank/clone-captain-rex) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230204184649/https://www.starwars.com/databank/clone-captain-rex)) (Indirect mention only)
 - [Clone Commander Cody](https://www.starwars.com/databank/clone-commander-cody) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230211032621/https://www.starwars.com/databank/clone-commander-cody)) (Indirect mention only)

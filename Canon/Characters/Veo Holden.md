@@ -3,8 +3,8 @@ title: "Veo Holden"
 aliases:
   - "Holden"
 source: "https://starwars.fandom.com/wiki/Veo_Holden"
-revision: 15724364
-archived: 2026-12-03
+revision: 15913026
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -86,6 +86,6 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Holden)
 - [français](https://starwars.fandom.com/fr/wiki/Holden)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%93%E1%83%94%E1%83%9C%E1%83%98)
-- [Nederlands](https://starwars.fandom.com/nl/wiki/Holden)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%94%E1%83%9D_%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%93%E1%83%94%E1%83%9C%E1%83%98)
+- [Nederlands](https://starwars.fandom.com/nl/wiki/Veo_Holden)
 - [polski](https://www.ossus.pl/biblioteka/Holden)

@@ -5,8 +5,8 @@ aliases:
   - "TIE Advanced v1"
   - "TIE Advanced x1 prototype"
 source: "https://starwars.fandom.com/wiki/TIE/ad_v1"
-revision: 15820736
-archived: 2026-12-03
+revision: 15913605
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starship classes of the Inquisitorius]]"
@@ -162,7 +162,6 @@ After the [[Battle of Yavin]], [[Lindon Javes]] flew one as the flight lead of [
 ### Non-canon appearances
 
 - "[[Rebel Ruse!]]" — [[LEGO Magazine|*LEGO Club Magazine* January/February 2015]]
-- *[[LEGO Star Wars - The Force Awakens|LEGO Star Wars: The Force Awakens]]*
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[[Attack of the Microfighters]]" — [[LEGO Star Wars 28|*LEGO Star Wars* 28]]
@@ -205,4 +204,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/TIE_%C2%AB%D0%92%D0%B4%D0%BE%D1%81%D0%BA%D0%BE%D0%BD%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B9%C2%BB_v1)
 
 - Related categories:
-- TIE/ad v1s
+- [[Category - TIE - ad v1s|TIE/ad v1s]]

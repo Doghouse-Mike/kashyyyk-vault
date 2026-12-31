@@ -3,8 +3,8 @@ title: "Rescue from Jabba's Palace (Star Wars Galactic Adventures)"
 aliases:
   - "Rescue From Jabba's Palace (Star Wars Galactic Adventures)"
 source: "https://starwars.fandom.com/wiki/Rescue_from_Jabba's_Palace_(Star_Wars_Galactic_Adventures)"
-revision: 15909901
-archived: 2026-12-27
+revision: 15913812
+archived: 2026-12-31
 categories:
   - "[[Category - 2015 articles and stories]]"
   - "[[Category - 5-Minute Star Wars Stories (2015)]]"
@@ -90,7 +90,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Repulsorcraft]]   - [[Hoversled]]     - [[Jabba the Hutt's dais]]   - [[Sail barge]]     - [[LO-KD57]]       - [[Khetanna]] - [[Skiff]]   - [[Bantha-II cargo skiff]] |
+| - [[Repulsorcraft]]   - [[Hoversled]]     - [[Jabba the Hutt's dais]]   - [[Sail barge]]     - [[LO-KD57 sail barge]]       - [[Khetanna]] - [[Skiff]]   - [[Bantha-II cargo skiff]] |
 | --- |
 
 Weapons and technology

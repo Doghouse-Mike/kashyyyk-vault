@@ -1,8 +1,8 @@
 ---
 title: "Ramon Rosanas"
 source: "https://starwars.fandom.com/wiki/Ramon_Rosanas"
-revision: 14277588
-archived: 2026-12-02
+revision: 15914182
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -66,4 +66,5 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Ramon_Rosanas)
+- [français](https://starwars.fandom.com/fr/wiki/Ramon_Rosanas)
 - [polski](https://www.ossus.pl/biblioteka/Ramon_Rosanas)

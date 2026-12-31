@@ -1,8 +1,8 @@
 ---
 title: "Vanguard Squadron"
 source: "https://starwars.fandom.com/wiki/Vanguard_Squadron"
-revision: 15725790
-archived: 2026-12-03
+revision: 15912897
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - New Republic starfighter squadrons]]"
@@ -41,7 +41,7 @@ tags:
 
 **Vanguard Squadron** was a [[New Republic]] [[Starfighter|starfighter]] [[Squadron|squadron]] that was active during the [[Galactic Civil War]] and was based on the [[Acclamator-class transgalactic military assault ship|*Acclamator*-class assault ship]] *[[Lodestar]]*, the [[Flagship|flagship]] of [[General]] [[Hera Syndulla]]'s [[Barma Battle Group|battle group]], some [[Standard week|weeks]] after the [[Battle of Endor]] in [[4 ABY]]. The squadron [[Skirmish on Argai Minor|fought]] at the [[Planet|planet]] [[Argai Minor]] and was later present at the [[Pandem Nai system]] during the [[Battle of Pandem Nai|attack]] on the [[Galactic Empire]]'s [[204th Imperial Fighter Wing]] at the planet [[Pandem Nai]].
 
-Around [[5 ABY]], Vanguard Squadron went on a mission to the [[Bormea sector]], with Syndulla going to aid them part way in. However, after the general's battle group was [[Attack on Cerberon|devastated]] by the 204th in the [[Cerberon system]], Syndulla and Vanguard Squadron traveled to the [[Star system|star system]] to [[Battle of Troithe|assist]] the remaining forces. The squadron lost at least two fighters, and it helped pursue the 204th, which escaped aboard the [[Bulk freighter|bulk freighter]] *[[Yadeez]]*.[^Victory-s-Price-7]
+In [[5 ABY]], Vanguard Squadron went on a mission to the [[Bormea sector]], with Syndulla going to aid them part way in. However, after the general's battle group was [[Attack on Cerberon|devastated]] by the 204th in the [[Cerberon system]], Syndulla and Vanguard Squadron traveled to the [[Star system|star system]] to [[Battle of Troithe|assist]] the remaining forces. The squadron lost at least two fighters, and it helped pursue the 204th, which escaped aboard the [[Bulk freighter|bulk freighter]] *[[Yadeez]]*.
 
 ## Description
 
@@ -50,7 +50,7 @@ Around [[5 ABY]], Vanguard Squadron went on a mission to the [[Bormea sector]], 
 > ―Vanguard Squadron's motto
 >
 
-Vanguard [[Squadron]] was a [[Starfighter|starfighter]] squadron of the [[New Republic]] within the [[New Republic Defense Fleet Starfighter Corps|New Republic Starfighter Corps]]. They specialized in rapid response attacks, high-risk rescue missions, and ambushes on Imperial capital ships.[^Databank-Vanguard-8] It consisted of at least five [[New Republic pilot|New Republic pilots]], including the [[Mimbanese]] [[Vanguard Leader]] [[Kierah Koovah]], the [[Trandoshan]] [[Feresk Tssat]], the [[Mirialan]] [[Keo Venzee]] and two [[Human|humans]] [[Gracalia Vatara Sienar|Grace Sienar]] and another [[Vanguard Five (pilot)|pilot]]. Each member wore an [[Color|orange]] [[Flight suit|flight suit]], with the exception of the [[Trandoshan]] who wore a blue flight suit.[^Squadrons-2]
+Vanguard [[Squadron]] was a [[Starfighter|starfighter]] squadron of the [[New Republic]] within the [[New Republic Defense Fleet Starfighter Corps|New Republic Starfighter Corps]]. They specialized in rapid response attacks, high-risk rescue missions, and ambushes on Imperial capital ships.[^Databank-Vanguard-7] It consisted of at least five [[New Republic pilot|New Republic pilots]], including the [[Mimbanese]] [[Vanguard Leader]] [[Kierah Koovah]], the [[Trandoshan]] [[Feresk Tssat]], the [[Mirialan]] [[Keo Venzee]] and two [[Human|humans]] [[Gracalia Vatara Sienar|Grace Sienar]] and another [[Vanguard Five (pilot)|pilot]]. Each member wore an [[Color|orange]] [[Flight suit|flight suit]], with the exception of the [[Trandoshan]] who wore a blue flight suit.[^Squadrons-2]
 
 ![The starships of Vanguard Squadron.|250](https://static.wikia.nocookie.net/starwars/images/f/fa/Vanguard-Squadron.jpg/revision/latest/scale-to-width-down/800)
 
@@ -67,7 +67,7 @@ The squadron flew a mixture of [[T-65B X-wing starfighter|T-65B X-wing starfight
 > ―[[Nath Tensent]]
 >
 
-Some [[Standard week|weeks]] after the [[Battle of Endor]][^Alphabet-Squadron-1] in [[4 ABY]],[^Galactic-Atlas-9] fighters from Vanguard Squadron resided on the *Lodestar* for maintenance. The members of [[Meteor Squadron]] and [[Hail Squadron]], the other two squadrons aboard the [[Acclamator-class transgalactic military assault ship|*Acclamator*-class assault ship]], were unhappy when the [[Engineer|mechanic]] [[Sergeant]] [[Ragnell]] prioritized Vanguard's fighters for repairs.[^Alphabet-Squadron-1]
+Some [[Standard week|weeks]] after the [[Battle of Endor]][^Alphabet-Squadron-1] in [[4 ABY]],[^Timelines-8] fighters from Vanguard Squadron resided on the *Lodestar* for maintenance. The members of [[Meteor Squadron]] and [[Hail Squadron]], the other two squadrons aboard the [[Acclamator-class transgalactic military assault ship|*Acclamator*-class assault ship]], were unhappy when the [[Engineer|mechanic]] [[Sergeant]] [[Ragnell]] prioritized Vanguard's fighters for repairs.[^Alphabet-Squadron-1]
 
 Vanguard Squadron later went on a mission to aid ground forces [[Skirmish on Argai Minor|against]] the [[Galactic Empire]]'s [[Treinhaus Citadel]] on the [[Planet|planet]] [[Argai Minor]]. They were joined by Meteor and Hail Squadron as well as the rest of Syndulla's [[Battle group|battle group]]. The fighting had been brutal, and the [[New Republic Intelligence]] suspected that the planetside Imperial forces planetside had been receiving logistical support from elsewhere, wondering whether the enemy supply lines reached all the way to the planet [[Pandem Nai]], where the Empire's [[204th Imperial Fighter Wing]] had established a base of operations. Syndulla subsequently brought in the New Republic's [[Alphabet Squadron]] to assist with patrols during the citadel salvage operation, due to their specializations in understanding the 204th.[^Alphabet-Squadron-1]
 
@@ -142,7 +142,7 @@ After the battle, [[Project Starhawk]] continued under Lindon Javes. [[Princess]
 > ―Yrica Quell and Hera Syndulla
 >
 
-Around [[5 ABY]],[^5-ABY-10] Vanguard Squadron went on a special assignment to the [[Bormea sector]] to help better the New Republic's starship supply. The squadron eventually needed support, which Syndulla chose to give by leaving the rest of her battle group at their own [[Cerberon system campaign|campaign]] in the [[Cerberon system]].[^Shadow-Fall-4]
+In [[5 ABY]],[^5-ABY-9] Vanguard Squadron went on a special assignment to the [[Bormea sector]] to help better the New Republic's starship supply. The squadron eventually needed support, which Syndulla chose to give by leaving the rest of her battle group at their own [[Cerberon system campaign|campaign]] in the [[Cerberon system]].[^Shadow-Fall-4]
 
 However, while Syndulla worked with Vanguard Squadron, her battle group was [[Attack on Cerberon|devastated]] by the 204th, the *Lodestar* being lost in the battle. Syndulla and Vanguard, aboard the [[MC75 Star Cruiser]] *[[Temperance]]*, traveled to the Cerberon [[Star system|system]] and joined a [[Battle of Troithe|battle]] between a remnant force of the battle group and the 204th at the [[Core Nine mining megafacility]] on the planet [[Troithe]]. The X-wings of Vanguard Squadron engaged the 204th's TIEs, taking orders from [[Wyl Lark]] of Alphabet Squadron and assisting ground troops from the New Republic's [[61st Mobile Infantry]]. One Vanguard fighter crashed into a canyon on near the [[Mining|mining]] facility.[^Shadow-Fall-4]
 
@@ -150,7 +150,7 @@ When the Alphabet Squadron pilot [[Chass na Chadic]] sang through the comms, the
 
 ### Hunt for Shadow Wing
 
-Following the loss of her flagship, *Lodestar*, at the hands of the 204th on Troithe and near-total destruction of Meteor Squadron, General Syndulla was assigned a new flagship, a refitted Star Destroyer, *[[Deliverance]]*, and put together a new [[Deliverance's starfighter wing|starfighter wing]] under the command of [[Commander]] Wyl Lark. Hail Squadron continued to serve in the starfighter wing, though they suffered heavy losses at Cerberon. The remnants of misfit pilots from Lark's hodgepodge strike force that he and [[Nath Tensent]] put together on Troithe, were brought over to the newly formed [[Wild Squadron]]. [[Flare Squadron]] were summoned by Syndulla to support the [[Hunt for Shadow Wing]], in place of Vanguard Squadron.[^Victory-s-Price-7]
+Following the loss of her flagship, *Lodestar*, at the hands of the 204th on Troithe and near-total destruction of Meteor Squadron, General Syndulla was assigned a new flagship, a refitted Star Destroyer, *[[Deliverance]]*, and put together a new [[Deliverance's starfighter wing|starfighter wing]] under the command of [[Commander]] Wyl Lark. Hail Squadron continued to serve in the starfighter wing, though they suffered heavy losses at Cerberon. The remnants of misfit pilots from Lark's hodgepodge strike force that he and [[Nath Tensent]] put together on Troithe, were brought over to the newly formed [[Wild Squadron]]. [[Flare Squadron]] were summoned by Syndulla to support the [[Hunt for Shadow Wing]], in place of Vanguard Squadron.[^Victory-s-Price-10]
 
 ## Behind the scenes
 
@@ -195,10 +195,10 @@ Vanguard Squadron first appeared in the [[2019]] novel [[Alphabet Squadron (nove
 [^Shadow-Fall-4]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
 [^Databank-Temperance-5]: [The *Temperance*](https://www.starwars.com/databank/the-temperance) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200618235951/https://www.starwars.com/databank/the-temperance))
 [^YouTube-tailer-6]: [Star Wars: Squadrons – Official Gameplay Trailer](https://www.youtube.com/watch?v=nCcfJ9uEwvs) on the official [[Electronic Arts]] *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/EAStarWars) ([backup link](https://web.archive.org/web/20200905165415/https://www.youtube.com/watch?v=nCcfJ9uEwvs)) ([Posted on StarWars.com](https://web.archive.org/web/20200623155746/https://www.starwars.com/video/gameplay-trailer-star-wars-squadrons))
-[^Victory-s-Price-7]: *[[Victory's Price - An Alphabet Squadron Novel|Victory's Price: An Alphabet Squadron Novel]]*
-[^Databank-Vanguard-8]: [Vanguard Squadron](https://www.starwars.com/databank/vanguard-squadron) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200618235021/https://www.starwars.com/databank/vanguard-squadron))
-[^Galactic-Atlas-9]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^5-ABY-10]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that [[Shadow Fall - An Alphabet Squadron Novel|*Shadow Fall*]] takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[[Before the Awakening]]* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^Databank-Vanguard-7]: [Vanguard Squadron](https://www.starwars.com/databank/vanguard-squadron) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20200618235021/https://www.starwars.com/databank/vanguard-squadron))
+[^Timelines-8]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^5-ABY-9]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]* to [[5 ABY]].
+[^Victory-s-Price-10]: *[[Victory's Price - An Alphabet Squadron Novel|Victory's Price: An Alphabet Squadron Novel]]*
 
 In other languages
 
@@ -208,4 +208,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%95%D1%81%D0%BA%D0%B0%D0%B4%D1%80%D0%B8%D0%BB%D1%8C%D1%8F_%C2%AB%D0%90%D0%B2%D0%B0%D0%BD%D0%B3%D0%B0%D1%80%D0%B4%C2%BB)
 
 - Related categories:
-- Vanguard Squadron personnel
+- [[Category - Vanguard Squadron personnel|Vanguard Squadron personnel]]

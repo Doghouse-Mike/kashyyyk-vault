@@ -1,8 +1,8 @@
 ---
 title: "Ubrikkian Industries"
 source: "https://starwars.fandom.com/wiki/Ubrikkian_Industries"
-revision: 15821218
-archived: 2026-12-03
+revision: 15913772
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid manufacturers]]"
@@ -21,9 +21,9 @@ tags:
 > |---|---|
 > | **Organizational information** | |
 > | Location(s) | • [[Corellia]][^TOG-1]<br>• [[Tatooine]][^Complete-2]<br>• [[Mos Eisley]] [[Ubrikkian Trade Tower]][^Complete-2] |
-> | Major product(s) | • [[9400 Grand Wanderer]][^Unlimited-Power-3]<br>• [[Bantha-II cargo skiff]][^Ultimate-Star-Wars-4]<br>• [[Cargo skiff]][^Unlimited-Power-3]<br>• [[Hauler air skiff]][^Unlimited-Power-3]<br>• [[DD-13 medical assistant droid]][^Protocol-and-Service-Droids-5]<br>• [[HAVr A9 Floating Fortress]][^Forged-in-Battle-6]<br>• [[K79-S80 Imperial Troop Transport]][^VG-7]<br>• [[LO-KD57]][^Rebel-Files-8]<br>• *[[Khetanna]]*[^Databank-Khetanna-9]<br>• [[Minstrel-class space yacht\|*Minstrel*-class space yacht]][^Starships-and-Speeders-10]<br>• *[[Star Jewel]]*[^Allies-11]<br>• [[Pongeeta-class speeder\|*Pongeeta*-class speeder]][^Star-Wars-Encyclopedia-of-Starfighters-and-Other-Vehicles-12]<br>• [[S-K2 Skywing personal speeder]][^KoF-13]<br>• [[Ubrikkian Floating Fortress]][^Ultimate-Star-Wars-4] |
+> | Major product(s) | • [[9400 Grand Wanderer]][^Unlimited-Power-3]<br>• [[Bantha-II cargo skiff]][^Ultimate-Star-Wars-4]<br>• [[Cargo skiff]][^Unlimited-Power-3]<br>• [[Hauler air skiff]][^Unlimited-Power-3]<br>• [[DD-13 medical assistant droid]][^Protocol-and-Service-Droids-5]<br>• [[HAVr A9 Floating Fortress]][^Forged-in-Battle-6]<br>• [[K79-S80 Imperial Troop Transport]][^VG-7]<br>• [[LO-KD57 sail barge]][^Rebel-Files-8]<br>• *[[Khetanna]]*[^Databank-Khetanna-9]<br>• [[Minstrel-class space yacht\|*Minstrel*-class space yacht]][^Starships-and-Speeders-10]<br>• *[[Star Jewel]]*[^Allies-11]<br>• [[Pongeeta-class speeder\|*Pongeeta*-class speeder]][^Star-Wars-Encyclopedia-of-Starfighters-and-Other-Vehicles-12]<br>• [[S-K2 Skywing personal speeder]][^KoF-13]<br>• [[Ubrikkian Floating Fortress]][^Ultimate-Star-Wars-4] |
 
-**Ubrikkian Industries** was a [[Droid|droid]][^Protocol-and-Service-Droids-5] and vehicle manufacturing company in [[The galaxy|the galaxy]]. Its products included the [[K79-S80 Imperial Troop Transport|Imperial Troop Transport]],[^VG-7] the [[Bantha-II cargo skiff]],[^Ultimate-Star-Wars-4] the [[LO-KD57]] notably [[Khetanna|used]] by [[Jabba Desilijic Tiure|Jabba the Hutt]],[^Databank-Khetanna-9] and the [[Ubrikkian Floating Fortress]], a [[Repulsorlift|hover]]-platform.[^Ultimate-Star-Wars-4]
+**Ubrikkian Industries** was a [[Droid|droid]][^Protocol-and-Service-Droids-5] and vehicle manufacturing company in [[The galaxy|the galaxy]]. Its products included the [[K79-S80 Imperial Troop Transport|Imperial Troop Transport]],[^VG-7] the [[Bantha-II cargo skiff]],[^Ultimate-Star-Wars-4] the [[LO-KD57 sail barge]] notably [[Khetanna|used]] by [[Jabba Desilijic Tiure|Jabba the Hutt]],[^Databank-Khetanna-9] and the [[Ubrikkian Floating Fortress]], a [[Repulsorlift|hover]]-platform.[^Ultimate-Star-Wars-4]
 
 Ubrikkian operated a factory in [[Coronet City]], [[Corellia]]; however this facility was [[Imperialization|Imperialized]] and taken over by the [[Galactic Empire]], leading to the layoff of its employees like [[HarrGick]].[^TOG-1] The company also had owned a [[Ubrikkian Trade Tower|tower]] in the intersection of [[Straight Street]] and [[Kerner Plaza]] on the old city center of [[Mos Eisley]], [[Tatooine]].[^Complete-2]
 
@@ -76,4 +76,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%A6%E3%83%96%E3%83%AA%E3%82%AD%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%80%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%82%BA%E7%A4%BE)
 
 - Related categories:
-- Ubrikkian Industries products
+- [[Category - Ubrikkian Industries products|Ubrikkian Industries products]]

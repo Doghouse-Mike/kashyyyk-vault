@@ -5,8 +5,8 @@ aliases:
   - "Dokes"
   - "Okie Dokes"
 source: "https://starwars.fandom.com/wiki/Oakie_Dokes/Legends"
-revision: 15892738
-archived: 2026-12-21
+revision: 15913656
+archived: 2026-12-31
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with she - her pronouns]]"
@@ -98,7 +98,7 @@ George Lucas jokingly set up actor Anthony Daniels and Oakie Dokes.
 
 Oakie Dokes, portrayed by uncredited extra, appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^aotc-8] in scenes shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]]. On set, *[[Star Wars]]* creator and director [[George Lucas]] approached actor [[Anthony Daniels]]—the portrayer of Dannl Faytonni—to jokingly set him up on a date with Dokes, whom the director referred to as "Judy."[^Mythmaking-15]
 
-Dokes and other patrons of the Outlander Club were named by Lucas and his film production company, [[Lucasfilm]], during the summer of 2000.[^crc-16] The character's name is a rhyming affirmation with Swokes Swokes, which came from the wife of creature effects supervisor [[Nick Dudman]], [[Sue Oakes]].[^WhosWho-14] A sheet documenting the Outlander patrons creating during production used the name "Okie Dokes" for the character and used a picture of[^crc-16] a [[Senator - Legends|senator's]] [[Aide - Legends|aide]] from the [[1999]] prequel trilogy film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^CTP-17] to represent her.[^crc-16]
+Dokes and other patrons of the Outlander Club were named by Lucas and his film production company, [[Lucasfilm]], during the summer of 2000.[^crc-16] The character's name is a rhyming affirmation with Swokes Swokes, which came from the wife of creature effects supervisor [[Nick Dudman]], [[Sue Oakes]].[^WhosWho-14] A sheet documenting the Outlander patrons creating during production used the name "Okie Dokes" for the character and used a placeholder image of[^crc-16] a [[Senator - Legends|senator's]] [[Aide - Legends|aide]] from the [[1999]] prequel trilogy film [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]][^CTP-17] to represent her.[^crc-16]
 
 ### Later developements
 

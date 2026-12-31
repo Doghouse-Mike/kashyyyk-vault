@@ -4,12 +4,12 @@ aliases:
   - "Justicar"
   - "Justicars"
 source: "https://starwars.fandom.com/wiki/Justicars'_Brigade"
-revision: 15802280
-archived: 2026-12-02
+revision: 15913116
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Coruscant organizations]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Military units]]"
 continuity: "Legends"
 kind: "Organizations"
 tags:

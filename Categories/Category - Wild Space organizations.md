@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (33)
+## Pages in this category (34)
 
 - [[Brendok coven]]
 - [[Category - Eternal Empire organizations|Category:Eternal Empire organizations]]
@@ -32,6 +32,7 @@ In other languages
 - [[Faarl's empire]]
 - [[Garbis family]]
 - [[Guiteica Militia]]
+- [[Izvoshra]]
 - [[Izvoshra - Legends|Izvoshra/Legends]]
 - [[Kilian Rangers - Legends|Kilian Rangers/Legends]]
 - [[Kolkpravis]]

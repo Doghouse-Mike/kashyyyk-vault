@@ -1,13 +1,12 @@
 ---
 title: "Duros Red Credit Brigade"
 source: "https://starwars.fandom.com/wiki/Duros_Red_Credit_Brigade"
-revision: 13902791
-archived: 2026-12-02
+revision: 15913113
+archived: 2026-12-31
 categories:
+  - "[[Category - Brigades]]"
   - "[[Category - Legends articles]]"
-  - "[[Category - Political factions]]"
 continuity: "Legends"
-kind: "Organizations"
 tags:
   - fandom/starwars
 ---

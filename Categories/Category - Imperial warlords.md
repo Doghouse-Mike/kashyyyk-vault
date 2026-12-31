@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (57)
 
 - [[Adalric Cessius Brandl]]
 - [[Ardus Kaine]]
@@ -52,6 +52,7 @@ In other languages
 - [[Kaplan (Imperial)]]
 - [[Kentor Sarne]]
 - [[Kosh Teradoc]]
+- [[Kraven (2)|Kraven]]
 - [[Leonia Tavira]]
 - [[Malfkla Yzu]]
 - [[Meres Ulcane]]

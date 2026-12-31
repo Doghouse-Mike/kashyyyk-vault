@@ -6,8 +6,8 @@ aliases:
   - "Lord Janu"
   - "Unidentified Imperial warlord (commander)"
 source: "https://starwars.fandom.com/wiki/Janu_Coin"
-revision: 15896910
-archived: 2026-12-21
+revision: 15913714
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -108,7 +108,7 @@ The group then headed to Coin's seaside estate. Inside, Coin briefed several [[S
 
 Janu Coin is brought to New Republic custody by Din Djain.
 
-As the group escaped with Coin, his forces launched three Shakari Gangster Fighters, but Djarin managed to destroy the three [[Starfighter|starfighters]] before jumping into [[Hyperspace|hyperspace]]. Arriving back at the [[Adelphi Base]], Ward was initially confused on not getting Rotta and breaking the New Republic's agreement with the Twins, but Djarin revealed to her that the man he has is the mysterious Commander Coin they had been looking for and the Hutts were fooling them to make money. He also told Ward that Coin would be "singing like a [[Yuzzum]]" under interrogation about Imperial secrets. As Ward had two [[New Republic soldier|New Republic soldiers]] lead Coin away, he demanded a [[Lawyer|lawyer]]. While being interrogated, Coin told them that the Hutt Twins were in league with the Imperial Remnants and wanted to profit from both sides, which alerted the [[Adelphi Rangers]] to [[Battle of Nal Hutta (Din Djarin)|rescue]] Djarin from the Twins on Nal Hutta after the [[Anzellan Droidsmiths]] informed them of his capture.[^MandalorianandGrogu-4]
+As the group escaped with Coin, his forces launched three [[Shakari Gangster Fighter|Shakari Gangster Fighters]], but Djarin managed to destroy the three [[Starfighter|starfighters]] before jumping into [[Hyperspace|hyperspace]]. Arriving back at the [[Adelphi Base]], Ward was initially confused on not getting Rotta and breaking the New Republic's agreement with the Twins, but Djarin revealed to her that the man he has is the mysterious Commander Coin they had been looking for and the Hutts were fooling them to make money. He also told Ward that Coin would be "singing like a [[Yuzzum]]" under interrogation about Imperial secrets. As Ward had two [[New Republic soldier|New Republic soldiers]] lead Coin away, he demanded a [[Lawyer|lawyer]]. While being interrogated, Coin told them that the Hutt Twins were in league with the Imperial Remnants and wanted to profit from both sides, which alerted the [[Adelphi Rangers]] to [[Battle of Nal Hutta (Din Djarin)|rescue]] Djarin from the Twins on Nal Hutta after the [[Anzellan Droidsmiths]] informed them of his capture.[^MandalorianandGrogu-4]
 
 ## Personality and traits
 
@@ -185,6 +185,7 @@ Janu Coin, portrayed by [[Jonny Coyne]], appeared in hologram form in "[[Chapter
 
 In other languages
 
+- [Deutsch](https://www.jedipedia.net/wiki/Janu_Coin)
 - [español](https://starwars.fandom.com/es/wiki/Janu_Coin)
 - [français](https://starwars.fandom.com/fr/wiki/Janu_Coin)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AF%E1%83%90%E1%83%9C%E1%83%A3_%E1%83%99%E1%83%9D%E1%83%98%E1%83%9C%E1%83%98)

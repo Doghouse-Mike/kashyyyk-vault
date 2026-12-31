@@ -1,8 +1,8 @@
 ---
 title: "Alex Maleev"
 source: "https://starwars.fandom.com/wiki/Alex_Maleev"
-revision: 15464540
-archived: 2026-12-02
+revision: 15914177
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -71,6 +71,7 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Alex_Maleev)
 - [español](https://starwars.fandom.com/es/wiki/Alex_Maleev)
+- [français](https://starwars.fandom.com/fr/wiki/Alex_Maleev)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A1_%E1%83%9B%E1%83%90%E1%83%9A%E1%83%94%E1%83%94%E1%83%95%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%9E%E3%83%AA%E3%83%BC%E3%83%B4)
 - [polski](https://www.ossus.pl/biblioteka/Alex_Maleev)

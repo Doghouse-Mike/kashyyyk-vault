@@ -20,8 +20,8 @@ aliases:
   - "Tyrannus"
   - "Tyranus"
 source: "https://starwars.fandom.com/wiki/Dooku"
-revision: 15901235
-archived: 2026-12-21
+revision: 15913252
+archived: 2026-12-31
 categories:
   - "[[Category - Authors]]"
   - "[[Category - Canon articles]]"
@@ -1402,6 +1402,7 @@ Dooku is mentioned in the [[2016]] non-[[Canon|canon]] reference book *[[LEGO St
 ### Non-canon sources
 
 - *[[LEGO Star Wars - The Official Stormtrooper Training Manual|LEGO Star Wars: The Official Stormtrooper Training Manual]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 

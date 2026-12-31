@@ -1,8 +1,8 @@
 ---
 title: "Remy (vollka)"
 source: "https://starwars.fandom.com/wiki/Remy_(vollka)"
-revision: 15438428
-archived: 2026-12-02
+revision: 15914290
+archived: 2026-12-31
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -25,7 +25,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Mirran Six]][^OOTS-1] |
-> | Born | Before 331 BBY[^Age-2] |
+> | Born | By 331 [['ABY-BBY' dating system\|BBY]][^Date-2] |
 > | **Descriptive information** | |
 > | Species | [[Vollka]][^OOTS-1] |
 > | Gender | [[Gender\|Female]][^Defy-the-Storm-3] |
@@ -55,7 +55,7 @@ Remy debuted in the [[2021]] novel *[[The High Republic - Out of the Shadows|The
 ## Notes and references
 
 [^OOTS-1]: *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]*
-[^Age-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]* to [[231 BBY]]. *Out of the Shadows* states that Remy was found by a member of the [[San Tekka clan]] over a [[Standard century|century]] before the events of the novel, so they must have been born prior to 331 BBY.
+[^Date-2]: *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates the events of *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]* to [[231 BBY]]. *Out of the Shadows* states that Remy was found by a [[Unidentified San Tekka clan member|member]] of the [[San Tekka clan]] over a [[Standard century|century]] before its events, therefore meaning she must have been [[Reproduction|born]] by 331 [['ABY-BBY' dating system|BBY]].
 [^Defy-the-Storm-3]: *[[The High Republic - Defy the Storm|The High Republic: Defy the Storm]]*
 [^HR-Show-4]: *[[Star Wars - The High Republic Show|Star Wars: The High Republic Show]]*: [New High Republic Wave 3 Cover Reveals, Starlight Beacon Model Unveiled, and More!](https://www.youtube.com/watch?v=woVwmgynnOg) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20210915194840/https://www.youtube.com/watch?v=woVwmgynnOg)) ([Posted on StarWars.com](https://web.archive.org/web/20210917105201/https://www.starwars.com/video/high-republic-wave-3-cover-reveals-starlight-beacon-model-unveiled-and-more))
 

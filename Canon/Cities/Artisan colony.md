@@ -1,8 +1,8 @@
 ---
 title: "Artisan colony"
 source: "https://starwars.fandom.com/wiki/Artisan_colony"
-revision: 15908324
-archived: 2026-12-25
+revision: 15913289
+archived: 2026-12-31
 categories:
   - "[[Category - Artisans]]"
   - "[[Category - Canon articles]]"
@@ -85,6 +85,7 @@ Ten planetary rotations later, [[Jedi]] [[General|Generals]] [[Anakin Skywalker]
 - [*The Clone Wars* Rewatch: Plotting an "Escape from Kadavo"](https://www.starwars.com/news/the-clone-wars-rewatch-escape-from-kadavo) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200123181636/https://www.starwars.com/news/the-clone-wars-rewatch-escape-from-kadavo))
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 - ["Rampage" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/rampage-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210531130832/https://www.starwars.com/series/the-bad-batch/rampage-episode-guide)) (Picture only)
+- *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (Indirect mention only)
 - [Governor Roshti](https://www.starwars.com/databank/governor-roshti) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170103195031/https://www.starwars.com/databank/governor-roshti))
 - [Kiros](https://www.starwars.com/databank/kiros) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20190910051300/https://www.starwars.com/databank/kiros))
 - [Clone Captain Rex](https://www.starwars.com/databank/clone-captain-rex) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230204184649/https://www.starwars.com/databank/clone-captain-rex))

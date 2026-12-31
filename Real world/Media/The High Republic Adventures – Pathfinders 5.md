@@ -3,8 +3,8 @@ title: "The High Republic Adventures – Pathfinders 5"
 aliases:
   - "Pathfinders 5"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_5"
-revision: 15769705
-archived: 2026-12-03
+revision: 15912950
+archived: 2026-12-31
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -94,7 +94,7 @@ Locations
 
 Organizations and titles
 
-| - [[Engineer]]   - [[Communications engineer]] - [[Galactic Republic]]   - [[Communications team]]     - [[Communications team (Zirtona Listening Station)]]   - [[Office of the Frontier]] (Mentioned only) (In flashback(s))   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - Pathfinder team - [[Greylark family\|Greylarks]] (Mentioned only) (In flashback(s)) - Iza's family - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] |
+| - [[Engineer]]   - [[Communications engineer]] - [[Galactic Republic]]   - [[Communications team]]     - [[Communications team (Zirtona Listening Station)]]   - [[Office of the Frontier]] (Mentioned only) (In flashback(s))   - [[Republic Pathfinder]]     - [[Outer Rim Exploration Team]]       - [[Pathfinder team (Lightbringer)\|Pathfinder team]] - [[Greylark family\|Greylarks]] (Mentioned only) (In flashback(s)) - Iza's family - [[Jedi Order]]   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]]   - [[Pathfinder Jedi]] |
 | --- |
 
 Sentient species
@@ -104,7 +104,7 @@ Sentient species
 
 Vehicles and vessels
 
-| - [[Starship]] (In flashback(s))   - *Exultia* (First mentioned) (In flashback(s))   - [[Shuttle]] (In flashback(s))     - Atticus Cale's shuttle (In flashback(s))   - Unidentified starship (First mentioned) (In flashback(s)) |
+| - [[Starship]] (In flashback(s))   - *Exultia* (First mentioned) (In flashback(s))   - [[Shuttle]] (In flashback(s))     - [[Atticus Cale's shuttle]] (In flashback(s))   - Unidentified starship (First mentioned) (In flashback(s)) |
 | --- |
 
 Weapons and technology
@@ -125,7 +125,7 @@ Miscellanea
 
 [^Dark-Horse-1]: [Star Wars: The High Republic Adventures--Pathfinders #5](https://www.darkhorse.com/comics/3017-567/star-wars-the-high-republic-adventures-pathfinders-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260523051611/https://www.darkhorse.com/comics/3017-567/star-wars-the-high-republic-adventures-pathfinders-5))
 [^Issue-2]: ***The High Republic Adventures – Pathfinders* 5**
-[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]].
+[^Date-3]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[[Star Wars - The High Republic Adventures – Pathfinders|Star Wars: The High Republic Adventures – Pathfinders]]* take place around twenty [[Standard year|years]] after the events of [[Phase II - Quest of the Jedi|*The High Republic* Phase II]], which *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]* dates to [[382 BBY]]. Therefore, the events of the ***The High Republic Adventures – Pathfinders* 5** must occur around [[362 BBY]].
 
 ## External links
 

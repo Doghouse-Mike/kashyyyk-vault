@@ -1,8 +1,10 @@
 ---
-title: "Unidentified Katraasii cantina"
-source: "https://starwars.fandom.com/wiki/Unidentified_Katraasii_cantina"
-revision: 15899445
-archived: 2026-12-21
+title: "Unidentified cantina 1 (Katraasii)"
+aliases:
+  - "Unidentified Katraasii cantina"
+source: "https://starwars.fandom.com/wiki/Unidentified_cantina_1_(Katraasii)"
+revision: 15913703
+archived: 2026-12-31
 categories:
   - "[[Category - Cantinas]]"
   - "[[Category - Katraasii Spaceport locations]]"
@@ -16,7 +18,7 @@ kind: "Structures"
 tags:
   - fandom/starwars
 ---
-> [!infobox|structure] Unidentified Katraasii cantina
+> [!infobox|structure] Unidentified cantina 1
 > ![KatrasiiCantina|250](https://static.wikia.nocookie.net/starwars/images/8/85/KatrasiiCantina.png/revision/latest/scale-to-width-down/800)
 >
 > | | |

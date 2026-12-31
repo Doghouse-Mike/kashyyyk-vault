@@ -3,8 +3,8 @@ title: "July 7"
 aliases:
   - "Jul 7"
 source: "https://starwars.fandom.com/wiki/July_7"
-revision: 15911450
-archived: 2026-12-29
+revision: 15913204
+archived: 2026-12-31
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -39,7 +39,7 @@ tags:
 
 [^Cree-Summer-1]: *[[This Week! in Star Wars]]* [Thrawn Ascendancy: Chaos Rising Excerpt, the Sounds of Ben Burtt, and More!](https://www.youtube.com/watch?v=R1_2b23sJRM) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200710043444/https://www.youtube.com/watch?v=R1_2b23sJRM))
 [^Date-2]: [Das Offizielle Magazin #34](https://web.archive.org/web/20070814111948/https://www.starwars.com/community/fanclub/mag/news20040706.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040706.html) is defunct)
-[^DOM58-3]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 58|*Star Wars - Das offizielle Magazin* 58]] was published on **July 7**, [[2010]].
+[^DOM58-3]: [Homepage](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 58|*Star Wars - Das offizielle Magazin* 58]] was published on **July 7**, [[2010]].
 
 ## External links
 

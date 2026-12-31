@@ -1,8 +1,8 @@
 ---
 title: "Stefano Landini"
 source: "https://starwars.fandom.com/wiki/Stefano_Landini"
-revision: 14238197
-archived: 2026-12-03
+revision: 15914143
+archived: 2026-12-31
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -22,3 +22,7 @@ tags:
 - [[Target Vader 5|*Target Vader* 5]]
 - [[Target Vader 6|*Target Vader* 6]]
 - *[[The Rise of Kylo Ren 3]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Stefano_Landini)
