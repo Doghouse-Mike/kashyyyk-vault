@@ -3,8 +3,8 @@ title: "Jabba's champion"
 aliases:
   - "Jabba's Champion"
 source: "https://starwars.fandom.com/wiki/Jabba's_champion"
-revision: 15772153
-archived: 2026-12-02
+revision: 15916139
+archived: 2027-01-02
 categories:
   - "[[Category - Gladiators]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -83,6 +83,8 @@ The death of Jabba's champion at the hands of Jinn
 Due to an in-game bug, it is possible that if the champion managed to kill Qui-Gon, it remains too close to the spikes and gets itself killed. Even though Jinn is already dead, Jabba will speak like he is still alive, thanking the Jedi for the fight.[^TPMvg-1]
 
 It is possible that Qui-Gon managed to acquire a blaster before his confrontation with the champion, and defeated it by staying out of its reach and wearing it down with repeated blaster fire, though this would be inconsistent with his portrayal in the movie and other sources.[^TPMvg-1]
+
+\
 
 ## Appearances
 

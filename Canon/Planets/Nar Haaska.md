@@ -1,8 +1,8 @@
 ---
 title: "Nar Haaska"
 source: "https://starwars.fandom.com/wiki/Nar_Haaska"
-revision: 15708234
-archived: 2026-12-02
+revision: 15920033
+archived: 2027-01-02
 categories:
   - "[[Category - Astronomical objects in Hutt Space]]"
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"

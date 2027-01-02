@@ -1,8 +1,8 @@
 ---
 title: "Matthew Reinhart"
 source: "https://starwars.fandom.com/wiki/Matthew_Reinhart"
-revision: 14432561
-archived: 2026-12-02
+revision: 15914587
+archived: 2027-01-02
 categories:
   - "[[Category - Reference work authors]]"
 kind: "People"
@@ -20,3 +20,4 @@ tags:
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Matthew_Reinhart)
+- [français](https://starwars.fandom.com/fr/wiki/Matthew_Reinhart)

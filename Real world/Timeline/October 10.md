@@ -3,8 +3,8 @@ title: "October 10"
 aliases:
   - "Oct 10"
 source: "https://starwars.fandom.com/wiki/October_10"
-revision: 15913200
-archived: 2026-12-31
+revision: 15915596
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -27,6 +27,7 @@ tags:
 - [[2007]] – [[Dark Times 5|*Dark Times* 5]] published.
 - [[2008]] – "[[Shadow of Malevolence|Shadow of *Malevolence*]]" airs on [[Cartoon Network]].
 - [[2009]] – *[[LEGO Star Wars - The Visual Dictionary|LEGO Star Wars: The Visual Dictionary]]* published.
+- [[2015]] – [[LEGO Star Wars 4|*LEGO Star Wars* 4]] published.[^LSW4-6]
 - [[2018]] – [[Solo - A Star Wars Story Adaptation 1|*Solo: A Star Wars Story Adaptation* 1]] published.
 - 2018 – [[Star Wars Adventures - Tales from Vader's Castle 2|*Star Wars Adventures: Tales from Vader's Castle* 2]] published.
 - [[2023]] – *[[Crimson Climb]]* published.
@@ -41,6 +42,7 @@ tags:
 [^DOM11-3]: [*Offizielles Star Wars Magazin* #11](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-11) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-11))
 [^DOM23-4]: [Homepage (November 2001)](https://web.archive.org/web/20011130045652/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on November 30, 2001; content not present on [current version](http://www.oswfc.de:80))
 [^DOM39-5]: [Das Offizielle Magazin #39](https://web.archive.org/web/20080419071619/https://www.starwars.com/community/fanclub/mag/news20051010.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20051010.html) is defunct)
+[^LSW4-6]: [LEGO Star Wars Magazin 4](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-4) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-4))
 
 ## External links
 

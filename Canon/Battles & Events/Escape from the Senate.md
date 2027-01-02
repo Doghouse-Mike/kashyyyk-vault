@@ -1,8 +1,8 @@
 ---
 title: "Escape from the Senate"
 source: "https://starwars.fandom.com/wiki/Escape_from_the_Senate"
-revision: 15909143
-archived: 2026-12-25
+revision: 15914350
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 2 BBY]]"
   - "[[Category - Battles of the Senate]]"
@@ -148,6 +148,8 @@ Shortly after, Mothma received word from her aide [[Hendri Underholt]], who had 
 
 In [[1 BBY]],[^IV-Date-25] around the time of the [[Dissolution of the Imperial Senate|dissolution of the Imperial Senate]], Tagge reflected on Mothma's escape from the Senate and the standing of other rebellious senators, such as Organa. However, news of the Senate's dissolution came as a shock to Tagge, who believed it was a necessary bureaucracy and that it had held back the rebellion.[^Fully-20] During the [[New Republic]], the [[Excavation on Durkteel|excavation on Durkteel]] uncovered *The Rebel Files*. Organa—who by that point was general of the [[Resistance]]—wrote in her own commentary, including in relation to the escape from the Senate.[^Rebel-Files-5]
 
+[[Resistance]] historian, [[Beaumont Kin]], mentioned Mon Mothma's escape in his novel, *[[The Rise and Fall of the Galactic Empire]]* in his chapter analyzing the Imperial Senate. Kin remarked the Imperials wouldn't have pursued Mothma so vigorously if they didn't fear what her speech would have provoke after she denounced Palpatine and the Ghorman Massacre.[^RiseFall-26]
+
 ## Mon Mothma's full speech
 
 | **Attribution**: [[Mon Mothma]][^Welcome-1] |
@@ -160,7 +162,7 @@ In [[1 BBY]],[^IV-Date-25] around the time of the [[Dissolution of the Imperial 
 
 Mon Mothma's speech in *The Rebel Files*
 
-Mon Mothma's escape from the Senate was first mentioned in *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*.[^RogueOneVD-4] It was first identified in "[[Fully Operational (short story)|Fully Operational]]," a short story by [[Beth Revis]] published as part of the anthology *[[From a Certain Point of View]]*.[^Fully-20] The aftermath of the escape was depicted through the *[[Star Wars Rebels]]* episode "[[Secret Cargo]]," which included a hologram of Mothma giving a speech denouncing the Emperor[^Secret-Cargo-8] in what was originally intended to be her speech within the Senate.[^ChangedSpeech-23] The escape was first fully depicted within the *[[Star Wars - Andor|Star Wars: Andor]]* episode "[[Welcome to the Rebellion]]."[^Welcome-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Mon Mothma - Legends|Mon Mothma]] was established to have gone underground to resist the Empire in the [[1983]] [[Star Wars - Return of the Jedi (novelization)|novelization]] by [[James Kahn]] of the [[Original trilogy|original trilogy]] film [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]].[^ROTJ-26] Her move was later described as an [[Mon Mothma's escape from Coruscant|escape]] from the [[Imperial Security Bureau - Legends|Imperial Security Bureau]] in *[[The Rebel Alliance Sourcebook]]* written by [[Paul Murphy]] and published for use with [[West End Games]] *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* in [[1990]]. The sourcebook stated that Mothma travelled "off-planet" during the escape rather than explicitly stating where she fled from.[^Rebel-Alliance-Sourcebook-27] The [[1992]] *[[Heir to the Empire Sourcebook]]* by [[Bill Slavicsek]] later clarified that Mothma had escaped from [[Coruscant - Legends|Coruscant]].[^Heir-to-the-Empire-Sourcebook-28]
+Mon Mothma's escape from the Senate was first mentioned in *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*.[^RogueOneVD-4] It was first identified in "[[Fully Operational (short story)|Fully Operational]]," a short story by [[Beth Revis]] published as part of the anthology *[[From a Certain Point of View]]*.[^Fully-20] The aftermath of the escape was depicted through the *[[Star Wars Rebels]]* episode "[[Secret Cargo]]," which included a hologram of Mothma giving a speech denouncing the Emperor[^Secret-Cargo-8] in what was originally intended to be her speech within the Senate.[^ChangedSpeech-23] The escape was first fully depicted within the *[[Star Wars - Andor|Star Wars: Andor]]* episode "[[Welcome to the Rebellion]]."[^Welcome-1] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Mon Mothma - Legends|Mon Mothma]] was established to have gone underground to resist the Empire in the [[1983]] [[Star Wars - Return of the Jedi (novelization)|novelization]] by [[James Kahn]] of the [[Original trilogy|original trilogy]] film [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]].[^ROTJ-27] Her move was later described as an [[Mon Mothma's escape from Coruscant|escape]] from the [[Imperial Security Bureau - Legends|Imperial Security Bureau]] in *[[The Rebel Alliance Sourcebook]]* written by [[Paul Murphy]] and published for use with [[West End Games]] *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]* in [[1990]]. The sourcebook stated that Mothma travelled "off-planet" during the escape rather than explicitly stating where she fled from.[^Rebel-Alliance-Sourcebook-28] The [[1992]] *[[Heir to the Empire Sourcebook]]* by [[Bill Slavicsek]] later clarified that Mothma had escaped from [[Coruscant - Legends|Coruscant]].[^Heir-to-the-Empire-Sourcebook-29]
 
 "Welcome to the Rebellion" featured a different speech from that what was featured in *Rebels*. In an interview with *Entertainment Weekly*, showrunner [[Tony Gilroy]] revealed he and writer [[Dan Gilroy]] had felt constrained by the *Rebels* speech and did not want to copy another creative's work. However, the two realized they could write a speech of their own and rationalize her statements in *Rebels* as being a message broadcast from aboard a starship after she met up with Gold Squadron.[^ChangedSpeech-23] This was later affirmed by the reference magazine [[Star Wars - Darth Vader 54|*Star Wars: Darth Vader* 54]], which confirmed the speech heard in *Rebels* was a second denunciation she made over the Holonet after her escape from the Senate.[^Vader-54-24]
 
@@ -229,9 +231,10 @@ Before the release of *Andor*,[^ChangedSpeech-23] the reference book *[[Star War
 [^ChangedSpeech-23]: [Andor star Genevieve O'Reilly and creator break down Mon Mothma's epic Senate speech, diverging from canon](https://ew.com/why-andor-diverged-from-canon-mon-mothmas-epic-senate-speech-11729531) by Maureen Lee Lenker on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[May 7]], [[2025]]) ([backup link](https://web.archive.org/web/20250507183159/https://ew.com/why-andor-diverged-from-canon-mon-mothmas-epic-senate-speech-11729531))
 [^Vader-54-24]: [[Star Wars - Darth Vader 54|*Star Wars: Darth Vader* 54]] [[The Dark Side (department)|The Dark Side: Darth Sidious — Galactic Domination]]
 [^IV-Date-25]: *[[Star Wars - Galactic Atlas - Updated Edition|Star Wars: Galactic Atlas: Updated Edition]]* dates the events set prior to the [[Battle of Yavin]] in [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] to [[1 BBY]].
-[^ROTJ-26]: [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]]
-[^Rebel-Alliance-Sourcebook-27]: *[[The Rebel Alliance Sourcebook]]*
-[^Heir-to-the-Empire-Sourcebook-28]: *[[Heir to the Empire Sourcebook]]*
+[^RiseFall-26]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+[^ROTJ-27]: [[Star Wars - Return of the Jedi (novelization)|*Star Wars: Return of the Jedi* novelization]]
+[^Rebel-Alliance-Sourcebook-28]: *[[The Rebel Alliance Sourcebook]]*
+[^Heir-to-the-Empire-Sourcebook-29]: *[[Heir to the Empire Sourcebook]]*
 
 In other languages
 

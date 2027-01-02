@@ -20,8 +20,9 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7)
+## Pages in this category (8)
 
+- [[Boba Fett's book]]
 - [[Category - Simulator technology|Category:Simulator technology]]
 - [[Category - Training droid models|Category:Training droid models]]
 - [[Microraptor-class target drone]]

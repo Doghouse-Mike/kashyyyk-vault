@@ -1,8 +1,8 @@
 ---
 title: "Unidentified bounty hunter (Jek-14)"
 source: "https://starwars.fandom.com/wiki/Unidentified_bounty_hunter_(Jek-14)"
-revision: 15789726
-archived: 2026-12-03
+revision: 15918250
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Humans]]"

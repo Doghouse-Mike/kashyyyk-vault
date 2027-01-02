@@ -1,8 +1,8 @@
 ---
 title: "Vodafone Yoda commercials"
 source: "https://starwars.fandom.com/wiki/Vodafone_Yoda_commercials"
-revision: 15907445
-archived: 2026-12-25
+revision: 15915346
+archived: 2027-01-02
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - 2013 releases]]"
@@ -23,9 +23,9 @@ tags:
 
 From [[2012]] to [[2013]], British internet and mobile phone service provider Vodafone partnered with Lucasfilm to release a series of television commercials featuring [[Yoda - Legends|Yoda]]. In the adverts, Yoda was animated by Industrial Light and Magic and voiced by [[Tom Kane]],[^Vodafonenewsrelease-1][^RadioTimes-3][^FinancialTimes-4] and they showed him getting into humorous situations in modern-day Britain. The campaign consisted of seven television adverts, in addition to numerous print posters featuring Yoda, which were displayed in public areas in towns and cities across the UK.[^GrandVisual-5][^Marketingie-6] The campaign was discontinued from [[2014]].[^CampaignLive-2]
 
-## The commericials
+## The commercials
 
-### Sushi restataunt
+### Sushi restaurant
 
 A couple is on a date in a sushi restaurant. The man is trying to transfer data from one phone to another, and his female partner berates him for doing it while they are on the date. Yoda then says he can help, and he starts levitating the phone with the [[The Force - Legends|The Force]], before the man says that Vodafone has transferred his data to his new phone in-store. Yoda asks if they did it without [[Jedi training - Legends|Jedi training]], and the man says they did. Yoda then ponders how strong the Force must be with Vodafone. The woman then asks her partner if he thinks Yoda tastes of Wasabi as he is sitting away from them.
 

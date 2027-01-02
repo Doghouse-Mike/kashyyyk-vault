@@ -3,8 +3,8 @@ title: "Eman Esfandi"
 aliases:
   - "DragonWulf"
 source: "https://starwars.fandom.com/wiki/Eman_Esfandi"
-revision: 15174630
-archived: 2026-12-02
+revision: 15915258
+archived: 2027-01-02
 categories:
   - "[[Category - Actors who have portrayed Ezra Bridger]]"
   - "[[Category - Star Wars - Ahsoka actors]]"
@@ -55,6 +55,7 @@ Eman Esfandi was born in Laredo, Texas. His mother and father were immigrants fr
 - [Behind the Scenes of *Ahsoka*: Images from the Cast](https://www.starwars.com/news/ahsoka-behind-the-scenes) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20231118011059/https://www.starwars.com/news/ahsoka-behind-the-scenes))
 - [*Star Wars*: Best of 2023](https://www.starwars.com/news/star-wars-best-of-2023) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20231218150207/https://www.starwars.com/news/star-wars-best-of-2023))
 - [Never-Before-Seen Art Celebrates 20 Years of Lucasfilm Animation at San Diego Comic-Con 2025](https://www.starwars.com/news/star-wars-san-diego-comic-con-ahsoka-season-2-first-look) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250724143653/https://www.starwars.com/news/star-wars-san-diego-comic-con-ahsoka-season-2-first-look))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

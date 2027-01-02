@@ -1,8 +1,8 @@
 ---
 title: "Dorumaa"
 source: "https://starwars.fandom.com/wiki/Dorumaa"
-revision: 15502151
-archived: 2026-12-02
+revision: 15915111
+archived: 2027-01-02
 categories:
   - "[[Category - Confederacy of Independent Systems moons]]"
   - "[[Category - Cularin system locations]]"
@@ -114,6 +114,7 @@ After the Cularin system reappeared from its near-decade-long disappearance, [[K
 
 ## Appearances
 
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Clouds of Genarius - Clouded Paths|Clouds of Genarius: Clouded Paths]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Broken Orbits - Depths of Dorumaa|Broken Orbits: Depths of Dorumaa]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
@@ -154,4 +155,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Dorumaa)
 
 - Related categories:
-- Dorumaa locations
+- [[Category - Dorumaa locations|Dorumaa locations]]

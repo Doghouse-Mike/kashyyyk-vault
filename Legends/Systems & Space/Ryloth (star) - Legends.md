@@ -3,8 +3,8 @@ title: "Ryloth (star)/Legends"
 aliases:
   - "Ryloth (star)/Legends"
 source: "https://starwars.fandom.com/wiki/Ryloth_(star)/Legends"
-revision: 15791514
-archived: 2026-12-03
+revision: 15915375
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square R-17]]"
@@ -32,6 +32,8 @@ tags:
 **Other version:** [[Ryloth (star)|Canon]]
 
 > [!infobox|star] Ryloth
+> ![MotF-RylothStar|250](https://static.wikia.nocookie.net/starwars/images/d/d4/MotF-RylothStar.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -46,6 +48,7 @@ tags:
 
 ## Appearances
 
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 - "[[The Farlander Papers]]" — *[[Star Wars - X-Wing (video game)|Star Wars: X-Wing]]* (Indirect mention only)
 - [[Star Wars - Rebellion (video game)|*Star Wars: Rebellion*]] (Indirect mention only)
 

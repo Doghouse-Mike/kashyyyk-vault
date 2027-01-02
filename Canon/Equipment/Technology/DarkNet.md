@@ -3,17 +3,20 @@ title: "DarkNet"
 aliases:
   - "Darknet"
 source: "https://starwars.fandom.com/wiki/DarkNet"
-revision: 15818234
-archived: 2026-12-02
+revision: 15919185
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Communications networks]]"
   - "[[Category - Economic systems]]"
+counterpart: "[[DarkNet - Legends]]"
 continuity: "Canon"
 kind: "Technology"
 tags:
   - fandom/starwars
 ---
+**Other version:** [[DarkNet - Legends|Legends]]
+
 > "*The Rebellion just leaked it on the DarkNet—it's getting play all over the place.*"
 >
 > ―Okkul shows Lando Calrissian the leaked footage of the Battle of Yavin
@@ -46,17 +49,15 @@ Tempest Runner Kassav Milliko controlled a bank account on the darnket.
 
 The darknet was in operation by the [[Time|time]] of the [[High Republic Era]], and the [[Nihil]] [[Tempest Runner]] [[Kassav Milliko]] used the system to host a bank account under his control.[^LOTJ-2] In [[232 BBY]],[^LOTJ-Date-3] Milliko attempted to extort [[Governor]] [[Mural Veen]] for fifty million [[Galactic Credit Standard|credits]] by offering to destroy [[Eriadu system Emergence|incoming]] [[Hyperspace|hyperspace]] debris—[[Emergences]]—which would be impacting her [[Star system|system]], the [[Outer Rim Territories|Outer Rim's]] [[Eriadu system]], in the near future. After Tempest Runner had his associate, the Nihil [[Slicer|slicer]] [[Wet Bub]], send over his darknet account's encrypted banking information, Veen reluctantly had the necessary funds transferred to the darknet account. However, partially due to the governor's brief hesitation in sending the credits, Milliko's [[Flagship|flagship]]—the *[[New Elite]]*—failed to destroy the Emergence due to a [[Weapon|weapons]] targeting miscalculation, which resulted in the [[Death|deaths]] of 1.2 billion individuals on [[Eriadu's inhabited moon]].[^LOTJ-2]
 
-A high-paying [[Bounty|bounty]] for the [[Mercenary|mercenary]] [[Tedoc Wisor]] was making its rounds on the Darknet[^Zero-Company-4] in [[19 BBY]].[^Zero-Company-Date-5]
-
-That [[Standard year|year]],[^Zero-Company-Date-5] [[Zero Company]], an independent intelligence and mercenary group, tracked down Wisor on the [[Core Worlds]] [[Planet|planet]] [[Coruscant]] after seeing the bounty listed on the Darknet.[^Zero-Company-4]
-
-Assumption ends here.
+A high-paying [[Bounty|bounty]] for the [[Mercenary|mercenary]] [[Tedoc Wisor]] was posted by the [[Trade Federation]] and made its rounds on the Darknet[^Zero-Company-4] in [[19 BBY]].[^Zero-Company-Date-5]
 
 During the [[Imperial Era]], the [[Alliance to Restore the Republic|Rebel Alliance]] used the system to air anti-Imperial [[Propaganda|propaganda]] clips.[^The-Angle-1] In [[0 ABY]],[^AngleDate-6] shortly after the [[Battle of Yavin]], the Rebel Alliance leaked footage of the [[Space warfare|space battle]][^The-Angle-1] in the [[Yavin system]][^Episode-IV-7] on the DarkNet, which displayed the destruction of the [[DS-1 Orbital Battle Station|Death Star]][^The-Angle-1]—the Empire's [[Moon|moon]]-sized [[Planet|planet]]-killing [[Battle station|battle station]].[^Episode-IV-7] As the leaked footage spread quickly, the [[Smuggler|smuggler]] [[Landonis Balthazar Calrissian|Lando Calrissian]] watched it in a [[Okkul's cantina|cantina]] with several patrons, including his close friend [[Lobot]]. The [[Cantina (2)|cantina]] owner, [[Okkul]], had already watched the footage multiple times but did not mind playing it again for Calrissian, who was surprised to see his old [[Starship|starship]]—the *[[Millennium Falcon]]*—participating in the battle.[^The-Angle-1]
 
 ## Behind the scenes
 
-The DarkNet was first mentioned in the short story "[[The Angle]]," authored by [[Charles Soule]] as part of the [[2017]] anthology *[[From a Certain Point of View]]*.[^The-Angle-1] The system was first capitalized as darknet in [[The High Republic - Light of the Jedi|*Light of the Jedi*]], a [[2021]] novel written by Charles Soule as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's[^LOTJ-2] [[Phase I - Light of the Jedi|Phase I]].[^Phase-I-8] The real-world [Darknet](https://en.wikipedia.org/wiki/Darknet) is a part of the [Internet](https://en.wikipedia.org/wiki/Internet) that is not indexed by regular [web search engines](https://en.wikipedia.org/wiki/Web_search_engine) and where anonymously run [websites](https://en.wikipedia.org/wiki/Website) exist.[^Investopedia-9] The [[2026]] [[Star Wars video games|video game]] *[[Star Wars Zero Company]]*, developed by [[Bit Reactor]] and published by [[Electronic Arts]], first capitalized the system as Darknet. In the game, the DarkNet is mentioned as part of the optional "Stolen Goods" operation.[^Zero-Company-4]
+The DarkNet was first mentioned in the short story "[[The Angle]]," authored by [[Charles Soule]] as part of the [[2017]] anthology *[[From a Certain Point of View]]*.[^The-Angle-1] The system was first capitalized as darknet in [[The High Republic - Light of the Jedi|*Light of the Jedi*]], a [[2021]] novel written by Charles Soule as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's[^LOTJ-2] [[Phase I - Light of the Jedi|Phase I]].[^Phase-I-8] The real-world [Darknet](https://en.wikipedia.org/wiki/Darknet) is a part of the [Internet](https://en.wikipedia.org/wiki/Internet) that is not indexed by regular [web search engines](https://en.wikipedia.org/wiki/Web_search_engine) and where anonymously run [websites](https://en.wikipedia.org/wiki/Website) exist.[^Investopedia-9]
+
+The [[2026]] [[Star Wars video games|video game]] *[[Star Wars Zero Company]]*, developed by [[Bit Reactor]] and published by [[Electronic Arts]], first capitalized the system as Darknet. In the game, the DarkNet is mentioned as part of the optional "Stolen Goods" operation, in which the independent intelligence and mercenary group [[Zero Company]] has the chance to answer the Trade Federation's bounty on Tedoc Wisor on the DarkNet. If accepted, Zero Company will track down Wisor on the [[Core Worlds]] [[Planet|planet]] [[Coruscant]] after seeing the bounty listed on the Darknet, although the success of the mission then depends on which operator is chosen by the player.[^Zero-Company-4]
 
 ## Appearances
 

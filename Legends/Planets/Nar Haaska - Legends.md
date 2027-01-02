@@ -3,8 +3,8 @@ title: "Nar Haaska/Legends"
 aliases:
   - "Nar Haaska/Legends"
 source: "https://starwars.fandom.com/wiki/Nar_Haaska/Legends"
-revision: 15097069
-archived: 2026-12-02
+revision: 15920034
+archived: 2027-01-02
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Legends articles]]"

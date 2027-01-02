@@ -3,8 +3,8 @@ title: "March 8"
 aliases:
   - "Mar 8"
 source: "https://starwars.fandom.com/wiki/March_8"
-revision: 15676237
-archived: 2026-12-02
+revision: 15919712
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

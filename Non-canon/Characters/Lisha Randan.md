@@ -1,8 +1,8 @@
 ---
 title: "Lisha Randan"
 source: "https://starwars.fandom.com/wiki/Lisha_Randan"
-revision: 15682664
-archived: 2026-12-02
+revision: 15915937
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -22,12 +22,12 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Alliance to Restore the Republic - Legends\|Rebel Alliance]][^Voyages7-1] |
 
-> "*This is Captain Lisha Randan. She commands the Anatra Dora, a light starfighter carrier.*"
+> "*This is Captain Lisha Randan. She commands the* Anatra Dora*, a light starfighter carrier.*"
 >
 > ―[[Straker|General Straker]], to the Red Squadron members
 >
 
-**Lisha Randan** was a [[Alliance to Restore the Republic - Legends|Rebel]] [[Lieutenant - Legends|Lieutenant]] who directed a mission on [[Duluth I]] and [[Bassadiir]] as the captain of the Anatra Dora, under the orders of [[Straker|General Straker]]. Her role was to stay on the ship, telling what to do to the Red Squadron (Rebels) when they were going out.[^Voyages7-1]
+**Lisha Randan** was a [[Alliance to Restore the Republic - Legends|Rebel]] [[Captain - Legends|captain]] in command of the *Anatra Dora*. She directed a mission to [[Duluth I]] and [[Bassadiir]] under the orders of [[General - Legends|General]] [[Straker]], and oversaw *Anatra Dora* Starfighter Squadron.[^Voyages7-1]
 
 ## Appearances
 

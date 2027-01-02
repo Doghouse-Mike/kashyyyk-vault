@@ -1,8 +1,8 @@
 ---
 title: "Reed"
 source: "https://starwars.fandom.com/wiki/Reed"
-revision: 15530855
-archived: 2026-12-02
+revision: 15915041
+archived: 2027-01-02
 categories:
   - "[[Category - Adelphi Rangers personnel]]"
   - "[[Category - Canon articles]]"
@@ -58,7 +58,7 @@ Teva overrode Reed and let Djarin off with a warning. Recognizing the Mandaloria
 
 Reed pilots his X-wing to the port side of Djarin's N-1 starfighter.
 
-During the [[New Republic Era|era]] of the [[New Republic]], Reed served as a [[New Republic pilot|pilot]] in the [[New Republic Defense Fleet Starfighter Corps]] with the [[Military rank|rank]] of [[Lieutenant|lieutenant]].[^Return-1] Around [[9 ABY]],[^Date-3] he was on patrol with [[Captain]] [[Carson Teva]] at the [[Desert|desert]] [[Planet|planet]] [[Tatooine]], the pair flying [[T-65B X-wing starfighter|T-65B X-wing starfighters]], when they caught a rebuilt [[Din Djarin's N-1 starfighter|N-1 starfighter]] doing a very fast flyby of a [[Passenger liner|passenger liner]]. Reed and Teva pulled the [[Starfighter|starfighter]] over and the lieutenant asked the [[N-1 starfighter|N-1's]] [[Pilot|pilot]], the [[Mandalorian]] [[Din Djarin]], to run the fighter's beacon. When Djarin asked what he had done wrong, Reed claimed he was not allowed to fly that fast next to a commercial [[Starship|starship]] or without a beacon.[^Return-1]
+During the [[New Republic Era|era]] of the [[New Republic]], Reed served as a [[New Republic pilot|pilot]] in the [[New Republic Defense Fleet Starfighter Corps]] with the [[Military rank|rank]] of [[Lieutenant|lieutenant]].[^Return-1] Around [[9 ABY]],[^Date-3] he was on patrol with [[Captain]] [[Carson Teva]] at the [[Desert|desert]] [[Planet|planet]] [[Tatooine]], with Reed flying a [[T-65B X-wing starfighter]], when they caught a rebuilt [[Din Djarin's N-1 starfighter|N-1 starfighter]] doing a very fast flyby of a [[Passenger liner|passenger liner]]. Reed and Teva pulled the [[Starfighter|starfighter]] over and the lieutenant asked the [[N-1 starfighter|N-1's]] [[Pilot|pilot]], the [[Mandalorian]] [[Din Djarin]], to run the fighter's beacon. When Djarin asked what he had done wrong, Reed claimed he was not allowed to fly that fast next to a commercial [[Starship|starship]] or without a beacon.[^Return-1]
 
 Apologizing to Reed, Djarin ran his beacon, and the lieutenant noticed the N-1 starfighter's [[Engine|engine]] model did not match its power drive. The Mandalorian insisted that his fighter was newly built and being tested, not having an updated registry. Reed asked Djarin for a ping, but was told the fighter was not equipped for that yet, and so advised the Mandalorian to give up his flight controls for remote piloting from the New Republic fighters. However, Teva overrode Reed and let off Djarin with a warning. Recognizing the Mandalorian's voice from a prior [[Mission to Trask|encounter]], the captain connected Djarin to an [[Second skirmish on Nevarro|incident]] on the planet [[Nevarro]].[^Return-1]
 

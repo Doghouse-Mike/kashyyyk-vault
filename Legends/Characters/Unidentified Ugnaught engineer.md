@@ -1,11 +1,12 @@
 ---
 title: "Unidentified Ugnaught engineer"
 source: "https://starwars.fandom.com/wiki/Unidentified_Ugnaught_engineer"
-revision: 15549125
-archived: 2026-12-03
+revision: 15914804
+archived: 2027-01-02
 categories:
   - "[[Category - Engineers]]"
   - "[[Category - Females]]"
+  - "[[Category - Individuals with she - her pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Ugnaughts]]"
 continuity: "Legends"
@@ -18,7 +19,7 @@ tags:
 > ―Veedrig
 >
 
-A [[Gender - Legends|female]] [[Ugnaught - Legends|Ugnaught]] worked as an **engineer** during the [[Galactic War]], and the [[Devaronian - Legends|Devaronian]] [[Veedrig]] kept her on retainer, describing her as a genius with electro-plumbing.
+A [[Gender - Legends|female]] [[Ugnaught - Legends|Ugnaught]] worked as an **engineer** during the [[Galactic War]], and the [[Devaronian - Legends|Devaronian]] [[Veedrig]] kept her on retainer, describing her as a genius with electro-plumbing.[^Star-Wars-The-Old-Republic-Rise-of-the-Hutt-Cartel-1]
 
 ## Appearances
 

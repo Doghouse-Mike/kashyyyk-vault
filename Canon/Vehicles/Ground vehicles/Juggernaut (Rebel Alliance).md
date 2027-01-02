@@ -1,8 +1,8 @@
 ---
 title: "Juggernaut (Rebel Alliance)"
 source: "https://starwars.fandom.com/wiki/Juggernaut_(Rebel_Alliance)"
-revision: 15711980
-archived: 2026-12-02
+revision: 15914377
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Juggernaut variants]]"
@@ -49,6 +49,13 @@ tags:
 
 ## Characteristics
 
+![Juggernauts were a valuable assett to the Tatooine rebel cell.|300](https://static.wikia.nocookie.net/starwars/images/e/ea/RebelJuggernaut-SWCommander.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Juggernauts were a valuable assett to the Tatooine rebel cell.
+
+Juggernauts were a valuable assett to the Tatooine rebel cell.
+
 Juggernauts were large gray, white and orange-colored [[Tank|tanks]] that moved around on ten grooved wheels attached to the vehicle's undercarriage using suspension.[^Commander-1]
 
 ## Role
@@ -61,6 +68,13 @@ Juggernauts were used to punch through strong defenses, including [[Deflector sh
 >
 > ―Saponza, referring to a Juggernaut
 >
+
+![Juggernauts were used extensively during the Battle for Tatooine.|300](https://static.wikia.nocookie.net/starwars/images/5/5f/BattleforTatooineRebel-SWCommander.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Juggernauts were used extensively during the Battle for Tatooine.
+
+Juggernauts were used extensively during the Battle for Tatooine.
 
 Juggernauts were used by the [[Alliance to Restore the Republic]] during the [[Galactic Civil War]], a [[The galaxy|galaxy-wide]] conflict fought between them and the [[Galactic Empire]]. They saw extensive use by the [[Tatooine rebel cell]] during the [[Battle for Tatooine]].[^Commander-1]
 

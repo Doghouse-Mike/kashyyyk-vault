@@ -3,8 +3,8 @@ title: "Category:Images of TIE/D Defenders"
 aliases:
   - "Category:Images of TIE/D Defenders"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/D_Defenders"
-revision: 12557824
-archived: 2026-12-22
+revision: 15918451
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

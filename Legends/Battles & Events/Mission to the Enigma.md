@@ -1,8 +1,8 @@
 ---
 title: "Mission to the Enigma"
 source: "https://starwars.fandom.com/wiki/Mission_to_the_Enigma"
-revision: 15780053
-archived: 2026-12-02
+revision: 15915373
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 3622 BBY]]"
   - "[[Category - Battles of the Third Galactic War]]"
@@ -19,7 +19,7 @@ tags:
 > |---|---|
 > | Previous | [[Mission to the Emperor's Fortress (Third Galactic War)\|Mission to the Emperor's Fortress]][^Dark-Heart-of-the-Fortress-1] |
 > | Concurrent | [[Mandalorian civil war (Third Galactic War)\|Mandalorian civil war]][^The-Master-s-Enigma-2] |
-> | Next | • [[Attack on Vinsoth]][^Into-the-Shadows-3]<br>• [[Battle of Khar Shian]][^Legacy-Reborn-4] |
+> | Next | • [[Attack on Vinsoth]][^Into-the-Shadows-3]<br>• [[Battle on Khar Shian\|Battle of Khar Shian]][^Legacy-Reborn-4] |
 > | Conflict | [[Third Galactic War]][^The-Master-s-Enigma-2] |
 > | Objective | Locate [[Darth Jadus]][^The-Master-s-Enigma-2] |
 > | Date | c. [[3622 BBY]][^Date-5] |
@@ -138,6 +138,7 @@ For Imperial players, after Jadus escapes, they would be rescued by Anri. After 
 ## Appearances
 
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (First appearance)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Indirect mention only)
 
 ## Notes and references
 
@@ -145,5 +146,5 @@ For Imperial players, after Jadus escapes, they would be rescued by Anri. After 
 [^The-Master-s-Enigma-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Master's Enigma" on The [[Enigma (research vessel)|*Enigma*]]
 [^Into-the-Shadows-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Into the Shadows" on [[Khar Shian]]
 [^Legacy-Reborn-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
-[^Date-5]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.8.1: Master's Enigma, released in [[2026]], take place around 3621 BBY. However, main story events take place around [[3622 BBY]] per additional reasoning here.
+[^Date-5]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.8.1: Master's Enigma, released in [[2026]], with main story events taking place around [[3622 BBY]] per additional reasoning here.
 [^Codex-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Codex: "The Enigma"

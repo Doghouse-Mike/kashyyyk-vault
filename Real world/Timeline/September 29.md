@@ -3,8 +3,8 @@ title: "September 29"
 aliases:
   - "Sep 29"
 source: "https://starwars.fandom.com/wiki/September_29"
-revision: 15696250
-archived: 2026-12-03
+revision: 15914604
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,6 +26,7 @@ tags:
 - [[2012]] – "[[Revival (episode)|Revival]]" airs on [[Cartoon Network]].
 - [[2015]] – *[[Jedi Academy - Trilogy Box Set|Jedi Academy: Trilogy Box Set]]*published.
 - [[2017]] – *[[Sutā Wōzu Fōsu No Kakusei No Nakamatachi 100]]* published.
+- 2017 – [[Star Wars - Das offizielle Magazin 87|*Star Wars - Das offizielle Magazin* 87]] published.[^DOM87-1]
 - [[2020]] – *[[Star Wars Legends Epic Collection - The Empire Vol. 6|Star Wars Legends Epic Collection: The Empire Vol. 6]]* published.
 - 2020 – [[Star Wars - The Empire Strikes Back (Screen Comix)|*Star Wars: The Empire Strikes Back* Screen Comix]] published.
 - [[2021]] – [[Star Wars (2020) 17|*Star Wars* (2020) 17]] published.
@@ -46,3 +47,5 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/29_%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%9B%E1%83%91%E1%83%94%E1%83%A0%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/9%E6%9C%8829%E6%97%A5)
 - [suomi](https://www.jedipedia.fi/wiki/29._syyskuuta)
+
+[^DOM87-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 87](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-87-ydoswm00317) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230611011038/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-87-ydoswm00317))

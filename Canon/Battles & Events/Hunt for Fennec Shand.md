@@ -1,8 +1,8 @@
 ---
 title: "Hunt for Fennec Shand"
 source: "https://starwars.fandom.com/wiki/Hunt_for_Fennec_Shand"
-revision: 15619205
-archived: 2026-12-02
+revision: 15915479
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 9 ABY]]"
   - "[[Category - Canon articles]]"
@@ -18,7 +18,7 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | • Eventually the [[Massacre of a Tusken Raider tribe\|massacre of a Tusken Raider tribe]][^The-Streets-of-Mos-Espa-1]<br>• [[Skirmish on Sorgan]][^Chapter-4-2] |
+> | Previous | • Eventually the [[Tusken massacre]][^The-Streets-of-Mos-Espa-1]<br>• [[Skirmish on Sorgan]][^Chapter-4-2] |
 > | Next | • [[Firespray heist\|Recovery of *Slave I*]][^The-Gathering-Storm-3]<br>• [[Bothan-Five incident]][^Chapter-6-4] |
 > | Objective | Capture [[Fennec Shand]] alive[^Chapter-5-5] |
 > | Date | [[9 ABY]][^Date-6] |

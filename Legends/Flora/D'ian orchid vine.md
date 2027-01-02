@@ -1,8 +1,8 @@
 ---
 title: "D'ian orchid vine"
 source: "https://starwars.fandom.com/wiki/D'ian_orchid_vine"
-revision: 15895161
-archived: 2026-12-21
+revision: 15914409
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Plants of the Outer Rim Territories]]"
@@ -18,17 +18,19 @@ tags:
 > | | |
 > |---|---|
 > | **Biological classification** | |
-> | Classification | Flowering [[Plant - Legends\|plant]][^TEA-1] |
-> | Place of origin | [[D'ian]][^SR-2][^TEA-1] |
-> | Found on | Within the [[Corporate Sector - Legends\|Corporate Sector]][^TEA-1] |
+> | Classification | [[Flower - Legends\|Flowering]] [[Plant - Legends\|plant]][^Guide-to-the-Universe-1] |
+> | Place of origin | [[D'ian province]], [[D'ian\|Sen III]][^Guide-to-the-Universe-1] |
+> | Found on | Throughout the [[Corporate Sector - Legends\|Corporate Sector]][^Atlas-2] |
 > | **Specifications** | |
-> | Physical description | Thick [[Vine - Legends\|vines]] with orchids growing on them[^TEA-1] |
+> | Physical description | • Plump[^Atlas-2]<br>• Sweet-smelling[^Atlas-2]<br>• Flowers[^Guide-to-the-Universe-1] |
 
-**D'ian orchid vines** were a type of plump, sweet-smelling [[Vine - Legends|vines]][^TEA-1] originally comes from the [[D'ian province]] of the [[Planet - Legends|planet]] [[D'ian|Sen III]],[^GSWU-3] from where they spread across the entire the [[Corporate Sector - Legends|Corporate Sector]].[^TEA-1] Flowering orchid vines were used to make lush, dense curtains freckled with sweet-smelling [[Moss - Legends|moss]], behind which one could remain unseen.[^SR-2] During the reign of the [[Galactic Empire - Legends|Galactic Empire]] the great beauty and fragrance of these [[Plant - Legends|plants]] made them renowned outside the Corporate Sector.[^GSWU-3]
+A **D'ian orchid vine**[^Guide-to-the-Universe-1] was a type of plump, sweet-smelling[^Atlas-2] [[Plant - Legends|plant]] renown for its fragrance and beautiful [[Flower - Legends|flowers]]. Originally from the [[D'ian province]] of the [[Planet - Legends|planet]] [[D'ian|Sen III]],[^Guide-to-the-Universe-1] the [[Vine - Legends|vines]] could be found throughout the [[Corporate Sector - Legends|Corporate Sector]] during the [[Imperial Era - Legends|reign]] of the [[Galactic Empire - Legends|Galactic Empire]].[^Atlas-2]
+
+At some point between [[2 BBY - Legends|2 BBY]] and [[1 BBY - Legends|1 BBY]],[^Revenge-Date-3] a dense curtain of D'ian orchid vines separated at least two tables at the [[Spaceport Southeast II]] main lounge, located on the Corporate Sector [[Planet - Legends|planet]] [[Bonadan - Legends|Bonadan]]. The [[Smuggler - Legends|smugglers]] [[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]] selected a table obscured by the vines to secretly observe who arrived for a scheduled meeting with [[Zlarb - Legends|Zlarb]], an [[Slavery - Legends|enslaver]] and rival of Solo's who the smuggler had recently [[Death - Legends|killed]]. When Zlarb's contact did not show up, Solo called off his and Chewbacca's surveillance in the lounge.[^Revenge-4]
 
 ## Behind the scenes
 
-Orchid vines were first mentioned in *[[Han Solo's Revenge]]*, a novel written by [[Brian Daley]] in [[1979]].[^SR-2] More precisions were given in *[[A Guide to the Star Wars Universe]]*, a sourcebook written by [[Raymond L. Velasco]] and released in [[1994]],[^GSWU-3] and in *[[The Essential Atlas]]*, another sourcebook written by [[Daniel Wallace]] and [[Jason Fry]] and released in [[2009]].[^TEA-1] Then, in [[2011]], [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]], a [[Star Wars comic books|comic book]] written by [[John Ostrander]] and illustrated by [[Stéphane Roux]], was published, featuring the [[Orchard vine|orchard vine]], also from the Corporate Sector.[^AotE-4] However, despite the possibility of a typo in the comic, the two plants have completely different appearances and share nothing in common – except perhaps their similar-sounding names.
+D'ian orchid vines first appeared in *[[Han Solo's Revenge]]*, a [[1979]] novel written by [[Brian Daley]] as the second entry in the *[[Star Wars - The Han Solo Adventures|Star Wars: The Han Solo Adventures]]*[^Revenge-4]
 
 ## Appearances
 
@@ -41,7 +43,7 @@ Orchid vines were first mentioned in *[[Han Solo's Revenge]]*, a novel written b
 
 ## Notes and references
 
-[^TEA-1]: *[[The Essential Atlas]]*
-[^SR-2]: *[[Han Solo's Revenge]]*
-[^GSWU-3]: *[[A Guide to the Star Wars Universe]]*
-[^AotE-4]: [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]]
+[^Guide-to-the-Universe-1]: *[[A Guide to the Star Wars Universe]]*
+[^Atlas-2]: *[[The Essential Atlas]]*
+[^Revenge-Date-3]: *[[The Essential Reader's Companion]]* dates the events of *[[Han Solo's Revenge]]* from [[2 BBY - Legends|2 BBY]] to [[1 BBY - Legends|1 BBY]].
+[^Revenge-4]: *[[Han Solo's Revenge]]*

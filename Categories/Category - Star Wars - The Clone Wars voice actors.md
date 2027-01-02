@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (127)
+## Pages in this category (128)
 
 - [[Adam McArthur]]
 - [[Adrienne Wilkinson]]
@@ -106,6 +106,7 @@ In other languages
 - [[Kevin Michael Richardson]]
 - [[Kevin Thoms]]
 - [[Kirk Thornton]]
+- [[Kyle Newman]]
 - [[Larry Brandenburg]]
 - [[Liam Neeson]]
 - [[Lloyd Sherr]]

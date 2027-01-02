@@ -4,8 +4,8 @@ aliases:
   - "7th Fleet"
   - "Chimaera's analysis group"
 source: "https://starwars.fandom.com/wiki/Seventh_Fleet_(Galactic_Empire)"
-revision: 15737634
-archived: 2026-12-03
+revision: 15915582
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Navy fleets]]"
@@ -159,7 +159,7 @@ After Hera Syndulla's attack on the Lothal Factory, and during Syndulla's interr
 
 En route to his meeting with the Emperor, Tarkin contacted Thrawn and told him to rendezvous with him in the [[Sev Tok system]] aboard the *ISD* *[[Firedrake]]*, the flagship of the [[Third Fleet]], led by [[Grand Admiral]] [[Balanhai Savit]]. There he met with Krennic, Tarkin, Savit and Palpatine, who attended via hologram. Stardust had a supply issue due to [[Gralloc|Grallocs]] attacking power cables and couplers at equipment transfer points for his Project. Tarkin and the Emperor agreed that if Thrawn dealt with Krennic's Grallocs, funds would be diverted to Thrawn's Defenders, if not they would go to Stardust, and the need for Thrawn being in the Empire would be questioned.[^Thrawn-Treason-7]
 
-The *[[Chimaera]]*, flagship of the 7th Fleet participated in the [[Skirmish against the Third Fleet]], an attempt to arrest Savit, the one behind the supply issues of Stardust. The attempt was successful, and was led by Commodore Karyn Faro, as Thrawn was in the *Firedrake* with [[Assistant Director]] [[Brierly Ronan]], however he had taught Faro about Savit's music compositions, which is art too. Shortly before Thrawn was shot by Savit, Ronan stopped Savit from shooting by covering Savit's face with his Assistant Director cape, which made Savit lose control of his blaster, and save Thrawn. [[Imperial Security Bureau|ISB's]] [[Dayja Collerand]] boarded the bridge shortly afterwards and arrested Savit by stunning him and his stormtroopers in the bridge. He then gave temporarily command of the third fleet to [[Captain]] [[Boulag]].
+The *[[Chimaera]]*, flagship of the 7th Fleet participated in the [[Skirmish against the Third Fleet]], an attempt to arrest Savit, the one behind the supply issues of Stardust. The attempt was successful, and was led by Commodore Karyn Faro, as Thrawn was in the *Firedrake* with [[Assistant Director]] [[Brierly Ronan]], however he had taught Faro about Savit's music compositions, which is art too. Shortly before Thrawn was shot by Savit, Ronan stopped Savit from shooting by covering Savit's face with his Assistant Director cape, which made Savit lose control of his blaster, and save Thrawn. [[Imperial Security Bureau|ISB's]] [[Dayja Collerand]] boarded the bridge shortly afterwards and arrested Savit by stunning him and his stormtroopers in the bridge. He then gave temporarily command of the third fleet to [[Captain]] [[Boulag]].[^Thrawn-Treason-7]
 
 Shortly afterwards, Tarkin and Krennic contacted Thrawn and Ronan, a strong believer in Stardust and a big follower of Krennic. Ronan told Tarkin and Krennic that Thrawn didn't fullfill his part of the agreement, as he had not technically destroyed the Grallocs, though he had been successful in arresting traitorous Grand Admiral Savit.[^Thrawn-Treason-7]
 
@@ -308,7 +308,7 @@ For a period of time prior to the [[Battle of Hoth]] in [[3 ABY]], the Rebel All
 - [[2020 Topps Women of Star Wars|2020 Topps Women of *Star Wars*]] Card: [#28: Governor Pryce](https://www.tcdb.com/ViewCard.cfm/sid/216003/cid/14374521/2020-Topps-Women-of-Star-Wars-28-Governor-Pryce) (backup link not available)
 - "[[Imperial Troops]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Spark of Rebellion (Star Wars - Unlimited)|Spark of Rebellion]]* Card: [Chimaera: Flagship of the Seventh Fleet](https://starwarsunlimited.com/cards?cid=7728042035)  ([backup link](https://megalodon.jp/2026-1120-1506-36/https://starwarsunlimited.com:443/cards?cid=7728042035))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Spark of Rebellion (Star Wars - Unlimited)|Spark of Rebellion]]* Card: [Chimaera: Flagship of the Seventh Fleet](https://starwarsunlimited.com/cards?cid=7728042035)  (content now obsolete; [backup link](https://megalodon.jp/2026-1120-1506-36/https://starwarsunlimited.com:443/cards?cid=7728042035))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - [Governor Pryce](https://www.starwars.com/databank/governor-pryce) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170625103448/https://www.starwars.com/databank/governor-pryce))
 
@@ -359,4 +359,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/7._laivasto)
 
 - Related categories:
-- Seventh Fleet
+- [[Category - Seventh Fleet|Seventh Fleet]]

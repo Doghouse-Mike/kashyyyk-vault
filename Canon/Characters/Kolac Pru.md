@@ -1,14 +1,14 @@
 ---
 title: "Kolac Pru"
 source: "https://starwars.fandom.com/wiki/Kolac_Pru"
-revision: 13830754
-archived: 2026-12-02
+revision: 15915355
+archived: 2027-01-02
 categories:
   - "[[Category - Biologists]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Kaminoans]]"
-  - "[[Category - Males]]"
 continuity: "Canon"
 kind: "Characters"
 tags:
@@ -21,14 +21,14 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Kaminoan]][^Pirate-s-Price-1] |
-> | Gender | [[Gender\|Male]][^Pirate-s-Price-1] |
+> | Pronouns | He/him[^Pirate-s-Price-1] |
 
 > "*His name is Kolac Pru. He is a rogue scientist who offers his services on the black market. There is nothing Kolac Pru won't do if it means money and a chance to continue practicing his art.*"
 >
 > ―Mahjo Reeloo
 >
 
-**Kolac Pru** was a [[Kaminoan]] [[Gender|male]] who worked as a freelancing [[Scientist|scientist]] on the [[Black market|black market]].
+**Kolac Pru** was a [[Kaminoan]] who worked as a freelancing [[Scientist|scientist]] on the [[Black market|black market]].
 
 ## Biography
 

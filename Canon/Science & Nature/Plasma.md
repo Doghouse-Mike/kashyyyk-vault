@@ -1,8 +1,8 @@
 ---
 title: "Plasma"
 source: "https://starwars.fandom.com/wiki/Plasma"
-revision: 15898634
-archived: 2026-12-21
+revision: 15919844
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Physics]]"

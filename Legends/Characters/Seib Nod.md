@@ -4,8 +4,8 @@ aliases:
   - "Nob Seib"
   - "Seib Nob"
 source: "https://starwars.fandom.com/wiki/Seib_Nod"
-revision: 15910030
-archived: 2026-12-27
+revision: 15914422
+archived: 2027-01-02
 categories:
   - "[[Category - Females]]"
   - "[[Category - Gamblers]]"
@@ -70,18 +70,34 @@ While traditionally members of the Sisterhood wore their robes and masks outside
 > ―[[Daniel Wallace]], on Seib Nod
 >
 
-![Seib Nod was the subject of a What's the Story? submission.|200](https://static.wikia.nocookie.net/starwars/images/3/32/SeibNob.jpg/revision/latest/scale-to-width-down/800)
+![Dermot Power created concept art of Seib Nod's costume.|200](https://static.wikia.nocookie.net/starwars/images/3/32/SeibNob.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Seib Nod was the subject of a What's the Story? submission.
+> Dermot Power created concept art of Seib Nod's costume.
 
-Seib Nod was the subject of a What's the Story? submission.
+Dermot Power created concept art of Seib Nod's costume.
 
-Seib Nod first appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^aotc-5] which released on [[May 16]], [[2002]].[^Year-12] The Outlander Club scenes including Nod, who was portrayed by uncredited extra,[^aotc-5] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-13] Nod was first identified in an Episode II [[Depth Commentary]] available on [[StarWars.com]] that could be accessed through the DVD-ROM home release of *Attack of the Clones*[^Depth-14] on [[November 12]], 2002.[^DVD-15] Spelled backwards, Seib Nod is [[Don Bies]], a special-effects artist for *Attack of the Clones* who played Artuo Pratuhr.[^Insider-10]
+Seib Nod first appeared in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]],[^aotc-5] which released on [[May 16]], [[2002]].[^Year-12] Artist [[Dermot Power]] created concept art of the character, and noted on the artwork the costume could work well in groups, perhaps of a galactic group of [nuns](https://en.wikipedia.org/wiki/Nun).[^DPower-13] The Outlander Club scenes including Nod, who was portrayed by uncredited extra,[^aotc-5] were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-14] Nod was first identified in an Episode II [[Depth Commentary]] available on [[StarWars.com]] that could be accessed through the DVD-ROM home release of *Attack of the Clones*[^Depth-15] on [[November 12]], 2002.[^DVD-16] Spelled backwards, Seib Nod is [[Don Bies]], a special-effects artist for *Attack of the Clones* who played Artuo Pratuhr.[^Insider-10]
 
-[[Trisha Biggar]]'s [[October 11]], [[2005]][^DressingDate-16] reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* identified the same character as "Seib Nob."[^Dressing-17] Further complicating matters was [[Stephen J. Sansweet]] and [[Pablo Hidalgo]]'s[^Chronicles-18] [[October 27]], 2005[^Date-19] reference title *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* identifying the character as "Nob Seib,"[^Chronicles-18] leading continuity editor [[Leland Chee]] to clarify that the original designation, "Seib Nod," is correct.[^Chee-20]
+[[Trisha Biggar]]'s [[October 11]], [[2005]][^DressingDate-17] reference book *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]* identified the same character as "Seib Nob."[^Dressing-18] Further complicating matters was [[Stephen J. Sansweet]] and [[Pablo Hidalgo]]'s[^Chronicles-19] [[October 27]], 2005[^Date-20] reference title *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]* identifying the character as "Nob Seib,"[^Chronicles-19] leading continuity editor [[Leland Chee]] to clarify that the original designation, "Seib Nod," is correct.[^Chee-21]
 
 The character's story was later fleshed out by [[Captain Yossarian|Benjamin Christopher Norton Dawe]], writing as "Captain Yossarian," through [[StarWars.com]]'s "[[What's The Story_|What's The Story?]]" [[Hyperspace - The Official Star Wars Fan Club|Hyperspace]] feature.[^db-1] The Databank entry featuring Dawe's submission to the program was published on [[March 21]], [[2008]].[^FansSetTheFacts-11]
+
+### Concept art gallery
+
+**[[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]**
+
+| Storyboards | Concept art | Digital renderings | In-progress artwork |
+| --- | --- | --- | --- |
+
+Concept art
+
+![Seib Nod costume[13|185](https://static.wikia.nocookie.net/starwars/images/6/62/DermotPower-SeibNod.png/revision/latest/scale-to-width-down/800)
+
+Seib Nod costume[^DPower-13]
+
+|  |
+| --- |
 
 ## Appearances
 
@@ -126,14 +142,15 @@ The character's story was later fleshed out by [[Captain Yossarian|Benjamin Chri
 [^Insider-10]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
 [^FansSetTheFacts-11]: [What's the Story: The Fans Set the Facts](https://web.archive.org/web/20080629074906/https://www.starwars.com/databank/updates/news20080321.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20080321.html) is defunct)
 [^Year-12]: *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
-[^Mythmaking-13]: *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]*
-[^Depth-14]: [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
-[^DVD-15]: [Episode II On DVD & VHS](https://web.archive.org/web/20020806195354/https://www.starwars.com/episode-ii/news/2002/08/news20020801.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/news/2002/08/news20020801.html) is defunct)
-[^DressingDate-16]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
-[^Dressing-17]: *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
-[^Chronicles-18]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
-[^Date-19]: [Inside *Star Wars Chronicles: The Prequels*](https://web.archive.org/web/20051227123456/https://www.starwars.com/eu/lit/ref/news20050817.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20050817.html) is defunct)
-[^Chee-20]: [Spelling Discrepancies](http://www.tm-travolta.net/archives/forums.sw.com/thread.jspa%3fthreadID=158725&start=0.html#16092867) on the [[StarWars.com]] [[StarWars.com Message Boards|Message Boards]] ([[December 27]], [[2006]])  ([original site](https://forums.starwars.com/thread.jspa?threadID=158725&start=0#16092867) is defunct)
+[^DPower-13]: [Star Wars Episode 2:Attack of the Clones](https://dermotpower.com/star-wars-episode-2attack-of-the-clones) on [[Dermot Power]]'s website ([backup link](https://web.archive.org/web/20260211111619/https://dermotpower.com/star-wars-episode-2attack-of-the-clones))
+[^Mythmaking-14]: *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]*
+[^Depth-15]: [[Star Wars home video releases|*Star Wars*: Episode II *Attack of the Clones* home video release]] — "[[Depth Commentary]]" Featurette
+[^DVD-16]: [Episode II On DVD & VHS](https://web.archive.org/web/20020806195354/https://www.starwars.com/episode-ii/news/2002/08/news20020801.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/news/2002/08/news20020801.html) is defunct)
+[^DressingDate-17]: [Dressing a Galaxy: Part 1: The Costumes of Star Wars (Hardback)](https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644) on [Waterstones](https://en.wikipedia.org/wiki/Waterstones) ([backup link](https://web.archive.org/web/20260701041521/https://www.waterstones.com/book/dressing-a-galaxy-part-1/trisha-biggar/george-lucas/9780810959644))
+[^Dressing-18]: *[[Dressing a Galaxy - The Costumes of Star Wars|Dressing a Galaxy: The Costumes of Star Wars]]*
+[^Chronicles-19]: *[[Star Wars Chronicles - The Prequels|Star Wars Chronicles: The Prequels]]*
+[^Date-20]: [Inside *Star Wars Chronicles: The Prequels*](https://web.archive.org/web/20051227123456/https://www.starwars.com/eu/lit/ref/news20050817.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/ref/news20050817.html) is defunct)
+[^Chee-21]: [Spelling Discrepancies](http://www.tm-travolta.net/archives/forums.sw.com/thread.jspa%3fthreadID=158725&start=0.html#16092867) on the [[StarWars.com]] [[StarWars.com Message Boards|Message Boards]] ([[December 27]], [[2006]])  ([original site](https://forums.starwars.com/thread.jspa?threadID=158725&start=0#16092867) is defunct)
 
 ## External links
 

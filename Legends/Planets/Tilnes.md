@@ -1,8 +1,8 @@
 ---
 title: "Tilnes"
 source: "https://starwars.fandom.com/wiki/Tilnes"
-revision: 15906122
-archived: 2026-12-21
+revision: 15915119
+archived: 2027-01-02
 categories:
   - "[[Category - Crystalline moons]]"
   - "[[Category - Cularin system locations]]"
@@ -68,6 +68,7 @@ A large crevasse known as [[Kaernor's Smile]] was one of the most distinctive fe
 
 ## Appearances
 
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[Broken Orbits - Something Uffel|Broken Orbits: Something Uffel]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Broken Orbits - Tilnes Rising|Broken Orbits: Tilnes Rising]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Shadows in Green]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)

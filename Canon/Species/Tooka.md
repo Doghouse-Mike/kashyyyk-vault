@@ -4,8 +4,8 @@ aliases:
   - "Adoris Feline"
   - "Tooka-cat"
 source: "https://starwars.fandom.com/wiki/Tooka"
-revision: 15898963
-archived: 2026-12-21
+revision: 15919289
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carnivorous creatures]]"
@@ -37,7 +37,7 @@ tags:
 **Other version:** [[Tooka - Legends|Legends]]
 
 > [!infobox|species] Tooka
-> ![LothCat-AG|250](https://static.wikia.nocookie.net/starwars/images/5/5e/LothCat-AG.png/revision/latest/scale-to-width-down/800)
+> ![Tooka|250](https://static.wikia.nocookie.net/starwars/images/e/e3/Tooka.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -90,6 +90,8 @@ The saying "a took got your [[Tongue|tongue]]?" was used to encourage someone wh
 
 ## Behind the scenes
 
+### Development
+
 > "*Cats in* Star Wars*, why not?*"
 >
 > ―[[Dave Filoni]]
@@ -131,6 +133,7 @@ In *[[Ronin - A Visions Novel|Ronin: A Visions Novel]]*, [[The Traveler|the Trav
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Visions Filmmaker Focus|Star Wars: Visions Filmmaker Focus]]* — "[[Star Wars - Visions Filmmaker Focus#Akakiri|Akakiri]]"

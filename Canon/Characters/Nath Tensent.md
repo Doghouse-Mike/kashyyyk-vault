@@ -3,8 +3,8 @@ title: "Nath Tensent"
 aliases:
   - "Hero of Troithe"
 source: "https://starwars.fandom.com/wiki/Nath_Tensent"
-revision: 15714586
-archived: 2026-12-02
+revision: 15919916
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance Starfighter Corps personnel]]"
   - "[[Category - Alphabet Squadron personnel]]"
@@ -37,6 +37,8 @@ tags:
 > | Pronouns | He/him[^Alphabet-Squadron-3] |
 > | Hair color | [[Color\|Dark]][^Nath-2] (Receding)[^Shadow-Fall-4] |
 > | Skin color | Tinged with brass[^Shadow-Fall-4] |
+> | **Family information** | |
+> | Parent(s) | A [[Nath Tensent's mother\|mother]][^Alphabet-Squadron-3] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Empire]][^Alphabet-Squadron-3]<br>• [[Imperial Academy]][^Alphabet-Squadron-3]<br>• [[Nath Tensent's squadron]][^Alphabet-Squadron-3]<br>• [[Alliance to Restore the Republic]][^Alphabet-Squadron-3]<br>• Nath Tensent's squadron[^Alphabet-Squadron-3]<br>• [[New Republic]][^Alphabet-Squadron-3]<br>• [[Alphabet Squadron]][^Alphabet-Squadron-3]<br>• [[Wyl Lark's squadron]][^Shadow-Fall-4]<br>• [[Nath Tensent's crew]][^Victory-s-Price-5] |
 
@@ -103,7 +105,7 @@ Nath Tensent first appeared in the novel [[Alphabet Squadron (novel)|*Alphabet S
 ## Notes and references
 
 [^Nath-age-1]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]] states that Nath Tensent is thirty-seven [[Standard year|years]] old during the events of the novel, which takes place several [[Standard week|weeks]] after the [[Battle of Endor]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* places in [[4 ABY]]. Therefore, his [[Reproduction|birth]] year is in approximately [[33 BBY]].
-[^Nath-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1131274469882912768)): "His easy demeanor makes him seem like a starport lunkhead, but don't be fooled: Nath Tensent is a survivor. He outlived his unit, he outlived the Empire, and now that Lieutenant Quell has pulled him back into the war, he's determined to outlive her, too. #AlphabetSquadron" ([backup link](https://web.archive.org/web/20200814122818/https://twitter.com/DelReyStarWars/status/1131274469882912768)) (screenshot)
+[^Nath-2]: [[Del Rey]] ([@DelReyStarWars](https://twitter.com/DelReyStarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/DelReyStarWars/status/1131274469882912768)): "His easy demeanor makes him seem like a starport lunkhead, but don't be fooled: Nath Tensent is a survivor. He outlived his unit, he outlived the Empire, and now that Lieutenant Quell has pulled him back into the war, he's determined to outlive her, too. #AlphabetSquadron" ([backup link](https://web.archive.org/web/20200814122818/https://twitter.com/DelReyStarWars/status/1131274469882912768))
 [^Alphabet-Squadron-3]: [[Alphabet Squadron (novel)|*Alphabet Squadron*]]
 [^Shadow-Fall-4]: *[[Shadow Fall - An Alphabet Squadron Novel|Shadow Fall: An Alphabet Squadron Novel]]*
 [^Victory-s-Price-5]: *[[Victory's Price - An Alphabet Squadron Novel|Victory's Price: An Alphabet Squadron Novel]]*

@@ -3,8 +3,8 @@ title: "Vellas Pavo system/Legends"
 aliases:
   - "Vellas Pavo system/Legends"
 source: "https://starwars.fandom.com/wiki/Vellas_Pavo_system/Legends"
-revision: 15119786
-archived: 2026-12-03
+revision: 15919488
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"
@@ -28,6 +28,8 @@ tags:
 **Other version:** [[Vellas Pavo system|Canon]]
 
 > [!infobox|astro] Vellas Pavo system
+> ![Vellas Pavo|250](https://static.wikia.nocookie.net/starwars/images/2/2f/Vellas_Pavo.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -40,8 +42,13 @@ tags:
 
 The **Vellas Pavo system** was a [[Star system - Legends|star system]] that was located in the [[Grumani sector - Legends|Grumani sector]], in the [[Outer Rim Territories - Legends|Outer Rim Territories]].
 
+## Appearances
+
+- [[Knight Errant - Deluge 2|*Knight Errant: Deluge* 2]] (First appearance)
+
 ## Sources
 
+- [[The Knight Errant Gazetteer|*Essential Atlas* Extra: The *Knight Errant* Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

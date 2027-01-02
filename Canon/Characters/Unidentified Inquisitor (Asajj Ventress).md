@@ -3,8 +3,8 @@ title: "Unidentified Inquisitor (Asajj Ventress)"
 aliases:
   - "Darth Quackus"
 source: "https://starwars.fandom.com/wiki/Unidentified_Inquisitor_(Asajj_Ventress)"
-revision: 15824494
-archived: 2026-12-03
+revision: 15914928
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unidentified species]]"
@@ -140,6 +140,8 @@ The Inquisitor first appeared in "[[A Way Forward]],"[^Way-2] the first episode 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Tales of Destiny]]" — [[Star Wars Insider 236|*Star Wars Insider* 236]]
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #84: Imperial Inquisitor
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #84: Imperial Inquisitor
 
 ## Notes and references
 

@@ -1,10 +1,10 @@
 ---
 title: "Saya Ksi"
 source: "https://starwars.fandom.com/wiki/Saya_Ksi"
-revision: 15911765
-archived: 2026-12-29
+revision: 15919999
+archived: 2027-01-02
 categories:
-  - "[[Category - Bounty Hunters' Guild bounty hunters]]"
+  - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"
   - "[[Category - Legends articles]]"

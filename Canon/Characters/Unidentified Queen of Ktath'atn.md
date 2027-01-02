@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Queen of Ktath'atn"
 source: "https://starwars.fandom.com/wiki/Unidentified_Queen_of_Ktath'atn"
-revision: 15821711
-archived: 2026-12-03
+revision: 15917084
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"

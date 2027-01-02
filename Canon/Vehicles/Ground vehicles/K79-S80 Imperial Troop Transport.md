@@ -4,8 +4,8 @@ aliases:
   - "ITT"
   - "K79-S80"
 source: "https://starwars.fandom.com/wiki/K79-S80_Imperial_Troop_Transport"
-revision: 15712042
-archived: 2026-12-02
+revision: 15916234
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft troop transport classes]]"

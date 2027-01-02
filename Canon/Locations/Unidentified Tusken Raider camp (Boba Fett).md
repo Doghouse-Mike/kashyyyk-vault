@@ -3,8 +3,8 @@ title: "Unidentified Tusken Raider camp (Boba Fett)"
 aliases:
   - "Tusken Raider camp (Boba Fett)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Tusken_Raider_camp_(Boba_Fett)"
-revision: 15781107
-archived: 2026-12-03
+revision: 15915498
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dune Sea locations]]"
@@ -36,7 +36,7 @@ tags:
 > ―Mok Shaiz and a Pyke boss
 >
 
-A **Tusken Raider camp**[^Chapter-1-guide-4] was located in the [[Dune Sea]] of the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Tatooine]] in the last [[Standard day|days]] of the [[Galactic Empire]]. It was [[Massacre of a Tusken Raider tribe|destroyed]] by the [[Pyke Syndicate]], who put false evidence pointing to the [[Kintan Striders Gang]].[^Name-of-Honor-3]
+A **Tusken Raider camp**[^Chapter-1-guide-4] was located in the [[Dune Sea]] of the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Tatooine]] in the last [[Standard day|days]] of the [[Galactic Empire]]. It was [[Tusken massacre|destroyed]] by the [[Pyke Syndicate]], who put false evidence pointing to the [[Kintan Striders Gang]].[^Name-of-Honor-3]
 
 ## Description
 

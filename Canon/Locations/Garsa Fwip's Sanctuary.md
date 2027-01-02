@@ -4,8 +4,8 @@ aliases:
   - "Garsa's Sanctuary"
   - "Sanctuary (cantina)"
 source: "https://starwars.fandom.com/wiki/Garsa_Fwip's_Sanctuary"
-revision: 15818840
-archived: 2026-12-02
+revision: 15915849
+archived: 2027-01-02
 categories:
   - "[[Category - Bars and clubs]]"
   - "[[Category - Canon articles]]"

@@ -65,9 +65,10 @@ This is a category for archived Forum:Trash compactor subpages.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (19)
+## Pages in this category (22)
 
 - [[Category - Trash compactor archive 2005|Category:Trash compactor archive 2005]]
+- [[Category - Trash compactor archive 2006|Category:Trash compactor archive 2006]]
 - [[Category - Trash compactor archive 2007|Category:Trash compactor archive 2007]]
 - [[Category - Trash compactor archive 2008|Category:Trash compactor archive 2008]]
 - [[Category - Trash compactor archive 2009|Category:Trash compactor archive 2009]]
@@ -77,6 +78,7 @@ This is a category for archived Forum:Trash compactor subpages.
 - [[Category - Trash compactor archive 2013|Category:Trash compactor archive 2013]]
 - [[Category - Trash compactor archive 2014|Category:Trash compactor archive 2014]]
 - [[Category - Trash compactor archive 2015|Category:Trash compactor archive 2015]]
+- [[Category - Trash compactor archive 2016|Category:Trash compactor archive 2016]]
 - [[Category - Trash compactor archive 2017|Category:Trash compactor archive 2017]]
 - [[Category - Trash compactor archive 2018|Category:Trash compactor archive 2018]]
 - [[Category - Trash compactor archive 2019|Category:Trash compactor archive 2019]]
@@ -86,3 +88,4 @@ This is a category for archived Forum:Trash compactor subpages.
 - [[Category - Trash compactor archive 2023|Category:Trash compactor archive 2023]]
 - [[Category - Trash compactor archive 2024|Category:Trash compactor archive 2024]]
 - [[Category - Trash compactor archive 2025|Category:Trash compactor archive 2025]]
+- [[Category - Trash compactor archive 2026|Category:Trash compactor archive 2026]]

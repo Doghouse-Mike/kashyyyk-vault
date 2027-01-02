@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (174)
+## Pages in this category (175)
 
 - [[128th Fighter Group]]
 - [[128th TIE Interceptor Squadron]]
@@ -30,6 +30,7 @@ In other languages
 - [[1st Imperial Center Core Defense Squadron]]
 - [[2 - 181st|2/181st]]
 - [[29th Fast Attack Squadron]]
+- [[317th Imperial Fighter Squadron]]
 - [[481st Experimental Starfighter Testing Squadron]]
 - [[6 - 37th|6/37th]]
 - [[722nd]]

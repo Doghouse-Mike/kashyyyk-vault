@@ -18,8 +18,8 @@ aliases:
   - "Undergarment"
   - "Underwear"
 source: "https://starwars.fandom.com/wiki/Clothing"
-revision: 15910201
-archived: 2026-12-27
+revision: 15919840
+archived: 2027-01-02
 categories:
   - "[[Category - Apparel and fashion]]"
   - "[[Category - Canon articles]]"

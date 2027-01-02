@@ -1,8 +1,8 @@
 ---
 title: "Jakris"
 source: "https://starwars.fandom.com/wiki/Jakris"
-revision: 15711701
-archived: 2026-12-02
+revision: 15915067
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Guards]]"
@@ -50,6 +50,10 @@ Jakris first appeared in "[[Part One - Master and Apprentice|Part One: Master an
 
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]" (First appearance)
 - [[Ahsoka 1|*Ahsoka* 1]]
+
+### Non-canon appearances
+
+- *[[William Shakespeare's Star Wars - Ahsoka's Tale - Part the First|William Shakespeare's Star Wars: Ahsoka's Tale - Part the First]]*
 
 ## Sources
 

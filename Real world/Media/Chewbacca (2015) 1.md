@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Chewbacca, Part I"
   - "True Believers: Chewbacca 1"
 source: "https://starwars.fandom.com/wiki/Chewbacca_(2015)_1"
-revision: 15804292
-archived: 2026-12-02
+revision: 15919715
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"

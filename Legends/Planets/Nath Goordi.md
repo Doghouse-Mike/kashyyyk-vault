@@ -1,8 +1,8 @@
 ---
 title: "Nath Goordi"
 source: "https://starwars.fandom.com/wiki/Nath_Goordi"
-revision: 15235867
-archived: 2026-12-02
+revision: 15919920
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square Q-7]]"

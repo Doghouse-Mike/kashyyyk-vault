@@ -6,8 +6,8 @@ aliases:
   - "Infrared heat sensitive alarm"
   - "Thermal receptor"
 source: "https://starwars.fandom.com/wiki/Heat_sensor/Legends"
-revision: 15769532
-archived: 2026-12-02
+revision: 15919789
+archived: 2027-01-02
 categories:
   - "[[Category - Droid sensors]]"
   - "[[Category - Legends articles]]"
@@ -46,8 +46,9 @@ A **heat sensor** or **heat detector** was a type of [[Sensor - Legends|sensor]]
 
 ## Appearances
 
-- *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]]) (as heat sensor)
-- *[[Death in the Undercity]]* (reprinted in *[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*) (as heat sensor)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- *[[Cloak of Deception]]* (and [[Cloak of Deception (unabridged audiobook)|unabridged audiobook]])
+- *[[Death in the Undercity]]* (reprinted in *[[Classic Adventures - Volume Three|Classic Adventures: Volume Three]]*)
 - "[[Triple Cross]]" — *[[Supernova (sourcebook)|Supernova]]* (as infrared heat sensitive alarm)
 - "[[The Day after the Death Star!]]" — [[Star Wars Weekly 97|*Star Wars Weekly* 97]] (colorized in [[Star Wars (Marvel Illustrated Books)|Marvel Illustrated Books *Star Wars*]]) (Mentioned only)
 - "[[Caverns of Mystery!]]" — [[Pizzazz 7|*Pizzazz* 7]] (First mentioned)

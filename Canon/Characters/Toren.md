@@ -3,8 +3,8 @@ title: "Toren"
 aliases:
   - "Papa Toren"
 source: "https://starwars.fandom.com/wiki/Toren"
-revision: 15820940
-archived: 2026-12-03
+revision: 15914611
+archived: 2027-01-02
 categories:
   - "[[Category - Axaleem]]"
   - "[[Category - Canon articles]]"
@@ -71,8 +71,8 @@ Ultimately, the assault failed because Poe's [[Astromech droid|astromech droid]]
 
 ## Personality and traits
 
-> "*What... happened to... Papa Toren? First... time I've... ever heard him... make a sound.*"\
-> "*One of his... creatures... died. Was... in the air... when grav field... shut off. Smashed...into...ground.*"
+> "*What… happened to… Papa Toren? First… time I've… ever heard him… make a sound.*"\
+> "*One of his… creatures… died. Was… in the air… when grav field… shut off. Smashed…into…ground.*"
 >
 > ―Isin and Kan Be observing Toren's grief
 >
@@ -83,7 +83,7 @@ As a mob boss, Toren commanded a gang in Megalox prison. His desire to escape th
 
 ## Behind the scenes
 
-Toren first appeared in the [[2015]] [[Marvel Comics]] [[Star Wars comic books|comic book]] [[Lando 1|*Lando* 1]], which was written by [[Charles Soule]] and illustrated by [[Alex Maleev]].
+Toren first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^L1-2] on [[July 8]], [[2015]].[^Marvel-13]
 
 ## Appearances
 
@@ -128,6 +128,7 @@ Toren first appeared in the [[2015]] [[Marvel Comics]] [[Star Wars comic books|c
 [^Poe-date-10]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]* states that [[Poe Dameron]] began leading [[Black Squadron (Resistance)|Black Squadron]] on missions two [[Standard year|years]] before the [[Hosnian Cataclysm|Starkiller Incident]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[34 ABY]]. The [[Mission to Ovanis|mission to Ovanis]] was the first mission that [[Color|Black]] [[Squadron]] undertook as stated in [[Poe Dameron 1|*Poe Dameron* 1]]. The [[Mission to Megalox Beta|mission to Megalox Beta]] takes place immediately after the [[Mission to Ovanis|mission to Ovanis]] so it must therefore also take place in [[32 ABY]].
 [^PD5-11]: [[Poe Dameron 5|*Poe Dameron* 5]]
 [^PD6-12]: [[Poe Dameron 6|*Poe Dameron* 6]]
+[^Marvel-13]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

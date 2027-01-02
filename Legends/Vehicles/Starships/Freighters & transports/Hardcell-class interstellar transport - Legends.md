@@ -8,8 +8,8 @@ aliases:
   - "Techno Union ship"
   - "Techno union ship"
 source: "https://starwars.fandom.com/wiki/Hardcell-class_interstellar_transport/Legends"
-revision: 15769390
-archived: 2026-12-02
+revision: 15914704
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship classes of the InterGalactic Banking Clan]]"
@@ -136,6 +136,7 @@ During the [[First Battle of Geonosis - Legends|First Battle of Geonosis]], [[An
 - *[[Star Wars - Battlefront II|Star Wars: Battlefront II]]*
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*
 - [[Star Wars - The Clone Wars (video game)|*Star Wars: The Clone Wars* video game]]
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]* (as Count's starship)
 - *[[Jedi Trial]]*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -184,4 +185,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Mi%C4%99dzygwiezdny_transportowiec_typu_Hardcell)
 
 - Related categories:
-- Hardcell-class interstellar transports
+- [[Category - Hardcell-class interstellar transports|Hardcell-class interstellar transports]]

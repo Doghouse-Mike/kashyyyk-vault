@@ -1,8 +1,8 @@
 ---
 title: "Francesco Francavilla"
 source: "https://starwars.fandom.com/wiki/Francesco_Francavilla"
-revision: 15877961
-archived: 2026-12-02
+revision: 15914561
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -43,3 +43,7 @@ tags:
 ## Notes and references
 
 [^Award-1]: [DARK HORSE COMICS TITLES RECEIVE 8 EISNER AWARD NOMINATIONS](https://www.darkhorse.com/newsfeed/dark-horse-comics-titles-receive-8-eisner-award-nominations) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260514202433/https://www.darkhorse.com/newsfeed/dark-horse-comics-titles-receive-8-eisner-award-nominations))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Francesco_Francavilla)

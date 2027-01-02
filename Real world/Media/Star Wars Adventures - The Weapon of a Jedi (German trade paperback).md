@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Adventures: The Weapon of a Jedi (German trade paperback)"
   - "Star Wars Adventures: The Weapon of a Jedi (German TPB)"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures:_The_Weapon_of_a_Jedi_(German_trade_paperback)"
-revision: 15656400
-archived: 2026-12-03
+revision: 15919698
+archived: 2027-01-02
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"

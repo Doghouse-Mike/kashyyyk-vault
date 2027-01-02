@@ -3,8 +3,8 @@ title: "Princess of the Rebellion"
 aliases:
   - "Untitled Princess Leia novel"
 source: "https://starwars.fandom.com/wiki/Princess_of_the_Rebellion"
-revision: 15737948
-archived: 2026-12-02
+revision: 15919887
+archived: 2027-01-02
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -110,11 +110,12 @@ Miscellanea
 ## Sources
 
 - [NYCC 2026: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261007131944/https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals))
+- [My Star Wars Story | Claudia Gray and Houston Walker | #StarWars50](https://www.youtube.com/watch?v=QHXd18ZINaY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) (*[backup link](https://web.archive.org/web/20270102014242/https://www.youtube.com/watch?v=QHXd18ZINaY)*)
 
 ## Notes and references
 
 [^Penguin-1]: [Star Wars: Princess of the Rebellion](https://www.penguinrandomhouse.com/books/842531/star-wars-princess-of-the-rebellion-by-claudia-gray) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20261011023143/https://www.penguinrandomhouse.com/books/842531/star-wars-princess-of-the-rebellion-by-claudia-gray))
-[^Cover-2]: [[Friends of the Force]] ([@friendsoftheforce.bsky.social](https://bsky.app/profile/friendsoftheforce.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/friendsoftheforce.bsky.social/post/3mxhcfjx3u22g)): "STAR WARS: PRINCESS OF THE REBELLION by Claudia Grey — set immediately after the events of A New Hope" ([backup link](https://web.archive.org/web/20261011100247/https://bsky.app/profile/friendsoftheforce.bsky.social/post/3mxhcfjx3u22g))
+[^Cover-2]: [[Friends of the Force]] ([@friendsoftheforce.bsky.social](https://bsky.app/profile/friendsoftheforce.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/friendsoftheforce.bsky.social/post/3mxhcfjx3u22g)): "STAR WARS: PRINCESS OF THE REBELLION by Claudia Grey — set immediately after the events of A New Hope" ([backup link](https://web.archive.org/web/20261011100247/https://bsky.app/profile/friendsoftheforce.bsky.social/post/3mxhcfjx3u22g))
 [^Timelines-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Evacuation of Yavin 4|evacuation of Yavin 4]] to [[0 ABY]].
 [^NYCC-4]: [NYCC 2026: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20261007131944/https://www.starwars.com/news/nycc-2026-lucasfilm-publishing-reveals))
 

@@ -12,8 +12,8 @@ aliases:
   - "Repulsortruck/Legends"
   - "Speedertruck"
 source: "https://starwars.fandom.com/wiki/Speeder_truck/Legends"
-revision: 15788041
-archived: 2026-12-03
+revision: 15918156
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Speeder types]]"
@@ -45,4 +45,4 @@ The [[Ugnaught - Legends|Ugnaught]]-owned [[Reclamation Services, Inc|Reclamatio
 [^Shadows-of-the-Empire-Planets-Guide-1]: *[[Shadows of the Empire Planets Guide]]*
 
 - Related categories:
-- Speeder truck models
+- [[Category - Speeder truck models|Speeder truck models]]

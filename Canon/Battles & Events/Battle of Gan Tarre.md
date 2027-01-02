@@ -1,8 +1,8 @@
 ---
 title: "Battle of Gan Tarre"
 source: "https://starwars.fandom.com/wiki/Battle_of_Gan_Tarre"
-revision: 15719526
-archived: 2026-12-02
+revision: 15914644
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles in the Treskall sector]]"
@@ -42,3 +42,7 @@ The battle of Gan Tarre was first mentioned in the [[Star Wars video games|video
 [^Zero-Company-1]: *[[Star Wars Zero Company]]*
 [^Date-2]: *[[Star Wars Zero Company]]* establishes the battle of [[Gan Tarre]] to be part of the [[Outer Rim Sieges]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[19 BBY]].
 [^Gameplay-Trailer-swcom-3]: [Catch *Star Wars Zero Company* in Action in New Gameplay Trailer](https://www.starwars.com/news/star-wars-zero-company-gameplay-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260606012457/https://www.starwars.com/news/star-wars-zero-company-gameplay-trailer))
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Batalla_de_Gan_Tarre)

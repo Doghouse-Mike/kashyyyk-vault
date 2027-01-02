@@ -3,8 +3,8 @@ title: "Journey to Star Wars: The Last Jedi"
 aliases:
   - "Journey to Star Wars: The Last Jedi"
 source: "https://starwars.fandom.com/wiki/Journey_to_Star_Wars:_The_Last_Jedi"
-revision: 15390323
-archived: 2026-12-02
+revision: 15919643
+archived: 2027-01-02
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Multimedia projects]]"
@@ -67,7 +67,7 @@ tags:
 - *[[Star Wars - Stealth Mission Book and Model|Star Wars: Stealth Mission Book and Model]]*[^DotCom-8]
 - *[[Art of Coloring - Star Wars - Keepsake Coloring Book|Art of Coloring: Star Wars: Keepsake Coloring Book]]*[^DotCom-8]
 - [[Star Wars - Journey to The Last Jedi Colouring Book|*Star Wars: Colouring Book*]][^SDCC-17-15]
-- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|Star Wars: A-wing Deluxe Book and 3D Wood Model]]*[^DotCom-8]
+- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]*[^DotCom-8]
 - *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - BB-8|Star Wars: BB-8 Deluxe Book and 3D Wood Model]]*[^DotCom-8]
 - [[Star Wars - Build a Droid Sticker Activity Book (2017)|*Star Wars: Build a Droid - Sticker Activity Book*]][^SDCC-17-15]
 - [[Star Wars - Glow-in-the-Dark Starfighters Sticker Activity Book|*Star Wars: Glow-in-the-Dark Starfighters - Sticker Activity Book*]][^SDCC-17-15]
@@ -128,4 +128,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Journey_to_Star_Wars:_The_Last_Jedi)
 
 - Related categories:
-- Journey to Star Wars: The Last Jedi
+- [[Category - Journey to Star Wars - The Last Jedi|Journey to Star Wars: The Last Jedi]]

@@ -5,8 +5,8 @@ aliases:
   - "List of Books"
   - "Novels"
 source: "https://starwars.fandom.com/wiki/List_of_books"
-revision: 15789908
-archived: 2026-12-02
+revision: 15919660
+archived: 2027-01-02
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -119,7 +119,7 @@ A list of all *[[Star Wars]]* books. This includes all film novelizations, novel
 - *[[Star Wars - The Last Jedi - Expanded Edition|Star Wars: The Last Jedi: Expanded Edition]]* by [[Jason Fry]] — [[March 6]], [[2018]]
 - *[[Resistance Reborn]]* by [[Rebecca Roanhorse]] — [[November 5]], [[2019]]
 - [[Legacy (novel)|*Legacy*]] by [[Madeleine Roux]] — [[July 28]], [[2026]]
-- *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]* by [[Zoraida Córdova]] — [[August 9]], [[2019]]
+- *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]* by [[Zoraida Córdova]] — [[August 9]], [[2019]]
 - *[[Star Wars - The Rise of Skywalker - Expanded Edition|Star Wars: The Rise of Skywalker: Expanded Edition]]* by [[Rae Carson]] — [[March 17]], [[2020]]
 - *[[The Last Order]]* by [[Kwame Mbalia]] — [[October 21]], [[2025]]
 
@@ -830,7 +830,7 @@ A list of all *[[Star Wars]]* books. This includes all film novelizations, novel
 
 #### [[Imperial Era]]
 
-- [[Star Wars - The Bad Batch - The Series Novel|*Star Wars: The Bad Batch* junior novelization]] by [[S.T. Bende]] — [[May 31]], [[2023]]
+- *[[Star Wars - The Bad Batch - The Series Novel|Star Wars: The Bad Batch - The Series Novel]]* by [[S.T. Bende]] — [[May 31]], [[2023]]
 - *[[Forces of Destiny - Daring Adventures - Volume 1|Forces of Destiny: Daring Adventures: Volume 1]]* by [[Emma Carlson Berne]] — [[August 1]], [[2017]]
 - *[[Forces of Destiny - Daring Adventures - Volume 2|Forces of Destiny: Daring Adventures: Volume 2]]* by Emma Carlson Berne — [[October 3]], [[2017]]
 - *[[Adventures in Wild Space - The Escape|Adventures in Wild Space: The Escape]]* by [[Cavan Scott]] — [[February 25]], [[2016]]
@@ -1284,7 +1284,7 @@ A list of all *[[Star Wars]]* books. This includes all film novelizations, novel
 - *[[Star Wars - Complete Vehicles (2016)|Star Wars: Complete Vehicles]]* — [[2016]]
 - *[[Star Wars - The Last Jedi - Incredible Cross-Sections|Star Wars: The Last Jedi: Incredible Cross-Sections]]* — [[December 15]], [[2017]]
 - [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles*]] — [[September]], [[2018]]
-- *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]* — [[November 3]], [[2020]]
+- *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* — [[November 3]], [[2020]]
 - [[Star Wars - Complete Locations (2016)|*Star Wars: Complete Locations*]] — [[September 27]], [[2016]]
 - [[Star Wars - Complete Locations, New Edition|*Star Wars: Complete Locations, New Edition*]] - [[March 11]], [[2025]]
 

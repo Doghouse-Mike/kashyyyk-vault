@@ -1,8 +1,8 @@
 ---
 title: "Altyr V base"
 source: "https://starwars.fandom.com/wiki/Altyr_V_base"
-revision: 15878633
-archived: 2026-12-02
+revision: 15914432
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - New Republic military bases]]"
@@ -35,7 +35,7 @@ tags:
 > ―Kyle Katarn
 >
 
-Tei **Altyr V base** was a [[New Republic - Legends|New Republic]] outpost located on the [[Planet - Legends|planet]] [[Altyr V]]. It featured space for at least two [[Squad - Legends|squads]] of [[New Republic soldier - Legends|New Republic soldiers]] and multiple [[Starfighter - Legends|starfighters]]. The base's [[Unidentified New Republic commander|commander]] and an [[Unidentified New Republic officer (Altyr V)|officer]] managed logistics from [[Ops]], their command center. Another [[Unidentified New Republic officer (auxiliary generator)|officer]] and their [[Astromech droid - Legends|astromech]] companion operate all communications from the [[Communications room|comms station]], which could be powered by an auxiliary generator.[^MOTS-1]
+Tei **Altyr V base** was a [[New Republic - Legends|New Republic]] outpost located on the [[Planet - Legends|planet]] [[Altyr V]]. It featured space for at least two [[Squad - Legends|squads]] of [[New Republic soldier - Legends|New Republic soldiers]] and multiple [[Starfighter - Legends|starfighters]]. The base's [[Unidentified New Republic commander|commander]] and an [[Unidentified New Republic officer (Altyr V)|officer]] managed logistics from [[Ops]], their command center. Another [[Unidentified New Republic officer (comms station)|officer]] and their [[Astromech droid - Legends|astromech]] companion operate all communications from the [[Communications room|comms station]], which could be powered by an auxiliary generator.[^MOTS-1]
 
 During the [[Galactic Civil War - Legends|Galactic Civil War]] in [[10 ABY - Legends|10 ABY]],[^TNEC-2] it came under [[Battle of Altyr V (Galactic Civil War)|attack]] by two artificial [[Galactic Empire - Legends|Imperial]] [[Asteroid - Legends|asteroids]]. Thanks to the efforts of the [[Jedi Knight - Legends|Jedi Knight]] [[Kyle Katarn]], the base [[Unidentified New Republic commander|commander]] managed to evacuate all personnel before the main Imperial force emerged from [[Hyperspace - Legends|hyperspace]].[^MOTS-1]
 

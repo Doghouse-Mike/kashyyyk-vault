@@ -5,8 +5,8 @@ aliases:
   - "Geonosian Alphabet"
   - "Geonosian alphabet"
 source: "https://starwars.fandom.com/wiki/Geonosian_(writing_system)/Legends"
-revision: 15800990
-archived: 2026-12-02
+revision: 15916150
+archived: 2027-01-02
 categories:
   - "[[Category - Alphabets]]"
   - "[[Category - Geonosian culture]]"

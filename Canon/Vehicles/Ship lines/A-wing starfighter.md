@@ -3,8 +3,8 @@ title: "A-wing starfighter"
 aliases:
   - "A wing"
 source: "https://starwars.fandom.com/wiki/A-wing_starfighter"
-revision: 15913871
-archived: 2026-12-31
+revision: 15915345
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kuat Systems Engineering products]]"
@@ -41,7 +41,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Kuat Systems Engineering]][^Ultimate-1] |
 > | Type | [[Starfighter]][^Ultimate-1] |
-> | Models | • [[R-22 Spearhead]][^TLJ-ICS-2]<br>• [[RZ-1 A-wing interceptor]][^Ultimate-1]<br>• [[RZ-1T trainer]][^RZ-1T-3]<br>• [[RZ-2 A-wing interceptor]][^StealthMission-4] |
+> | Models | • [[R-22 Spearhead]][^TLJ-ICS-2]<br>• [[RZ-1 A-wing interceptor]][^Ultimate-1]<br>• [[RZ-1T A-wing\|RZ-1T trainer]][^RZ-1T-3]<br>• [[RZ-2 A-wing interceptor]][^StealthMission-4] |
 > | **Usage** | |
 > | Role(s) | • [[Starfighter combat]][^AbEverything-5]<br>• [[Interceptor]][^Before-the-Awakening-6]<br>• Starfighter screen[^Rebel-Files-7]<br>• Attack craft[^Databank-8]<br>• Escort[^Databank-8]<br>• Reconnaissance missions[^Databank-8]<br>• Intelligence operations[^Ency-Starfighters-9]<br>• Ground forces support[^Commander-10] |
 > | Year introduced | As early as [[18 BBY]][^Ahsoka-11] |
@@ -53,9 +53,12 @@ The **A-wing Starfighter**, also referred to as **A-wing**, was a type of [[Star
 
 ### Early rebellion
 
-![An A-wing|300](https://static.wikia.nocookie.net/starwars/images/e/e3/A-wing_BF.png/revision/latest/scale-to-width-down/800)
+![A-wings enjoyed a long period of service in rebel hands.|250](https://static.wikia.nocookie.net/starwars/images/b/b1/NonModified_Awing-SW_Card_Trader.png/revision/latest/scale-to-width-down/800)
 
-An A-wing
+> [!quote] Image text
+> A-wings enjoyed a long period of service in rebel hands.
+
+A-wings enjoyed a long period of service in rebel hands.
 
 At least a few A-wings were engaged in combat operations as early as [[18 BBY]]. [[Bail Prestor Organa|Bail Organa's]] [[Bail Organa's resistance movement|forces]] operated at least eight of these fighters, and deployed them to assist an [[Raada Uprising|uprising]] on the [[Planet|planet]] [[Raada]]. The entire population of Raada was evacuated as a result of the uprising. Further, [[Ahsoka Tano]] joined the rebellion as a [[Fulcrum]] agent in its aftermath.[^Ahsoka-11]
 
@@ -70,6 +73,13 @@ In [[4 BBY]], [[Darth]] Vader launched an [[Attack on Phoenix Squadron (4 BBY)|a
 At least five A-wings saw action in a rebel attempt to break the [[Blockade of Ibaar]]. The rebels successfully broke the blockade and delivered relief supplies to the [[Ibaar rebel network]]. A single A-wing was destroyed during the battle.[^Wings-of-the-Master-19]
 
 #### Deep space
+
+![Three A-wing fighters of Phoenix Squadron come under fire|250](https://static.wikia.nocookie.net/starwars/images/7/74/PhoenixSquadronFighters-ALT.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Three A-wing fighters of Phoenix Squadron come under fire
+
+Three A-wing fighters of Phoenix Squadron come under fire
 
 In [[3 BBY]], Imperial ships engaged in a [[Battle with Phoenix Squadron|battle with Phoenix Squadron]] in deep [[Realspace|space]]. The rebels emerged victorious, but the A-wing piloted by [[Phoenix Three]] was destroyed by TIE fighters.[^A-Day-s-Duty-20]
 
@@ -96,7 +106,7 @@ Later, two A-wings were scrambled to defend against an [[Attack on Phoenix Squad
 
 #### Yarma
 
-In [[2 BBY]], four of Phoenix Squadron's A-wings battled Imperial forces after the [[Spectres]] successfully completed a [[Mission to Reklam Station|mission to Reklam Station]]. The rebels captured five [[BTL Y-wing starfighter|Y-wing starfighters]] and destroyed [[Reklam Station]], and no A-wings were lost.[^Steps-Into-Shadow-25]
+In [[2 BBY]], four of Phoenix Squadron's A-wings battled Imperial forces after the [[Spectres]] successfully completed a [[Mission to Reklam Station|mission to Reklam Station]]. The rebels captured seven [[BTL Y-wing starfighter|Y-wing starfighters]] and destroyed [[Reklam Station]], and no A-wings were lost.[^Steps-Into-Shadow-25]
 
 #### Teralov
 
@@ -115,7 +125,7 @@ Two A-wings of Phoenix Squadron saw action in a [[Skirmish over Mykapo|skirmish 
 
 #### Tatooine
 
-[[Ezra Bridger]] and [[C1-10P]] "Chopper" used an [[RZ-1T trainer]] A-wing to undertake an unsanctioned [[Mission to Tatooine (Imperial Era)|mission to Tatooine]], with the objective of recruiting former [[Jedi Master]] [[Obi-Wan Kenobi]] to the [[Alliance to Restore the Republic]]. The mission was unsuccessful, as Kenobi was obligated to stay on [[Tatooine]] to protect [[Luke Skywalker]], but it resulted in the [[Death|death]] of the former [[Sith Lord]] [[Maul]]. The A-wing was destroyed by a tribe of [[Tusken Raider|Tusken Raiders]], and the wayward Rebels returned to Chopper Base in Maul's old [[Kom'rk-class fighter - transport|*Kom'rk*-class fighter/transport]] [[Nightbrother (Gauntlet fighter)|*Nightbrother*]][^Twin-Suns-28]
+[[Ezra Bridger]] and [[C1-10P]] "Chopper" used an [[RZ-1T A-wing|RZ-1T trainer]] A-wing to undertake an unsanctioned [[Mission to Tatooine (Imperial Era)|mission to Tatooine]], with the objective of recruiting former [[Jedi Master]] [[Obi-Wan Kenobi]] to the [[Alliance to Restore the Republic]]. The mission was unsuccessful, as Kenobi was obligated to stay on [[Tatooine]] to protect [[Luke Skywalker]], but it resulted in the [[Death|death]] of the former [[Sith Lord]] [[Maul]]. The A-wing was destroyed by a tribe of [[Tusken Raider|Tusken Raiders]], and the wayward Rebels returned to Chopper Base in Maul's old [[Kom'rk-class fighter - transport|*Kom'rk*-class fighter/transport]] [[Nightbrother (Gauntlet fighter)|*Nightbrother*]][^Twin-Suns-28]
 
 #### Atollon
 
@@ -132,7 +142,11 @@ Many of Phoenix Squadron's A-wings saw action at the Battle of [[Atollon]], a de
 
 #### Post-Scarif
 
-After the small-scale rebellion proved inconclusive at toppling the Empire, the Alliance to Restore the Republic escalated the conflict into open warfare in the [[Battle of Scarif]]. This battle in [[1 BBY]][^Timelines-30] marked the beginning of the 5-year [[Galactic Civil War]].[^Rogue-One-31] Most A-wings in Rebel service at this time were stripped of their shields and heavy weapons launchers in favor of increased speed and agility in combat.[^Commander-10] In [[0 ABY]],[^Timelines-30] Rebel A-wings assisted [[Tatooine rebel cell|Saponza's Gang]] in the [[Battle for Tatooine]], which liberated the planet from Imperial control.[^Commander-10]
+![An A-wing|300](https://static.wikia.nocookie.net/starwars/images/e/e3/A-wing_BF.png/revision/latest/scale-to-width-down/800)
+
+An A-wing
+
+After the small-scale rebellion proved inconclusive at toppling the Empire, the Alliance to Restore the Republic escalated the conflict into open warfare in the [[Battle of Scarif]]. This battle in [[1 BBY]] marked the beginning of the five-year[^Timelines-30] open-warfare stage of the [[Galactic Civil War]].[^Rogue-One-31] Most A-wings in Rebel service at this time were stripped of their shields and heavy weapons launchers in favor of increased speed and agility in combat.[^Commander-10] In [[0 ABY]],[^Timelines-30] Rebel A-wings assisted [[Tatooine rebel cell|Saponza's Gang]] in the [[Battle for Tatooine]], which liberated the planet from Imperial control.[^Commander-10]
 
 A-wing fighters, including [[Shara Bey's A-wing]], took part in the [[Battle at Rendezvous Point Delta-Three|battle at Rendezvous Point Delta-Three]] after the [[Battle of Hoth]].[^Star-Wars-2020-1-32] Bey and [[L'ulo L'ampar]], who piloted an [[L'ulo L'ampar's A-wing|A-wing]] of his own, later joined [[Starlight Squadron]] during [[Operation Starlight]].[^Star-Wars-2020-10-33] Seven A-wings joined in the [[Unity Day attack]].[^Star-Wars-2020-26-34] Three A-wings joined the *Millennium Falcon* in the [[Assault on Coruscant|aerial assault on Coruscant]], but all three fighters were lost. However, the pilot of the last, [[Nien Nunb]], managed to abandon his doomed ship in time and join the crew of the *Falcon*.[^Star-Wars-2020-36-35]
 
@@ -147,16 +161,16 @@ An A-wing escorts the *Millennium Falcon* down the *Death Star II*'s reactor sha
 
 In [[4 ABY]], A-wings participated in the [[Battle of Endor]] with numerous units in [[Blade Squadron|Blade]],[^BS-36] [[Riot Squadron|Riot]],[^Alphabet-Squadron-37] Green and [[Red Squadron (Rebel Alliance)|Red squadrons]]. The battle struck a major blow to the Empire, with the death of [[Galactic Emperor]] [[Darth Sidious]], the destruction of the *[[DS-2 Death Star II Mobile Battle Station]]*.[^Episode-VI-12]
 
-17 days after the Battle of Endor, Green Squadron's A-wings participated in the [[Battle of Cawa City]] on the planet [[Sterdic IV]]. The battle ended in a Rebel victory and resulted in the liberation of the city.[^Shattered-Empire-2-38] A-wings were deployed in the [[Attack on Fondor]], a crushing Rebel defeat that saw the loss of many starfighters. The battle resulted in Imperial forces securing [[Climate disruption array|climate disruption arrays]] necessary for [[Operation - Cinder|Operation: Cinder]].[^Battlefront-II-39] A few months after the Battle of Endor, [[New Republic]] A-wings were deployed to assist a local [[Rebellion on Akiva|rebellion on Akiva]]. The rebellion resulted in the capture of high-level Imperial personnel, the rescue of [[Captain]] Wedge Antilles, and the liberation of [[Akiva]]. Shortly thereafter, Akiva became the first world in the [[Outer Rim Territories]] to be admitted to the New Republic.[^Aftermath-40]
+Seventeen days after the Battle of Endor, Green Squadron's A-wings participated in the [[Battle of Cawa City]] on the planet [[Sterdic IV]]. The battle ended in a Rebel victory and resulted in the liberation of the city.[^Shattered-Empire-2-38] A-wings were deployed in the [[Attack on Fondor]], a crushing Rebel defeat that saw the loss of many starfighters. The battle resulted in Imperial forces securing [[Climate disruption array|climate disruption arrays]] necessary for [[Operation - Cinder|Operation: Cinder]].[^Battlefront-II-39] A few months after the Battle of Endor, [[New Republic]] A-wings were deployed to assist a local [[Rebellion on Akiva|rebellion on Akiva]]. The rebellion resulted in the capture of high-level Imperial personnel, the rescue of [[Captain]] Wedge Antilles, and the liberation of [[Akiva]]. Shortly thereafter, Akiva became the first world in the [[Outer Rim Territories]] to be admitted to the New Republic.[^Aftermath-40]
 
 #### 5 ABY battles
 
-![A-wings slug it out with Imperial forces at the Battle of Jakku|250](https://static.wikia.nocookie.net/starwars/images/a/af/Battle_of_Jakku.jpg/revision/latest/scale-to-width-down/800)
+![A-wings slugged it out with Imperial forces at the Battle of Jakku|250](https://static.wikia.nocookie.net/starwars/images/a/af/Battle_of_Jakku.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> A-wings slug it out with Imperial forces at the Battle of Jakku
+> A-wings slugged it out with Imperial forces at the Battle of Jakku
 
-A-wings slug it out with Imperial forces at the Battle of Jakku
+A-wings slugged it out with Imperial forces at the Battle of Jakku
 
 In [[5 ABY]], at least 1 A-wing participated in the [[Battle of Fondor Shipyards]], serving in [[Shepherd Squadron]]. The battle ended with a New Republic victory.[^The-Ghost-Ship-41] A-wings served with [[Phoenix Squadron (Jakku)|Phoenix]] and Shepherd Squadrons in the [[Battle of Jakku]], the final battle of the Galactic Civil War.[^On-the-Front-Lines-42][^The-Ghost-Ship-41]
 
@@ -185,9 +199,9 @@ Resistance starfighters escort bombers in the Evacuation of D'Qar
 
 RZ-2 A-wings carried out escort duty at the [[Battle of D'Qar|evacuation of D'Qar]], providing fighter cover for Resistance bombers tasked with destroying the [[Mandator IV-class Siege Dreadnought|*Mandator IV*-class Siege Dreadnought]] *[[Fulminatrix]]*. The Dreadnought was destroyed, at the expense of the entire bombing fleet[^Episode-VIII-17] and a single A-wing piloted by [[Zizi Tlo]].[^TLJ-Junior-Novel-47]
 
-#### Oetchi system
+#### Oetchi system and beyond
 
-All of the Resistance's starfighters were destroyed by the First Order in an [[Battle of Oetchi]], just after the fleet exited hyperspace in the [[Oetchi system]][^TLJ-Junior-Novel-47]
+All of the Resistance's present starfighters were destroyed by the First Order in an [[Battle of Oetchi]], just after the fleet exited hyperspace in the [[Oetchi system]].[^TLJ-Junior-Novel-47] As the Resistance escaped, reunited its forces, and rebuilt, however, it again had several A-wings among its fleet in time for the [[Battle of Exegol]][^TROS-48] in [[35 ABY]].[^TROS-Date-49]
 
 ## Behind the scenes
 
@@ -300,7 +314,9 @@ The A-wing series of starfighters first appeared in [[Star Wars - Episode VI Ret
 [^Poe-Dameron-3-44]: [[Poe Dameron 3|*Poe Dameron* 3]]
 [^Poe-Dameron-13-45]: [[Poe Dameron 13|*Poe Dameron* 13]]
 [^Bomber-Command-46]: *[[The Last Jedi - Bomber Command|The Last Jedi: Bomber Command]]*
-[^TLJ-Junior-Novel-47]: *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]* |
+[^TLJ-Junior-Novel-47]: *[[Star Wars - The Last Jedi - A Junior Novel|Star Wars: The Last Jedi: A Junior Novel]]*
+[^TROS-48]: [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]
+[^TROS-Date-49]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]] to [[35 ABY]]. |
 | --- |
 
 ## External links

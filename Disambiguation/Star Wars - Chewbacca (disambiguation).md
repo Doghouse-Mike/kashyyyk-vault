@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Chewbacca (disambiguation)"
   - "Star Wars: Chewbacca"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Chewbacca_(disambiguation)"
-revision: 13973109
-archived: 2026-12-03
+revision: 15919722
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:

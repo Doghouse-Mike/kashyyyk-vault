@@ -3,8 +3,8 @@ title: "Grogu's Jedi training gets interrupted"
 aliases:
   - "Episode 9 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu's_Jedi_training_gets_interrupted"
-revision: 15872787
-archived: 2026-12-02
+revision: 15914983
+archived: 2027-01-02
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -26,7 +26,7 @@ tags:
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
 > | Prior episode | "[[Grogu wants to play with the ball]]" |
-> | Next episode | "[[Episode 10 (Grogu Cutest In The Galaxy)\|Episode 10]]" |
+> | Next episode | "[[Luke Skywalker teaches Grogu to use the Force]]" |
 
 "**Grogu's Jedi training gets interrupted**"[^YouTube-3] is the ninth episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[May 20]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and later on [Facebook](https://en.wikipedia.org/wiki/Facebook)[^Facebook-4] and on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
 

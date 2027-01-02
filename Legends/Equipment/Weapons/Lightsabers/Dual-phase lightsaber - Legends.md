@@ -3,8 +3,8 @@ title: "Dual-phase lightsaber/Legends"
 aliases:
   - "Dual-phase lightsaber/Legends"
 source: "https://starwars.fandom.com/wiki/Dual-phase_lightsaber/Legends"
-revision: 15799436
-archived: 2026-12-02
+revision: 15915916
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber variations]]"

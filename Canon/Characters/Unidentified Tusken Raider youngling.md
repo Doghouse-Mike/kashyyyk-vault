@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Tusken Raider youngling"
 source: "https://starwars.fandom.com/wiki/Unidentified_Tusken_Raider_youngling"
-revision: 15821837
-archived: 2026-12-03
+revision: 15915484
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -36,7 +36,7 @@ A [[Tusken Raider]] [[Gender|male]] **youngling** was part of a [[Unidentified T
 
 Later, the Tusken youngling and his pet [[Unidentified massiff|massiff]] took Fett and a [[Unidentified Rodian prisoner|Rodian prisoner]] on a trip into the dunes, where they observed the [[Kintan Striders Gang]] attacking a [[Unidentified moisture farm (Tatooine)|moisture farm]]. The child then forced his two prisoners to dig for [[Black melon|black melons]]. However, a [[Sand beast|sand beast]] attacked the group and [[Death|killed]] the [[Rodian]]. During the fight, the youngling found himself fleeing from his adversary before Fett was able to kill the beast himself. Fett was thus accepted into the tribe and went on to teach the Tuskens various skills to fight against the [[Skirmish in the Dune Sea|intruding]] [[Pyke Syndicate]].
 
-Sometime afterward, following Fett's vision quest, the youngling alerted the tribe to the man's return and watched his exchange with the Tusken [[Tusken Chieftain|chieftain]] and another [[Tusken warrior]]. The child soon guided Fett to a nearby Tusken workshop, where the former bounty hunter crafted his own [[Gaderffii stick|gaderffii stick]]. When Fett subsequently visited the [[Pyke Boss|boss]] of the Pyke Syndicate's Tatooine assets, the syndicate [[Massacre of a Tusken Raider tribe|massacred]] the Tusken tribe. Upon discovering that the tribe had been destroyed, Fett [[Cremation|cremated]] their bodies and burned the child's small gaderffii stick.
+Sometime afterward, following Fett's vision quest, the youngling alerted the tribe to the man's return and watched his exchange with the Tusken [[Tusken Chieftain|chieftain]] and another [[Tusken warrior]]. The child soon guided Fett to a nearby Tusken workshop, where the former bounty hunter crafted his own [[Gaderffii stick|gaderffii stick]]. When Fett subsequently visited the [[Pyke Boss|boss]] of the Pyke Syndicate's Tatooine assets, the syndicate [[Tusken massacre|massacred]] the Tusken tribe. Upon discovering that the tribe had been destroyed, Fett [[Cremation|cremated]] their bodies and burned the child's small gaderffii stick.
 
 ## Biography
 
@@ -108,7 +108,7 @@ The youngling watches as Fett brings the wortwood branch to the Tusken chief and
 
 Later on, the Tusken chieftain sent Fett on a vision quest, leading him to a [[Wortwood tree|wortwood tree]]. The next day, the youngling was sitting with his massiff, cracking the contents of some nuts into a bucket when the massiff alerted him to a new arrival. The youngling realized that it was Fett, carrying a large branch taken from the wortwood [[Tree|tree]]. He alerted the rest of the tribe to Fett's arrival before rushing to Fett himself and jumping excitedly. The youngling stayed and watched Fett exchange with the [[Tusken Chieftain|chieftain]] of the tribe and a [[Tusken warrior]] before being led into one of the tribe's tents. When Fett came back out, the youngling, being gestured over by the chieftain, led the man across the dunes to a workshop[^Tribes-11] at a wreck site,[^Junior-Novel-3] where a [[Unidentified Tusken Raider craftsman|Tusken craftsman]] helped Fett make a gaderffii stick from the wortwood branch.[^Tribes-11]
 
-Sometime after, Fett left the camp on a [[Boba Fett's bantha|bantha]] to negotiate protection fees with the Pyke Syndicate's [[Pyke Boss|boss]] on Tatooine. The Tusken youngling watched Fett leave the camp for the Pyke's [[Desert Survey Office|headquarters]] at the [[Mos Eisley]] [[Spaceport|spaceport]], the man nodding at the child as he left. However, while Fett was away,[^Streets-14] the Pyke boss sent his forces to destroy the Tusken tribe. The Pykes [[Massacre of a Tusken Raider tribe|massacred]] the Tuskens,[^Honor-13] including the youngling, and left behind the emblem of the Kintan Striders to frame them. After Fett returned, he [[Cremation|cremated]] and mourned the fallen Tuskens and burned the youngling's small gaderffii stick in a fire.[^Streets-14] Fett later enacted his [[Attack on the Kintan Striders|revenge]] on the Kintan Striders[^Storm-15] in [[9 ABY]],[^Timelines-6] believing them to be behind the massacre,[^Storm-15] but he eventually came to learn that it was in fact the Pykes who were responsible. Fett ultimately fought and defeated the syndicate in a [[Battle of Mos Espa|battle]], which forced the Pykes to abandon Tatooine altogether.[^Honor-13]
+Sometime after, Fett left the camp on a [[Boba Fett's bantha|bantha]] to negotiate protection fees with the Pyke Syndicate's [[Pyke Boss|boss]] on Tatooine. The Tusken youngling watched Fett leave the camp for the Pyke's [[Desert Survey Office|headquarters]] at the [[Mos Eisley]] [[Spaceport|spaceport]], the man nodding at the child as he left. However, while Fett was away,[^Streets-14] the Pyke boss sent his forces to destroy the Tusken tribe. The Pykes [[Tusken massacre|massacred]] the Tuskens,[^Honor-13] including the youngling, and left behind the emblem of the Kintan Striders to frame them. After Fett returned, he [[Cremation|cremated]] and mourned the fallen Tuskens and burned the youngling's small gaderffii stick in a fire.[^Streets-14] Fett later enacted his [[Attack on the Kintan Striders|revenge]] on the Kintan Striders[^Storm-15] in [[9 ABY]],[^Timelines-6] believing them to be behind the massacre,[^Storm-15] but he eventually came to learn that it was in fact the Pykes who were responsible. Fett ultimately fought and defeated the syndicate in a [[Battle of Mos Espa|battle]], which forced the Pykes to abandon Tatooine altogether.[^Honor-13]
 
 ## Personality and traits
 
@@ -165,7 +165,7 @@ The Tusken Raider child first appeared in the flashbacks of "[[Chapter 1 - Stran
 
 ## Notes and references
 
-[^Death-date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Massacre of a Tusken Raider tribe|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the Tusken Raider [[Youngling|youngling]] according to "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]," to around [[5 ABY]].
+[^Death-date-1]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Tusken massacre|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the Tusken Raider [[Youngling|youngling]] according to "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]," to around [[5 ABY]].
 [^Stranger-2]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 1 - Stranger in a Strange Land|Chapter 1: Stranger in a Strange Land]]"
 [^Junior-Novel-3]: [[The Book of Boba Fett Junior Novel|*The Book of Boba Fett* Junior Novel]]
 [^TBoBF1-4]: [[The Book of Boba Fett 1|*The Book of Boba Fett* 1]]

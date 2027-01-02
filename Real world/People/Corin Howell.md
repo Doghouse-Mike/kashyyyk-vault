@@ -1,8 +1,8 @@
 ---
 title: "Corin Howell"
 source: "https://starwars.fandom.com/wiki/Corin_Howell"
-revision: 14231474
-archived: 2026-12-02
+revision: 15914548
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -16,3 +16,7 @@ tags:
 ## Sources
 
 - [[Star Wars Adventures - Tales from Vader's Castle 3|*Star Wars Adventures: Tales from Vader's Castle* 3]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Corin_Howell)

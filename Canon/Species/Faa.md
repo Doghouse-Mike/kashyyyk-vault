@@ -5,8 +5,8 @@ aliases:
   - "Faa (scalefish)"
   - "Faa fish"
 source: "https://starwars.fandom.com/wiki/Faa"
-revision: 15812276
-archived: 2026-12-02
+revision: 15919250
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carnivorous creatures]]"
@@ -100,6 +100,10 @@ Faa, along with fellow scalefish [[Doo|doo]], [[Ray|ray]], [[Mee|mee]], [[See|se
 
    "[[The Book of Beasts]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] (Indirect mention only)
 - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

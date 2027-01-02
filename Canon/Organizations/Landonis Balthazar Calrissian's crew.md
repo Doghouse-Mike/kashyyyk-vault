@@ -1,8 +1,8 @@
 ---
 title: "Landonis Balthazar Calrissian's crew"
 source: "https://starwars.fandom.com/wiki/Landonis_Balthazar_Calrissian's_crew"
-revision: 15061850
-archived: 2026-12-02
+revision: 15914625
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal organizations]]"
@@ -25,6 +25,10 @@ tags:
 In [[0 ABY]],[^Date-3] a **crew**[^Lando-2-4] was put together by[^Lando-1-1] the [[Smuggler|smuggler]][^Helmet-Collection-5] [[Landonis Balthazar Calrissian|Lando Calrissian]] to [[Theft of the Imperialis|steal]][^Lando-1-1] the *[[Imperialis]]*, the personal [[Luxury yacht|luxury yacht]] of [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]] in order to settle Calrissian's debt to the [[Crime lord|crime boss]] [[Toren|Papa Toren]]. The crew consisted of Calrissian, his friend [[Lobot]],[^Lando-2-4] the former [[University of Bar'leth]] [[Sava]] [[Korin Pers]],[^Lando-1-1] and the [[Cloning|cloned]][^Lando-2-4] [[Assassin|assassins]] [[Aleksin]] and [[Pavol]].[^BMF-6]
 
 After the crew stole the *Imperialis*, Lobot was injured by a pair of [[Emperor's Royal Guard]] who were stationed on the [[Starship|ship]] to protect [[Sith artifact|Sith artifacts]] Palpatine had stored on it,[^Lando-3-7] which included the [[Mask of Lord Momin|mask]] of the [[Sith Lord]] [[Darth Momin|Momin]].[^Lando-4-8] The [[Sith mask|mask]] corrutpted the two assassins, who eventually [[Death|killed]] Pers, before they themselves were killed by Calrissian and [[Chanath Cha]], a [[Bounty hunter|bounty hunter]] and former lover of Lobot, who had been hired by Palpatine to either destroy the ship or capture the crew. Cha ultimately decided to activate the vessel's [[Self-destruct mechanism|self-destruct mechanism]] and destroy the ship rather than capture her old companions, and Calrissian and Lobot were able to escape aboard an [[Escape pod|escape pod]] before the *Imperialis* was destroyed.[^Lando-5-9]
+
+## Behind the scenes
+
+The crew first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-1-1] on [[July 8]], [[2015]].[^Marvel-10]
 
 ## Appearances
 
@@ -55,3 +59,4 @@ After the crew stole the *Imperialis*, Lobot was injured by a pair of [[Emperor'
 [^Lando-3-7]: [[Lando 3|*Lando* 3]]
 [^Lando-4-8]: [[Lando 4|*Lando* 4]]
 [^Lando-5-9]: [[Lando 5|*Lando* 5]]
+[^Marvel-10]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))

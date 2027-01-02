@@ -3,8 +3,8 @@ title: "January 7"
 aliases:
   - "Jan 7"
 source: "https://starwars.fandom.com/wiki/January_7"
-revision: 15913207
-archived: 2026-12-31
+revision: 15914557
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,6 +22,7 @@ tags:
 - 2010 – [[Star Wars - Das offizielle Magazin 56|*Star Wars - Das offizielle Magazin* 56]] published.[^DOM56-2]
 - [[2011]] – "[[Nightsisters (episode)|Nightsisters]]" airs on [[Cartoon Network]].
 - [[2014]] – *[[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]* Part 3 posted on [[StarWars.com]].
+- [[2015]] – [[Star Wars - Das offizielle Magazin 76|*Star Wars - Das offizielle Magazin* 76]] published.[^DOM76-3]
 - [[2017]] – "[[Ghosts of Geonosis]]" airs on [[Disney XD]].
 - [[2020]] – [[Fortnite X Star Wars|*Fortnite* X *Star Wars*]] ends.
 - [[2025]] – "[[We're Gonna Be In So Much Trouble]]" aired on [[Disney+]].
@@ -33,6 +34,7 @@ tags:
 
 [^Date-1]: [Ford, McGregor and More in Das Offizielle Magazin #32](https://web.archive.org/web/20070814181150/https://www.starwars.com/community/fanclub/mag/news20040106.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040106.html) is defunct)
 [^DOM56-2]: [Homepage](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 56|*Star Wars - Das offizielle Magazin* 56]] was published on **January 7**, [[2010]].
+[^DOM76-3]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
 
 ## External links
 

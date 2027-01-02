@@ -3,8 +3,8 @@ title: "Category:SWU usages with archived URLs not in Archive"
 aliases:
   - "Category:SWU usages with archived URLs not in Archive"
 source: "https://starwars.fandom.com/wiki/Category:SWU_usages_with_archived_URLs_not_in_Archive"
-revision: 15912540
-archived: 2026-12-29
+revision: 15919404
+archived: 2027-01-02
 categories:
   - "[[Category - ArchiveAccess tracking categories - Empty]]"
   - "[[Category - Hidden categories]]"

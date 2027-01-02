@@ -1,8 +1,8 @@
 ---
 title: "The Weapon of a Jedi, Part 2"
 source: "https://starwars.fandom.com/wiki/The_Weapon_of_a_Jedi,_Part_2"
-revision: 15580952
-archived: 2026-12-03
+revision: 15919694
+archived: 2027-01-02
 categories:
   - "[[Category - 2017 articles and stories]]"
   - "[[Category - Canon media]]"

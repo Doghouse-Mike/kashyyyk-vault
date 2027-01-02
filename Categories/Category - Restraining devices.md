@@ -19,10 +19,11 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (88)
+## Pages in this category (89)
 
 - [['Knack' Restraining bolt|"Knack" Restraining bolt]]
 - [[AA-2 Keeper]]
+- [[AL-DR8 grav-binders]]
 - [[AR-101 Stun Cuffs]]
 - [[Binders - Legends|Binders/Legends]]
 - [[Binding wire]]

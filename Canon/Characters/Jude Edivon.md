@@ -1,8 +1,8 @@
 ---
 title: "Jude Edivon"
 source: "https://starwars.fandom.com/wiki/Jude_Edivon"
-revision: 15911713
-archived: 2026-12-29
+revision: 15915565
+archived: 2027-01-02
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Bespinites]]"

@@ -1,8 +1,8 @@
 ---
 title: "Edatha"
 source: "https://starwars.fandom.com/wiki/Edatha"
-revision: 15799569
-archived: 2026-12-02
+revision: 15914430
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square K-16]]"
@@ -37,7 +37,7 @@ tags:
 > | Population | No more than 100 million (c. [[25 ABY - Legends\|25 ABY]])[^EA-2] |
 > | Affiliation | [[New Republic - Legends\|New Republic]][^SL-3][^NOJ-4] |
 
-**Edatha** was a [[Planet - Legends|planet]][^SWE-5][^CEP-6] located in the [[Vatha sector - Legends|Vatha sector]] of the [[Expansion Region - Legends|Expansion Region]].[^EAOC-1] Edatha was presented in the [[New Republic - Legends|New Republic]] by the [[Senator - Legends|senator]] [[Krall Praget]],[^SL-3][^NOJ-4], who also chaired the [[Council on Security and Intelligence]] during the [[Black Fleet Crisis]],[^SL-3] and remained on the council, advising the [[New Republic Senate - Legends|New Republic Senate]] during the [[Yuuzhan Vong War]].[^NOJ-4]
+**Edatha** was a [[Planet - Legends|planet]][^SWE-5][^CEP-6] located in the [[Vatha sector - Legends|Vatha sector]] of the [[Expansion Region - Legends|Expansion Region]].[^EAOC-1] Edatha was presented in the [[New Republic - Legends|New Republic]] by the [[Senator - Legends|senator]] [[Krall Praget]],[^SL-3][^NOJ-4] who also chaired the [[Council on Security and Intelligence]] during the [[Black Fleet Crisis]],[^SL-3] and remained on the council, advising the [[New Republic Senate - Legends|New Republic Senate]] during the [[Yuuzhan Vong War]].[^NOJ-4]
 
 ## Behind the scenes
 

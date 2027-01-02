@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Chewbacca 4 (Marvel)"
   - "Star Wars: Chewbacca, Part IV"
 source: "https://starwars.fandom.com/wiki/Chewbacca_(2015)_4"
-revision: 14733529
-archived: 2026-12-02
+revision: 15919718
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"

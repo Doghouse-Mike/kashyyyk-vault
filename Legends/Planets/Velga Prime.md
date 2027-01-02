@@ -3,8 +3,8 @@ title: "Velga Prime"
 aliases:
   - "Velga"
 source: "https://starwars.fandom.com/wiki/Velga_Prime"
-revision: 15300780
-archived: 2026-12-02
+revision: 15915896
+archived: 2027-01-02
 categories:
   - "[[Category - Juvex sector locations]]"
   - "[[Category - Legends articles]]"

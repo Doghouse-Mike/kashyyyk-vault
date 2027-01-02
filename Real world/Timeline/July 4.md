@@ -3,8 +3,8 @@ title: "July 4"
 aliases:
   - "Jul 4"
 source: "https://starwars.fandom.com/wiki/July_4"
-revision: 15913190
-archived: 2026-12-31
+revision: 15915599
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -20,6 +20,8 @@ tags:
 - [[1984]] – [[Return of the Jedi Weekly 55|*Return of the Jedi Weekly* 55]] published.
 - [[2002]] – *[[Cloak of Deception]]* paperback published.
 - [[2007]] – [[Star Wars - Das offizielle Magazin 46|*Star Wars - Das offizielle Magazin* 46]] published.[^Date-2]
+- [[2015]] – [[LEGO Star Wars 1|*LEGO Star Wars* 1]] published.[^LSW1-3]
+- 2015 – *[[Star Wars - A New Hope - Activity Book|Star Wars: A New Hope: Activity Book]]* published.
 - [[2017]] – "[[BB-8 Bandits]]" airs on YouTube.
 - [[2018]] – [[Star Wars (2015) 50|*Star Wars* (2015) 50]] published.
 - 2018 – [[The Last Jedi Adaptation 4|*The Last Jedi Adaptation* 4]] published.
@@ -30,6 +32,7 @@ tags:
 
 [^Lewis-MacLeod-1]: *[[This Week! in Star Wars]]* [Boba Fett is Back, Vengeance Echoes Through Star Wars: The Old Republic, and More!](https://www.youtube.com/watch?v=LGVAPB28tlc) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201210204639/https://www.youtube.com/watch?v=LGVAPB28tlc)) establishes Lewis MacLeod birthdate as [[December 20]], [[1970]], however he corrected this over [twitter](https://en.wikipedia.org/wiki/Twitter) to July 4:  Lewis MacLeod ([@lewismacleod](https://twitter.com/lewismacleod)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/lewismacleod/status/1468008116574986248)): "Thank you for the kind message! But my birthday is actually July the 4th!" ([backup link](https://web.archive.org/web/20211207105558/https://twitter.com/lewismacleod/status/1468008116574986248)) (In response to: "Happy Birthday Lewis MacLeod aka Sebulba. Born 6th December 1970.").
 [^Date-2]: [Das Offizielle Magazin #46](https://web.archive.org/web/20071025024547/https://www.starwars.com/community/fanclub/mag/news20070706.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20070706.html) is defunct)
+[^LSW1-3]: [LEGO Star Wars Magazin 1](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-1) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-1))
 
 ## External links
 

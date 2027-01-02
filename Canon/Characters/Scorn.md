@@ -1,8 +1,8 @@
 ---
 title: "Scorn"
 source: "https://starwars.fandom.com/wiki/Scorn"
-revision: 15900425
-archived: 2026-12-21
+revision: 15914919
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dathomirians]]"
@@ -122,6 +122,8 @@ Scorn first appeared [[Chapter 1 - The Dark Revenge|the first episode]] of the [
 - [Star Wars: Maul - Shadow Lord | Official Teaser Trailer | Streaming April 6 on Disney+](https://www.youtube.com/watch?v=oonACDq89BY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260122170649/https://www.youtube.com/watch?v=oonACDq89BY))
 - [Watch the Official Trailer for *Star Wars: Maul – Shadow Lord*](https://www.starwars.com/news/star-wars-maul-shadow-lord-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260316171924/https://www.starwars.com/news/star-wars-maul-shadow-lord-trailer)) (First identified as Scorn)
 - [Inside the Making of *Star Wars: Maul – Shadow Lord* - Update](https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260506155830/https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia))
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #77: Scorn
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #77: Scorn
 - [Icarus](https://www.starwars.com/databank/icarus) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260406115936/https://www.starwars.com/databank/icarus))
 - [Scorn](https://www.starwars.com/databank/scorn) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260406115738/https://www.starwars.com/databank/scorn))
 

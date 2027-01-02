@@ -5,8 +5,8 @@ aliases:
   - "Trade Federation Army"
   - "Trade Federation Battle Droids"
 source: "https://starwars.fandom.com/wiki/Trade_Federation_Droid_Army/Legends"
-revision: 15910504
-archived: 2026-12-27
+revision: 15919314
+archived: 2027-01-02
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Legends articles]]"
@@ -162,6 +162,7 @@ Deployment of B1 battle droids during the [[Clone Wars - Legends|Clone Wars]]
 - *[[Star Wars - Battlefront|Star Wars: Battlefront]]*
 - [[Battle in the Streets!]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090603072450/http://www.wizards.com/default.asp?x=starwars/article/sw20001120battle)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20001120battle) is defunct)
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - [[Outbound Flight (novel)|*Outbound Flight*]] (and [[Outbound Flight (unabridged audiobook)|unabridged audiobook]])
 - *[[Star Wars - Jedi Starfighter|Star Wars: Jedi Starfighter]]*
 - *[[Star Wars - Galactic Battlegrounds - Clone Campaigns|Star Wars: Galactic Battlegrounds: Clone Campaigns]]*

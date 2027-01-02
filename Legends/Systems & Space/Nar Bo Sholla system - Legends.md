@@ -3,8 +3,8 @@ title: "Nar Bo Sholla system/Legends"
 aliases:
   - "Nar Bo Sholla system/Legends"
 source: "https://starwars.fandom.com/wiki/Nar_Bo_Sholla_system/Legends"
-revision: 15831844
-archived: 2026-12-02
+revision: 15920030
+archived: 2027-01-02
 categories:
   - "[[Category - Hyperlane nexuses]]"
   - "[[Category - Legends articles]]"

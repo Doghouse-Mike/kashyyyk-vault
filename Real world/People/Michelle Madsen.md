@@ -3,8 +3,8 @@ title: "Michelle Madsen"
 aliases:
   - "Michelle Madse"
 source: "https://starwars.fandom.com/wiki/Michelle_Madsen"
-revision: 15290042
-archived: 2026-12-02
+revision: 15914552
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book letterers]]"
@@ -71,3 +71,7 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Launchpad]]" — [[Star Wars Insider 212|*Star Wars Insider* 212]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Michelle_Madsen)

@@ -1,8 +1,8 @@
 ---
 title: "The Weapon of a Jedi (disambiguation)"
 source: "https://starwars.fandom.com/wiki/The_Weapon_of_a_Jedi_(disambiguation)"
-revision: 15302353
-archived: 2026-12-03
+revision: 15919702
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:

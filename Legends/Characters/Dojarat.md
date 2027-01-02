@@ -1,10 +1,11 @@
 ---
 title: "Dojarat"
 source: "https://starwars.fandom.com/wiki/Dojarat"
-revision: 15911767
-archived: 2026-12-29
+revision: 15919997
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
+  - "[[Category - Bounty hunters]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Nobility]]"

@@ -9,8 +9,8 @@ aliases:
   - "Lord Hoth"
   - "Master Hoth"
 source: "https://starwars.fandom.com/wiki/Hoth_(Jedi_Lord)"
-revision: 15825706
-archived: 2026-12-02
+revision: 15916219
+archived: 2027-01-02
 categories:
   - "[[Category - Army of Light members]]"
   - "[[Category - Humans]]"
@@ -52,7 +52,7 @@ tags:
 > ―Hoth
 >
 
-[[Lord - Legends|Lord]] **Hoth**, born **Rohlan** and known as the **Defender of Light**, was a [[Gender - Legends|male]] [[Human - Legends|Human]] and a famous [[Jedi Master - Legends|Jedi Master]] and [[Jedi Lord|Lord]] who led the [[Army of Light - Legends|Army of Light]] against [[Sith Lord - Legends|Lord]] [[Skere Kaan]]'s [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] during the [[New Sith Wars]] until their final confrontation in the [[Ruusan campaign]]. Having joined the [[Jedi Order - Legends|Jedi Order]] with a dream of single-handedly ending the [[Sith - Legends|Sith]] threat, Hoth trained several students and rose to become the [[Coruscant - Legends|Coruscant]] [[Jedi Temple - Legends|Jedi Temple's]] [[Battlemaster - Legends|battlemaster]] and the [[Supreme Commander (Republic)|Supreme Commander]] of the [[Republic Military - Legends|Republic Military]], building his [[Army - Legends|army]] from whatever resources were available, including the recruitment of [[Force-sensitive - Legends|Force-sensitive]] [[Youngling - Legends|children]]. Hoth fought Kaan and his forces across [[The galaxy - Legends|the galaxy]], ultimately assaulting the Sith Lord's stronghold on the [[Planet - Legends|planet]] [[Ruusan - Legends|Ruusan]].
+[[Lord - Legends|Lord]] **Hoth**, born **Rohlan** and known as the **Defender of Light**, was a [[Gender - Legends|male]] [[Human - Legends|Human]] and a famous [[Jedi Master - Legends|Jedi Master]] and [[Jedi Lord|Lord]] who led the [[Army of Light - Legends|Army of Light]] against [[Sith Lord - Legends|Lord]] [[Skere Kaan]]'s [[Brotherhood of Darkness - Legends|Brotherhood of Darkness]] during the [[New Sith Wars]] until their final confrontation in the [[Ruusan campaign]]. Having joined the [[Jedi Order - Legends|Jedi Order]] with a dream of single-handedly ending the [[Sith - Legends|Sith]] threat, Hoth trained several students and rose to become the [[Coruscant - Legends|Coruscant]] [[Jedi Temple - Legends|Jedi Temple's]] [[Battlemaster - Legends|battlemaster]] and the [[Supreme Commander (Galactic Republic)|Supreme Commander]] of the [[Republic Military - Legends|Republic Military]], building his [[Army - Legends|army]] from whatever resources were available, including the recruitment of [[Force-sensitive - Legends|Force-sensitive]] [[Youngling - Legends|children]]. Hoth fought Kaan and his forces across [[The galaxy - Legends|the galaxy]], ultimately assaulting the Sith Lord's stronghold on the [[Planet - Legends|planet]] [[Ruusan - Legends|Ruusan]].
 
 Aided by his friend [[Pernicar]] and fellow Jedi Lord [[Valenthyne Farfalla]], Hoth prosecuted the campaign against Kaan, facing challenges of low supplies, dwindling morale, and harsh conditions. Hoth's temper was as legendary as his battle prowess, and, after the [[Death - Legends|death]] of Pernicar, a feud between Hoth and Farfalla almost delivered victory to Kaan. Despite their animosity, the pair reconciled, allowing Hoth to face his foe in a final confrontation. Knowing that the desperate Sith would utilize a dangerous [[Force power - Legends|Force power]] known as the [[Thought bomb|thought bomb]] in an attempt to stave off defeat, Hoth went to face him anyway, forcing the Brotherhood of Darkness to destroy themselves in the process. Hoth's act of self-sacrifice began the advent of a rebirth of the [[Galactic Republic - Legends|Galactic Republic]] and ended the Sith as a galactic threat for almost a thousand [[Standard year - Legends|years]].
 

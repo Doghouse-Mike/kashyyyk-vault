@@ -3,8 +3,8 @@ title: "Arcetron/Legends"
 aliases:
   - "Arcetron/Legends"
 source: "https://starwars.fandom.com/wiki/Arcetron/Legends"
-revision: 13874734
-archived: 2026-12-02
+revision: 15914911
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Metals]]"
@@ -28,7 +28,7 @@ An E4 baron droid
 
 ## Sources
 
-- *[[The New Essential Guide to Droids]]*
+- *[[The New Essential Guide to Droids]]* (First identified as arcetron)
 
 ## Notes and references
 

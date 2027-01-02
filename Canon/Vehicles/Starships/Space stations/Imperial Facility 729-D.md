@@ -1,8 +1,8 @@
 ---
 title: "Imperial Facility 729-D"
 source: "https://starwars.fandom.com/wiki/Imperial_Facility_729-D"
-revision: 15813451
-archived: 2026-12-02
+revision: 15914647
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Deep space stations]]"
@@ -43,7 +43,7 @@ Shortly after the [[Theft of the Imperialis|theft]] of Palpatine's personal [[Ya
 
 ## Behind the scenes
 
-Imperial Facility 729-D first appeared in the [[2015]] [[Star Wars comic books|comic book]] [[Lando 3|*Lando* 3]], which was written by [[Charles Soule]] and illustrated by [[Alex Maleev]].[^Lando-3-1]
+Imperial Facility 729-D appeared in the [[Lando 3|third issue]] to the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-3-1] on [[August 26]], 2015.[^Marvel-3]
 
 ## Appearances
 
@@ -57,6 +57,7 @@ Imperial Facility 729-D first appeared in the [[2015]] [[Star Wars comic books|c
 
 [^Lando-3-1]: [[Lando 3|*Lando* 3]]
 [^Lando-2-2]: [[Lando 2|*Lando* 2]]
+[^Marvel-3]: [Lando (2015) #3](https://www.marvel.com/comics/issue/57419/lando_2015_3) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040532/https://www.marvel.com/comics/issue/57419/lando_2015_3))
 
 In other languages
 

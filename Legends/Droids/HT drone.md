@@ -4,8 +4,8 @@ aliases:
   - "Hunter trainer drone"
   - "RHTC-560 HT Drone"
 source: "https://starwars.fandom.com/wiki/HT_drone"
-revision: 15470920
-archived: 2026-12-02
+revision: 15916185
+archived: 2027-01-02
 categories:
   - "[[Category - Gladiator droid models]]"
   - "[[Category - Legends articles]]"

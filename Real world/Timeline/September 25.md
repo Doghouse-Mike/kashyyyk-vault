@@ -3,8 +3,8 @@ title: "September 25"
 aliases:
   - "Sep 25"
 source: "https://starwars.fandom.com/wiki/September_25"
-revision: 15694026
-archived: 2026-12-03
+revision: 15915573
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -30,10 +30,12 @@ tags:
 - 2019 – [[Star Wars Adventures (2017) 26|*Star Wars Adventures* (2017) 26]] published.
 - 2019 – *[[Vader Immortal – Episode II]]* released.
 - [[2024]] – [[Ahsoka 3|*Ahsoka* 3]] published.
+- [[2026]] – [[Star Wars - Das offizielle Magazin 123|*Star Wars - Das offizielle Magazin* 123]] published.[^DOM123-2]
 
 ## Notes and references
 
 [^Mark-Hamill-1]: *[[This Week! in Star Wars]]* [A New Lightsaber from Star Wars: The High Republic, Building The Mandalorian's Ship, and More!](https://www.youtube.com/watch?v=rQdgd0o5oX4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200924190146/https://www.youtube.com/watch?v=rQdgd0o5oX4)) ([Posted on StarWars.com](https://web.archive.org/web/20201018003540/https://www.starwars.com/video/a-new-lightsaber-from-star-wars-the-high-republic-building-the-mandalorian-s-ship-and-more))
+[^DOM123-2]: [Vorschau auf *OSWM* und *JOTW* #123](https://jedi-bibliothek.de/2026/09/oswm-jotw-123/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20260919104005/https://jedi-bibliothek.de/2026/09/oswm-jotw-123/))
 
 ## External links
 

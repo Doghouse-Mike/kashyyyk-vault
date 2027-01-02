@@ -1,8 +1,8 @@
 ---
 title: "Special Operations"
 source: "https://starwars.fandom.com/wiki/Special_Operations"
-revision: 15632316
-archived: 2026-12-03
+revision: 15915023
+archived: 2027-01-02
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars - Legion]]"
@@ -39,4 +39,5 @@ from *Star Wars: Legion* but introduces new gameplay mechanics, Squads, and miss
 ## External links
 
 - [Legion Rules and organized play: Special Operations](https://www.atomicmassgames.com/swlegiondocs) on [[Atomic Mass Games]]' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20240830024534/https://www.atomicmassgames.com/swlegiondocs))
-- [*Star Wars: Legion* Special Operations](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20250102105430/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf))
+- [*Star Wars: Legion* Special Operations (PDF)](https://web.archive.org/web/20240826003510/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/07/Spec-Ops_v1.1.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com)  ([original link](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/07/Spec-Ops_v1.1.pdf) is obsolete)
+- [*Star Wars: Legion* Special Operations (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20250102105430/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf))

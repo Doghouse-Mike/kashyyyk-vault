@@ -1,12 +1,14 @@
 ---
 title: "Strength of Luminaria"
 source: "https://starwars.fandom.com/wiki/Strength_of_Luminaria"
-revision: 15788920
-archived: 2026-12-03
+revision: 15915792
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber crystals]]"
 type: "Lightsaber crystal"
+purpose:
+  - "Lightsaber construction"
 continuity: "Legends"
 kind: "Artifacts"
 tags:
@@ -21,14 +23,16 @@ tags:
 > | Type | [[Lightsaber crystal - Legends\|Lightsaber crystal]][^SWG-SoL-1] |
 > | **Physical and technical specifications** | |
 > | Color | [[Color - Legends\|Dark blue]][^SWG-SoL-1] |
+> | **Usage and history** | |
+> | Purpose | [[Lightsaber - Legends\|Lightsaber]] construction[^SWG-SoL-1] |
 
-The **Strength of Luminaria** was an uncommon and powerful [[Lightsaber crystal - Legends|lightsaber crystal]] found in [[The galaxy - Legends|the galaxy]] during the [[Galactic Civil War - Legends|Galactic Civil War]].[^SWG-SoL-1]
+The **Strength of Luminaria** was an uncommon and powerful dark blue [[Lightsaber crystal - Legends|lightsaber crystal]] found in [[The galaxy - Legends|the galaxy]] during the [[Galactic Civil War - Legends|Galactic Civil War]].[^SWG-SoL-1]
 
 ## Behind the scenes
 
 The Strength of Luminaria appeared in the [[2003]] [[Star Wars video games|video game]] *[[Star Wars Galaxies]]*, a [massively multiplayer online roleplaying game](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) developed by [[Sony]] Online Entertainment and published by [[LucasArts]],[^SWG-SoL-1] prior to its closure on [[December 15]], [[2011]].[^Shutdown-2]
 
-The Strength of Luminaria was part of a series of 19 unique lightsaber color crystals created in the context of the [Publish 9](https://swg.fandom.com/wiki/Publish_9_Notes_for_29_June_04)'s Jedi system revamp[^SWG-js-3] in [[June]] [[2004]].[^P9-4] However, only one of those crystals — [[Sunrider's Destiny]] — was made available in the game.[^SWG-CEL-5] The Strength of Luminaria and the other crystals were not introduced in the game at that time.[^soe-lithium-6][^thehonorempire-7] The Strength of Luminaria was eventually added to the game with the release of the [Hotfix 21.4](https://swg.fandom.com/wiki/Hotfix_21.4) on [[October 20]], [[2011]]. Players had a small chance to [loot](https://swg.fandom.com/wiki/Rare_Loot_System) the crystal from enemies defeated during [raids](https://swg.fandom.com/wiki/Hotfix_21.3).[^21-4-8]
+The Strength of Luminaria was part of a series of 19 unique lightsaber color crystals created in the context of the [Publish 9](https://swg.fandom.com/wiki/Publish_9_Notes_for_29_June_04) Jedi system revamp[^SWG-js-3] in [[June]] [[2004]].[^P9-4] However, only one of those crystals—[[Sunrider's Destiny]]—was made available in the game.[^SWG-CEL-5] The Strength of Luminaria and the other crystals were not introduced into the game at that time.[^soe-lithium-6][^thehonorempire-7] The Strength of Luminaria was eventually added to the game with the release of [Hotfix 21.4](https://swg.fandom.com/wiki/Hotfix_21.4) on [[October 20]], [[2011]]. Players had a small chance to [loot](https://swg.fandom.com/wiki/Rare_Loot_System) the crystal from enemies defeated during [raids](https://swg.fandom.com/wiki/Hotfix_21.3).[^21-4-8]
 
 ## Appearances
 

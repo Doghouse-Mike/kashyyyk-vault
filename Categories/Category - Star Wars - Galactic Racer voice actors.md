@@ -15,12 +15,14 @@ Voice actors who have contributed to *[[Star Wars - Galactic Racer|Star Wars: Ga
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7)
+## Pages in this category (9)
 
+- [[Adam Diggle]]
 - [[Andrew James Spooner]]
 - [[David Acord]]
 - [[John DiMaggio]]
 - [[Lewis MacLeod]]
 - [[Lucy Montgomery]]
 - [[Richard Summers-Calvert]]
+- [[Ryan Laughton]]
 - [[Stephen Stanton]]

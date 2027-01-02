@@ -3,8 +3,8 @@ title: "January 23"
 aliases:
   - "Jan 23"
 source: "https://starwars.fandom.com/wiki/January_23"
-revision: 15693966
-archived: 2026-12-02
+revision: 15915608
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - [[2007]] – The five finalists of the [[Darth Who Contest]] are revealed.
 - [[2009]] – "[[Defenders of Peace]]" airs on [[Cartoon Network]].
 - [[2013]] – *[[Star Wars - Blood Ties - Boba Fett is Dead|Star Wars: Blood Ties: Boba Fett is Dead]]* trade paperback published.
+- [[2016]] – [[LEGO Star Wars 8|*LEGO Star Wars* 8]] published.[^LSW8-2]
 - [[2019]] – [[Star Wars (2015) 60|*Star Wars* (2015) 60]] published.
 - 2019 – *[[Star Wars Battlefront II]]* [[Dooku|Count Dooku]] update released.
 - [[2021]] – [[Trisha Noble]] dies.
@@ -34,6 +35,7 @@ tags:
 ## Notes and references
 
 [^Hildebrandts-1]: [Greg Hildebrandt, Famed 'Star Wars,' 'Lord of the Rings' and Marvel Artist, Dies at 85](https://www.hollywoodreporter.com/movies/movie-news/greg-hildebrandt-dead-star-wars-lord-of-the-rings-marvel-1236051862) by Mikes Barnes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[November 1]], [[2024]]) ([backup link](https://web.archive.org/web/20241112222426/https://www.hollywoodreporter.com/movies/movie-news/greg-hildebrandt-dead-star-wars-lord-of-the-rings-marvel-1236051862))
+[^LSW8-2]: [LEGO Star Wars Magazin 8](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-8) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-8))
 
 ## External links
 

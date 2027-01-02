@@ -1,8 +1,8 @@
 ---
 title: "Rodney Barnes"
 source: "https://starwars.fandom.com/wiki/Rodney_Barnes"
-revision: 15914210
-archived: 2026-12-31
+revision: 15914496
+archived: 2027-01-02
 categories:
   - "[[Category - Comic authors]]"
   - "[[Category - Short story authors]]"
@@ -13,12 +13,10 @@ tags:
 > [!infobox|person] Rodney Barnes
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Nationality | American |
 > | **Career** | |
 > | Occupation | • Producer<br>• Screenwriter |
 
-**Rodney Barnes** is an American producer and screenwriter who wrote the [[2018]] comic book miniseries *[[Star Wars - Lando - Double or Nothing|Star Wars: Lando - Double or Nothing]]* and the [[2021]] one-shot [[War of the Bounty Hunters – IG-88 1|*War of the Bounty Hunters – IG-88* 1]].
+**Rodney Barnes** is a producer and screenwriter who wrote the [[2018]] comic book miniseries *[[Star Wars - Lando - Double or Nothing|Star Wars: Lando - Double or Nothing]]* and the [[2021]] one-shot [[War of the Bounty Hunters – IG-88 1|*War of the Bounty Hunters – IG-88* 1]].
 
 ## Works
 

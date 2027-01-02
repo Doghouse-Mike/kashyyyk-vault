@@ -36,7 +36,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (8,895)
+## Pages in this category (8,894)
 
 - [['Duchess'|"Duchess"]]
 - [['Quickdraw'|"Quickdraw"]]
@@ -1039,4 +1039,4 @@ In other languages
 - [[Carus's mother]]
 - [[Caryn]]
 
-*…and 7,895 more — see this note's backlinks.*
+*…and 7,894 more — see this note's backlinks.*

@@ -1,8 +1,8 @@
 ---
 title: "Oranessan"
 source: "https://starwars.fandom.com/wiki/Oranessan"
-revision: 15784766
-archived: 2026-12-02
+revision: 15919513
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

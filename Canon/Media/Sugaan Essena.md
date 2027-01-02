@@ -1,8 +1,8 @@
 ---
 title: "Sugaan Essena"
 source: "https://starwars.fandom.com/wiki/Sugaan_Essena"
-revision: 15820146
-archived: 2026-12-03
+revision: 15917995
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Songs by The Agasar]]"
@@ -23,7 +23,7 @@ tags:
 > | Release date | By [[14 BBY]][^JFO-Date-2] |
 > | Type | [[Music]][^JFO-3] |
 > | **General information** | |
-> | Genre | Vocal[^JFO-3] |
+> | Genre | Folk metal[^JFO-3] |
 
 > "*Hey, I recognize this band.*"
 >

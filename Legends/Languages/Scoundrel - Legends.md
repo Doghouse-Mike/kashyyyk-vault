@@ -3,8 +3,8 @@ title: "Scoundrel/Legends"
 aliases:
   - "Scoundrel/Legends"
 source: "https://starwars.fandom.com/wiki/Scoundrel/Legends"
-revision: 15913963
-archived: 2026-12-31
+revision: 15919305
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Phrases]]"
@@ -74,6 +74,7 @@ The scoundrel is an advanced class for the smuggler class in *[[Star Wars - The 
 - [[The Smugglers of Naboo]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20090902233104/http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro)) ([original site](http://www.wizards.com/starwars/article.asp?x=rpg_fastPlay_intro) is defunct)
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Looking In - Outward Bound|Looking In: Outward Bound]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - *[[Scoundrels]]* (and [[Scoundrels (audiobook)|audiobook]])
 - ![SWGamer-icon|72](https://static.wikia.nocookie.net/starwars/images/8/8b/SWGamer-icon.png/revision/latest/scale-to-width-down/800)

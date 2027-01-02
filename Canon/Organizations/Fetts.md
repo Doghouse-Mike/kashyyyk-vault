@@ -3,8 +3,8 @@ title: "Fetts"
 aliases:
   - "Fett family"
 source: "https://starwars.fandom.com/wiki/Fetts"
-revision: 15900990
-archived: 2026-12-21
+revision: 15915480
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Families]]"
@@ -375,7 +375,7 @@ Over time he learned to communicate in [[Tusken]], as well as how to fight with 
 
 Boba was taken in by a tribe of Tusken Raiders, who taught him their ways.
 
-In the aftermath of the raid, the [[Chief|chieftain]] gifted Boba with a [[Horned gekko|gekko]] that was meant to serve as his guide. The [[Lizard|lizard]] entered Boba's [[Brain|brain]] through his [[Nose|nostril]], causing the clone to hallucinate as he wandered through the Dune Sea in a [[Dream|dream]] induced state. He saw visions of his childhood on Kamino, as well as his near-death experience in the sarlacc pit, and eventually found a [[Tree|tree]] in the desert. He used one of its [[Wood|branches]] to [[Gaderffii stick workshop|build]] his own gaderffii stick, which he presented to the members of the [[Unidentified Tusken Raider tribe|Tusken tribe]] that had taken him in.[^Tribes-14] While Fett was away,[^The-Gathering-Storm-58] the Pyke Syndicate[^Name-of-Honor-59] [[Massacre of a Tusken Raider tribe|butchered the tribe]].[^The-Gathering-Storm-58]
+In the aftermath of the raid, the [[Chief|chieftain]] gifted Boba with a [[Horned gekko|gekko]] that was meant to serve as his guide. The [[Lizard|lizard]] entered Boba's [[Brain|brain]] through his [[Nose|nostril]], causing the clone to hallucinate as he wandered through the Dune Sea in a [[Dream|dream]] induced state. He saw visions of his childhood on Kamino, as well as his near-death experience in the sarlacc pit, and eventually found a [[Tree|tree]] in the desert. He used one of its [[Wood|branches]] to [[Gaderffii stick workshop|build]] his own gaderffii stick, which he presented to the members of the [[Unidentified Tusken Raider tribe|Tusken tribe]] that had taken him in.[^Tribes-14] While Fett was away,[^The-Gathering-Storm-58] the Pyke Syndicate[^Name-of-Honor-59] [[Tusken massacre|butchered the tribe]].[^The-Gathering-Storm-58]
 
 With his new family lost, Fett decided to return to the criminal underworld with a new perspective. After dealing with "idiot" crime lords who led people like him to their deaths,[^The-Gathering-Storm-58] a fate he had only narrowly escaped in the sarlacc pit,[^Stranger-7] and then seeing how successful one could be with a "tribe" supporting them, Fett believed he could forge a new, successful criminal family[^The-Gathering-Storm-58] based upon respect.[^Stranger-7]
 

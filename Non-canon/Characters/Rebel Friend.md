@@ -1,8 +1,8 @@
 ---
 title: "Rebel Friend"
 source: "https://starwars.fandom.com/wiki/Rebel_Friend"
-revision: 15686947
-archived: 2026-12-02
+revision: 15915366
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Humans]]"

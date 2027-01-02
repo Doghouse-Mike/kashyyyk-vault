@@ -4,8 +4,8 @@ aliases:
   - "Star Wars Adventures: The Weapon of a Jedi 1"
   - "Star Wars Adventures: Weapon of a Jedi 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Adventures:_The_Weapon_of_a_Jedi_1"
-revision: 15010801
-archived: 2026-12-03
+revision: 15919701
+archived: 2027-01-02
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"

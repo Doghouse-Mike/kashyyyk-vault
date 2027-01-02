@@ -1,8 +1,8 @@
 ---
 title: "Voorpak"
 source: "https://starwars.fandom.com/wiki/Voorpak"
-revision: 15822129
-archived: 2026-12-03
+revision: 15914387
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Carnivorous creatures]]"
@@ -47,13 +47,13 @@ tags:
 > ―[[SF-R3]]
 >
 
-**Voorpaks** were a [[Sentience|non-sentient]] [[Species|species]] that inhabited [[The galaxy|the galaxy]].[^WotG-1] They came from Naboo and were often kept as pets.[^Voorpak-2] They were small enough to be lifted by a [[Humanoid|humanoid]], had six [[Limb|legs]], and excreted [[Color|purple]] urine.[^Secrets-and-Holograms-3]
+**Voorpaks** were a [[Sentience|non-sentient]] [[Species|species]] that inhabited [[The galaxy|the galaxy]].[^WotG-1] They came from Naboo and were often kept as pets.[^Voorpak-2] They were small enough to be lifted by a [[Humanoid|humanoid]], had six [[Limb|legs]], and excreted [[Color|purple]] [[Urine|urine]].[^Secrets-and-Holograms-3]
 
 [[Torra Doza]], a [[Human|human]] resident of the *[[Colossus]]* platform on the [[Planet|planet]] [[Castilon]], owned a voorpak named [[Buggles]].[^WotG-1] [[Qi'ra]], a human [[Gender|woman]] associated with the crime syndicate [[Crimson Dawn]], sometimes wore a shirt lined with voorpak [[Hair|fur]].[^Complete-Visual-New-5]
 
 ## Biology and appearance
 
-Voorpaks had soft, [[Color|white]] [[Hair|fur]] and a light weight. They also had a pleasant smell and sharp [[Tooth|teeth]].[^Ultimate-Star-Wars-4] They were small enough to be easily held by a [[Humanoid|humanoid]]. They had six [[Limb|legs]], and also excreted purple urine.[^Secrets-and-Holograms-3]
+Voorpaks had soft, [[Color|white]] [[Hair|fur]] and a light weight. They also had a pleasant smell and sharp [[Tooth|teeth]].[^Ultimate-Star-Wars-4] They were small enough to be easily held by a [[Humanoid|humanoid]]. They had six [[Limb|legs]], and also excreted purple [[Urine|urine]].[^Secrets-and-Holograms-3]
 
 ## Behavior
 
@@ -145,4 +145,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Voorpak)
 
 - Related categories:
-- Voorpaks
+- [[Category - Voorpaks|Voorpaks]]

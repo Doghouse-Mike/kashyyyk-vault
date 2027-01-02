@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (199)
+## Pages in this category (200)
 
 - [[Adarga]]
 - [[Adjudicator]]
@@ -86,6 +86,7 @@ In other languages
 - [[Fury (Imperial-class)]]
 - [[Gauntlet (Imperial-class)]]
 - [[Gilded Claw]]
+- [[Hammer of the Sith]]
 - [[Harbinger (Third Fleet)]]
 - [[Herald]]
 - [[Iceheart (Star Destroyer)]]

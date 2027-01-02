@@ -1,8 +1,8 @@
 ---
 title: "Great Mothers"
 source: "https://starwars.fandom.com/wiki/Great_Mothers"
-revision: 15896904
-archived: 2026-12-21
+revision: 15915267
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Culture of Dathomir]]"
@@ -90,6 +90,7 @@ The Great Mothers first appeared in "[[Part Six - Far, Far Away|Part Six: Far, F
    "[[Diana Lee Inosanto (article)|Diana Lee Inosanto]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]]
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - [[Ahsoka - The Complete First Season|*Ahsoka*: The Complete First Season]] — "[[Darkness Rising]]" Featurette
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 - [Great Mothers' Fortress](https://www.starwars.com/databank/great-mothers-fortress) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20231124001104/https://www.starwars.com/databank/great-mothers-fortress))
 - [The Great Mothers](https://www.starwars.com/databank/the-great-mothers) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20231123231823/https://www.starwars.com/databank/the-great-mothers))
 

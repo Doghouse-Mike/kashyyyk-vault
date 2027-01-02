@@ -1,14 +1,15 @@
 ---
 title: "Silk weave dusk cape"
 source: "https://starwars.fandom.com/wiki/Silk_weave_dusk_cape"
-revision: 13844488
-archived: 2026-12-03
+revision: 15919856
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Robes and cloaks]]"
 type: "Cape"
 purpose:
   - "Camouflage"
+  - "Fashion"
 continuity: "Canon"
 kind: "Clothing"
 tags:
@@ -24,14 +25,14 @@ tags:
 > | **Physical and technical specifications** | |
 > | Color | [[Color\|Brown]][^ERB-1] |
 > | **Usage and history** | |
-> | Purpose | Camouflage[^ERB-1] |
+> | Purpose | • Camouflage[^ERB-1]<br>• Fashion[^ERB-1] |
 
 > "*I could use this to camouflage myself at night. During the day I'd look stylish. The cloak will conceal my identity.*"
 >
 > ―Ezra Bridger includes the cape in his wish list
 >
 
-**Silk weave dusk capes** were a type of hooded [[Cape|cape]] available in [[Color|brown]] around five [[Standard year|years]] before the [[Battle of Yavin]]. The street urchin [[Ezra Bridger]] included one of the capes on a wishlist he compiled in his [[Rebel Journal|journal]]. He believed the cape looked stylish and could be used for camouflage during the night.[^ERB-1]
+**Silk weave dusk capes** were a type of hooded [[Cape|cape]] available in [[Color|brown]] around five [[Standard year|years]] before the [[Battle of Yavin]]. The street urchin [[Ezra Bridger]] included one of the capes on a wishlist he compiled in his [[Rebel Journal|journal]]. He believed the cape looked stylish and could be used for camouflage during the night. Bridger was also sure it would keep hidden who he really was while he wore it.[^ERB-1]
 
 ## Behind the scenes
 

@@ -1,8 +1,8 @@
 ---
 title: "Lyn Sekla"
 source: "https://starwars.fandom.com/wiki/Lyn_Sekla"
-revision: 15276990
-archived: 2026-12-02
+revision: 15915426
+archived: 2027-01-02
 categories:
   - "[[Category - Dancers]]"
   - "[[Category - Females]]"

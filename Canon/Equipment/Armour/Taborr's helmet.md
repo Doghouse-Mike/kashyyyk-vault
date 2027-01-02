@@ -1,8 +1,8 @@
 ---
 title: "Taborr's helmet"
 source: "https://starwars.fandom.com/wiki/Taborr's_helmet"
-revision: 15820285
-archived: 2026-12-03
+revision: 15919806
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Helmets]]"

@@ -12,8 +12,8 @@ aliases:
   - "Imperial Army pilot"
   - "Walker pilot"
 source: "https://starwars.fandom.com/wiki/Vehicle_Command_Crewer"
-revision: 15778462
-archived: 2026-12-03
+revision: 15918178
+archived: 2027-01-02
 categories:
   - "[[Category - Imperial Army specializations]]"
   - "[[Category - Legends articles]]"
@@ -165,4 +165,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Imperiumin_armeijan_lent%C3%A4j%C3%A4)
 
 - Related categories:
-- Imperial Army pilots
+- [[Category - Imperial Army pilots|Imperial Army pilots]]

@@ -4,8 +4,8 @@ aliases:
   - "Swamp Trooper"
   - "Swamp stormtrooper"
 source: "https://starwars.fandom.com/wiki/Wetland_assault_stormtrooper"
-revision: 15780043
-archived: 2026-12-03
+revision: 15915900
+archived: 2027-01-02
 categories:
   - "[[Category - Galactic Empire stormtrooper variants]]"
   - "[[Category - Legends articles]]"

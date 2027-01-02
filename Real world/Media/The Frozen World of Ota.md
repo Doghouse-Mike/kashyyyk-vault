@@ -3,8 +3,8 @@ title: "The Frozen World of Ota"
 aliases:
   - "Frozen World of Ota"
 source: "https://starwars.fandom.com/wiki/The_Frozen_World_of_Ota"
-revision: 15624995
-archived: 2026-12-03
+revision: 15914476
+archived: 2027-01-02
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Legends media]]"

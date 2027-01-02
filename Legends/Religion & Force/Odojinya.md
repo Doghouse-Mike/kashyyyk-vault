@@ -6,8 +6,8 @@ aliases:
   - "Force net"
   - "Force web"
 source: "https://starwars.fandom.com/wiki/Odojinya"
-revision: 15815051
-archived: 2026-12-02
+revision: 15918934
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sith magic]]"
@@ -42,7 +42,7 @@ This technique was employed by [[King - Legends|King]] [[Ommin - Legends|Ommin]]
 
 It was also employed by [[Dark Jedi - Legends|Dark Jedi]] [[Lomi Plo]] to kill a [[Yuuzhan Vong]] [[Shaper caste|shaper]] during the [[Mission to Myrkr]] and later during [[Swarm War]] in [[Battle of Sarm]] when she [[Lightsaber duel - Legends|dueled]] with [[Grand Master - Legends|Grand Master]] [[Luke Skywalker - Legends|Luke Skywalker]]. Once her victim had been ensnared, Lomi constricted the net, slicing up her victim. It was also used to torture and attempt to kill [[Ben Skywalker]] by [[Lost Tribe of Sith|Lost Tribe of the Sith]] [[High Lord (Circle of Lords)|High Lord]] [[Sarasu Taalon]] during the [[Battle in the Fallanassi village|fight]] with [[Abeloth]] on [[Pydyr]].[^V-3]
 
-[[Tenebrae]] ensnared a group of Force-users in red Force webs, restraining them and forcing them to their knees. Those captured included the [[Alliance Commander|Outlander]], [[Revan - Legends|Revan]], [[Vaylin]], [[Thexan]], [[Arcann]], [[Meetra Surik]], Lord [[Scourge]], [[Kira Carsen]], [[Senya Tirall|Senya]], [[Darth Marr]], Grand Master [[Satele Shan]], and several of [[Satele Shan's followers|Shan's followers]]. The [[Force ghost - Legends|spirits]] of individuals who had suffered as a result of Tenebrae's actions subsequently intervened, creating a protective [[Force barrier - Legends|Force barrier]] around the group. They then combined their energies with those of the assembled Force-users, surrounding them in a golden aura that allowed them to defeat Tenebrae within the [[Mindscape|mindscape]].[^4]
+[[Tenebrae]] ensnared a group of Force-users in red Force webs, restraining them and forcing them to their knees. Those captured included the [[Alliance Commander|Outlander]], [[Revan - Legends|Revan]], [[Vaylin]], [[Thexan]], [[Arcann]], [[Meetra Surik]], Lord [[Scourge]], [[Kira Carsen]], [[Senya Tirall|Senya]], [[Darth Marr]], Grand Master [[Satele Shan]], and several of [[Satele Shan's followers|Shan's followers]]. The [[Force ghost - Legends|spirits]] of individuals who had suffered as a result of Tenebrae's actions subsequently intervened, creating a protective [[Force barrier - Legends|Force barrier]] around the group. They then combined their energies with those of the assembled Force-users, surrounding them in a golden aura that allowed them to defeat Tenebrae within the [[Mindscape|mindscape]] when they each achieved a state of [[Oneness - Legends|Oness]].[^4]
 
 ## Appearances
 

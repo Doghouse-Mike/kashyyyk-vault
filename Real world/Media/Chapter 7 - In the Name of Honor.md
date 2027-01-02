@@ -5,8 +5,8 @@ aliases:
   - "Chapter 7 (The Book of Boba Fett)"
   - "In the Name of Honor"
 source: "https://starwars.fandom.com/wiki/Chapter_7:_In_the_Name_of_Honor"
-revision: 15909240
-archived: 2026-12-25
+revision: 15915487
+archived: 2027-01-02
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -62,7 +62,7 @@ Meanwhile, [[Cad Bane]] arrives in [[Mos Eisley]], startling a group of [[Jawa|J
 
 When the Pyke boss asks Bane if his venture was successful, Bane assures his client and the mayor that they need not worry about Freetown getting involved anytime soon. Mok Shaiz expresses his relief and asks if there is anyone else who may come to Boba Fett's aid, mentioning the [[Tusken Raider]] [[Unidentified Tusken Raider tribe|tribe]] that Fett used to be part of.
 
-The Pyke boss reassures him by affirming that they are all [[Death|dead]], as the Syndicate [[Massacre of a Tusken Raider tribe|slaughtered]] them and pinned the deed on the [[Kintan Striders Gang]], [[Attack on the Kintan Striders|getting rid]] of both groups to whom they were paying protection. Bane remarks that he did not realize the Pyke Syndicate was so ruthless. The Pyke boss justifies his duplicity on the grounds that they had to protect their margins. Bane agrees.
+The Pyke boss reassures him by affirming that they are all [[Death|dead]], as the Syndicate [[Tusken massacre|slaughtered]] them and pinned the deed on the [[Kintan Striders Gang]], [[Attack on the Kintan Striders|getting rid]] of both groups to whom they were paying protection. Bane remarks that he did not realize the Pyke Syndicate was so ruthless. The Pyke boss justifies his duplicity on the grounds that they had to protect their margins. Bane agrees.
 
 When Shaiz asks when this trouble will be over, Bane responds that it depends on how much his two stomachs can bear. Shaiz requests that damages to Mos Espa be kept to a minimum, stating his objection to the destruction of [[Garsa Fwip]]'s Sanctuary, and advocating surgical strikes in favor of open warfare. Shaiz does not want Mos Espa to be destroyed. In response, Pyke boss argues that extreme force is needed to remove Fett and his people from the Sanctuary. Bane responds by saying that he has an idea to draw Fett out.
 
@@ -200,7 +200,7 @@ Droid models
 
 Events
 
-| - [[New Republic Era]]   - [[Attack on the Kintan Striders]] (Indirect mention only)   - [[Massacre of a Tusken Raider tribe]] (Mentioned only)   - [[War against the Pykes]]     - [[Assassination of the Pyke Syndicate leaders]] (First appearance)     - [[Battle of Mos Espa]] (First appearance)     - [[Destruction of Garsa Fwip's Sanctuary]] (Mentioned only)     - [[Showdown in Freetown]] (Mentioned only) |
+| - [[New Republic Era]]   - [[Attack on the Kintan Striders]] (Indirect mention only)   - [[Tusken massacre]] (Mentioned only)   - [[War against the Pykes]]     - [[Assassination of the Pyke Syndicate leaders]] (First appearance)     - [[Battle of Mos Espa]] (First appearance)     - [[Destruction of Garsa Fwip's Sanctuary]] (Mentioned only)     - [[Showdown in Freetown]] (Mentioned only) |
 | --- |
 
 Locations

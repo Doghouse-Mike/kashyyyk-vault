@@ -3,8 +3,8 @@ title: "Darth Momin"
 aliases:
   - "Momin"
 source: "https://starwars.fandom.com/wiki/Darth_Momin"
-revision: 15894334
-archived: 2026-12-21
+revision: 15915889
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark Lords of the Sith]]"

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified imitation lightsaber"
 source: "https://starwars.fandom.com/wiki/Unidentified_imitation_lightsaber"
-revision: 15776269
-archived: 2026-12-03
+revision: 15918233
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber variations]]"

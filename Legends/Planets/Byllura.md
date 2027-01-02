@@ -1,8 +1,8 @@
 ---
 title: "Byllura"
 source: "https://starwars.fandom.com/wiki/Byllura"
-revision: 15898716
-archived: 2026-12-21
+revision: 15919495
+archived: 2027-01-02
 categories:
   - "[[Category - Arboreal planets]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -18,7 +18,7 @@ region:
 sector:
   - "[[Grumani sector - Legends]]"
 system:
-  - "[[Bylluran system]]"
+  - "[[Byllura system - Legends]]"
 grid_square: "N-17"
 terrain:
   - "Plateaus"
@@ -51,7 +51,7 @@ tags:
 > | **Astrographical information** | |
 > | Region | • [[Outer Rim Territories - Legends\|Outer Rim Territories]][^EAOC-1]<br>• [[Trailing Sectors - Legends\|Trailing Sectors]][^Region-2] |
 > | Sector | [[Grumani sector - Legends\|Grumani sector]][^EAOC-1] |
-> | System | [[Bylluran system]][^EAOC-1] |
+> | System | [[Byllura system - Legends\|Bylluran system]][^EAOC-1] |
 > | Grid square | N-17[^EAOC-1] |
 > | **Physical information** | |
 > | Terrain | • Plateaus[^Knight-Errant-3]<br>• [[Forest - Legends\|Rainforests]][^Knight-Errant-3]<br>• [[Ocean - Legends\|Oceans]][^Knight-Errant-3] |

@@ -3,8 +3,8 @@ title: "Stekan Sculdun"
 aliases:
   - "Davo Sculdun's son"
 source: "https://starwars.fandom.com/wiki/Stekan_Sculdun"
-revision: 15820059
-archived: 2026-12-03
+revision: 15914921
+archived: 2027-01-02
 categories:
   - "[[Category - 19 BBY births]]"
   - "[[Category - Canon articles]]"
@@ -82,6 +82,8 @@ Stekan was portrayed by [[Finley Glasgow]].[^Rix-Road-3]
 - [*Andor* Analyzed: 5 Highlights from Episode 11, "Daughter of Ferrix"](https://www.starwars.com/news/andor-episode-11-daughter-of-ferrix-highlights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20221122140315/https://www.starwars.com/news/andor-episode-11-daughter-of-ferrix-highlights)) (Indirect mention only)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - [The Secrets of Ghorman, Mina-Rau, and More: Creating the Worlds of Andor Season 2 - Updated](https://www.starwars.com/news/andor-season-2-world-building-production-design-feature) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250423134540/https://www.starwars.com/news/andor-season-2-world-building-production-design-feature))
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #81: Stekan Sculdun
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #81: Stekan Sculdun
 - [Stekan Sculdun](https://www.starwars.com/databank/stekan-sculdun) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20221129142018/https://www.starwars.com/databank/stekan-sculdun))
 
 ## Notes and references

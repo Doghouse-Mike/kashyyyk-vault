@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (24,905)
+## Pages in this category (24,900)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Backstabber'|"Backstabber"]]
@@ -1034,4 +1034,4 @@ In other languages
 - [[Aubin Kleej]]
 - [[Aubro Ahntanda]]
 
-*…and 23,905 more — see this note's backlinks.*
+*…and 23,900 more — see this note's backlinks.*

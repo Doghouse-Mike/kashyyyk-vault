@@ -3,8 +3,8 @@ title: "Grehollo system/Legends"
 aliases:
   - "Grehollo system/Legends"
 source: "https://starwars.fandom.com/wiki/Grehollo_system/Legends"
-revision: 15769001
-archived: 2026-12-02
+revision: 15918948
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square K-7]]"
@@ -98,7 +98,7 @@ Map from *Voyages SF* 13 depicting the Grehollo system as part of the sector of 
 
 "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]," a [[1990]] roleplaying game source article published in [[Voyages SF 13|*Voyages SF* 13]], placed the Grehollo system in a [[Sector - Legends|sector]] of the [[Grehollo sector|same name]]. According to the article, the system also contained a [[Unidentified prison planet|prison planet]]. Since that article was released outside of the [[Lucas Licensing]] process,[^Twinkle-5] it is considered non-[[Canon|canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity.[^UnlicensedStatus-6]
 
-The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]* placed the Grehollo system, and therefore Captivity, in grid square K-7.[^EAOC-1] [[Jason Fry]], co-author of *The Essential Atlas*, noted on the [[Jedi Council Forums]] of [[TheForce.net]] that the [[Manoe system - Legends|Manoe system]] was created for "bookkeeping purposes" so that every sector listed in the Online Companion would have at least one corresponding system,[^JCF-7] although Grehollo was also placed in the Manoe sector.[^EAOC-1]
+The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]* placed the Grehollo system, and therefore Captivity, in grid square K-7.[^EAOC-1] It was added in the Companion's third iteration, which was released on [[March 15]], [[2011]].[^EAOC-Date-7] [[Jason Fry]], co-author of *The Essential Atlas*, noted on the [[Jedi Council Forums]] of [[TheForce.net]] that the [[Manoe system - Legends|Manoe system]] was created for "bookkeeping purposes" so that every sector listed in the Online Companion would have at least one corresponding system,[^JCF-8] although Grehollo was also placed in the Manoe sector.[^EAOC-1]
 
 ## Appearances
 
@@ -122,7 +122,8 @@ The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online C
 [^CSWE-Virujansi-4]: *[[The Complete Star Wars Encyclopedia]]*, Vol. III, p. 308 ("Virujansi")
 [^Twinkle-5]: ![Voyages|73](https://static.wikia.nocookie.net/starwars/images/d/dd/Voyages.png/revision/latest/scale-to-width-down/800) "[[Twinkle, Twinkle Little Star, How I Wonder Where We Are]]" — [[Voyages SF 13|*Voyages SF* 13]]
 [^UnlicensedStatus-6]: Email from [[Jason Fry]] on [[July 9]], [[2012]] — Used with permission. [[Lucasfilm]] treats material from the various [[List of unlicensed sources|unlicensed roleplaying game magazines]] as [[Canon|non-canonical]] with respect to the [[Star Wars Legends|*Star Wars* Legends]] continuity, with the only exceptions being the existence of those [[Planet - Legends|worlds]] and [[Star system - Legends|star systems]] that are referenced in *[[The Essential Atlas]]* and its [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]], and any other details that were referenced in, and thus canonized by, an official source.
-[^JCF-7]: [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/posts/31618818) (post by [[Jason Fry|jasonfy]]) on the [[Jedi Council Forums]]' Literature board ([[March 26]], [[2011]]): "Of that list of systems, Gultanna, Manoe, Opitha Tren and Thory Prime were created for the appendix, basically for bookkeeping purposes so every sector would be associated with at least one system. The others are all established worlds." ([backup link](https://web.archive.org/web/20191013233754/https://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-163))
+[^EAOC-Date-7]: The [third version](https://web.archive.org/web/20120103154350/http://www.starwars.com/media/general/atlas-appendix.pdf) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[March 15]], [[2011]] according to  [Essential Atlas Extra: Sectors of the Mid Rim](https://web.archive.org/web/20120117150257/https://www.starwars.com/atlas/midrim/index.html) on [[StarWars.com]] ([[March 15]], [[2011]])  ([original site](https://www.starwars.com/atlas/midrim/index.html) is defunct).
+[^JCF-8]: [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/posts/31618818) (post by [[Jason Fry|jasonfy]]) on the [[Jedi Council Forums]]' Literature board ([[March 26]], [[2011]]): "Of that list of systems, Gultanna, Manoe, Opitha Tren and Thory Prime were created for the appendix, basically for bookkeeping purposes so every sector would be associated with at least one system. The others are all established worlds." ([backup link](https://web.archive.org/web/20191013233754/https://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-163))
 
 In other languages
 

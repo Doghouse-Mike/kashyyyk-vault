@@ -1,8 +1,8 @@
 ---
 title: "Nath Goordian heirs"
 source: "https://starwars.fandom.com/wiki/Nath_Goordian_heirs"
-revision: 15316565
-archived: 2026-12-02
+revision: 15919922
+archived: 2027-01-02
 categories:
   - "[[Category - Families]]"
   - "[[Category - Legends articles]]"

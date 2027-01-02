@@ -1,8 +1,8 @@
 ---
 title: "Drannik"
 source: "https://starwars.fandom.com/wiki/Drannik"
-revision: 15103774
-archived: 2026-12-02
+revision: 15919634
+archived: 2027-01-02
 categories:
   - "[[Category - Drannik sector locations]]"
   - "[[Category - Legends articles]]"
@@ -26,6 +26,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Drannik
+> ![Doshan-EGTW|250](https://static.wikia.nocookie.net/starwars/images/e/ec/Doshan-EGTW.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -41,6 +43,10 @@ tags:
 ## Appearances
 
 - *[[Shield of Lies]]* (First mentioned)
+
+## Sources
+
+- *[[The Essential Guide to Warfare]]* (Appears as point(s) on [[The galaxy|galactic]] map(s))
 
 ## Notes and references
 

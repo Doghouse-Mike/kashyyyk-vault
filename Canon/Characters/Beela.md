@@ -1,8 +1,8 @@
 ---
 title: "Beela"
 source: "https://starwars.fandom.com/wiki/Beela"
-revision: 15809559
-archived: 2026-12-02
+revision: 15914933
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -56,6 +56,8 @@ Beela was played by actress [[Laura Marcus]].[^One-Year-Later-1]
 - [[Andor Season 2 - A Special Look|Andor Season 2 ¦ Special Look ¦ Streaming April 22 on Disney+]] on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([article](https://www.youtube.com/watch?v=feJSTZRRaFQ)) ([backup link](https://web.archive.org/web/20250305220953/https://www.youtube.com/watch?v=feJSTZRRaFQ))
 - [Andor | Official Trailer | Final Season Streaming April 22 on Disney+](https://www.youtube.com/watch?v=duN-KQgOjYs) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250324152119/https://www.youtube.com/watch?v=duN-KQgOjYs))
 - [Star Wars Celebration LIVE! 2025 - DAY 2](https://www.youtube.com/watch?v=q0trVP56Cy0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250418195329/https://www.youtube.com/watch?v=q0trVP56Cy0))
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #147: Beela
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #147: Beela
 - [Beela](https://www.starwars.com/databank/beela) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20250423053948/https://www.starwars.com/databank/beela))
 
 ## Notes and references

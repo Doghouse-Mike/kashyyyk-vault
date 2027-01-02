@@ -1,10 +1,10 @@
 ---
 title: "Arack Dostryt"
 source: "https://starwars.fandom.com/wiki/Arack_Dostryt"
-revision: 15911766
-archived: 2026-12-29
+revision: 15919998
+archived: 2027-01-02
 categories:
-  - "[[Category - Bounty Hunters' Guild bounty hunters]]"
+  - "[[Category - Bounty hunters]]"
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"

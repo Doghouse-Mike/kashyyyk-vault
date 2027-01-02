@@ -4,8 +4,8 @@ aliases:
   - "Ty Yorrick's lightsaber"
   - "Ty's lightsaber"
 source: "https://starwars.fandom.com/wiki/Ty_Yorrick's_purple-bladed_lightsaber"
-revision: 15722155
-archived: 2026-12-03
+revision: 15918300
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Purple lightsabers]]"

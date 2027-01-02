@@ -4,8 +4,8 @@ aliases:
   - "Clode Rhoden's species"
   - "Green-finned species"
 source: "https://starwars.fandom.com/wiki/Unidentified_green-finned_species"
-revision: 15466851
-archived: 2026-12-03
+revision: 15916355
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species]]"
@@ -41,4 +41,4 @@ A **green-finned species** colonized the [[Gas giant - Legends|gas giant]] [[Yor
 - [[Qui-Gon and Obi-Wan - The Aurorient Express 2|*Qui-Gon and Obi-Wan: The Aurorient Express* 2]]
 
 - Related categories:
-- Individuals of green-finned species
+- [[Category - Individuals of green-finned species|Individuals of green-finned species]]

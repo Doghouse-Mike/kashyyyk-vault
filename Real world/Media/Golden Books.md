@@ -4,8 +4,8 @@ aliases:
   - "Darth Vader: Sith Lord (Golden Book)"
   - "Yoda: Jedi Master"
 source: "https://starwars.fandom.com/wiki/Golden_Books"
-revision: 15416657
-archived: 2026-12-02
+revision: 15919590
+archived: 2027-01-02
 categories:
   - "[[Category - Golden Books]]"
   - "[[Category - Publishing companies (real-world)]]"
@@ -112,7 +112,7 @@ Golden Books
 - *[[Star Wars - A Galaxy for Everyone|Star Wars: A Galaxy for Everyone]]*
 - *[[The Legend of Obi-Wan Kenobi]]*
 - *[[T0-B1 - The Droid Who Became a Jedi|T0-B1: The Droid Who Became a Jedi]]*
-- *[[Galaxy's Edge - A Batuu Adventure!|Star Wars: Galaxy's Edge: A Batuu Adventure!]]*
+- *[[Galaxy's Edge - A Batuu Adventure!|Galaxy's Edge: A Batuu Adventure!]]*
 
 #### *Star Wars: I Am*
 

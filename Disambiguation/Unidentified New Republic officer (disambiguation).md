@@ -3,8 +3,8 @@ title: "Unidentified New Republic officer (disambiguation)"
 aliases:
   - "Unidentified New Republic officer"
 source: "https://starwars.fandom.com/wiki/Unidentified_New_Republic_officer_(disambiguation)"
-revision: 13800657
-archived: 2026-12-03
+revision: 15914433
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -13,7 +13,7 @@ tags:
 **Unidentified New Republic officer** may refer to the following:
 
 - [[Unidentified New Republic officer (Altyr V)]]
-- [[Unidentified New Republic officer (auxiliary generator)]]
+- [[Unidentified New Republic officer (comms station)]]
 - [[Unidentified New Republic officer (Pallaxides)]]
 
 ---

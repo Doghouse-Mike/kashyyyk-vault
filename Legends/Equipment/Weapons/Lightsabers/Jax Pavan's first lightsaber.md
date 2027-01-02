@@ -3,8 +3,8 @@ title: "Jax Pavan's first lightsaber"
 aliases:
   - "Jax Pavan's lightsaber"
 source: "https://starwars.fandom.com/wiki/Jax_Pavan's_first_lightsaber"
-revision: 15824758
-archived: 2026-12-02
+revision: 15916313
+archived: 2027-01-02
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Legends articles]]"

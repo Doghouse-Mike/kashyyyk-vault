@@ -8,8 +8,8 @@ aliases:
   - "Retail Droid"
   - "Retail droid"
 source: "https://starwars.fandom.com/wiki/LR-57_combat/retail_droid"
-revision: 15321798
-archived: 2026-12-02
+revision: 15915650
+archived: 2027-01-02
 categories:
   - "[[Category - Battle droid models]]"
   - "[[Category - Canon articles]]"
@@ -103,10 +103,8 @@ The group of droids engaged the Death Watch soldiers, allowing R2, Tano, and Bon
 ## Sources
 
 - ["Cargo of Doom" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200429035513/https://www.starwars.com/series/clone-wars/cargo-of-doom-episode-guide))
-
-   [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct) (as "Retail Caucus droid")
-
-   [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct) (First identified as Retail Caucus droid)
+- [battle droid 513](https://web.archive.org/web/20131130061357/http://starwars.com/explore/encyclopedia/characters/battledroid513) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/battledroid513) is defunct) (as "Retail Caucus droid")
+- [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct) (First identified as Retail Caucus droid)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (First identified as LR-57 combat droid)
 - [[Star Wars - Build the Millennium Falcon 74|*Star Wars: Build the Millennium Falcon* 74]] [[Guide to the Galaxy|Guide to the Galaxy: Christophsis — Crystal World]] (Indirect mention only)
 - *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* (Picture only)
@@ -126,7 +124,7 @@ The group of droids engaged the Death Watch soldiers, allowing R2, Tano, and Bon
 [^Join-the-Battle-3]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^A-Friend-4]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[A Friend in Need]]"
 [^TCWfilm-5]: [[Star Wars - The Clone Wars (film)|*Star Wars: The Clone Wars* film]]
-[^SWE-Retail-Caucus-droid-6]:  [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
+[^SWE-Retail-Caucus-droid-6]: [Retail Caucus droid](https://web.archive.org/web/20140502065844/http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/retailcaucusdroid) is defunct)
 [^TZB-7]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[The Zillo Beast]]"
 [^Databank-Battle-droid-513-8]: [Battle droid 513](https://www.starwars.com/databank/battle-droid-513) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170707054426/https://www.starwars.com/databank/battle-droid-513))
 

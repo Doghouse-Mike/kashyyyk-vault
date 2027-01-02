@@ -3,8 +3,8 @@ title: "Porter Engle's blue-bladed lightsaber"
 aliases:
   - "Porter Engle's lightsaber"
 source: "https://starwars.fandom.com/wiki/Porter_Engle's_blue-bladed_lightsaber"
-revision: 15866825
-archived: 2026-12-02
+revision: 15917823
+archived: 2027-01-02
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Canon articles]]"

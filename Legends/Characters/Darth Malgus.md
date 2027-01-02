@@ -4,8 +4,8 @@ aliases:
   - "Malgus"
   - "Veradun"
 source: "https://starwars.fandom.com/wiki/Darth_Malgus"
-revision: 15911747
-archived: 2026-12-29
+revision: 15915189
+archived: 2027-01-02
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Dark Councilors]]"
@@ -501,13 +501,13 @@ At an unknown base, Malgus and Shae's team interrogate several Hidden Chain sold
 > ―Darth Malgus
 >
 
-The battle began when the Galactic Republic and Mandalorian Trat'ade fleets exited hyperspace above [[Khar Shian]] and immediately engaged the Hidden Chain fleet, with the Republic opening fire first followed by the Mandalorians. As space combat erupted around the moon and capital ships clashed, a strike team infiltrated the surface on a captured Hidden Chain Scorpion-class Intercept Shuttle alongside Mandalorian shuttles—two of which were destroyed by the [[Naga Sadow's fortress]]'s energy shields while the authorized shuttle slipped through, sparking clashes on the ground and opening the assault on the fortress.[^Into-the-Shadows-46]
+The battle began when the Galactic Republic and Mandalorian Trat'ade fleets exited hyperspace above [[Khar Shian]] and immediately engaged the Hidden Chain fleet, with the Republic opening fire first followed by the Mandalorians. As space combat erupted around the moon and capital ships clashed, a strike team infiltrated the surface on a captured Hidden Chain Scorpion-class Intercept Shuttle alongside Mandalorian shuttles—two of which were destroyed by the [[Naga Sadow's fortress]]'s energy shields while the authorized shuttle slipped through, sparking clashes on the ground and opening the assault on the fortress.[^Legacy-Reborn-45]
 
 ![Malgus abandons Shae and her cause|250](https://static.wikia.nocookie.net/starwars/images/3/33/Malgus_abandons_Shae.jpg/revision/latest/scale-to-width-down/800)
 
 Malgus abandons Shae and her cause
 
-Meanwhile, prior to the machine's activation, **Darth Malgus**, [[Mandalore the Avenger|Shae Vizla]], and [[Mandalore the Avenger's crew|their team]] arrived on [[Khar Shian]] aboard a [[Scorpion-class Intercept Shuttle|*Scorpion*-class Intercept Shuttle]] that had successfully passed through the shield surrounding the fortress. As Malgus approached Shae, he remarked that they would finally bring an end to the conflict. However, after hearing strange voices, he abruptly made his way toward the shuttle's exit. When Shae questioned his actions, Malgus stated that there were enemies far more dangerous than Heta Kol and declared that the Field Marshal was no longer his concern, but Shae's. Abandoning his former ally in mid-mission, Malgus departed on his own. Angered by his decision, Shae declared that she and her team were on their own.[^Into-the-Shadows-46]
+Meanwhile, prior to the machine's activation, **Darth Malgus**, [[Mandalore the Avenger|Shae Vizla]], and [[Mandalore the Avenger's crew|their team]] arrived on [[Khar Shian]] aboard a [[Scorpion-class Intercept Shuttle|*Scorpion*-class Intercept Shuttle]] that had successfully passed through the shield surrounding the fortress. As Malgus approached Shae, he remarked that they would finally bring an end to the conflict. However, after hearing strange voices, he abruptly made his way toward the shuttle's exit. When Shae questioned his actions, Malgus stated that there were enemies far more dangerous than Heta Kol and declared that the Field Marshal was no longer his concern, but Shae's. Abandoning his former ally in mid-mission, Malgus departed on his own. Angered by his decision, Shae declared that she and her team were on their own.[^Legacy-Reborn-45]
 
 ![Malgus vs Jadus|250](https://static.wikia.nocookie.net/starwars/images/2/2f/Malgus_vs_Jadus.jpg/revision/latest/scale-to-width-down/800)
 
@@ -686,15 +686,15 @@ Darth Malgus had a lightsaber with a black and silver colored metal hilt that em
 > ―Paul S. Kemp, on developing Malgus for *The Old Republic: Deceived*
 >
 
-Darth Malgus first appeared as an unidentified Sith in the [[Deceived|*Deceived* trailer]] to the upcoming video game, *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. In the trailer, Malgus — voiced by [[Jamie Glover]][^SWI113-48] — serves as narrator, though the character does have at least one line of dialogue, when he kills his Jedi opponent. Malgus was first identified in an [entry](http://www.swtor.com/info/holonet/biographies/darth-malgus) on *The Old Republic* website's [[The Holonet|Holonet]] databank which features [[Aurebesh - Legends|Aurebesh]] phrases such as "Friend to [[Mandalore - Legends|Mandalore]]," "[[Yablari - Legends|Yablari]], [[Trandosha - Legends|Trandosha]], [[Kalee - Legends|Kalee]]," and "First Contact." Malgus made appearances in the [[Hope (cinematic trailer)|*Hope*]] and [[Return (cinematic trailer)|*Return* trailers]], and was featured as a major character in [[Paul S. Kemp]]'s novel *[[The Old Republic - Deceived|The Old Republic: Deceived]]*, released on [[March 22]], [[2011]]. Darth Malgus' armor was later released in-game as the "Sith Raider Armor", an armor set purchasable through the Cartel Market system.
+Darth Malgus first appeared as an unidentified Sith in the [[Deceived|*Deceived* trailer]] to the upcoming video game, *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. In the trailer, Malgus — voiced by [[Jamie Glover]][^SWI113-47] — serves as narrator, though the character does have at least one line of dialogue, when he kills his Jedi opponent. Malgus was first identified in an [entry](http://www.swtor.com/info/holonet/biographies/darth-malgus) on *The Old Republic* website's [[The Holonet|Holonet]] databank which features [[Aurebesh - Legends|Aurebesh]] phrases such as "Friend to [[Mandalore - Legends|Mandalore]]," "[[Yablari - Legends|Yablari]], [[Trandosha - Legends|Trandosha]], [[Kalee - Legends|Kalee]]," and "First Contact." Malgus made appearances in the [[Hope (cinematic trailer)|*Hope*]] and [[Return (cinematic trailer)|*Return* trailers]], and was featured as a major character in [[Paul S. Kemp]]'s novel *[[The Old Republic - Deceived|The Old Republic: Deceived]]*, released on [[March 22]], [[2011]]. Darth Malgus' armor was later released in-game as the "Sith Raider Armor", an armor set purchasable through the Cartel Market system.
 
-The mission log text for "The Challenge of War" on Ilum refers to Malgus as a member of the Dark Council. However, the in-game dialogue does not refer to him as such, and it contradicts established details about Malgus's disinterest in serving on the Council.[^Challenge-49]
+The mission log text for "The Challenge of War" on Ilum refers to Malgus as a member of the Dark Council. However, the in-game dialogue does not refer to him as such, and it contradicts established details about Malgus's disinterest in serving on the Council.[^Challenge-48]
 
 ![Concept art of Darth Malgus in|200](https://static.wikia.nocookie.net/starwars/images/a/ab/Darth_Malgus_Carbonite.jpg/revision/latest/scale-to-width-down/800)
 
 Concept art of Darth Malgus in [[Carbonite - Legends|carbonite]]
 
-After his demise in the original game,[^False-Emperor-12] Darth Malgus was thought to be dead.[^Annihilation-15] During San Diego Comic Con [[2015]] Cantina Tour, a fan-event hosted by [[BioWare]], a clip and several concept arts of a cut scene from the *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* cinematic trailer [[Sacrifice (cinematic trailer)|*Sacrifice*]] were showing him in [[Carbonite|carbonite]], brought by [[Thexan]] and [[Arcann]] before the \[Emperor of the [[Eternal Empire]], Valkorion. However, besides being mentioned, Malgus never appeared in the extension, which was released later that year on [[October 27]].[^SDCC-2015-50] The character would later return in the course of the next expansion, *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*.[^Jedi-Under-Siege-8]
+After his demise in the original game,[^False-Emperor-12] Darth Malgus was thought to be dead.[^Annihilation-15] During San Diego Comic Con [[2015]] Cantina Tour, a fan-event hosted by [[BioWare]], a clip and several concept arts of a cut scene from the *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* cinematic trailer [[Sacrifice (cinematic trailer)|*Sacrifice*]] were showing him in [[Carbonite|carbonite]], brought by [[Thexan]] and [[Arcann]] before the \[Emperor of the [[Eternal Empire]], Valkorion. However, besides being mentioned, Malgus never appeared in the extension, which was released later that year on [[October 27]].[^SDCC-2015-49] The character would later return in the course of the next expansion, *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*.[^Jedi-Under-Siege-8]
 
 ## Appearances
 
@@ -757,11 +757,10 @@ After his demise in the original game,[^False-Emperor-12] Darth Malgus was thoug
 [^Dark-Heart-of-the-Fortress-43]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Dark Heart of the Fortress" on [[Odessen]]
 [^The-Master-s-Enigma-44]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Master's Enigma" on Odessen
 [^Legacy-Reborn-45]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
-[^Into-the-Shadows-46]: Cite error: Invalid `<ref>` tag; no text was provided for refs named `Into the Shadows`
-[^Blaster-Star-Wars-Insider--47]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]]
-[^SWI113-48]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Sacking of Coruscant]]" — [[Star Wars Insider 113|*Star Wars Insider* 113]]
-[^Challenge-49]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Imperial Mission: "The Challenge of War" on [[Ilum - Legends|Ilum]]
-[^SDCC-2015-50]: [SWTOR SDCC Story Panel shows the fate Darth Malgus](http://dulfy.net/2015/07/11/swtor-sdcc-story-panel-shows-fate-darth-malgus) on dulfy.net ([[July 11]], [[2015]]) ([backup link](https://web.archive.org/web/20200502161022/http://dulfy.net/2015/07/11/swtor-sdcc-story-panel-shows-fate-darth-malgus)) |
+[^Blaster-Star-Wars-Insider--46]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 123|*Star Wars Insider* 123]]
+[^SWI113-47]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[The Sacking of Coruscant]]" — [[Star Wars Insider 113|*Star Wars Insider* 113]]
+[^Challenge-48]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Imperial Mission: "The Challenge of War" on [[Ilum - Legends|Ilum]]
+[^SDCC-2015-49]: [SWTOR SDCC Story Panel shows the fate Darth Malgus](http://dulfy.net/2015/07/11/swtor-sdcc-story-panel-shows-fate-darth-malgus) on dulfy.net ([[July 11]], [[2015]]) ([backup link](https://web.archive.org/web/20200502161022/http://dulfy.net/2015/07/11/swtor-sdcc-story-panel-shows-fate-darth-malgus)) |
 | --- |
 
 ## External links

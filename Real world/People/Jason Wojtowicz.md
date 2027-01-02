@@ -1,8 +1,8 @@
 ---
 title: "Jason Wojtowicz"
 source: "https://starwars.fandom.com/wiki/Jason_Wojtowicz"
-revision: 15726219
-archived: 2026-12-02
+revision: 15919568
+archived: 2027-01-02
 categories:
   - "[[Category - Star Wars artists]]"
 kind: "People"
@@ -34,7 +34,7 @@ tags:
 | 2018 | *[[Join the Resistance - Attack on Starkiller Base\|Join the Resistance: Attack on Starkiller Base]]* | Ben Acker and Ben Blacker | Junior novel | *Star Wars: Join the Resistance* |
 | 2018 | *[[Lando's Luck]]* | [[Justina Ireland]] | Junior novel | *[[Flight of the Falcon]]*; with [[Leigh Zieske]] |
 | 2019 | *[[Pirate's Price]]* | [[Lou Anders]] | Junior novel | *Flight of the Falcon*; with Leigh Zieske |
-| 2019 | *[[Galaxy's Edge - A Crash of Fate\|A Crash of Fate]]*[^Griffin-2] | [[Zoraida Córdova]] | Young-adult novel | Uncredited; with Leigh Zieske |
+| 2019 | *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]*[^Griffin-2] | [[Zoraida Córdova]] | Young-adult novel | Uncredited; with Leigh Zieske |
 
 ## Sources
 

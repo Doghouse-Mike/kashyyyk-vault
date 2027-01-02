@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (195)
+## Pages in this category (198)
 
 - [[Accelerator gate]]
 - [[Actuator]]
@@ -217,3 +217,6 @@ In other languages
 - [[Voice synthesis encoder]]
 - [[Wetter plate]]
 - [[WORM chip]]
+- [[YC-1100]]
+- [[YM-3382]]
+- [[YS-4279]]

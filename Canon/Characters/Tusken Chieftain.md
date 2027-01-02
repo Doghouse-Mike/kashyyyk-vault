@@ -3,8 +3,8 @@ title: "Tusken Chieftain"
 aliases:
   - "Unidentified Tusken Raider chieftain"
 source: "https://starwars.fandom.com/wiki/Tusken_Chieftain"
-revision: 15821161
-archived: 2026-12-03
+revision: 15915483
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Chiefs]]"
@@ -64,7 +64,7 @@ The chieftain accepted the human Boba Fett into his tribe and culture.
 
 The chieftain presented a gift to Fett, saying it will guide him after Fett was a good guide to the Tribe. The gift turned out to be a [[Horned gekko|gekko]] that crawled inside Fett's body, giving him a vision and making him walk in the desert, until he came across a [[Wortwood tree|wortwood]] [[Tree|tree]], from which he broke a [[Wood|branch]]. Fett returned to the camp in the morning, and the chieftain requested to show him the branch, which Fett did. The chieftain nodded in approval and walked away. The other tribe members helped Fett get dressed in black Tusken robes and to forge his own [[Boba Fett's gaderffii stick|gaderffii stick]] in a [[Gaderffii stick workshop|gaderffii stick workshop]]. After his induction, the tribe danced around a campfire.[^Chapter-2-6]
 
-After the newly-initiated Boba Fett left to see the Pyke Syndicate in [[Mos Eisley]], the Pykes [[Massacre of a Tusken Raider tribe|massacred]] the tribe, including the chieftain. They painted the symbol of a speeder bike gang known as the Kintan Striders to put the blame on them.[^Chapter-7-8] Per Tusken tradition,[^Chapter-2-6] Fett gathered all the bodies and weapons and burned them at a funeral pyre.[^Chapter-3-9] Fett later [[Attack on the Kintan Striders|attacked]] the Kintan Striders, killing several of their members, in revenge.[^Chapter-4-10]
+After the newly-initiated Boba Fett left to see the Pyke Syndicate in [[Mos Eisley]], the Pykes [[Tusken massacre|massacred]] the tribe, including the chieftain. They painted the symbol of a speeder bike gang known as the Kintan Striders to put the blame on them.[^Chapter-7-8] Per Tusken tradition,[^Chapter-2-6] Fett gathered all the bodies and weapons and burned them at a funeral pyre.[^Chapter-3-9] Fett later [[Attack on the Kintan Striders|attacked]] the Kintan Striders, killing several of their members, in revenge.[^Chapter-4-10]
 
 ## Behind the scenes
 
@@ -96,7 +96,7 @@ The Tusken chieftain appeared in the [[Chapter 1 - Stranger in a Strange Land|pr
 ## Notes and references
 
 [^Chapter-1-1]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 1 - Stranger in a Strange Land|Chapter 1: Stranger in a Strange Land]]"
-[^Death-date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Massacre of a Tusken Raider tribe|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the Tusken Raider [[Chief|chieftain]] according to "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]," to around [[5 ABY]].
+[^Death-date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Tusken massacre|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the Tusken Raider [[Chief|chieftain]] according to "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]," to around [[5 ABY]].
 [^Chapter-1-audio-description-3]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 1 - Stranger in a Strange Land|Chapter 1: Stranger in a Strange Land]]" (Audio description from [[Disney+]])
 [^RAF2023-4]: [Road Ahead: February 2023](https://web.archive.org/web/20230207201400/https://forums.galaxy-of-heroes.starwars.ea.com/discussion/261617/road-ahead-february-2023) on the [Star Wars Galaxy of Heroes Forums](https://forums.galaxy-of-heroes.starwars.ea.com)  ([original site](https://forums.galaxy-of-heroes.starwars.ea.com/discussion/261617/road-ahead-february-2023) is defunct)
 [^swgoh-5]: *[[Star Wars - Galaxy of Heroes|Star Wars: Galaxy of Heroes]]*

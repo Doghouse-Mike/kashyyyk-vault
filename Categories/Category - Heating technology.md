@@ -20,9 +20,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [[Alliance Cold Weather Backpack - Legends|Alliance Cold Weather Backpack/Legends]]
+- [[Battery-powered heater]]
 - [[Compact firestarter]]
 - [[Fire paste]]
 - [[Fire paste - Legends|Fire paste/Legends]]

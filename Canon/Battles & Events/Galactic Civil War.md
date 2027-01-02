@@ -7,8 +7,8 @@ aliases:
   - "The Age of Rebellion"
   - "The Galactic Civil War"
 source: "https://starwars.fandom.com/wiki/Galactic_Civil_War"
-revision: 15905446
-archived: 2026-12-21
+revision: 15919460
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Civil wars]]"
@@ -717,11 +717,17 @@ Afterwards, the *Tarkin's Will* assaulted the [[Second Division]] at the [[Tempo
 
 #### The Rebellion's public return
 
+> "*The galaxy hasn't seen significant activity from the Rebel Alliance in months. We've been on the run since* Hoth*. The* Imperial Propaganda Office *outright claimed victory over us. But now we've bloodied the Empire's nose in a very public way, with careful regard for civilian safety. That attack was transmitted to the* entire *galaxy. Freedom-loving people will know we are not gone, we are* not *cowed and the fight goes on.*"\
+> "*This war will not be won in one decisive battle. The Empire's got too many ships and too many soldiers. We don't have enough to take them on directly. We'll win over an endless series of tiny fights—small acts of defiance by people everywhere who just want to be* free*. The Rebel Alliance is smaller than the Empire… but the* galaxy *is bigger than any empire could ever be.*"
+>
+> ―Mon Mothma and Leia Organa
+>
+
 ![The Rebel Alliance reveals its survival|300](https://static.wikia.nocookie.net/starwars/images/2/28/RebelFleetAttacksUnityDay-2020StarWars26.png/revision/latest/scale-to-width-down/800)
 
 The Rebel Alliance reveals its survival
 
-With the Alliance on the run since the defeat at Hoth and hunted by Zahra's [[Hunter Fleet|fleet]], the public could be led to believe there had not been any major Rebel activity for months. As such, the [[Imperial Propaganda Office]] declared that the war had ended in an Imperial victory. After Zahra's defeat and the reunification of the Rebel Fleet, Organa decided the time had come for a public Rebel strike to showcase their movement still lived, choosing to [[Unity Day attack|attack]] the [[Empire Day|Imperial Unity Day]] parade on the planet [[Bar'leth]] in the Core itself. A public victory that proved the Alliance still stood, the Rebels also showcased their care in not hurting civilians and did not suffer a single causality. After destroying the parade, the Rebel Fleet escaped before Imperial defenses, a swarm of TIEs from the [[Imperial airbase|local airbase]], could reach them.[^Star-Wars-26-146]
+With the Alliance on the run since the defeat at Hoth and hunted by Zahra's [[Hunter Fleet|fleet]], the public could be led to believe there had not been any major Rebel activity for months. As such, the [[Imperial Propaganda Office]] declared that the war had ended in an Imperial victory. After Zahra's defeat and the reunification of the Rebel Fleet, Organa decided the time had come for a public Rebel strike to showcase their movement still lived, choosing to [[Unity Day attack|attack]] the [[Empire Day|Imperial Unity Day]] parade on the planet [[Bar'leth]] in the Core itself. A public victory that proved the Alliance still stood, the Rebels also showcased their care in not hurting civilians and did not suffer a single causality. After destroying the parade, the Rebel Fleet escaped before Imperial defenses, a swarm of TIEs from the [[Imperial airbase|local airbase]], could reach them. Organa regarded the attack as evidence that the Alliance would not win the war in a single massive battle but through countless small strikes, through which people could be inspired and rebellions would arise.[^Star-Wars-26-146]
 
 #### The second Death Star
 

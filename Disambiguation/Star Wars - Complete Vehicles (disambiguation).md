@@ -5,8 +5,8 @@ aliases:
   - "Complete Vehicles"
   - "Star Wars: Complete Vehicles"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles_(disambiguation)"
-revision: 14417469
-archived: 2026-12-03
+revision: 15919678
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -35,12 +35,12 @@ tags:
 
 [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles*]], [[2018]] Canon reference book
 
-![Star Wars Complete Vehicles, New Edition, a 2020 Canon reference book|185](https://static.wikia.nocookie.net/starwars/images/c/ca/Complete_Vehicles_2020_Cover.jpg/revision/latest/scale-to-width-down/800)
+![Star Wars: Complete Vehicles, New Edition, a 2020 Canon reference book|185](https://static.wikia.nocookie.net/starwars/images/c/ca/Complete_Vehicles_2020_Cover.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Star Wars Complete Vehicles, New Edition, a 2020 Canon reference book
+> Star Wars: Complete Vehicles, New Edition, a 2020 Canon reference book
 
-*[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*, a [[2020]] Canon reference book
+*[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*, a [[2020]] Canon reference book
 
 ## See also
 

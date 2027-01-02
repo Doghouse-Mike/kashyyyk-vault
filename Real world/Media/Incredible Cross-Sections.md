@@ -4,8 +4,8 @@ aliases:
   - "ICS"
   - "Incredible Cross Sections"
 source: "https://starwars.fandom.com/wiki/Incredible_Cross-Sections"
-revision: 15815953
-archived: 2026-12-02
+revision: 15919659
+archived: 2027-01-02
 categories:
   - "[[Category - Incredible Cross Sections]]"
 kind: "Media"
@@ -29,7 +29,7 @@ The ***Incredible Cross-Sections*** are books released by [[Dorling Kindersley|D
 - *[[Star Wars - The Force Awakens - Incredible Cross-Sections|Star Wars: The Force Awakens: Incredible Cross-Sections]]*
 - *[[Star Wars - The Last Jedi - Incredible Cross-Sections|Star Wars: The Last Jedi: Incredible Cross-Sections]]*
 - [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
-- *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*
+- *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 
 #### Legends
 

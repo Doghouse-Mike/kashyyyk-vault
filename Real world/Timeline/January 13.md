@@ -3,8 +3,8 @@ title: "January 13"
 aliases:
   - "Jan 13"
 source: "https://starwars.fandom.com/wiki/January_13"
-revision: 15912238
-archived: 2026-12-29
+revision: 15915152
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -24,7 +24,6 @@ tags:
 - [[2019]] – "[[Bibo (episode)|Bibo]]" airs on [[Disney XD]].
 - [[2021]] – [[Darth Vader (2020) 9|*Darth Vader* (2020) 9]] published.
 - [[2026]] – *[[The Mandalorian - The Manga, Vol. 3|The Mandalorian: The Manga, Vol. 3]]* published in the United States.
-- [[2027]] – [[Star Wars - Marvel - Hope Assembles 1|*Star Wars/Marvel: Hope Assembles* 1]] to be published.
 
 ## Notes and references
 

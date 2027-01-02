@@ -22,7 +22,7 @@ This category is for [[White dwarf (2)|white dwarfs]].
 - [[Ardos - Legends|Ardos/Legends]]
 - [[Bseto]]
 - [[Chazwa (star)]]
-- [[Crseih]]
+- [[Crystal Star]]
 - [[Durgen's Star - Legends|Durgen's Star/Legends]]
 - [[Ison (star)]]
 - [[Kuras]]

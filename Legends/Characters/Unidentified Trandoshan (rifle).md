@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Trandoshan (rifle)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Trandoshan_(rifle)"
-revision: 15507654
-archived: 2026-12-03
+revision: 15914705
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"

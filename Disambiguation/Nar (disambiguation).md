@@ -3,8 +3,8 @@ title: "Nar (disambiguation)"
 aliases:
   - "Nar"
 source: "https://starwars.fandom.com/wiki/Nar_(disambiguation)"
-revision: 13798426
-archived: 2026-12-02
+revision: 15920063
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -12,26 +12,49 @@ tags:
 ---
 **Nar** could refer to either of the following:
 
-## Individuals
+## [[Canon]]
 
-- [[Nar Chan]]
-- [[Nar Hida - Legends|Nar Hida]]
-- [[Nar Millich]]
-- [[Nar-Somo-Dali]]
+### Individuals
 
-## Worlds
+- **[[Nar Hida]]**, a [[Luptoomian]] [[Human|human]]
 
-- [[Nar Bo Sholla]]
-- [[Nar Chunna]]
-- [[Nar Haaska]]
-- [[Nar Hekka]]
-- [[Nar Kreeta]]
-- [[Nar Shaddaa - Legends|Nar Shaddaa]]
+### Locations
 
-## Companies
+- **[[Nar Bo Sholla system]]**, a [[Star system|star system]]
+- **[[Nar Chunna system]]**, a star system
+- **[[Nar Haaska]]**, a [[Shadowport|shadowport]] in [[Hutt Space]]
+  - **[[Nar Haaska system]]**, a star system
+- **[[Nar Kreeta system]]**, a star system
 
-- [[Nar Hej Shipping Company]]
-- [[Nar Shaddaa Shipping]]
+## [[Star Wars Legends|Legends]]
+
+### Individuals
+
+- **[[Nar Chan]]**, a [[Twi'lek - Legends|Twi'lek]] [[Dreamdancer]]
+- **[[Nar Hida - Legends|Nar Hida]]**, a [[Luptoomian - Legends|Luptoomian]] [[Human - Legends|Human]]
+- **[[Nar Millich]]**, a [[Major - Legends|major]] in the [[Galactic Empire - Legends|Galactic Empire]]
+- **[[Nar-Somo-Dali]]**, an [[Council of Elders (Cerea)|Elder]] of the [[Planet - Legends|planet]] of [[Cerea - Legends|Cerea]]
+
+### Locations
+
+- **[[Nar Bo Sholla]]**, a [[Planet - Legends|world]] in [[Hutt Space - Legends|Hutt Space]]
+  - **[[Nar Bo Sholla system - Legends|Nar Bo Sholla system]]**, a [[Star system - Legends|star system]]
+- **[[Nar Chunna]]**, a [[Merchant - Legends|trade]] world in Hutt Space
+  - **[[Nar Chunna system - Legends|Nar Chunna system]]**, a star system
+- **[[Nar Haaska - Legends|Nar Haaska]]**, a trade world in Hutt Space
+  - **[[Nar Haaska system - Legends|Nar Haaska system]]**, a star system
+- **[[Nar Hekka]]**, a [[Temperature - Legends|cold]] planet in the [[Y'Toub system - Legends|Y'Toub system]]
+- **[[Nar Kreeta]]**, a [[Hutt - Legends|Hutt]] colony and trade world
+  - **[[Nar Kreeta system - Legends|Nar Kreeta system]]**, a star system
+- **[[Nar Villoto]]**, a moon of [[Kor Gorensla]]
+
+### Other
+
+- **[[Nar Hej Shipping Company]]**, a shipping company
+
+## See also
+
+- **[[Nar Shaddaa (disambiguation)]]**
 
 ---
 

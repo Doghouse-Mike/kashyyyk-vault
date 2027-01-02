@@ -3,8 +3,8 @@ title: "Darth Devastator"
 aliases:
   - "Dev Greebling"
 source: "https://starwars.fandom.com/wiki/Darth_Devastator"
-revision: 15685362
-archived: 2026-12-02
+revision: 15915932
+archived: 2027-01-02
 categories:
   - "[[Category - Darths]]"
   - "[[Category - Humans]]"

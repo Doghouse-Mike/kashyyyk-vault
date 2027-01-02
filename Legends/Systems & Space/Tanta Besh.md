@@ -1,8 +1,8 @@
 ---
 title: "Tanta Besh"
 source: "https://starwars.fandom.com/wiki/Tanta_Besh"
-revision: 15806756
-archived: 2026-12-03
+revision: 15919521
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

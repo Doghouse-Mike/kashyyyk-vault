@@ -5,8 +5,8 @@ aliases:
   - "Lock-breaking kit"
   - "Lockpick tools"
 source: "https://starwars.fandom.com/wiki/Lockpick_set"
-revision: 15713185
-archived: 2026-12-02
+revision: 15914492
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Security countermeasures]]"
@@ -32,7 +32,7 @@ tags:
 > | **Usage and history** | |
 > | Purpose | Carry lockpicking equipment[^Cyphers-and-Masks-1] |
 
-A **lockpick set** was a [[Tool kit|tool kit]] containing various tools to open mechanical [[Lock|locks]] and sometimes simple electronic locks. They typically contained a collection of probes, [[Tension spanner|tension spanners]] and lockpicks. While lockpick sets were commercially available for fifty [[Galactic Credit Standard|credits]], most were put together personally by hobbyists, locksmiths, infiltrators and lockbreakers, who added their own custom tools to bypass basic electronic locks, such as number pads and [[Keycard|keycard]] readers.[^Cyphers-and-Masks-1]
+A **lockpick set** was a [[Tool kit|tool kit]] containing various tools to open mechanical [[Lock|locks]] and sometimes simple electronic locks. They typically contained a collection of probes, [[Tension spanner|tension spanners]], and lockpicks. While lockpick sets were commercially available for fifty [[Galactic Credit Standard|credits]], most were put together personally by hobbyists, locksmiths, infiltrators, and lockbreakers, who added their own custom tools to bypass basic electronic locks, such as number pads and [[Keycard|keycard]] readers.[^Cyphers-and-Masks-1]
 
 Prior to her arrest in [[132 BBY]],[^Date1-2] the [[Lyrobru]] [[Cyborg|cyborg]] [[Orlut]] carried lockpicking tools via hidden pockets in the brown [[Sash|sash]] she wore.[^TAVG-3] Between [[19 BBY]] and [[14 BBY]],[^Date2-4] after [[Death|killing]] the [[Merchant|merchant]] [[Gamodar]] in his [[Gamodar's shop|shop]], the [[Inquisitor|Inquisitorial]] candidate [[Thirteenth Sister|Iskat Akaris]] used her lockpick set on the basement door to sneak inside and loot his collection of [[Force artifact|Force artifacts]].[^Inquisitor-5] In [[9 ABY]],[^Date3-6] the [[Arena News]] reported that, while racing fellow [[Hunter (Grand Arena)|Hunter]] [[Glikkin]] to retrieve [[Daq Dragus]]' [[Daq Dragus' Championship belt|Championship belt]], the [[Jawa]] brothers [[Utooni]] purportedly lockpicked the door to [[Dragus's office|Dragus' office]].[^Belt-Bellows-7]
 

@@ -3,8 +3,8 @@ title: "Category:Images of TIE/IT Interdictor starfighters"
 aliases:
   - "Category:Images of TIE/IT Interdictor starfighters"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/IT_Interdictor_starfighters"
-revision: 9219758
-archived: 2026-12-22
+revision: 15918458
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified T-series tactical droid (Nuvo Vindi)"
 source: "https://starwars.fandom.com/wiki/Unidentified_T-series_tactical_droid_(Nuvo_Vindi)"
-revision: 15563101
-archived: 2026-12-03
+revision: 15916416
+archived: 2027-01-02
 categories:
   - "[[Category - Droids of the Confederacy of Independent Systems]]"
   - "[[Category - Droids with he - him pronouns]]"

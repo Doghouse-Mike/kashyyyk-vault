@@ -4,8 +4,8 @@ aliases:
   - "Galaxy of Creatures"
   - "Star Wars: Galaxy of Creatures"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Creatures"
-revision: 15637478
-archived: 2026-12-03
+revision: 15919735
+archived: 2027-01-02
 categories:
   - "[[Category - Canon animated micro series]]"
   - "[[Category - Canon media]]"
@@ -53,7 +53,7 @@ On [[October 14]], [[2021]], the show was announced and the first two episodes "
 
 Alongside the release of the show, Lucasfilm created online activities and certificates.[^Activity-Sheet-6][^Announcement-1] Also released were an assortment of plushes as part of the Stitchlings™ line by [Mattel](https://en.wikipedia.org/wiki/Mattel),[^Target-Stitchlings-Set-Search-7][^Announcement-1] as well as t-shirts and other clothing items.[^Announcement-1]
 
-On [[January 4]], [[2022]], [[Star Wars - Galaxy of Creatures (book)|*Galaxy of Creatures*]], a tie-in [[World of Reading]] book, was published by [[Disney–Lucasfilm Press]].[^GOC-Book-Edelweiss-8]
+On [[January 4]], [[2022]], [[Star Wars - Galaxy of Creatures (book)|*Star Wars: Galaxy of Creatures*]], a tie-in [[World of Reading]] book, was published by [[Disney–Lucasfilm Press]].[^GOC-Book-Edelweiss-8]
 
 ## Legacy
 
@@ -125,4 +125,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars_Galaxy_of_Creatures)
 
 - Related categories:
-- Star Wars Galaxy of Creatures
+- [[Category - Star Wars Galaxy of Creatures|Star Wars Galaxy of Creatures]]

@@ -3,8 +3,8 @@ title: "March 20"
 aliases:
   - "Mar 20"
 source: "https://starwars.fandom.com/wiki/March_20"
-revision: 15706224
-archived: 2026-12-02
+revision: 15915567
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -37,6 +37,11 @@ tags:
 - 2024 – [[Thrawn - Alliances 3|*Thrawn: Alliances* 3]] published.
 - 2024 – [[Visions – Takashi Okazaki 1|*Visions – Takashi Okazaki* 1]] published.
 - 2024 – [[Dianne Crittenden]] dies.
+- [[2026]] – [[Star Wars - Das offizielle Magazin 121|*Star Wars - Das offizielle Magazin* 121]] published.[^DOM121-1]
+
+## Notes and references
+
+[^DOM121-1]: [Cover und Inhalt zum *Offiziellen Star Wars Magazin* und *JOTW* #121](https://jedi-bibliothek.de/2026/03/cover-inhalt-oswm-jotw-121/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20260306191052/https://jedi-bibliothek.de/2026/03/cover-inhalt-oswm-jotw-121/))
 
 ## External links
 

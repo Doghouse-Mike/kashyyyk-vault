@@ -3,8 +3,8 @@ title: "March 21"
 aliases:
   - "Mar 21"
 source: "https://starwars.fandom.com/wiki/March_21"
-revision: 15689762
-archived: 2026-12-02
+revision: 15915554
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -38,11 +38,18 @@ tags:
 - 2018 – [[Star Wars (2015) 45|*Star Wars* (2015) 45]] published.
 - 2018 – [[Poe Dameron 25|*Poe Dameron* 25]] published.
 - 2018 – *[[Reflections]]* released.
+- [[2019]] – [[Star Wars - Das offizielle Magazin 93|*Star Wars - Das offizielle Magazin* 93]] published.[^DOM93-2]
 - [[2023]] – *[[Star Wars - The High Republic - Chronicles of the Jedi|Star Wars: The High Republic: Chronicles of the Jedi]]* published in the United States.
+- 2023 – [[Star Wars - Das offizielle Magazin 109|*Star Wars - Das offizielle Magazin* 109]] published.[^DOM109-3]
+
+- [[2025]] – [[Star Wars - Das offizielle Magazin 117|*Star Wars - Das offizielle Magazin* 117]] published.[^DOM117-4]
 
 ## Notes and references
 
 [^Gary-Oldman-1]: [Gary Oldman: 10 essential films](https://www.bfi.org.uk/lists/gary-oldman-10-essential-films) by Matthew Thrift on the [British Film Institute](https://en.wikipedia.org/wiki/British_Film_Institute) (**March 21**, [[2018]]) ([backup link](https://web.archive.org/web/20220405001013/https://www.bfi.org.uk/lists/gary-oldman-10-essential-films))—Given that the article was posted on Oldman's 60th birthday, simple math reveals that Oldman's date of birth is **March 21**, [[1950s#1958|1958]].
+[^DOM93-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 93](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-93-ydoswm00119) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220628094945/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-93-ydoswm00119))
+[^DOM109-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 109](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-109-ydoswm00123) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231023022423/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-109-ydoswm00123))
+[^DOM117-4]: [Cover und Vorschauseiten zum *Offiziellen Star Wars Magazin* #117](https://jedi-bibliothek.de/2025/03/cover-vorschauseiten-offizielles-star-wars-magazin-117) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250314202456/https://jedi-bibliothek.de/2025/03/cover-vorschauseiten-offizielles-star-wars-magazin-117))
 
 ## External links
 

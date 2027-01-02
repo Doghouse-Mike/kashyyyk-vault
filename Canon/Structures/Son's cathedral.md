@@ -3,8 +3,8 @@ title: "Son's cathedral"
 aliases:
   - "Son's tower"
 source: "https://starwars.fandom.com/wiki/Son's_cathedral"
-revision: 15476246
-archived: 2026-12-03
+revision: 15916014
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mortis locations]]"
@@ -78,4 +78,5 @@ The Son's cathedral first appeared in [[The Clone Wars - Season Three|season thr
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Catedral_del_Hijo)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AB%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%99%E1%83%90%E1%83%97%E1%83%94%E1%83%93%E1%83%A0%E1%83%9D)
 - [polski](https://www.ossus.pl/biblioteka/Katedra_Syna)

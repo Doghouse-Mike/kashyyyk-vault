@@ -4,8 +4,8 @@ aliases:
   - "Rebel Pilot"
   - "Rebel fighter pilot"
 source: "https://starwars.fandom.com/wiki/Rebel_pilot"
-revision: 15897162
-archived: 2026-12-21
+revision: 15915304
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic military specializations]]"
   - "[[Category - Canon articles]]"
@@ -88,11 +88,17 @@ During the race in the [[Meridian trench|trench]], Vader killed several Rebel pi
 
 When the battle ended, the only surviving rebel pilots with the crew of the *Falcon* were Luke Skywalker, [[Wedge Antilles]],[^Episode-IV-1] and [[Evaan Verlaine]]. After the [[Royal Award Ceremony]], Verlaine accompanied [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] in a [[Mission to rescue the survivors of Alderaan|mission]] to rescue the [[Alderaanian|survivors]] of [[Alderaan]].[^Princess-Leia-1-21]
 
+### Victories and defeats
+
+Although the Rebel Alliance achieved a major victory at Yavin, they were forced to [[Evacuation of Yavin 4|abandon]] [[Great Temple|their base]] and fled.[^Episode-V-4] The Alliance suffered heavily loses at the [[Battle of Vrogas Vas]]: in pursuit of Luke Skywalker,[^BattlesChanged-22] whom he had learned was his son and whom he sought to turn to the [[Dark side of the Force|dark side of the Force]] so that the two of them could take over the Empire for themselves,[^Episode-V-4] the TIE Advanced-piloting Darth Vader cut through the ranks of Red Squadron, [[Yellow Squadron (Rebel Alliance)|Yellow Squadron]], and [[Blue Squadron (Rebel Alliance)|Blue Squadron]], each of which suffered heavy losses at his hands. Later in the battle, Vader used the Force to throw debris at [[Gray Squadron (Rebel Alliance)|Gray Squadron]], which was decimated by his attack.[^BattlesChanged-22] [[Cyan Squadron]][^Vader-Down-2-23] and [[Amber Wing]] also took part in the battle.[^DV14-24]
+
+In the post-battle rebuilding period, Blue Squadron was equipped with A-wings, which it used in the [[Battle of Elliirad - Canon|Battle of Elliirad]]. Even X-wing pilot [[Barion Raner]] was given an A-wing during the rebuild and flew it in the [[Elliirad system]].[^StarPilots-25] The rebel pilots of Red Squadron took part in an [[Hijacking of the Harbinger|attack]] on the Star Destroyer *[[Harbinger (Imperial I-class)|Harbinger]]*, which ended in its successful hijacking.[^SW22-26] The Star Destroyer was then used to break the [[Siege on Tureen VII|siege on Tureen VII]].[^SW25-27] Rebel pilots in X-wings and Y-wings also supported the [[Mutiny on Mon Cala|mutiny on Mon Cala]],[^Star-Wars-49-28] which helped to build the rebel fleet but unknowingly played into Vader's plans for the [[Battle of Mako-Ta]].[^Star-Wars-50-29]
+
+Skywalker formed [[Rogue Squadron]] during the Battle of Mako-Ta.[^Star-Wars-52-30] However, the battle ended as a major defeat for the Alliance,[^Star-Wars-55-31] which saw its ranks decimated as a result of the battle.[^The-Extra-Five-32] In particular, the Alliance lost ninety-percent of its starfighter supply,[^Star-Wars-55-31] although the Alliance was able to rebuild in due time. Pilots [[Lanna]] and [[Karie Neth]] joined the Alliance in the wake of the battle and had dreams of finding glory and vengeance as starfighter pilots. However, both were repeatedly denied a chance to fly because the Alliance simply did not have enough starfighters to accommodate them.[^The-Extra-Five-32] The rebel pilot [[Tan Leader]] was killed during the [[Skirmish aboard Accresker Jail|evacuation of Tiferep Major]].[^Aphra-25-33]
+
 ### Battle of Hoth
 
-Although the Rebel Alliance achieved a major victory at Yavin, they were forced to [[Evacuation of Yavin 4|abandon]] [[Great Temple|their base]] and fled.[^Episode-V-4] Skywalker formed [[Rogue Squadron]] during the [[Battle of Mako-Ta]].[^Star-Wars-52-22] The rebel pilot [[Tan Leader]] was killed during the [[Skirmish aboard Accresker Jail|evacuation of Tiferep Major]].[^Aphra-25-23] The rebels eventually settled down at a remote [[Water|ice]] [[Planet|world]] of [[Hoth]]. They were found by one of the [[Viper probe droid|Imperial probe droids]] searching through [[The galaxy|the galaxy]], and as a result, [[Death Squadron]] came to the [[Hoth system]].[^Episode-V-4]
-
-But because of [[Admiral]] [[Kendal Ozzel]]'s mistake, the Rebel Alliance noticed the approaching Imperials and activated a planetary [[Deflector shield generator|shield generator]] which could protect their [[Echo Base|base]] from [[Orbital bombardment|orbital bombardments]]. With the plan to bombard the rebel base from [[Orbit|orbit]] precluded, Vader [[Force choke|Force choked]] Admiral Ozzel to death and ordered [[General]] [[Maximilian Veers]] to lead the [[Imperial Army|ground forces]] and destroy the shield generator.[^Episode-V-4]
+The rebels eventually settled down at a remote [[Water|ice]] [[Planet|world]] of [[Hoth]]. They were found by one of the [[Viper probe droid|Imperial probe droids]] searching through [[The galaxy|the galaxy]], and as a result, [[Death Squadron]] came to the [[Hoth system]]. Because of a mistake on the part of [[Admiral]] [[Kendal Ozzel]], however, the Rebel Alliance noticed the approaching Imperials when they arrived closer to Hoth than Vader had wished, allowing for the Alliance to activate a planetary [[Deflector shield generator|shield generator]] which could protect their [[Echo Base|base]] from [[Orbital bombardment|orbital bombardments]]. With the plan to bombard the rebel base from [[Orbit|orbit]] precluded, Vader [[Force choke|Force choked]] Admiral Ozzel to death and ordered [[General]] [[Maximilian Veers]] to lead the [[Imperial Army|ground forces]] and destroy the shield generator.[^Episode-V-4]
 
 ![Rogue Squadron flying towards the Imperial walkers.|200](https://static.wikia.nocookie.net/starwars/images/c/ce/Snowspeeders-ST.jpg/revision/latest/scale-to-width-down/800)
 
@@ -103,7 +109,7 @@ Rogue Squadron flying towards the Imperial walkers.
 
 While the Empire was planning the [[Battle of Hoth|assault]], the rebel defense line was formed to hold off the attackers until the rest of the Alliance members evacuate the planet. When the rebels spotted the Imperial [[All Terrain Armored Transport|AT-AT]] [[Walker|walkers]], rebel pilots employed [[T-47 airspeeder|T-47 airspeeders]] to face them.[^Episode-V-4]
 
-Rogue Squadron, led by Skywalker, led the air defense against the Imperial AT-ATs. Wedge Antilles and [[Gunner|gunner]] [[Wes Janson]] utilized [[Power harpoon and tow cable|tow cables]] to entangle an AT-AT's legs to disable the Imperial Walker. This strategy was effective by focusing on the weak spot of the walker, but they were eventually defeated by the superior firepower of the [[Armor|armored]] walkers. The Empire claimed victory in the battle, while the rebellion and its pilots were forced to flee the planet.[^Episode-V-4] The [[Rebel Alliance Navy|Alliance Fleet]] spilt into different cells, but Imperial [[Commander]] [[Ellian Zahra]] was able to locate the [[Fourth Division|Fourth]] and [[Eighth Division|Eighth Divisions]] by using a signal analysis protocol she'd created. When she was [[Battle at Rendezvous Point Delta-Three|attacking]] the Fourth [[Division]] and its pilots, however, the *Millennium Falcon* arrived. The *Falcon* and the other remaining Rebel forces escaped her grasp.[^Star-Wars-1-24]
+Rogue Squadron, led by Skywalker, led the air defense against the Imperial AT-ATs. Wedge Antilles and [[Gunner|gunner]] [[Wes Janson]] utilized [[Power harpoon and tow cable|tow cables]] to entangle an AT-AT's legs to disable the Imperial Walker. This strategy was effective by focusing on the weak spot of the walker, but they were eventually defeated by the superior firepower of the [[Armor|armored]] walkers. The Empire claimed victory in the battle, while the rebellion and its pilots were forced to flee the planet.[^Episode-V-4] The [[Rebel Alliance Navy|Alliance Fleet]] spilt into different cells, but Imperial [[Commander]] [[Ellian Zahra]] was able to locate the [[Fourth Division|Fourth]] and [[Eighth Division|Eighth Divisions]] by using a signal analysis protocol she'd created. When she was [[Battle at Rendezvous Point Delta-Three|attacking]] the Fourth [[Division]] and its pilots, however, the *Millennium Falcon* arrived. The *Falcon* and the other remaining Rebel forces escaped her grasp.[^Star-Wars-1-34]
 
 ### Battle of Endor
 
@@ -112,7 +118,7 @@ Rogue Squadron, led by Skywalker, led the air defense against the Imperial AT-AT
 > ―Leia Organa
 >
 
-One [[Standard year|year]] after the devastating defeat on Hoth, the Rebel Alliance gathered for planning a large-scale assault on the newly constructed [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. When the Alliance [[Fleet]] exited [[Hyperspace|hyperspace]] in the second Death Star's vicinity. Realizing that it was a trap, the fleet, led by Admiral [[Gial Ackbar]], and several rebel pilots with General [[Landonis Balthazar Calrissian|Lando Calrissian]] in charge, engaged the Imperial fleet in point-black range.[^Episode-VI-6]
+About one [[Standard year|year]] after the devastating defeat on Hoth, the Rebel Alliance gathered for planning a large-scale assault on the newly constructed [[DS-2 Death Star II Mobile Battle Station|second Death Star]].[^Episode-VI-6] The battle finally allowed Karie Neth a chance to fly as part of a starfighter squadron: she flew as part of Yellow Group in an X-wing, but Lanna stayed back, believing that she could best help Neth as a technician who provided assistance to her X-wing. Ahead of the battle, she admitted that Neth was a better pilot than her, and the two shared a romantic moment before the battle began.[^The-Extra-Five-32] When the Alliance [[Fleet]] exited [[Hyperspace|hyperspace]] in the second Death Star's vicinity. Realizing that it was a trap, the fleet, led by Admiral [[Gial Ackbar]], and several rebel pilots with General [[Landonis Balthazar Calrissian|Lando Calrissian]] in charge, engaged the Imperial fleet in point-black range.[^Episode-VI-6]
 
 ![Devastator destroyed by members of Blade Squadron.|250](https://static.wikia.nocookie.net/starwars/images/3/34/Devastator_devastated.png/revision/latest/scale-to-width-down/800)
 
@@ -121,13 +127,13 @@ One [[Standard year|year]] after the devastating defeat on Hoth, the Rebel Allia
 
 *Devastator* destroyed by members of Blade Squadron.
 
-During the [[Battle of Endor|battle]], [[Blade Squadron]], which consisted of [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighters]], encountered the [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]] *[[Devastator]]* commanded by Admiral [[Jhared Montferrat]]. Despite the disadvantage in firepower, two rebel pilots, [[Gina Moonsong]] and [[Braylen Stramm]], managed to hit the [[Star Destroyer]]'s navigational shielding, leading to the destruction of the ship.[^BS-25]
+During the [[Battle of Endor|battle]], [[Blade Squadron]], which consisted of [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighters]], encountered the [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyer]] *[[Devastator]]* commanded by Admiral [[Jhared Montferrat]]. Despite the disadvantage in firepower, two rebel pilots, [[Gina Moonsong]] and [[Braylen Stramm]], managed to hit the [[Star Destroyer]]'s navigational shielding, leading to the destruction of the ship.[^BS-35]
 
 When the Death Star's shield was down, several pilots, including [[Norra Wexley]], entered the Death Star's superstructure with the *Millennium Falcon*, piloted by Calrissian and [[Nien Nunb]], to reach the station's reactor core and destroy it. Meanwhile, an [[RZ-1 A-wing interceptor|A-wing]] pilot [[Arvel Crynyd]] flew his craft towards the [[Bridge (starship)|bridge]] of the [[Executor-class Star Dreadnought|Super Star Destroyer]] *[[Executor]]*. By his sacrifice, the bridge was destroyed, bringing the massive star destroyer to its end.[^Episode-VI-6]
 
 Inside the Death Star, Wedge Antilles took a shot on the Death Star's power regulator. The following shot by the *Falcon* destroyed its main reactor and they flew their way out. The Death Star exploded just after the *Falcon* came out, and later on [[Endor]], the rebel pilots celebrated their victory with the [[Ewok|Ewoks]] and the rest of the Alliance members.[^Episode-VI-6]
 
-The Battle of Endor saw the death of many pilots, including [[Green Leader]] Arvel Crynyd, [[Blade Leader]] [[Adon Fox]], [[Ekelarc Yong]], [[Grizz Frix]], and [[Sila Kott]].[^Episode-VI-6][^BS-25] After the rebellion became the [[New Republic]], [[New Republic pilot|New Republic pilots]] served in the [[New Republic Defense Fleet|Defense Fleet]].[^Aftermath-9]
+The Battle of Endor saw the death of many pilots, including [[Green Leader]] Arvel Crynyd, [[Blade Leader]] [[Adon Fox]], [[Ekelarc Yong]], [[Grizz Frix]], and [[Sila Kott]].[^Episode-VI-6][^BS-35] After the rebellion became the [[New Republic]], [[New Republic pilot|New Republic pilots]] served in the [[New Republic Defense Fleet|Defense Fleet]].[^Aftermath-9]
 
 ### Legacy
 
@@ -145,9 +151,9 @@ The Battle of Endor saw the death of many pilots, including [[Green Leader]] Arv
 
 A new class of pilot arose from the service of the Rebel Alliance: the New Republic pilot.
 
-Organizationally, the rebel pilot class of fighter pilot transitioned into the New Republic pilot. As for the pilots themselves, they either continued to serve for a time as New Republic pilots[^Aftermath-9] or retired from service.[^Shattered-Empire-4-27] In the end, the colorful flight suits and symbols of rebel pilots became associated with the concept of freedom itself.[^225-Launch-28] Indeed, following Galactic Civil War, many citizenry would look back on the conflict with nostalgia, while others worried that the lessons of the war had gone unheard to the younger generation. To them, the pilots and heroes of the past were nothing more than figures in a textbook, while pilots of the New Republic enjoyed massive popularity and rejoiced in the peace of their time, without the requirement of sacrifice or hardship.[^Bloodline-26]
+Organizationally, the rebel pilot class of fighter pilot transitioned into the New Republic pilot. As for the pilots themselves, they either continued to serve for a time as New Republic pilots[^Aftermath-9] or retired from service.[^Shattered-Empire-4-37] In the end, the colorful flight suits and symbols of rebel pilots became associated with the concept of freedom itself.[^225-Launch-38] Indeed, following Galactic Civil War, many citizenry would look back on the conflict with nostalgia, while others worried that the lessons of the war had gone unheard to the younger generation. To them, the pilots and heroes of the past were nothing more than figures in a textbook, while pilots of the New Republic enjoyed massive popularity and rejoiced in the peace of their time, without the requirement of sacrifice or hardship.[^Bloodline-36]
 
-In the years after the Galactic Civil War, numerous rebel pilots, as well as numerous former Imperial pilots, were interviewed for the exhibition *[[Star Pilots - A History of Space Combat (exhibition)|Star Pilots: A History of Space Combat]]*, which was set to provide the perspectives of star pilots who fought in the Galactic Civil War. Wedge Antilles was approached to provide a voiceover for the exhibit as he was considered by the organizers to be one of the most famous living pilots from the war. Although he disagreed with that assessment at the time, he agreed to the task and was given [[Datacard|datacards]] of the interviews. However, the exhibition was ultimately cancelled when its funding was pulled, although Antilles kept hold of the datacards.[^StarPilots-29]
+In the years after the Galactic Civil War, numerous rebel pilots, as well as numerous former Imperial pilots, were interviewed for the exhibition *[[Star Pilots - A History of Space Combat (exhibition)|Star Pilots: A History of Space Combat]]*, which was set to provide the perspectives of star pilots who fought in the Galactic Civil War. Wedge Antilles was approached to provide a voiceover for the exhibit as he was considered by the organizers to be one of the most famous living pilots from the war. Although he disagreed with that assessment at the time, he agreed to the task and was given [[Datacard|datacards]] of the interviews. However, the exhibition was ultimately cancelled when its funding was pulled, although Antilles kept hold of the datacards.[^StarPilots-25]
 
 #### The Resistance and beyond
 
@@ -158,9 +164,9 @@ In the years after the Galactic Civil War, numerous rebel pilots, as well as num
 
 Wedge Antilles returned to the fight against authoritarianism by joining the Resistance.
 
-Thirty years after the Galactic Civil War, Wedge Antilles and a number of other former rebel pilots[^Resistance-Reborn-30] would join the [[Resistance]] to [[First Order-Resistance War|fight]] against the [[First Order]]. Upon the rise of the First Order, pilots of the [[Resistance Starfighter Corps]] would borrow the uniforms, codes and tactics of the old Rebellion, led by several veteran Rebel pilots of the Galactic Civil War.[^TVD-31] In taking the iconography of the old rebel pilots, the [[Resistance pilot|Resistance pilots]] knew they were inheriting visual representations of freedom for use against the First Order.[^225-Launch-28] Among the Resistance's ranks included Nien Nunb, the ex-[[Smuggler|smuggler]] turned war hero, along with Gial Ackbar and other celebrated members of [[Alliance High Command]]. Furthermore, the new pilots of the Resistance would all be trained in flight maneuvers named after pilots of the old war, such as the [[Skywalker Swoop]], [[Antilles Intercept]], and [[Porkins Belly Run]], along with utilizing updated X-wing fighters, such as the [[T-70 X-wing starfighter|T-70]].[^TVD-31]
+Thirty years after the Galactic Civil War, Wedge Antilles and a number of other former rebel pilots[^Resistance-Reborn-39] would join the [[Resistance]] to [[First Order-Resistance War|fight]] against the [[First Order]]. Upon the rise of the First Order, pilots of the [[Resistance Starfighter Corps]] would borrow the uniforms, codes and tactics of the old Rebellion, led by several veteran Rebel pilots of the Galactic Civil War.[^TVD-40] In taking the iconography of the old rebel pilots, the [[Resistance pilot|Resistance pilots]] knew they were inheriting visual representations of freedom for use against the First Order.[^225-Launch-38] Among the Resistance's ranks included Nien Nunb, the ex-[[Smuggler|smuggler]] turned war hero, along with Gial Ackbar and other celebrated members of [[Alliance High Command]]. Furthermore, the new pilots of the Resistance would all be trained in flight maneuvers named after pilots of the old war, such as the [[Skywalker Swoop]], [[Antilles Intercept]], and [[Porkins Belly Run]], along with utilizing updated X-wing fighters, such as the [[T-70 X-wing starfighter|T-70]].[^TVD-40]
 
-Following the First Order-Resistance War, Antilles reviewed his old *History of Space Combat* datacards and decided the story of those pilots was still worth telling, with Antilles further accepting that he was a famous voice who had survived the Galactic Civil War and could help to tell its story, as well as the story of the First Order-Resistance War. In his book *[[Star Pilots - A History of Space Combat (book)|Star Pilots: A History of Space Combat]]*, Antilles reflected on his experiences as a rebel pilot and called upon the datacard interviews to share the experiences of his fellow pilots, whom he hoped he was not elevating himself above by being the text's primary author. He dedicated the book to every pilot who had every flown as his [[Wingmate|wingmate]], as well as to Biggs Darklighter and his adoptive son, [[Temmin Wexley]].[^StarPilots-29]
+Following the First Order-Resistance War, Antilles reviewed his old *History of Space Combat* datacards and decided the story of those pilots was still worth telling, with Antilles further accepting that he was a famous voice who had survived the Galactic Civil War and could help to tell its story, as well as the story of the First Order-Resistance War. In his book *[[Star Pilots - A History of Space Combat (book)|Star Pilots: A History of Space Combat]]*, Antilles reflected on his experiences as a rebel pilot and called upon the datacard interviews to share the experiences of his fellow pilots, whom he hoped he was not elevating himself above by being the text's primary author. He dedicated the book to every pilot who had every flown as his [[Wingmate|wingmate]], as well as to Biggs Darklighter and his adoptive son, [[Temmin Wexley]].[^StarPilots-25]
 
 ## Organization
 
@@ -178,11 +184,16 @@ Following the First Order-Resistance War, Antilles reviewed his old *History of 
 
 Rebel pilots rush to their starfighters ahead of the Battle of Yavin.
 
-New Rebel pilots were required to watch *[[The Pilot and the Rebellion]]*, an introductory document and video during recruitment sessions.[^RSOWM-11] Most new rebel pilots were supplied with, at the very least, basic training that taught them how to operate their starfighters. However, that training was usually skipped for Imperial defectors as they already understood the basics of flying. Otherwise, rebel training was haphazard and more often than not dictated by whatever circumstances the pilots in question were working under.[^StarPilots-29]
+New Rebel pilots were required to watch *[[The Pilot and the Rebellion]]*, an introductory document and video during recruitment sessions.[^RSOWM-11] Most new rebel pilots were supplied with, at the very least, basic training that taught them how to operate their starfighters. However, that training was usually skipped for Imperial defectors as they already understood the basics of flying. Otherwise, rebel training was haphazard and more often than not dictated by whatever circumstances the pilots in question were working under.[^StarPilots-25]
 
-Overall, rebel pilots were trained "on the fly" by their superiors, although most new recruits already possessed keen starfighting abilities at least. It was common practice for rebel pilots to be taught and utilize the scatter protocol, which set up a practice of randomly choosing a path through hyperspace after each operation before rendezvousing with the Alliance Fleet in an attempt to evade any possible Imperial pursuit.[^Weapon-32] Some rebel bases functioned not only as combat outposts but doubled as training facilities for new pilots.[^StarPilots-29]
+Overall, rebel pilots were trained "on the fly" by their superiors, although most new recruits already possessed keen starfighting abilities at least. It was common practice for rebel pilots to be taught and utilize the scatter protocol, which set up a practice of randomly choosing a path through hyperspace after each operation before rendezvousing with the Alliance Fleet in an attempt to evade any possible Imperial pursuit.[^Weapon-41] Some rebel bases functioned not only as combat outposts but doubled as training facilities for new pilots.[^StarPilots-25]
 
 ### Equipment
+
+> "*We have more talented pilots than we have spaceworthy birds.*"
+>
+> ―A common saying in the Rebel Alliance
+>
 
 ![Rebel pilots with assorted helmets and different colored flight suits|300](https://static.wikia.nocookie.net/starwars/images/d/d2/Phoenix_Squadron_Pilots_CT.png/revision/latest/scale-to-width-down/800)
 
@@ -191,9 +202,9 @@ Overall, rebel pilots were trained "on the fly" by their superiors, although mos
 
 Rebel pilots with assorted helmets and different colored flight suits
 
-Rebel pilots made use of whatever starships were at their disposal.[^StarPilots-29] They wore [[Color|orange]],[^Episode-IV-1] blue,[^Rogue-One-20] green,[^Wings-15] white,[^Squadrons-19] grey, or red [[Flight suit|flight suits]] with a [[Flak vest|flak vest]] and [[Diagnostech life support unit]] on top.[^Episode-VI-6]
+Rebel pilots made use of whatever starships were at their disposal.[^StarPilots-25] Indeed, a reoccurring problem for the Alliance was that, while it had many talented pilots amongst its ranks, it simply did not have enough starships to accommodate each and every one of them.[^The-Extra-Five-32] They wore [[Color|orange]],[^Episode-IV-1] blue,[^Rogue-One-20] green,[^Wings-15] white,[^Squadrons-19] grey, or red [[Flight suit|flight suits]] with a [[Flak vest|flak vest]] and [[Diagnostech life support unit]] on top.[^Episode-VI-6]
 
-Their [[Flight helmet|flight helmets]] were often decorated with the [[Rebel Alliance starbird|Alliance starbird]] although could be customized with squadron insignia or images of personal significance.[^Episode-VI-6] Typically the [[K-22995 light flight helmet]],[^RO-Visual-Guide-33] these helmets had a number of standard features, such as a retractable polarized visor and localized atmospheric field generator.[^Ultimate-Star-Wars-New-Edition-34]
+Their [[Flight helmet|flight helmets]] were often decorated with the [[Rebel Alliance starbird|Alliance starbird]] although could be customized with squadron insignia or images of personal significance.[^Episode-VI-6] Typically the [[K-22995 light flight helmet]],[^RO-Visual-Guide-42] these helmets had a number of standard features, such as a retractable polarized visor and localized atmospheric field generator.[^Ultimate-Star-Wars-New-Edition-43]
 
 ## Appearances
 
@@ -238,19 +249,28 @@ Their [[Flight helmet|flight helmets]] were often decorated with the [[Rebel All
 [^Squadrons-19]: *[[Star Wars - Squadrons|Star Wars: Squadrons]]*
 [^Rogue-One-20]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
 [^Princess-Leia-1-21]: [[Princess Leia 1|*Princess Leia* 1]]
-[^Star-Wars-52-22]: [[Star Wars (2015) 52|*Star Wars* (2015) 52]]
-[^Aphra-25-23]: [[Doctor Aphra (2016) 25|*Doctor Aphra* (2016) 25]]
-[^Star-Wars-1-24]: [[Star Wars (2020) 1|*Star Wars* (2020) 1]]
-[^BS-25]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron (short story)|Blade Squadron]]" — [[Star Wars Insider 149|*Star Wars Insider* 149]]–[[Star Wars Insider 150|150]]
-[^Bloodline-26]: [[Bloodline (novel)|*Bloodline*]]
-[^Shattered-Empire-4-27]: [[Shattered Empire 4|*Shattered Empire* 4]]
-[^225-Launch-28]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
-[^StarPilots-29]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
-[^Resistance-Reborn-30]: *[[Resistance Reborn]]*
-[^TVD-31]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
-[^Weapon-32]: *[[The Weapon of a Jedi - A Luke Skywalker Adventure|The Weapon of a Jedi: A Luke Skywalker Adventure]]*
-[^RO-Visual-Guide-33]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^Ultimate-Star-Wars-New-Edition-34]: *[[Ultimate Star Wars, New Edition]]* |
+[^BattlesChanged-22]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
+[^Vader-Down-2-23]: [[Darth Vader (2015) 13|*Darth Vader* (2015) 13]]
+[^DV14-24]: [[Darth Vader (2015) 14|*Darth Vader* (2015) 14]]
+[^StarPilots-25]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^SW22-26]: [[Star Wars (2015) 22|*Star Wars* (2015) 22]]
+[^SW25-27]: [[Star Wars (2015) 25|*Star Wars* (2015) 25]]
+[^Star-Wars-49-28]: [[Star Wars (2015) 49|*Star Wars* (2015) 49]]
+[^Star-Wars-50-29]: [[Star Wars (2015) 50|*Star Wars* (2015) 50]]
+[^Star-Wars-52-30]: [[Star Wars (2015) 52|*Star Wars* (2015) 52]]
+[^Star-Wars-55-31]: [[Star Wars (2015) 55|*Star Wars* (2015) 55]]
+[^The-Extra-Five-32]: "[[The Extra Five Percent]]" — *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
+[^Aphra-25-33]: [[Doctor Aphra (2016) 25|*Doctor Aphra* (2016) 25]]
+[^Star-Wars-1-34]: [[Star Wars (2020) 1|*Star Wars* (2020) 1]]
+[^BS-35]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blade Squadron (short story)|Blade Squadron]]" — [[Star Wars Insider 149|*Star Wars Insider* 149]]–[[Star Wars Insider 150|150]]
+[^Bloodline-36]: [[Bloodline (novel)|*Bloodline*]]
+[^Shattered-Empire-4-37]: [[Shattered Empire 4|*Shattered Empire* 4]]
+[^225-Launch-38]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Launchpad]]" — [[Star Wars Insider 225|*Star Wars Insider* 225]]
+[^Resistance-Reborn-39]: *[[Resistance Reborn]]*
+[^TVD-40]: *[[Star Wars - The Force Awakens - The Visual Dictionary|Star Wars: The Force Awakens: The Visual Dictionary]]*
+[^Weapon-41]: *[[The Weapon of a Jedi - A Luke Skywalker Adventure|The Weapon of a Jedi: A Luke Skywalker Adventure]]*
+[^RO-Visual-Guide-42]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
+[^Ultimate-Star-Wars-New-Edition-43]: *[[Ultimate Star Wars, New Edition]]* |
 | --- |
 
 In other languages

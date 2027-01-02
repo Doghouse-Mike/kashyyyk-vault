@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (41)
+## Pages in this category (40)
 
 - [[Category - ArchiveAccess usages with archivetoday links|Category:ArchiveAccess usages with archivetoday links]]
 - [[Category - Articles with - Canon|Category:Articles with /Canon]]
@@ -38,7 +38,6 @@ In other languages
 - [[Category - Legends subpages for Legends articles|Category:Legends subpages for Legends articles]]
 - [[Category - Media that should be listed in Appearances|Category:Media that should be listed in Appearances]]
 - [[Category - Media with multiple publication dates|Category:Media with multiple publication dates]]
-- [[Category - MediaCat uses with mismatched category and article names - IU|Category:MediaCat uses with mismatched category and article names/IU]]
 - [[Category - Noindexed pages|Category:Noindexed pages]]
 - [[Category - Pages containing omitted template arguments|Category:Pages containing omitted template arguments]]
 - [[Category - Pages using DynamicPageList3 parser function|Category:Pages using DynamicPageList3 parser function]]

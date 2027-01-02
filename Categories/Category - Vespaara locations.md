@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (69)
+## Pages in this category (70)
 
 - [[Athlethe's spa]]
 - [[Back alley pawn shop]]
@@ -83,6 +83,7 @@ In other languages
 - [[Stone Needle Skyhopper Garage]]
 - [[Sunber Containers]]
 - [[Swooper's Rest]]
+- [[The Orphanage]]
 - [[The Restraining Bolt]]
 - [[The Sand Dunes]]
 - [[Training Ground]]

@@ -1,8 +1,8 @@
 ---
 title: "Architect's Scepter"
 source: "https://starwars.fandom.com/wiki/Architect's_Scepter"
-revision: 15698514
-archived: 2026-12-02
+revision: 15920025
+archived: 2027-01-02
 categories:
   - "[[Category - Artifacts]]"
   - "[[Category - Canon articles]]"
@@ -52,11 +52,11 @@ By [[3 ABY]],[^OutlawsDate-2] [[Stinger Tash]], the leader of the [[Rokana Raide
 
 After the pair made their escape, they later traveled to the hideout where Vess was able to recover the hilt section from [[R5-P8]], an [[Astromech droid|astromech droid]] that Ohnaka had left behind to look after the hideout when the rest of the gang abandoned it. Posing as a raider who had captured Ohnaka, Vess returned to the tomb in a stolen [[Cutlass (R93 refractor)|raider ship]]. The pair eventually made it into burial chamber of the tomb along with a group of the raiders which included Tash. After threatening to smash the hilt if the raiders didn't work out a deal with him, Ohnaka suggested the crew vote on the matter. Vess, still disguised as a raider, proceeded to try and persuade the raiders to abandon Tash and elect Ohnaka as the [[Captain|captain]] of the raiders.[^Outlaws-1]
 
-After succeeding in convincing enough of the crew, Ohnaka combined the two sections of the scepter, which began to glow and activated a number of [[Khepi guardian droid|Khepi guardian droids]] around the tomb. After dropping the scepter, Tash picked it up and tired to command the [[Droid|droids]], but they did not heed her commands and struck her down.[^Outlaws-1]
+After succeeding in convincing enough of the crew, Ohnaka combined the two sections of the scepter, which began to glow and activated a number of [[Khepi guardian droid|Khepi guardian droids]] around the tomb. After dropping the scepter, Tash picked it up and tried to command the [[Droid|droids]], but they did not heed her commands and struck her down.[^Outlaws-1]
 
 Assumption ends here.
 
-The scepter was left in the tomb as Vess, Ohnaka and the raiders abandoned the tomb.[^Outlaws-1]
+The scepter was left in the tomb as Vess, Ohnaka, and the raiders abandoned the tomb.[^Outlaws-1]
 
 ## Behind the scenes
 

@@ -3,8 +3,8 @@ title: "Star Wars: Complete Locations, New Edition"
 aliases:
   - "Star Wars: Complete Locations, New Edition"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition"
-revision: 15913839
-archived: 2026-12-31
+revision: 15919689
+archived: 2027-01-02
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -21,7 +21,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Author(s) | • [[Simon Beecroft]][^DK-1]<br>• [[Kerrie Dougherty]][^DK-1]<br>• [[Jason Fry]][^DK-1]<br>• [[James Luceno]][^DK-1]<br>• [[Kristin Lund]][^DK-1]<br>• [[Emily Shkoukani]][^DK-1] |
-> | Illustrator(s) | • [[Richard Chasemore]][^DK-1]<br>• Maxim Degtyarev[^DK-1]<br>• [[Hans Jenssen]][^DK-1]<br>• [[Sofian Moumene]][^DK-1]<br>• [[John R. Mullaney\|John Mullaney]][^DK-1]<br>• [[Kemp Remillard]][^DK-1] |
+> | Illustrator(s) | • [[Richard Chasemore]][^DK-1]<br>• Maxim Degtyarev[^DK-1]<br>• [[Hans Jenssen]][^DK-1]<br>• [[Sofian Moumene]][^DK-1]<br>• [[John R. Mullaney]][^DK-1]<br>• [[Kemp Remillard]][^DK-1] |
 > | **Publication information** | |
 > | Publisher | [[Dorling Kindersley\|DK Publishing]][^DK-1] |
 > | Release date | • [[March 6]], [[2025]] (UK)[^DK-UK-2]<br>• [[March 11]], 2025 (US)[^DK-1] |

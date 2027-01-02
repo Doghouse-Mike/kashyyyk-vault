@@ -1,8 +1,8 @@
 ---
 title: "Gallion"
 source: "https://starwars.fandom.com/wiki/Gallion"
-revision: 15103209
-archived: 2026-12-02
+revision: 15919503
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

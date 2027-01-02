@@ -3,8 +3,8 @@ title: "Rey's lightsaber"
 aliases:
   - "Rey Skywalker's lightsaber"
 source: "https://starwars.fandom.com/wiki/Rey's_lightsaber"
-revision: 15717410
-archived: 2026-12-03
+revision: 15914340
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Yellow lightsabers]]"

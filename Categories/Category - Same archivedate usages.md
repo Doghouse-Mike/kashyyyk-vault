@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (39)
+## Pages in this category (38)
 
 - [[Category - Acme usages with the same archivedate value|Category:Acme usages with the same archivedate value]]
 - [[Category - Amazon usages with the same archivedate value|Category:Amazon usages with the same archivedate value]]
@@ -52,7 +52,6 @@ In other languages
 - [[Category - SWArchive usages with the same archivedate value|Category:SWArchive usages with the same archivedate value]]
 - [[Category - SWMusicWeb usages with the same archivedate value|Category:SWMusicWeb usages with the same archivedate value]]
 - [[Category - SWU usages with the same archivedate value|Category:SWU usages with the same archivedate value]]
-- [[Category - Target usages with the same archivedate value|Category:Target usages with the same archivedate value]]
 - [[Category - Topps usages with the same archivedate value|Category:Topps usages with the same archivedate value]]
 - [[Category - TORweb usages with the same archivedate value|Category:TORweb usages with the same archivedate value]]
 - [[Category - Twitter usages with the same archivedate value|Category:Twitter usages with the same archivedate value]]

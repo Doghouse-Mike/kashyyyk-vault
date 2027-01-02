@@ -1,8 +1,8 @@
 ---
 title: "Fostin"
 source: "https://starwars.fandom.com/wiki/Fostin"
-revision: 15118909
-archived: 2026-12-02
+revision: 15919500
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

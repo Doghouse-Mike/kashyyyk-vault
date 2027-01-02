@@ -1,8 +1,8 @@
 ---
 title: "Unidentified WED-15 Treadwell (Lars homestead)"
 source: "https://starwars.fandom.com/wiki/Unidentified_WED-15_Treadwell_(Lars_homestead)"
-revision: 15912847
-archived: 2026-12-31
+revision: 15919903
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - WED-15 Treadwell droids]]"
@@ -42,6 +42,11 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Lars family - Legends\|Lars family]][^DB-1] |
 
+> "*I'm telling you straight off, I don't want any junkers, rebuilts, or scrap-heap candidates. I've already got a Treadwell... don't need another.*"
+>
+> ―[[Owen Lars - Legends|Owen Lars]] to [[Nebit]], referring to his Treadwell droid
+>
+
 A **WED-15 Treadwell** [[Maintenance droid - Legends|repair droid]], produced by the [[Cybot Galactica - Legends|Cybot Galactica]] company, worked for [[Moisture farmer - Legends|moisture farmer]] [[Owen Lars - Legends|Owen Lars]] on the [[Planet - Legends|planet]] [[Tatooine - Legends|Tatooine]] during the [[Galactic Civil War - Legends|Galactic Civil War]]. A [[Class five droid - Legends|fifth-degree]] [[Droid - Legends|droid]], the Treadwell sometimes misidentified the noise of [[Sandfly - Legends|sand flies]] for malfunctioning equipment and followed them.
 
 ## Biography
@@ -50,7 +55,7 @@ A [[WED-15 Treadwell droid - Legends|WED-15 Treadwell]] [[Maintenance droid - Le
 
 ## Characteristics
 
-As a [[Class five droid - Legends|fifth-degree]] droid,[^TEGTTD-2] the Treadwell had only limited intelligence. Sometimes, it followed [[Sandfly - Legends|sand flies]], misidentifying their noise as that of a malfunctioning piece of equipment.[^locations-4] [[Color - Legends|Colored]] blue, the droid was a typical Treadwell repair unit, possessing two rows of ten treaded [[Wheel|wheels]] on its base. The droid's binocular [[Photoreceptor - Legends|photoreceptors]] were black and were mounted on a long, telescopic stalk, which also held its manipulator [[Limb - Legends|arms]].[^DB-1]
+As a [[Class five droid - Legends|fifth-degree]] droid,[^TEGTTD-2] the Treadwell had only limited intelligence. Sometimes, it followed [[Sandfly - Legends|sand flies]], misidentifying their noise as that of a malfunctioning piece of equipment.[^locations-5] [[Color - Legends|Colored]] blue, the droid was a typical Treadwell repair unit, possessing two rows of ten treaded [[Wheel|wheels]] on its base. The droid's binocular [[Photoreceptor - Legends|photoreceptors]] were black and were mounted on a long, telescopic stalk, which also held its manipulator [[Limb - Legends|arms]].[^DB-1]
 
 ## Behind the scenes
 
@@ -61,17 +66,17 @@ As a [[Class five droid - Legends|fifth-degree]] droid,[^TEGTTD-2] the Treadwell
 
 John Barry's production sketch of a Treadwell droid
 
-The model used for the as-yet unnamed WED-15 Treadwell was designed in [[1975]] by production designer [[John Barry]] for use in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^making-5] The same droid model was also used for the droids [[WED-15-I662]] and [[WED-15-77 - Legends|WED-15-77]] during the filming of the movie.[^DB-1] Barry's notes showed that the prop had one functioning arm and housed a radio controller in its treadwell base so that it could be controlled by off-screen crew members. Barry's sketch indicated that the model stood between four feet and four feet, six inches tall. Scenes featuring the droid were shot on location in [[Tunisia]] in [[March]] [[1976]].[^making-5]
+The model used for the as-yet unnamed WED-15 Treadwell was designed in [[1975]] by production designer [[John Barry]] for use in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^making-6] The same droid model was also used for the droids [[WED-15-I662]] and [[WED-15-77 - Legends|WED-15-77]] during the filming of the movie.[^DB-1] Barry's notes showed that the prop had one functioning arm and housed a radio controller in its treadwell base so that it could be controlled by off-screen crew members. Barry's sketch indicated that the model stood between four feet and four feet, six inches tall. Scenes featuring the droid were shot on location in [[Tunisia]] in [[March]] [[1976]].[^making-6]
 
-The Treadwell droid first appeared in *Star Wars Episode IV: A New Hope*, written and directed by [[George Lucas]] and released on [[May 25]], [[1977]]. [[Dorling Kindersley]]'s *[[Inside the Worlds of Star Wars Trilogy]]* incorrectly identified this droid as "[[WED 15 Septoid 2]],"[^locations-4] which is another type of Treadwell droid.[^VD-6]
+The Treadwell droid first appeared in *Star Wars Episode IV: A New Hope*, written and directed by [[George Lucas]] and released on [[May 25]], [[1977]]. [[Dorling Kindersley]]'s *[[Inside the Worlds of Star Wars Trilogy]]* incorrectly identified this droid as "[[WED 15 Septoid 2]],"[^locations-5] which is another type of Treadwell droid.[^VD-7]
 
-The meltdown of WED-15-77, a Treadwell similar to this droid, is depicted in a [[Content cut from Star Wars|deleted scene]] occurring before the appearance of the unidentified Treadwell in the film.[^DB-1] In the film's [[Star Wars (radio)|radio adaptation]], the same scene implies that WED-15-77 has malfunctioned but not melted down completely. Owen Lars then tells [[Jawa - Legends|Jawa]] traders in a later scene that "I've already got a Treadwell... don't need [[WED-15-ST68 - Legends|another]]." This suggests that the unidentified droid was intended to be WED-15-77[^radio-drama-7] and not another droid of the same line. However, the [[StarWars.com]] [[Databank (original)|Databank]] states that WED-15-77's meltdown was final and the two droids are separate characters; therefore, Owen's remark must be referring to this unidentified Treadwell droid.[^DB-1]
+The meltdown of WED-15-77, a Treadwell similar to this droid, is depicted in a [[Content cut from Star Wars|deleted scene]] occurring before the appearance of the unidentified Treadwell in the film.[^DB-1] In the film's [[Star Wars (radio)|radio adaptation]], the same scene implies that WED-15-77 has malfunctioned but not melted down completely. Owen Lars then tells [[Jawa - Legends|Jawa]] traders in a later scene that "I've already got a Treadwell... don't need [[WED-15-ST68 - Legends|another]]." This suggests that the unidentified droid was intended to be WED-15-77[^radio-drama-8] and not another droid of the same line. However, the [[StarWars.com]] [[Databank (original)|Databank]] states that WED-15-77's meltdown was final and the two droids are separate characters, [[Retroactive continuity|retroactively]] establishing that Owen's remark must refer to this unidentified Treadwell droid.[^DB-1]
 
 ## Appearances
 
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (First appearance)
 - *[[Star Wars - Tell-A-Story Sticker Book|Star Wars: Tell-A-Story Sticker Book]]*
-- [[Star Wars (radio)|*Star Wars* radio drama]] — "[[While Giants Mark Time]]" (Mentioned only)
+- [[Star Wars (radio)|*Star Wars* radio drama]] — "[[While Giants Mark Time]]" (Mentioned only) ([[Retroactive continuity|Retcon]])
 
 ## Sources
 
@@ -93,7 +98,8 @@ The meltdown of WED-15-77, a Treadwell similar to this droid, is depicted in a [
 [^DB-1]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [WED Treadwell droid](https://web.archive.org/web/20110723192902/http://starwars.com/databank/droid/wedtreadwell/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/droid/wedtreadwell/index.html) is defunct)
 [^TEGTTD-2]: *[[The New Essential Guide to Droids]]*
 [^ANH-3]: [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]]
-[^locations-4]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
-[^making-5]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
-[^VD-6]: *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
-[^radio-drama-7]: [[Star Wars (radio)|*Star Wars* radio drama]], ep. 4
+[^Giants-4]: [[Star Wars (radio)|*Star Wars* radio drama]] — "[[While Giants Mark Time]]"
+[^locations-5]: [[Star Wars - Complete Locations (2005)|*Star Wars: Complete Locations*]]
+[^making-6]: *[[The Making of Star Wars - The Definitive Story Behind the Original Film|The Making of Star Wars: The Definitive Story Behind the Original Film]]*
+[^VD-7]: *[[Star Wars - The Complete Visual Dictionary|Star Wars: The Complete Visual Dictionary]]*
+[^radio-drama-8]: [[Star Wars (radio)|*Star Wars* radio drama]], ep. 4

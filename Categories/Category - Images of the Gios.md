@@ -3,8 +3,8 @@ title: "Category:Images of the Gios"
 aliases:
   - "Category:Images of the Gios"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_the_Gios"
-revision: 14542880
-archived: 2026-12-22
+revision: 15915648
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

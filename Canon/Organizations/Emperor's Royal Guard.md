@@ -13,8 +13,8 @@ aliases:
   - "Royal Guards"
   - "Royal guards"
 source: "https://starwars.fandom.com/wiki/Emperor's_Royal_Guard"
-revision: 15907081
-archived: 2026-12-25
+revision: 15914467
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic military specializations]]"
@@ -58,9 +58,9 @@ tags:
 > ―Korin Pers, to Lando Calrissian
 >
 
-The **Emperor's Royal Guard**, also named the **Imperial Royal Guard** and **Imperial Guard**, alternatively identified as the **Crimson Guard**, and known under the [[Galactic Republic]] as the **Red Guard**, were the personal [[Bodyguard|bodyguards]] of [[Galactic Emperor]] [[Darth Sidious]]. In addition to strict requirements of size, strength, intelligence, and loyalty, only the most skilled [[Soldier|soldiers]] in the [[Imperial Military]] qualified for duty in the Royal Guard. The Imperial Royal Guard were also occasionally assigned to provide protection to the [[Emperor's Fist]], [[Anakin Skywalker|Darth Vader]], and prominent members of the [[Imperial Ruling Council]], such as [[Grand Vizier]] [[Mas Amedda]].
+The **Emperor's Royal Guard**, also named the **Imperial Royal Guard** and **Imperial Guard**, alternatively identified as the **Crimson Guard**, and known under the [[Galactic Republic]] as the **Red Guard**, were the personal [[Bodyguard|bodyguards]] to the [[Galactic Emperor]]. In addition to strict requirements of size, strength, intelligence, and loyalty, only the most skilled [[Soldier|soldiers]] in the [[Imperial Military]] qualified for duty in the Royal Guard. The Imperial Royal Guard were also occasionally assigned to provide protection to the [[Emperor's Fist]], [[Anakin Skywalker|Darth Vader]], and prominent members of the [[Imperial Ruling Council]], such as [[Grand Vizier]] [[Mas Amedda]].
 
-The origins of the crimson-clad Royal Guard dated back to the [[Time|time]] of the [[Separatist Crisis]], when the [[Sith Lord]], in his public guise as [[Supreme Chancellor]] Sheev Palpatine, crafted an order of protectors, named the Red Guard, for the [[Office of the Chancellor]], that stood apart from the cerulean-clad [[Senate Guard]] during the Galactic Republic's [[Republic Era|twilight]]. Over the course of the [[Clone Wars]], the Red Guard gradually supplanted the [[Galactic Senate|Senate]] Guard and its elite sub-unit, the [[Senate Commando|Senate Commandos]], as the chancellor's bodyguards. By the end of the [[Cloning|Clone]] Wars, Darth Sidious [[Proclamation of the New Order|proclaimed]] himself Emperor of the [[Galactic Empire]]. As a result, Senate Guards were completely phased out of service and replaced by the chancellor's Red Guards, who were henceforth known as the Royal Guard.
+The origins of the crimson-clad Royal Guard dated back to the [[Time|time]] of the [[Separatist Crisis]], when the [[Sith Lord]] [[Darth Sidious]], in his public guise as [[Supreme Chancellor]] Sheev Palpatine, crafted an order of protectors, named the Red Guard, for the [[Office of the Chancellor]], that stood apart from the cerulean-clad [[Senate Guard]] during the Galactic Republic's [[Republic Era|twilight]]. Over the course of the [[Clone Wars]], the Red Guard gradually supplanted the [[Galactic Senate|Senate]] Guard and its elite sub-unit, the [[Senate Commando|Senate Commandos]], as the chancellor's bodyguards. By the end of the [[Cloning|Clone]] Wars, Darth Sidious [[Proclamation of the New Order|proclaimed]] himself Emperor of the [[Galactic Empire]]. As a result, Senate Guards were completely phased out of service and replaced by the chancellor's Red Guards, who were henceforth known as the Royal Guard.
 
 Darth Sidious sealed himself away from the populace throughout his [[Imperial Era|reign]]. On the rare occasions of his public appearances, he was always accompanied by members of the Royal Guard. In the [[Standard decade|decades]] that followed Sidious' [[Death|death]] and the subsequent fall of the Empire at the [[Battle of Jakku]], a new order of protectors arose, the [[Praetorian Guard]] who wore ornate crimson armor, wielded an array of [[Melee weapon|melee weapons]], and specialized in [[Unarmed combat|martial arts]], such as [[Teräs Käsi]]. Likewise, the reborn Darth Sidious revived his employment of crimson-clad guardsmen through the [[Sovereign Protector|Sovereign Protectors]], selected from the finest [[Sith trooper|Sith troopers]] the [[Sith Eternal]] had readied.
 

@@ -3,8 +3,8 @@ title: "Category:Images of vibroblades"
 aliases:
   - "Category:Images of vibroblades"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_vibroblades"
-revision: 13747940
-archived: 2026-12-22
+revision: 15918228
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

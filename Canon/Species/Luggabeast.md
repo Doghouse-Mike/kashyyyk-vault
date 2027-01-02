@@ -1,8 +1,8 @@
 ---
 title: "Luggabeast"
 source: "https://starwars.fandom.com/wiki/Luggabeast"
-revision: 15816158
-archived: 2026-12-02
+revision: 15919269
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Jakku]]"
@@ -94,6 +94,7 @@ Luggabeasts were first revealed in an article published by [[Entertainment Weekl
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure - Galactic Missions|LEGO Star Wars: Build Your Own Adventure: Galactic Missions]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [Behind the Bricks: Our Favorite Easter Eggs from *LEGO Star Wars: Rebuild the Galaxy*](https://www.starwars.com/news/lego-star-wars-rebuild-the-galaxy-easter-eggs) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240923142311/https://www.starwars.com/news/lego-star-wars-rebuild-the-galaxy-easter-eggs))

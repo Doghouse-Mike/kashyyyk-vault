@@ -3,8 +3,8 @@ title: "PDW-50 Ionic Tingler"
 aliases:
   - "PDW-50 personal weapon"
 source: "https://starwars.fandom.com/wiki/PDW-50_Ionic_Tingler"
-revision: 14978725
-archived: 2026-12-02
+revision: 15914716
+archived: 2027-01-02
 categories:
   - "[[Category - Aeramaxis Technologies products]]"
   - "[[Category - Ion weaponry]]"

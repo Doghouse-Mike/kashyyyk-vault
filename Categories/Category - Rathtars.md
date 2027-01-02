@@ -21,5 +21,5 @@ In other languages
 
 ## Pages in this category (2)
 
-- [[Bubbles]]
+- [[Bubbles (rathtar)]]
 - [[Dorae's rathtar]]

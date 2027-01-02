@@ -3,8 +3,8 @@ title: "Port master's walking cane"
 aliases:
   - "Tion Medon's staff"
 source: "https://starwars.fandom.com/wiki/Port_master's_walking_cane"
-revision: 15909242
-archived: 2026-12-25
+revision: 15917057
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Staffs]]"

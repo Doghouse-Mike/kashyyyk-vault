@@ -3,8 +3,8 @@ title: "Galaxy of Fear: The Hunger"
 aliases:
   - "Galaxy of Fear: The Hunger"
 source: "https://starwars.fandom.com/wiki/Galaxy_of_Fear:_The_Hunger"
-revision: 15691726
-archived: 2026-12-02
+revision: 15915159
+archived: 2027-01-02
 categories:
   - "[[Category - 1998 releases]]"
   - "[[Category - Legends media]]"
@@ -90,7 +90,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blood - Legends\|Blood]] - [[Cannibalism]] - [[Galactic Credit Standard - Legends\|Credit]] (Mentioned only) - [[Gimer stick - Legends\|Gimer stick]] - [[Gnarltree - Legends\|Gnarltree]] - [[Hyperspace - Legends\|Hyperspace]] - [[Meat flower]] (First appearance) - [[Plasma - Legends\|Plasma]] - [[Promise ring]] (First appearance) - [[Silver - Legends\|Silver]] - [[Spaceport - Legends\|Spaceport]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]] - [[Viewport - Legends\|Viewport]] - [[Viewscreen - Legends\|Viewscreen]] - [[Water - Legends\|Water]] |
+| - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blood - Legends\|Blood]] - [[Cannibalism]] - [[Galactic Credit Standard - Legends\|Credit]] (Mentioned only) - [[Gimer stick - Legends\|Gimer stick]] - [[Gnarltree - Legends\|Gnarltree]] - [[Hyperspace - Legends\|Hyperspace]] - [[Meat flower]] (First appearance) - [[Plasma - Legends\|Plasma]] - [[Promise ring]] (First appearance) - [[Silver - Legends\|Silver]] - [[Spaceport - Legends\|Spaceport]] - [[The Force - Legends\|The Force]]   - [[Dark side of the Force - Legends\|Dark side of the Force]]   - [[Force sense - Legends\|Force sense]]   - [[Telekinesis - Legends\|Telekinesis]] - [[Viewport - Legends\|Viewport]] - [[Viewscreen - Legends\|Viewscreen]] - [[Water - Legends\|Water]] |
 | --- |
 
 ## Notes and references

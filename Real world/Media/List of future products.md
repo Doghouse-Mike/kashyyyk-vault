@@ -3,8 +3,8 @@ title: "List of future products"
 aliases:
   - "Release Dates"
 source: "https://starwars.fandom.com/wiki/List_of_future_products"
-revision: 15910473
-archived: 2026-12-27
+revision: 15915600
+archived: 2027-01-02
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -17,16 +17,15 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 
 | Date | Type | Title |
 | --- | --- | --- |
-| 2026-XX-XX | Activity Book | *[[LEGO Star Wars - The Greatest Jedi\|LEGO Star Wars: The Greatest Jedi]]* |
 | 2027-01-05 | Audiobook | [[Star Wars 5-Minute Stories (audiobook)\|*Star Wars 5-Minute Stories* audiobook]] |
 | 2027-01-05 | Book Collection | *[[Five Rebel Adventures - Step Into Reading Collection\|Five Rebel Adventures: Step Into Reading Collection]]* |
 | 2027-01-05 | Activity Book | *[[Star Wars - Knits for Younglings\|Star Wars: Knits for Younglings]]* |
 | 2027-01-13 | Comic Series | *[[Star Wars - Marvel - Hope Assembles\|Star Wars/Marvel: Hope Assembles]]* |
-| 2027-01-13 | Comic Book | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] |
 | 2027-01-19 | TPB | *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1\|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]* |
 | 2027-01-19 | Book | *[[Star Wars - Beware Maul!\|Star Wars: Beware Maul!]]* |
 | 2027-01-20 | TV Season | [[Ahsoka Season 2\|*Ahsoka Season* 2]] |
 | 2027-01-20 | Comic Series | *[[Star Wars - Ahsoka — Escape from Thrawn\|Star Wars: Ahsoka — Escape from Thrawn]]* |
+| 2027-01-20 | Comic Book | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] |
 | 2027-01-20 | Comic Book | [[Ahsoka — Escape from Thrawn 1\|*Ahsoka — Escape from Thrawn* 1]] |
 | 2027-01-26 | TPB | [[Star Wars - Galaxy's Edge – Echoes of the Empire (trade paperback)\|*Star Wars: Galaxy's Edge – Echoes of the Empire* trade paperback]] |
 | 2027-01-26 | TPB | [[Star Wars - Skywalker Strikes (compact edition)\|*Star Wars: Skywalker Strikes* compact edition trade paperback]] |
@@ -108,7 +107,7 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 
 | Type | Title |
 | --- | --- |
-| Video Game | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic – Remake]]* |
+| Video Game | *[[Star Wars - Knights of the Old Republic Remake\|Star Wars: Knights of the Old Republic Remake]]* |
 | Comic Book | [[Star Wars - Marvel - Hope Assembles 6\|*Star Wars/Marvel: Hope Assembles* 6]] |
 | Video Game | *[[Star Wars - Fate of the Old Republic\|Star Wars: Fate of the Old Republic]]* |
 | Graphic Novel | [[Path of the Lightsaber, Vol. 2\|*Path of the Lightsaber*, Vol. 2]] |
@@ -134,14 +133,14 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 
 | Date | Type | Title |
 | --- | --- | --- |
-| 2026-12-31 | Unknown | *LEGO Star Wars* 146 |
-| 2026-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — The Negotiations Will Be Short Squad Pack |
 | 2027-01-08 | Series | *Star Wars: The Droids You're Looking For* |
 | 2027-01-08 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — B1 Battle Droids Upgrades Expansion |
 | 2027-01-29 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — [[BARC Speeder Unit Expansion]] |
 | 2027-02-05 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — T-65 X-Wing Fighter Unit Expansion |
 | 2027-02-05 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — TIE/LN Fighter Unit Expansion |
 | 2027-02-05 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — V-Wing Fighter Unit Expansion |
+| 2027-02-12 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — Fang Fighter Unit Expansion |
+| 2027-02-19 | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — Vulture Droid Unit Expansion |
 | 2027-03-30 | Collection | *Star Wars Wookiee Cookies Cookbook: The Complete Collection* |
 | 2027-04-06 | Reference Work | *Star Wars Stickers* |
 | 2027-04-06 | Unknown | *LEGO Star Wars: The Epic Duel* |
@@ -155,10 +154,9 @@ The following is a list of future *[[Star Wars]]* products that are yet to be pu
 | 2027-08-24 | Reference Work | *Star Wars: Darth Vader's Destiny: Squishy Sound Book* |
 | 2027-08-XX | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *Icons 2028 Edition* |
 | 2027-09-21 | Reference Work | *Star Wars: Celebrating 50 Years of A Galaxy Far, Far Away....* |
-| 2027-10-XX | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *Galaxy at War* |
+| 2027-10-XX | Card Set | [[Star Wars - Unlimited\|*Star Wars*: Unlimited]] — *[[Galaxy at War]]* |
 | 2027-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — I Will Finish What You Started Squad Pack |
 | 2027-XX-XX | Miniatures | *[[Star Wars - Shatterpoint\|Star Wars: Shatterpoint]]* — On My Command Squad Pack |
-| 2027-XX-XX | Miniatures | ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Legion\|Star Wars: Legion]]* (New Edition) — T-65 X-wing Fighter Unit Expansion |
 | 2028-02-22 | Audiobook | *Reign of the Empire: From the Ashes* audiobook |
 
 ## See also

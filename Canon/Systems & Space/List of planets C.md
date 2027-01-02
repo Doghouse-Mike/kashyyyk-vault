@@ -1,8 +1,8 @@
 ---
 title: "List of planets C"
 source: "https://starwars.fandom.com/wiki/List_of_planets_C"
-revision: 15685047
-archived: 2026-12-02
+revision: 15919674
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lists of planets]]"
@@ -120,7 +120,7 @@ tags:
 [^Meet-the-Jedi-16]: [Inside *Star Wars: The High Republic*: Meet the Jedi Knights and Masters](https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-jedi-knights-and-masters) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200403015540/https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-jedi-knights-and-masters))
 [^AVG-17]: *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*
 [^AOR-BF-18]: [[Age of Rebellion - Boba Fett 1|*Age of Rebellion - Boba Fett* 1]]
-[^Complete-Vehicles-19]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*
+[^Complete-Vehicles-19]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Super-Graphic-20]: *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]*
 [^Geektionary-21]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 [^PoNR-22]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Point of No Return (The Clone Wars)|Point of No Return]]"
@@ -166,7 +166,7 @@ tags:
 [^Tales-of-Enlightenment-New-Prospects-62]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Tales of Enlightenment - New Prospects|Tales of Enlightenment: New Prospects]]" — [[Star Wars Insider 213|*Star Wars Insider* 213]]–[[Star Wars Insider 214|214]]
 [^The-High-Republic-2023-8-63]: [[The High Republic (2023) 8|*The High Republic* (2023) 8]]
 [^Fallen-Star-64]: *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]*
-[^A-Crash-of-Fate-65]: *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]*
+[^A-Crash-of-Fate-65]: *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]*
 [^Chibbier-Coordinates-66]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]* places Chibbier in what [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] identifies as grid square I-17 of the [[Standard Galactic Grid]].
 [^Cholganna-Coordinates-67]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]* places Cholganna in what [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] identifies as grid square T-5 of the [[Standard Galactic Grid]].
 [^Queen-s-Peril-68]: *[[Queen's Peril]]*

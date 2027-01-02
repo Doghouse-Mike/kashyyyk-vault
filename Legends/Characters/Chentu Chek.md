@@ -1,10 +1,10 @@
 ---
 title: "Chentu Chek"
 source: "https://starwars.fandom.com/wiki/Chentu_Chek"
-revision: 15911769
-archived: 2026-12-29
+revision: 15919996
+archived: 2027-01-02
 categories:
-  - "[[Category - Bounty Hunters' Guild bounty hunters]]"
+  - "[[Category - Bounty hunters]]"
   - "[[Category - Humans]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"

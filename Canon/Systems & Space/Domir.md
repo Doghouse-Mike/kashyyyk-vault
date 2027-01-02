@@ -1,8 +1,8 @@
 ---
 title: "Domir"
 source: "https://starwars.fandom.com/wiki/Domir"
-revision: 15707797
-archived: 2026-12-02
+revision: 15919540
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dathomir system locations]]"
@@ -39,7 +39,7 @@ tags:
 
 The sun of Dathomir first appeared in "[[Revenge (episode)|Revenge]],"[^Revenge-4] the twenty-second episode in the [[The Clone Wars - Season Four|fourth season]] of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* animated television series, which first aired on [[March 14]], [[2012]].[^TCWEG-5]
 
-In the new *[[Star Wars]]* [[Canon|canon]], the sun's name was revealed in the [[Star Wars - Build the Millennium Falcon 49|fourty-ninth issue]] of the *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* magazine, published by [[De Agostini]] on [[December 9]], [[2015]].[^BMF-49-1] In *[[Star Wars Legends]]* the sun's name was first revealed in
+In the new *[[Star Wars]]* [[Canon|canon]], the sun's name was revealed in the [[Star Wars - Build the Millennium Falcon 49|fourty-ninth issue]] of the *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* magazine, published by [[DeAgostini]] on [[December 9]], [[2015]].[^BMF-49-1] In *[[Star Wars Legends]]* the sun's name was first revealed in
 *[[Geonosis and the Outer Rim Worlds]]*, a sourcebook for the *[[Star Wars Roleplaying Game]]* published by [[Wizards of the Coast]] on [[March 24]], [[2004]].[^GatORW-6]
 
 ## Appearances
@@ -54,8 +54,7 @@ In the new *[[Star Wars]]* [[Canon|canon]], the sun's name was revealed in the [
 ## Sources
 
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide)) (Picture only)
-
-   [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct) (Indirect mention only)
+- [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct) (Indirect mention only)
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]* (Indirect mention only)
 - [[Star Wars - Build the Millennium Falcon 49|*Star Wars: Build the Millennium Falcon* 49]] [[Guide to the Galaxy|Guide to the Galaxy: Visiting Dathomir]] (First identified as Domir)
 - [[Star Wars - Build the Millennium Falcon 59|*Star Wars: Build the Millennium Falcon* 59]] [[Guide to the Galaxy|Guide to the Galaxy: Denizens of Dathomir]]

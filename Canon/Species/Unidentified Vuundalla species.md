@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Vuundalla species"
 source: "https://starwars.fandom.com/wiki/Unidentified_Vuundalla_species"
-revision: 15821852
-archived: 2026-12-03
+revision: 15919808
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"

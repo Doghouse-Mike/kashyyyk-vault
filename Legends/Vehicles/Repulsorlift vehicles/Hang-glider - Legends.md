@@ -7,8 +7,8 @@ aliases:
   - "Hang glider"
   - "Skin glider"
 source: "https://starwars.fandom.com/wiki/Hang-glider/Legends"
-revision: 15769335
-archived: 2026-12-02
+revision: 15916244
+archived: 2027-01-02
 categories:
   - "[[Category - Air vehicle types]]"
   - "[[Category - Ewok vehicle classes]]"
@@ -150,8 +150,7 @@ During the Battle of Endor, the Ewoks also attempted, unsuccessfully, to use the
 
    "[[Warriors of Endor]]" — [[Star Wars Insider 110|*Star Wars Insider* 110]] (reprinted in [[Star Wars Insider Special Edition 2013|Special Edition 2013]])
 - [[Ewok Village]] on [[StarWars.com]] ([article](https://www.starwars.com/play/online-games/ewok-village)) ([backup link](https://web.archive.org/web/20130205015401/https://www.starwars.com/play/online-games/ewok-village))
-
-   [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (as "hang-glider")
+- [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (as "hang-glider")
 
 ## Notes and references
 

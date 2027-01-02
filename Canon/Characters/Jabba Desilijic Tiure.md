@@ -7,8 +7,8 @@ aliases:
   - "Jabba the hutt"
   - "Yabba"
 source: "https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure"
-revision: 15913251
-archived: 2026-12-31
+revision: 15919867
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Collectors]]"
@@ -205,7 +205,7 @@ When the [[Human|human]] [[Jaylen Vrax]] ran a smuggling ring on [[Nar Shaddaa]]
 
 During a particularly bad [[Great Drought|drought]] on Tatooine, Jabba began collecting a hefty [[Water tax|water tax]] from local [[Moisture farmer|moisture farmers]]. This earned his thugs an unpleasant encounter with Obi-Wan Kenobi, who was watching and protecting a young [[Luke Skywalker]]. When Skywalker attempted to steal the thugs' collections for the day, they caught and threatened to kill him. It was at that moment that Kenobi took down the thugs with [[The Force|the Force]]. Under cover of darkness, the gangsters were unable to identify Kenobi. Most displeased with his loss of tax revenue, Jabba hired the [[Wookiee]] bounty hunter [[Krrsantan]] to track down and identify the former Jedi Master.[^SW15-28]
 
-Street orphan and later [[Spectres|rebel]] Jedi [[Ezra Bridger]] often identified himself as "Jabba" when he wanted to keep his real name secret, for example to Imperial officers.[^spark-31][^stealth-32][^twilight-33]
+Street orphan and later [[Spectres|rebel]] Jedi [[Ezra Bridger]] often sarcastically identified himself as "Jabba" when he wanted to keep his real name secret, for example to Imperial officers.[^spark-31][^stealth-32][^twilight-33]
 
 ![Jabba waited for Solo in Docking Bay 94 to discuss the smuggler's debt.|300](https://static.wikia.nocookie.net/starwars/images/3/3c/JabbatheHutt-SoPArtFeature.png/revision/latest/scale-to-width-down/800)
 
@@ -412,7 +412,7 @@ Jabba did not tolerate liars. When Lando Calrissian was brought before him by th
 
 Boba Fett worked for Jabba as a bounty hunter and pondered if the Hutt saw him as a friend of sorts.
 
-Despite his ruthless reputation and cruel personality, Jabba nevertheless had a caring side: he loved his son Rotta very much and became furious when he was kidnapped by the Separatists, willing to punish those responsible with death. His tender love for his son is specifically shown when he was willing to work with the Jedi despite their mutual resentment and as such endanger himself to see to it they successfully rescued him.[^TCW-film-11] Jabba had a friend, his only friend in fact, in [[Ephant Mon]].[^CVD-64] However, Boba Fett pondered if he was the closest person Jabba saw as a friend. Some nights in the Palace, Jabba told Fett incredibly personal things that Fett believed ate at the crime lord's soul, although Fett was unsure if Jabba had a soul. Fett also did not understand what Jabba said to him. However, he enjoyed the drink offered during such moments and, taking into account how much Jabba paid him, respected the company as tolerable.[^Added-Muscle-65]
+Despite his ruthless reputation and cruel personality, Jabba nevertheless had a caring side: he loved his son Rotta very much and became furious when he was kidnapped by the Separatists, willing to punish those responsible with death. His tender love for his son is specifically shown when he was willing to work with the Jedi despite their mutual resentment and as such endanger himself to see to it they successfully rescued him.[^TCW-film-11] Jabba had a friend, his only friend in fact, in [[Ephant Mon]].[^CVD-64] However, Boba Fett pondered if he was the closest person Jabba saw as a friend. Some nights in the Palace, Jabba told Fett incredibly personal things that Fett believed ate at the crime lord's [[Soul|soul]], although Fett was unsure if Jabba had a soul. Fett also did not understand what Jabba said to him. However, he enjoyed the drink offered during such moments and, taking into account how much Jabba paid him, respected the company as tolerable.[^Added-Muscle-65]
 
 ## Behind the scenes
 

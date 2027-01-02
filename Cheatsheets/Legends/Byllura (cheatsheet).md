@@ -7,7 +7,7 @@ region:
 sector:
   - "[[Grumani sector - Legends]]"
 system:
-  - "[[Bylluran system]]"
+  - "[[Byllura system - Legends]]"
 grid_square: "N-17"
 terrain:
   - "Plateaus"
@@ -29,7 +29,7 @@ place_names:
   - "Outer Rim Territories - Legends"
   - "Trailing Sectors - Legends"
   - "Grumani sector - Legends"
-  - "Bylluran system"
+  - "Byllura system - Legends"
 ruler_names:
   - "Chagras Hegemony"
   - "Dyarchy"
@@ -46,7 +46,7 @@ tags:
 > **Grid square:** N-17  
 > **Region:** [[Outer Rim Territories - Legends]], [[Trailing Sectors - Legends]]  
 > **Sector:** [[Grumani sector - Legends]]  
-> **System:** [[Bylluran system]]  
+> **System:** [[Byllura system - Legends]]  
 
 > [!note] World
 > **Terrain:** Plateaus, Rainforests, Oceans  

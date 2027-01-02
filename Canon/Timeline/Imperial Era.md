@@ -8,8 +8,8 @@ aliases:
   - "Original trilogy era"
   - "The Reign of the Empire"
 source: "https://starwars.fandom.com/wiki/Imperial_Era"
-revision: 15899733
-archived: 2026-12-21
+revision: 15914456
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Time periods]]"
@@ -44,7 +44,7 @@ The **Imperial Era**—also known as the **Age of the Empire** or **post-Republi
 
 The rise of the Empire marked the [[Sith]]'s return to power. [[Emperor]] Palpatine was the public identity of the [[Sith Lord]] [[Darth]] Sidious whose [[Grand Plan|plan]] involved the [[Order 66|extermination]] of the [[Jedi Order]]. The [[Great Jedi Purge]] continued throughout the Emperor's reign, leaving [[Luke Skywalker]] as the sole surviving [[Jedi Knight]] by the time of the [[Battle of Endor]] in 4 ABY. Sidious' reign ended with his first [[Death|death]] at the hands of Skywalker's [[Parent|father]], the [[Sith apprentice]] [[Anakin Skywalker|Darth Vader]] who sacrificed himself while protecting his [[Skywalker family|son]]. The [[Alliance to Restore the Republic]] rebranded itself as the New Republic, and achieved a decisive victory over the Empire at the [[Battle of Jakku]] in 5 ABY.
 
-Despite its fall, the Empire's reign inspired a generation that was disillusioned by the state of [[The galaxy|the galaxy]] under the New Republic, from the [[Centrists]] who advocated for strong leadership to the militaristic [[First Order]]. The [[Warlord|warlord]] [[Ben Solo|Kylo Ren]] viewed the Imperial Era as a period of order and stability that the First Order sought to restore. To others such as [[Senator]] [[Leia Skywalker Organa Solo|Leia Organa]], the Empire's history was marked by tyranny, oppression, and [[Destruction of Alderaan|genocide]].
+Despite its defeat, the Empire's reign inspired a generation that was disillusioned by the state of [[The galaxy|the galaxy]] under the New Republic, from the [[Centrists]] who advocated for strong leadership to the militaristic [[First Order]]. The [[Warlord|warlord]] [[Ben Solo|Kylo Ren]] viewed the Imperial Era as a period of order and stability that the First Order sought to restore. To others such as [[Senator]] [[Leia Skywalker Organa Solo|Leia Organa]], the Empire's history was marked by tyranny, oppression, and [[Destruction of Alderaan|genocide]].
 
 ## History
 
@@ -135,12 +135,12 @@ The Emperor's death was celebrated on worlds throughout the galaxy, including th
 
 The [[DS-2 Death Star II Mobile Battle Station]], meanwhile, was built to replace the first Death Star. [[Mission to reveal the Death Star II|Alerted to its existence]] by two Crimson Dawn agents, [[Bevelyn]] and [[Jon Melton]],[^Star-Wars-28-55] the [[Rebel Alliance Navy|Alliance Fleet]] attacked and destroyed the battle station during the [[Battle of Endor]][^Episode-VI-14] in [[4 ABY]].[^Timelines-1] The battle also caused the [[Imperial Navy]] to lose several [[Star Destroyer|Star Destroyers]], including the [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnought]] *[[Executor]]*, and the Emperor was killed by his Sith apprentice Vader,[^Episode-VI-14] whose sacrifice fulfilled the Jedi prophecy of the [[Chosen One]].[^Beware-the-Power-of-the-Dark-Side--56] From [[Bespin]] and [[Parades on Tatooine|Tatooine]], to [[Rally on Naboo|Naboo]] and [[Coruscant]], people across the galaxy openly [[Uprisings against the Galactic Empire|celebrated]] the Alliance's victory and the Emperor's demise. The [[Ecumenopolis|city-world]] of Coruscant was the site of a [[Riot in Monument Plaza|riot]] in [[Monument Plaza]] where civilians toppled a statue of the late Emperor.[^Episode-VI-14]
 
-![The fall of the Ravager, considered the symbolic end of the Imperial Era as the Galactic Empire fell.|250](https://static.wikia.nocookie.net/starwars/images/b/b5/RavagerFalls-BattleOfJakkuLastStand4.png/revision/latest/scale-to-width-down/800)
+![The fall of the Ravager, considered the symbolic end of the Imperial Era|250](https://static.wikia.nocookie.net/starwars/images/b/b5/RavagerFalls-BattleOfJakkuLastStand4.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> The fall of the Ravager, considered the symbolic end of the Imperial Era as the Galactic Empire fell.
+> The fall of the Ravager, considered the symbolic end of the Imperial Era
 
-The fall of the *Ravager*, considered the symbolic end of the Imperial Era as the Galactic Empire fell.
+The fall of the *Ravager*, considered the symbolic end of the Imperial Era
 
 The combination of the Emperor's death and the Empire's final defeat at the [[Battle of Jakku]] ultimately marked the end of both the Galactic Civil War and the Imperial Era,[^Lost-Stars-16] with the crash of the [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnought]] *[[Ravager]]* into the sands of [[Jakku]] being considered the symbolic end of the Imperial Era and the dawn of the [[New Republic Era]].[^Last-Stand-4-57] The Galactic Senate was restored as the [[New Republic Senate]];[^New-Republic-DB-58] the Imperial capital of Coruscant was ceded to the [[New Republic]] and placed under the administration of a [[Coruscant's provisional government|provisional government]];[^Empire-s-End-59] and the Empire was reduced to a [[Inner systems' Imperial remnant|rump state]].[^First-Order-DB-60]
 

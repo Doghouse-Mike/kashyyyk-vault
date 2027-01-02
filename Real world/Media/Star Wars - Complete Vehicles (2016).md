@@ -3,8 +3,8 @@ title: "Star Wars: Complete Vehicles (2016)"
 aliases:
   - "Star Wars: Complete Vehicles (2016)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles_(2016)"
-revision: 15646121
-archived: 2026-12-03
+revision: 15919685
+archived: 2027-01-02
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - 2017 releases]]"
@@ -21,7 +21,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Author(s) | • [[Kerrie Dougherty]]<br>• [[Curtis Saxton]]<br>• [[David West Reynolds (real person)\|David West Reynolds]]<br>• [[Ryder Windham]]<br>• [[Jason Fry]] |
-> | Illustrator(s) | • [[Hans Jenssen]]<br>• [[Richard Chasemore]]<br>• [[Kemp Remillard]]<br>• [[John R. Mullaney\|John Mullaney]] and [[Jon Hall]] (Additional illustrations) |
+> | Illustrator(s) | • [[Hans Jenssen]]<br>• [[Richard Chasemore]]<br>• [[Kemp Remillard]]<br>• [[John R. Mullaney]] and [[Jon Hall]] (Additional illustrations) |
 > | **Publication information** | |
 > | Publisher | [[Dorling Kindersley\|DK Publishing]] |
 > | Release date | • [[2016]] ([[T-70 X-wing starfighter]] cover)[^2016-edition-1]<br>• [[2017]] ([[Rey's speeder]] cover)[^Amazon-2] |

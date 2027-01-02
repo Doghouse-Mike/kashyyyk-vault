@@ -1,8 +1,8 @@
 ---
 title: "Termadus"
 source: "https://starwars.fandom.com/wiki/Termadus"
-revision: 15913046
-archived: 2026-12-31
+revision: 15915109
+archived: 2027-01-02
 categories:
   - "[[Category - Binary stars]]"
   - "[[Category - Cularin system locations]]"
@@ -40,6 +40,7 @@ tags:
 ## Appearances
 
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Indirect mention only)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only) (First identified as Termadus)
 
 ## Sources
 

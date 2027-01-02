@@ -3,8 +3,8 @@ title: "Star Wars: Galaxy's Edge (media project)"
 aliases:
   - "Star Wars: Galaxy's Edge (media project)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge_(media_project)"
-revision: 15397591
-archived: 2026-12-03
+revision: 15919559
+archived: 2027-01-02
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Multimedia projects]]"
@@ -38,7 +38,7 @@ tags:
 - Adult
   - *[[Galaxy's Edge - Black Spire|Galaxy's Edge: Black Spire]]*[^Galaxy-s-Edge-1]
 - Young adult
-  - *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]*[^Galaxy-s-Edge-1]
+  - *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]*[^Galaxy-s-Edge-1]
 
 #### Junior short-story anthologies
 
@@ -121,4 +121,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Star_Wars:_Galaxy%27s_Edge_(medya_projesi%29)
 
 - Related categories:
-- Star Wars: Galaxy's Edge
+- [[Category - Star Wars - Galaxy's Edge|Star Wars: Galaxy's Edge]]

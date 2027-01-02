@@ -1,8 +1,10 @@
 ---
 title: "Yellow Squadron (Rebel Alliance)"
+aliases:
+  - "Yellow Group"
 source: "https://starwars.fandom.com/wiki/Yellow_Squadron_(Rebel_Alliance)"
-revision: 15876080
-archived: 2026-12-03
+revision: 15915308
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic starfighter squadrons]]"
   - "[[Category - Canon articles]]"
@@ -40,7 +42,7 @@ tags:
 > ―Rebels, at Vrogas Vas
 >
 
-**Yellow Squadron**, also referred to as **Yellow Group**, was a [[Alliance to Restore the Republic|Rebel Alliance]] [[Starfighter|starfighter]] [[Squadron|squadron]] stationed over the [[Planet|planet]] [[Vrogas Vas]] during the [[Galactic Civil War]].
+**Yellow Squadron**, also referred to as **Yellow Group**, was a [[Alliance to Restore the Republic|Rebel Alliance]] [[Starfighter|starfighter]] [[Squadron|squadron]] stationed over the [[Planet|planet]] [[Vrogas Vas]] during the [[Galactic Civil War]]. It was the sister squadron of [[Green Squadron (Rebel Alliance)|Green Group]].
 
 ## History
 
@@ -72,11 +74,13 @@ In [[0 ABY]],[^Date-3] Yellow Squadron, along with [[Blue Squadron (Rebel Allian
 > ―A Rebel pilot lists casualties following the Battle of Endor
 >
 
-In [[4 ABY]],[^Galactic-Atlas-9] Yellow Group participated in the [[Battle of Endor]].[^Shattered-Empire-1-8] When [[Red Squadron (Rebel Alliance)|Red Group]] and [[Gold Squadron (Rebel Alliance)|Gold Group]] made the run for [[DS-2 Death Star II Mobile Battle Station|Death Star II's]] reactor, [[Captain]] [[Ula Ribeiro]] and her second-in-command [[Lieutenant]] [[Malena]], formed a protective screen over the entrance of the superstructure to prevent further [[TIE series|TIEs]] from pursuing those inside.[^Battles-that-Changed-the-Galaxy-2] Near the end of the battle, Yellow Group, alongside [[Green Squadron (Rebel Alliance)|Green Group]], received orders from *[[Home One]]* to intercept Imperial ships evacuating the [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. Yellow Group lost half of their pilots in the battle.[^Shattered-Empire-1-8]
+In [[4 ABY]],[^Galactic-Atlas-9] Yellow Group participated in the [[Battle of Endor]].[^Shattered-Empire-1-8] By that time, Yellow Group and [[Green Squadron (Rebel Alliance)|Green Group]] were sister squadrons. [[Karie Neth]] flew as part of Yellow Squadron during the battle, which marked her first time as part of a starfighter squadron. Her friend and crush, [[Lanna]], decided against flying as Neth's wingmate during the battle because she believed Neth deserved a better wingmate than she could be. Instead, she worked as a technician and helped to fine-tune Neth's [[X-wing starfighter]] ahead of the engagement.[^The-Extra-Five-10]
+
+When [[Red Squadron (Rebel Alliance)|Red Group]] and [[Gold Squadron (Rebel Alliance)|Gold Group]] made the run for [[DS-2 Death Star II Mobile Battle Station|Death Star II's]] reactor, [[Captain]] [[Ula Ribeiro]] and her second-in-command [[Lieutenant]] [[Malena]], formed a protective screen over the entrance of the superstructure to prevent further [[TIE series|TIEs]] from pursuing those inside.[^Battles-that-Changed-the-Galaxy-2] Near the end of the battle, Yellow Group and Green Group received orders from *[[Home One]]* to intercept Imperial ships evacuating the [[DS-2 Death Star II Mobile Battle Station|second Death Star]]. Yellow Group lost half of their pilots in the battle.[^Shattered-Empire-1-8]
 
 ## Behind the scenes
 
-The [[2017]] activity book [[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|*Star Wars: A-wing Deluxe Book and 3D Wood Model*]] states that Jake Farrell joined "the rebel group Yellow Seven,"[^Incredibuilds-10] but the [[2022]] booklet "[[Pilots of the Rebel Alliance]]" confirms that Farrell actually joined Yellow Squadron under the callsign "Yellow Seven."[^Encyclopedia-5]
+The [[2017]] activity book [[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|*Star Wars: A-wing Deluxe Book and 3D Wood Model*]] states that Jake Farrell joined "the rebel group Yellow Seven,"[^Incredibuilds-11] but the [[2022]] booklet "[[Pilots of the Rebel Alliance]]" confirms that Farrell actually joined Yellow Squadron under the callsign "Yellow Seven."[^Encyclopedia-5]
 
 ## Appearances
 
@@ -105,7 +109,8 @@ The [[2017]] activity book [[IncrediBuilds - Journey to Star Wars - The Last Jed
 [^Vader-Down-2-7]: [[Darth Vader (2015) 13|*Darth Vader* (2015) 13]]
 [^Shattered-Empire-1-8]: [[Shattered Empire 1|*Shattered Empire* 1]]
 [^Galactic-Atlas-9]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^Incredibuilds-10]: *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]*
+[^The-Extra-Five-10]: "[[The Extra Five Percent]]" — *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
+[^Incredibuilds-11]: *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]*
 
 In other languages
 
@@ -114,4 +119,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A4%E3%82%A8%E3%83%AD%E3%83%BC%E4%B8%AD%E9%9A%8A%EF%BC%88%E5%8F%8D%E4%B9%B1%E5%90%8C%E7%9B%9F%EF%BC%89)
 
 - Related categories:
-- Yellow Squadron personnel
+- [[Category - Yellow Squadron personnel|Yellow Squadron personnel]]

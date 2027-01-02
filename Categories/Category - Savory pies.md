@@ -14,7 +14,7 @@ This category is for savoury pies, generally containing meat.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12)
+## Pages in this category (13)
 
 - [[Aldera Meatpie]]
 - [[Balawai meatpie]]
@@ -24,6 +24,7 @@ This category is for savoury pies, generally containing meat.
 - [[Kaavo]]
 - [[Kruffy pot pie]]
 - [[Luilris Mushroom Pie]]
+- [[Meat pie]]
 - [[Mushbloom pie]]
 - [[Neekoflight Pie]]
 - [[Stenness lizard pie]]

@@ -16,12 +16,12 @@ Usages of web citation templates that feature URLs not archived in the correspon
 
 ## Pages in this category (11)
 
-- [[Category - ArtStation usages with archived URLs not in Archive|Category:ArtStation usages with archived URLs not in Archive]]
 - [[Category - Blog usages with archived URLs not in Archive|Category:Blog usages with archived URLs not in Archive]]
 - [[Category - Bluesky usages with archived URLs not in Archive|Category:Bluesky usages with archived URLs not in Archive]]
 - [[Category - Facebook usages with archived URLs not in Archive|Category:Facebook usages with archived URLs not in Archive]]
 - [[Category - Instagram usages with archived URLs not in Archive|Category:Instagram usages with archived URLs not in Archive]]
 - [[Category - Steam usages with archived URLs not in Archive|Category:Steam usages with archived URLs not in Archive]]
+- [[Category - Substack usages with archived URLs not in Archive|Category:Substack usages with archived URLs not in Archive]]
 - [[Category - SWArchive usages with archived URLs not in Archive|Category:SWArchive usages with archived URLs not in Archive]]
 - [[Category - Twitter usages with archived URLs not in Archive|Category:Twitter usages with archived URLs not in Archive]]
 - [[Category - Unarchived URLs - Empty|Category:Unarchived URLs/Empty]]

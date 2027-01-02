@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 88"
 aliases:
   - "Star Wars - The Official Magazine 88"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_88"
-revision: 15890430
-archived: 2026-12-21
+revision: 15914609
+archived: 2027-01-02
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Canon media]]"
@@ -36,7 +36,6 @@ tags:
 - "[[Hope Renewed - The Making of the Star Wars Trilogy Special Editions|Hope Renewed: The Making of the *Star Wars* Trilogy Special Editions]]" (from [[Star Wars Insider 173|*Star Wars Insider* 173]])
 - "[[TK-462 (short story)|TK-462]]" (from [[Star Wars Insider 166|*Star Wars Insider* 166]])
 - [[Database]]
-
 - "[[Under the Microscope - A Closer Look at Midi-Chlorians|Under the Microscope: A Closer Look at Midi-Chlorians]]" (from [[Star Wars Insider 159|*Star Wars Insider* 159]]; Journal of the Whills-exclusive)
 - "[[Speaking Silently]]" (from [[Star Wars Insider 139|*Star Wars Insider* 139]]; Journal of the Whills-exclusive)
 

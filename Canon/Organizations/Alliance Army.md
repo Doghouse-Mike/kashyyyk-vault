@@ -4,8 +4,8 @@ aliases:
   - "Alliance army"
   - "Rebel army"
 source: "https://starwars.fandom.com/wiki/Alliance_Army"
-revision: 15884929
-archived: 2026-12-02
+revision: 15914362
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic military units]]"
   - "[[Category - Armies]]"
@@ -22,7 +22,7 @@ tags:
 **Other version:** [[Alliance Army - Legends|Legends]]
 
 > [!infobox|group] Alliance Army
-> ![Rebel army|250](https://static.wikia.nocookie.net/starwars/images/2/24/Rebel_army.png/revision/latest/scale-to-width-down/800)
+> ![RebelArmy-SWCommander|250](https://static.wikia.nocookie.net/starwars/images/3/3d/RebelArmy-SWCommander.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

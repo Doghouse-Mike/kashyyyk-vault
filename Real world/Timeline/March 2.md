@@ -3,8 +3,8 @@ title: "March 2"
 aliases:
   - "Mar 2"
 source: "https://starwars.fandom.com/wiki/March_2"
-revision: 15901726
-archived: 2026-12-21
+revision: 15914580
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -27,6 +27,7 @@ tags:
 - [[2015]] – "[[Fire Across the Galaxy]]" airs on [[Disney XD]].
 - [[2016]] – [[Darth Vader (2015) 17|*Darth Vader* (2015) 17]] published.
 - 2016 – "[[Shroud of Darkness]]" aired on Disney XD.
+- 2016 – [[Star Wars - Das offizielle Magazin 81|*Star Wars - Das offizielle Magazin* 81]] published.[^DOM81-3]
 - [[2021]] – *[[Victory's Price - An Alphabet Squadron Novel|Victory's Price: An Alphabet Squadron Novel]]* published.
 - 2021 – *[[Star Wars - The Rise of Skywalker Graphic Novel Adaptation|Star Wars: The Rise of Skywalker Graphic Novel Adaptation]]* published.
 - 2021 – *[[Boba Fett and Other Characters of the Underworld]]* published in French.
@@ -40,6 +41,7 @@ tags:
 
 [^Daniel-Craig-1]: *[[This Week! in Star Wars]]* [Ben Solo Turns to the Dark Side, The Rise of Skywalker Expands, and More! | This Week! In Star Wars](https://www.youtube.com/watch?v=GgnODdf3L3Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235405/https://www.youtube.com/watch?v=GgnODdf3L3Y))
 [^Bryce-Dallas-Howard-2]: [Bryce Dallas Howard](https://www.biography.com/actors/bryce-dallas-howard) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([backup link](https://web.archive.org/web/20261210203126/https://www.biography.com/actors/bryce-dallas-howard))
+[^DOM81-3]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
 
 ## External links
 

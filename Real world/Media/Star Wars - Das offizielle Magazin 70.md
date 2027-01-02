@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 70"
 aliases:
   - "Star Wars - The Official Magazine 70"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_70"
-revision: 15882905
-archived: 2026-12-03
+revision: 15914539
+archived: 2027-01-02
 categories:
   - "[[Category - 2013 releases]]"
   - "[[Category - Legends media]]"
@@ -38,7 +38,6 @@ tags:
 - "[[Database]]: A Question of Intelligence
 - "The Listening Side of Power" — Radio play director Oliver Döring on the current Zahn settings
 - "[[A Flash of Inspiration]]" (from [[Star Wars Insider 139|*Star Wars Insider* 139]])
-
 - "[[Retro]]: Boba's Bounty" (from [[Star Wars Insider 115|*Star Wars Insider* 115]])
 
 ## Media
@@ -59,7 +58,7 @@ Variant cover
 
 ## Notes and references
 
-[^Date-1]: [*Offiziellen Star Wars Magazin* Website](http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) ([backup link](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that ***Star Wars - Das offizielle Magazin* 70** was published on [[July 3]], [[2013]].
+[^Date-1]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that ***Star Wars - Das offizielle Magazin* 70** was published on [[July 3]], [[2013]].
 
 In other languages
 

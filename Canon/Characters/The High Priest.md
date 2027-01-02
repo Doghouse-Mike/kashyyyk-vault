@@ -1,8 +1,8 @@
 ---
 title: "The High Priest"
 source: "https://starwars.fandom.com/wiki/The_High_Priest"
-revision: 15056309
-archived: 2026-12-03
+revision: 15914382
+archived: 2027-01-02
 categories:
   - "[[Category - Brotherhood of the Beatific Countenance members]]"
   - "[[Category - Canon articles]]"
@@ -59,6 +59,7 @@ The High Priest first appeared in the [[Star Wars Anthology Series|Anthology Ser
 
 ## Sources
 
+- [[Star Wars - Card Trader|*Star Wars*: Card Trader]]
 - [Rogue One: A Star Wars Story - Celebration Reel](https://www.youtube.com/watch?v=HUb_zpdyDpU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20191012012552/https://www.youtube.com/watch?v=HUb_zpdyDpU)) ([Posted on StarWars.com](https://web.archive.org/web/20191012012552/https://www.starwars.com/video/rogue-one-a-star-wars-story-celebration-reel)) (First pictured)
 - *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* (First identified as "the High Priest")
 - [Much to Learn You Still Have: Talking *Rogue One* Aliens with Pablo Hidalgo](https://www.starwars.com/news/much-to-learn-you-still-have-talking-rogue-one-aliens-with-pablo-hidalgo) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191014043904/https://www.starwars.com/news/much-to-learn-you-still-have-talking-rogue-one-aliens-with-pablo-hidalgo))

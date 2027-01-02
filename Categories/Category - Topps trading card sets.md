@@ -17,7 +17,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (135)
+## Pages in this category (137)
 
 - [[1977 Topps Star Wars Series 1]]
 - [[1977 Topps Star Wars Series 2]]
@@ -148,8 +148,10 @@ In other languages
 - [[2024 Topps Star Wars Hyperspace]]
 - [[2024 Topps Throwback Thursday Star Wars]]
 - [[2025 Topps Star Wars Chrome]]
+- [[2025 Topps Star Wars Chrome Sapphire Edition]]
 - [[2025 Topps Star Wars Meiyo]]
 - [[2026 Topps Star Wars Chrome]]
+- [[2026 Topps Star Wars Chrome Sapphire Edition]]
 - [[Star Wars Topps Now]]
 - [[Topps Official Star Wars Caps]]
 - [[Topps On Demand]]

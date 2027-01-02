@@ -3,8 +3,8 @@ title: "September 8"
 aliases:
   - "Sep 8"
 source: "https://starwars.fandom.com/wiki/September_8"
-revision: 15891307
-archived: 2026-12-21
+revision: 15914672
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - 2015 – *[[William Shakespeare's Tragedy of the Sith's Revenge - Star Wars Part the Third|William Shakespeare's Tragedy of the Sith's Revenge: Star Wars Part the Third]]* published.
 - 2015 – *[[Darth Vader and Son - Vader's Little Princess Deluxe Box Set|Darth Vader and Son / Vader's Little Princess Deluxe Box Set]]* published.
 - [[2020]] – *[[This is Luke]]* published.
+- 2020 – [[Star Wars - Age of Resistance (hardcover)|*Star Wars: Age of Resistance* hardcover]] published.
 - 2020 – *[[The Sims 4 Star Wars - Journey to Batuu|The Sims 4 Star Wars: Journey to Batuu]]* released.
 - [[2021]] – [[War of the Bounty Hunters 4|*War of the Bounty Hunters* 4]] published.
 - 2021 – [[Doctor Aphra (2020) 14|*Doctor Aphra* (2020) 14]] published.

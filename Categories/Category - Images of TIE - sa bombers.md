@@ -3,8 +3,8 @@ title: "Category:Images of TIE/sa bombers"
 aliases:
   - "Category:Images of TIE/sa bombers"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/sa_bombers"
-revision: 12558024
-archived: 2026-12-22
+revision: 15918448
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

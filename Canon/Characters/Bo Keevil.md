@@ -3,8 +3,8 @@ title: "Bo Keevil"
 aliases:
   - "\"Primeval\" Keevil"
 source: "https://starwars.fandom.com/wiki/Bo_Keevil"
-revision: 15704525
-archived: 2026-12-02
+revision: 15919400
+archived: 2027-01-02
 categories:
   - "[[Category - Ace Squadron personnel]]"
   - "[[Category - Canon articles]]"
@@ -82,7 +82,7 @@ During the [[Bibo incident]], Bo and his fellow Aces defended the *Colossus* aga
 
 ### Kidnapping of Torra Doza
 
-Following the [[Torra Doza's abduction|kidnapping]] of their fellow Ace [[Torra Doza]], Bo Keevil and his fellow pilots were dispatched in pursuit of her kidnappers. Torra was rescued by [[Major]] [[Elrik Vonreg]], who convinced Captain Pyre to accept First Order protection.[^Doza-Dilemma-12]
+Following the [[Torra Doza's abduction|kidnapping]] of their fellow Ace [[Torra Doza]], Bo Keevil and his fellow pilots were dispatched in pursuit of her kidnappers. Torra was rescued by [[Major]] [[Elrik Vonreg]], who convinced Captain Doza to accept First Order protection.[^Doza-Dilemma-12]
 
 ### First Order occupation
 

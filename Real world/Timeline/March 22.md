@@ -3,8 +3,8 @@ title: "March 22"
 aliases:
   - "Mar 22"
 source: "https://starwars.fandom.com/wiki/March_22"
-revision: 15690647
-archived: 2026-12-02
+revision: 15915543
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,16 +26,23 @@ tags:
 - 2011 – *[[LEGO Star Wars III - The Clone Wars - Prima Official Game Guide|LEGO Star Wars III: The Clone Wars: Prima Official Game Guide]]* published.
 - [[2016]] – [[Outer Rim Territories|Outer Rim]] DLC released for *[[Star Wars Battlefront]]*.
 - [[2017]] – [[Darth Maul (2017) 2|*Darth Maul* (2017) 2]] published.
+- 2017 – [[Star Wars - Das offizielle Magazin 85|*Star Wars - Das offizielle Magazin* 85]] published.[^DOM85-2]
+- [[2018]] – *[[Star Wars - Legion|Star Wars: Legion]]* released.
+- 2018 – [[Star Wars - Das offizielle Magazin 89|*Star Wars - Das offizielle Magazin* 89]] published.[^DOM89-3]
 - [[2019]] – "[[Luke vs. Imperial Walkers - Commander on Hoth]]" airs on YouTube.
 - [[2021]] – *[[Explosives, Heavy Weapons, and Power Sources]]* published in Mexico.
 - [[2022]] – *[[The Mandalorian - Good Luck with the Child|The Mandalorian: Good Luck with the Child]]* to be published.
 - [[2023]] – "[[Tipping Point]]" airs on [[Disney+]].
 - 2023 – "[[Chapter 20 - The Foundling|Chapter 20: The Foundling]]" airs on Disney+.
 - 2023 – [[Darth Vader (2020) 32|*Darth Vader* (2020) 32]] published.
+- [[2024]] – [[Star Wars - Das offizielle Magazin 113|*Star Wars - Das offizielle Magazin* 113]] published.[^DOM113-4]
 
 ## Notes and references
 
 [^Tony-Pope-1]: [Grave picture](https://images.findagrave.com/photos/2005/358/8407123_113557281809.jpg) on [Find a Grave](https://en.wikipedia.org/wiki/Find_a_Grave) ([backup link](https://web.archive.org/web/20251116150649/https://images.findagrave.com/photos/2005/358/8407123_113557281809.jpg))
+[^DOM85-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 85](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-85-ydoswm00117) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230324070626/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-85-ydoswm00117))
+[^DOM89-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 89](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-89-ydoswm00118) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230201165912/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-89-ydoswm00118))
+[^DOM113-4]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 113](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-113-ydoswm00124) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20240324212829/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-113-ydoswm00124))
 
 ## External links
 

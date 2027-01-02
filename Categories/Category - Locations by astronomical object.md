@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (959)
+## Pages in this category (960)
 
 - [[Category - 244Core locations|Category:244Core locations]]
 - [[Category - Aaloth locations|Category:Aaloth locations]]
@@ -500,6 +500,7 @@ In other languages
 - [[Category - Kwenn locations|Category:Kwenn locations]]
 - [[Category - Laecor locations|Category:Laecor locations]]
 - [[Category - Lah'mu locations|Category:Lah'mu locations]]
+- [[Category - Lahodra VI locations|Category:Lahodra VI locations]]
 - [[Category - Lamaredd locations|Category:Lamaredd locations]]
 - [[Category - Lamuir IV locations|Category:Lamuir IV locations]]
 - [[Category - Lan Barell locations|Category:Lan Barell locations]]

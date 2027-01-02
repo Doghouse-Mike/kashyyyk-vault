@@ -3,8 +3,8 @@ title: "June 17"
 aliases:
   - "Jun 17"
 source: "https://starwars.fandom.com/wiki/June_17"
-revision: 15798556
-archived: 2026-12-02
+revision: 15915517
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -27,6 +27,8 @@ tags:
 - [[2016]] – *Star Wars: A Galactic Spectacular* debuts at [[Disney's Hollywood Studios]].
 - [[2017]] – *[[LEGO Star Wars - The Freemaker Adventures|LEGO Star Wars: The Freemaker Adventures]]* premieres its [[LEGO Star Wars - The Freemaker Adventures Season Two|second season]] with "[[A New Home]]" and "[[Trouble on Tibalt]]" on [[Disney XD]].
 - [[2020]] – *[[Star Wars - Jedi Temple Challenge|Star Wars: Jedi Temple Challenge]]* premieres its [[Episode 3 (Star Wars - Jedi Temple Challenge)|third]] episode on the [[StarWarsKids.com|Star Wars Kids YouTube channel]].
+- [[2021]] – [[Star Wars - Das offizielle Magazin 102|*Star Wars - Das offizielle Magazin* 102]] published.[^DOM102-2]
+- 2021 – "Battle Stations of the Empire and the First Order" published in [French](https://en.wikipedia.org/wiki/French_language).
 - [[2025]] – *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]* published.
 - 2025 – [[The High Republic - Trials of the Jedi (audiobook)|*The High Republic: Trials of the Jedi* audiobook]] released.
 - 2025 – *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]* published.
@@ -35,6 +37,7 @@ tags:
 ## Notes and references
 
 [^Matthew-Senreich-1]: *[[This Week! in Star Wars]]* [Star Wars: Squadrons Reports In, Brand New Star Wars LEGO Sets, and More!](https://www.youtube.com/watch?v=dDXOrCvVt1U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200618191428/https://www.youtube.com/watch?v=dDXOrCvVt1U))
+[^DOM102-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 102](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-102-ydoswm00221) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220816044903/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-102-ydoswm00221))
 
 ## External links
 

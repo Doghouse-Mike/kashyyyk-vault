@@ -82,7 +82,6 @@ In other languages
 - [[Liberation of Cloud City]]
 - [[Liberation of Kashyyyk]]
 - [[Liberation of Sullust]]
-- [[Massacre of a Tusken Raider tribe]]
 - [[Milagro campaign]]
 - [[Mission on Taisun]]
 - [[Mission to Aargau (New Republic)]]
@@ -116,3 +115,4 @@ In other languages
 - [[Skirmish on Takodana]]
 - [[Third encounter with the Yadeez]]
 - [[Troithe operation]]
+- [[Tusken massacre]]

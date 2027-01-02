@@ -1,10 +1,10 @@
 ---
-title: "Category:Images of J-Type 327 Nubian royal starships"
+title: "Category:Images of J-type 327 Nubian royal starships"
 aliases:
-  - "Category:Images of J-Type 327 Nubian royal starships"
-source: "https://starwars.fandom.com/wiki/Category:Images_of_J-Type_327_Nubian_royal_starships"
-revision: 14052669
-archived: 2026-12-22
+  - "Category:Images of J-type 327 Nubian royal starships"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_J-type_327_Nubian_royal_starships"
+revision: 15916007
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

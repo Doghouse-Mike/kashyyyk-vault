@@ -3,8 +3,8 @@ title: "July 2"
 aliases:
   - "Jul 2"
 source: "https://starwars.fandom.com/wiki/July_2"
-revision: 15895858
-archived: 2026-12-21
+revision: 15914549
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,6 +19,9 @@ tags:
 - [[2003]] – [[Republic 55|*Republic* 55]] published.
 - 2003 – [[Empire 9|*Empire* 9]] published.
 - [[2013]] – *[[William Shakespeare's Star Wars - Verily, A New Hope|William Shakespeare's Star Wars: Verily, A New Hope]]* published.
+- [[2014]] – [[Star Wars - Darth Vader and the Cry of Shadows (hardcover)|*Star Wars: Darth Vader and the Cry of Shadows* hardcover]] released.
+- 2014 – *[[The Official Star Wars Fact File Part 26]]* released.
+- 2014 – [[Star Wars - Das offizielle Magazin 74|*Star Wars - Das offizielle Magazin* 74]] published.[^DOM74-2]
 - [[2019]] – [[Star Wars - Starships, Speeders & Space Stations (Little Golden Book)|*Star Wars: Starships, Speeders & Space Stations* Little Golden Book]] published.
 - [[2021]] – "[[Common Ground]]" airs on [[Disney+]]
 - [[2024]] – *[[Star Wars Legends - The New Republic Omnibus Vol. 2|Star Wars Legends: The New Republic Omnibus Vol. 2]]* published.
@@ -29,6 +32,7 @@ tags:
 ## Notes and references
 
 [^Brock-Peters-1]: [Brock Peters](https://www.britannica.com/biography/Brock-Peters) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260901015420/https://www.britannica.com/biography/Brock-Peters))
+[^DOM74-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on approximately the first of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 74|*Star Wars - Das offizielle Magazin* 74]] was published on [[July 1]], [[2014]].
 
 ## External links
 

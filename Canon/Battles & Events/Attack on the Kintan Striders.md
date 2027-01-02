@@ -1,8 +1,8 @@
 ---
 title: "Attack on the Kintan Striders"
 source: "https://starwars.fandom.com/wiki/Attack_on_the_Kintan_Striders"
-revision: 15459322
-archived: 2026-12-02
+revision: 15915492
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 9 ABY]]"
   - "[[Category - Battles of Tatooine]]"
@@ -30,7 +30,7 @@ tags:
 > ―Fennec Shand and Boba Fett before the attack
 >
 
-In [[9 ABY]],[^Timelines-3] [[Boba Fett]] and [[Fennec Shand]] **attacked** a group of the [[Kintan Striders Gang]]. The gang was riding in the open desert with more than fourteen [[Kintan Strider speeder bike|speeder bikes]] when Fett, flying *[[Slave I]]*, opened fire, leaving no survivors and taking revenge for the [[Massacre of a Tusken Raider tribe|massacre]] of the [[Tusken Raider]] [[Unidentified Tusken Raider tribe|tribe]] that had taken him in.[^The-Gathering-Storm-1]
+In [[9 ABY]],[^Timelines-3] [[Boba Fett]] and [[Fennec Shand]] **attacked** a group of the [[Kintan Striders Gang]]. The gang was riding in the open desert with more than fourteen [[Kintan Strider speeder bike|speeder bikes]] when Fett, flying *[[Slave I]]*, opened fire, leaving no survivors and taking revenge for the [[Tusken massacre|massacre]] of the [[Tusken Raider]] [[Unidentified Tusken Raider tribe|tribe]] that had taken him in.[^The-Gathering-Storm-1]
 
 ## Appearances
 

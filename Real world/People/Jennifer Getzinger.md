@@ -1,8 +1,8 @@
 ---
 title: "Jennifer Getzinger"
 source: "https://starwars.fandom.com/wiki/Jennifer_Getzinger"
-revision: 15188682
-archived: 2026-12-02
+revision: 15915282
+archived: 2027-01-02
 categories:
   - "[[Category - Directors]]"
 kind: "People"
@@ -35,6 +35,7 @@ tags:
 
    "[[Launchpad]]" — [[Star Wars Insider 220|*Star Wars Insider* 220]]
 - [*Ahsoka* Is Here!](https://www.starwars.com/news/ahsoka-is-here) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230823012040/https://www.starwars.com/news/ahsoka-is-here))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

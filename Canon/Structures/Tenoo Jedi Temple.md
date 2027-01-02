@@ -1,8 +1,8 @@
 ---
 title: "Tenoo Jedi Temple"
 source: "https://starwars.fandom.com/wiki/Tenoo_Jedi_Temple"
-revision: 15820479
-archived: 2026-12-03
+revision: 15919811
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi outposts]]"
@@ -112,4 +112,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Tenoo_Jedi_Tap%C4%B1na%C4%9F%C4%B1)
 
 - Related categories:
-- Tenoo Jedi Temple locations
+- [[Category - Tenoo Jedi Temple locations|Tenoo Jedi Temple locations]]

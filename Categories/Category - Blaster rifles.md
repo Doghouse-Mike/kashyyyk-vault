@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (343)
+## Pages in this category (344)
 
 - [['Huttsplitter' blaster rifle|"Huttsplitter" blaster rifle]]
 - [['Jakku Night Special' blaster rifle|"Jakku Night Special" blaster rifle]]
@@ -306,6 +306,7 @@ In other languages
 - [[SP-B50 blaster rifle]]
 - [[Spear blaster]]
 - [[ST-W48 blaster rifle]]
+- [[StarAnvil heavy blaster rifle]]
 - [[Stonewall]]
 - [[Stun rifle]]
 - [[Suppression Trooper rifle]]

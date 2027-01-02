@@ -3,8 +3,8 @@ title: "Loan shark"
 aliases:
   - "Loanshark"
 source: "https://starwars.fandom.com/wiki/Loan_shark"
-revision: 15007304
-archived: 2026-12-02
+revision: 15919290
+archived: 2027-01-02
 categories:
   - "[[Category - Financial occupations]]"
   - "[[Category - Legends articles]]"
@@ -25,6 +25,7 @@ The loan shark [[Yerkys ne Dago]] deals with a client.
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Mentioned only)
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* (Mentioned only)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[Han Solo at Stars' End]]* (First appearance)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

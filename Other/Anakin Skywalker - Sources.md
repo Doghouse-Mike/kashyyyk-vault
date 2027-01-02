@@ -3,8 +3,8 @@ title: "Anakin Skywalker/Sources"
 aliases:
   - "Anakin Skywalker/Sources"
 source: "https://starwars.fandom.com/wiki/Anakin_Skywalker/Sources"
-revision: 15913437
-archived: 2026-12-31
+revision: 15915231
+archived: 2027-01-02
 categories:
   - "[[Category - Sources subpages]]"
 tags:
@@ -1708,6 +1708,8 @@ tags:
 - *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
 - [Anakin and Ahsoka: Animation → Live Action | Star Wars Commentary with Dave Filoni](https://www.youtube.com/watch?v=XtZW9lWy6Kc) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261020141319/https://www.youtube.com/watch?v=XtZW9lWy6Kc))
 - *[[Star Wars Icons - Darth Vader|Star Wars Icons: Darth Vader]]*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 - [[Hot Toys|Hot Toys Movie Masterpiece Series]] (Sixth Scale Figure: [#882AE: Anakin Skywalker (Concept Art Version) (Artisan Edition)](https://www.sideshow.com/collectibles/star-wars-anakin-skywalker-concept-art-version-artisan-edition-hot-toys-915549))  ([backup link](https://web.archive.org/web/20261122231010/https://www.sideshow.com/collectibles/star-wars-anakin-skywalker-concept-art-version-artisan-edition-hot-toys-915549))
 - [A-wing Fighter](https://www.starwars.com/databank/a-wing-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220720061645/https://www.starwars.com/databank/a-wing-fighter))
 - [AA-9 Coruscant freighter](https://www.starwars.com/databank/aa-9-coruscant-freighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220714224558/https://www.starwars.com/databank/aa-9-coruscant-freighter))

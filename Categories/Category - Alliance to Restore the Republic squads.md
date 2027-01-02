@@ -15,11 +15,12 @@ This category is for [[Squad|squads]] of the [[Alliance to Restore the Republic]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (56)
+## Pages in this category (60)
 
 - [['Bravo' Squad|"Bravo" Squad]]
 - [['Victor' squad|"Victor" squad]]
 - [[4th Squad]]
+- [[Ajax's squad]]
 - [[Altagak's Fangs]]
 - [[Altagak's Tusks]]
 - [[Andor team]]
@@ -29,10 +30,13 @@ This category is for [[Squad|squads]] of the [[Alliance to Restore the Republic]
 - [[Blue Rangers]]
 - [[Blue squad (2)|Blue squad]]
 - [[Buzz Boys]]
+- [[Carver's squad]]
+- [[Charmer's squad]]
 - [[Commando Team One]]
 - [[Cracken's Crew - Legends|Cracken's Crew/Legends]]
 - [[Darius squad]]
 - [[Delta Squad (Vrogas Vas)]]
+- [[Fektrin's squad]]
 - [[Gale Team]]
 - [[Geonosis strike team (Rebel)]]
 - [[Green Squad]]

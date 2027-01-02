@@ -1,8 +1,8 @@
 ---
 title: "Turos Noth"
 source: "https://starwars.fandom.com/wiki/Turos_Noth"
-revision: 15676896
-archived: 2026-12-03
+revision: 15920009
+archived: 2027-01-02
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"

@@ -3,8 +3,8 @@ title: "April 2"
 aliases:
   - "Apr 2"
 source: "https://starwars.fandom.com/wiki/April_2"
-revision: 15913213
-archived: 2026-12-31
+revision: 15914545
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -36,6 +36,7 @@ tags:
 - [[2009]] – *[[Star Wars Battlefront - Mobile Squadrons|Star Wars Battlefront: Mobile Squadrons]]* released.
 - 2009 – [[Frank Springer]] dies.
 - [[2010]] – "[[Bounty Hunters (episode)|Bounty Hunters]]" airs on Cartoon Network.
+- [[2014]] – [[Star Wars - Das offizielle Magazin 73|*Star Wars - Das offizielle Magazin* 73]] published.[^DOM73-3]
 - [[2015]] – [[David Esch]] dies.
 - [[2019]] – *[[Star Wars Legends Epic Collection - The Old Republic Vol. 3|Star Wars Legends Epic Collection: The Old Republic Vol. 3]]* published.
 - [[2020]] – [[Juan Giménez]] dies.
@@ -55,6 +56,7 @@ tags:
 
 [^Alec-Guinness-1]: *[[This Week! in Star Wars]]* [Star Wars: The High Republic Characters Revealed, Your Cute Pets, and more!](https://www.youtube.com/watch?v=1sxFUHcLRxw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200618055733/https://www.youtube.com/watch?v=1sxFUHcLRxw)) ([Posted on StarWars.com](https://web.archive.org/web/20200506211416/https://www.starwars.com/video/get-a-first-look-at-star-wars-the-high-republic-jedi-concept-art))
 [^Date-2]: [Das Offizielle Magazin #49](https://web.archive.org/web/20080611110044/https://www.starwars.com/community/fanclub/mag/news20080402.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20080402.html) is defunct)
+[^DOM73-3]: [Exklusive Vorschau: *Offizielles Star Wars Magazin* #74](https://jedi-bibliothek.de/2014/03/vorschau-offizielles-star-wars-magazin-73-april-2014) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241102202356/https://jedi-bibliothek.de/2014/03/vorschau-offizielles-star-wars-magazin-73-april-2014))
 
 ## External links
 

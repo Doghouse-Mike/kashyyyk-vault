@@ -3,8 +3,8 @@ title: "December 9"
 aliases:
   - "Dec 9"
 source: "https://starwars.fandom.com/wiki/December_9"
-revision: 15891833
-archived: 2026-12-21
+revision: 15914578
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -24,6 +24,7 @@ tags:
 - 2014 – [[Star Wars Insider 154|*Star Wars Insider* 154]] published.
 - [[2015]] – [[Star Wars Annual (2015) 1|*Star Wars Annual* (2015) 1]] published.
 - 2015 – "[[Legacy (episode)|Legacy]]" airs on [[Disney XD]].
+- 2015 – [[Star Wars - Das offizielle Magazin 80|*Star Wars - Das offizielle Magazin* 80]] published.[^DOM80-2]
 - [[2016]] – *[[Entertainment Weekly's Ultimate Guide to Rogue One]]* published.
 - [[2018]] – "[[Station Theta Black (episode)|Station Theta Black]]" airs on [[Disney Channel]].
 - [[2020]] – [[Star Wars (2020) 9|*Star Wars* (2020) 9]] published.
@@ -36,6 +37,7 @@ tags:
 ## Notes and references
 
 [^Robert-Blalack-1]: [Robert Blalack, Oscar-Winning Visual Effects Artist on 'Star Wars,' Dies at 73](https://www.hollywoodreporter.com/movies/movie-news/robert-blalack-dead-star-wars-visual-effects-1235088279) by Mike Barnes on [*The Hollywood Reporter*](https://en.wikipedia.org/wiki/The_Hollywood_Reporter) ([[February 7]], [[2022]]) ([backup link](https://web.archive.org/web/20251029030505/https://www.hollywoodreporter.com/movies/movie-news/robert-blalack-dead-star-wars-visual-effects-1235088279))
+[^DOM80-2]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
 
 ## External links
 

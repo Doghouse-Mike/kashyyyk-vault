@@ -1,8 +1,8 @@
 ---
 title: "Yoda's Mission"
 source: "https://starwars.fandom.com/wiki/Yoda's_Mission"
-revision: 15889333
-archived: 2026-12-21
+revision: 15919813
+archived: 2027-01-02
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"

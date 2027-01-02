@@ -1,8 +1,8 @@
 ---
 title: "Star Wars - Das offizielle Magazin 121"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_121"
-revision: 15890706
-archived: 2026-12-21
+revision: 15915568
+archived: 2027-01-02
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -44,8 +44,6 @@ tags:
 - "[[A Certain Point of View (department)|A Certain Point of View]]" (Journal of the Whills-exclusive)
 - "[[Prize Giveaway!]]"
 - "[[Database]]"
-
-\
 
 ## Notes and references
 

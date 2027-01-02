@@ -6,8 +6,8 @@ aliases:
   - "Delta 40"
   - "Delta-40"
 source: "https://starwars.fandom.com/wiki/RC-1140/Legends"
-revision: 15789532
-archived: 2026-12-02
+revision: 15915874
+archived: 2027-01-02
 categories:
   - "[[Category - Clone commandos]]"
   - "[[Category - Clone stormtroopers]]"

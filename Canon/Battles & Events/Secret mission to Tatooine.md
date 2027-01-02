@@ -3,8 +3,8 @@ title: "Secret mission to Tatooine"
 aliases:
   - "Battle of Tatooine"
 source: "https://starwars.fandom.com/wiki/Secret_mission_to_Tatooine"
-revision: 15913896
-archived: 2026-12-31
+revision: 15914349
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Canon articles]]"
@@ -208,6 +208,8 @@ Having escaped the Death Star, the *Millennium Falcon*—upon which the Empire, 
 
 After many years had passed, a [[Unidentified Whill|Whill]] tasked with recording key events of the galaxy believed that this mission was an appropriate starting point to deliver the story of the vast history the galaxy had gone through.[^Whills-13]
 
+During the [[First Order-Resistance War]], prior to [[Beaumont Kin]]'s first mission against the [[First Order]], he had a prolonged conversation with Leia Organa, confessing he was afraid. Organa recounted to him how she stood before Darth Vader and tried warning that the Imperial Senate would not react well to his attack on the *Tantive IV*. Kin would later include her story in his novel, *[[The Rise and Fall of the Galactic Empire]]*, remarking that it represented more than just bravery in the face of fear, speculating that while the Imperial Senate was largely hobbled, it represented a significant threat if they threw their support to the Rebel Alliance.[^RiseFall-44]
+
 ## Behind the scenes
 
 The secret mission to Tatooine first appeared in the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^Episode-IV-3]
@@ -291,7 +293,8 @@ The secret mission to Tatooine first appeared in the [[1977]] film [[Star Wars -
 [^Geektionary-40]: *[[Star Wars - Geektionary - The Galaxy from A - Z|Star Wars: Geektionary: The Galaxy from A - Z]]*
 [^Everything-You-Need-to-Know-41]: *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 [^SBTFA-42]: [[Star Wars (LINE Webtoon)|*Star Wars* LINE Webtoon]]
-[^Dantooine-Databank-43]: [Dantooine](https://www.starwars.com/databank/dantooine) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170706050836/https://www.starwars.com/databank/dantooine)) |
+[^Dantooine-Databank-43]: [Dantooine](https://www.starwars.com/databank/dantooine) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170706050836/https://www.starwars.com/databank/dantooine))
+[^RiseFall-44]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* |
 | --- |
 
 \

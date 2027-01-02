@@ -6,8 +6,8 @@ aliases:
   - "The barracks"
   - "The dojo"
 source: "https://starwars.fandom.com/wiki/Cylo's_base"
-revision: 15706834
-archived: 2026-12-02
+revision: 15915816
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire space stations]]"

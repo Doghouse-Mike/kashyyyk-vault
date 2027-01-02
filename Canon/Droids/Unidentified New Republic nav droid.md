@@ -1,8 +1,8 @@
 ---
 title: "Unidentified New Republic nav droid"
 source: "https://starwars.fandom.com/wiki/Unidentified_New_Republic_nav_droid"
-revision: 15723346
-archived: 2026-12-03
+revision: 15916402
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the New Republic]]"
@@ -50,6 +50,10 @@ The nav droid first appeared in the [[Part One - Master and Apprentice|first epi
 
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]" (First appearance)
 - [[Ahsoka 1|*Ahsoka* 1]]
+
+### Non-canon appearances
+
+- *[[William Shakespeare's Star Wars - Ahsoka's Tale - Part the First|William Shakespeare's Star Wars: Ahsoka's Tale - Part the First]]*
 
 ## Notes and references
 

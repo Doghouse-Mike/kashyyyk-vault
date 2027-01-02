@@ -1,8 +1,8 @@
 ---
 title: "The Luke Skywalker Initiative"
 source: "https://starwars.fandom.com/wiki/The_Luke_Skywalker_Initiative"
-revision: 15600831
-archived: 2026-12-03
+revision: 15919961
+archived: 2027-01-02
 categories:
   - "[[Category - 1981 releases]]"
   - "[[Category - Legends media]]"
@@ -40,17 +40,17 @@ tags:
 
 ## Plot summary
 
-As the *[[Millennium Falcon - Legends|Millennium Falcon]]* is pulled toward the [[DS-1 Orbital Battle Station - Legends|Death Star]], [[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]] prepare to make the ship appear abandoned: they alter the [[Ship's log|ship's log]], launch the [[Escape pod - Legends|escape pods]], and hide with all four passengers in [[Smuggling compartment - Legends|smuggling compartments]] below the deck. The compartments are shielded against scanners. When the ship lands, the [[Stormtrooper - Legends|stormtroopers]] who conduct the initial search do not find them. [[Obi-Wan Kenobi - Legends|Ben]] senses the presence of [[Anakin Skywalker - Legends|Darth Vader]] but does not reveal this to the others.
+As the *[[Millennium Falcon - Legends|Millennium Falcon]]* is pulled toward the [[DS-1 Orbital Battle Station - Legends|Death Star]], [[Han Solo - Legends|Han Solo]] and [[Chewbacca - Legends|Chewbacca]] prepare to make the ship appear abandoned: they alter the [[Ship's log|ship's log]], launch the [[Escape pod - Legends|escape pods]], and hide with all four passengers in [[Smuggling compartment - Legends|smuggling compartments]] below the deck. The compartments are shielded against scanners. When the ship lands, the [[Stormtrooper - Legends|stormtroopers]] who conduct the initial search do not find them. [[Obi-Wan Kenobi - Legends|Ben Kenobi]] senses the presence of [[Anakin Skywalker - Legends|Darth Vader]] but does not reveal this to the others.
 
 Han and Chewbacca overpower the [[Scanning crew BT-445 - Legends|scanning crew]] that come aboard the ship, then shoot two [[Stormtrooper - Legends|stormtroopers]] and put on their [[Stormtrooper armor - Legends|armor]]. In a similar fashion they take over the [[Docking Control Room 327|control room]] adjoining the docking bay. From a computer terminal in the room, [[R2-D2 - Legends|Artoo-Detoo]] locates the power source of the [[Tractor beam - Legends|tractor beam]] that is preventing the ship from leaving. Ben goes off to disable it; he instructs the others to remain with the droids to keep them safe.
 
-Artoo also discovers that [[Leia Organa Solo - Legends|Princess Leia]] is being detained on the station and scheduled to be terminated. Luke immediately determines to go rescue her and convinces Han and Chewbacca to help, offering the prospect of a reward from the [[Alliance to Restore the Republic - Legends|Rebel Alliance]]. Han and Luke put on their stolen armor, make Chewbacca appear to be a prisoner, and go to the [[Detention Level|detention Level]]. When their ruse begins to break down, they blast the [[Duty officer - Legends|Duty officer]] and three guards and retrieve Leia from her cell.
+Artoo also discovers that the [[Princess - Legends|Princess]] [[Leia Organa Solo - Legends|Leia Organa]] is being detained on the station and scheduled to be terminated. [[Luke Skywalker - Legends|Luke Skywalker]] immediately determines to go rescue her and convinces Han and Chewbacca to help, offering the prospect of a reward from the [[Alliance to Restore the Republic - Legends|Rebel Alliance]]. Han and Luke put on their stolen armor, make Chewbacca appear to be a prisoner, and go to the [[Deck 5|detention Level]]. When their ruse begins to break down, they blast the [[Duty officer - Legends|duty officer]] and three guards and retrieve Leia from her cell.
 
  https://starwars.fandom.com/wiki/File:ALittleShort-SWRadio.flac
 
 Luke forgets he is in disguise as he enters Leia's cell.
 
-But as soon as Leia is free, a new group of troopers arrive and begin shooting, leaving the the four pinned down in the detention block corridor. Speaking over a [[Comlink - Legends|comlink]], [[C-3PO - Legends|See-Threepio]] informs Luke that because of them, all systems in the Death Star have been put on alert. Leia takes a [[Blaster - Legends|blaster]] and shoots a hole in the wall through which they can enter the nearest [[Garbage pit|garbage chute]]. They survive an attack by an [[Dianoga - Legends|unseen trash-dwelling creature]], which runs away as quickly as it had appeared. The group soon learns why: the trash pit is a [[Garbage Compactor 3263827|compactor]], whose walls now begin to close in as the episode ends.
+But as soon as Leia is free, a new group of troopers arrive and begin shooting, leaving the four pinned down in the detention block corridor. Speaking over a [[Comlink - Legends|comlink]], [[C-3PO - Legends|See-Threepio]] informs Luke that because of them, all systems in the Death Star have been put on alert. Leia takes a [[Blaster - Legends|blaster]] and shoots a hole in the wall through which they can enter the nearest [[Garbage pit|garbage chute]]. They survive an attack by an [[Dianoga - Legends|unseen trash-dwelling creature]], which runs away as quickly as it had appeared. The group soon learns why: the trash pit is a [[Garbage Compactor 3263827|compactor]], whose walls now begin to close in as the episode ends.
 
 ## Continuity
 
@@ -108,7 +108,7 @@ Events
 
 Locations
 
-| - [[DS-1 Orbital Battle Station - Legends\|Death Star]]   - [[Docking Bay 327 - Legends\|Docking Bay 327]]     - [[Docking Control Room 327]]   - [[Deck 5]] (as Detention Level)     - [[Detention Block AA-23 - Legends\|Detention Block AA-23]]     - [[Garbage Compactor 3263827]]   - [[Tractor Beam 12 - Legends\|Tractor Beam 12]] (Mentioned only) |
+| - [[Alderaan system - Legends\|Alderaan system]] - [[DS-1 Orbital Battle Station - Legends\|Death Star]]   - [[Docking Bay 327 - Legends\|Docking Bay 327]]     - [[Docking Control Room 327]]   - [[Deck 5]] (as Detention Level)     - [[Detention Block AA-23 - Legends\|Detention Block AA-23]]     - [[Garbage Compactor 3263827]]   - [[Tractor Beam 12 - Legends\|Tractor Beam 12]] (Mentioned only) |
 | --- |
 
 Organizations and titles

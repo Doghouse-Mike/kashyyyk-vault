@@ -3,8 +3,8 @@ title: "Nathan (disambiguation)"
 aliases:
   - "Nathan"
 source: "https://starwars.fandom.com/wiki/Nathan_(disambiguation)"
-revision: 13798441
-archived: 2026-12-02
+revision: 15914693
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -21,6 +21,7 @@ tags:
 ## Real world
 
 - [[Nathan Butler]]
+- [[Nathan Carlson]]
 - [[Nathan Hamill]]
 - [[Nathan Kress]]
 - [[Nathan Larkins]]

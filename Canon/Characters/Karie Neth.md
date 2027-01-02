@@ -1,8 +1,8 @@
 ---
 title: "Karie Neth"
 source: "https://starwars.fandom.com/wiki/Karie_Neth"
-revision: 15820848
-archived: 2026-12-02
+revision: 15915205
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -49,9 +49,9 @@ tags:
 
 Baraan-Fa, Karie Neth's homeworld
 
-Karie Neth[^The-Extra-Five-1] was a [[Human|human]][^ROTJ-3] [[Gender|female]] [[Reproduction|born]] on the [[Planet|planet]] [[Baraan-Fa]][^The-Extra-Five-1] around [[18 BBY]].[^Date-2] She became best friends with another girl her age, [[Lanna]]. In [[1 ABY]], at age nineteen, Neth and Lanna joined the Rebel Alliance.[^The-Extra-Five-1] Neth served as a [[Rebel pilot|pilot]] in the [[Rebel Alliance Starfighter Corps|Starfighter Corps]] of the [[Alliance to Restore the Republic]]'s [[Rebel Alliance Navy|navy]] during the Alliance's [[Galactic Civil War|war]] against the [[Galactic Empire]].[^ROTJ-3] In [[4 ABY]], Alliance forces began gathering over the [[Planet|planet]] [[Sullust]] in preparation for an [[Battle of Endor|attack]] on the Empire's [[DS-2 Death Star II Mobile Battle Station|second Death Star]] [[Battle station|battle station]], which was being constructed in orbit of the [[Moon|moon]] [[Endor]]. Above Sullust,[^Timelines-4] Neth attended a briefing on the plan for the battle in a conference room on board[^ROTJ-3] *[[Home One]]*, the [[MC80A Home One Type Heavy Star Cruiser|MC80A Heavy Star Cruiser]] [[Flagship|flagship]] of the Alliance.[^USW-5]
+Karie Neth[^The-Extra-Five-1] was a [[Human|human]][^ROTJ-3] [[Gender|female]] [[Reproduction|born]] on the [[Planet|planet]] [[Baraan-Fa]][^The-Extra-Five-1] around [[18 BBY]].[^Date-2] She became best friends with another girl her age, [[Lanna]]. In [[1 ABY]], at age nineteen, Neth and Lanna joined the Rebel Alliance.[^The-Extra-Five-1] Neth served as a [[Rebel pilot|pilot]] in the [[Rebel Alliance Starfighter Corps|Starfighter Corps]] of the [[Alliance to Restore the Republic]]'s [[Rebel Alliance Navy|navy]] during the Alliance's [[Galactic Civil War|war]] against the [[Galactic Empire]].[^ROTJ-3] However, she did not have a chance to fly in any [[Squadron|squadrons]] despite her eagerness.[^The-Extra-Five-1] In [[4 ABY]], Alliance forces began gathering over the [[Planet|planet]] [[Sullust]] in preparation for an [[Battle of Endor|attack]] on the Empire's [[DS-2 Death Star II Mobile Battle Station|second Death Star]] [[Battle station|battle station]], which was being constructed in orbit of the [[Moon|moon]] [[Endor]].[^Timelines-4] The battle would mark Neth's first time flying as part of a squadron.[^The-Extra-Five-1]
 
-Before the briefing began, Neth stood at the base of the tiered seating in the room alongside several other [[Starfighter|starfighter]] [[Pilot|pilots]] before taking a seat at the end of one of the benches. The [[Sullustan]][^ROTJ-3] [[A - SF-01 B-wing starfighter|B-wing]] pilot [[Ten Numb]][^Numb-6] then approached[^ROTJ-3] her,[^The-Extra-Five-1] and the pair spoke until a chime noted the start of the briefing. Several members of the [[Alliance High Command]] then spoke while [[Hologram|holograms]] were displayed in the center of the room, starting with the Alliance's [[Chief of State (disambiguation)|leader]], [[Mon Mothma]]. As Mothma took the floor, After Mothma gave information about the [[Death Star]], [[Admiral]] [[Gial Ackbar]] detailed its defences and the fleet's attack plan, and [[General]] [[Crix Madine]] then spoke about a [[Endor strike team|strike team]] being sent to Endor itself.[^ROTJ-3]
+Above Sullust,[^Timelines-4] Neth attended a briefing on the plan for the battle in a conference room on board[^ROTJ-3] *[[Home One]]*, the [[MC80A Home One Type Heavy Star Cruiser|MC80A Heavy Star Cruiser]] [[Flagship|flagship]] of the Alliance.[^USW-5] Before the briefing began, Neth stood at the base of the tiered seating in the room alongside several other [[Starfighter|starfighter]] [[Pilot|pilots]] before taking a seat at the end of one of the benches. The [[Sullustan]][^ROTJ-3] [[A - SF-01 B-wing starfighter|B-wing]] pilot [[Ten Numb]][^Numb-6] then approached[^ROTJ-3] her,[^The-Extra-Five-1] and the pair spoke until a chime noted the start of the briefing. Several members of the [[Alliance High Command]] then spoke while [[Hologram|holograms]] were displayed in the center of the room, starting with the Alliance's [[Chief of State (disambiguation)|leader]], [[Mon Mothma]]. As Mothma took the floor, After Mothma gave information about the [[Death Star]], [[Admiral]] [[Gial Ackbar]] detailed its defences and the fleet's attack plan, and [[General]] [[Crix Madine]] then spoke about a [[Endor strike team|strike team]] being sent to Endor itself.[^ROTJ-3]
 
 ![Karie Neth danced next to Lumat (center) and Brethupp (right).|300](https://static.wikia.nocookie.net/starwars/images/2/26/Ewok_celebration_Neth.jpg/revision/latest/scale-to-width-down/800)
 
@@ -88,8 +88,7 @@ Prior to the book's release, Neth's story and the name of the character were rev
 
 ## Sources
 
-
-   [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
+- [Han Solo](https://web.archive.org/web/20140623184043/http://starwars.com/explore/encyclopedia/characters/hansolo) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/hansolo) is defunct) (Picture only)
 
 ## Notes and references
 

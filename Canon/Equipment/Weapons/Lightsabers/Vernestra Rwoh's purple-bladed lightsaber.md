@@ -4,8 +4,8 @@ aliases:
   - "Vernestra Rwoh's lightsaber"
   - "Vernestra's lightsaber"
 source: "https://starwars.fandom.com/wiki/Vernestra_Rwoh's_purple-bladed_lightsaber"
-revision: 15910804
-archived: 2026-12-27
+revision: 15917892
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lightwhips]]"

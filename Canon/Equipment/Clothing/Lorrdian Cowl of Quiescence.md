@@ -1,8 +1,8 @@
 ---
 title: "Lorrdian Cowl of Quiescence"
 source: "https://starwars.fandom.com/wiki/Lorrdian_Cowl_of_Quiescence"
-revision: 15056192
-archived: 2026-12-02
+revision: 15914380
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Headgear]]"
@@ -46,6 +46,7 @@ The Lorrdian Cowl of Quiescence appeared in the [[Star Wars Anthology Series|Ant
 
 ## Sources
 
+- [[Star Wars - Card Trader|*Star Wars*: Card Trader]] (Picture only)
 - [Rogue One: A Star Wars Story - Celebration Reel](https://www.youtube.com/watch?v=HUb_zpdyDpU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20191012012552/https://www.youtube.com/watch?v=HUb_zpdyDpU)) ([Posted on StarWars.com](https://web.archive.org/web/20191012012552/https://www.starwars.com/video/rogue-one-a-star-wars-story-celebration-reel)) (First pictured)
 - *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]* (First identified as Lorrdian Cowl of Quiescence)
 - [Much to Learn You Still Have: Talking *Rogue One* Aliens with Pablo Hidalgo](https://www.starwars.com/news/much-to-learn-you-still-have-talking-rogue-one-aliens-with-pablo-hidalgo) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191014043904/https://www.starwars.com/news/much-to-learn-you-still-have-talking-rogue-one-aliens-with-pablo-hidalgo))

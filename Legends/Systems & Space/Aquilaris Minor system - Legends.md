@@ -3,8 +3,8 @@ title: "Aquilaris Minor system/Legends"
 aliases:
   - "Aquilaris Minor system/Legends"
 source: "https://starwars.fandom.com/wiki/Aquilaris_Minor_system/Legends"
-revision: 15794215
-archived: 2026-12-02
+revision: 15919445
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"
@@ -52,8 +52,8 @@ The **Aquilaris Minor system** was a [[Star system - Legends|star system]] locat
 
 ## Sources
 
+- [[The Knight Errant Gazetteer|*Essential Atlas* Extra: The *Knight Errant* Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-- [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 
 ## Notes and references
 

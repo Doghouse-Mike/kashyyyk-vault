@@ -3,8 +3,8 @@ title: "Haven (rendezvous point)"
 aliases:
   - "Rebel rendezvous point"
 source: "https://starwars.fandom.com/wiki/Haven_(rendezvous_point)"
-revision: 15769466
-archived: 2026-12-02
+revision: 15916006
+archived: 2027-01-02
 categories:
   - "[[Category - Haven system locations]]"
   - "[[Category - Legends articles]]"

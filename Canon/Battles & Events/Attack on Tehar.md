@@ -3,8 +3,8 @@ title: "Attack on Tehar"
 aliases:
   - "Massacre on Tehar"
 source: "https://starwars.fandom.com/wiki/Attack_on_Tehar"
-revision: 15723842
-archived: 2026-12-02
+revision: 15918910
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 34 ABY]]"
   - "[[Category - Battles in the Mid Rim]]"

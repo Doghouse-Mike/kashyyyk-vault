@@ -3,8 +3,8 @@ title: "January 2"
 aliases:
   - "Jan 2"
 source: "https://starwars.fandom.com/wiki/January_2"
-revision: 15502439
-archived: 2026-12-02
+revision: 15914538
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,10 +22,15 @@ tags:
 - 2008 – [[Legacy (2006) 18|*Legacy* (2006) 18]] published.
 - [[2009]] – "[[Dooku Captured]]" airs on [[Cartoon Network]].
 - 2009 – *[[The Clone Wars - Bait|The Clone Wars: Bait]]* webcomic published on [[StarWars.com]].
+- [[2013]] – [[Star Wars - Das offizielle Magazin 68|*Star Wars - Das offizielle Magazin* 68]] published.[^DOM68-1]
 - [[2019]] – [[Age of Republic - Obi-Wan Kenobi 1|*Age of Republic - Obi-Wan Kenobi* 1]] published.
 - 2019 – [[Han Solo - Imperial Cadet 3|*Han Solo - Imperial Cadet* 3]] published.
 - [[2024]] – [[Star Wars - Darth Vader – Black, White & Red (trade paperback)|*Star Wars: Darth Vader – Black, White & Red* Treasury Edition]] published.
 - 2024 – *[[Young Jedi Adventures - The Jellyfruit Pursuit|Young Jedi Adventures: The Jellyfruit Pursuit]]* published.
+
+## Notes and references
+
+[^DOM68-1]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 68|*Star Wars - Das offizielle Magazin* 68]] was published on [[January 1]], [[2013]].
 
 ## External links
 

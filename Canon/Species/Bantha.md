@@ -3,8 +3,8 @@ title: "Bantha"
 aliases:
   - "Banthas"
 source: "https://starwars.fandom.com/wiki/Bantha"
-revision: 15893777
-archived: 2026-12-21
+revision: 15919235
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Tatooine]]"
@@ -214,6 +214,7 @@ For banthas' later appearances in the [[1997]] [[The Star Wars Trilogy Special E
 ### Non-canon sources
 
 - *[[LEGO Star Wars - Build Your Own Adventure|LEGO Star Wars: Build Your Own Adventure]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 
 ## Notes and references

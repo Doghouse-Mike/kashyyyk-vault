@@ -3,8 +3,8 @@ title: "Category:Images of TIE/ad v1s"
 aliases:
   - "Category:Images of TIE/ad v1s"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/ad_v1s"
-revision: 15288367
-archived: 2026-12-22
+revision: 15918441
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

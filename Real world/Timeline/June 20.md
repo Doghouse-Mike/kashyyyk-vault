@@ -3,8 +3,8 @@ title: "June 20"
 aliases:
   - "Jun 20"
 source: "https://starwars.fandom.com/wiki/June_20"
-revision: 15574470
-archived: 2026-12-02
+revision: 15915555
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,8 +26,11 @@ tags:
 - [[2016]] – "[[A Hero Discovered]]" airs on [[Disney XD]].
 - [[2018]] – [[Poe Dameron 28|*Poe Dameron* 28]] published.
 - [[2025]] – [[Jules Walter]] dies.
+- 2025 – [[Star Wars - Das offizielle Magazin 118|*Star Wars - Das offizielle Magazin* 118]] published.[^DOM118-1]
 
-\
+## Notes and references
+
+[^DOM118-1]: [Cover und Vorschau für das *Offiziellen Star Wars Magazin* und *JOTW* #118](https://jedi-bibliothek.de/2025/06/cover-und-vorschau-oswm-jotw-118/) by Alle Beiträge von Flo anzeigen on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250606182005/https://jedi-bibliothek.de/2025/06/cover-und-vorschau-oswm-jotw-118/))
 
 ## External links
 

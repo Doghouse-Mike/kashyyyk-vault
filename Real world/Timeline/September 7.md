@@ -3,8 +3,8 @@ title: "September 7"
 aliases:
   - "Sep 7"
 source: "https://starwars.fandom.com/wiki/September_7"
-revision: 15668843
-archived: 2026-12-03
+revision: 15914588
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -24,6 +24,7 @@ tags:
 - [[2004]] – *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]* released on [Mac OS X](https://en.wikipedia.org/wiki/Mac_OS_X).
 - [[2011]] – [[Dark Times—Out of the Wilderness 2|*Dark Times—Out of the Wilderness* 2]] published.
 - [[2016]] – [[Poe Dameron 6|*Poe Dameron* 6]] published.
+- 2016 – [[Star Wars - Das offizielle Magazin 83|*Star Wars - Das offizielle Magazin* 83]] published.[^DOM83-2]
 - [[2021]] – *[[Life Day Treasury]]* published.
 - 2021 – *[[The High Republic - The Edge of Balance, Vol. 1|The High Republic: The Edge of Balance, Vol. 1]]* published.
 - 2021 – *[[Dark Force Rising]]* published in paperback as part of *[[The Essential Legends Collection]]*.
@@ -38,6 +39,7 @@ tags:
 ## Notes and references
 
 [^Andy-Bradford-1]: *[[This Week! in Star Wars]]* [Build the LEGO Mos Eisley Cantina, Look Inside Marvel's Star Wars: The High Republic Comic,and More!](https://www.youtube.com/watch?v=4_3IbhbVMsY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200910204937/https://www.youtube.com/watch?v=4_3IbhbVMsY))
+[^DOM83-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]], though that schedule shifted to [[March]], [[June]], [[September]] and [[December]] following [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]'s release in December 2015. Thus, issue 83 was released on **September 7**, [[2016]].
 
 ## External links
 

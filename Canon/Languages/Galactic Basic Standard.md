@@ -5,8 +5,8 @@ aliases:
   - "English"
   - "Galactic Basic"
 source: "https://starwars.fandom.com/wiki/Galactic_Basic_Standard"
-revision: 15910122
-archived: 2026-12-27
+revision: 15919779
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Languages]]"

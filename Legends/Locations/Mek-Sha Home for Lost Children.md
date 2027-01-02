@@ -1,8 +1,8 @@
 ---
 title: "Mek-Sha Home for Lost Children"
 source: "https://starwars.fandom.com/wiki/Mek-Sha_Home_for_Lost_Children"
-revision: 15778967
-archived: 2026-12-02
+revision: 15915440
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Mek-Sha locations]]"
@@ -20,7 +20,7 @@ tags:
 > | **General information** | |
 > | Location | [[Mek-Sha]][^Dash-1] |
 
-**Mek-Sha Home for Lost Children** was an orphanage located on the [[Space station - Legends|space station]] of [[Mek-Sha]].[^Dash-1] [[Ri'kan Kateen|Ri'kan]] and [[Sa'har Kateen]] spent their earliest years in the orphanage sometime before the [[Third Galactic War]].[^Codex-2] In [[3626 BBY]],[^Date-3] [[Dirlid Bond]] was the director of the orphanage.[^Mail-4]
+**Mek-Sha Home for Lost Children** was an [[Orphanage - Legends|orphanage]] located on the [[Space station - Legends|space station]] of [[Mek-Sha]].[^Dash-1] [[Ri'kan Kateen|Ri'kan]] and [[Sa'har Kateen]] spent their earliest years in the orphanage sometime before the [[Third Galactic War]].[^Codex-2] In [[3626 BBY]],[^Date-3] [[Dirlid Bond]] was the director of the orphanage.[^Mail-4]
 
 ## Appearances
 

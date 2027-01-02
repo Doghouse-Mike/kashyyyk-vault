@@ -7,8 +7,8 @@ aliases:
   - "Specter-1"
   - "Spectre-1"
 source: "https://starwars.fandom.com/wiki/Kanan_Jarrus"
-revision: 15913136
-archived: 2026-12-31
+revision: 15919537
+archived: 2027-01-02
 categories:
   - "[[Category - 41st Elite Corps personnel]]"
   - "[[Category - Blind individuals]]"
@@ -25,7 +25,6 @@ categories:
   - "[[Category - Males]]"
   - "[[Category - Members of the Spectres]]"
   - "[[Category - Pilots]]"
-  - "[[Category - Requests for protection]]"
   - "[[Category - Smugglers]]"
   - "[[Category - Syndulla clan]]"
 homeworld:
@@ -1162,7 +1161,7 @@ While the other Spectres undertook a [[Operation Handoff|dangerous mission]] to 
 
 After Ezra Bridger received messages through Jarrus' Jedi holocron and the Malachor Sith holocron indicating that Obi-Wan Kenobi was in danger from Maul, Jarrus found a troubled Bridger in his quarters where the holocrons were kept. Jarrus, the other Spectres, Rex, and Commander Sato met at Chopper Base's command center to discuss the situation. Jarrus was unsure what the holocrons were trying to say while Rex thought that Kenobi had died. Since the Phoenix Squadron was planning to attack Lothal, Syndulla urged Bridger to focus on the mission ahead and to set aside his anxieties about Master Kenobi.[^Twin-Suns-14]
 
-Despite Syndulla's advice, Bridger and Chopper stole an [[RZ-1T trainer]] and traveled to Tatooine. After enduring an attack by [[Tusken Raider|Tusken Raiders]] and the scorching heat, the two rebels encountered Master Kenobi, who revealed that Maul had used the holocrons to lure Bridger to Tatooine. While Bridger and Chopper returned to Atollon on Maul's ship *Nightbrother*, Kenobi dealt with Maul and slew the darksider. Jarrus, Syndulla, and Orrelios met Ezra and Chopper when they returned to Chopper Base. Bridger apologized for leaving and stressed that his fellow Spectres were his family.[^Twin-Suns-14]
+Despite Syndulla's advice, Bridger and Chopper stole an [[RZ-1T A-wing|RZ-1T trainer]] and traveled to Tatooine. After enduring an attack by [[Tusken Raider|Tusken Raiders]] and the scorching heat, the two rebels encountered Master Kenobi, who revealed that Maul had used the holocrons to lure Bridger to Tatooine. While Bridger and Chopper returned to Atollon on Maul's ship *Nightbrother*, Kenobi dealt with Maul and slew the darksider. Jarrus, Syndulla, and Orrelios met Ezra and Chopper when they returned to Chopper Base. Bridger apologized for leaving and stressed that his fellow Spectres were his family.[^Twin-Suns-14]
 
 #### Battle of Atollon
 

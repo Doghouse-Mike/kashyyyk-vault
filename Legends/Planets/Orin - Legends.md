@@ -3,8 +3,8 @@ title: "Orin/Legends"
 aliases:
   - "Orin/Legends"
 source: "https://starwars.fandom.com/wiki/Orin/Legends"
-revision: 15103065
-archived: 2026-12-02
+revision: 15915357
+archived: 2027-01-02
 categories:
   - "[[Category - Bespin system locations]]"
   - "[[Category - Legends articles]]"
@@ -69,6 +69,10 @@ tags:
 > | Native species | None |
 
 A [[Volcano - Legends|volcanic]] world, **Orin** occupied the second-[[Planet - Legends|planet]] position within the [[Bespin system - Legends|Bespin system]] in the [[Outer Rim Territories - Legends|Outer Rim Territories]].[^TEA-1] The planet had an elliptical [[Orbit - Legends|orbit]], passing through the [[Asteroid - Legends|asteroids]] of the nearby [[Velser's Ring - Legends|Velser's Ring]] twice during its [[Standard year - Legends|year]]. The planet's black surface was rocked by frequent [[Groundquake - Legends|groundquakes]] and covered with rivers of lava and erupting [[Volcano - Legends|volcanoes]]. Orin's surface temperature was unbearably high and its [[Atmosphere - Legends|atmosphere]] was choked with thick soot and ash that rained down from the sky.
+
+## Appearances
+
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]* (as dark planet)
 
 ## Sources
 

@@ -4,8 +4,8 @@ aliases:
   - "Mobquet Zephyr-J"
   - "Zephyr-J"
 source: "https://starwars.fandom.com/wiki/Zephyr-J_speeder_bike"
-revision: 15686758
-archived: 2026-12-03
+revision: 15917996
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mobquet Swoops and Speeders products]]"

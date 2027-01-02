@@ -1,12 +1,12 @@
 ---
 title: "The Orphanage"
 source: "https://starwars.fandom.com/wiki/The_Orphanage"
-revision: 15453904
-archived: 2026-12-03
+revision: 15920010
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Orphanages]]"
   - "[[Category - Stubs]]"
+  - "[[Category - Vespaara locations]]"
 affiliation:
   - "[[Hunters of the Outer Rim]]"
 continuity: "Canon"

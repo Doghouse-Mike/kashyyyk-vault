@@ -1,8 +1,8 @@
 ---
 title: "Unidentified New Republic comm officer"
 source: "https://starwars.fandom.com/wiki/Unidentified_New_Republic_comm_officer"
-revision: 15723345
-archived: 2026-12-03
+revision: 15916409
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -47,6 +47,10 @@ The comm officer first appeared in the [[Part One - Master and Apprentice|first 
 
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice|Part One: Master and Apprentice]]" (First appearance)
 - [[Ahsoka 1|*Ahsoka* 1]]
+
+### Non-canon appearances
+
+- *[[William Shakespeare's Star Wars - Ahsoka's Tale - Part the First|William Shakespeare's Star Wars: Ahsoka's Tale - Part the First]]*
 
 ## Notes and references
 

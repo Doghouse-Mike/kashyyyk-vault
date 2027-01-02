@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (2,632)
+## Pages in this category (2,644)
 
 - [['Mouse' Temple|"Mouse" Temple]]
 - [[1125 BBY]]
@@ -40,6 +40,7 @@ In other languages
 - [[21st floor]]
 - [[26-424]]
 - [[2X-NM]]
+- [[317th Imperial Fighter Squadron]]
 - [[4077th Medical Army Spatial Hospital]]
 - [[41st eon]]
 - [[437VX33]]
@@ -849,6 +850,7 @@ In other languages
 - [[Gordunga]]
 - [[Gorgone]]
 - [[Gorgorror]]
+- [[Gorj Gapal]]
 - [[Gorooves]]
 - [[Gowan]]
 - [[Gragg]]
@@ -903,6 +905,7 @@ In other languages
 - [[Haiku festival]]
 - [[Hair jelly]]
 - [[Hamilton Hammond]]
+- [[Hammer of the Sith]]
 - [[Hammerhead (assassin)]]
 - [[Hampa]]
 - [[Han Dardell Thorpe]]
@@ -1020,8 +1023,5 @@ In other languages
 - [[Infini-lift Lightspeed]]
 - [[INFRAC]]
 - [[INS Intimidator]]
-- [[Insta-Lift 2000 SE]]
-- [[Instant camera]]
-- [[Interdimensional kidnapping]]
 
-*…and 1,632 more — see this note's backlinks.*
+*…and 1,644 more — see this note's backlinks.*

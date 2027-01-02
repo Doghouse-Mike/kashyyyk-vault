@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (87)
+## Pages in this category (88)
 
 - [[Action Tidings studio]]
 - [[Action Tidings Tower]]
@@ -105,6 +105,7 @@ In other languages
 - [[Ugnorgrad Swampway]]
 - [[Ugnorgrad - Legends|Ugnorgrad/Legends]]
 - [[Unidentified Bespin Podracing course]]
+- [[Unidentified orphanage (Bespin)]]
 - [[Unidentified resort club]]
 - [[Vapor Room]]
 - [[Wonders of the Galaxy (exhibit)]]

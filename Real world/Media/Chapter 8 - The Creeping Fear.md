@@ -4,8 +4,8 @@ aliases:
   - "Chapter 8: The Creeping Fear"
   - "The Creeping Fear"
 source: "https://starwars.fandom.com/wiki/Chapter_8:_The_Creeping_Fear"
-revision: 15900338
-archived: 2026-12-21
+revision: 15915347
+archived: 2027-01-02
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -158,7 +158,7 @@ Locations
 
 Organizations and titles
 
-| - [[Captain]] - [[Chief]] (Mentioned only) - [[Commando]] - [[Crimson Dawn]] (Mentioned only) - [[Galactic Empire]]   - [[Galactic Emperor]] (Mentioned only)   - [[Imperial Military]]     - [[Conscription trooper pilot]]     - [[Imperial Army]]       - [[Stormtrooper Corps]]         - [[TK stormtrooper]]   - [[Inquisitorius]]     - [[Inquisitor]]       - [[Brother (Inquisitorius)\|Brother]] - [[Janix's government]]   - [[Janix Civil Defense]]     - [[Tactical Defense Force]] - [[Jedi Order]] (Mentioned only)   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan\|Jedi Padawan]] - [[Jedi hunter]] - [[Law enforcement agency]] - [[Lawsons]] - [[Lord]] - [[Mandalorian]] - [[Nightbrothers]] - [[Officer]]   - [[Lieutenant]] - [[Prisoner]] - [[Pyke Syndicate]] (Indirect mention only) - [[Sith]] (Vision to Maul)   - [[Darth]] (Vision to Maul)   - [[Dark Lord of the Sith]] (Vision to Maul)   - [[Sith apprentice\|Sith Apprentice]] (Vision to Maul)   - [[Sith Lord]] (Vision to Maul)   - [[Sith Master]] (Vision to Maul) - [[Smuggler]] |
+| - [[Captain]] - [[Chief]] (Mentioned only) - [[Commando]] - [[Crimson Dawn]] (Mentioned only) - [[Galactic Empire]]   - [[Galactic Emperor]] (Mentioned only)   - [[Imperial Military]]     - [[Conscription trooper pilot]]     - [[Imperial Army]]       - [[Stormtrooper Corps]]         - [[TK stormtrooper]]   - [[Inquisitorius]]     - [[Inquisitor]]       - [[Brother (Inquisitorius)\|Brother]] - [[Janix's government]]   - [[Janix Civil Defense]]     - [[Tactical Defense Force]] - [[Jedi Order]] (Mentioned only)   - [[Jedi]]   - [[Jedi Master]]   - [[Padawan\|Jedi Padawan]] - [[Jedi hunter]] - [[Lady]] - [[Law enforcement agency]] - [[Lawsons]] - [[Lord]] - [[Mandalorian]] - [[Nightbrothers]] - [[Officer]]   - [[Lieutenant]] - [[Prisoner]] - [[Pyke Syndicate]] (Indirect mention only) - [[Sith]] (Vision to Maul)   - [[Darth]] (Vision to Maul)   - [[Dark Lord of the Sith]] (Vision to Maul)   - [[Sith apprentice\|Sith Apprentice]] (Vision to Maul)   - [[Sith Lord]] (Vision to Maul)   - [[Sith Master]] (Vision to Maul) - [[Smuggler]] |
 | --- |
 
 Sentient species

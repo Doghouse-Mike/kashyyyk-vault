@@ -1,8 +1,8 @@
 ---
 title: "Gharial"
 source: "https://starwars.fandom.com/wiki/Gharial"
-revision: 15894960
-archived: 2026-12-21
+revision: 15914910
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -175,14 +175,15 @@ Gharial was portrayed by [[Andrew Brooke]] in the live-action [[Disney+]] series
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Andor Season 2 Companion|*Andor* Season 2 Companion]]" — [[Star Wars Insider 233|*Star Wars Insider* 233]] (Indirect mention only)
-- [[2026 Topps Star Wars Chrome]] Card: Sergeant Gharial
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #67: Sergeant Gharial
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #67: Sergeant Gharial
 - [Sergeant Gharial](https://www.starwars.com/databank/sergeant-gharial) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20250514145022/https://www.starwars.com/databank/sergeant-gharial))
 
 ## Notes and references
 
 [^Date-1]: "[[Make It Stop]]" dates the events of "[[Who Else Knows_|Who Else Knows?]]" and "[[Jedha, Kyber, Erso]]" to [[1 BBY]]. The audio description of the latter episode established that Gharial is [[Death|killed]] on [[Coruscant]] during its events.
 [^WhoElse-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Who Else Knows_|Who Else Knows?]]"
-[^Card-Trader-3]: [[2026 Topps Star Wars Chrome]] Card: Sergeant Gharial
+[^Card-Trader-3]: [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: Sergeant Gharial
 [^WhoElseAD-4]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Who Else Knows_|Who Else Knows?]]" (Audio description from [[Disney+]])
 [^Kyber-5]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Jedha, Kyber, Erso]]"
 [^Databank-6]: [Sergeant Gharial](https://www.starwars.com/databank/sergeant-gharial) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20250514145022/https://www.starwars.com/databank/sergeant-gharial))

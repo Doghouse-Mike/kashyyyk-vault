@@ -3,8 +3,8 @@ title: "Toren's interpreter"
 aliases:
   - "Papa Toren's interpreter"
 source: "https://starwars.fandom.com/wiki/Toren's_interpreter"
-revision: 14765563
-archived: 2026-12-03
+revision: 15914612
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -40,7 +40,7 @@ A **Ximpi** was the interpreter of [[Toren|Papa Toren]] on the [[Planet|planet]]
 
 ## Behind the scenes
 
-Toren's interpreter appeared in the [[2015]] [[Marvel Comics]] [[Star Wars comic books|comic book]] [[Lando 1|*Lando* 1]], which was written by [[Charles Soule]] and illustrated by [[Alex Maleev]].
+Toren's interpreter appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^L1-1] on [[July 8]], [[2015]].[^Marvel-2]
 
 ## Appearances
 
@@ -49,6 +49,7 @@ Toren's interpreter appeared in the [[2015]] [[Marvel Comics]] [[Star Wars comic
 ## Notes and references
 
 [^L1-1]: [[Lando 1|*Lando* 1]]
+[^Marvel-2]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

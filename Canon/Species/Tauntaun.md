@@ -3,8 +3,8 @@ title: "Tauntaun"
 aliases:
   - "Tauntauns"
 source: "https://starwars.fandom.com/wiki/Tauntaun"
-revision: 15894346
-archived: 2026-12-21
+revision: 15919285
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Hoth]]"
@@ -171,6 +171,7 @@ Stop motion scenes were filmed with motion-control cameras. A full-sized prop wa
    "[[Growing Up with the Force]]" — [[Star Wars Insider 151|*Star Wars Insider* 151]] (reprinted in [[The Best of Star Wars Insider Volume 3|*The Best of Star Wars Insider* Volume 3]])
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
 - *[[LEGO Star Wars - Build Your Own Adventure|LEGO Star Wars: Build Your Own Adventure]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 
 ## Notes and references

@@ -3,8 +3,8 @@ title: "March 23"
 aliases:
   - "Mar 23"
 source: "https://starwars.fandom.com/wiki/March_23"
-revision: 15861362
-archived: 2026-12-02
+revision: 15915523
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,15 +26,23 @@ tags:
 - 2016 – [[Obi-Wan and Anakin 3|*Obi-Wan and Anakin* 3]] published.
 - [[2018]] – [[Debbie Lee Carrington]] dies.
 - [[2020]] – [[Star Wars Adventures - Return to Vader's Castle (trade paperback)|*Star Wars Adventures: Return to Vader's Castle* trade paperback]] published.
+- 2020 – [[Star Wars - Das offizielle Magazin 97|*Star Wars - Das offizielle Magazin* 97]] published.[^DOM97-1]
 - [[2021]] – *[[Star Wars - Doctor Aphra Omnibus Vol. 1|Star Wars: Doctor Aphra Omnibus Vol. 1]]* published.
 - 2021 – *[[Star Wars Legends Epic Collection - The New Republic Vol. 5|Star Wars Legends Epic Collection: The New Republic Vol. 5]]* published.
 - 2021 – *[[TIE Fighters (reference book)|TIE Fighters]]* published
 - [[2022]] – [[Darth Vader (2020) 21|*Darth Vader* (2020) 21]] published.
 - 2022 – [[Doctor Aphra (2020) 19|*Doctor Aphra* (2020) 19]] published.
+- 2022 – [[Star Wars - Das offizielle Magazin 105|*Star Wars - Das offizielle Magazin* 105]] published.[^DOM105-2]
 - [[2025]] – "[[Unmasked]]" and "[[Just Like Wes - Raxlo to the Rescue|Just Like Wes / Raxlo to the Rescue]]" aired on [[Disney Junior]].
 - [[2027]] – *[[Ahsoka - A Novelization of Season One|Ahsoka: A Novelization of Season One]]* to be published.
-- 2027 – '[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]] *to be published.*
+- 2027 – [[Ahsoka - A Novelization of Season One (audiobook)|*Ahsoka: A Novelization of Season One* audiobook]] to be released.
+- 2027 – *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]* to be published.
 - 2027 – *[[Art of Coloring - Star Wars - Starfighter|Art of Coloring: Star Wars: Starfighter]]* to be published.
+
+## Notes and references
+
+[^DOM97-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 97](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-97-ydoswm00120) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230129065440/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-97-ydoswm00120))
+[^DOM105-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 105](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-105-ydoswm00122) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230326090045/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-105-ydoswm00122))
 
 ## External links
 

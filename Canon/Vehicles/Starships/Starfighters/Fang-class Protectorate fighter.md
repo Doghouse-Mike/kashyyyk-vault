@@ -5,8 +5,8 @@ aliases:
   - "Fang-class"
   - "Mandalorian Fang Fighter"
 source: "https://starwars.fandom.com/wiki/Fang-class_Protectorate_fighter"
-revision: 15873061
-archived: 2026-12-02
+revision: 15914385
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - MandalMotors products]]"
@@ -30,8 +30,8 @@ affiliation:
   - "[[Citizens' Fleet]]"
 type: "Starfighter"
 manufacturer:
-  - "[[SoroSuub Corporation]]"
   - "[[MandalMotors]]"
+  - "[[SoroSuub Corporation]]"
 cost: "185,000 credits; 180,000 credits; 120,000 credits"
 length: "10.56 meters (34.54 feet)"
 atmo_speed: "900 kph"
@@ -59,23 +59,23 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Manufacturer | • [[SoroSuub Corporation]][^Dawn-1]<br>• [[MandalMotors]][^Encyclopedia-of-Starfighters-and-Other-Vehicles-2] |
+> | Manufacturer | • [[MandalMotors]][^Encyclopedia-of-Starfighters-and-Other-Vehicles-1]<br>• [[SoroSuub Corporation]][^Dawn-2] |
 > | Model | *Fang*-class[^USW-NE-3] |
 > | Type | [[Starfighter]][^ProtectorateExpansion-4][^databank-5] |
-> | Cost | • 185,000 [[Galactic Credit Standard\|credits]][^Dawn-1]<br>• 180,000 credits[^Starships-6]<br>• 120,000 credits[^No-Disintegrations-7] |
+> | Cost | • 185,000 [[Galactic Credit Standard\|credits]][^Dawn-2]<br>• 180,000 credits[^Starships-6]<br>• 120,000 credits[^No-Disintegrations-7] |
 > | **Technical specifications** | |
 > | Length | 10.56 meters (34.54 feet)[^Final-8] |
-> | Maximum atmospheric speed | 900 [[Kilometer per hour\|kph]][^Encyclopedia-of-Starfighters-and-Other-Vehicles-2] |
+> | Maximum atmospheric speed | 900 [[Kilometer per hour\|kph]][^Encyclopedia-of-Starfighters-and-Other-Vehicles-1] |
 > | Engine unit(s) | 3[^ZealousRecruit-9] |
-> | Hyperdrive rating | Class 2[^Encyclopedia-of-Starfighters-and-Other-Vehicles-2] |
-> | Hyperdrive system | [[Hyperdrive\|Equipped]][^Encyclopedia-of-Starfighters-and-Other-Vehicles-2] |
+> | Hyperdrive rating | Class 2[^Encyclopedia-of-Starfighters-and-Other-Vehicles-1] |
+> | Hyperdrive system | [[Hyperdrive\|Equipped]][^Encyclopedia-of-Starfighters-and-Other-Vehicles-1] |
 > | Shielding | None[^Fearless-10] |
 > | Sensor systems | Medium range[^Starships-6] |
 > | Navigation system | [[Navigation computer]][^No-Disintegrations-7] |
 > | Armament | • 2 forward wing-mounted [[Laser cannon\|laser cannons]][^databank-5]<br>• 1 hidden ventral [[Proton torpedo\|proton torpedo]] [[Proton torpedo launcher\|port]][^databank-5][^ZealousRecruit-9]<br>• [[Electro-chaff missile\|Electro-chaff missiles]][^SWZ-11] |
 > | Crew | 1 [[Pilot\|pilot]][^Fearlessness-12] |
 > | Passengers | None[^No-Disintegrations-7] |
-> | Consumables | 1[^No-Disintegrations-7]-3 [[Standard day\|days]][^Dawn-1] |
+> | Consumables | 1[^No-Disintegrations-7]-3 [[Standard day\|days]][^Dawn-2] |
 > | **Usage** | |
 > | Availability | Limited[^ProtectorateExpansion-4] |
 > | Role(s) | [[Starfighter combat]][^ProtectorateExpansion-4] |
@@ -94,9 +94,9 @@ The Fang fighter was equally lethal in atmospheric and space combat.
 
 Fang fighters were fast[^ProtectorateExpansion-4] and highly maneuverable[^ConcordDawnVeteran-20] [[Starship|starship]] designed specifically for combat. The craft's narrow attack profile[^ConcordDawnAce-15] and swivel-mounted wings that provided vectored-thrust control gave the fighter unmatched agility.[^ConcordDawnVeteran-20]
 
-The [[Tooth|Fang]] fighter was designed and manufactured by [[MandalMotors]],[^No-Disintegrations-7] and [[SoroSuub Corporation]][^Dawn-1] Possessing a frame that was considered elegant yet aggressive in design, the Fang fighter had a thin, angular silhouette and a cranked-delta platform that gave the vessel an unmistakable profile. The fighter's fuselage took the form of a small, elongated hexagon with a low-profile canopy that covered the vessel's midship-mounted [[Cockpit|cockpit]]; the starfighter's aft section was dominated by a single, large, high-output [[Ion engine|ion engine]]. Two articulated [[S-foils|S-foil]] wings were mounted to the fighter's fuselage, each capable of rotating and able to be raised or lowered, and possessed of a large, additional ion [[Engine|engine]]. The Fang fighter featured a sophisticated vectored thrust system, advanced flight controls, and automated vernier thrusters.[^No-Disintegrations-7]
+The [[Tooth|Fang]] fighter was designed and manufactured by [[MandalMotors]][^No-Disintegrations-7] and [[SoroSuub Corporation]].[^Dawn-2] Possessing a frame that was considered elegant yet aggressive in design, the Fang fighter had a thin, angular silhouette and a cranked-delta platform that gave the vessel an unmistakable profile. The fighter's fuselage took the form of a small, elongated hexagon with a low-profile canopy that covered the vessel's midship-mounted [[Cockpit|cockpit]]; the starfighter's aft section was dominated by a single, large, high-output [[Ion engine|ion engine]]. Two articulated [[S-foils|S-foil]] wings were mounted to the fighter's fuselage, each capable of rotating and able to be raised or lowered, and possessed of a large, additional ion [[Engine|engine]]. The Fang fighter featured a sophisticated vectored thrust system, advanced flight controls, and automated vernier thrusters.[^No-Disintegrations-7]
 
-Fang fighters could accommodate a single [[Pilot|pilot]],[^Fearlessness-12] with no room for other passengers, and enough consumables for one[^No-Disintegrations-7] to three [[Standard day|standard days]].[^Dawn-1] They possessed an array of close range [[Sensor|sensors]], a class 2 [[Hyperdrive|hyperdrive]], and an onboard [[Navigation computer|navigation computer]]. The Fang fighter's S-foil wings housed the majority of the starfighter's weapon systems, which comprised of a pair of forward-mounted [[Laser cannon|laser cannons]]. Just forward of the cockpit, mounted in the fighter's underside, was a retractable [[Proton torpedo launcher|torpedo launcher]] that carried a single [[Proton torpedo|proton torpedo]], offering the vessel a degree of tactical flexibility.[^No-Disintegrations-7] The hidden launcher allowed a pilot to launch a devastating salvo before their quarry realized the vessel was carrying ordnance.[^ZealousRecruit-9] Fang fighters typically cost between 120,000[^No-Disintegrations-7] to 185,000 [[Galactic Credit Standard|credits]].[^Dawn-1]
+Fang fighters could accommodate a single [[Pilot|pilot]],[^Fearlessness-12] with no room for other passengers, and enough consumables for one[^No-Disintegrations-7] to three [[Standard day|standard days]].[^Dawn-2] They possessed an array of close range [[Sensor|sensors]], a class 2 [[Hyperdrive|hyperdrive]], and an onboard [[Navigation computer|navigation computer]]. The Fang fighter's S-foil wings housed the majority of the starfighter's weapon systems, which comprised of a pair of forward-mounted [[Laser cannon|laser cannons]]. Just forward of the cockpit, mounted in the fighter's underside, was a retractable [[Proton torpedo launcher|torpedo launcher]] that carried a single [[Proton torpedo|proton torpedo]], offering the vessel a degree of tactical flexibility.[^No-Disintegrations-7] The hidden launcher allowed a pilot to launch a devastating salvo before their quarry realized the vessel was carrying ordnance.[^ZealousRecruit-9] Fang fighters typically cost between 120,000[^No-Disintegrations-7] to 185,000 [[Galactic Credit Standard|credits]].[^Dawn-2]
 
 ## Role
 
@@ -111,7 +111,7 @@ The Fang fighter was custom-built for [[Starfighter combat|starfighter combat]],
 
 ## History
 
-The Fang fighter was manufactured by MandalMotors[^No-Disintegrations-7] and SoroSuub Corporation[^Dawn-1] during the the last years of the [[Galactic Republic]], and during this time it found significant use among the forces of the [[Journeyman Protector|Mandalorian Protectors]] of [[Concord Dawn]], who purchased the majority of the line. This led to the Fang fighter becoming known colloquially as the "Protectorate fighter."[^No-Disintegrations-7] Favored by the [[Concord Dawn Protectorate]]'s elite pilots,[^ConcordDawnAce-15] Fang fighters became a common sight throughout the [[Concord Dawn system]] and across the [[Mandalore sector]].[^No-Disintegrations-7]
+The Fang fighter was manufactured by MandalMotors[^No-Disintegrations-7] and SoroSuub Corporation[^Dawn-2] during the the last years of the [[Galactic Republic]], and during this time it found significant use among the forces of the [[Journeyman Protector|Mandalorian Protectors]] of [[Concord Dawn]], who purchased the majority of the line. This led to the Fang fighter becoming known colloquially as the "Protectorate fighter."[^No-Disintegrations-7] Favored by the [[Concord Dawn Protectorate]]'s elite pilots,[^ConcordDawnAce-15] Fang fighters became a common sight throughout the [[Concord Dawn system]] and across the [[Mandalore sector]].[^No-Disintegrations-7]
 
 ![Mandalorian Protectors pilot Fang Fighters in defense of the .|250](https://static.wikia.nocookie.net/starwars/images/6/67/Databank-Fang-Fighters.png/revision/latest/scale-to-width-down/800)
 
@@ -201,8 +201,8 @@ In a December [[2016]] update for the mobile game *[[Star Wars - Commander|Star 
 
 ## Notes and references
 
-[^Dawn-1]: *[[Dawn of Rebellion]]*
-[^Encyclopedia-of-Starfighters-and-Other-Vehicles-2]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^Encyclopedia-of-Starfighters-and-Other-Vehicles-1]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^Dawn-2]: *[[Dawn of Rebellion]]*
 [^USW-NE-3]: *[[Ultimate Star Wars, New Edition]]*
 [^ProtectorateExpansion-4]: *[[Star Wars - X-Wing Miniatures Game|Star Wars: X-Wing Miniatures Game]]* — [[Protectorate Starfighter Expansion Pack]]
 [^databank-5]: [Fang Fighter](https://www.starwars.com/databank/fang-fighter) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20160526014220/https://www.starwars.com/databank/fang-fighter))

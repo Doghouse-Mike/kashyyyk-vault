@@ -1,8 +1,8 @@
 ---
 title: "Aldera Alps"
 source: "https://starwars.fandom.com/wiki/Aldera_Alps"
-revision: 15656144
-archived: 2026-12-02
+revision: 15915673
+archived: 2027-01-02
 categories:
   - "[[Category - Alderaan locations]]"
   - "[[Category - Canon articles]]"

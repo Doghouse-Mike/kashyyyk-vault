@@ -4,8 +4,8 @@ aliases:
   - "Boba Fett: Crossfire"
   - "Boba Fett 2: Crossfire"
 source: "https://starwars.fandom.com/wiki/Boba_Fett:_Crossfire"
-revision: 15909758
-archived: 2026-12-27
+revision: 15915448
+archived: 2027-01-02
 categories:
   - "[[Category - 2002 releases]]"
   - "[[Category - Legends media]]"
@@ -100,52 +100,52 @@ Japanese - ボバ・フェット（２）
 
 Characters
 
-| - [[CT-4 - 619\|CT-4/619]] (First appearance) - [[CT-5 - 501\|CT-5/501]] (First appearance) - [[Cydon Prax]] (First appearance) - [[Dooku - Legends\|Dooku/Darth Tyranus]] - [[Boba Fett - Legends\|Boba Fett]] "Teff" - [[Jango Fett - Legends\|Jango Fett]] (Mentioned only) - [[Ecclessis Figg - Legends\|Ecclessis Figg]] (Mentioned only) - [[Garr]] (First appearance) - [[Garr's father]] (First mentioned) - [[Garr's mother]] (First mentioned) - [[Glynn-Beti]] (First appearance) - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] (Mentioned only) - [[Aurra Sing - Legends\|Aurra Sing]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] (Mentioned only) - [[Ulu Ulix]] (First appearance) - Unidentified Geonosian warrior (Raxus Prime) - [[Mace Windu - Legends\|Mace Windu]] (Mentioned only) |
-| --- |
+| - [[CT-4 - 619\|CT-4/619]] (First appearance) - [[CT-5 - 501\|CT-5/501]] (First appearance) - [[Dooku - Legends\|Dooku/Darth Tyranus]] - [[Boba Fett - Legends\|Boba Fett]] "Teff" - [[Jango Fett - Legends\|Jango Fett]] (Mentioned only) - [[Ecclessis Figg - Legends\|Ecclessis Figg]] (Mentioned only) - [[Garr]] (First appearance) - [[Garr's father]] (First mentioned) - [[Garr's mother]] (First mentioned) - [[Glynn-Beti]] (First appearance) | - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] (Mentioned only) - [[Cydon Prax]] (First appearance) - [[Aurra Sing - Legends\|Aurra Sing]] - [[Anakin Skywalker - Legends\|Anakin Skywalker]] (Mentioned only) - [[Ulu Ulix]] (First appearance) - [[Unidentified Geonosian warrior (Raxus Prime)]] - [[Unidentified Givin driver]] (First appearance) - [[Unidentified Neimoidian (Raxus Prime)]] (First appearance) - [[Unidentified Ugnaught driver]] (First appearance) - [[Mace Windu - Legends\|Mace Windu]] (Mentioned only) |
+| --- | --- |
 
 Organisms
 
-| - [[Thranta - Legends\|Thranta]] |
+| - [[Bird - Legends\|Bird]] (Mentioned only) - [[Thranta - Legends\|Thranta]] |
 | --- |
 
 Droid models
 
-| - [[B1-series battle droid - Legends\|B1-series battle droid]] - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] - [[Technical droid\|Tech droid]] - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
+| - [[B1-series battle droid - Legends\|B1-series battle droid]] - [[B2-series super battle droid - Legends\|B2 super battle droid]] - [[Cleaning droid - Legends\|Custodial droid]] - [[OG-9 homing spider droid - Legends\|OG-9 homing spider droid]] - Slave droid - [[Technical droid\|Tech droid]] - [[Vulture-class starfighter - Legends\|Variable Geometry Self-Propelled Battle Droid, Mark I]] |
 | --- |
 
 Events
 
-| - [[Clone Wars - Legends\|Clone Wars]]   - [[Conquest of Raxus Prime]]   - [[Escape from Bespin]]   - [[Battle of Excarga\|First Battle of Excarga]] (Mentioned only)   - [[Battle of Excarga\|Second Battle of Excarga]] (Mentioned only) |
+| - [[First Battle of Geonosis - Legends\|Battle of Geonosis]] (Indirect mention only) - [[Clone Wars - Legends\|Clone Wars]]   - [[Conquest of Raxus Prime]]   - [[Escape from Bespin]]   - [[Battle of Excarga\|First Battle of Excarga]] (Mentioned only)   - [[Battle of Excarga\|Second Battle of Excarga]] (Mentioned only) |
 | --- |
 
 Locations
 
-| - [[Bespin - Legends\|Bespin]]   - [[Cloud City - Legends\|Cloud City]]     - [[Port Town (Cloud City) - Legends\|Port Town]] (as Portside)   - [[Tibannopolis]]     - [[Revol Leap]] - [[Coruscant - Legends\|Coruscant]] (Mentioned only) - [[Excarga - Legends\|Excarga]] (Mentioned only) - [[Geonosis - Legends\|Geonosis]] (Mentioned only) - [[Kamino - Legends\|Kamino]] (Mentioned only) - [[Raxus Prime - Legends\|Raxus Prime]] |
-| --- |
+| - [[Bespin system - Legends\|Bespin system]]   - [[Bespin - Legends\|Bespin]]     - [[Cloud City - Legends\|Cloud City]]       - [[Port Town (Cloud City) - Legends\|Port Town]] (as Portside)       - [[Unidentified orphanage (Bespin)]] (First mentioned)     - [[Tibannopolis]]       - [[Revol Leap]]   - [[Orin - Legends\|Orin]] | - [[Coruscant - Legends\|Coruscant]] (Mentioned only) - [[Excarga - Legends\|Excarga]] (Mentioned only) - [[Geonosis - Legends\|Geonosis]] (Mentioned only) - [[Kamino - Legends\|Kamino]] (Mentioned only) - [[Raxus Prime - Legends\|Raxus Prime]]   - [[Dooku's headquarters]]     - [[Boba Fett's room (Raxus Prime)]] |
+| --- | --- |
 
 Organizations and titles
 
-| - [[Bounty hunter - Legends\|Bounty hunter]] - [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] - [[Dark Jedi - Legends\|Dark Jedi]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Grand Army of the Republic - Legends\|Grand Army of the Republic]]     - [[Captain - Legends\|Captain]]     - [[Clone trooper - Legends\|Clone trooper]]     - [[Executive officer - Legends\|First officer]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi General - Legends\|Jedi General]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Padawan - Legends\|Padawan]] - [[Order of the Sith Lords]]   - [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]] |
-| --- |
+| - [[Confederacy of Independent Systems - Legends\|Confederacy of Independent Systems]] - [[Dark Jedi - Legends\|Dark Jedi]] - [[Galactic Republic - Legends\|Galactic Republic]]   - [[Grand Army of the Republic - Legends\|Grand Army of the Republic]]     - [[Captain - Legends\|Captain]]     - [[Clone trooper - Legends\|Clone trooper]]     - [[Executive officer - Legends\|First officer]] - [[Jedi Order - Legends\|Jedi Order]]   - [[Jedi General - Legends\|Jedi General]]   - [[Jedi Master - Legends\|Jedi Master]]   - [[Padawan - Legends\|Padawan]] - [[Order of the Sith Lords]]   - [[Dark Lord of the Sith - Legends\|Dark Lord of the Sith]] | **Occupations**   - [[Bounty hunter - Legends\|Bounty hunter]] - [[Spy - Legends\|Spy]] (Mentioned only) - [[Merchant - Legends\|Trader]] (Mentioned only) |
+| --- | --- |
 
 Sentient species
 
-| - [[Bothan - Legends\|Bothan]] - [[Chistori]] - [[Excargan]] (First appearance) - [[Geonosian - Legends\|Geonosian]] - [[Givin - Legends\|Givin]] - [[Human - Legends\|Human]] - [[Jawa - Legends\|Jawa]] (Mentioned only) - [[Kaminoan - Legends\|Kaminoan]] (Mentioned only) - [[Neimoidian - Legends\|Neimoidian]] - [[Ugnaught - Legends\|Ugnaught]] - [[Thranta Rider\|Wing rider]] |
-| --- |
+| - [[Bothan - Legends\|Bothan]] - [[Chistori]] - [[Excargan]] (First appearance) - [[Geonosian - Legends\|Geonosian]] - [[Givin - Legends\|Givin]] - [[Human - Legends\|Human]] | - [[Jawa - Legends\|Jawa]] (Mentioned only) - [[Kaminoan - Legends\|Kaminoan]] (Mentioned only) - [[Neimoidian - Legends\|Neimoidian]] - [[Ugnaught - Legends\|Ugnaught]] - [[Thranta Rider\|Wing rider]] |
+| --- | --- |
 
 Vehicles and vessels
 
-| - [[Armored Assault Tank - Legends\|Armored Assault Tank]] - Bespin sky patrol [[Skimmer - Legends\|skimmer]] - [[Storm IV Twin-Pod cloud car - Legends\|Cloud car]] - [[Cord-class starfighter - Legends\|*Cord*-class starfighter]] - [[Firespray-31-class patrol and attack craft - Legends\|*Firespray-31*-class patrol and attack craft]]   - [[Slave I - Legends\|*Slave I*]] - [[Ground Armored Tank]] - [[Delta-7 Aethersprite-class light interceptor - Legends\|Jedi starfighter]] - [[Transport - Legends\|Lander]] - [[Acclamator-class transgalactic military assault ship - Legends\|Republic assault ship]]   - *[[Candaserri]]* - [[Low Altitude Assault Transport - infantry - Legends\|Republic gunship]] - [[Speeder bike - Legends\|Speeder bike]] |
-| --- |
+| - [[Armored Assault Tank - Legends\|Armored Assault Tank]] - Bespin sky patrol [[Skimmer - Legends\|skimmer]] - [[Storm IV Twin-Pod cloud car - Legends\|Cloud car]] - [[Firespray-31-class patrol and attack craft - Legends\|*Firespray-31*-class patrol and attack craft]]   - [[Slave I - Legends\|*Slave I*]] - [[Ground Armored Tank]] - [[Hardcell-class interstellar transport - Legends\|Hardcell-class interstellar transport]] - [[Transport - Legends\|Lander]] - [[Acclamator-class transgalactic military assault ship - Legends\|Republic assault ship]]   - *[[Candaserri]]*     - [[Orphan Hall]] (First appearance) | - [[Low Altitude Assault Transport - infantry - Legends\|Republic gunship]] - [[Starfighter - Legends\|Starfighter]]   - [[Cord-class starfighter - Legends\|*Cord*-class starfighter]]   - [[Delta-7 Aethersprite-class light interceptor - Legends\|Jedi starfighter]] - [[Speeder bike - Legends\|Speeder bike]] |
+| --- | --- |
 
 Weapons and technology
 
-| - [[Air tank]] - [[Bacta tank - Legends\|Bacta tank]] - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]]     - [[DX-13 blaster pistol - Legends\|DX-13 blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]] - [[Clone trooper armor - Legends\|Clone trooper armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Comlink - Legends\|Comlink]] - [[Comm unit - Legends\|Comm unit]] - [[Datapad - Legends\|Datapad]] - [[Durasteel - Legends\|Durasteel]] - [[Force Harvester]] - [[Geonosian sonic blaster - Legends\|Geonosian sonic blaster]] - [[Holographic comm unit]] - [[Holomap - Legends\|Holomap]] - [[Holopad - Legends\|Holopad]] - [[Holoprojector - Legends\|Holoprojector]] - [[Hydroponics - Legends\|Hydroponics]] - [[Ion engine - Legends\|Ion engine]] - [[Jetpack - Legends\|Jetpack]] (Mentioned only) - [[Laser - Legends\|Laser]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Curved-hilt lightsaber - Legends\|Curved-hilt lightsaber]]     - [[Dooku's lightsaber - Legends\|Dooku's lightsaber]] - [[Mandalorian armor - Legends\|Mandalorian armor]] - [[Null quantum field generator - Legends\|Null quantum field generator]] - Plasma engine - [[Repulsorlift - Legends\|Repulsorlift]] - [[Retinal scan - Legends\|Retinal scan]] (Mentioned only) - [[Environment suit - Legends\|Space suit]] - [[Transparisteel - Legends\|Transparisteel]] - [[Turbolaser - Legends\|Turbolaser]] |
-| --- |
+| - [[Air scrubber - Legends\|Air scrubber]] - [[Air tank]] - [[Antigrav - Legends\|Antigrav]] - [[Bacta tank - Legends\|Bacta tank]] - [[Battery-powered heater]] (First appearance) - [[Blaster - Legends\|Blaster]]   - [[Blaster pistol - Legends\|Blaster pistol]]     - [[DX-13 blaster pistol - Legends\|DX-13 blaster pistol]]   - [[Blaster rifle - Legends\|Blaster rifle]]     - [[DC-15A blaster rifle - Legends\|DC-15A blaster rifle]]   - [[Sonic blaster - Legends\|Sonic blaster]] - [[Boba Fett's book]] - [[Chronometer - Legends\|Chronometer]] (Mentioned only) - [[Clone trooper armor - Legends\|Clone trooper armor]]   - [[Phase I clone trooper armor - Legends\|Phase I clone trooper armor]] - [[Comlink - Legends\|Comlink]] - [[Comm unit - Legends\|Comm unit]] - [[Dagger - Legends\|Dagger]] (Mentioned only) - [[Datapad - Legends\|Datapad]] - [[Durasteel - Legends\|Durasteel]] - [[Force Harvester]] - [[Geonosian sonic blaster - Legends\|Geonosian sonic blaster]] - [[Glow panel - Legends\|Glow panel]] | - [[Holographic comm unit]] - [[Holomap - Legends\|Holomap]] - [[Holopad - Legends\|Holopad]] - [[Holoprojector - Legends\|Holoprojector]] - [[Hydroponics - Legends\|Hydroponics]] - [[Ion engine - Legends\|Ion engine]] - [[Glynn-Beti]] (First appearance) - [[Jetpack - Legends\|Jetpack]] (Mentioned only) - [[Laser - Legends\|Laser]] - [[Laser cannon - Legends\|Laser cannon]] - [[Lightsaber - Legends\|Lightsaber]]   - [[Curved-hilt lightsaber - Legends\|Curved-hilt lightsaber]]     - [[Dooku's lightsaber - Legends\|Dooku's lightsaber]] - [[Mandalorian armor - Legends\|Mandalorian armor]] - [[Missile - Legends\|Missile]] - [[Null quantum field generator - Legends\|Null quantum field generator]] - Plasma engine - [[Repulsorlift - Legends\|Repulsorlift]] - [[Retinal scan - Legends\|Retinal scan]] (Mentioned only) - [[Environment suit - Legends\|Space suit]] - [[Transparisteel - Legends\|Transparisteel]] - [[Turbolaser - Legends\|Turbolaser]] - [[Viewscreen - Legends\|Viewscreen]] |
+| --- | --- |
 
 Miscellanea
 
-| - [[Air scrubber - Legends\|Air scrubber]] - [[Airlock - Legends\|Airlock]] - [[Blanket - Legends\|Blanket]] - [[Galactic Credit Standard - Legends\|Credit]] - [[DNA - Legends\|DNA]] - [[Environment suit - Legends\|Environment suit]] - [[The Force - Legends\|The Force]]   - [[Force sense - Legends\|Force sense]]   - [[Force-sensitive - Legends\|Force-sensitive]] (Mentioned only) - [[Hyperspace - Legends\|Hyperspace]] - [[Jango Fett's code]] - Kohl (First appearance) - *[[Operational Starfighters]]* (book) - [[Plexi]] - [[Sabacc - Legends\|Sabacc]] - [[Shuura - Legends\|Shuura]] (Mentioned only) - [[Stomach - Legends\|Stomach]] (Mentioned only) - [[Tibanna - Legends\|Tibanna]] (Mentioned only) - [[Vacuum - Legends\|Vacuum]] | **Food and beverages**   - [[Algae - Legends\|Algae]] - [[Egg - Legends\|Egg]] (Mentioned only)   - [[Rikknit egg]] (Mentioned only) - [[Radni]] root - [[Spice - Legends\|Spice]] (Mentioned only) |
+| - [[Acid - Legends\|Acid]] - [[Air scrubber - Legends\|Air scrubber]] - [[Airlock - Legends\|Airlock]] - [[Black hole - Legends\|Black hole]] (Mentioned only) - [[Blanket - Legends\|Blanket]] - [[Clothing - Legends\|Clothing]]   - [[Boot - Legends\|Boot]]   - [[Glove - Legends\|Glove]]   - [[Jedi apparel - Legends\|Jedi robe]]   - [[Jumpsuit - Legends\|Jumpsuit]] - [[Galactic Credit Standard - Legends\|Credit]] - [[DNA - Legends\|DNA]] - [[Hangar - Legends\|Docking bay]] - [[Environment suit - Legends\|Environment suit]] - [[The Force - Legends\|The Force]]   - [[Force sense - Legends\|Force sense]]   - [[Force-sensitive - Legends\|Force-sensitive]] (Mentioned only) - [[Gas giant - Legends\|Gas giant]] (Mentioned only) - [[Gravity - Legends\|Gravity]] - [[Homeworld - Legends\|Homeplanet]] (Mentioned only) - [[Hyperspace - Legends\|Hyperspace]] - [[Jango Fett's code]] - Kohl (First appearance) - [[Library - Legends\|Library]] (Mentioned only) - *[[Operational Starfighters]]* (book) - [[Oil - Legends\|Oil]] (Mentioned only) - [[Ore - Legends\|Ore]] (Mentioned only) - [[Plexi]] - [[Poison - Legends\|Poison]] (Mentioned only) - [[Quasar - Legends\|Quasar]] (Mentioned only) | - [[Republic crest - Legends\|Republic crest]] - [[Sabacc - Legends\|Sabacc]] - [[Shower - Legends\|Shower]] - [[Shuura - Legends\|Shuura]] (Mentioned only) - [[Stomach - Legends\|Stomach]] (Mentioned only) - [[Tibanna - Legends\|Tibanna]] (Mentioned only) - [[Time - Legends\|Time]]   - [[Standard day - Legends\|Day]]   - [[Standard hour - Legends\|Hour]]   - [[Standard minute - Legends\|Minute]]   - [[Standard second\|Second]]   - [[Standard week - Legends\|Week]]   - [[Standard year - Legends\|Year]] - [[Vacuum - Legends\|Vacuum]] - [[Zoo - Legends\|Zoo]] (Mentioned only)   **Food and beverages**   - [[Algae - Legends\|Algae]] - [[Egg - Legends\|Egg]] (Mentioned only)   - [[Rikknit egg]] (Mentioned only) - [[Meat pie]] (First appearance) - [[Radni]] root - [[Spice - Legends\|Spice]] (Mentioned only) |
 | --- | --- |
 
 ## Sources

@@ -3,8 +3,8 @@ title: "June 18"
 aliases:
   - "Jun 18"
 source: "https://starwars.fandom.com/wiki/June_18"
-revision: 15750328
-archived: 2026-12-02
+revision: 15915613
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,7 +25,9 @@ tags:
 - 2015 – *[[Desperate Allies]]* published.
 - 2015 – *[[Star Wars - Force and Destiny Beginner Game|Star Wars: Force and Destiny Beginner Game]]* published.
 - 2015 – *[[Lure of the Lost]]* published online.
+- [[2016]] – [[LEGO Star Wars 13|*LEGO Star Wars* 13]] published.[^LSW13-2]
 - [[2019]] – [[Solo - A Star Wars Story Adaptation (trade paperback)|*Solo: A Star Wars Story Adaptation* trade paperback]] published.
+- [[2020]] – [[Star Wars - Das offizielle Magazin 98|*Star Wars - Das offizielle Magazin* 98]] published.[^DOM98-3]
 - [[2021]] – "[[Reunion]]" airs on [[Disney+]].
 - [[2024]] – *[[A New Dawn (novel)]]* reprinted in paperback.
 - 2024 – *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]* reprinted in paperback.
@@ -40,6 +42,8 @@ tags:
 ## Notes and references
 
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [Star Wars: Squadrons Reports In, Brand New Star Wars LEGO Sets, and More!](https://www.youtube.com/watch?v=dDXOrCvVt1U) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200618191428/https://www.youtube.com/watch?v=dDXOrCvVt1U))
+[^LSW13-2]: [Rezension: *LEGO Star Wars Magazin* #13 von Blue Ocean Entertainment (mit Leseprobe)](https://jedi-bibliothek.de/2016/06/rezension-leseprobe-lego-star-wars-magazin-13) (German) by Jürgen on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([[June 24]], [[2016]]) ([backup link](https://web.archive.org/web/20170719101536/https://jedi-bibliothek.de/2016/06/rezension-leseprobe-lego-star-wars-magazin-13))
+[^DOM98-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 98](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-98-ydoswm00220) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230324035555/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-98-ydoswm00220))
 
 ## External links
 

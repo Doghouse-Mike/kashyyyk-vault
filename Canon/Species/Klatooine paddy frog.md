@@ -4,8 +4,8 @@ aliases:
   - "Klatooinian paddy frog"
   - "Paddy frog"
 source: "https://starwars.fandom.com/wiki/Klatooine_paddy_frog"
-revision: 15815361
-archived: 2026-12-02
+revision: 15919266
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Klatooine]]"
@@ -96,6 +96,7 @@ The **Klatooine paddy frog**,[^AEYNTK-1] also known as **Klatooinian paddy frogs
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - [20 Easter Eggs from *LEGO Star Wars Summer Vacation*](https://www.starwars.com/news/lego-star-wars-summer-vacation-easter-eggs) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220816130554/https://www.starwars.com/news/lego-star-wars-summer-vacation-easter-eggs))
 
 ## Notes and references

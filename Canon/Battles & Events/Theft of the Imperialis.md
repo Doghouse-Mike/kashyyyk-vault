@@ -3,8 +3,8 @@ title: "Theft of the Imperialis"
 aliases:
   - "Heist at Orbital Shipyard CC-24"
 source: "https://starwars.fandom.com/wiki/Theft_of_the_Imperialis"
-revision: 15475005
-archived: 2026-12-03
+revision: 15914615
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 0 ABY]]"
   - "[[Category - Battles of Castell]]"
@@ -116,7 +116,7 @@ Meanwhile, Lando heeded Lobot's words to find something to believe in and to use
 
 ## Behind the scenes
 
-The theft of the *Imperialis* served as the main plot for the [[2015]] [[Marvel Comics]] arc [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The comic was written by [[Charles Soule]], drawn by [[Alex Maleev]], and colored by [[Paul Mounts]].
+The theft of the *Imperialis* first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-1-3] on [[July 8]], [[2015]].[^Marvel-14]
 
 ## Appearances
 
@@ -160,3 +160,4 @@ The theft of the *Imperialis* served as the main plot for the [[2015]] [[Marvel 
 [^Lando-4-11]: [[Lando 4|*Lando* 4]]
 [^Episode-V-12]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
 [^Episode-VI-13]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^Marvel-14]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))

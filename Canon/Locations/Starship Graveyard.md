@@ -4,8 +4,8 @@ aliases:
   - "Graveyard of Giants"
   - "Graveyard of Ships"
 source: "https://starwars.fandom.com/wiki/Starship_Graveyard"
-revision: 15829117
-archived: 2026-12-03
+revision: 15918078
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crash sites]]"

@@ -4,8 +4,8 @@ aliases:
   - "Heist of Slave I"
   - "Recovery of Slave I"
 source: "https://starwars.fandom.com/wiki/Firespray_heist"
-revision: 15806021
-archived: 2026-12-02
+revision: 15915491
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 9 ABY]]"
   - "[[Category - Battles of Tatooine]]"
@@ -32,7 +32,7 @@ The **Firespray heist**[^Timelines-3] was a recovery done by [[Boba Fett]] and [
 
 ## Prelude
 
-After the [[Massacre of a Tusken Raider tribe|massacre of a Tusken Raider tribe]], the lonesome [[Bounty hunter|bounty hunter]] [[Boba Fett]] sought to recover his [[Starship|ship]], *[[Slave I]]*, from the hands of [[Daimyo]] [[Bib Fortuna]] in [[Boba Fett's Palace|Jabba's Palace]]. Unable to achieve his desires from the amount of guards patrolling the exterior of the [[Jabba's Palace garage]], Fett and [[Boba Fett's bantha|his]] [[Bantha|bantha]] waited in the [[Dune Sea]], before seeing a light in the far distance. [[Gender|He]] and his bantha approached the light, only to find [[Fennec Shand]] dying on the ground in front of them. After seeing a [[The Modifier|modifier]] to fix her, Fett gained Shand's trust, and together planned to retrieve *Slave I*.[^The-Gathering-Storm-2]
+After the [[Tusken massacre]], the lonesome [[Bounty hunter|bounty hunter]] [[Boba Fett]] sought to recover his [[Starship|ship]], *[[Slave I]]*, from the hands of [[Daimyo]] [[Bib Fortuna]] in [[Boba Fett's Palace|Jabba's Palace]]. Unable to achieve his desires from the amount of guards patrolling the exterior of the [[Jabba's Palace garage]], Fett and [[Boba Fett's bantha|his]] [[Bantha|bantha]] waited in the [[Dune Sea]], before seeing a light in the far distance. [[Gender|He]] and his bantha approached the light, only to find [[Fennec Shand]] dying on the ground in front of them. After seeing a [[The Modifier|modifier]] to fix her, Fett gained Shand's trust, and together planned to retrieve *Slave I*.[^The-Gathering-Storm-2]
 
 ## The recovery
 

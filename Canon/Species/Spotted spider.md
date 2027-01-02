@@ -1,8 +1,8 @@
 ---
 title: "Spotted spider"
 source: "https://starwars.fandom.com/wiki/Spotted_spider"
-revision: 15749723
-archived: 2026-12-03
+revision: 15919927
+archived: 2027-01-02
 categories:
   - "[[Category - Arachnids]]"
   - "[[Category - Canon articles]]"
@@ -30,7 +30,7 @@ tags:
 > ―Gavi and Kildo, to Ram Jomaram, about Eicho
 >
 
-**Spotted spiders** were a type of giant [[Spider|spider]]. During the [[High Republic Era]], the [[Jedi Initiate|Jedi youngling]] [[Kildo]] put a jar of the spiders inside the [[Jedi Master]] [[Eicho]]'s bag when he returned to the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Valo]]'s [[Valo Temple|Jedi temple]]. Eicho left the [[Jedi temple|temple]] shortly afterward until he could recover from the incident.[^EFV-1] In [[229 BBY]],[^Date-2] after the [[Jedi]] [[Youngling|youngling]] [[Gavi Takitaken|Gavi]] told [[Padawan]] [[Ram Jomaram]] about the spotted spider incident, Kildo defended himself by saying the Master had deserved it for speaking rudely to his friend—the Jedi youngling [[Tep Tep]]—after she had brought a [[Rathtar|rathtar]] named [[Bubbles]] into the temple not long before that occasion.[^EFV-1]
+**Spotted spiders** were a type of giant [[Spider|spider]]. During the [[High Republic Era]], the [[Jedi Initiate|Jedi youngling]] [[Kildo]] put a jar of the spiders inside the [[Jedi Master]] [[Eicho]]'s bag when he returned to the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Valo]]'s [[Valo Temple|Jedi temple]]. Eicho left the [[Jedi temple|temple]] shortly afterward until he could recover from the incident.[^EFV-1] In [[229 BBY]],[^Date-2] after the [[Jedi]] [[Youngling|youngling]] [[Gavi Takitaken|Gavi]] told [[Padawan]] [[Ram Jomaram]] about the spotted spider incident, Kildo defended himself by saying the Master had deserved it for speaking rudely to his friend—the Jedi youngling [[Tep Tep]]—after she had brought a [[Rathtar|rathtar]] named [[Bubbles (rathtar)|Bubbles]] into the temple not long before that occasion.[^EFV-1]
 
 ## Behind the scenes
 

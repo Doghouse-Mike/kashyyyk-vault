@@ -3,8 +3,8 @@ title: "September 22"
 aliases:
   - "Sep 22"
 source: "https://starwars.fandom.com/wiki/September_22"
-revision: 15706571
-archived: 2026-12-03
+revision: 15914673
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,8 +26,10 @@ tags:
 - [[2015]] – *[[The Empire Strikes Back - So You Want to Be a Jedi_|The Empire Strikes Back: So You Want to Be a Jedi?]]* published.
 - [[2015]] – *[[Return of the Jedi - Beware the Power of the Dark Side!|Return of the Jedi: Beware the Power of the Dark Side!]]* published.
 - [[2015]] – [[Star Wars Insider 160|*Star Wars Insider* 160]] published.
-- [[2020]] – [[Star Wars - Age of Resistance (hardcover)|*Star Wars: Age of Resistance* hardcover]] published.
 - [[2020]] – [[Star Wars Insider 197|*Star Wars Insider* 197]] published.
+- 2020 – *[[The Complete Skywalker Saga - Little Golden Book Library|The Complete Skywalker Saga: Little Golden Book Library]]* published.
+- 2020 – *[[Imperial Troops|The Imperial Troops]]* published in [Spanish](https://en.wikipedia.org/wiki/Spanish_language).
+- 2020 – [[Star Wars - Das offizielle Magazin 99|*Star Wars - Das offizielle Magazin* 99]] published.[^DOM99-2]
 - [[2021]] – All episodes of *[[Star Wars - Visions|Star Wars: Visions]]* premiere on [[Disney+]].
   - "[[The Duel (short film)|The Duel]]" premieres.
   - "[[Tatooine Rhapsody]]" premieres.
@@ -51,6 +53,7 @@ tags:
 ## Notes and references
 
 [^David-Jones-1]: [David Jones Obituary](https://www.dignitymemorial.com/obituaries/riverside-ca/david-jones-10711022) on [Dignity Memorial](https://www.dignitymemorial.com) ([backup link](https://web.archive.org/web/20231122212132/https://www.dignitymemorial.com/obituaries/riverside-ca/david-jones-10711022))
+[^DOM99-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 99](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-99-ydoswm00320) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230223141713/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-99-ydoswm00320))
 
 ## External links
 

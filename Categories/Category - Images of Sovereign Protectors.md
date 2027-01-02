@@ -3,8 +3,8 @@ title: "Category:Images of Sovereign Protectors"
 aliases:
   - "Category:Images of Sovereign Protectors"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Sovereign_Protectors"
-revision: 11885155
-archived: 2026-12-22
+revision: 15916425
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

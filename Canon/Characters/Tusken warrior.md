@@ -3,8 +3,8 @@ title: "Tusken warrior"
 aliases:
   - "Unidentified Tusken Raider warrior"
 source: "https://starwars.fandom.com/wiki/Tusken_warrior"
-revision: 15821164
-archived: 2026-12-03
+revision: 15915485
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Females]]"
@@ -56,7 +56,7 @@ The tribe was later attacked by blaster bolts from a [[Tatooine repulsor train]]
 
 Later, when the warrior was training Fett in gaderffii stick, the tribe was attacked again. The warrior, Fett and other Tuskens used their speeder bikes to [[Raid on a Pyke repulsortrain|raid]] the train. The warrior killed several [[Pyke|Pykes]], and the tribe defeated the [[Pyke Syndicate]] soldiers that operated the train. Fett demanded that the Pykes will stop killing Tuskens and pay a toll for traveling on their land. Later that night, the warrior was present when the chieftain explained the history of the tribe to Fett. Fett was gifted with a [[Horned gekko|gekko]] that crawled inside his body, and returned in the morning with a branch of a [[Wortwood tree|wortwood]] [[Tree|tree]], which he presented to the chieftain and the warrior. The warrior took the branch, and led Fett to a [[Gaderffii stick workshop|gaderffii stick workshop]], where a [[Unidentified Tusken Raider craftsman|craftsman]] helped Fett to forge his own [[Boba Fett's gaderffii stick|stick]]. Fett presented his new stick to the warrior, which nodded in approval. Later that night, the warrior, Fett and the tribe performed a ceremonial dance around a campfire.[^Chapter-2-5]
 
-After the newly-initiated Boba Fett left to see the Pyke Syndicate in [[Mos Eisley]], the Pykes [[Massacre of a Tusken Raider tribe|massacred]] the tribe, including the warrior. They painted the symbol of a speeder bike gang known as the Kintan Striders to put the blame on them.[^Chapter-7-8] Per Tusken tradition,[^Chapter-2-5] Fett gathered all the bodies and weapons and burned them at a funeral pyre.[^Chapter-3-9] Fett later [[Attack on the Kintan Striders|attacked]] the Kintan Striders, killing several of their members, in revenge.[^Chapter-4-10]
+After the newly-initiated Boba Fett left to see the Pyke Syndicate in [[Mos Eisley]], the Pykes [[Tusken massacre|massacred]] the tribe, including the warrior. They painted the symbol of a speeder bike gang known as the Kintan Striders to put the blame on them.[^Chapter-7-8] Per Tusken tradition,[^Chapter-2-5] Fett gathered all the bodies and weapons and burned them at a funeral pyre.[^Chapter-3-9] Fett later [[Attack on the Kintan Striders|attacked]] the Kintan Striders, killing several of their members, in revenge.[^Chapter-4-10]
 
 ## Behind the scenes
 
@@ -83,7 +83,7 @@ The Tusken warrior made her first appearance in a flashback sequence of the *[[S
 ## Notes and references
 
 [^Stranger-in-a-Strange-Land-1]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 1 - Stranger in a Strange Land|Chapter 1: Stranger in a Strange Land]]"
-[^Death-date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Massacre of a Tusken Raider tribe|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the Tusken Raider warrior according to "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]," to around [[5 ABY]].
+[^Death-date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Tusken massacre|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the Tusken Raider warrior according to "[[Chapter 3 - The Streets of Mos Espa|Chapter 3: The Streets of Mos Espa]]," to around [[5 ABY]].
 [^Audio-Description-3]: Per the audio description for "[[Chapter 1 - Stranger in a Strange Land|Chapter 1: Stranger in a Strange Land]]" available on [[Disney+]].
 [^RAF2023-4]: [Road Ahead: February 2023](https://web.archive.org/web/20230207201400/https://forums.galaxy-of-heroes.starwars.ea.com/discussion/261617/road-ahead-february-2023) on the [Star Wars Galaxy of Heroes Forums](https://forums.galaxy-of-heroes.starwars.ea.com)  ([original site](https://forums.galaxy-of-heroes.starwars.ea.com/discussion/261617/road-ahead-february-2023) is defunct)
 [^Chapter-2-5]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]"

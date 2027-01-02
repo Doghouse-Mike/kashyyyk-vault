@@ -1,8 +1,8 @@
 ---
 title: "Fiviune"
 source: "https://starwars.fandom.com/wiki/Fiviune"
-revision: 15103200
-archived: 2026-12-02
+revision: 15919498
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

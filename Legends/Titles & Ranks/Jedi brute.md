@@ -3,8 +3,8 @@ title: "Jedi brute"
 aliases:
   - "Jedi Brute"
 source: "https://starwars.fandom.com/wiki/Jedi_brute"
-revision: 15772736
-archived: 2026-12-02
+revision: 15916143
+archived: 2027-01-02
 categories:
   - "[[Category - Jedi Guardians]]"
   - "[[Category - Jedi ranks]]"

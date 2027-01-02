@@ -1,8 +1,8 @@
 ---
 title: "Unidentified white sensor navigator droid"
 source: "https://starwars.fandom.com/wiki/Unidentified_white_sensor_navigator_droid"
-revision: 15618460
-archived: 2026-12-03
+revision: 15920066
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with unspecified gender programming]]"
@@ -34,7 +34,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Thrawn's forces]][^Part-Six-2]<br>• [[Morgan Elsbeth's forces]][^Part-Two-1] |
 
-A **[[Star Navigator droid|Star Navigator Droid]]** served onboard the *[[Eye of Sion]]* and calculated the coordinates to get to [[Peridea]].[^Part-Four-3]
+A **Star Navigator droid** served onboard the *[[Eye of Sion]]* and calculated the coordinates to get to [[Peridea]].[^Part-Four-3]
 
 ## Appearances
 

@@ -4,8 +4,8 @@ aliases:
   - "Telos Polar Academy"
   - "Telos academy"
 source: "https://starwars.fandom.com/wiki/Telosian_Jedi_Academy"
-revision: 15772249
-archived: 2026-12-03
+revision: 15918314
+archived: 2027-01-02
 categories:
   - "[[Category - Galactic Empire locations]]"
   - "[[Category - Jedi academies]]"

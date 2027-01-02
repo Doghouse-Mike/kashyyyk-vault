@@ -1,8 +1,8 @@
 ---
 title: "Brittany Pressley"
 source: "https://starwars.fandom.com/wiki/Brittany_Pressley"
-revision: 14588622
-archived: 2026-12-02
+revision: 15919563
+archived: 2027-01-02
 categories:
   - "[[Category - Audiobook narrators]]"
 kind: "People"
@@ -19,7 +19,7 @@ tags:
 > | **Career** | |
 > | Occupation | [Voice actress](https://en.wikipedia.org/wiki/Voice_acting) |
 
-**Brittany Pressley** is an [American](https://en.wikipedia.org/wiki/Americans) [voice actress](https://en.wikipedia.org/wiki/Voice_acting) who narrated the [[Galaxy's Edge - A Crash of Fate (audiobook)|audiobook]] for *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]*.[^A-Crash-of-Fate-1]
+**Brittany Pressley** is an [American](https://en.wikipedia.org/wiki/Americans) [voice actress](https://en.wikipedia.org/wiki/Voice_acting) who narrated the [[Galaxy's Edge - A Crash of Fate (audiobook)|audiobook]] for *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]*.[^A-Crash-of-Fate-1]
 
 ## Work
 
@@ -27,11 +27,11 @@ tags:
 
 | Year | Title | Contribution |
 | --- | --- | --- |
-| [[2023]] | [[Galaxy's Edge - A Crash of Fate (audiobook)\|*A Crash of Fate*]][^A-Crash-of-Fate-1] | Narrator |
+| [[2023]] | [[Galaxy's Edge - A Crash of Fate (audiobook)\|*Galaxy's Edge: A Crash of Fate*]][^A-Crash-of-Fate-1] | Narrator |
 
 ## Sources
 
-- [[Galaxy's Edge - A Crash of Fate (audiobook)|*A Crash of Fate*]]
+- [[Galaxy's Edge - A Crash of Fate (audiobook)|*Galaxy's Edge: A Crash of Fate*]]
 
 ## Notes and references
 

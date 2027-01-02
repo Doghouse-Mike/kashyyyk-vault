@@ -1,15 +1,15 @@
 ---
 title: "Korkresh"
 source: "https://starwars.fandom.com/wiki/Korkresh"
-revision: 15629720
-archived: 2026-12-02
+revision: 15919316
+archived: 2027-01-02
 categories:
   - "[[Category - Fa'athra gang members]]"
   - "[[Category - Females]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Twi'leks]]"
 skin_color:
-  - "Yellow"
+  - "Green"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -26,7 +26,7 @@ tags:
 > | Species | [[Twi'lek - Legends\|Twi'lek]][^TOR-ABA-2] |
 > | Gender | [[Gender - Legends\|Female]][^TOR-ABA-2] |
 > | Eye color | Blue[^TOR-ABA-2] |
-> | Skin color | Yellow[^TOR-ABA-2] |
+> | Skin color | Green[^TOR-ABA-2] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Fa'athra gang]][^TOR-ABA-2] |
 

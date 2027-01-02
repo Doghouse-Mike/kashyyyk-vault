@@ -1,8 +1,8 @@
 ---
 title: "Bengel Morr"
 source: "https://starwars.fandom.com/wiki/Bengel_Morr"
-revision: 15475127
-archived: 2026-12-02
+revision: 15919893
+archived: 2027-01-02
 categories:
   - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Jedi Guardians]]"

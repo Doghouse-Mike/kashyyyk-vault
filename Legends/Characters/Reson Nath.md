@@ -1,8 +1,8 @@
 ---
 title: "Reson Nath"
 source: "https://starwars.fandom.com/wiki/Reson_Nath"
-revision: 15738646
-archived: 2026-12-03
+revision: 15919935
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Females]]"

@@ -3,8 +3,8 @@ title: "Blackfel system/Legends"
 aliases:
   - "Blackfel system/Legends"
 source: "https://starwars.fandom.com/wiki/Blackfel_system/Legends"
-revision: 15907907
-archived: 2026-12-25
+revision: 15919598
+archived: 2027-01-02
 categories:
   - "[[Category - Galactic Empire star systems]]"
   - "[[Category - Greater Plooriod sector locations]]"
@@ -73,7 +73,7 @@ While Fett, who was disguised as a stromtrooper, made his way to Ewevs, he was s
 
 ## Behind the scenes
 
-The Blackfel system first appeared, albeit unidentified, in the [[Blood Ties - Boba Fett is Dead 2|second issue]] of the [[Star Wars comic books|comic miniseries]] *[[Star Wars - Blood Ties - Boba Fett is Dead|Star Wars: Blood Ties: Boba Fett is Dead]]*, written by [[Tom Taylor]], penciled by [[Chris Scalf]],[^Boba-Fett-is-Dead-2-3] and published by [[Dark Horse Comics]] on [[May 30]], [[2012]].[^Marvel-6] The system was later identified in an update to the [[Star Wars - The Essential Atlas Online Companion|The Essential Atlas Online Companion]] posted to [[StarWars.com]][^EAOC-1] [[October 26]] of the same year.[^ExpansionRegion-7] The Online Companion also placed the system in grid square M-7.[^EAOC-1]
+The Blackfel system first appeared, albeit unidentified, in the [[Blood Ties - Boba Fett is Dead 2|second issue]] of the [[Star Wars comic books|comic miniseries]] *[[Star Wars - Blood Ties - Boba Fett is Dead|Star Wars: Blood Ties: Boba Fett is Dead]]*, written by [[Tom Taylor]], penciled by [[Chris Scalf]],[^Boba-Fett-is-Dead-2-3] and published by [[Dark Horse Comics]] on [[May 30]], [[2012]].[^Marvel-6] The system was later identified in an update to the [[Star Wars - The Essential Atlas Online Companion|The Essential Atlas Online Companion]] posted to [[StarWars.com]][^EAOC-1] [[October 18]] of the same year.[^EAOC-Date-7] The Online Companion also placed the system in grid square M-7.[^EAOC-1]
 
 ## Appearances
 
@@ -92,7 +92,7 @@ The Blackfel system first appeared, albeit unidentified, in the [[Blood Ties - B
 [^Boba-Fett-is-Dead-3-4]: [[Blood Ties - Boba Fett is Dead 3|*Blood Ties: Boba Fett is Dead* 3]]
 [^Boba-Fett-is-Dead-Date-5]: [[Blood Ties - Boba Fett is Dead 2|*Blood Ties: Boba Fett is Dead* 2]] dates itself to one [[Standard year - Legends|year]] before the [[Battle of Yavin - Legends|Battle of Yavin]]. Since *[[The New Essential Chronology]]* dates the battle to [[0 BBY - Legends|0 BBY]], the events of *Blood Ties: Boba Fett is Dead* must occur around [[1 BBY - Legends|1 BBY]].
 [^Marvel-6]: [Star Wars: Blood Ties - Boba Fett Is Dead (2012) #2](https://www.marvel.com/comics/issue/54020/star_wars_blood_ties_-_boba_fett_is_dead_2012_2) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20211212182046/https://www.marvel.com/comics/issue/54020/star_wars_blood_ties_-_boba_fett_is_dead_2012_2))
-[^ExpansionRegion-7]: [Essential Atlas Extra: Expansion Region](https://www.starwars.com/news/essential-atlas-extra-expansion-region) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170806141020/https://www.starwars.com/news/essential-atlas-extra-expansion-region))
+[^EAOC-Date-7]: The [fourth version](https://web.archive.org/web/20130225032547/http://starwars.com/media/general/atlas-appendix.pdf) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[October 18]], [[2012]] according to [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-175#post-50098044) (post by Eyrezer) on the [[Jedi Council Forums]]' Literature board ([[October 18]], [[2012]]) ([backup link](https://web.archive.org/web/20130224023653/http://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-175#post-50098044)).
 
 In other languages
 

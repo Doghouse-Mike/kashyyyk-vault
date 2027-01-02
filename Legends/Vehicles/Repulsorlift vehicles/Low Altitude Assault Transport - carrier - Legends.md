@@ -3,8 +3,8 @@ title: "Low Altitude Assault Transport/carrier/Legends"
 aliases:
   - "Low Altitude Assault Transport/carrier/Legends"
 source: "https://starwars.fandom.com/wiki/Low_Altitude_Assault_Transport/carrier/Legends"
-revision: 15776939
-archived: 2026-12-02
+revision: 15916274
+archived: 2027-01-02
 categories:
   - "[[Category - Dropship classes]]"
   - "[[Category - Legends articles]]"

@@ -4,8 +4,8 @@ aliases:
   - "Oolex Pulsar/Legends"
   - "Oolex Pulsar system/Legends"
 source: "https://starwars.fandom.com/wiki/Oolex_Pulsar/Legends"
-revision: 15784420
-archived: 2026-12-02
+revision: 15919154
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square N-7]]"
@@ -41,6 +41,10 @@ The **Oolex Pulsar** was a bright [[Pulsar - Legends|pulsar]],[^GaW-2] a rapidly
 
 The Oolex Pulsar was first mentioned in [[Wizards of the Coast]]'s [[2009]] *[[Star Wars Roleplaying Game]]* sourcebook *[[Galaxy at War]]*.[^GaW-2] The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the 2009 reference book *[[The Essential Atlas]]*, later placed it in grid square N-7.[^EAOC-1]
 
+## Behind the scenes
+
+The Oolex Pulsar was introduced in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, which placed the system in grid square N-7.[^EAOC-1] It was added in the Companion's second iteration, which was released on [[November 24]], 2009.[^EAOC-Date-4]
+
 ## Sources
 
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
@@ -51,6 +55,7 @@ The Oolex Pulsar was first mentioned in [[Wizards of the Coast]]'s [[2009]] *[[S
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^GaW-2]: *[[Galaxy at War]]*
 [^GG8-3]: *[[Galaxy Guide 8 - Scouts|Galaxy Guide 8: Scouts]]*
+[^EAOC-Date-4]: The [second version](https://web.archive.org/web/20100202172943/http://starwars.com/atlas/index.html?page=2) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[November 24]], [[2009]] according to  [*Star Wars: The Essential Atlas* Online Companion](https://web.archive.org/web/20100102055857/https://www.starwars.com/atlas/index.html) on [[StarWars.com]] ([[November 24]], [[2009]])  ([original site](https://www.starwars.com/atlas/index.html) is defunct).
 
 In other languages
 

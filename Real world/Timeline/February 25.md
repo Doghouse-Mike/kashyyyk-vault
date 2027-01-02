@@ -3,8 +3,8 @@ title: "February 25"
 aliases:
   - "Feb 25"
 source: "https://starwars.fandom.com/wiki/February_25"
-revision: 15524185
-archived: 2026-12-02
+revision: 15919588
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,7 +28,7 @@ tags:
 - [[2020]] – *[[Star Wars Resistance]]* [[Star Wars Resistance Season Two|Season Two]] added to [[Disney+]].
 - [[2025]] – *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]* published.
 - 2025 – [[Reign of the Empire - The Mask of Fear (audiobook)|*Reign of the Empire: The Mask of Fear* audiobook]] released.
-- 2025 – *[[Galaxy's Edge - A Batuu Adventure!|Star Wars: Galaxy's Edge: A Batuu Adventure!]]* published.
+- 2025 – *[[Galaxy's Edge - A Batuu Adventure!|Galaxy's Edge: A Batuu Adventure!]]* published.
 - 2025 – [[Star Wars Insider 230|*Star Wars Insider* 230]] published.
 
 ## External links

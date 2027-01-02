@@ -3,8 +3,8 @@ title: "Weebo's burowga"
 aliases:
   - "Weebo's Burowga"
 source: "https://starwars.fandom.com/wiki/Weebo's_burowga"
-revision: 15913092
-archived: 2026-12-31
+revision: 15915178
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with it - its pronouns]]"
@@ -30,7 +30,7 @@ tags:
 > | **Chronological & political information** | |
 > | Owner(s) | [[Weebo]][^BBB-1] |
 
-[[Weebo]] owned a **burowga** that got lost and wandered away from her [[Weebo's farm|farm]].[^BBB-1]
+The farmer [[Weebo]] owned a **burowga** that got lost and wandered away from her [[Weebo's farm|farm]]. It was one of three other [[Burowga|burowgas]] she looked after in her farm.[^BBB-1]
 
 ## Appearances
 

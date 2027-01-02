@@ -1,8 +1,8 @@
 ---
 title: "June 8"
 source: "https://starwars.fandom.com/wiki/June_8"
-revision: 15887978
-archived: 2026-12-21
+revision: 15914584
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,7 @@ tags:
 - [[2016]] – [[Poe Dameron 3|*Poe Dameron* 3]] published.
 - 2016 – [[Darth Vader (2015) 21|*Darth Vader* (2015) 21]] published.
 - 2016 – [[Star Wars Rebels Magazine 19|*Star Wars Rebels* Magazine 19]] published in Germany.
+- 2016 – [[Star Wars - Das offizielle Magazin 82|*Star Wars - Das offizielle Magazin* 82]] published.[^DOM82-2]
 - [[2021]] – *[[Star Wars - Bounty Hunters Vol. 2 — Target Valance|Star Wars: Bounty Hunters Vol. 2 — Target Valance]]* published.
 - 2021 – "[[Star Wars Inside Intel|*Star Wars* Inside Intel: Hyperspace]]" published on [[StarWars.com]].
 - [[2022]] – [[Krrsantan - Star Wars Tales 1|*Krrsantan: Star Wars Tales* 1]] published.
@@ -31,6 +32,7 @@ tags:
 ## Notes and references
 
 [^Youll-1]: [BIOGRAPHY](http://www.paulyoull.com/paulyoull.com/BIOGRAPHY.html) on [[Paul Youll]]'s [official website](http://www.paulyoull.com) ([backup link](https://web.archive.org/web/20250822055717/http://www.paulyoull.com/paulyoull.com/BIOGRAPHY.html))
+[^DOM82-2]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
 
 ## External links
 

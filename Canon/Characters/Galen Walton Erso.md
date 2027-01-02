@@ -4,8 +4,8 @@ aliases:
   - "Galen Erso"
   - "Jyn Erso's father"
 source: "https://starwars.fandom.com/wiki/Galen_Walton_Erso"
-revision: 15913253
-archived: 2026-12-31
+revision: 15919983
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Canon articles]]"

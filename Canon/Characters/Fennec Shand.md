@@ -3,8 +3,8 @@ title: "Fennec Shand"
 aliases:
   - "Fennec"
 source: "https://starwars.fandom.com/wiki/Fennec_Shand"
-revision: 15815029
-archived: 2026-12-02
+revision: 15915478
+archived: 2027-01-02
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bounty hunters]]"
@@ -283,7 +283,7 @@ Shand was given cybernetics to replace the damage from her blaster wound.
 
 The following night, Shand was found near death by [[Boba Fett]], after seeing Djarin's flash charge[^Gunslinger-2] on [[Boba Fett's bantha|his bantha]]. Fett recognized her identity as Master Assassin and her origin of the Mid Rim. He hitched her to the bantha and took her [[Mos Eisley]]'s [[Mos Eisley Mod Parlor|mod-parlor]]. There, Fett paid a mod-artist to save her life, while at the same time, making her into a cyborg, when replacing her intestines with cybernetic components. Fett then took her back into the dune sea. There, she regained consciousness, painfully, near Fett's campfire. Shand was given a black melon by Fett, despite her disgust of it. Shand saw what Fett did to her.[^Gathering-Storm-26]
 
-When Fett revealed he knew who Shand was, she believed that he wanted to collect the bounty on her. Shand offered him double her bounty, but Fett did not want money. When Fett revealed who he was, Shand told him that he was dead. He corrects her, telling her that he was left for dead in the dune sea like she was, and that he was captured by the Tuskens. He also told her about how the [[Kintan Striders Gang|Kintan Striders]] had [[Massacre of a Tusken Raider tribe|killed]] the [[Unidentified Tusken Raider tribe|Tusken tribe]], much to Shand's disbelief.[^Gathering-Storm-26]
+When Fett revealed he knew who Shand was, she believed that he wanted to collect the bounty on her. Shand offered him double her bounty, but Fett did not want money. When Fett revealed who he was, Shand told him that he was dead. He corrects her, telling her that he was left for dead in the dune sea like she was, and that he was captured by the Tuskens. He also told her about how the [[Kintan Striders Gang|Kintan Striders]] had [[Tusken massacre|killed]] the [[Unidentified Tusken Raider tribe|Tusken tribe]], much to Shand's disbelief.[^Gathering-Storm-26]
 
 ### Partnership with Fett
 
@@ -646,7 +646,7 @@ When conceiving Shand, character designer [[Brian Matyas]] was instructed to exp
 [^CGttSWG-42]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^DTCI-43]: [The Mandalorian Media Kit](https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf) on [Disney Direct-to-Consumer & International](https://dtcimedia.disney.com) ([backup link](https://web.archive.org/web/20230315011507/https://lumiere-a.akamaihd.net/v1/documents/the_mandalorian_project_one-sheet_10_ec1e005f.pdf))
 [^Vanity-fair-44]: [First Look: Ming-Na Wen's Star Wars Assassin From *The Mandalorian*](https://www.vanityfair.com/hollywood/2019/11/ming-na-wen-the-mandalorian-star-wars-fennec-shand) by Anthony Breznican on [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_(magazine%29) ([[November 4]], [[2019]]) ([backup link](https://web.archive.org/web/20191104175145/https://www.vanityfair.com/hollywood/2019/11/ming-na-wen-the-mandalorian-star-wars-fennec-shand))
-[^Fennec-Shand-tweet-45]: [[Ming-Na Wen]] ([@MingNa](https://twitter.com/MingNa)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/MingNa/status/1257384695781830663)): "May the 4th Be With You! 🤚🏼🥰😘 As promised, here's Fennec Shand's look in more detail. Posting it on @starwars day. Of course. #MayTheForceBeWithYou" (screenshot)
+[^Fennec-Shand-tweet-45]: [[Ming-Na Wen]] ([@MingNa](https://twitter.com/MingNa)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/MingNa/status/1257384695781830663)): "May the 4th Be With You! 🤚🏼🥰😘 As promised, here's Fennec Shand's look in more detail. Posting it on @starwars day. Of course. #MayTheForceBeWithYou" ([backup link](https://web.archive.org/web/20200510043525/https://twitter.com/MingNa/status/1257384695781830663)) (screenshot)
 [^Gunslinger-Guide-46]: ["The Gunslinger" Episode Guide | The Mandalorian](https://www.starwars.com/series/the-mandalorian/chapter-5-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20201030094157/https://www.starwars.com/series/the-mandalorian/chapter-5-guide)) |
 | --- |
 

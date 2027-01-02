@@ -8,8 +8,8 @@ aliases:
   - "Star Wars Land"
   - "Star Wars-themed land"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge"
-revision: 15886486
-archived: 2026-12-21
+revision: 15919558
+archived: 2027-01-02
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Star Wars - Galaxy's Edge]]"
@@ -105,7 +105,7 @@ On July 27, 2022, the *Batuu Bounty Hunters* game debuted at Walt Disney World. 
 
 ### Merchandise and tie-ins
 
-In April 2019, [[Lucasfilm]] launched a [[Star Wars - Galaxy's Edge (media project)|*Galaxy's Edge* publishing campaign]], which included a [[Marvel Comics|Marvel]] [[Star Wars - Galaxy's Edge (comic series)|comic series]] and the novels *[[Galaxy's Edge - Black Spire|Galaxy's Edge: Black Spire]]*, *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]* and *[[Myths & Fables]]*.[^SW-Step-into-Star-Wars-Galaxy-s-Edge-with-New-Books-Comics-and-Fables-59] Galaxy's Edge has been featured in three episodes of *[[Star Wars Galaxy of Adventures]]*: "[[Millennium Falcon - Smugglers Run]]," "[[Black Spire Outpost (episode)|Black Spire Outpost]]," "[[Rise of the Resistance]]." A [[The Sims 4 Star Wars - Journey to Batuu|Galaxy's Edge-themed content pack]] was released for *The Sims* in September 2020.[^Sims-60] *[[The Art of Star Wars - Galaxy's Edge|The Art of Star Wars: Galaxy's Edge]]* was released in Spring [[2021]].[^Publishing-2020-61] A [[Hasbro]] toy line was produced.[^SW-SWCC-2019-7-Things-We-Learned-from-the-Hasbro-Star-Wars-Panel-62] A [[LEGO Star Wars|LEGO *Star Wars*]] set of the [[Intersystem Transport Ship]] was also released. A special code allows players to use the ship in *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*.[^SW-New-LEGO-Sets-to-Celebrate-LEGO-Star-Wars-The-Skywalker-Saga-63]
+In April 2019, [[Lucasfilm]] launched a [[Star Wars - Galaxy's Edge (media project)|*Galaxy's Edge* publishing campaign]], which included a [[Marvel Comics|Marvel]] [[Star Wars - Galaxy's Edge (comic series)|comic series]] and the novels *[[Galaxy's Edge - Black Spire|Galaxy's Edge: Black Spire]]*, *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]* and *[[Myths & Fables]]*.[^SW-Step-into-Star-Wars-Galaxy-s-Edge-with-New-Books-Comics-and-Fables-59] Galaxy's Edge has been featured in three episodes of *[[Star Wars Galaxy of Adventures]]*: "[[Millennium Falcon - Smugglers Run]]," "[[Black Spire Outpost (episode)|Black Spire Outpost]]," "[[Rise of the Resistance]]." A [[The Sims 4 Star Wars - Journey to Batuu|Galaxy's Edge-themed content pack]] was released for *The Sims* in September 2020.[^Sims-60] *[[The Art of Star Wars - Galaxy's Edge|The Art of Star Wars: Galaxy's Edge]]* was released in Spring [[2021]].[^Publishing-2020-61] A [[Hasbro]] toy line was produced.[^SW-SWCC-2019-7-Things-We-Learned-from-the-Hasbro-Star-Wars-Panel-62] A [[LEGO Star Wars|LEGO *Star Wars*]] set of the [[Intersystem Transport Ship]] was also released. A special code allows players to use the ship in *[[LEGO Star Wars - The Skywalker Saga|LEGO Star Wars: The Skywalker Saga]]*.[^SW-New-LEGO-Sets-to-Celebrate-LEGO-Star-Wars-The-Skywalker-Saga-63]
 
 Originally, certain merchandise was meant to be sold exclusively inside Galaxy's Edge. However, due to a drop in attendance as a result of park closures and travel restrictions caused by the [COVID-19 pandemic](https://en.wikipedia.org/wiki/COVID-19_pandemic), the Disney parks began releasing Galaxy's Edge merchandise outside of the land itself.[^Pop-up-64] A variety of merchandise became available at [Target](https://en.wikipedia.org/wiki/Target_Corporation) stores beginning [[August 30]], [[2020]].[^SW-Target-1-65][^SW-Target-2-66] That September, merchandise also became available at Disneyland's WonderGround Gallery and at Walt Disney World's Magic Kingdom Emporium,[^Pop-up-64] as well as online and internationally via shopDisney.com.[^shopDisney-67]
 

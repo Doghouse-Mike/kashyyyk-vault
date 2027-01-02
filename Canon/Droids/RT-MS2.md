@@ -1,8 +1,8 @@
 ---
 title: "RT-MS2"
 source: "https://starwars.fandom.com/wiki/RT-MS2"
-revision: 15822679
-archived: 2026-12-02
+revision: 15914412
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids with it - its pronouns]]"
@@ -34,7 +34,7 @@ tags:
 > ―0V-C, on RT-MS2's outer space journey
 >
 
-**RT-MS2** was an [[R-series]] [[Astromech droid|astromech droid]] who served aboard an [[Ord Ryla's orbital dockyard|orbital dockyard]] of the [[Planet|planet]] [[Ord Ryla]]. According to [[Protocol 7]] leader [[0V-C]], recent to[^SG-1] between [[4 ABY]] and [[34 ABY]],[^Date-2] RT-MS2 was ejected into [[Realspace|space]] following the destruction of the orbital dockyard by the [[Galactic Empire|Imperial]] [[Commander|commander]] [[Varos Kalt]]. The droid flew past [[Ord Ryla's furthest moon]] until it eventually was pulled back by the planet's [[Gravity|gravity]]. RT-MS2 then survived both the reentry and splashdown before rolling back to the [[City|town]] of [[Mersa Veta Station]] undamaged.[^SG-1] By a point in between 4 [['ABY-BBY' dating system|ABY]] and 34 ABY,[^Date-2] however, RT-MS2's head was dismantled from the rest of its body, and both components were placed at [[Protocol 7's headquarters]] in the town.[^SG-1]
+**RT-MS2** was an [[R-series]] [[Astromech droid|astromech droid]] who served aboard an [[Ord Ryla's orbital dockyard|orbital dockyard]] of the [[Planet|planet]] [[Ord Ryla]]. The droid had a [[Color|color]] mixture of orange and white for its plating. According to [[Protocol 7]] leader [[0V-C]], recent to[^SG-1] between [[4 ABY]] and [[34 ABY]],[^Date-2] RT-MS2 was ejected into [[Realspace|space]] following the destruction of the orbital dockyard by the [[Galactic Empire|Imperial]] [[Commander|commander]] [[Varos Kalt]]. The droid flew past [[Ord Ryla's furthest moon]] until it eventually was pulled back by the planet's [[Gravity|gravity]]. RT-MS2 then survived both the reentry and splashdown before rolling back to the [[City|town]] of [[Mersa Veta Station]] undamaged.[^SG-1] By a point in between 4 [['ABY-BBY' dating system|ABY]] and 34 ABY,[^Date-2] however, RT-MS2's head was dismantled from the rest of its body, and both components were placed at [[Protocol 7's headquarters]] in the town.[^SG-1]
 
 ## Behind the scenes
 

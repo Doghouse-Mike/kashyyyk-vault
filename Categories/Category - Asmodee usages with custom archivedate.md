@@ -3,12 +3,12 @@ title: "Category:Asmodee usages with custom archivedate"
 aliases:
   - "Category:Asmodee usages with custom archivedate"
 source: "https://starwars.fandom.com/wiki/Category:Asmodee_usages_with_custom_archivedate"
-revision: 15912852
-archived: 2026-12-31
+revision: 15914991
+archived: 2027-01-02
 categories:
-  - "[[Category - ArchiveAccess tracking categories]]"
+  - "[[Category - ArchiveAccess tracking categories - Empty]]"
   - "[[Category - Asmodee archive usages]]"
-  - "[[Category - Custom archivedate usages]]"
+  - "[[Category - Custom archivedate usages - Empty]]"
   - "[[Category - Hidden categories]]"
 tags:
   - fandom/starwars

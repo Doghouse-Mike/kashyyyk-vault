@@ -3,8 +3,8 @@ title: "Yavin Prime"
 aliases:
   - "Yavin (planet)"
 source: "https://starwars.fandom.com/wiki/Yavin_Prime"
-revision: 15911631
-archived: 2026-12-29
+revision: 15914506
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gas giants]]"
@@ -83,7 +83,7 @@ tags:
 
 Inevitably, the Rebel Alliance presence on Yavin Prime's fourth moon eventually attracted the wrath of the [[Galactic Empire]] that the Alliance opposed, who deployed the [[Superweapon|planet-destroying]] [[Battle station|battle station]] known as the [[DS-1 Orbital Battle Station|Death Star]] to the [[Orbit|orbit]] of Yavin Prime in an attempt to target and destroy Yavin 4— and with it the Rebel Alliance— in one single strike. However, in the Rebel Alliance's desperate defensive attack that became known as the Battle of Yavin, the Rebel Alliance destroyed the Empire's superweapon before it could destroy Yavin 4, marking the Rebellion's first major blow against the Galactic Empire as the debris of the battle station was left to drift in orbit around Yavin Prime.
 
-While the Rebel Alliance [[Evacuation of Yavin 4|evacuated]] Yavin 4 in the wake of the Battle of Yavin, the Galactic Empire nonetheless maintained a [[Blockade of the Yavin system|presence]] around Yavin Prime, causing several [[Scavenger|scavengers]] who came to salvage debris from to play a game of cat-and-mouse with Imperial patrols near the planet. Following the [[Battle of Endor]] late into the Galactic Civil War, Yavin Prime once again became a battleground as the newly-formed [[New Republic]]'s [[Vanguard Squadron]] and [[Talus Group]] attempted to [[Battle of Yavin Prime|hijack]] the [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]] *[[Victorum]]* from the [[Imperial Navy]]— a task which they ultimately succeeded in.
+While the Rebel Alliance [[Evacuation of Yavin 4|evacuated]] Yavin 4 in the wake of the Battle of Yavin, the Galactic Empire nonetheless maintained a [[Blockade of the Yavin system|presence]] around Yavin Prime, causing several [[Scavenger|scavengers]] who came to salvage debris from the Battle of Yavin to play a game of cat-and-mouse with Imperial patrols near the planet. Following the [[Battle of Endor]] late into the Galactic Civil War, Yavin Prime once again became a battleground as the newly-formed [[New Republic]]'s [[Vanguard Squadron]] and [[Talus Group]] attempted to [[Battle of Yavin Prime|hijack]] the [[Imperial II-class Star Destroyer|*Imperial II*-class Star Destroyer]] *[[Victorum]]* from the [[Imperial Navy]]— a task which they ultimately succeeded in.
 
 Yavin Prime's importance in the Galactic Civil War was not forgotten by [[The galaxy|the galaxy]] in the [[New Republic Era]] and beyond, with mentions and depictions of the Battle of Yavin appearing in works such as [[Historian|historian]] [[Beaumont Kin]]'s *[[The Rise and Fall of the Galactic Empire]]* and the [[Graf Archive]]'s *[[Galactic Atlas]]*. While a [[Space station|space station]] in orbit of Yavin Prime known as [[Victory Station]] briefly offered tours of where the Battle of Yavin was once fought, it was ultimately closed and scrapped for parts early into the New Republic Era.
 

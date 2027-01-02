@@ -3,8 +3,8 @@ title: "August 1"
 aliases:
   - "Aug 1"
 source: "https://starwars.fandom.com/wiki/August_1"
-revision: 15696749
-archived: 2026-12-02
+revision: 15915601
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -42,6 +42,8 @@ tags:
 - 2012 – *[[Star Wars - The Clone Wars Annual 2013|Star Wars: The Clone Wars Annual 2013]]* published.
 - [[2014]] – *[[Star Wars Rebels - Rebel Adventures Ultimate Sticker Book|Star Wars Rebels: Rebel Adventures Ultimate Sticker Book]]* published.
 - [[2015]] – *[[Star Wars Treasury - The Original Trilogy|Star Wars in Pictures: The Original Trilogy]]* published in [Australia](https://en.wikipedia.org/wiki/Australia).
+- 2015 – [[LEGO Star Wars 2|*LEGO Star Wars* 2]] published.[^LSW2-1]
+- 2015 – [[Star Wars Day-at-a-Time Calendar 2016|*Star Wars* Day-at-a-Time Calendar 2016]] published.
 - [[2016]] – "[[The Kyber Saber Crystal Chase]]" airs on [[Disney XD]].
 - [[2017]] – "[[The Embersteel Blade]]" airs on Disney XD.
 - [[2018]] – [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *Rise of the Skywalker*]] begins filming.
@@ -54,6 +56,10 @@ tags:
 - 2023 – *[[Star Wars Conversation Cards]]* published.
 - 2023 – *[[Star Wars - The Book of Boba Fett Collector's Edition|Star Wars: The Book of Boba Fett Collector's Edition]]* published.
 - [[2024]] – [[Star Wars Cinematic Classics|*Star Wars* Cinematic Classics]] begins with the release of [[Cinematic Classics - Star Wars - A New Hope|*A New Hope* Cinematic Classics]] and [[Cinematic Classics - Star Wars - The Phantom Menace|*The Phantom Menace*]] Cinematic Classics
+
+## Notes and references
+
+[^LSW2-1]: [LEGO Star Wars Magazin 2](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-2) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-2))
 
 ## External links
 

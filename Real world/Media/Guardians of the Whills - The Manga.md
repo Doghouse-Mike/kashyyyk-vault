@@ -4,8 +4,8 @@ aliases:
   - "Guardians of the Whills: The Manga"
   - "Star Wars: Guardians of the Whills: The Manga"
 source: "https://starwars.fandom.com/wiki/Guardians_of_the_Whills:_The_Manga"
-revision: 15731998
-archived: 2026-12-02
+revision: 15920013
+archived: 2027-01-02
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon manga volumes]]"
@@ -253,7 +253,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Alcohol]]   - *[[Bahkahta]]* (First pictured) - [[Antenna]] - [[Atmosphere]] - [[Blanket]] (Mentioned only) - [[Book]] (Mentioned only) - [[Carboplast]] - [[Chopstick]] - [[City]] - [[Clothing]]   - [[Bandolier]]   - [[Body glove]]   - [[Cloak]]   - [[Harness]] (Mentioned only)   - [[Hat]]   - [[Imperial military uniforms]]     - [[Imperial kepi]] - [[Cloud]] - [[Clutchmate]] (Mentioned only) - [[Color]] (Cover only) - [[Convoy]] - [[Currency]]   - [[Coin]]     - [[Old Jedha knot]] (First pictured) - [[Death]] - [[Desert]] - [[Ear]] - [[Eye]] - [[Fire]] - [[Foodstuff]]   - [[Noodle]] - [[The Force]] - [[Gaberwool]] - [[Gender]] - [[Glass]] - [[Gravity]] - [[Hair]] - [[Unarmed combat\|Hand-to-hand combat]]   - [[Zama-shiwo]] - [[Hull]] - [[Hyperspace]] (Mentioned only) - [[Kilometer]] - [[Kyber crystal]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]] - [[Laser]] - [[Lekku]] - [[Limb]] - Medicine (Mentioned only)   - [[Respitic]] (Mentioned only) - [[Metal]] - [[Mining]] (Mentioned only) - [[Montral]] - [[Moon]] - [[Mountain]] - [[Mouth]] - [[Nose]] - [[Parent]] - [[Plastoid]] - [[Poison]] (Mentioned only) - [[Religion]] - [[Sentience]] - [[Sleep]] (Mentioned only) - [[Spaceport]] - [[Species]]   - [[Amphibian]]   - [[Humanoid]]   - [[Insectoid]]   - [[Mammal]]   - [[Near-human (2)\|Near-human]]   - [[Reptile]] - [[Star]] - [[Star system]] - [[Stone]] - [[Tapcafe]] - [[Tea]]   - [[Chav tea]]   - [[Tarine tea]] - [[Time]]   - [[Standard day]]   - [[Standard hour]]   - [[Standard minute]]   - [[Standard month]]   - [[Standard week]] - [[Tongue]] - [[Tooth]] - [[Toy]]   - [[Tooka doll]] - [[Transparisteel]] - [[Viewport]] - [[Water]] - [[Wood]]   - [[Uneti-wood]] - [[Youngling]] |
+| - [[Alcohol]]   - *[[Bahkahta]]* (First pictured) - [[Antenna]] - [[Atmosphere]] - [[Blanket]] (Mentioned only) - [[Book]] (Mentioned only) - [[Carboplast]] - [[Chopstick]] - [[City]] - [[Clothing]]   - [[Bandolier]]   - [[Body glove]]   - [[Cloak]]   - [[Harness]] (Mentioned only)   - [[Hat]]   - [[Imperial military uniforms]]     - [[Imperial kepi]] - [[Cloud]] - [[Clutchmate]] (Mentioned only) - [[Color]] (Cover only) - [[Convoy]] - [[Currency]]   - [[Coin]]     - [[Old Jedha knot]] (First pictured) - [[Death]] - [[Desert]] - [[Ear]] - [[Eye]] - [[Fire]] - [[Foodstuff]]   - [[Noodle]] - [[The Force]] - [[Gaberwool]] - [[Gender]] - [[Glass]] - [[Gravity]] - [[Hair]] - [[Unarmed combat\|Hand-to-hand combat]]   - [[Zama-shiwo]] - [[Hull]] - [[Hyperspace]] (Mentioned only) - [[Kilometer]] - [[Kyber crystal]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]] - [[Laser]] - [[Lekku]] - [[Limb]] - Medicine (Mentioned only)   - [[Respitic]] (Mentioned only) - [[Metal]] - [[Mining]] (Mentioned only) - [[Montral]] - [[Moon]] - [[Mountain]] - [[Mouth]] - [[Nose]] - [[Orphanage]] - [[Parent]] - [[Plastoid]] - [[Poison]] (Mentioned only) - [[Religion]] - [[Sentience]] - [[Sleep]] (Mentioned only) - [[Spaceport]] - [[Species]]   - [[Amphibian]]   - [[Humanoid]]   - [[Insectoid]]   - [[Mammal]]   - [[Near-human (2)\|Near-human]]   - [[Reptile]] - [[Star]] - [[Star system]] - [[Stone]] - [[Tapcafe]] - [[Tea]]   - [[Chav tea]]   - [[Tarine tea]] - [[Time]]   - [[Standard day]]   - [[Standard hour]]   - [[Standard minute]]   - [[Standard month]]   - [[Standard week]] - [[Tongue]] - [[Tooth]] - [[Category - Toys and merchandise\|Toy]]   - [[Tooka doll]] - [[Transparisteel]] - [[Viewport]] - [[Water]] - [[Wood]]   - [[Uneti-wood]] - [[Youngling]] |
 | --- |
 
 ## Sources

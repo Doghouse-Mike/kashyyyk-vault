@@ -3,8 +3,8 @@ title: "T-70 X-wing starfighter"
 aliases:
   - "T-70 X-wing fighter"
 source: "https://starwars.fandom.com/wiki/T-70_X-wing_starfighter"
-revision: 15913874
-archived: 2026-12-31
+revision: 15918786
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Incom-FreiTek products]]"

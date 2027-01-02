@@ -1,8 +1,8 @@
 ---
 title: "Charon homeworld"
 source: "https://starwars.fandom.com/wiki/Charon_homeworld"
-revision: 15096798
-archived: 2026-12-02
+revision: 15915507
+archived: 2027-01-02
 categories:
   - "[[Category - Charon culture]]"
   - "[[Category - Destroyed planets]]"
@@ -43,9 +43,7 @@ tags:
 > | Population | None[^Otherspace-1] |
 > | Affiliation | [[Charon Death Cult]][^Otherspace-1] |
 
-The **[[Homeworld - Legends|homeworld]]** of the [[Charon - Legends|Charon]] [[Species - Legends|species]] was located in [[Otherspace|otherspace]]. It was located near a massive [[Black hole - Legends|black hole]].[^Otherspace-1]
-
-The [[Planet - Legends|planet]] was the first to fall victim to the [[Charon Death Cult]], who cleansed the world of all non-believers before turning their attention to the rest of otherspace.[^Otherspace-1]
+The **[[Homeworld - Legends|homeworld]]** of the [[Charon - Legends|Charon]] [[Species - Legends|species]] was located in [[Otherspace|otherspace]]. It orbited a massive [[Black hole - Legends|black hole]] that caught the [[Star system - Legends|system's]] [[Star - Legends|star]] in its influence; the threat of the demise of the planet's entire star system gave rise to the [[Charon Death Cult]]. The [[Planet - Legends|planet]] was the first to fall victim to the death cult, which cleansed the world of all non-believers before turning its attention to the rest of otherspace.[^Otherspace-1]
 
 ## Appearances
 

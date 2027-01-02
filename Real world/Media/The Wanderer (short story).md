@@ -1,8 +1,8 @@
 ---
 title: "The Wanderer (short story)"
 source: "https://starwars.fandom.com/wiki/The_Wanderer_(short_story)"
-revision: 14805790
-archived: 2026-12-03
+revision: 15920070
+archived: 2027-01-02
 categories:
   - "[[Category - 2019 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -29,13 +29,13 @@ tags:
 > | Preceded by | "[[Vengeful Waves]]" |
 > | Followed by | "[[The Black Spire]]" |
 
-"**The Wanderer**" is a short story that was published in *[[Myths & Fables]]*. The story was authored by [[George Mann]], illustrated by [[Grant Griffin]], and published on [[August 6]], [[2019]]. A [[Jedi]] known as "[[The Wanderer]]" comes in aid of a town at a [[Time|time]] of need, fighting back [[Unidentified pirate group (Solace)|pirates]] and insectoids.
+"**The Wanderer**" is a short story that was published in *[[Myths & Fables]]*. The story was authored by [[George Mann]], illustrated by [[Grant Griffin]], and published on [[August 6]], [[2019]]. A [[Jedi]] known as "[[The Wanderer]]" comes in aid of a town at a [[Time|time]] of need, fighting back [[Unidentified pirate group (Cerosha)|pirates]] and insectoids.
 
 ## Plot summary
 
 According to legend, a kind [[The Wanderer]] would appear and aid the city of [[Solace]] on the [[Planet|planet]] [[Cerosha]]. The wanderer was said to have aided the village three times.
 
-The first time the wanderer appeared they faced a [[Unidentified pirate group (Solace)|group of pirates]] that had setup [[Unidentified pirate camp (Solace)|camp]] in the mountains outside the city. The city tried raising a [[Solace militia|militia]] to deal with the pirates but their citizens were poorly trained and were quickly sent back to the city. Some time later the Wanderer arrived and talked with those that had suffered. After watching a nighttime raid take the Wanderer promised to help the city. The next morning the Wanderer departed for the mountains. After a day away the Wanderer returned and the citizens found the pirate camp abandoned and their stolen goods left behind.
+The first time the wanderer appeared they faced a [[Unidentified pirate group (Cerosha)|group of pirates]] that had setup [[Unidentified pirate camp (Cerosha)|camp]] in the mountains outside the city. The city tried raising a [[Solace militia|militia]] to deal with the pirates but their citizens were poorly trained and were quickly sent back to the city. Some time later the Wanderer arrived and talked with those that had suffered. After watching a nighttime raid take the Wanderer promised to help the city. The next morning the Wanderer departed for the mountains. After a day away the Wanderer returned and the citizens found the pirate camp abandoned and their stolen goods left behind.
 
 Many years later the city have expanded and had begun a large mining operations. However after drilling deep into the crust the the miners awoke a hive a [[Unidentified creature (Solace)|creatures]]. The creatures burrowed into houses and stole children to feast on. Eventually the Wanderer returned and destroyed the mining site with his glowing sword. He then went the the city's central square and began to meditate. The creatures emerge from their burrows and followed the Wanderer as he led then through the gates and back to their nests.
 
@@ -73,12 +73,12 @@ Events
 
 Locations
 
-| - [[Cerosha]] (First appearance, simultaneous with "[[The Dark Wraith]]") (In flashback(s))   - [[Boralic Sea]] (First appearance, simultaneous with "[[The Dark Wraith]]") (In flashback(s))   - [[Mock]] (Mentioned only) (In flashback(s))   - [[Solace]] (First appearance, simultaneous with "[[The Dark Wraith]]") (In flashback(s))     - [[Solace orphanage]] (First appearance) (In flashback(s))   - [[Unidentified pirate camp (Solace)\|Unidentified pirate camp]] (First appearance) (In flashback(s)) - [[Outer Rim Territories]] (Mentioned only) (In flashback(s)) |
+| - [[Cerosha]] (First appearance, simultaneous with "[[The Dark Wraith]]") (In flashback(s))   - [[Boralic Sea]] (First appearance, simultaneous with "[[The Dark Wraith]]") (In flashback(s))   - [[Mock]] (Mentioned only) (In flashback(s))   - [[Solace]] (First appearance, simultaneous with "[[The Dark Wraith]]") (In flashback(s))     - [[Solace orphanage]] (First appearance) (In flashback(s))   - [[Unidentified pirate camp (Cerosha)\|Unidentified pirate camp]] (First appearance) (In flashback(s)) - [[Outer Rim Territories]] (Mentioned only) (In flashback(s)) |
 | --- |
 
 Organizations and titles
 
-| - [[Jedi]] (In flashback(s)) - [[Miner]] (Mentioned only) (In flashback(s)) - [[Pirate]] (In flashback(s)) - [[Solace militia]] (First mentioned) (In flashback(s)) - [[Merchant\|Trader]] (Mentioned only) (In flashback(s)) - [[Unidentified pirate group (Solace)\|Unidentified pirate group]] (First appearance) (In flashback(s)) |
+| - [[Jedi]] (In flashback(s)) - [[Miner]] (Mentioned only) (In flashback(s)) - [[Pirate]] (In flashback(s)) - [[Solace militia]] (First mentioned) (In flashback(s)) - [[Merchant\|Trader]] (Mentioned only) (In flashback(s)) - [[Unidentified pirate group (Cerosha)\|Unidentified pirate group]] (First appearance) (In flashback(s)) |
 | --- |
 
 Sentient species
@@ -98,7 +98,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Cantina (2)\|Cantina]] (Mentioned only) (In flashback(s)) - [[City]] (In flashback(s)) - [[Clothing]] (In flashback(s))   - [[Belt]] (In flashback(s))   - [[Robe]] (In flashback(s))     - [[Jedi apparel\|Jedi robes]] (In flashback(s)) - [[Color]] (In flashback(s)) - [[Galactic Credit Standard\|Credit]] (Mentioned only) (In flashback(s)) - [[Death]] (Mentioned only) (In flashback(s)) - [[Eye]] (In flashback(s)) - [[Factory]] (Mentioned only) (In flashback(s)) - [[Foodstuff]] (Mentioned only) (In flashback(s))   - [[Vegetable]] (Mentioned only) (In flashback(s)) - [[The Force]] (In flashback(s))   - [[Dark side of the Force]] (Mentioned only) (In flashback(s))   - [[Force power]] (In flashback(s))     - [[Force barrier]] (In flashback(s))     - [[Taming beasts]] (In flashback(s))   - [[Light side of the Force]] (In flashback(s)) - [[The galaxy]] (In flashback(s))   - [[Galaxy]] (In flashback(s)) - [[Deity\|God]] (Mentioned only) (In flashback(s)) - [[Hair]] (In flashback(s)) - [[Heart]] (In flashback(s)) - [[Meditation]] (In flashback(s)) - [[Mineral]] (Mentioned only) (In flashback(s)) - [[Mining]] (Mentioned only) (In flashback(s)) - [[Currency\|Money]] (Mentioned only) (In flashback(s)) - [[Mountain]] (Mentioned only) (In flashback(s)) - [[Planet]] (In flashback(s)) - [[Salt]] (Mentioned only) (In flashback(s)) - [[Ocean\|Sea]] (In flashback(s)) - [[Spice]] (Mentioned only) (In flashback(s)) - [[Star]] (In flashback(s)) - [[Time]] (In flashback(s))   - [[Standard day]] (In flashback(s))   - [[Standard hour]] (In flashback(s))   - [[Standard month]] (In flashback(s))   - [[Standard year]] (In flashback(s)) - [[Tree]] (Mentioned only) (In flashback(s)) - [[Water]] (In flashback(s)) |
+| - [[Cantina (2)\|Cantina]] (Mentioned only) (In flashback(s)) - [[City]] (In flashback(s)) - [[Clothing]] (In flashback(s))   - [[Belt]] (In flashback(s))   - [[Robe]] (In flashback(s))     - [[Jedi apparel\|Jedi robes]] (In flashback(s)) - [[Color]] (In flashback(s)) - [[Galactic Credit Standard\|Credit]] (Mentioned only) (In flashback(s)) - [[Death]] (Mentioned only) (In flashback(s)) - [[Eye]] (In flashback(s)) - [[Factory]] (Mentioned only) (In flashback(s)) - [[Foodstuff]] (Mentioned only) (In flashback(s))   - [[Vegetable]] (Mentioned only) (In flashback(s)) - [[The Force]] (In flashback(s))   - [[Dark side of the Force]] (Mentioned only) (In flashback(s))   - [[Force power]] (In flashback(s))     - [[Force barrier]] (In flashback(s))     - [[Taming beasts]] (In flashback(s))   - [[Light side of the Force]] (In flashback(s)) - [[The galaxy]] (In flashback(s))   - [[Galaxy]] (In flashback(s)) - [[Deity\|God]] (Mentioned only) (In flashback(s)) - [[Hair]] (In flashback(s)) - [[Heart]] (In flashback(s)) - [[Meditation]] (In flashback(s)) - [[Mineral]] (Mentioned only) (In flashback(s)) - [[Mining]] (Mentioned only) (In flashback(s)) - [[Currency\|Money]] (Mentioned only) (In flashback(s)) - [[Mountain]] (Mentioned only) (In flashback(s)) - [[Orphanage]] (In flashback(s)) - [[Planet]] (In flashback(s)) - [[Salt]] (Mentioned only) (In flashback(s)) - [[Ocean\|Sea]] (In flashback(s)) - [[Spice]] (Mentioned only) (In flashback(s)) - [[Star]] (In flashback(s)) - [[Time]] (In flashback(s))   - [[Standard day]] (In flashback(s))   - [[Standard hour]] (In flashback(s))   - [[Standard month]] (In flashback(s))   - [[Standard year]] (In flashback(s)) - [[Tree]] (Mentioned only) (In flashback(s)) - [[Water]] (In flashback(s)) |
 | --- |
 
 ## Notes and references

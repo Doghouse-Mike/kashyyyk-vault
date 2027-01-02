@@ -1,8 +1,8 @@
 ---
 title: "Noth Armin"
 source: "https://starwars.fandom.com/wiki/Noth_Armin"
-revision: 13949372
-archived: 2026-12-02
+revision: 15920006
+archived: 2027-01-02
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"

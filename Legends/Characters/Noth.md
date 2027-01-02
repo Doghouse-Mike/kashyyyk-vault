@@ -1,8 +1,8 @@
 ---
 title: "Noth"
 source: "https://starwars.fandom.com/wiki/Noth"
-revision: 15567787
-archived: 2026-12-02
+revision: 15920005
+archived: 2027-01-02
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"

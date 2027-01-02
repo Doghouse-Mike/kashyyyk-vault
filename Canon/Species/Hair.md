@@ -5,8 +5,8 @@ aliases:
   - "Hairbrush"
   - "Pelt"
 source: "https://starwars.fandom.com/wiki/Hair"
-revision: 15910883
-archived: 2026-12-27
+revision: 15919843
+archived: 2027-01-02
 categories:
   - "[[Category - Anatomy]]"
   - "[[Category - Canon articles]]"

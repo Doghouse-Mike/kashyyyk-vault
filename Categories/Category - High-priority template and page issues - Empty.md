@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (81)
+## Pages in this category (87)
 
 - [[Category - 1st usages with audiobook in parameter|Category:1st usages with audiobook in parameter]]
 - [[Category - 1stID usages without parameters|Category:1stID usages without parameters]]
@@ -38,7 +38,9 @@ In other languages
 - [[Category - Citation template usages with broken file links|Category:Citation template usages with broken file links]]
 - [[Category - Citation template usages with invalid child parameters|Category:Citation template usages with invalid child parameters]]
 - [[Category - Citation template usages with invalid issue parameters|Category:Citation template usages with invalid issue parameters]]
+- [[Category - Citation template usages with invalid parameter arguments|Category:Citation template usages with invalid parameter arguments]]
 - [[Category - Citation template usages with invalid parent parameters|Category:Citation template usages with invalid parent parameters]]
+- [[Category - Citation template usages without cardname|Category:Citation template usages without cardname]]
 - [[Category - Citation template usages without profile|Category:Citation template usages without profile]]
 - [[Category - Dedicated internet citation templates using work parameter|Category:Dedicated internet citation templates using work parameter]]
 - [[Category - Dialogues with obsolete sourcing|Category:Dialogues with obsolete sourcing]]
@@ -64,15 +66,16 @@ In other languages
 - [[Category - Media with unreferenced publication dates|Category:Media with unreferenced publication dates]]
 - [[Category - Media with unreferenced timeline placements|Category:Media with unreferenced timeline placements]]
 - [[Category - Media without publication dates|Category:Media without publication dates]]
+- [[Category - MediaCat uses with mismatched category and article names|Category:MediaCat uses with mismatched category and article names]]
 - [[Category - Pages using invalid self-closed HTML tags|Category:Pages using invalid self-closed HTML tags]]
 - [[Category - Pages where template include size is exceeded|Category:Pages where template include size is exceeded]]
 - [[Category - Pages with bad parameters in Template - Reprint|Category:Pages with bad parameters in Template:Reprint]]
 - [[Category - Pages with bad parameters in Template - Top|Category:Pages with bad parameters in Template:Top]]
 - [[Category - Pages with broken file links|Category:Pages with broken file links]]
 - [[Category - Pages with duplicate parameters in Template - Top|Category:Pages with duplicate parameters in Template:Top]]
-- [[Category - Pages with incorrect protection icons|Category:Pages with incorrect protection icons]]
 - [[Category - Pages with invalid special characters in title|Category:Pages with invalid special characters in title]]
 - [[Category - Pages with math render errors|Category:Pages with math render errors]]
+- [[Category - Pages with missing shared permanent archival links|Category:Pages with missing shared permanent archival links]]
 - [[Category - Pages with non-numeric formatnum arguments|Category:Pages with non-numeric formatnum arguments]]
 - [[Category - Pages with repeated references|Category:Pages with repeated references]]
 - [[Category - Pages with script errors|Category:Pages with script errors]]
@@ -83,6 +86,7 @@ In other languages
 - [[Category - Quotes with obsolete sourcing|Category:Quotes with obsolete sourcing]]
 - [[Category - Set values with undefined formatting text in lookup data|Category:Set values with undefined formatting text in lookup data]]
 - [[Category - Social media citations with missing permanent archival links|Category:Social media citations with missing permanent archival links]]
+- [[Category - SWCT usages with physical Topps set|Category:SWCT usages with physical Topps set]]
 - [[Category - Template usages with missing parameters|Category:Template usages with missing parameters]]
 - [[Category - Templates with duplicate parameters|Category:Templates with duplicate parameters]]
 - [[Category - TOR dates usages without act argument|Category:TOR dates usages without act argument]]
@@ -91,10 +95,12 @@ In other languages
 - [[Category - Unrecognized listings found in external links|Category:Unrecognized listings found in external links]]
 - [[Category - Usages of archivedate with incorrect format|Category:Usages of archivedate with incorrect format]]
 - [[Category - Usages of archiveurl instead of archivedate|Category:Usages of archiveurl instead of archivedate]]
+- [[Category - Usages of archiveurl with Wayback URLs|Category:Usages of archiveurl with Wayback URLs]]
 - [[Category - Usages of oldversion without explicit archivedate or archiveurl|Category:Usages of oldversion without explicit archivedate or archiveurl]]
 - [[Category - Usages of Template - Ab with abridged audiobooks|Category:Usages of Template:Ab with abridged audiobooks]]
 - [[Category - Usages of Template - Dialogue with only two speakers|Category:Usages of Template:Dialogue with only two speakers]]
 - [[Category - Usages of Template - WP without parameters|Category:Usages of Template:WP without parameters]]
+- [[Category - Web citation template usages with custom archivedate and nolive flag|Category:Web citation template usages with custom archivedate and nolive flag]]
 - [[Category - Web citation template usages with invalid URL parameters|Category:Web citation template usages with invalid URL parameters]]
 - [[Category - Web citation template usages with positional parameters|Category:Web citation template usages with positional parameters]]
 - [[Category - Web citation template usages without text parameter|Category:Web citation template usages without text parameter]]

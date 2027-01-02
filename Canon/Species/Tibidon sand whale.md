@@ -4,8 +4,8 @@ aliases:
   - "Sand whale"
   - "Tibidon"
 source: "https://starwars.fandom.com/wiki/Tibidon_sand_whale"
-revision: 15721149
-archived: 2026-12-03
+revision: 15918320
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Tatooine]]"

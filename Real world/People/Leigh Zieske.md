@@ -1,8 +1,8 @@
 ---
 title: "Leigh Zieske"
 source: "https://starwars.fandom.com/wiki/Leigh_Zieske"
-revision: 15726221
-archived: 2026-12-02
+revision: 15919564
+archived: 2027-01-02
 categories:
   - "[[Category - Other Lucasfilm employees]]"
 kind: "People"
@@ -55,7 +55,7 @@ Leigh Zieske is a graphic designer for [[Lucasfilm]] who found her first Lucasfi
 | *[[Queen's Shadow]]* | E. K. Johnston | Young-adult novel |  |
 | *[[Choose Your Destiny - An Obi-Wan & Anakin Adventure\|Choose Your Destiny: An Obi-Wan & Anakin Adventure]]* | Cavan Scott | Junior adventure book | *Star Wars: Choose Your Destiny* |
 | *[[Star Wars - Who's Who in the Galaxy - Character Storybook\|Star Wars: Who's Who in the Galaxy: Character Storybook]]* | Ella Patrick | Young-reader book | Also illustrations (with [[PowerStation Studios\|PowerStation]] and [[Pilot Studio]]) |
-| *[[Galaxy's Edge - A Crash of Fate\|A Crash of Fate]]* | [[Zoraida Córdova]] | Young-adult novel | [[Star Wars - Galaxy's Edge\|*Star Wars*: Galaxy's Edge]]; with Jason Wojtowicz (uncredited)[^Wojtowicz-5] |
+| *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]* | [[Zoraida Córdova]] | Young-adult novel | [[Star Wars - Galaxy's Edge\|*Star Wars*: Galaxy's Edge]]; with Jason Wojtowicz (uncredited)[^Wojtowicz-5] |
 | *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* | Calliope Glass and Caitlin Kennedy | Young-reader book | Galactic Basic Edition storybook |
 | *[[Choose Your Destiny - A Finn & Poe Adventure\|Choose Your Destiny: A Finn & Poe Adventure]]* | Cavan Scott | Junior adventure book | [[Journey to Star Wars - The Rise of Skywalker\|Journey to *Star Wars: The Rise of Skywalker*]], *Star Wars: Choose Your Destiny* |
 | *[[Spark of the Resistance]]* | Justina Ireland | Junior novel | Journey to *Star Wars: The Rise of Skywalker* |
@@ -68,7 +68,7 @@ Leigh Zieske is a graphic designer for [[Lucasfilm]] who found her first Lucasfi
 
 ## Sources
 
-| - *[[Rebel Rising]]* - *[[Art of Coloring - Star Wars - Keepsake Coloring Book\|Art of Coloring: Star Wars: Keepsake Coloring Book]]* - *[[Leia, Princess of Alderaan]]* - *[[The Legends of Luke Skywalker]]* - *[[Choose Your Destiny - A Han & Chewie Adventure\|Choose Your Destiny: A Han & Chewie Adventure]]* - *[[The Mighty Chewbacca in the Forest of Fear!]]* - *[[Most Wanted]]* - *[[Lando's Luck]]* - *[[Star Wars - Search Your Feelings\|Star Wars: Search Your Feelings]]* - *[[Choose Your Destiny - A Luke & Leia Adventure\|Choose Your Destiny: A Luke & Leia Adventure]]* - *[[Pirate's Price]]* - *[[Queen's Shadow]]* - *[[Choose Your Destiny - An Obi-Wan & Anakin Adventure\|Choose Your Destiny: An Obi-Wan & Anakin Adventure]]* - *[[Star Wars - Who's Who in the Galaxy - Character Storybook\|Star Wars: Who's Who in the Galaxy: Character Storybook]]* - *[[Galaxy's Edge - A Crash of Fate\|A Crash of Fate]]* - *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* - *[[Choose Your Destiny - A Finn & Poe Adventure\|Choose Your Destiny: A Finn & Poe Adventure]]* - *[[Spark of the Resistance]]* - [16 of Our Favorite *Star Wars* Books for Children and Young Readers](https://www.starwars.com/news/16-star-wars-books-for-children) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191008203848/https://www.starwars.com/news/16-star-wars-books-for-children)) - *[[Force Collector]]* - *[[Queen's Peril]]* - *[[Poe Dameron - Free Fall\|Poe Dameron: Free Fall]]* - *[[The Clone Wars - Stories of Light and Dark\|The Clone Wars: Stories of Light and Dark]]* - *[[Star Wars Galactic Storybook]]* |
+| - *[[Rebel Rising]]* - *[[Art of Coloring - Star Wars - Keepsake Coloring Book\|Art of Coloring: Star Wars: Keepsake Coloring Book]]* - *[[Leia, Princess of Alderaan]]* - *[[The Legends of Luke Skywalker]]* - *[[Choose Your Destiny - A Han & Chewie Adventure\|Choose Your Destiny: A Han & Chewie Adventure]]* - *[[The Mighty Chewbacca in the Forest of Fear!]]* - *[[Most Wanted]]* - *[[Lando's Luck]]* - *[[Star Wars - Search Your Feelings\|Star Wars: Search Your Feelings]]* - *[[Choose Your Destiny - A Luke & Leia Adventure\|Choose Your Destiny: A Luke & Leia Adventure]]* - *[[Pirate's Price]]* - *[[Queen's Shadow]]* - *[[Choose Your Destiny - An Obi-Wan & Anakin Adventure\|Choose Your Destiny: An Obi-Wan & Anakin Adventure]]* - *[[Star Wars - Who's Who in the Galaxy - Character Storybook\|Star Wars: Who's Who in the Galaxy: Character Storybook]]* - *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]* - *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* - *[[Choose Your Destiny - A Finn & Poe Adventure\|Choose Your Destiny: A Finn & Poe Adventure]]* - *[[Spark of the Resistance]]* - [16 of Our Favorite *Star Wars* Books for Children and Young Readers](https://www.starwars.com/news/16-star-wars-books-for-children) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191008203848/https://www.starwars.com/news/16-star-wars-books-for-children)) - *[[Force Collector]]* - *[[Queen's Peril]]* - *[[Poe Dameron - Free Fall\|Poe Dameron: Free Fall]]* - *[[The Clone Wars - Stories of Light and Dark\|The Clone Wars: Stories of Light and Dark]]* - *[[Star Wars Galactic Storybook]]* |
 | --- |
 
 ## Notes and references

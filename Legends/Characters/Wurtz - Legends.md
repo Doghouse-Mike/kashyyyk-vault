@@ -4,8 +4,8 @@ aliases:
   - "Wurtz/Legends"
   - "Wertz"
 source: "https://starwars.fandom.com/wiki/Wurtz/Legends"
-revision: 15780515
-archived: 2026-12-03
+revision: 15919422
+archived: 2027-01-02
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
@@ -33,7 +33,7 @@ tags:
 > ―Jedi Master Mace Windu to a [[Cloning - Legends|clone]] [[Republic Navy - Legends|naval]] [[Officer - Legends|officer]]
 >
 
-**Wurtz** was a [[Gender - Legends|male]] individual who served in the [[Republic Navy - Legends|Republic Navy]] as an [[Admiral - Legends|admiral]] during the [[Clone Wars - Legends|Clone Wars]].[^TCWfilm-1] Around [[22 BBY - Legends|22 BBY]],[^SW-Annual-2011-2] [[Jedi Master - Legends|Jedi Master]] [[Mace Windu - Legends|Mace Windu]] tried to contact Wurtz from the [[Jedi Temple - Legends|Jedi Temple]] to ask for three of the admiral's [[Cruiser - Legends|cruisers]].[^TCWfilm-1]
+**Wurtz** was an [[Officer - Legends|officer]], who served in the [[Galactic Republic]]'s [[Republic Navy - Legends|navy]] as an [[Admiral - Legends|admiral]] during the [[Clone Wars - Legends|Clone Wars]] against the [[Confederacy of Independent Systems - Legends|Separatists]].[^TCWfilm-1] Around [[22 BBY - Legends|22 BBY]],[^SW-Annual-2011-2] [[Jedi Master - Legends|Jedi Master]] [[Mace Windu - Legends|Mace Windu]] tried to contact Wurtz from the [[Jedi Temple - Legends|Jedi Temple]] to ask for three of his [[Star Cruiser - Legends|star cruisers]].[^TCWfilm-1]
 
 ## Behind the scenes
 

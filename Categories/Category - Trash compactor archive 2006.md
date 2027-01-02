@@ -3,10 +3,10 @@ title: "Category:Trash compactor archive 2006"
 aliases:
   - "Category:Trash compactor archive 2006"
 source: "https://starwars.fandom.com/wiki/Category:Trash_compactor_archive_2006"
-revision: 15344082
-archived: 2026-12-22
+revision: 15919361
+archived: 2027-01-02
 categories:
-  - "[[Category - Trash compactor archive 2025]]"
+  - "[[Category - Trash compactor archive]]"
 tags:
   - fandom/starwars
 ---

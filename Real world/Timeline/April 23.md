@@ -3,8 +3,8 @@ title: "April 23"
 aliases:
   - "Apr 23"
 source: "https://starwars.fandom.com/wiki/April_23"
-revision: 15696696
-archived: 2026-12-02
+revision: 15915611
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -42,6 +42,7 @@ tags:
 - [[2013]] – *[[Vader's Little Princess]]* published.
 - [[2014]] – *[[Star Wars Omnibus - Knights of the Old Republic Volume 3|Star Wars Omnibus: Knights of the Old Republic Volume 3]]* published.
 - 2014 – [[Legacy (2013) 14|*Legacy* (2013) 14]] published.
+- [[2016]] – [[LEGO Star Wars 11|*LEGO Star Wars* 11]] published.[^LSW11-2]
 - [[2018]] – *[[Star Wars - Force Collection|Star Wars: Force Collection]]* discontinued.
 - [[2019]] – [[David Winters]] dies.
 - [[2024]] – *[[Star Wars by Gillen & Pak Omnibus]]* published.
@@ -51,6 +52,7 @@ tags:
 ## Notes and references
 
 [^David-Birney-1]: [David Birney, Who Starred on TV's 'Bridget Loves Bernie,' Dies at 83](https://www.nytimes.com/2022/05/02/arts/television/david-birney-dead.html) by Richard Sandomir on [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times) ([[May 2]], [[2022]]) ([backup link](https://web.archive.org/web/20220511035620/https://www.nytimes.com/2022/05/02/arts/television/david-birney-dead.html))
+[^LSW11-2]: [LEGO Star Wars Magazin 11](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-11) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-11))
 
 ## External links
 

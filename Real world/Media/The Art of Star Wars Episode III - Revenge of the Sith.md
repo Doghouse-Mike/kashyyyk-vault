@@ -5,11 +5,10 @@ aliases:
   - "Art of Star Wars Episode III: Revenge of the Sith"
   - "The Art of Star Wars, Episode III - Revenge of the Sith"
 source: "https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Episode_III:_Revenge_of_the_Sith"
-revision: 15914270
-archived: 2026-12-31
+revision: 15914832
+archived: 2027-01-02
 categories:
   - "[[Category - 2005 releases]]"
-  - "[[Category - Citation template usages with invalid parameter arguments]]"
   - "[[Category - Legends art books]]"
   - "[[Category - Legends media]]"
 weight: "2.8 pounds"
@@ -151,7 +150,7 @@ Organizations
 
 Media
 
-| - [[Original trilogy]]   - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] - [[Prequel trilogy]]   - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] |
+| - [[Original trilogy]]   - [[Star Wars - Episode IV A New Hope\|*Star Wars*: Episode IV *A New Hope*]] - [[Prequel trilogy]]   - [[Star Wars - Episode II Attack of the Clones\|*Star Wars*: Episode II *Attack of the Clones*]]   - [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]] |
 | --- |
 
 \

@@ -3,10 +3,11 @@ title: "Charmer's squad"
 aliases:
   - "Pol Andrissus's squad"
 source: "https://starwars.fandom.com/wiki/Charmer's_squad"
-revision: 15533171
-archived: 2026-12-02
+revision: 15914820
+archived: 2027-01-02
 categories:
   - "[[Category - 61st Mobile Infantry personnel]]"
+  - "[[Category - Alliance to Restore the Republic squads]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Military units]]"
 affiliation:

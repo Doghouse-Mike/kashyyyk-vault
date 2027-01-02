@@ -4,8 +4,8 @@ aliases:
   - "Avian"
   - "Naboo pigeon"
 source: "https://starwars.fandom.com/wiki/Bird"
-revision: 15913862
-archived: 2026-12-31
+revision: 15919234
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Flying creatures]]"
@@ -48,6 +48,7 @@ Avians on a number of worlds would imprint on the first creature they saw once t
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 
 ## Notes and references

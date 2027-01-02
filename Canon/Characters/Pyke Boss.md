@@ -3,8 +3,8 @@ title: "Pyke Boss"
 aliases:
   - "Unidentified Pyke boss"
 source: "https://starwars.fandom.com/wiki/Pyke_Boss"
-revision: 15716691
-archived: 2026-12-02
+revision: 15915490
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Males]]"
@@ -71,7 +71,7 @@ The Pyke boss speaks with Boba Fett
 
 In response to the Tusken retaliation, the boss spoke with his superiors in the Pyke Syndicate, who refused to pay protection fees to multiple parties, wishing not to be taken advantage of. Soon enough, [[Boba Fett]], a former [[Bounty hunter|bounty hunter]] who was representing the Tuskens, traveled to Mos Eisley to visit the Pyke boss and collect protection fees. The boss informed Fett of his superiors' refusal to make double arrangements and their existing deal with the [[Kintan]] Striders. The Pyke claimed he was willing to pay either party, but not both, and so Fett promised the Pykes would not hear from the Nikto bikers again. As the ex-[[Bounty|bounty]] [[Hunting|hunter]] turned to leave, the boss stated that he looked forward to their partnership.[^Streets-3]
 
-However, the boss had lied to Fett, and sent his forces to [[Massacre of a Tusken Raider tribe|massacre]] the Tusken Raider tribe. The Pykes left the symbol of the Kintan Striders behind to frame the biker gang.[^Honor-4] When Fett found tribe destroyed, he recognized the symbol[^Streets-3] and fell for the syndicate's ploy, later [[Attack on the Kintan Striders|obliterating]] the Nikto bikers[^Storm-8] in [[9 ABY]][^Timelines-9] in what he thought was revenge. After, Fett changed his focus went on to murder [[Bib Fortuna]], the [[Daimyo]] of the Tatooine territories, seizing the position for himself and starting his own [[Gotra|gotra]],[^Storm-8] the [[Fett gotra]].[^Honor-4] Fett's newly established rule was met with resistance from multiple figures, including [[Mayor of Mos Espa|Mayor]] [[Mok Shaiz]] of the [[City|city]] [[Mos Espa]],[^Tribes-7] who chose to promise Fett's territories to the Pyke Syndicate.[^Streets-3] By that time, the Pyke Boss had control over the entire Pyke Syndicate.[^DB-10]
+However, the boss had lied to Fett, and sent his forces to [[Tusken massacre|massacre]] the Tusken Raider tribe. The Pykes left the symbol of the Kintan Striders behind to frame the biker gang.[^Honor-4] When Fett found tribe destroyed, he recognized the symbol[^Streets-3] and fell for the syndicate's ploy, later [[Attack on the Kintan Striders|obliterating]] the Nikto bikers[^Storm-8] in [[9 ABY]][^Timelines-9] in what he thought was revenge. After, Fett changed his focus went on to murder [[Bib Fortuna]], the [[Daimyo]] of the Tatooine territories, seizing the position for himself and starting his own [[Gotra|gotra]],[^Storm-8] the [[Fett gotra]].[^Honor-4] Fett's newly established rule was met with resistance from multiple figures, including [[Mayor of Mos Espa|Mayor]] [[Mok Shaiz]] of the [[City|city]] [[Mos Espa]],[^Tribes-7] who chose to promise Fett's territories to the Pyke Syndicate.[^Streets-3] By that time, the Pyke Boss had control over the entire Pyke Syndicate.[^DB-10]
 
 ### Tatooine takeover
 

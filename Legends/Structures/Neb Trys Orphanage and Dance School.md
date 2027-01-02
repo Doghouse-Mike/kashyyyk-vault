@@ -1,8 +1,8 @@
 ---
 title: "Neb Trys Orphanage and Dance School"
 source: "https://starwars.fandom.com/wiki/Neb_Trys_Orphanage_and_Dance_School"
-revision: 15577857
-archived: 2026-12-02
+revision: 15915438
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Orphanages]]"
@@ -20,7 +20,7 @@ tags:
 > | Location | [[Ryloth - Legends\|Ryloth]][^GORW-1] |
 > | Point(s) of interest | A performance hall[^GORW-1] |
 
-**Neb Trys Orphanage and Dance School**, or simply just the **Neb Trys orphanage,** was an orphanage for [[Twi'lek - Legends|Twi'lek]] [[Gender - Legends|girls]] and a dance school on the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] [[Ryloth - Legends|Ryloth]]. The school was led by at least two directors and was active for a number of [[Standard year - Legends|years]].[^GORW-1]
+**Neb Trys Orphanage and Dance School**, or simply just the **Neb Trys orphanage,** was an [[Orphanage - Legends|orphanage]] for [[Twi'lek - Legends|Twi'lek]] [[Gender - Legends|girls]] and a dance school on the [[Outer Rim Territories - Legends|Outer Rim]] [[Planet - Legends|planet]] [[Ryloth - Legends|Ryloth]]. The school was led by at least two directors and was active for a number of [[Standard year - Legends|years]].[^GORW-1]
 
 Girls arrived at the orphanage when orphaned, or if the directors had paid their poor [[Parent - Legends|mothers]] a caretaking [[Currency - Legends|fee]] for them. The directors raised the girls and trained them in dance, before selling them into [[Slavery - Legends|enslavement]] at the yearly action and recital held at the school's performance hall. Throughout the years, tens of millions of enslaved dancers passed through the Neb Trys orphange, and they were regarded by others as a signifier of social grace. The dancers performed for nobility and other powerful types within the galaxy, some even being able to influence planetary policy with gestures or timely words.[^GORW-1]
 

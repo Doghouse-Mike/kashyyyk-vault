@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 1"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 1"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_1"
-revision: 15909722
-archived: 2026-12-27
+revision: 15915190
+archived: 2027-01-02
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"
@@ -28,19 +28,23 @@ tags:
 > | Cover artist | David Marquez[^Marvel-2] |
 > | Editor | [[Mark Paniccia]][^Marvel-2] |
 > | **Publication information** | |
-> | Publisher | [[Marvel Comics]][^Marvel-2] |
-> | Publication date | [[January 13]], [[2027]][^Marvel-2] |
+> | Publisher | [[Marvel Comics]] |
+> | Publication date | [[January 20]], [[2027]][^Marvel-2] |
 > | [UPC](https://en.wikipedia.org/wiki/Universal_Product_Code) | 75960621652900111[^Marvel-2] |
 > | **Chronological information** | |
 > | Series | *[[Star Wars - Marvel - Hope Assembles\|Star Wars/Marvel: Hope Assembles]]*[^Marvel-2] |
 > | Issue number | 1[^Marvel-2] |
 > | Followed by | [[Star Wars - Marvel - Hope Assembles 2\|*Star Wars/Marvel: Hope Assembles* 2]] |
 
-***Star Wars/Marvel: Hope Assembles* 1** is the upcoming first issue of the [[2027]] [[Marvel Comics]] and *[[Star Wars]]* crossover limited [[Star Wars comic books|comic]] series *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. The issue will be written by [[Kevin Smith]], illustrated by [[David Marquez]], and published by Marvel Comics on [[January 13]], 2027.
+***Star Wars/Marvel: Hope Assembles* 1** is the upcoming first issue of the [[2027]] [[Marvel Comics]] and *[[Star Wars]]* crossover limited [[Star Wars comic books|comic]] series *[[Star Wars - Marvel - Hope Assembles|Star Wars/Marvel: Hope Assembles]]*. The issue will be written by [[Kevin Smith]], illustrated by [[David Marquez]], and published by Marvel Comics on [[January 20]], 2027.
 
 ## Publisher's summary
 
 *THE BIGGEST CROSSOVER OF THE CENTURY!!! A GALAXY FAR, FAR AWAY is headed to the "World Outside Your Window." To celebrate the 50th anniversary of* STAR WARS*, Marvel Comics and Lucasfilm Publishing present* STAR WARS/MARVEL: HOPE ASSEMBLES*, the first-ever crossover between the two legendary franchises. Written by KEVIN SMITH and drawn by DAVID MARQUEZ, the five-issue limited series brings together heroes and villains from both universes as the AVENGERS, SPIDER-MAN, LUKE SKYWALKER, PRINCESS LEIA, HAN SOLO, DARTH VADER, DOCTOR DOOM and more collide in an epic adventure. After a reality-shattering spell causes the events of A NEW HOPE to unfold on EARTH-616, two iconic universes meet on the page for the very first time.*
+
+## Development
+
+The release date was originally announced as [[January 13]], [[2027]][^Marvel-old-1-3] before being delayed to [[January 20]].[^Marvel-2]
 
 ## Media
 
@@ -92,17 +96,17 @@ Reveal Retro variant cover by [[Dan Jurgens]]
 
 Characters
 
-| - [[C-3PO]][^Marvel2-3] - Doctor Doom[^Marvel-2] - [[Greedo]][^Marvel2-3] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Marvel3-4] - [[Peter Parker]] "Spider-Man"[^Marvel-2] - [[R2-D2]][^Marvel2-3] - Steve Rogers "Captain America"[^Marvel3-4] - [[Luke Skywalker]][^Marvel-2] - [[Han Solo]][^Marvel-2] - [[Wilhuff Tarkin]][^Marvel2-3] - [[Tony (disambiguation)\|Tony]] "Iron Man"[^Marvel3-4] - [[Anakin Skywalker\|Darth Vader]][^Marvel2-3] |
+| - [[C-3PO]][^Marvel2-4] - Doctor Doom[^Marvel-2] - [[Greedo]][^Marvel2-4] - [[Leia Skywalker Organa Solo\|Leia Organa]][^Marvel3-5] - [[Peter Parker]] "Spider-Man"[^Marvel-2] - [[R2-D2]][^Marvel2-4] - Steve Rogers "Captain America"[^Marvel3-5] - [[Luke Skywalker]][^Marvel-2] - [[Han Solo]][^Marvel-2] - [[Wilhuff Tarkin]][^Marvel2-4] - [[Tony (disambiguation)\|Tony]] "Iron Man"[^Marvel3-5] - [[Anakin Skywalker\|Darth Vader]][^Marvel2-4] |
 | --- |
 
 Droid models
 
-| - [[Astromech droid]][^Marvel2-3]   - [[R-series]][^Marvel2-3]     - [[R2-series astromech droid]][^Marvel2-3] - [[Protocol droid]][^Marvel2-3]   - [[3PO-series protocol droid]][^Marvel2-3] |
+| - [[Astromech droid]][^Marvel2-4]   - [[R-series]][^Marvel2-4]     - [[R2-series astromech droid]][^Marvel2-4] - [[Protocol droid]][^Marvel2-4]   - [[3PO-series protocol droid]][^Marvel2-4] |
 | --- |
 
 Events
 
-| - [[Imperial Era]][^Marvel2-3]   - [[Galactic Civil War]][^Marvel2-3] |
+| - [[Imperial Era]][^Marvel2-4]   - [[Galactic Civil War]][^Marvel2-4] |
 | --- |
 
 Locations
@@ -112,27 +116,27 @@ Locations
 
 Organizations and titles
 
-| - [[Alliance to Restore the Republic]][^Marvel2-3]   - [[Alliance Military]][^Marvel2-3]     - [[Alliance Army]][^Marvel2-3]       - [[Rebel trooper]][^Marvel2-3]     - [[Rebel Alliance Navy]][^Marvel2-3]       - [[Alderaanian consular security]][^Marvel2-3] - [[Ambassador]] (Mentioned only)[^Marvel2-3] - Avengers[^Marvel-2] - [[Bounty hunter]][^Marvel2-3] - [[Elder Houses]][^Marvel3-4]   - [[House of Organa]][^Marvel3-4]     - [[Princess]][^Marvel3-4] - [[Galactic Empire]][^Marvel2-3]   - [[Governor]][^Marvel2-3]   - [[Grand Moff]][^Marvel2-3]   - [[Imperial Military]][^Marvel2-3]     - [[Imperial Army]][^Marvel2-3]       - [[Stormtrooper Corps]][^Marvel2-3]         - [[501st Legion]][^Marvel2-3]         - [[Stormtrooper]][^Marvel2-3]           - [[Stormtrooper Commander]][^Marvel2-3]     - [[Imperial Navy]][^Marvel2-3] - [[Officer]][^Marvel2-3]   - [[Commander]][^Marvel2-3] - [[Pilot]][^Marvel2-3] - [[Sith]][^Marvel2-3]   - [[Dark Lord of the Sith]][^Marvel2-3]   - [[Darth]][^Marvel2-3]   - [[Sith apprentice]][^Marvel2-3]   - [[Sith Lord]][^Marvel2-3] - [[Skywalker family]][^Marvel2-3] - [[Smuggler]][^Marvel-2] - [[Solo family]][^Marvel-2] - [[Tarkin family]][^Marvel2-3] - [[Troop]][^Marvel2-3] |
+| - [[Alliance to Restore the Republic]][^Marvel2-4]   - [[Alliance Military]][^Marvel2-4]     - [[Alliance Army]][^Marvel2-4]       - [[Rebel trooper]][^Marvel2-4]     - [[Rebel Alliance Navy]][^Marvel2-4]       - [[Alderaanian consular security]][^Marvel2-4] - [[Ambassador]] (Mentioned only)[^Marvel2-4] - Avengers[^Marvel-2] - [[Bounty hunter]][^Marvel2-4] - [[Elder Houses]][^Marvel3-5]   - [[House of Organa]][^Marvel3-5]     - [[Princess]][^Marvel3-5] - [[Galactic Empire]][^Marvel2-4]   - [[Governor]][^Marvel2-4]   - [[Grand Moff]][^Marvel2-4]   - [[Imperial Military]][^Marvel2-4]     - [[Imperial Army]][^Marvel2-4]       - [[Stormtrooper Corps]][^Marvel2-4]         - [[501st Legion]][^Marvel2-4]         - [[Stormtrooper]][^Marvel2-4]           - [[Stormtrooper Commander]][^Marvel2-4]     - [[Imperial Navy]][^Marvel2-4] - [[Officer]][^Marvel2-4]   - [[Commander]][^Marvel2-4] - [[Pilot]][^Marvel2-4] - [[Sith]][^Marvel2-4]   - [[Dark Lord of the Sith]][^Marvel2-4]   - [[Darth]][^Marvel2-4]   - [[Sith apprentice]][^Marvel2-4]   - [[Sith Lord]][^Marvel2-4] - [[Skywalker family]][^Marvel2-4] - [[Smuggler]][^Marvel-2] - [[Solo family]][^Marvel-2] - [[Tarkin family]][^Marvel2-4] - [[Troop]][^Marvel2-4] |
 | --- |
 
 Sentient species
 
-| - [[Human]][^Marvel2-3]   - [[Alderaanian]][^Marvel3-4]   - [[Corellian]][^Marvel-2] |
+| - [[Human]][^Marvel2-4]   - [[Alderaanian]][^Marvel3-5]   - [[Corellian]][^Marvel-2] |
 | --- |
 
 Vehicles and vessels
 
-| - [[Space station]][^Marvel2-3]   - [[Battle station]][^Marvel2-3]     - [[Death Star]][^Marvel2-3]       - [[DS-1 Orbital Battle Station]][^Marvel2-3] - [[Starship]][^Marvel2-3]   - [[Capital ship]][^Marvel2-3]     - [[Star Destroyer]][^Marvel2-3]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]][^Marvel2-3]         - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Marvel2-3]           - *[[Devastator]]*[^Marvel2-3]   - [[Consular ship]][^Marvel2-3]     - [[Corvette]][^Marvel2-3]       - [[CR90 corvette]][^Marvel2-3]         - *[[Tantive IV]]*[^Marvel2-3]   - [[Shuttle]][^Marvel2-3]     - [[TIE boarding craft]][^Marvel2-3]   - [[Starfighter]][^Marvel2-3]     - [[TIE series]][^Marvel2-3]       - [[TIE Advanced x1]][^Marvel2-3]         - [[Darth Vader's TIE Advanced]][^Marvel2-3]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]][^Marvel3-4] |
+| - [[Space station]][^Marvel2-4]   - [[Battle station]][^Marvel2-4]     - [[Death Star]][^Marvel2-4]       - [[DS-1 Orbital Battle Station]][^Marvel2-4] - [[Starship]][^Marvel2-4]   - [[Capital ship]][^Marvel2-4]     - [[Star Destroyer]][^Marvel2-4]       - [[Imperial-class Star Destroyer\|*Imperial*-class Star Destroyer]][^Marvel2-4]         - [[Imperial I-class Star Destroyer\|*Imperial I*-class Star Destroyer]][^Marvel2-4]           - *[[Devastator]]*[^Marvel2-4]   - [[Consular ship]][^Marvel2-4]     - [[Corvette]][^Marvel2-4]       - [[CR90 corvette]][^Marvel2-4]         - *[[Tantive IV]]*[^Marvel2-4]   - [[Shuttle]][^Marvel2-4]     - [[TIE boarding craft]][^Marvel2-4]   - [[Starfighter]][^Marvel2-4]     - [[TIE series]][^Marvel2-4]       - [[TIE Advanced x1]][^Marvel2-4]         - [[Darth Vader's TIE Advanced]][^Marvel2-4]       - [[TIE - ln space superiority starfighter\|TIE/ln space superiority starfighter]][^Marvel3-5] |
 | --- |
 
 Weapons and technology
 
-| - [[Armor]][^Marvel2-3]   - [[Darth Vader's armor]][^Marvel2-3]   - [[Helmet]][^Marvel2-3]   - [[Pauldron]][^Marvel2-3]   - [[Stormtrooper armor]][^Marvel2-3] - [[Blaster]][^Marvel2-3]   - [[Blaster pistol]][^Marvel2-3]     - [[DH-17 blaster pistol]][^Marvel2-3]     - [[Heavy blaster pistol]][^Marvel2-3]       - [[DT-12 heavy blaster pistol]][^Marvel2-3]   - [[Blaster rifle]][^Marvel2-3]     - [[E-11 medium blaster rifle]][^Marvel2-3] - [[Cybernetics]][^Marvel2-3]   - [[Mechno-arm]][^Marvel2-3] - [[Droid]][^Marvel2-3] - [[Lightsaber]][^Marvel2-3]   - [[Dual-phase lightsaber]][^Marvel2-3]   - [[Sith lightsaber]][^Marvel2-3]     - [[Darth Vader's lightsaber]][^Marvel2-3]   - [[Skywalker lightsaber]] (Variant cover only)[^Marvel2-3] - [[Superweapon]][^Marvel2-3] - [[Tractor beam]] (Mentioned only)[^Marvel2-3] |
+| - [[Armor]][^Marvel2-4]   - [[Darth Vader's armor]][^Marvel2-4]   - [[Helmet]][^Marvel2-4]   - [[Pauldron]][^Marvel2-4]   - [[Stormtrooper armor]][^Marvel2-4] - [[Blaster]][^Marvel2-4]   - [[Blaster pistol]][^Marvel2-4]     - [[DH-17 blaster pistol]][^Marvel2-4]     - [[Heavy blaster pistol]][^Marvel2-4]       - [[DT-12 heavy blaster pistol]][^Marvel2-4]   - [[Blaster rifle]][^Marvel2-4]     - [[E-11 medium blaster rifle]][^Marvel2-4] - [[Cybernetics]][^Marvel2-4]   - [[Mechno-arm]][^Marvel2-4] - [[Droid]][^Marvel2-4] - [[Lightsaber]][^Marvel2-4]   - [[Dual-phase lightsaber]][^Marvel2-4]   - [[Sith lightsaber]][^Marvel2-4]     - [[Darth Vader's lightsaber]][^Marvel2-4]   - [[Skywalker lightsaber]] (Variant cover only)[^Marvel2-4] - [[Superweapon]][^Marvel2-4] - [[Tractor beam]] (Mentioned only)[^Marvel2-4] |
 | --- |
 
 Miscellanea
 
-| - [[Clothing]][^Marvel2-3]   - [[Cape]][^Marvel2-3]   - [[Imperial officer's uniform]][^Marvel2-3] - [[Cyborg]][^Marvel2-3] - [[Entry ramp]][^Marvel2-3] - [[Eriaduan]][^Marvel2-3] - [[Flagship]][^Marvel2-3] - [[The Force]][^Marvel3-4]   - [[Dark side of the Force]][^Marvel3-4]   - [[Force power]][^Marvel3-4]     - [[Telekinesis]][^Marvel3-4]       - [[Force choke]][^Marvel3-4]       - [[Force push]][^Marvel3-4]   - [[Force-sensitive]][^Marvel2-3] - [[Language]][^Marvel2-3]   - [[Galactic Basic Standard]][^Marvel2-3]     - "[[May the Force be with you]]"[^Marvel2-3] - [[Laser]][^Marvel2-3] - [[Legion]][^Marvel2-3] - [[Realspace]][^Marvel2-3] - [[Wizard]] (Mentioned only)[^Marvel3-4] |
+| - [[Clothing]][^Marvel2-4]   - [[Cape]][^Marvel2-4]   - [[Imperial officer's uniform]][^Marvel2-4] - [[Cyborg]][^Marvel2-4] - [[Entry ramp]][^Marvel2-4] - [[Eriaduan]][^Marvel2-4] - [[Flagship]][^Marvel2-4] - [[The Force]][^Marvel3-5]   - [[Dark side of the Force]][^Marvel3-5]   - [[Force power]][^Marvel3-5]     - [[Telekinesis]][^Marvel3-5]       - [[Force choke]][^Marvel3-5]       - [[Force push]][^Marvel3-5]   - [[Force-sensitive]][^Marvel2-4] - [[Language]][^Marvel2-4]   - [[Galactic Basic Standard]][^Marvel2-4]     - "[[May the Force be with you]]"[^Marvel2-4] - [[Laser]][^Marvel2-4] - [[Legion]][^Marvel2-4] - [[Realspace]][^Marvel2-4] - [[Wizard]] (Mentioned only)[^Marvel3-5] |
 | --- |
 
 ## Sources
@@ -144,9 +148,10 @@ Miscellanea
 ## Notes and references
 
 [^Announcement-1]: [*Star Wars* and Marvel Comics Unite in Historic Crossover Event](https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260811180743/https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles))
-[^Marvel-2]: [Star Wars/Marvel: Hope Assembles (2027) #1](https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261031204544/https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1))
-[^Marvel2-3]: [The 'Star Wars' and Marvel Universes Collide in 'Hope Assembles' Comic Series](https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20260813112151/https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027))
-[^Marvel3-4]: [Kevin Smith Confirms Captain America Doesn't Know Star Wars](https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261120192458/https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview))
+[^Marvel-2]: [Star Wars/Marvel: Hope Assembles (2027) #1](https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20270101024336/https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1)) ‡
+[^Marvel-old-1-3]: [Star Wars/Marvel: Hope Assembles (2027) #1](https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261031204544/https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1))
+[^Marvel2-4]: [The 'Star Wars' and Marvel Universes Collide in 'Hope Assembles' Comic Series](https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20260813112151/https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027))
+[^Marvel3-5]: [Kevin Smith Confirms Captain America Doesn't Know Star Wars](https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20261120192458/https://www.marvel.com/articles/comics/hope-assembles-captain-america-never-seen-star-wars-kevin-smith-interview))
 
 ## External links
 

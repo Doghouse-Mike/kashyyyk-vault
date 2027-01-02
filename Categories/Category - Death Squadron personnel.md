@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (75)
+## Pages in this category (76)
 
 - [[Akal Zed]]
 - [[Anakin Skywalker]]
@@ -32,6 +32,7 @@ In other languages
 - [[AV-6R7 - Legends|AV-6R7/Legends]]
 - [[Bachenkall]]
 - [[Berisse Sai]]
+- [[Blitzer Harrsk]]
 - [[Brandei]]
 - [[Cabbel]]
 - [[Cabbel - Legends|Cabbel/Legends]]

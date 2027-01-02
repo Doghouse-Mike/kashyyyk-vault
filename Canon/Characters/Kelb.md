@@ -1,8 +1,8 @@
 ---
 title: "Kelb"
 source: "https://starwars.fandom.com/wiki/Kelb"
-revision: 15913519
-archived: 2026-12-31
+revision: 15914649
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -27,9 +27,9 @@ tags:
 > | Died | Between [[3 ABY]] and [[4 ABY]][^Aphra-Date-1][^Death-Twitter-2] |
 > | **Descriptive information** | |
 > | Species | [[Human]][^Aphra-36-3] |
-> | Hair color | [[Color\|Blond]] |
-> | Eye color | Blue |
-> | Skin color | Light |
+> | Hair color | [[Color\|Blond]][^Aphra-36-3] |
+> | Eye color | Blue[^Aphra-36-3] |
+> | Skin color | Light[^Aphra-36-3] |
 > | Cybernetics | [[Cybernetics\|Right arm]][^Aphra-36-3] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Alliance to Restore the Republic]][^Aphra-36-3]<br>• [[Magna Tolvan's crew]][^Aphra-36-3] |

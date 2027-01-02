@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (168)
+## Pages in this category (169)
 
 - [[Anywhere Room]]
 - [[Apartment 4G]]
@@ -31,6 +31,7 @@ In other languages
 - [[Banquet hall]]
 - [[Barriss's kiosk]]
 - [[Batuu Jedi temple meditation chamber]]
+- [[Boba Fett's room (Raxus Prime)]]
 - [[Bolo Tanga room]]
 - [[Bungalow 17]]
 - [[Catastrophic Mess]]

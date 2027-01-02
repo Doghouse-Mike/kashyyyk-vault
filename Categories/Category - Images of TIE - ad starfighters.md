@@ -3,8 +3,8 @@ title: "Category:Images of TIE/ad starfighters"
 aliases:
   - "Category:Images of TIE/ad starfighters"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/ad_starfighters"
-revision: 12557758
-archived: 2026-12-22
+revision: 15918443
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

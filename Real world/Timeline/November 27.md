@@ -3,8 +3,8 @@ title: "November 27"
 aliases:
   - "Nov 27"
 source: "https://starwars.fandom.com/wiki/November_27"
-revision: 15798847
-archived: 2026-12-02
+revision: 15914648
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -23,6 +23,7 @@ tags:
 - [[2010]] – [[Irvin Kershner]] dies.
 - [[2013]] – [[Legacy (2013) 9|*Legacy* (2013) 9]] published.
 - [[2018]] – *[[YT-1300 Millennium Falcon Owners' Workshop Manual]]* published.
+- 2018 – *[[Star Wars - Millennium Falcon - A 3D Owner's Guide|Star Wars: Millennium Falcon: A 3D Owner's Guide]]* published.
 - 2018 – *[[The Star Wars Archives - Episodes IV–VI, 1977–1983|The Star Wars Archives: Episodes IV–VI, 1977–1983]]* published.
 - [[2019]] – [[Doctor Aphra (2016) 39|*Doctor Aphra* (2016) 39]] published.
 - 2019 – [[Star Wars Adventures (2017) 28|*Star Wars Adventures* (2017) 28]] published.

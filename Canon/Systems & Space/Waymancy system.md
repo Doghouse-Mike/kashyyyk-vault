@@ -3,8 +3,8 @@ title: "Waymancy system"
 aliases:
   - "Waymancy"
 source: "https://starwars.fandom.com/wiki/Waymancy_system"
-revision: 15501066
-archived: 2026-12-03
+revision: 15919129
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square K-8]]"
@@ -40,7 +40,7 @@ The **Waymancy system**[^Appendix-4] was located in the [[Inner Rim Territories]
 
 ## Behind the scenes
 
-The Waymancy system was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in [[Pablo Hidalgo]]'s[^AcolyteVD-1] [[June 17]], [[2025]][^Phase-III-6] reference book *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]* on a [[The galaxy|galaxy]] map authored by [[Jason Fry]] and [[Christopher Ibbitt]].[^AcolyteVD-1] It was then identified by name in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-4] on [[June 24]], 2025. Both works were authored by Jason Fry.[^Substack-7] The [[Waymancy system - Legends|Waymancy system]] was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity via the StarWars.com [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and Jason Fry.[^EAOC-8]
+The Waymancy system was first mentioned in the current *[[Star Wars]]* [[Canon|canon]] in [[Pablo Hidalgo]]'s[^AcolyteVD-1] [[June 17]], [[2025]][^Phase-III-6] reference book *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]* on a [[The galaxy|galaxy]] map authored by [[Jason Fry]] and [[Christopher Ibbitt]].[^AcolyteVD-1] It was then identified by name in "[[Star Systems of the Galaxy]]," an appendix published with the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-4] on [[June 24]], 2025. Both works were authored by Jason Fry.[^Substack-7] The [[Waymancy system - Legends|Waymancy system]] was originally introduced in the [[Star Wars Legends|*Star Wars* Legends]] continuity via[^EAOC-8] the second iteration[^EAOC-Date-9] of the StarWars.com [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and Jason Fry.[^EAOC-8]
 
 ## Sources
 
@@ -60,3 +60,4 @@ The Waymancy system was first mentioned in the current *[[Star Wars]]* [[Canon|c
 [^Phase-III-6]: [Phase III of *The High Republic* And All The Lucasfilm Publishing News from *Star Wars* Celebration Japan 2025 – UPDATE](https://www.starwars.com/news/star-wars-celebration-2025-lucasfilm-publishing-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250410183102/https://www.starwars.com/news/star-wars-celebration-2025-lucasfilm-publishing-panel))
 [^Substack-7]: [About That New Star Wars Galaxy Map…](https://jasonfry.substack.com/p/about-that-new-star-wars-galaxy-map) by [[Jason Fry]] ([@jasonfry](https://substack.com/@jasonfry)) on [Substack](https://jasonfry.substack.com) ([[June 24]], [[2025]]) ([backup link](https://web.archive.org/web/20250624194316/https://jasonfry.substack.com/p/about-that-new-star-wars-galaxy-map))
 [^EAOC-8]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+[^EAOC-Date-9]: The [second version](https://web.archive.org/web/20100202172943/http://starwars.com/atlas/index.html?page=2) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[November 24]], [[2009]] according to  [*Star Wars: The Essential Atlas* Online Companion](https://web.archive.org/web/20100102055857/https://www.starwars.com/atlas/index.html) on [[StarWars.com]] ([[November 24]], [[2009]])  ([original site](https://www.starwars.com/atlas/index.html) is defunct).

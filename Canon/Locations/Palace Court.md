@@ -6,8 +6,8 @@ aliases:
   - "Temple Precinct"
   - "Temple district"
 source: "https://starwars.fandom.com/wiki/Palace_Court"
-revision: 15716003
-archived: 2026-12-02
+revision: 15915863
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Coruscant districts]]"
@@ -146,4 +146,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AB%E7%AE%A1%E5%8C%BA)
 
 - Related categories:
-- Temple Precinct locations
+- [[Category - Temple Precinct locations|Temple Precinct locations]]

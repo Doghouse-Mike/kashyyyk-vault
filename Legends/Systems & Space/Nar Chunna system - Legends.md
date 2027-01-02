@@ -3,8 +3,8 @@ title: "Nar Chunna system/Legends"
 aliases:
   - "Nar Chunna system/Legends"
 source: "https://starwars.fandom.com/wiki/Nar_Chunna_system/Legends"
-revision: 15781456
-archived: 2026-12-02
+revision: 15920032
+archived: 2027-01-02
 categories:
   - "[[Category - Bootana Hutta locations]]"
   - "[[Category - Legends articles]]"

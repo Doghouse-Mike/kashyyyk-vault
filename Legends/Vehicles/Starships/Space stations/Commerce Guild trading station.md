@@ -3,8 +3,8 @@ title: "Commerce Guild trading station"
 aliases:
   - "Commerce Guild's trading station"
 source: "https://starwars.fandom.com/wiki/Commerce_Guild_trading_station"
-revision: 15682556
-archived: 2026-12-02
+revision: 15915791
+archived: 2027-01-02
 categories:
   - "[[Category - Bpfassh system locations]]"
   - "[[Category - Commerce Guild locations]]"

@@ -5,8 +5,8 @@ aliases:
   - "Energy Spider"
   - "Energy spider"
 source: "https://starwars.fandom.com/wiki/Spice_spider/Legends"
-revision: 15783513
-archived: 2026-12-03
+revision: 15918017
+archived: 2027-01-02
 categories:
   - "[[Category - Arachnids]]"
   - "[[Category - Creatures of Kessel]]"

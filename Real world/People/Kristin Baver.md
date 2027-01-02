@@ -1,8 +1,8 @@
 ---
 title: "Kristin Baver"
 source: "https://starwars.fandom.com/wiki/Kristin_Baver"
-revision: 15861201
-archived: 2026-12-02
+revision: 15914614
+archived: 2027-01-02
 categories:
   - "[[Category - Other Lucasfilm employees]]"
   - "[[Category - Short story authors]]"
@@ -452,3 +452,7 @@ Her favorite [[Bounty hunter|bounty hunter]] is [[Bossk'wassak'Cradossk|Bossk]].
 - Kristin E. Baver ([@kristin.baver](https://www.facebook.com/kristin.baver)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://web.archive.org/web/20240516033557/https://www.facebook.com/kristin.baver))
 - Kristin Baver ([@kristinbaver](https://instagram.com/kristinbaver)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1112-2126-50/https://www.instagram.com:443/kristinbaver))
 - Kristin Baver ([@KristinBaver](https://twitter.com/KristinBaver)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20140218003209/https://twitter.com/KristinBaver))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Kristin_Baver)

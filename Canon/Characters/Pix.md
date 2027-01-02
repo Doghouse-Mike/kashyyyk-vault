@@ -1,8 +1,8 @@
 ---
 title: "Pix"
 source: "https://starwars.fandom.com/wiki/Pix"
-revision: 15817629
-archived: 2026-12-02
+revision: 15914930
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -99,14 +99,15 @@ Further, several different sounds were approved for the tooka, and what to name 
 ## Sources
 
 - [Secrets from the Set of *Andor* Season 2: Week 4 Trivia](https://www.starwars.com/news/andor-trivia-guide-week-4) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250514101711/https://www.starwars.com/news/andor-trivia-guide-week-4))
-- [[2026 Topps Star Wars Chrome]] Card: Pix the Tooka
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #106: Pix the Tooka
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #106: Pix the Tooka
 - [Tooka](https://www.starwars.com/databank/tooka) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201101043637/https://www.starwars.com/databank/tooka)) (Picture only)
 
 ## Notes and references
 
 [^Make-It-Stop-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Make It Stop]]"
 [^Make-It-Stop-audio-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Make It Stop]]" (Audio description from [[Disney+]])
-[^Card-Trader-3]: [[2026 Topps Star Wars Chrome]] Card: Pix the Tooka
+[^Card-Trader-3]: [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: Pix the Tooka
 [^Databank-4]: [Tooka](https://www.starwars.com/databank/tooka) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20201101043637/https://www.starwars.com/databank/tooka))
 [^Encyclopedia-5]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Trivia-6]: [Secrets from the Set of *Andor* Season 2: Week 4 Trivia](https://www.starwars.com/news/andor-trivia-guide-week-4) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250514101711/https://www.starwars.com/news/andor-trivia-guide-week-4))

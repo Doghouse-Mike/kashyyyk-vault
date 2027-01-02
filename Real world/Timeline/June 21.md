@@ -1,8 +1,8 @@
 ---
 title: "June 21"
 source: "https://starwars.fandom.com/wiki/June_21"
-revision: 15680754
-archived: 2026-12-02
+revision: 15915533
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,18 +26,23 @@ tags:
 - [[2017]] – [[Darth Maul (2017) 4|*Darth Maul* (2017) 4]] published.
 - 2017 – [[Darth Vader (2017) 2|*Darth Vader* (2017) 2]] published.
 - 2017 – [[Poe Dameron Annual 1|*Poe Dameron Annual* 1]] published.
+- [[2018]] – *[[Knights of Fate]]* published.
+- 2018 – [[Star Wars - Das offizielle Magazin 90|*Star Wars - Das offizielle Magazin* 90]] published.[^DOM90-1]
 - [[2019]] – "[[Boba Fett - The Bounty Hunter]]" airs on YouTube.
 - [[2022]] – [[Star Wars - Legion - The Art of the Stormtrooper Helmet|*Star Wars: Legion*]] published.
 - 2022 – *[[The Mandalorian - Grogu's Journey|The Mandalorian: Grogu's Journey]]* published.
 - 2022 – [[Stories of Jedi and Sith (audiobook)|*Stories of Jedi and Sith audiobook*]] released.
 - [[2023]] – [[Bounty Hunters 35|*Bounty Hunters* 35]] published.
 - 2023 – [[The Mandalorian Season 2 1|*The Mandalorian Season 2* 1]] published.
+- 2023 – [[Star Wars - Das offizielle Magazin 110|*Star Wars - Das offizielle Magazin* 110]] published.[^DOM110-2]
 - [[2024]] – "[[Nubs Tries to Meditate]]" released on [[StarWarsKids.com]].
-- [[2026]] – [[Jeff Olson]] dies.[^Jeff-Olson-1]
+- [[2026]] – [[Jeff Olson]] dies.[^Jeff-Olson-3]
 
 ## Notes and references
 
-[^Jeff-Olson-1]: [Jeff Olson, ILM VFX Producer on ‘Star Wars: The Phantom Menace,’ Dies at 77](https://variety.com/2026/film/news/jeff-olson-dead-phantom-menace-1236789834) by Arushi Jacob on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[June 24]], [[2026]]) ([backup link](https://web.archive.org/web/20260628040610/https://variety.com/2026/film/news/jeff-olson-dead-phantom-menace-1236789834))
+[^DOM90-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 90](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-90-ydoswm00218) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20221129080405/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-90-ydoswm00218))
+[^DOM110-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 110](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-110-ydoswm00223) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231023022526/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-110-ydoswm00223))
+[^Jeff-Olson-3]: [Jeff Olson, ILM VFX Producer on ‘Star Wars: The Phantom Menace,’ Dies at 77](https://variety.com/2026/film/news/jeff-olson-dead-phantom-menace-1236789834) by Arushi Jacob on [*Variety*](https://en.wikipedia.org/wiki/Variety_(magazine%29) ([[June 24]], [[2026]]) ([backup link](https://web.archive.org/web/20260628040610/https://variety.com/2026/film/news/jeff-olson-dead-phantom-menace-1236789834))
 
 ## External links
 

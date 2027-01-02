@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (518)
+## Pages in this category (520)
 
 - [['Arc of Fire' Bar & Grill|"Arc of Fire" Bar & Grill]]
 - [[7-Gee Lounge]]
@@ -377,6 +377,7 @@ In other languages
 - [[Spacer's Berth]]
 - [[Spacer's Rest]]
 - [[Spanner's]]
+- [[Star Octopus]]
 - [[Starboard Broadside Club]]
 - [[Stinky Jawa Cantina]]
 - [[Stock Lights]]
@@ -497,6 +498,7 @@ In other languages
 - [[Unidentified cantina (Zenarita)]]
 - [[Unidentified cantina 1 (Katraasii)]]
 - [[Unidentified cantina 2 (Katraasii)]]
+- [[Unidentified cantina 3 (Katraasii)]]
 - [[Unidentified Coronet cantina]]
 - [[Unidentified Coruscant cantina]]
 - [[Unidentified Coruscant cantina (CSF chase)]]

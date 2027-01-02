@@ -4,8 +4,8 @@ aliases:
   - "Virgillian Free Alignment/Legends"
   - "Virgillian Alignment"
 source: "https://starwars.fandom.com/wiki/Virgillian_Free_Alignment/Legends"
-revision: 15779152
-archived: 2026-12-03
+revision: 15917149
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic organizations]]"
   - "[[Category - Legends articles]]"

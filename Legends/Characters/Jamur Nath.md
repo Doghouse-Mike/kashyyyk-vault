@@ -3,8 +3,8 @@ title: "Jamur Nath"
 aliases:
   - "Corporal Jamur Nath"
 source: "https://starwars.fandom.com/wiki/Jamur_Nath"
-revision: 15828246
-archived: 2026-12-02
+revision: 15919930
+archived: 2027-01-02
 categories:
   - "[[Category - Enlisted personnel]]"
   - "[[Category - Humans]]"

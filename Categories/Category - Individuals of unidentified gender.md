@@ -31,8 +31,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3)
+## Pages in this category (5)
 
 - [[Kronst]]
+- [[Nyrkar]]
 - [[Occo Quentto]]
 - [[Revan Adara]]
+- [[Ship (sentient spacecraft)]]

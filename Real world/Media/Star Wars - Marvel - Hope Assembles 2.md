@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 2"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 2"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_2"
-revision: 15909920
-archived: 2026-12-27
+revision: 15915191
+archived: 2027-01-02
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"

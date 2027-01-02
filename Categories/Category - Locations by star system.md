@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (482)
+## Pages in this category (483)
 
 - [[Category - Aakaash system locations|Category:Aakaash system locations]]
 - [[Category - Aaloth system locations|Category:Aaloth system locations]]
@@ -270,6 +270,7 @@ In other languages
 - [[Category - Kuna's Eye system locations|Category:Kuna's Eye system locations]]
 - [[Category - Kuras system locations|Category:Kuras system locations]]
 - [[Category - Kwenn system locations|Category:Kwenn system locations]]
+- [[Category - Lahodra system locations|Category:Lahodra system locations]]
 - [[Category - Lamaro system locations|Category:Lamaro system locations]]
 - [[Category - Lan system locations|Category:Lan system locations]]
 - [[Category - Lazerian system locations|Category:Lazerian system locations]]

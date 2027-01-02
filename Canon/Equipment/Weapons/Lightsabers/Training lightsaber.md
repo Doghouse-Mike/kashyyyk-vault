@@ -3,8 +3,8 @@ title: "Training lightsaber"
 aliases:
   - "Practice saber"
 source: "https://starwars.fandom.com/wiki/Training_lightsaber"
-revision: 15820982
-archived: 2026-12-03
+revision: 15919835
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Jedi training equipment]]"
@@ -64,10 +64,8 @@ With the restoration of the Jedi Order during the [[New Republic Era]], training
 
 ## Sources
 
-
-   [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (First identified as training lightsaber)
-
-   [Lightsaber](https://web.archive.org/web/20131231162357/http://starwars.com/explore/encyclopedia/technology/lightsaber) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber) is defunct)
+- [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct) (First identified as training lightsaber)
+- [Lightsaber](https://web.archive.org/web/20131231162357/http://starwars.com/explore/encyclopedia/technology/lightsaber) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/lightsaber) is defunct)
 - [[Star Wars Helmet Collection 5|*Star Wars Helmet Collection*: Stormtrooper]] Databank A-Z: Barada–Depa Billaba (Picture only)
 - *[[Star Wars Expert Guide]]* (First identified as youngling lightsaber)
 - *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
@@ -84,7 +82,7 @@ With the restoration of the Jedi Order during the [[New Republic Era]], training
 
 ## Notes and references
 
-[^SWE-Jedi-Order-1]:  [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct)
+[^SWE-Jedi-Order-1]: [Jedi Order](https://web.archive.org/web/20131227172722/http://starwars.com/explore/encyclopedia/groups/jediorder) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/groups/jediorder) is defunct)
 [^Episode-II-2]: [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 [^Shadow-of-the-Sith-3]: *[[Shadow of the Sith]]*
 [^Rise-4]: *[[Rise of the Separatists]]*

@@ -1,8 +1,8 @@
 ---
 title: "Conro"
 source: "https://starwars.fandom.com/wiki/Conro"
-revision: 14765496
-archived: 2026-12-02
+revision: 15914632
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -34,6 +34,10 @@ tags:
 
 **Conro** was a [[Human|human]] who served as a [[Captain|captain]] in the [[Imperial Navy|Navy]] of the [[Galactic Empire]] and commanded an [[Conro's Star Destroyer|*Imperial*-class Star Destroyer]]. Under the command of [[Commodore]] [[Idel]], Conro and Captain [[Shan]] traveled to the [[Castell system]] to try and capture the [[Yacht|yacht]] *[[Imperialis]]* after it was [[Theft of the Imperialis|stolen]] by a [[Landonis Balthazar Calrissian's crew|group]] of [[Thief|thieves]] led by the [[Smuggler|smuggler]] [[Landonis Balthazar Calrissian|Lando Calrissian]]. The trio of Imperials failed in their mission, after Calrissian tricked Conro and Shan into making [[Shan's Star Destroyer|their]] [[Star Destroyer|Star Destroyers]] collide and escaped the [[Star system|system]].[^Lando-2-1]
 
+## Behind the scenes
+
+Conro appeared in the [[Lando 2|second issue]] of the [[2015]] [[Star Wars comic books|comic]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-2-1] on [[August 12]], 2015.[^Marvel-2]
+
 ## Appearances
 
 - [[Lando 2|*Lando* 2]] (First appearance)
@@ -41,6 +45,7 @@ tags:
 ## Notes and references
 
 [^Lando-2-1]: [[Lando 2|*Lando* 2]]
+[^Marvel-2]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

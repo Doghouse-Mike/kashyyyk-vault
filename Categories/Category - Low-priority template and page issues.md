@@ -19,11 +19,8 @@ Status articles currently affected = 1
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (3)
 
-- [[Category - C usages to be converted to other templates|Category:C usages to be converted to other templates]]
-- [[Category - Card or game citation template usages with unnamed parameters|Category:Card or game citation template usages with unnamed parameters]]
 - [[Category - Infoboxes with deep-nested affiliation fields|Category:Infoboxes with deep-nested affiliation fields]]
-- [[Category - Real-world Legends articles missing eras parameters|Category:Real-world Legends articles missing eras parameters]]
 - [[Category - Real-world people articles with Works table needing manual review|Category:Real-world people articles with Works table needing manual review]]
 - [[Category - Real-world people with unreferenced date or pronoun fields|Category:Real-world people with unreferenced date or pronoun fields]]

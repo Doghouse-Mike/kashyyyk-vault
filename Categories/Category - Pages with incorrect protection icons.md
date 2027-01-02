@@ -3,10 +3,10 @@ title: "Category:Pages with incorrect protection icons"
 aliases:
   - "Category:Pages with incorrect protection icons"
 source: "https://starwars.fandom.com/wiki/Category:Pages_with_incorrect_protection_icons"
-revision: 15904587
-archived: 2026-12-22
+revision: 15915511
+archived: 2027-01-02
 categories:
-  - "[[Category - High-priority template and page issues - Empty]]"
+  - "[[Category - High-priority template and page issues]]"
   - "[[Category - Template usages with invalid parameter values]]"
 tags:
   - fandom/starwars

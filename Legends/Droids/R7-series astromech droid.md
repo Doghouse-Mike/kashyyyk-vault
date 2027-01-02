@@ -6,8 +6,8 @@ aliases:
   - "R7 astromech droid"
   - "R7 series droid"
 source: "https://starwars.fandom.com/wiki/R7-series_astromech_droid"
-revision: 15788893
-archived: 2026-12-02
+revision: 15915175
+archived: 2027-01-02
 categories:
   - "[[Category - Droid models of the Alliance to Restore the Republic]]"
   - "[[Category - Droid models of the Jedi Order]]"
@@ -108,6 +108,7 @@ A R-7 unit with stabilizer leg extended
 - *[[Before the Storm]]*
 - *[[Shield of Lies]]*
 - *[[The New Rebellion]]*
+- *[[Ambush at Corellia]]* (First mentioned)
 - *[[The New Jedi Order - Balance Point|The New Jedi Order: Balance Point]]*
 - *[[The New Jedi Order - Edge of Victory I - Conquest|The New Jedi Order: Edge of Victory I: Conquest]]*
 - *[[The New Jedi Order - Edge of Victory II - Rebirth|The New Jedi Order: Edge of Victory II: Rebirth]]*
@@ -159,4 +160,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/R7)
 
 - Related categories:
-- R7-series astromech droids
+- [[Category - R7-series astromech droids|R7-series astromech droids]]

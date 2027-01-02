@@ -1,8 +1,8 @@
 ---
 title: "Shamuillan"
 source: "https://starwars.fandom.com/wiki/Shamuillan"
-revision: 15785508
-archived: 2026-12-03
+revision: 15919321
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
@@ -10,7 +10,7 @@ categories:
   - "[[Category - Merchants]]"
   - "[[Category - Twi'leks]]"
 skin_color:
-  - "Green"
+  - "Yellow"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -25,7 +25,7 @@ tags:
 > | Species | [[Twi'lek - Legends\|Twi'lek]][^TOR-1] |
 > | Gender | [[Gender - Legends\|Male]][^TOR-1] |
 > | Eye color | [[Color - Legends\|Blue]][^TOR-1] |
-> | Skin color | Green[^TOR-1] |
+> | Skin color | Yellow[^TOR-1] |
 
 > "*Take a look at the stock. What can I get you?*"
 >

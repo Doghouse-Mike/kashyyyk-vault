@@ -5,8 +5,8 @@ aliases:
   - "Panini UK Ltd"
   - "Panini Verlag"
 source: "https://starwars.fandom.com/wiki/Panini"
-revision: 15884304
-archived: 2026-12-02
+revision: 15919724
+archived: 2027-01-02
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -257,7 +257,7 @@ Since 2007, Panini also publishes German translations of [[Star Wars comic books
 | *[[Choose Your Destiny - A Han & Chewie Adventure\|Choose Your Destiny: A Han & Chewie Adventure]]* | *Du entscheidest: Ein Abenteuer mit Han & Chewie* | ISBN 3833238240 | [[September 24]], [[2019]] | 144 | Paperback |
 | *[[Star Wars - Thrawn (trade paperback)\|Thrawn]]* | *Thrawn* | ISBN 9783741614095 | [[September 24]], [[2019]] | 136 | Paperback |
 | *[[Star Wars - Han Solo — Imperial Cadet (trade paperback)\|Han Solo — Imperial Cadet]]* | *Han Solo: Kadett des Imperiums* | ISBN 9783741614132 | [[September 24]], [[2019]] | 160 | Paperback |
-| *[[Galaxy's Edge - A Crash of Fate\|A Crash of Fate]]* | *Schicksalsschlag* | ISBN 3833238305 | [[October 22]], [[2019]] | 368 | Paperback |
+| *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]* | *Schicksalsschlag* | ISBN 3833238305 | [[October 22]], [[2019]] | 368 | Paperback |
 | *[[Star Wars Lost Stars, Vol. 2\|Lost Stars, Vol. 2]]* | *Verlorene Welten 2* | ISBN 9783741613975 | [[October 22]], [[2019]] | 212 | Paperback |
 | *[[Star Wars Vol. 9 - Hope Dies\|Star Wars Vol. 9: Hope Dies]]* | *Star Wars 9: Zerstörte Hoffnung* | ISBN 9783741614149 | [[October 22]], [[2019]] | 176 | Paperback |
 | *[[Spark of the Resistance]]* | *Der Funke des Widerstands* | ISBN 3833238259 | [[November 19]], [[2019]] | 224 | Paperback |

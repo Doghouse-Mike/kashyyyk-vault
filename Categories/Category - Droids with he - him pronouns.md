@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (403)
+## Pages in this category (404)
 
 - [[0-0-0]]
 - [[0G-LC]]
@@ -30,6 +30,7 @@ In other languages
 - [[1MSE-KUP24]]
 - [[2-1B]]
 - [[2-1B Delta]]
+- [[2-1B - Legends|2-1B/Legends]]
 - [[2163]]
 - [[2163 - Legends|2163/Legends]]
 - [[261]]

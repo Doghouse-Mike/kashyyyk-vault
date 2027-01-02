@@ -3,8 +3,8 @@ title: "Force-bond"
 aliases:
   - "Force mind-link"
 source: "https://starwars.fandom.com/wiki/Force-bond"
-revision: 15883931
-archived: 2026-12-02
+revision: 15919984
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dark side powers]]"

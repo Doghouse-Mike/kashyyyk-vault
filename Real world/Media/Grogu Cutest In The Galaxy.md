@@ -5,8 +5,8 @@ aliases:
   - "Grogu: Cutest In The Galaxy"
   - "GroguCITG"
 source: "https://starwars.fandom.com/wiki/Grogu_Cutest_In_The_Galaxy"
-revision: 15909215
-archived: 2026-12-25
+revision: 15914984
+archived: 2027-01-02
 categories:
   - "[[Category - Canon animated micro series]]"
   - "[[Category - Canon media]]"
@@ -52,7 +52,7 @@ Star Wars Japan also posted several promotional images of Grogu for *Cutest In T
 | 7 | ![GroguCITG7-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/4/45/GroguCITG7-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Grogu uses his new suit for snacks]]" | [[March 4]], 2025[^Ep-7-13] |
 | 8 | ![GroguCITG8-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/6/6b/GroguCITG8-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Grogu wants to play with the ball]]" | [[April 15]], 2025[^Ep-8-14] |
 | 9 | ![GroguCITG9-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/7/7f/GroguCITG9-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Grogu's Jedi training gets interrupted]]" | [[May 20]], 2025[^Ep-9-15] |
-| 10 | ![GroguCITG10-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/8/8a/GroguCITG10-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Episode 10 (Grogu Cutest In The Galaxy)\|Episode 10]]" | [[June 24]], 2025[^Ep-10-16] |
+| 10 | ![GroguCITG10-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/8/8a/GroguCITG10-Thumbnail.jpg/revision/latest/scale-to-width-down/800) | "[[Luke Skywalker teaches Grogu to use the Force]]" | [[June 24]], 2025[^Ep-10-16] |
 | 11 | ![GroguCITG11-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/6/6b/GroguCITG11-Thumbnail.png/revision/latest/scale-to-width-down/800) | "[[Grogu gets a tummy ache during a space chase]]" | [[July 8]], 2025[^Ep-11-17] |
 | 12 | ![GroguCITG12-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/2/23/GroguCITG12-Thumbnail.png/revision/latest/scale-to-width-down/800) | "[[Grogu vs. a Jedi training remote]]" | [[August 26]], 2025[^Ep-12-18] |
 | 13 | ![GroguCITG13-Thumbnail|120](https://static.wikia.nocookie.net/starwars/images/6/68/GroguCITG13-Thumbnail.png/revision/latest/scale-to-width-down/800) | "[[Grogu does repair work on the Razor Crest]]" | [[September 30]], 2025[^Ep-13-19] |

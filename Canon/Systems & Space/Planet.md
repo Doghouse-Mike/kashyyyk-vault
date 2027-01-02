@@ -5,8 +5,8 @@ aliases:
   - "Planets"
   - "World"
 source: "https://starwars.fandom.com/wiki/Planet"
-revision: 15910208
-archived: 2026-12-27
+revision: 15914702
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Types of astronomical objects]]"

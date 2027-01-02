@@ -1,8 +1,8 @@
 ---
 title: "Pilot Studio"
 source: "https://starwars.fandom.com/wiki/Pilot_Studio"
-revision: 15866429
-archived: 2026-12-02
+revision: 15914594
+archived: 2027-01-02
 categories:
   - "[[Category - Cover artists]]"
 kind: "Companies"
@@ -38,4 +38,5 @@ Artists at Pilot Studio also provided cover artwork for the 2015 title *[[Lost S
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Pilot_Studio)
 - [polski](https://www.ossus.pl/biblioteka/Pilot_Studio)

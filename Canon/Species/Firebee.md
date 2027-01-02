@@ -1,8 +1,8 @@
 ---
 title: "Firebee"
 source: "https://starwars.fandom.com/wiki/Firebee"
-revision: 15894519
-archived: 2026-12-21
+revision: 15919883
+archived: 2027-01-02
 categories:
   - "[[Category - Bees]]"
   - "[[Category - Canon articles]]"
@@ -31,11 +31,11 @@ tags:
 > | Point of origin | [[Yavin 4]][^DV-6-1] |
 > | Habitat | • [[Forest]][^DV-6-1]<br>• [[Jungle]][^DV-6-1] |
 
-**Firebees** were a [[Species|species]] of [[Bee|bee]] [[Homeworld|native]] to [[Yavin 4]], the fourth [[Moon|moon]] of the [[Gas giant|gas giant]] [[Yavin Prime]]. Upon the largely [[Forest|forested]] [[Jungle|jungle]] moon, the bees swarmed in a multitude of numbers.[^DV-6-1]
+**Firebees** were a type of [[Bee|bee]] [[Homeworld|native]] to [[Yavin 4]], the fourth [[Moon|moon]] of the [[Gas giant|gas giant]] [[Yavin Prime]]. Upon the largely [[Forest|forested]] [[Jungle|jungle]] moon, the bees swarmed in a multitude of numbers.[^DV-6-1]
 
 ## Behind the scenes
 
-Firebees were mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the "Planets" section of [[Star Wars - Darth Vader 6 (magazine)|*Star Wars: Darth Vader* 6]], an issue of [[DeAgostini|De Agostini]]'s [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] magazine[^DV-6-1] which published around [[February]] [[2025]].[^Issue-Date-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Firebee - Legends|firebees]] first appeared in *[[Jedi's Honor]]*, a solitaire adventure book written by [[Troy Denning]] for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*[^JH-3] which released in [[June]] [[1990]].[^Cargo-4]
+Firebees were mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the "Planets" section of [[Star Wars - Darth Vader 6 (magazine)|*Star Wars: Darth Vader* 6]], an issue of [[DeAgostini]]'s [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] magazine[^DV-6-1] which published around [[February]] [[2025]].[^Issue-Date-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Firebee - Legends|firebees]] first appeared in *[[Jedi's Honor]]*, a solitaire adventure book written by [[Troy Denning]] for *[[Star Wars - The Roleplaying Game|Star Wars: The Roleplaying Game]]*[^JH-3] which released in [[1990]].[^Cargo-4]
 
 ## Sources
 

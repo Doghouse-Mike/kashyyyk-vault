@@ -5,8 +5,8 @@ aliases:
   - "Manoca"
   - "Soboca"
 source: "https://starwars.fandom.com/wiki/Seboca/Legends"
-revision: 15912965
-archived: 2026-12-31
+revision: 15919705
+archived: 2027-01-02
 categories:
   - "[[Category - Actors]]"
   - "[[Category - Dugs]]"
@@ -45,7 +45,7 @@ tags:
 > ―Seboca
 >
 
-**Seboca** was a [[Dug - Legends|Dug]] [[Gender - Legends|male]] [[Holodrama - Legends|holodrama]] star from the [[Planet - Legends|planet]] [[Malastare - Legends|Malastare]]. A famous [[Actor - Legends|actor]], he used the alias "**Manoca**" to keep a low profile and registered a secret [[Seboca's flat|flat]] on the planet [[Coruscant - Legends|Coruscant]] under the name. In [[22 BBY - Legends|22 BBY]], an individual was plotting to [[Death - Legends|kill]] Seboca, causing his personal assistant [[Vekka Lodik]] to contact the [[Private investigator - Legends|private investigator]] [[Slyther Bushforb - Legends|Slyther Bushforb]] to get his help. When the Dug went on a date with [[Senator - Legends|Senator]] [[Bogg Tyrell - Legends|Bogg Tyrell]] that [[Standard year - Legends|year]], riding with her in an open [[Airspeeder - Legends|airspeeder]] on Coruscant, the two nearly collided with the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], who was hanging from the [[Assassin - Legends|assassin]] [[Droid - Legends|droid]] [[ASN-121 - Legends|ASN-121]].
+**Seboca** was a [[Dug - Legends|Dug]] [[Gender - Legends|male]] [[Holodrama - Legends|holodrama]] star from the [[Planet - Legends|planet]] [[Malastare - Legends|Malastare]]. A famous [[Actor - Legends|actor]], he used the alias "**Manoca**" to keep a low profile and registered a secret [[Seboca's flat|flat]] on the planet [[Coruscant - Legends|Coruscant]] under the name. In [[22 BBY - Legends|22 BBY]], an individual was plotting to [[Death - Legends|kill]] Seboca, causing his personal assistant [[Vekka Lodik]] to contact [[Private investigator - Legends|private investigator]] [[Slyther Bushforb - Legends|Slyther Bushforb]] for his help. When the Dug went on a date with [[Senator - Legends|Senator]] [[Bogg Tyrell - Legends|Bogg Tyrell]] that [[Standard year - Legends|year]], riding with her in an open [[Airspeeder - Legends|airspeeder]] on Coruscant, the two nearly collided with the [[Jedi - Legends|Jedi]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]], who was hanging from the [[Assassin - Legends|assassin]] [[Droid - Legends|droid]] [[ASN-121 - Legends|ASN-121]].
 
 Seboca later met with Bushforb and his pal, the Dug [[Rednax - Legends|Rednax]], at [[Dex's Diner - Legends|Dex's Diner]] in Coruscant's [[CoCo Town - Legends|CoCo Town]] district. The actor grew annoyed when he saw Kenobi walk into the [[Restaurant - Legends|diner]] but nevertheless left the eatery having hired the private investigator. Bushforb's investigation led him to Seboca's flat registered under his alias, where he found Lodik aiming a [[Blaster - Legends|blaster]] at him. She was the one plotting to kill the actor, planning to kill him when he entered his flat. Bushforb, who would have been framed for the death, pulled his own blaster and killed Lodik.
 

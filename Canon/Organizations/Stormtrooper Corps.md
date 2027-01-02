@@ -4,8 +4,8 @@ aliases:
   - "Stormtrooper corps"
   - "Trooper corps"
 source: "https://starwars.fandom.com/wiki/Stormtrooper_Corps"
-revision: 15913855
-archived: 2026-12-31
+revision: 15914443
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Army branches]]"
@@ -49,7 +49,7 @@ The Stormtrooper Corps could trace its roots to the [[Clone trooper|clone troope
 
 In the aftermath of the [[Galactic Civil War]], with the signing of the [[Galactic Concordance]], a formal peace treaty between the Empire and the [[New Republic]], the mobilization and training of stormtrooper forces was prohibited with the Stormtrooper Corps ultimately disbanded.
 
-However the [[First Order]], a successor in all but name to the Galactic Empire, recreated the [[Stormtrooper Corps (First Order)|Stormtrooper Corps]] and trained a [[Project Resurrection|new generation]] of [[First Order stormtrooper|stormtroopers]] to oppose the New Republic and reclaiming Imperial rule.
+However by the [[Cold War|rise]] of the [[First Order]], the Imperial successor had recreated the [[Stormtrooper Corps (First Order)|Stormtrooper Corps]] along with a [[Project Resurrection|new generation]] of [[First Order stormtrooper|stormtroopers]] that recognized neither the concordance nor the New Republic.
 
 ## History
 

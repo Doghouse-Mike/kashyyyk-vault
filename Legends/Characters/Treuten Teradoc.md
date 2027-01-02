@@ -6,8 +6,8 @@ aliases:
   - "Treuten"
   - "Warlord Teradoc"
 source: "https://starwars.fandom.com/wiki/Treuten_Teradoc"
-revision: 15875854
-archived: 2026-12-03
+revision: 15915446
+archived: 2027-01-02
 categories:
   - "[[Category - Federated Teradoc Union personnel]]"
   - "[[Category - Humans]]"

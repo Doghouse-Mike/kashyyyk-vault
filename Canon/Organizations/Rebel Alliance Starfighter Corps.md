@@ -3,8 +3,8 @@ title: "Rebel Alliance Starfighter Corps"
 aliases:
   - "Alliance Starfighter Corps"
 source: "https://starwars.fandom.com/wiki/Rebel_Alliance_Starfighter_Corps"
-revision: 15889727
-archived: 2026-12-21
+revision: 15915200
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic military units]]"
   - "[[Category - Canon articles]]"
@@ -42,6 +42,11 @@ The **Rebel Alliance Starfighter Corps** was the [[Starfighter Corps]] of the [[
 
 ## Description
 
+> "*We have more talented pilots than we have spaceworthy birds.*"
+>
+> ―A common saying in the Rebel Alliance
+>
+
 ![Notable amongst the Rebel Starfighter Corps was the T-65B X-wing, a single-person craft equipped with an astromech droid socket.|250](https://static.wikia.nocookie.net/starwars/images/1/11/Squadrons-Xwing.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -49,11 +54,13 @@ The **Rebel Alliance Starfighter Corps** was the [[Starfighter Corps]] of the [[
 
 Notable amongst the Rebel Starfighter Corps was the T-65B X-wing, a single-person craft equipped with an astromech droid socket.
 
-Although a small, unorganized resistance against Imperial rule of [[The galaxy|the galaxy]] had existed since at least [[19 BBY]], the Starfighter Corps itself was not organized until [[2 BBY]].[^Date-Note-21] In time, the Starfighter Corps would come to encompass ships including the [[BTL-A4 Y-wing assault starfighter - bomber|BTL-A4 Y-wing assault starfighter/bombers]], [[T-65B X-wing starfighter|T-65B X-wing starfighters]], [[T-65C-A2 X-wing starfighter|T-65C-A2 X-wings]], and [[UT-60D U-wing starfighter - support craft|UT-60D U-wing starfighter/support crafts]].[^Rogue-One-24] The Alliance made use of [[Scatter protocol|scatter protocols]] for its pilots in order to evade any Imperial efforts to locate the whole of a rebel force by tracking a single starfighter.[^WeaponJedi-25]
+Although a small, unorganized resistance against Imperial rule of [[The galaxy|the galaxy]] had existed since at least [[19 BBY]], the Starfighter Corps itself was not organized until [[2 BBY]].[^Date-Note-21] In time, the Starfighter Corps would come to encompass ships including the [[BTL-A4 Y-wing assault starfighter - bomber|BTL-A4 Y-wing assault starfighter/bombers]], [[T-65B X-wing starfighter|T-65B X-wing starfighters]], [[T-65C-A2 X-wing starfighter|T-65C-A2 X-wings]], and [[UT-60D U-wing starfighter - support craft|UT-60D U-wing starfighter/support crafts]].[^Rogue-One-25] The Alliance made use of [[Scatter protocol|scatter protocols]] for its pilots in order to evade any Imperial efforts to locate the whole of a rebel force by tracking a single starfighter.[^WeaponJedi-26]
+
+A reoccurring problem for the Alliance proved to be that it had more pilots, even talented pilots, than it had ready starfighters. When not actively flying in rebel squadrons, qualified pilots could find themselves working as part of ground crews or performing maintenance work, which allowed them to support their fellow pilots without taking part in active combat.[^The-Extra-Five-24]
 
 ## History
 
-The Rebel Alliance Starfighter Corps was formed in [[2 BBY]] as part of the larger Rebel Alliance and its [[Alliance Military|allied military forces]].[^Date-Note-21] Circa 2 BBY to [[1 BBY]],[^Timelines-26] Rebel fighters and larger craft waged a [[Battle above Cianap|battle above Cianap]] against Imperial forces.[^Dark-Visions-1-27] In 1 BBY,[^Timelines-26] the Rebel Alliance Starfighter Corps partook in the failed [[Attack on Lothal]],[^Rebel-Assault-28] the successful [[Liberation of Erso]],[^Battlefront-VR-29] and the controversial [[Mission to Eadu|mission to Eadu]], which set the stage for more open warfare against the Empire. In that engagement, rebel fighters fought the [[Eadu Deployment]] and destroyed the [[Eadu Energy Conversion Laboratory]].[^Rogue-One-24]
+The Rebel Alliance Starfighter Corps was formed in [[2 BBY]] as part of the larger Rebel Alliance and its [[Alliance Military|allied military forces]].[^Date-Note-21] Circa 2 BBY to [[1 BBY]],[^Timelines-27] Rebel fighters and larger craft waged a [[Battle above Cianap|battle above Cianap]] against Imperial forces.[^Dark-Visions-1-28] In 1 BBY,[^Timelines-27] the Rebel Alliance Starfighter Corps partook in the failed [[Attack on Lothal]],[^Rebel-Assault-29] the successful [[Liberation of Erso]],[^Battlefront-VR-30] and the controversial [[Mission to Eadu|mission to Eadu]], which set the stage for more open warfare against the Empire. In that engagement, rebel fighters fought the [[Eadu Deployment]] and destroyed the [[Eadu Energy Conversion Laboratory]].[^Rogue-One-25]
 
 ![X-wings and Y-wings launch for the Battle of Yavin|300](https://static.wikia.nocookie.net/starwars/images/9/91/Mobilize_the_Squadrons_TCGcore.png/revision/latest/scale-to-width-down/800)
 
@@ -64,17 +71,17 @@ X-wings and Y-wings launch for the Battle of Yavin
 
 Shortly after the [[Battle of Scarif|theft]] of the [[DS-1 Orbital Battle Station|Death Star]] [[Death Star plans|plans]] at [[Scarif]], the Empire discovered the location of the Rebels' [[Great Temple|headquarters]] on [[Yavin 4]], and deployed the massive [[Battle station|battle station]] to destroy the [[Moon|moon]]. The Rebels deployed a force of 22 [[X-wing starfighter|X-wing starfighters]] and 8 Y-wings for a desperate assault on the [[Space station|space station]]'s [[Reactor|reactor]], which was accessible through a [[Thermal exhaust port|thermal exhaust port]] located at the end of the [[Meridian trench|meridian trench]]. Despite massive casualties and fierce Imperial resistance, a young [[Pilot|pilot]] named [[Luke Skywalker]] used [[The Force|the Force]] to destroy the station with a pair of [[Proton torpedo|proton torpedoes]]. Out of the initial attacking force, only 2 X-wings and a single Y-wing survived the assault.[^Episode-IV-8]
 
-After the Battle of Yavin, the Starfighter Corps dramatically increased the size and diversity of its forces. The Alliance was able to provide [[Saponza]]'s [[Tatooine rebel cell|rebel cell]] on [[Tatooine]] with new [[Starship|starship]] classes including [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighters]], [[E-50 Landseer|E-50 Landseers]], [[Fang-class Protectorate fighter|Fang fighters]], [[HWK-290 light freighter|HWK-290 light freighters]], [[Low Altitude Assault Transport - infantry|LAAT/i]] gunships, [[RZ-1 A-wing interceptor|RZ-1 A-wing interceptors]], and [[Z-95 Headhunter|Z-95 Headhunters]].[^Commander-19] Within a year, the Alliance had also acquired [[T-47 airspeeder|T-47 airspeeders]], which would see action at the [[Battle of Vrogas Vas]] with Cyan Squadron.[^Vader-Down-2-6] After the Alliance [[Hijacking of the Harbinger|hijacked]] an [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Harbinger (Imperial I-class)|*Harbinger*]], Luke Skywalker and [[Sana Starros]] used the [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighters]] for patrol.[^SW23-30]
+After the Battle of Yavin, the Starfighter Corps dramatically increased the size and diversity of its forces. The Alliance was able to provide [[Saponza]]'s [[Tatooine rebel cell|rebel cell]] on [[Tatooine]] with new [[Starship|starship]] classes including [[A - SF-01 B-wing starfighter|A/SF-01 B-wing starfighters]], [[E-50 Landseer|E-50 Landseers]], [[Fang-class Protectorate fighter|Fang fighters]], [[HWK-290 light freighter|HWK-290 light freighters]], [[Low Altitude Assault Transport - infantry|LAAT/i]] gunships, [[RZ-1 A-wing interceptor|RZ-1 A-wing interceptors]], and [[Z-95 Headhunter|Z-95 Headhunters]].[^Commander-19] Within a year, the Alliance had also acquired [[T-47 airspeeder|T-47 airspeeders]], which would see action at the [[Battle of Vrogas Vas]] with Cyan Squadron.[^Vader-Down-2-6] After the Alliance [[Hijacking of the Harbinger|hijacked]] an [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Harbinger (Imperial I-class)|*Harbinger*]], Luke Skywalker and [[Sana Starros]] used the [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighters]] for patrol.[^SW23-31]
 
-The Empire secured a major victory over the rebels in the [[Battle of Mako-Ta]], which saw ninety percent of the starfighter corps destroyed.[^Star-Wars-55-31] In [[3 ABY]],[^Galactic-Atlas-32] the T-47s were used at the [[Battle of Hoth]]. Although mainly used for pulling cargo sleds in the area surrounding [[Echo Base]], a number of [[Airspeeder|airspeeders]] served as effective atmospheric assault fighters.[^Episode-V-14] The resourceful pilots of Rogue Squadron used their harpoons and tow cables to tangle the legs of Imperial AT-AT [[Walker|walkers]], and then blasted them with their laser cannons in their weakened state. [[Wedge Antilles]] employed this tactic successfully. [[Thane Kyrell]] of Corona Squadron used a different approach, slicing off a walker's foot pad with the sharp wing edge of his airspeeder.[^LS-5]
+The Empire secured a major victory over the rebels in the [[Battle of Mako-Ta]], which saw ninety percent of the starfighter corps destroyed.[^Star-Wars-55-32] In [[3 ABY]],[^Galactic-Atlas-33] the T-47s were used at the [[Battle of Hoth]]. Although mainly used for pulling cargo sleds in the area surrounding [[Echo Base]], a number of [[Airspeeder|airspeeders]] served as effective atmospheric assault fighters.[^Episode-V-14] The resourceful pilots of Rogue Squadron used their harpoons and tow cables to tangle the legs of Imperial AT-AT [[Walker|walkers]], and then blasted them with their laser cannons in their weakened state. [[Wedge Antilles]] employed this tactic successfully. [[Thane Kyrell]] of Corona Squadron used a different approach, slicing off a walker's foot pad with the sharp wing edge of his airspeeder.[^LS-5]
 
-In [[4 ABY]],[^Galactic-Atlas-32] the Starfighter Corps struck a decisive blow to the Empire in the pivotal [[Battle of Endor]]. Under the command of [[General]] [[Landonis Balthazar Calrissian|Lando Calrissian]], the Corps led a desperate assault on the [[DS-2 Death Star II Mobile Battle Station]]. With Calrissian at the controls of the *[[Millennium Falcon]]*, the Rebels destroyed the new battlestation, while the redeemed [[Anakin Skywalker]] sacrificed his own life to destroy [[Darth Sidious]].[^Episode-VI-9] Later that year, the Alliance to Restore the Republic reorganized itself into the [[New Republic]]. As part of this wider change, the Rebel Alliance Starfighter Corps was reorganized into the [[New Republic Defense Fleet Starfighter Corps|New Republic Starfighter Corps]], which continued to see action in the Galactic Civil War up to and including the [[Battle of Jakku]].[^LS-5]
+In [[4 ABY]],[^Galactic-Atlas-33] the Starfighter Corps struck a decisive blow to the Empire in the pivotal [[Battle of Endor]]. Under the command of [[General]] [[Landonis Balthazar Calrissian|Lando Calrissian]], the Corps led a desperate assault on the [[DS-2 Death Star II Mobile Battle Station]]. With Calrissian at the controls of the *[[Millennium Falcon]]*, the Rebels destroyed the new battlestation, while the redeemed [[Anakin Skywalker]] sacrificed his own life to destroy [[Darth Sidious]].[^Episode-VI-9] Later that year, the Alliance to Restore the Republic reorganized itself into the [[New Republic]]. As part of this wider change, the Rebel Alliance Starfighter Corps was reorganized into the [[New Republic Defense Fleet Starfighter Corps|New Republic Starfighter Corps]], which continued to see action in the Galactic Civil War up to and including the [[Battle of Jakku]].[^LS-5]
 
 Thirty years after the Galactic Civil War, Wedge and [[Nien Nunb|many]] [[Norra Wexley|other]] former rebel pilots would join the [[Resistance]] to [[First Order-Resistance War|fight]] against the [[First Order]].
 
 ## Training
 
-Though many rebel pilots lack in formal training, they make up for it with their battle experiences and usually outperformed many imperial pilots. Though, some pilots do have some formal training from the Imperial Navy before their defection to the Rebel Alliance, such as [[Jon Vander]], [[Braylen Stramm]], [[Attico Wred]], [[Biggs Darklighter]], [[Jake Farrell]], [[Lindon Javes]], [[Derek Klivian]], [[Yrica Quell]], and [[Wedge Antilles]].[^The-Antilles-Extraction-33][^Star-Wars-Battlefront-II-34]
+Though many rebel pilots lack in formal training, they make up for it with their battle experiences and usually outperformed many imperial pilots. Though, some pilots do have some formal training from the Imperial Navy before their defection to the Rebel Alliance, such as [[Jon Vander]], [[Braylen Stramm]], [[Attico Wred]], [[Biggs Darklighter]], [[Jake Farrell]], [[Lindon Javes]], [[Derek Klivian]], [[Yrica Quell]], and [[Wedge Antilles]].[^The-Antilles-Extraction-34][^Star-Wars-Battlefront-II-35]
 
 ## Appearances
 
@@ -120,17 +127,18 @@ Though many rebel pilots lack in formal training, they make up for it with their
 [^Date-Note-21]: *[[Star Wars - Timelines|Star Wars: Timelines]]* establishes the events of "[[Secret Cargo]]," including the [[Declaration of the Rebel Alliance|formation]] of the [[Alliance to Restore the Republic]], take place in [[2 BBY]]. Through [[Gold Squadron (disambiguation)|Gold Squadron]], [[Starfighter|starfighters]] are represented in the gathering of the [[Rebel Alliance Navy]], placing the formation of the Rebel Alliance Starfighter Corps to 2 [['ABY-BBY' dating system|BBY]] as well.
 [^New-Republic-Starfighter-Corps-Date-Note-22]: *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]* dates the formation of the [[New Republic]] as taking place thirty [[Standard year|years]] before the [[Hosnian Cataclysm|Starkiller Incident]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[34 ABY]]. Therefore, it can be deduced that the New Republic Starfighter Corps was formed in 4 ABY as well.
 [^Aftermath-23]: [[Aftermath (novel)|*Aftermath*]]
-[^Rogue-One-24]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
-[^WeaponJedi-25]: *[[The Weapon of a Jedi - A Luke Skywalker Adventure|The Weapon of a Jedi: A Luke Skywalker Adventure]]*
-[^Timelines-26]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
-[^Dark-Visions-1-27]: [[Vader - Dark Visions 1|*Vader - Dark Visions* 1]]
-[^Rebel-Assault-28]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Rebel Assault]]"
-[^Battlefront-VR-29]: *[[Star Wars Battlefront]]*: Rogue One: X-wing VR Mission
-[^SW23-30]: [[Star Wars (2015) 23|*Star Wars* (2015) 23]]
-[^Star-Wars-55-31]: [[Star Wars (2015) 55|*Star Wars* (2015) 55]]
-[^Galactic-Atlas-32]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^The-Antilles-Extraction-33]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Antilles Extraction]]"
-[^Star-Wars-Battlefront-II-34]: *[[Star Wars Battlefront II]]*
+[^The-Extra-Five-24]: "[[The Extra Five Percent]]" — *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
+[^Rogue-One-25]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
+[^WeaponJedi-26]: *[[The Weapon of a Jedi - A Luke Skywalker Adventure|The Weapon of a Jedi: A Luke Skywalker Adventure]]*
+[^Timelines-27]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Dark-Visions-1-28]: [[Vader - Dark Visions 1|*Vader - Dark Visions* 1]]
+[^Rebel-Assault-29]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Rebel Assault]]"
+[^Battlefront-VR-30]: *[[Star Wars Battlefront]]*: Rogue One: X-wing VR Mission
+[^SW23-31]: [[Star Wars (2015) 23|*Star Wars* (2015) 23]]
+[^Star-Wars-55-32]: [[Star Wars (2015) 55|*Star Wars* (2015) 55]]
+[^Galactic-Atlas-33]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^The-Antilles-Extraction-34]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[The Antilles Extraction]]"
+[^Star-Wars-Battlefront-II-35]: *[[Star Wars Battlefront II]]*
 
 In other languages
 

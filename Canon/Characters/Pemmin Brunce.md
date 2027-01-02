@@ -1,13 +1,13 @@
 ---
 title: "Pemmin Brunce"
 source: "https://starwars.fandom.com/wiki/Pemmin_Brunce"
-revision: 15705821
-archived: 2026-12-02
+revision: 15915376
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Canto Casino employees]]"
   - "[[Category - Guards]]"
-  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Males]]"
   - "[[Category - Ongidae]]"
 continuity: "Canon"
@@ -23,6 +23,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Ongidae]][^Databank-1] |
 > | Gender | [[Gender\|Male]][^Ride-2] |
+> | Pronouns | He/him[^Databank-1] |
 > | Eye color | [[Color\|Gray]][^TLJVD-3] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Canto Casino and Racetrack]][^Ride-2]<br>• [[Casino Security (Canto Casino)\|Casino Security]][^TLJVD-3] |

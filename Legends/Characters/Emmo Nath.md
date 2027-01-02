@@ -1,8 +1,8 @@
 ---
 title: "Emmo Nath"
 source: "https://starwars.fandom.com/wiki/Emmo_Nath"
-revision: 14660682
-archived: 2026-12-02
+revision: 15919928
+archived: 2027-01-02
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"

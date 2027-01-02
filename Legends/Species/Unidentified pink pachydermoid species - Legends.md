@@ -3,8 +3,8 @@ title: "Unidentified pink pachydermoid species/Legends"
 aliases:
   - "Unidentified pink pachydermoid species/Legends"
 source: "https://starwars.fandom.com/wiki/Unidentified_pink_pachydermoid_species/Legends"
-revision: 15776863
-archived: 2026-12-03
+revision: 15916203
+archived: 2027-01-02
 categories:
   - "[[Category - Elephantine sentient species]]"
   - "[[Category - Legends articles]]"

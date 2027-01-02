@@ -3,8 +3,8 @@ title: "Nar Kreeta system/Legends"
 aliases:
   - "Nar Kreeta system/Legends"
 source: "https://starwars.fandom.com/wiki/Nar_Kreeta_system/Legends"
-revision: 15831842
-archived: 2026-12-02
+revision: 15920038
+archived: 2027-01-02
 categories:
   - "[[Category - Hyperlane nexuses]]"
   - "[[Category - Legends articles]]"

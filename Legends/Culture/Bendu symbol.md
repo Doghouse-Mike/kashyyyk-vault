@@ -1,8 +1,8 @@
 ---
 title: "Bendu symbol"
 source: "https://starwars.fandom.com/wiki/Bendu_symbol"
-revision: 15758614
-archived: 2026-12-02
+revision: 15914710
+archived: 2027-01-02
 categories:
   - "[[Category - Dai Bendu culture]]"
   - "[[Category - Legends articles]]"

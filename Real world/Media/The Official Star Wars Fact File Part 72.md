@@ -1,8 +1,8 @@
 ---
 title: "The Official Star Wars Fact File Part 72"
 source: "https://starwars.fandom.com/wiki/The_Official_Star_Wars_Fact_File_Part_72"
-revision: 15351900
-archived: 2026-12-03
+revision: 15917811
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 miscellaneous releases]]"
   - "[[Category - The Official Star Wars Fact File (2014) issues]]"
@@ -18,7 +18,7 @@ tags:
 > | **Attribution information** | |
 > | Editor(s) | [[Continuo Creative]] |
 > | **Publication information** | |
-> | Publisher | [[De Agostini]] |
+> | Publisher | [[DeAgostini]] |
 > | First released | [[June 10]], [[2015]][^Date-1] |
 > | **General information** | |
 > | Issue # | 72 |
@@ -70,11 +70,11 @@ tags:
 
 ## Notes and references
 
-[^Date-1]: The archived snapshots of  [Star Wars Fact File - DeAgostini Shop UK](https://web.archive.org/web/20160119015033/https://shop.deagostini.co.uk/featured/star-wars-fact-file) on [[De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://shop.deagostini.co.uk/featured/star-wars-fact-file) is defunct) show that the [[2014]] [[The Official Star Wars Fact File (2014)|re-make edition]] of *[[The Official Star Wars Fact File]]* was published weekly, starting on [[January 8]], 2014, with a week off at the start of each year as well as a three-week delay for issue [[The Official Star Wars Fact File Part 61|61]], as stated here. Thus, it can be determined that ***The Official Star Wars Fact File* Part 72** was published on [[June 10]], [[2015]].
+[^Date-1]: The archived snapshots of  [Star Wars Fact File - DeAgostini Shop UK](https://web.archive.org/web/20160119015033/https://shop.deagostini.co.uk/featured/star-wars-fact-file) on [[DeAgostini]]'s [official United Kingdom website](https://www.deagostini.co.uk)  ([original site](https://shop.deagostini.co.uk/featured/star-wars-fact-file) is defunct) show that the [[2014]] [[The Official Star Wars Fact File (2014)|re-make edition]] of *[[The Official Star Wars Fact File]]* was published weekly, starting on [[January 8]], 2014, with a week off at the start of each year as well as a three-week delay for issue [[The Official Star Wars Fact File Part 61|61]], as stated here. Thus, it can be determined that ***The Official Star Wars Fact File* Part 72** was published on [[June 10]], [[2015]].
 
 ## External links
 
-- [Star Wars Fact File (Issue 72)](https://shop.deagostini.co.uk/star-wars-fact-file-issue-72.html) on [[De Agostini]]'s [official United Kingdom website](https://www.deagostini.co.uk) (content obsolete and backup link not available)
+- [Star Wars Fact File (Issue 72)](https://shop.deagostini.co.uk/star-wars-fact-file-issue-72.html) on [[DeAgostini]]'s [official United Kingdom website](https://www.deagostini.co.uk) (content obsolete and backup link not available)
 
 \
 

@@ -1,8 +1,8 @@
 ---
 title: "Eicho"
 source: "https://starwars.fandom.com/wiki/Eicho"
-revision: 15708138
-archived: 2026-12-02
+revision: 15919932
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -33,7 +33,7 @@ tags:
 > ―Tep Tep and Kildo, to Ram Jomaram
 >
 
-**Eicho** was a [[Valon]] [[Jedi Master]] who served the [[Jedi Order]], serving in the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Valo]]'s [[Valo Temple|Jedi temple]] by [[Jedi training (2)|training]] the [[Jedi Initiate|Jedi younglings]] [[Tep Tep]], [[Kildo]], and [[Gavi Takitaken|Gavi]]. After Eicho refused to allow Tep Tep to keep a [[Rathtar|rathtar]] named [[Bubbles]] in the [[Jedi temple|temple]], Kildo placed a jar of [[Spotted spider|spotted spiders]] in his bag in retaliation. The Jedi Master [[Death|died]] on Valo during a [[Nihil]] [[Pirate|marauder]] [[Attack on Valo|attack]] in [[230 BBY]], and the [[Youngling|younglings]] later recounted the rathtar and spotted [[Spider|spider]] incidents to [[Padawan]] [[Ram Jomaram]] the [[229 BBY|following year]].
+**Eicho** was a [[Valon]] [[Jedi Master]] who served the [[Jedi Order]], serving in the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Valo]]'s [[Valo Temple|Jedi temple]] by [[Jedi training (2)|training]] the [[Jedi Initiate|Jedi younglings]] [[Tep Tep]], [[Kildo]], and [[Gavi Takitaken|Gavi]]. After Eicho refused to allow Tep Tep to keep a [[Rathtar|rathtar]] named [[Bubbles (rathtar)|Bubbles]] in the [[Jedi temple|temple]], Kildo placed a jar of [[Spotted spider|spotted spiders]] in his bag in retaliation. The Jedi Master [[Death|died]] on Valo during a [[Nihil]] [[Pirate|marauder]] [[Attack on Valo|attack]] in [[230 BBY]], and the [[Youngling|younglings]] later recounted the rathtar and spotted [[Spider|spider]] incidents to [[Padawan]] [[Ram Jomaram]] the [[229 BBY|following year]].
 
 ## Biography
 
@@ -50,7 +50,7 @@ tags:
 
 Tep Tep unsuccessfully tried to convince Eicho to allow her to keep a rathtar in the Valo Temple.
 
-Eicho was a [[Valon]] [[Jedi Master]] of the [[Jedi Order]] who lived during the [[High Republic Era]] and operated out of the [[Valo Temple|Jedi temple]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Valo]]. He [[Jedi training (2)|trained]] [[Jedi Initiate|Jedi younglings]] [[Tep Tep]], [[Kildo]], and [[Gavi Takitaken|Gavi]] in [[Meditation|meditation]], which the [[Youngling|children]] found boring. One [[Time|time]], Tep Tep brought a [[Rathtar|rathtar]] named [[Bubbles]]—who had broken out of the [[Lonisa City Zoo]]—into the [[Jedi temple|temple]] to heal its injuries. Eicho passed out upon seeing the creature, and Bubbles attempted to [[Diet|eat]] him.[^EFV-2]
+Eicho was a [[Valon]] [[Jedi Master]] of the [[Jedi Order]] who lived during the [[High Republic Era]] and operated out of the [[Valo Temple|Jedi temple]] on the [[Outer Rim Territories|Outer Rim]] [[Planet|planet]] [[Valo]]. He [[Jedi training (2)|trained]] [[Jedi Initiate|Jedi younglings]] [[Tep Tep]], [[Kildo]], and [[Gavi Takitaken|Gavi]] in [[Meditation|meditation]], which the [[Youngling|children]] found boring. One [[Time|time]], Tep Tep brought a [[Rathtar|rathtar]] named [[Bubbles (rathtar)|Bubbles]]—who had broken out of the [[Lonisa City Zoo]]—into the [[Jedi temple|temple]] to heal its injuries. Eicho passed out upon seeing the creature, and Bubbles attempted to [[Diet|eat]] him.[^EFV-2]
 
 Ultimately, Eicho did not allow Tep Tep to keep the creature and spoke harshly to her about bringing it in. Afterward, the Jedi Master canceled his meditation sessions with the younglings for two [[Standard week|weeks]] while recovering from the incident's shock and left the Valo temple. Upon his return, Kildo snuck a jar of [[Spotted spider|spotted spiders]] into Eicho's bag as retaliation for the Master reprimanding Tep Tep. Eicho was shocked and departed the temple again shortly after his arrival until he had recovered from the incident. Following the [[Destruction of Starlight Beacon|destruction]] of the [[Starlight Beacon]] [[Space station|space station]][^EFV-2] in [[230 BBY]],[^THRCE-3] Valo's Jedi Masters prepared to leave and head to the [[Imperial Palace|Jedi Temple]] on[^EFV-2] the [[Core Worlds]] planet[^THRCE-3] [[Coruscant]]. However, their efforts were stalled when Valo was [[Attack on Valo|attacked]] by the [[Nihil]] [[Pirate|marauders]] not long after[^EFV-2] in the same [[Standard year|year]].[^Date-1]
 

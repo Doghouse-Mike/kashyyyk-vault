@@ -3,8 +3,8 @@ title: "July 23"
 aliases:
   - "Jul 23"
 source: "https://starwars.fandom.com/wiki/July_23"
-revision: 15798627
-archived: 2026-12-02
+revision: 15915614
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -24,6 +24,8 @@ tags:
 - [[2013]] – [[Star Wars Insider 143|*Star Wars Insider* 143]] published.
 - [[2014]] – [[Legacy (2013) 17|*Legacy* (2013) 17]] published.
 - 2014 – [[The Official Star Wars Fact File Part 29|*The Official Star Wars Fact File* Part 29]] published.
+- [[2016]] – [[LEGO Star Wars 14|*LEGO Star Wars* 14]] published.[^LSW14-2]
+- 2016 – [[Jaina Solo Fel|Jaina Solo]] wins Black Series Fan Poll at SDCC 2016.
 - [[2017]] – "[[Beasts of Echo Base]]" first airs on [[Disney Channel]].
 - 2017 – "[[The Imposter Inside]]" first airs on [[Disney Channel]].
 - [[2019]] – *[[Thrawn - Treason|Thrawn: Treason]]* published.
@@ -35,6 +37,7 @@ tags:
 ## Notes and references
 
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [*Star Wars: The High Republic* Exclusive Look, Comic-Con@Home *Star Wars* Panels, and More!](https://www.youtube.com/watch?v=oa8_wMMRV38) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200723191459/https://www.youtube.com/watch?v=oa8_wMMRV38))
+[^LSW14-2]: [LEGO Star Wars Magazin 14](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-14) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-14))
 
 ## External links
 

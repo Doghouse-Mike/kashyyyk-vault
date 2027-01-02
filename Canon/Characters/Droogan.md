@@ -1,13 +1,12 @@
 ---
 title: "Droogan"
 source: "https://starwars.fandom.com/wiki/Droogan"
-revision: 15901967
-archived: 2026-12-21
+revision: 15915392
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
-  - "[[Category - Individuals with unspecified pronouns]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Khramboans]]"
-  - "[[Category - Males]]"
   - "[[Category - Merchants]]"
 counterpart: "[[Droogan - Legends]]"
 skin_color:
@@ -26,7 +25,7 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Khramboan]][^Evil-Plans-trivia-1] |
-> | Gender | [[Gender\|Male]][^Evil-Plans-2] |
+> | Pronouns | He/him[^Evil-Plans-trivia-1] |
 > | Eye color | [[Color\|Black]][^Evil-Plans-2] |
 > | Skin color | Purple[^Evil-Plans-2] |
 
@@ -35,7 +34,7 @@ tags:
 > ―Droogan
 >
 
-**Droogan** was a [[Gender|male]] [[Khramboan]] vendor on [[Coruscant]] during the [[Clone Wars]]. They managed to swindle the [[Protocol droid|protocol droid]] [[C-3PO]] out of thirty two [[Galactic Credit Standard|credits]] when the [[Droid|droid]] was shopping for [[Jogan fruit|jogan fruit]].[^Evil-Plans-2]
+**Droogan** was a [[Khramboan]] vendor on [[Coruscant]] during the [[Clone Wars]]. They managed to swindle the [[Protocol droid|protocol droid]] [[C-3PO]] out of thirty two [[Galactic Credit Standard|credits]] when the [[Droid|droid]] was shopping for [[Jogan fruit|jogan fruit]].[^Evil-Plans-2]
 
 ## Appearances
 

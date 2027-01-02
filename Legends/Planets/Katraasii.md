@@ -3,8 +3,8 @@ title: "Katraasii"
 aliases:
   - "Katraasii (planet)"
 source: "https://starwars.fandom.com/wiki/Katraasii"
-revision: 15914052
-archived: 2026-12-31
+revision: 15914691
+archived: 2027-01-02
 categories:
   - "[[Category - Belsmuth sector locations]]"
   - "[[Category - Confederacy of Independent Systems planets]]"
@@ -30,6 +30,7 @@ points_of_interest:
   - "[[Katraasii Droid Ballet Studio]]"
   - "[[Unidentified cantina 1 (Katraasii)]]"
   - "[[Unidentified cantina 2 (Katraasii)]]"
+  - "[[Unidentified cantina 3 (Katraasii)]]"
 other_species:
   - "Humans"
   - "Ugnaughts"
@@ -63,7 +64,7 @@ tags:
 > | **Physical information** | |
 > | Atmosphere | [[Atmosphere - Legends\|Type 1]] (breathable) |
 > | Gravity | [[Gravity - Legends\|Standard]] |
-> | Points of interest | • [[Katraasii Droid Ballet Studio]][^MOTS-3]<br>• A [[Unidentified cantina 1 (Katraasii)\|cantina]][^MOTS-3]<br>• Another [[Unidentified cantina 2 (Katraasii)\|cantina]][^MOTS-3] |
+> | Points of interest | • [[Katraasii Droid Ballet Studio]][^MOTS-3]<br>• A [[Unidentified cantina 1 (Katraasii)\|cantina]][^MOTS-3]<br>• Another [[Unidentified cantina 2 (Katraasii)\|cantina]][^MOTS-3]<br>• Another [[Unidentified cantina 3 (Katraasii)\|cantina]][^MOTS-3] |
 > | **Societal information** | |
 > | Other species | • [[Human - Legends\|Humans]][^MOTS-3]<br>• [[Ugnaught - Legends\|Ugnaughts]][^MOTS-3]<br>• [[Gran - Legends\|Gran]][^MOTS-3]<br>• [[Trandoshan - Legends\|Trandoshans]][^MOTS-3]<br>• [[Weequay - Legends\|Weequays]][^MOTS-3] |
 > | Major cities | [[Katraasii Spaceport]][^MOTS-3] |
@@ -116,7 +117,12 @@ Jade planned to secure information about Ka'Pa's stolen property after capturing
 
 ### Confederates once more
 
-In [[40 ABY - Legends|40 ABY]], Katraasii was a member [[Planet - Legends|world]] of the [[Galactic Federation of Free Alliances]]. During the [[Second Galactic Civil War]], representatives from Katraasii condemned the raids on [[Corellian - Legends|Corellian citizens]] by the [[Galactic Alliance Guard]].[^Bloodlines-5]
+> "*Take your war somewhere else.*"
+>
+> ―Katraasii resident
+>
+
+In [[40 ABY - Legends|40 ABY]],[^40aby-8] Katraasii was a member world of the [[Galactic Federation of Free Alliances]], and they sent a [[Senator - Legends|senator]] to represent Katraasi's interests. During the [[Second Galactic Civil War]], representatives from Katraasii condemned the raids on [[Corellian - Legends|Corellian citizens]] by the [[Galactic Alliance Guard]].[^Bloodlines-5] By [[41 ABY]], Katraasii ceded the Alliance and joined the [[Confederation]].[^TEA-1]
 
 ## Behind the scenes
 
@@ -127,7 +133,7 @@ In [[40 ABY - Legends|40 ABY]], Katraasii was a member [[Planet - Legends|world]
 > ―Ryan Kaufman
 >
 
-Katraasii first appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, developed by [[LucasArts]].[^MOTS-3] It was first mentioned in a promotional website for the game prior to its release as "Katrasii."[^Feature-9] Level designer [[Ryan Kaufman (real person)|Ryan Kaufman]] built both levels Katraasii featured in the game.[^BTS-Blog-8]
+Katraasii first appeared in the [[1998]] [[Star Wars video games|video game]] *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]*, developed by [[LucasArts]].[^MOTS-3] It was first mentioned in a promotional website for the game prior to its release as "Katrasii."[^Feature-10] Level designer [[Ryan Kaufman (real person)|Ryan Kaufman]] built both levels Katraasii featured in the game.[^BTS-Blog-9]
 
 ### Lego Star Wars
 
@@ -136,7 +142,7 @@ Katraasii first appeared in the [[1998]] [[Star Wars video games|video game]] *[
 > ―Captain Jag when defeated
 >
 
-Katraasii was first mentioned in the [[Canon|non-canon]] [[LEGO Star Wars]] [[Star Wars video games|video game]] [[Ace Assault]], released in [[January]] [[2011]] by [[The LEGO Group|the LEGO Group]]. Captain Jag flying an [[Aggressive ReConnaissance-170 starfighter - Legends|ARC-170 starfighter]] likened being defeated to the battle of Katraasii.[^AA-11] The sequel [[Ace Assault II]], released in [[November]] 2011, reused the same dialogue.[^AA2-10]
+Katraasii was first mentioned in the [[Canon|non-canon]] [[LEGO Star Wars]] [[Star Wars video games|video game]] [[Ace Assault]], released in [[January]] [[2011]] by [[The LEGO Group|the LEGO Group]]. Captain Jag flying an [[Aggressive ReConnaissance-170 starfighter - Legends|ARC-170 starfighter]] likened being defeated to the battle of Katraasii.[^AA-12] The sequel [[Ace Assault II]], released in [[November]] 2011, reused the same dialogue.[^AA2-11]
 
 ## Appearances
 
@@ -169,10 +175,11 @@ Katraasii was first mentioned in the [[Canon|non-canon]] [[LEGO Star Wars]] [[St
 [^Bloodlines-5]: *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]*
 [^NEC-6]: *[[The New Essential Chronology]]* dated the [[Battle of Cato Neimoidia - Legends|Battle of Cato Neimoidia]] to [[19 BBY - Legends|19 BBY]] and the [[First Battle of Geonosis - Legends|First Battle of Geonosis]] to [[22 ABY - Legends|22 ABY]]. The *[[The Complete Star Wars Encyclopedia]]* dated the [[Retreat at Katraasii]] to before the Battle of [[Cato Neimoidia - Legends|Cato Neimoidia]] and after the Battle of [[Geonosis - Legends|Geonosis]]. Therefore, the Retreat at Katraasii occurred by 19 ABY.
 [^TNEC-7]: According to the opening scrawl, *[[Star Wars - Jedi Knight - Mysteries of the Sith|Star Wars: Jedi Knight: Mysteries of the Sith]]* takes place five [[Standard year - Legends|standard years]] after the events of *[[Star Wars - Jedi Knight - Dark Forces II|Star Wars: Jedi Knight: Dark Forces II]]*. *[[The New Essential Chronology]]* dates the events of *Jedi Knight* to [[5 ABY - Legends|5 ABY]]. Therefore, *Mysteries of the Sith* takes place in [[10 ABY - Legends|10 ABY]].
-[^BTS-Blog-8]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)
-[^Feature-9]: [Star Wars: Jedi Knight: Mysteries of the Sith - Features](https://web.archive.org/web/20000306181944/http://www.lucasarts.com/products/sith/sith_features.htm) on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com)  ([original site](http://www.lucasarts.com/products/sith/sith_features.htm) is defunct)
-[^AA2-10]: [[Ace Assault II|*Ace Assault II*]] on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com) ([article](https://starwars.lego.com/en-us/Games/AceAssaultII/Default.aspx)) ([backup link](https://web.archive.org/web/20120525074347/https://starwars.lego.com/en-us/Games/AceAssaultII/Default.aspx))
-[^AA-11]: [[Ace Assault|*Ace Assault*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20120113001307/https://www.starwars.com/play/online-games/ace-assault1)) ([original site](https://www.starwars.com/play/online-games/ace-assault1) is defunct)
+[^40aby-8]: *[[The Essential Reader's Companion]]* dates the events of *[[Legacy of the Force - Bloodlines|Legacy of the Force: Bloodlines]]* to [[40 ABY - Legends|40 ABY]].
+[^BTS-Blog-9]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Kyle and Mara: Making Mysteries of the Sith - Part II: Zombies of the Dark Side](https://web.archive.org/web/20071013202823/https://blogs.starwars.com/RyanKaufman/4) — 's [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/RyanKaufman/4) is defunct)
+[^Feature-10]: [Star Wars: Jedi Knight: Mysteries of the Sith - Features](https://web.archive.org/web/20000306181944/http://www.lucasarts.com/products/sith/sith_features.htm) on [[LucasArts]]'s [official website](https://web.archive.org/web/20140525054538/http://www.lucasarts.com)  ([original site](http://www.lucasarts.com/products/sith/sith_features.htm) is defunct)
+[^AA2-11]: [[Ace Assault II|*Ace Assault II*]] on [[The LEGO Group|LEGO]]'s [official website](https://www.lego.com) ([article](https://starwars.lego.com/en-us/Games/AceAssaultII/Default.aspx)) ([backup link](https://web.archive.org/web/20120525074347/https://starwars.lego.com/en-us/Games/AceAssaultII/Default.aspx))
+[^AA-12]: [[Ace Assault|*Ace Assault*]] on [[StarWars.com]] ([backup link](https://web.archive.org/web/20120113001307/https://www.starwars.com/play/online-games/ace-assault1)) ([original site](https://www.starwars.com/play/online-games/ace-assault1) is defunct)
 
 In other languages
 

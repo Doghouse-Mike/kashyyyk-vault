@@ -1,8 +1,8 @@
 ---
 title: "Life Day tree"
 source: "https://starwars.fandom.com/wiki/Life_Day_tree"
-revision: 14958707
-archived: 2026-12-02
+revision: 15919557
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Trees]]"
@@ -18,6 +18,8 @@ tags:
 **Other version:** [[Life Day tree - Legends|Legends]]
 
 > [!infobox|plant] Life Day tree
+> ![YJALifeDayTree|250](https://static.wikia.nocookie.net/starwars/images/a/ac/YJALifeDayTree.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Biological classification** | |
@@ -28,7 +30,13 @@ The **Life Day tree** was a [[Wroshyr tree]] decorated with [[Life Day Orb|Life 
 
 ## Appearances
 
+- *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Life Day (episode)|Life Day]]"
+- *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Missing Life Day Feast]]"
 - [[Hyperspace Stories 4|*Hyperspace Stories* 4]] (First appearance)
+
+### Non-canon appearances
+
+- *[[LEGO Star Wars - Castaways|LEGO Star Wars: Castaways]]*
 
 ## Notes and references
 

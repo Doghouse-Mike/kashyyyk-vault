@@ -1,8 +1,8 @@
 ---
 title: "Rune"
 source: "https://starwars.fandom.com/wiki/Rune"
-revision: 14420645
-archived: 2026-12-03
+revision: 15919965
+archived: 2027-01-02
 categories:
   - "[[Category - Jedi Purge survivors]]"
   - "[[Category - Legends articles]]"

@@ -3,8 +3,8 @@ title: "September 5"
 aliases:
   - "Sep 5"
 source: "https://starwars.fandom.com/wiki/September_5"
-revision: 15665223
-archived: 2026-12-03
+revision: 15919768
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

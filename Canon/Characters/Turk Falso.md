@@ -1,8 +1,8 @@
 ---
 title: "Turk Falso"
 source: "https://starwars.fandom.com/wiki/Turk_Falso"
-revision: 15380479
-archived: 2026-12-03
+revision: 15919232
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -60,7 +60,7 @@ Ohnaka's gang found [[Count of Serenno|Count]] [[Dooku]] on [[Vanqor]], after he
 
 ### Deception and death
 
-Falso tried to double cross his [[Captain|captain]], Hondo Ohnaka, the leader of the [[Pirate|pirate]] gang on the backwater [[Planet|world]] of Florrum, to steal the spice [[Ransom|ransom]] for himself. He ordered a fellow pirate, [[Barb Mentir]], to shoot down [[Nu-class attack - transport shuttle|the ship]] carrying the spice in order to get it. His plan worked, partially, but the [[Clone trooper|clone troopers]] and Binks survived the crash, killing only the [[Clone trooper pilot|pilots]] and Kharrus. After Falso heard that there were possible survivors from Mentir, he went to acquire the spice himself along with some other pirates, traveling towards the crash site utilizing [[Starhawk speeder bike|swoop bikes]]. Falso stole the spice from the wreckage of the ship located in the [[Doshar fields]], but Binks and the surviving clones got it back after chasing Falso and his gang by riding on [[Skalder|skalders]], creatures native to Florrum.[^The-Gungan-General-4]
+Falso tried to double cross his [[Captain|captain]], Hondo Ohnaka, the leader of the [[Pirate|pirate]] gang on the backwater [[Planet|world]] of Florrum, to steal the spice [[Ransom|ransom]] for himself showing his greed. He ordered a fellow pirate, [[Barb Mentir]], to shoot down [[Nu-class attack - transport shuttle|the ship]] carrying the spice in order to get it. His plan worked, partially, but the [[Clone trooper|clone troopers]] and Binks survived the crash, killing only the [[Clone trooper pilot|pilots]] and Kharrus. After Falso heard that there were possible survivors from Mentir, he went to acquire the spice himself along with some other pirates, traveling towards the crash site utilizing [[Starhawk speeder bike|swoop bikes]]. Falso stole the spice from the wreckage of the ship located in the [[Doshar fields]], but Binks and the surviving clones got it back after chasing Falso and his gang by riding on [[Skalder|skalders]], creatures native to Florrum.[^The-Gungan-General-4]
 
 ![Falso being by Count Dooku|250](https://static.wikia.nocookie.net/starwars/images/c/cf/Falso_choked.png/revision/latest/scale-to-width-down/800)
 

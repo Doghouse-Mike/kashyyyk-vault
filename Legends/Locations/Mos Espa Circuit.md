@@ -6,8 +6,8 @@ aliases:
   - "Mos Espa Raceway"
   - "Old Mos Espa Arena Circuit"
 source: "https://starwars.fandom.com/wiki/Mos_Espa_Circuit"
-revision: 15888289
-archived: 2026-12-21
+revision: 15917756
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Podracing courses]]"

@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (180)
+## Pages in this category (181)
 
 - [[0-0-0]]
 - [[10-4TO]]
@@ -99,6 +99,7 @@ In other languages
 - [[MA-13]]
 - [[Mad Dog Gonkdo]]
 - [[MB-13A]]
+- [[Mecho-organic droid]]
 - [[MI-726]]
 - [[Mick - Legends|Mick/Legends]]
 - [[N0-AH]]

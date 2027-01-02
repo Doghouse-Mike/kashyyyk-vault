@@ -6,8 +6,8 @@ aliases:
   - "Swimwear"
   - "Togs"
 source: "https://starwars.fandom.com/wiki/Swimsuit/Legends"
-revision: 15806655
-archived: 2026-12-03
+revision: 15918165
+archived: 2027-01-02
 categories:
   - "[[Category - Aquatic clothing]]"
   - "[[Category - Legends articles]]"

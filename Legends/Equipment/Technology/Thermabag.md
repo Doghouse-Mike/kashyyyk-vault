@@ -1,8 +1,8 @@
 ---
 title: "Thermabag"
 source: "https://starwars.fandom.com/wiki/Thermabag"
-revision: 15000579
-archived: 2026-12-03
+revision: 15914778
+archived: 2027-01-02
 categories:
   - "[[Category - Heating technology]]"
   - "[[Category - Legends articles]]"
@@ -11,7 +11,7 @@ kind: "Technology"
 tags:
   - fandom/starwars
 ---
-**Thermabags** were used to carry food and keep it warm. [[Shannon Voorson]] carried a [[Bhillen|bhillen]] [[Sandwich - Legends|sandwich]] with [[Bestinnian tang-root]] in a thermabag.[^Slaying-1]
+**Thermabags** were used to carry [[Foodstuff - Legends|food]] and keep it warm. [[Shannon Voorson]] carried a [[Bhillen|bhillen]] [[Sandwich - Legends|sandwich]] with [[Bestinnian tang-root]] in a thermabag.[^Slaying-1]
 
 ## Appearances
 

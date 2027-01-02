@@ -4,8 +4,8 @@ aliases:
   - "Cad bane"
   - "Colby"
 source: "https://starwars.fandom.com/wiki/Cad_Bane"
-revision: 15893519
-archived: 2026-12-21
+revision: 15915472
+archived: 2027-01-02
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bounty hunters]]"
@@ -479,7 +479,7 @@ By [[9 ABY]],[^BOBF-Date-41] Cad Bane was still active as a bounty hunter. He wa
 
 Bane reports of his success in Freetown.
 
-Believing Vanth dead and confident the citizens of Freetown would not interfere in the conflict, Bane reported to the [[Pyke Boss|Pyke boss]], relaying his success to him. The boss assured that Fett does not have additional resources to call upon, as the Pykes [[Massacre of a Tusken Raider tribe|massacred]] Fett's [[Tusken Raider]] [[Unidentified Tusken Raider tribe|tribe]], and planted false evidence pointing to the [[Kintan Striders Gang]], unbeknownst to Fett. Bane was surprised to realize the Syndicate's ruthlessness, while the boss claimed they were just pragmatic. When the boss discussed the possibility of leaving [[Mos Espa]] unscathed with [[Mayor|mayor]] [[Mok Shaiz]], Bane told his employer that he would handle it. Shortly after, Bane confronted Fett, Fennec Shand, and [[Din Djarin]] at the ruins of the [[Garsa Fwip's Sanctuary|Sanctuary]], where he attempted to negotiate with Fett on behalf of the Pykes. Partway through negotiations, Bane revealed to Fett that the Pykes were responsible for the death of his adopted Tusken Raider tribe, angering Fett. As Shand convinced Fett to refrain from attacking Bane due to Bane's own backup in the form of Pyke snipers, Fett declared that negotiations were over. Bane smiled, and left to inform his employers.[^In-the-Name-of-Honor-4]
+Believing Vanth dead and confident the citizens of Freetown would not interfere in the conflict, Bane reported to the [[Pyke Boss|Pyke boss]], relaying his success to him. The boss assured that Fett does not have additional resources to call upon, as the Pykes [[Tusken massacre|massacred]] Fett's [[Tusken Raider]] [[Unidentified Tusken Raider tribe|tribe]], and planted false evidence pointing to the [[Kintan Striders Gang]], unbeknownst to Fett. Bane was surprised to realize the Syndicate's ruthlessness, while the boss claimed they were just pragmatic. When the boss discussed the possibility of leaving [[Mos Espa]] unscathed with [[Mayor|mayor]] [[Mok Shaiz]], Bane told his employer that he would handle it. Shortly after, Bane confronted Fett, Fennec Shand, and [[Din Djarin]] at the ruins of the [[Garsa Fwip's Sanctuary|Sanctuary]], where he attempted to negotiate with Fett on behalf of the Pykes. Partway through negotiations, Bane revealed to Fett that the Pykes were responsible for the death of his adopted Tusken Raider tribe, angering Fett. As Shand convinced Fett to refrain from attacking Bane due to Bane's own backup in the form of Pyke snipers, Fett declared that negotiations were over. Bane smiled, and left to inform his employers.[^In-the-Name-of-Honor-4]
 
 ![Bane's death at the hands of Boba Fett in the streets of Mos Espa.|280](https://static.wikia.nocookie.net/starwars/images/1/1e/CadBanesDemise-BoBFCh7.png/revision/latest/scale-to-width-down/800)
 

@@ -1,8 +1,8 @@
 ---
 title: "Ceriun"
 source: "https://starwars.fandom.com/wiki/Ceriun"
-revision: 15106866
-archived: 2026-12-02
+revision: 15919000
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square Q-6]]"
@@ -51,7 +51,7 @@ tags:
 
 - ![StarWarsTales-Icon|72](https://static.wikia.nocookie.net/starwars/images/a/ab/StarWarsTales-Icon.png/revision/latest/scale-to-width-down/800)
 
-   "[[All for You]]" — [[Star Wars Tales 17|*Star Wars Tales* 17]]
+   "[[All for You]]" — [[Star Wars Tales 17|*Star Wars Tales* 17]] (First appearance)
 
 ## Sources
 

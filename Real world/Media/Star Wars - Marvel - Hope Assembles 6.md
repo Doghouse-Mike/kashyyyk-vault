@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 6"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 6"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_6"
-revision: 15908571
-archived: 2026-12-25
+revision: 15915195
+archived: 2027-01-02
 categories:
   - "[[Category - Future comics]]"
   - "[[Category - Non-canon media]]"

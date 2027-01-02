@@ -1,8 +1,8 @@
 ---
 title: "The High Republic Adventures (2021) 9"
 source: "https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_9"
-revision: 15420780
-archived: 2026-12-03
+revision: 15919977
+archived: 2027-01-02
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -160,7 +160,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Bone]] - [[Casino]] - [[Castle]] - [[Clothing]]   - [[Goggles]]   - [[Hat]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[Death]] (Mentioned only) - [[Desertion\|Defection]] (Mentioned only) - [[Dismemberment]] (In flashback(s)) - [[Entry ramp]] - [[Eye]] - [[Foodstuff]] (In flashback(s))   - [[Milk]] (In flashback(s)) - [[The Force]]   - [[Force power]] (In flashback(s))     - [[Telekinesis]] (In flashback(s))   - [[Force-sensitive]] - [[Forest]] - [[Galaxy]]   - [[The galaxy]] - [[Hair]] - [[Hunting]] (Mentioned only) (In flashback(s)) - [[Jedi temple]] - [[Jedi training (2)\|Jedi training]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]]   - "[[May the Force be with you]]" - [[Lethorn]] - [[Library]] - [[Museum]] - [[Planet]] - [[Plant]]   - [[Tree]] - [[Squadron]] (Mentioned only) - [[Star]] (Mentioned only) - [[Time]]   - [[Standard century]]   - [[Standard day]]   - [[Standard year]] - [[Valon]] - [[Water]] - [[Youngling]] (In flashback(s)) |
+| - [[Bone]] - [[Casino]] - [[Castle]] - [[Clothing]]   - [[Goggles]]   - [[Hat]]   - [[Robe]]     - [[Jedi apparel\|Jedi robes]] - [[Death]] (Mentioned only) - [[Desertion\|Defection]] (Mentioned only) - [[Dismemberment]] (In flashback(s)) - [[Entry ramp]] - [[Eye]] - [[Foodstuff]] (In flashback(s))   - [[Milk]] (In flashback(s)) - [[The Force]]   - [[Force power]] (In flashback(s))     - [[Telekinesis]] (In flashback(s))   - [[Force-sensitive]] - [[Forest]] - [[Galaxy]]   - [[The galaxy]] - [[Hair]] - [[Hunting]] (Mentioned only) (In flashback(s)) - [[Jedi temple]] - [[Jedi training (2)\|Jedi training]] (Mentioned only) - [[Language]]   - [[Galactic Basic Standard]]   - "[[May the Force be with you]]" - [[Lethorn]] - [[Library]] - [[Museum]] - [[Orphanage]] (Mentioned only) - [[Planet]] - [[Plant]]   - [[Tree]] - [[Squadron]] (Mentioned only) - [[Star]] (Mentioned only) - [[Time]]   - [[Standard century]]   - [[Standard day]]   - [[Standard year]] - [[Valon]] - [[Water]] - [[Youngling]] (In flashback(s)) |
 | --- |
 
 ## Sources

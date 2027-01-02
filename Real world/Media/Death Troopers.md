@@ -4,8 +4,8 @@ aliases:
   - "Deathtroopers"
   - "Star Wars: Death Troopers"
 source: "https://starwars.fandom.com/wiki/Death_Troopers"
-revision: 15734495
-archived: 2026-12-02
+revision: 15919207
+archived: 2027-01-02
 categories:
   - "[[Category - 2009 releases]]"
   - "[[Category - Legends media]]"

@@ -3,8 +3,8 @@ title: "Imperialis"
 aliases:
   - "Emperor's pleasure craft"
 source: "https://starwars.fandom.com/wiki/Imperialis"
-revision: 15904342
-archived: 2026-12-21
+revision: 15914631
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captured starships]]"
@@ -123,7 +123,7 @@ Despite the loss of the *Imperialis*, each of the Emperor's [[Observatory|Observ
 
 ## Behind the scenes
 
-The *Imperialis* first appeared in the [[2015]] [[Marvel Comics]] series [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The starship was created by [[Charles Soule]], drawn by [[Alex Maleev]], and colored by [[Paul Mounts]].[^Lando-2-3]
+The *Imperialis* first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-1-5] on [[July 8]], [[2015]].[^Marvel-13] It was later identified in the [[Lando 2|second issue]] of the same comic series, which was also written by Soule, illustrated by Maleev, and published by Marvel Comics on [[August 12]], 2015.[^Marvel-2-14]
 
 ## Appearances
 
@@ -171,6 +171,8 @@ The *Imperialis* first appeared in the [[2015]] [[Marvel Comics]] series [[Star 
 [^Date-10]: [[Gallius Rax]]'s prelude and epilogue chapters in *[[Aftermath - Life Debt|Aftermath: Life Debt]]* are set three decades before the [[Battle of Jakku]], which takes place in [[5 ABY]].
 [^Life-Debt-11]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
 [^Life-Debt-Date-12]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Aftermath - Life Debt|Aftermath: Life Debt]]* to [[5 ABY]].
+[^Marvel-13]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
+[^Marvel-2-14]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

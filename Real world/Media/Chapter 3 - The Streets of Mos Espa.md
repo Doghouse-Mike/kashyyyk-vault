@@ -5,8 +5,8 @@ aliases:
   - "The Streets of Mos Eisley"
   - "The Streets of Mos Espa"
 source: "https://starwars.fandom.com/wiki/Chapter_3:_The_Streets_of_Mos_Espa"
-revision: 15913818
-archived: 2026-12-31
+revision: 15915481
+archived: 2027-01-02
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -172,7 +172,7 @@ Droid models
 
 Events
 
-| - [[Massacre of a Tusken Raider tribe]] (First mentioned) (In flashback(s)) - [[New Republic Era]]   - [[Ambush outside of the Sanctuary]] (Mentioned only)   - [[Assassination attempt on Boba Fett]] (First appearance)   - [[Attack on Jabba's Palace (Boba Fett)\|Attack on Jabba's Palace]] (Indirect mention only)   - [[Chase through Mos Espa]] (First appearance)   - [[War against the Pykes]] (First mentioned) - [[Republic Era]] (In flashback(s)) - [[Rescue of Han Solo]] (Mentioned only) (First identified as Sail barge disaster) |
+| - [[Tusken massacre]] (First mentioned) (In flashback(s)) - [[New Republic Era]]   - [[Ambush outside of the Sanctuary]] (Mentioned only)   - [[Assassination attempt on Boba Fett]] (First appearance)   - [[Attack on Jabba's Palace (Boba Fett)\|Attack on Jabba's Palace]] (Indirect mention only)   - [[Chase through Mos Espa]] (First appearance)   - [[War against the Pykes]] (First mentioned) - [[Republic Era]] (In flashback(s)) - [[Rescue of Han Solo]] (Mentioned only) (First identified as Sail barge disaster) |
 | --- |
 
 Locations

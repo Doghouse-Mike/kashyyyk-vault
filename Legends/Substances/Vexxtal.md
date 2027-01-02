@@ -1,8 +1,8 @@
 ---
 title: "Vexxtal"
 source: "https://starwars.fandom.com/wiki/Vexxtal"
-revision: 15892522
-archived: 2026-12-21
+revision: 15915377
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber crystals]]"
@@ -21,11 +21,11 @@ tags:
 > | **Usage and history** | |
 > | Use(s) | Lightsaber [[Crystal - Legends\|crystal]][^TFU-1] |
 
-**Vexxtal crystals** were a type of [[Lightsaber crystal - Legends|lightsaber crystal]] of unknown origin that were generally utilized only by [[Dark side of the Force - Legends|dark side]] [[The Force - Legends|Force]] users. When installed in a [[Lightsaber - Legends|lightsaber]], a Vexxtal crystal left a corrupting aura on individuals wounded by its blade.[^TFU-1]
+**Vexxtal crystals** were a type of [[Lightsaber crystal - Legends|lightsaber crystal]] of unknown origin that were generally found in lightsabers used by [[Dark side of the Force - Legends|dark side]] [[The Force - Legends|Force]] users. Individuals wounded by a lightsaber containing a Vexxtal crystal were left with a corrupting aura.[^TFU-1]
 
 ## Behind the scenes
 
-The Vexxtal crystal first appeared in the [[2008]] video game *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* as an unlockable [[Crystal - Legends|power crystal]][^TFU-1] found inside a [[Jedi - Legends|Jedi]] [[Holocron - Legends|holocron]] on [[Felucia - Legends|Imperial Felucia]]. When equipped, the crystal gives lightsaber strikes a chance to corrupt opponents with a damaging aura. In a [[2008]] interview with [Kotaku](https://en.wikipedia.org/wiki/Kotaku), project lead [[W. Haden Blackman]] indicated that the Vexxtal crystal's effect was all that remained of "Force Plague," a [[Force power - Legends|Force power]] cut from the final version of the game.[^2]
+Vexxtal first appeared in the [[2008]] video game *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]* as an unlockable [[Crystal - Legends|Power Crystal]] obtained from a [[Holocron - Legends|holocron]] on [[Felucia - Legends|Imperial Felucia]].[^TFU-1] When equipped, the crystal gave lightsaber attacks a chance to corrupt opponents with a damaging aura.
 
 ## Appearances
 
@@ -34,4 +34,3 @@ The Vexxtal crystal first appeared in the [[2008]] video game *[[Star Wars - The
 ## Notes and references
 
 [^TFU-1]: *[[Star Wars - The Force Unleashed|Star Wars: The Force Unleashed]]*
-[^2]: [A Talk with LucasArts: On Plagues, Reviews and Internal Development](http://kotaku.com) by Brian Crecente on [*Kotaku*](https://en.wikipedia.org/wiki/Kotaku) ([[October 3]], [[2008]]) ([backup link](https://web.archive.org/web/20081004232749/http://kotaku.com))

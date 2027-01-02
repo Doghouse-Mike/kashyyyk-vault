@@ -4,8 +4,8 @@ aliases:
   - "Incom T-65 X-Wing Starfighter"
   - "New Republic X-wing"
 source: "https://starwars.fandom.com/wiki/T-65_X-wing_starfighter"
-revision: 15820267
-archived: 2026-12-03
+revision: 15917724
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starship classes of the Alliance to Restore the Republic]]"
@@ -60,8 +60,7 @@ The **T-65 X-wing starfighter** or **T-65 X-wing** was a line of [[Starfighter|s
 
 ## Sources
 
-
-   [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct) (First identified as T-65 X-wing starfighter)
+- [X-wing starfighter](https://web.archive.org/web/20140106231920/http://starwars.com/explore/encyclopedia/technology/xwing) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/xwing) is defunct) (First identified as T-65 X-wing starfighter)
 
 - [[Star Wars Helmet Collection 4|*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)]]
 
@@ -111,4 +110,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/X-%E1%83%A4%E1%83%A0%E1%83%97%E1%83%94%E1%83%91%E1%83%98%E1%83%90%E1%83%9C%E1%83%98_%E1%83%95%E1%83%90%E1%83%A0%E1%83%A1%E1%83%99%E1%83%95%E1%83%9A%E1%83%90%E1%83%95%E1%83%A3%E1%83%A0%E1%83%98_%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%9C%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98_T-65)
 
 - Related categories:
-- T-65 X-wing starfighters
+- [[Category - T-65 X-wing starfighters|T-65 X-wing starfighters]]

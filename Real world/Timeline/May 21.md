@@ -1,8 +1,8 @@
 ---
 title: "May 21"
 source: "https://starwars.fandom.com/wiki/May_21"
-revision: 14719451
-archived: 2026-12-02
+revision: 15915612
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - 2008 – [[Star Wars - Clone Wars Cine-Manga|*Star Wars: Clone Wars* Cine-Manga]] published.
 - [[2010]] – 30th anniversary of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]].
 - [[2014]] – [[Darth Maul — Son of Dathomir 1|*Darth Maul — Son of Dathomir* 1]] published.
+- [[2016]] – [[LEGO Star Wars 12|*LEGO Star Wars* 12]] published.[^LSW12-1]
 - [[2019]] – *[[Vader Immortal – Episode I]]* released.
 - [[2020]] – "[[Battle of Hoth (episode)|Battle of Hoth]]" premieres on YouTube, commemmorating the 40th anniversary of [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]].
 - [[2021]] – "[[Cornered]]" airs on [[Disney+]].
@@ -33,6 +34,10 @@ tags:
 - [[2025]] – [[Legacy of Vader 4|*Legacy of Vader* 4]] published.
 - 2025 – [[The High Republic – Fear of the Jedi 4|*The High Republic – Fear of the Jedi* 4]] published.
 - 2025 – [[The High Republic Adventures (2023) 18|*The High Republic Adventures* (2023) 18]] published.
+
+## Notes and references
+
+[^LSW12-1]: [LEGO Star Wars Magazin 12](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-12) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-12))
 
 ## External links
 

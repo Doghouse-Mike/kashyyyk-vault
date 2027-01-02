@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3,549)
+## Pages in this category (3,550)
 
 - [['Muse'|"Muse"]]
 - [['Quickdraw'|"Quickdraw"]]
@@ -1033,4 +1033,4 @@ In other languages
 - [[Greyamina Tiss]]
 - [[Gria Cappo]]
 
-*…and 2,549 more — see this note's backlinks.*
+*…and 2,550 more — see this note's backlinks.*

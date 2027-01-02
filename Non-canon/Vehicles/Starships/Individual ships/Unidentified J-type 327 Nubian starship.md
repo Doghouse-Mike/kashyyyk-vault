@@ -1,8 +1,8 @@
 ---
 title: "Unidentified J-type 327 Nubian starship"
 source: "https://starwars.fandom.com/wiki/Unidentified_J-type_327_Nubian_starship"
-revision: 15687263
-archived: 2026-12-03
+revision: 15919677
+archived: 2027-01-02
 categories:
   - "[[Category - J-type 327 Nubian starships]]"
   - "[[Category - Non-canon articles]]"
@@ -84,7 +84,7 @@ The ship first appeared in "[[The Duel (short film)|The Duel]]," a non-[[Canon|c
 ## Notes and references
 
 [^CGW2-1]: [スター・ウォーズ：ビジョンズ『The Duel』メイキング［後篇］黒澤映画と『スター・ウォーズ』への尊敬と共に、全力で遊んだ](https://cgworld.jp/special-feature/202202-duel2.html) ([Japanese](https://en.wikipedia.org/wiki/Japanese_language)) on [CGWORLD.jp](https://cgworld.jp) ([[April 12]], [[2022]]): "画面左端の山肌に、Jタイプ327ヌビアン・スターシップが刺さっている" ([backup link](https://web.archive.org/web/20250219130559/https://cgworld.jp/special-feature/202202-duel2.html))
-[^Complete-2]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]* — Based on corresponding data for [[J-type 327 Nubian royal starship|J-type 327 Nubian royal starships]]
+[^Complete-2]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* — Based on corresponding data for [[J-type 327 Nubian royal starship|J-type 327 Nubian royal starships]]
 [^Ronin-3]: *[[Ronin - A Visions Novel|Ronin: A Visions Novel]]*
 [^The-Duel-4]: ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Visions|Star Wars: Visions]]* — "[[The Duel (short film)|The Duel]]"
 [^Date-5]: [Stunning New *Star Wars: Visions* Trailer Debuts](https://www.starwars.com/news/star-wars-visions-trailer-and-cast) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210817142848/https://www.starwars.com/news/star-wars-visions-trailer-and-cast))

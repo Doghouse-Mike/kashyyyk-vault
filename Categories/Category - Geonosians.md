@@ -29,7 +29,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (45)
 
 - [[Acklay Chopper]]
 - [[Arkik Von]]
@@ -75,3 +75,4 @@ In other languages
 - [[Unidentified Geonosian spy]]
 - [[Unidentified Geonosian spy - Legends|Unidentified Geonosian spy/Legends]]
 - [[Unidentified Geonosian warrior]]
+- [[Unidentified Geonosian warrior (Raxus Prime)]]

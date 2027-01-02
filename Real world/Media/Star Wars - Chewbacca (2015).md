@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Chewbacca (2015)"
   - "Star Wars: Chewbacca (Marvel)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Chewbacca_(2015)"
-revision: 15379826
-archived: 2026-12-03
+revision: 15919714
+archived: 2027-01-02
 categories:
   - "[[Category - Canon comic miniseries]]"
   - "[[Category - Canon media]]"
@@ -103,4 +103,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Chewbacca_(Marvel%29)
 
 - Related categories:
-- Star Wars: Chewbacca (2015) issues
+- [[Category - Star Wars - Chewbacca (2015) issues|Star Wars: Chewbacca (2015) issues]]

@@ -1,8 +1,8 @@
 ---
 title: "Nath Goordian"
 source: "https://starwars.fandom.com/wiki/Nath_Goordian"
-revision: 13948083
-archived: 2026-12-02
+revision: 15919921
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Planetary cultural groups]]"

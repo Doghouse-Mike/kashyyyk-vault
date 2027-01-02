@@ -3,12 +3,13 @@ title: "Mole"
 aliases:
   - "The Mole"
 source: "https://starwars.fandom.com/wiki/Mole"
-revision: 15810856
-archived: 2026-12-02
+revision: 15914480
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic members]]"
   - "[[Category - Imperial defectors]]"
   - "[[Category - Individuals of unspecified species]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
   - "[[Category - Spies]]"
@@ -18,12 +19,15 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|character] Mole
+> ![Mole CSW-TEA-9|250](https://static.wikia.nocookie.net/starwars/images/7/7d/Mole_CSW-TEA-9.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Descriptive information** | |
 > | Gender | [[Gender - Legends\|Male]] |
+> | Pronouns | He/him[^ota-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
+> | Affiliation(s) | • [[Galactic Empire - Legends\|Galactic Empire]] (foremerly)[^ota-1]<br>• [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] |
 
 **Mole** was a renegade [[Galactic Empire - Legends|Imperial]] [[Spy - Legends|spy]] who tried to defect to the [[Alliance to Restore the Republic - Legends|Rebel Alliance]] after escaping from [[Dark Lord of the Sith - Legends|Dark]] [[Lord - Legends|Lord]] of the [[Sith - Legends|Sith]] [[Anakin Skywalker - Legends|Darth Vader's]] clutches. He was then sought after by the [[Bounty hunter - Legends|bounty hunter]] [[Boba Fett - Legends|Boba Fett]] on a [[Bounty - Legends|bounty]].
 
@@ -54,3 +58,5 @@ Mole eventually retreated to the world of [[Ota]]. He was then found by Boba Fet
 In other languages
 
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Mole)
+
+[^ota-1]: *[[The Frozen World of Ota]]*

@@ -22,12 +22,13 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (80)
+## Pages in this category (81)
 
 - [[Acceleration compensator]]
 - [[Acceleration compensator - Legends|Acceleration compensator/Legends]]
 - [[Acceleration couch]]
 - [[Acceleration couch - Legends|Acceleration couch/Legends]]
+- [[AL-DR8 grav-binders]]
 - [[Antigrav]]
 - [[Antigrav - Legends|Antigrav/Legends]]
 - [[Artificial gravity]]

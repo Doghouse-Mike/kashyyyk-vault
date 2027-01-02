@@ -3,8 +3,8 @@ title: "Commission for the Protection of the Republic"
 aliases:
   - "COMPOR"
 source: "https://starwars.fandom.com/wiki/Commission_for_the_Protection_of_the_Republic"
-revision: 15914040
-archived: 2026-12-31
+revision: 15919673
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Republic organizations]]"
@@ -64,6 +64,11 @@ The [[Galactic Republic]]'s [[Republic Era|final years]] were marked by the [[Se
 Over [[Time|time]], COMPOR grew in membership and influence as the civil war spread throughout [[The galaxy|the galaxy]], becoming associated with high-ranking [[Officer|officers]] and [[Politics|politicians]] such as [[Admiral]] [[Wilhuff Tarkin]] and [[Senator]] [[Orn Free Taa]], respectively, as well as [[Supreme Chancellor]] [[Darth Sidious|Sheev Palpatine]].[^Propaganda-1]
 
 ### Not a republic preserved, but transformed
+
+> "*How successful COMPOR actually was in achieving its aims is difficult to ascertain, given that the Clone Wars were a largely rigged contest to begin with, though there are signs of its impact within the surviving records of the Population Observation program. Regardless, they did invest significant amounts of credits and effort in publicly supporting Palpatine as supreme chancellor, which probably helped him in his overall aims. That alone should be reason to treat COMPOR's activities with a degree of suspicion.*"
+>
+> ―[[Beaumont Kin]], *[[The Rise and Fall of the Galactic Empire]]*
+>
 
 During the Clone Wars, the [[Unidentified director of COMPOR|Director of COMPOR]] was one of several Republic officials, such as [[Lieutenant Commander]] [[Orson Callan Krennic]] and the [[Unidentified chief of naval intelligence|chief of naval intelligence]], who attended a meeting held by the [[Strategic Advisory Cell]] in the [[Imperial Inspectorate HQ|Republic Center for Military Operations]]—a [[Republic Military|military]] complex located on the galactic [[Capital|capital]] [[Planet|world]] of [[Coruscant]]—prior to the first anniversary of the [[First Battle of Geonosis]]. Together, they discussed the [[Project Stardust|clandestine plan]] to create a [[Death Star|mobile battle station]].[^Catalyst-2]
 

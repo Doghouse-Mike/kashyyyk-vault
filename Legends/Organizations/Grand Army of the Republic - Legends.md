@@ -13,8 +13,8 @@ aliases:
   - "Republic Grand Army"
   - "Republic's Grand Army"
 source: "https://starwars.fandom.com/wiki/Grand_Army_of_the_Republic/Legends"
-revision: 15912321
-archived: 2026-12-29
+revision: 15915036
+archived: 2027-01-02
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Legends articles]]"
@@ -74,7 +74,7 @@ At the beginning of the [[Palpatine - Legends|Palpatine]] administration ([[32 B
 
 More and more often, the [[Jedi - Legends|Jedi]] were called upon to act as negotiators. But as crises piled upon each other, some within the Order began to sense a coming darkness, which their numbers alone would not be sufficient to fight. The creation of a clone army was secretly ordered by [[Jedi Master - Legends|Jedi Master]] [[Sifo-Dyas - Legends|Sifo-Dyas]] without the knowledge or approval of his comrades, in response to the growing shadow in the Force.[^LOE-6] Sifo-Dyas had been manipulated and deceived into placing the order by Sith Lord [[Darth Plagueis - Legends|Darth Plagueis]], in his guise as Hego Damask, who used his own wealth and that of the [[InterGalactic Banking Clan - Legends|Banking Clan]] to fund the army. Plagueis believed the Kaminoans would only accept the order if it came from a Jedi due to the Kaminoans' interest in them.[^Star-Wars-Darth-Plagueis-2]
 
-Not too long after Plagueis was betrayed and murdered by his [[Sith apprentice - Legends|apprentice]] [[Palpatine - Legends|Darth Sidious]], who became the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], Sidious had his apprentice [[Dooku - Legends|Darth Tyranus]], the latter being the former Jedi Master Count Dooku, betray and orchestrate the death of Sifo-Dyas, and the two then took over the project. Sifo-Dyas had an [[Inhibitor chip - Legends|inhibitor chip]] he wanted instilled in each Clone, which was to be a safeguard against rogue Jedi's. However, Tyranus and Sidious reprogrammed the chips to brainwash the Clones into murdering the Jedi, in order for the [[Grand Plan - Legends|Sith to reclaim control of the galaxy]]. Posing as a Jedi, Tyranus presented the Kaminoans the chip and deceived them into believing Sifo-Dyas's intention.
+Not too long after Plagueis was betrayed and murdered by his [[Sith apprentice - Legends|apprentice]] [[Palpatine - Legends|Darth Sidious]], who became the [[Dark Lord of the Sith - Legends|Dark Lord of the Sith]], Sidious had his apprentice [[Dooku - Legends|Darth Tyranus]], the latter being the former Jedi Master Count Dooku, betray and orchestrate the death of Sifo-Dyas, and the two then took over the project. Sifo-Dyas had an [[Inhibitor chip - Legends|inhibitor chip]] he wanted instilled in each Clone, which was to be a safeguard against rogue Jedi. However, Tyranus and Sidious reprogrammed the chips to brainwash the Clones into murdering the Jedi, in order for the [[Grand Plan - Legends|Sith to reclaim control of the galaxy]]. Posing as a Jedi, Tyranus presented the Kaminoans the chip and deceived them into believing Sifo-Dyas's intention.
 
 The GAR's first engagement would be at the [[First Battle of Geonosis - Legends|Battle of Geonosis]],[^AOTC-1] where it successfully routed an unsuspecting droid army. However, this merely started off the much larger [[Clone Wars - Legends|Clone Wars]], in which the army took heavy losses.
 

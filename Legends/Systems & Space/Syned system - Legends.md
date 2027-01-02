@@ -3,8 +3,8 @@ title: "Syned system/Legends"
 aliases:
   - "Syned system/Legends"
 source: "https://starwars.fandom.com/wiki/Syned_system/Legends"
-revision: 15119761
-archived: 2026-12-03
+revision: 15919484
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"
@@ -59,6 +59,7 @@ The **Syned system** was a [[Star system - Legends|star system]] located within 
 ## Sources
 
 - *[[The Essential Atlas]]*
+- [[The Knight Errant Gazetteer|*Essential Atlas* Extra: The *Knight Errant* Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references

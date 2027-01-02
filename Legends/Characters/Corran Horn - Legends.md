@@ -21,8 +21,8 @@ aliases:
   - "Silverblade"
   - "The-Slayer-of-Shedao-Shai"
 source: "https://starwars.fandom.com/wiki/Corran_Horn/Legends"
-revision: 15824064
-archived: 2026-12-02
+revision: 15919885
+archived: 2027-01-02
 categories:
   - "[[Category - Antilles's Rogues]]"
   - "[[Category - Authors]]"
@@ -1372,7 +1372,7 @@ The character of Corran Horn was created by author [[Michael A. Stackpole]] as o
 
 Horn has also appeared, though in a less featured role, in every novel by [[Aaron Allston]], the author who succeeded Stackpole in writing the *X-wing* series, with the exception of *[[X-Wing - Starfighters of Adumar|X-Wing: Starfighters of Adumar]]*, in which he was only mentioned.[^Betrayal-55][^Wraith-Squadron-23][^Iron-Fist-25][^Solo-Command-24][^Rebel-Dream-47][^Rebel-Stand-49][^Exile-56][^Fury-12][^Starfighters-of-Adumar-72]
 
-In *[[I, Jedi]]*, Horn became the first and only character to narrate an entire *[[Star Wars]]* novel in the first person, until the [[2015]] novel *[[Heir to the Jedi]]*, in which [[Luke Skywalker - Legends|Luke Skywalker]] narrated his own adventures. [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]], presented as an in-universe document, has [[Retroactive continuity|retconned]] *I, Jedi* into itself having the status of an in-universe document by including selections from the novel.[^The-Essential-Guide-to-the-Force-33]
+In the [[1998]] book *[[I, Jedi]]*, Horn became the first character to narrate an entire *[[Star Wars]]* novel in the first person, a technique that would not appear again until *[[Heir to the Jedi]]* in [[2015]], in which [[Luke Skywalker - Legends|Luke Skywalker]] narrates his own adventures. [[Jedi vs. Sith - The Essential Guide to the Force (real-life book)|*Jedi vs. Sith: The Essential Guide to the Force*]], presented as an in-universe document, has [[Retroactive continuity|retconned]] *I, Jedi* into itself having the status of an in-universe document by including selections from the novel.[^The-Essential-Guide-to-the-Force-33]
 
 In *[[Star Wars - X-Wing Rogue Squadron - Family Ties|Star Wars: X-Wing Rogue Squadron: Family Ties]]*, Horn's hair is colored [[Color - Legends|black]] and his eyes are colored [[Color - Legends|blue]], both in conflict with his canonical hair and eye colors of [[Color - Legends|brown]] and green, respectively.[^Rogue-Squadron-1][^Family-Ties-15]
 

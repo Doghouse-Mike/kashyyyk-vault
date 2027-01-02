@@ -1,8 +1,8 @@
 ---
 title: "Enigma (research vessel)"
 source: "https://starwars.fandom.com/wiki/Enigma_(research_vessel)"
-revision: 15899740
-archived: 2026-12-21
+revision: 15919793
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Research vessels]]"
@@ -35,9 +35,11 @@ Around 3622 BBY,[^Date-3] the [[Alliance Commander]] and [[Tau Idair]] [[Mission
 
 Some time later, a group of forces explored the *Enigma* to investigate its secrets. They explored the abandoned sections of the ship and faced the threats left behind by Darth Nul.[^Operation-5]
 
+Following the [[Attack on Odessen]], the ship had become the new headquarters of the [[Eternal Alliance]].[^Last-Place-You-Look-6]
+
 ## Behind the scenes
 
-The *Enigma* first appeared in Game Update 7.8.1: *Master's Enigma*, released on [[March 10]], [[2026]], as part of *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*,[^Master-s-Enigma-6] the eighth digital expansion to the [massively multiplayer online role-playing game](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.[^Announcement-7]
+The *Enigma* first appeared in Game Update 7.8.1: *Master's Enigma*, released on [[March 10]], [[2026]], as part of *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*,[^Master-s-Enigma-7] the eighth digital expansion to the [massively multiplayer online role-playing game](https://en.wikipedia.org/wiki/Massively_multiplayer_online_role-playing_game) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*.[^Announcement-8]
 
 ## Appearances
 
@@ -54,8 +56,9 @@ The *Enigma* first appeared in Game Update 7.8.1: *Master's Enigma*, released on
 
 [^Codex-1]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Codex: "The Enigma"
 [^Galaxy-in-Chaos-2]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on **The Enigma**
-[^Date-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.8.1: Master's Enigma, released in [[2026]], take place around [[3621 BBY]]. However, main story events take place around [[3622 BBY]] per additional reasoning here.
+[^Date-3]: According to ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [When does Secrets of the Enclave take place?](https://www.swtor.com/community/showthread.php?t=992539#edit9937284) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20200628042634/https://www.swtor.com/community/showthread.php?t=992539#edit9937284)), content released in [[2021]] is set in [[3626 BBY]], and "events taking place in updates released in the same year IRL are generally meant to take place in the same year in-universe." Therefore, the events of Game Update 7.8.1: Master's Enigma, released in [[2026]], with main story events taking place around [[3622 BBY]] per additional reasoning here.
 [^The-Master-s-Enigma-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Master's Enigma" on The ***Enigma***
 [^Operation-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 8.0: Masters of the Force Revealed](https://www.swtor.com/info/news/article/20260813) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20260813180641/https://www.swtor.com/info/news/article/20260813))
-[^Master-s-Enigma-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 7.8.1 "Master's Enigma is live!"](https://www.swtor.com/info/news/%5Bnews-category%5D/20260310-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20260310162607/https://www.swtor.com/info/news/%5Bnews-category%5D/20260310-0))
-[^Announcement-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Announcing Legacy of the Sith, the next expansion for Star Wars: The Old Republic](https://www.swtor.com/info/news/article/20210701) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220314021240/https://www.swtor.com/info/news/article/20210701))
+[^Last-Place-You-Look-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Last Place You Look" on Odessen
+[^Master-s-Enigma-7]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Game Update 7.8.1 "Master's Enigma is live!"](https://www.swtor.com/info/news/%5Bnews-category%5D/20260310-0) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20260310162607/https://www.swtor.com/info/news/%5Bnews-category%5D/20260310-0))
+[^Announcement-8]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) [Announcing Legacy of the Sith, the next expansion for Star Wars: The Old Republic](https://www.swtor.com/info/news/article/20210701) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([backup link](https://web.archive.org/web/20220314021240/https://www.swtor.com/info/news/article/20210701))

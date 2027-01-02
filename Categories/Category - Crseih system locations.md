@@ -18,6 +18,6 @@ tags:
 ## Pages in this category (4)
 
 - [[Accretion Disco]]
-- [[Crseih]]
 - [[Crseih Black Hole]]
 - [[Crseih black hole (2)|Crseih black hole]]
+- [[Crystal Star]]

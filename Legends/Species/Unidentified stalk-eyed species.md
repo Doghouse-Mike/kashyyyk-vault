@@ -5,8 +5,8 @@ aliases:
   - "Stalk-eyed alien"
   - "Stalk-eyed species"
 source: "https://starwars.fandom.com/wiki/Unidentified_stalk-eyed_species"
-revision: 15777240
-archived: 2026-12-03
+revision: 15916391
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species]]"

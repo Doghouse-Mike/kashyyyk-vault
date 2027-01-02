@@ -3,8 +3,8 @@ title: "September 17"
 aliases:
   - "Sep 17"
 source: "https://starwars.fandom.com/wiki/September_17"
-revision: 15901195
-archived: 2026-12-21
+revision: 15915617
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -23,6 +23,7 @@ tags:
 - [[2010]] – "[[Clone Cadets]]" and "[[ARC Troopers (episode)|ARC Troopers]]" air on [[Cartoon Network]].
 - [[2011]] – [[Star Wars - The Jedi Path|*The Jedi Path: A Manual for Students of the Force*]] trade edition published.
 - [[2015]] – *[[Sutā Wōzu No Norimono 100]]* published.
+- [[2016]] – [[LEGO Star Wars 16|*LEGO Star Wars* 16]] published.[^LSW16-5]
 - [[2019]] – *[[Star Wars Galaxy of Adventures - Heroes & Villains|Star Wars Galaxy of Adventures: Heroes & Villains]]* published.
 - 2019 – [[Star Wars Galaxy of Adventures (book)|*Star Wars Galaxy of Adventures* chapter book]] published.
 - [[2024]] – [[Star Wars - Thrawn - Alliances (trade paperback)|*Star Wars: Thrawn: Alliances* trade paperback]] published.
@@ -35,6 +36,7 @@ tags:
 [^Charles-Martinet-year-2]: Charles Martinet ([@CharlesMartinet](https://twitter.com/CharlesMartinet)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesMartinet/status/1309426909621649408)) ([backup link](https://web.archive.org/web/20200925095356/https://twitter.com/CharlesMartinet/status/1309426909621649408))
 [^Charles-Martinet-day-3]: Charles Martinet ([@CharlesMartinet](https://twitter.com/CharlesMartinet)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesMartinet/status/1306890610910154759)) ([backup link](https://web.archive.org/web/20200918093951/https://twitter.com/CharlesMartinet/status/1306890610910154759))
 [^Dark-Horse-4]: [Dark Horse Comics: *The Fall of the Sith Empire* #4](https://www.darkhorse.com/Comics/95-302/Star-Wars-Tales-of-the-Jedi---The-Fall-of-the-Sith-Empire-4-of-5) on [[Dark Horse Comics]]' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20220102113038/https://www.darkhorse.com/Comics/95-302/Star-Wars-Tales-of-the-Jedi---The-Fall-of-the-Sith-Empire-4-of-5))
+[^LSW16-5]: [LEGO Star Wars Magazin 16](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-16) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-16))
 
 ## External links
 

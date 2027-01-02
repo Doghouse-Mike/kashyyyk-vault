@@ -1,8 +1,8 @@
 ---
 title: "Timeline of canon media"
 source: "https://starwars.fandom.com/wiki/Timeline_of_canon_media"
-revision: 15909919
-archived: 2026-12-27
+revision: 15919788
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Media timelines]]"
@@ -2303,6 +2303,7 @@ Canon media that is not listed on the timeline currently is tracked here.
 | [[9 ABY]][^Mandalorian-date-247] | YR | *[[Star Wars - The Mandalorian - Volume 1\|Star Wars: The Mandalorian: Volume 1]]*  - Young readers adaptation of [[The Mandalorian Season One\|*The Mandalorian* Season One]]. | 2021-05-04 |
 | [[9 ABY]][^Mandalorian-date-247] | YR | *[[The Mandalorian - Adventures with Grogu\|The Mandalorian: Adventures with Grogu]]*  - Young readers adaptation of *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]*. | 2026-11-24 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian 1\|*The Mandalorian* 1]]  - Comic adaptation of "[[Chapter 1 - The Mandalorian\|Chapter 1: The Mandalorian]]." | 2022-07-13 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu meets The Mandalorian]]" | 2025-11-26 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 2 - The Child\|Chapter 2: The Child]]" | 2019-11-15 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian 2\|*The Mandalorian* 2]]  - Comic adaptation of "[[Chapter 2 - The Child\|Chapter 2: The Child]]." | 2022-08-17 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian - The Manga, Vol. 2\|*The Mandalorian: The Manga*, Vol. 2]]  - Manga adaptation of Chapters 2 & 3 | 2023-05-25 |
@@ -2338,12 +2339,16 @@ Canon media that is not listed on the timeline currently is tracked here.
 |  | TV | ![TalesoftheEmpire-logo|46](https://static.wikia.nocookie.net/starwars/images/9/90/TalesoftheEmpire-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Empire\|Star Wars: Tales of the Empire]]* — "[[The Path of Hate]]" † | 2024-05-04 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 11 - The Heiress\|Chapter 11: The Heiress]]" | 2020-11-13 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian Season 2 3\|*The Mandalorian Season 2* 3]]  - Comic adaptation of "[[Chapter 11 - The Heiress\|Chapter 11: The Heiress]]." | 2023-08-30 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu gets a surprise in his soup]]" | 2025-01-21 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 12 - The Siege\|Chapter 12: The Siege]]" | 2020-11-20 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian Season 2 4\|*The Mandalorian Season 2* 4]]  - Comic adaptation of "[[Chapter 12 - The Siege\|Chapter 12: The Siege]]." | 2023-09-27 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu does repair work on the Razor Crest]]"  - Adapts the events of "[[Chapter 12 - The Siege\|Chapter 12: The Siege]]." | 2025-09-30 |
 | [[9 ABY]][^Mandalorian-date-247] | JR | *[[The Mandalorian - La Jedi\|The Mandalorian: La Jedi]]*  - Junior novel adaptation of [[The Mandalorian Season Two\|*The Mandalorian* Season Two]]. | 2022-02-02 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu does repair work on the Razor Crest]]"  - Adapts the events of "[[Chapter 12 - The Siege\|Chapter 12: The Siege]]." | 2025-09-30 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu gets a tummy ache during a space chase]]" | 2025-07-08 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 13 - The Jedi\|Chapter 13: The Jedi]]" | 2020-11-27 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian Season 2 5\|*The Mandalorian Season 2* 5]]  - Comic adaptation of "[[Chapter 13 - The Jedi\|Chapter 13: The Jedi]]." | 2023-10-11 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu wants to play with the ball]]" | 2025-04-15 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Hey there Grogu]]" | 2025-10-28 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 14 - The Tragedy\|Chapter 14: The Tragedy]]" | 2020-12-04 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian Season 2 6\|*The Mandalorian Season 2* 6]]  - Comic adaptation of "[[Chapter 14 - The Tragedy\|Chapter 14: The Tragedy]]." | 2023-11-15 |
 | [[9 ABY]][^Mandalorian-date-247] | JR | *[[The Mandalorian - Le captif\|The Mandalorian: Le captif]]*  - Junior novel adaptation of [[The Mandalorian Season Two\|*The Mandalorian* Season Two]]. | 2022-04-06 |
@@ -2361,36 +2366,31 @@ Canon media that is not listed on the timeline currently is tracked here.
 | [[9 ABY]][^Timelines-ABY-197] | C | [[The Book of Boba Fett 3\|*The Book of Boba Fett* 3]]  - Comic adaptation of "[[Chapter 3 - The Streets of Mos Espa\|Chapter 3: The Streets of Mos Espa]]." | 2026-10-14 |
 | [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 4 - The Gathering Storm\|Chapter 4: The Gathering Storm]]" | 2022-01-19 |
 | [[9 ABY]][^Timelines-ABY-197] | C | [[The Book of Boba Fett 4\|*The Book of Boba Fett* 4]]  - Comic adaptation of "[[Chapter 4 - The Gathering Storm\|Chapter 4: The Gathering Storm]]." | 2026-10-28 |
-| c. [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" | 2022-01-26 |
+| [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]" | 2022-01-26 |
 | [[9 ABY]][^Timelines-ABY-197] | C | [[The Book of Boba Fett 5\|*The Book of Boba Fett* 5]]  - Comic adaptation of "[[Chapter 5 - Return of the Mandalorian\|Chapter 5: Return of the Mandalorian]]." | 2026-11-11 |
-| c. [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger\|Chapter 6: From the Desert Comes a Stranger]]"  - Flashbacks occur concurrently with [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. | 2022-02-02 |
+| [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 6 - From the Desert Comes a Stranger\|Chapter 6: From the Desert Comes a Stranger]]"  - Flashbacks occur concurrently with [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. | 2022-02-02 |
 | [[9 ABY]][^Timelines-ABY-197] | C | [[The Book of Boba Fett 6\|*The Book of Boba Fett* 6]]  - Comic adaptation of "[[Chapter 6 - From the Desert Comes a Stranger\|Chapter 6: From the Desert Comes a Stranger]]." | 2026-11-25 |
-| c. [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 7 - In the Name of Honor\|Chapter 7: In the Name of Honor]]" | 2022-02-09 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu's Jedi training gets interrupted]]" | 2025-05-20 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Luke Skywalker teaches Grogu to use the Force]]" | 2025-06-24 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu vs. a Jedi training remote]]" | 2025-08-26 |
+| [[9 ABY]][^Timelines-ABY-197] | TV | *[[Star Wars - The Book of Boba Fett\|Star Wars: The Book of Boba Fett]]* — "[[Chapter 7 - In the Name of Honor\|Chapter 7: In the Name of Honor]]" | 2022-02-09 |
 | [[9 ABY]][^Timelines-ABY-197] | C | [[The Book of Boba Fett 7\|*The Book of Boba Fett* 7]]  - Comic adaptation of "[[Chapter 7 - In the Name of Honor\|Chapter 7: In the Name of Honor]]." | 2026-12-09 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu wants The Mandalorian to go faster]]" | 2025-01-14 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 17 - The Apostate\|Chapter 17: The Apostate]]" | 2023-03-01 |
 | [[9 ABY]][^Mandalorian-date-247] | JR | *[[Star Wars - Mandalorian - Season 3]]*  - Junior novel adaptation of [[The Mandalorian Season Three\|*The Mandalorian* Season Three]]. | 2024-04-03 |
 | [[9 ABY]][^Mandalorian-date-247] | C | [[The Mandalorian – The Graphic Novel of Season 3\|*The Mandalorian* – The Graphic Novel of Season 3]]  - Comic adaptation of [[The Mandalorian Season Three\|*The Mandalorian* Season Three]]. | 2024-11-05 |
+| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu uses the Force for fun]]" | 2025-02-18 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 18 - The Mines of Mandalore\|Chapter 18: The Mines of Mandalore]]" | 2023-03-08 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 19 - The Convert\|Chapter 19: The Convert]]" | 2023-03-15 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 20 - The Foundling\|Chapter 20: The Foundling]]"  - Flashbacks occur concurrently with [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. | 2023-03-22 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 21 - The Pirate\|Chapter 21: The Pirate]]" | 2023-03-29 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 22 - Guns for Hire\|Chapter 22: Guns for Hire]]" | 2023-04-05 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 23 - The Spies\|Chapter 23: The Spies]]" | 2023-04-07 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu tags along with Mando]]" | 2024-12-06 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Peekaboo Grogu]]" | 2024-12-10 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Snacktime for Grogu]]" | 2024-12-24 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu wants The Mandalorian to go faster]]" | 2025-01-14 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu gets a surprise in his soup]]" | 2025-01-21 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu uses the Force for fun]]" | 2025-02-18 |
 | [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu uses his new suit for snacks]]" | 2025-03-04 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu wants to play with the ball]]" | 2025-04-15 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu's Jedi training gets interrupted]]" | 2025-05-20 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Episode 10 (Grogu Cutest In The Galaxy)\|Episode 10]]" | 2025-06-24 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu gets a tummy ache during a space chase]]" | 2025-07-08 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu vs. a Jedi training remote]]" | 2025-08-26 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Hey there Grogu]]" | 2025-10-28 |
-| [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu meets The Mandalorian]]" | 2025-11-26 |
 | [[9 ABY]][^Mandalorian-date-247] | TV | ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian\|Star Wars: The Mandalorian]]* — "[[Chapter 24 - The Return\|Chapter 24: The Return]]" | 2023-04-19 |
+| During or after [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Grogu tags along with Mando]]" | 2024-12-06 |
+| During or after [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Peekaboo Grogu]]" | 2024-12-10 |
+| During or after [[9 ABY]][^CutestDate-248] | TV | *[[Grogu Cutest In The Galaxy]]* — "[[Snacktime for Grogu]]" | 2024-12-24 |
 | c. [[9 ABY]][^Ahsoka-series-date-249] | TV | ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Ahsoka\|Star Wars: Ahsoka]]* — "[[Part One - Master and Apprentice\|Part One: Master and Apprentice]]" | 2023-08-22 |
 | [[9 ABY]][^Ahsoka-series-date-249] | JR | *[[Ahsoka - A Novelization of Season One\|Ahsoka: A Novelization of Season One]]*  - Junior novel adaptation of [[Ahsoka Season 1\|*Ahsoka* Season One]]. | 2027-03-23 |
 | c. [[9 ABY]][^Ahsoka-series-date-249] | C | [[Ahsoka 1\|*Ahsoka* 1]]  - Comic adaptation of "[[Part One - Master and Apprentice\|Part One: Master and Apprentice]]." | 2024-07-10 |

@@ -1,8 +1,8 @@
 ---
 title: "Korin Pers' office"
 source: "https://starwars.fandom.com/wiki/Korin_Pers'_office"
-revision: 15657155
-archived: 2026-12-02
+revision: 15914621
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nar Shaddaa locations]]"
@@ -26,6 +26,10 @@ An **office** located on the [[Smuggler]]'s [[Moon]] [[Nar Shaddaa]] was used by
 
 In [[0 ABY]],[^Lando-date-5] the smuggler [[Landonis Balthazar Calrissian|Lando Calrissian]] visited the office with his friend [[Lobot]] to recruit Pers for an upcoming [[Theft of the Imperialis|job]] he was to undertake for [[Toren|Papa Toren]]. Pers initially dismissed the offer, as she had lost an [[Eye|eye]] during a previous job with Calrissian, though she changed her mind after Calrissian gave her a [[Datapad|datapad]] that detailed what the job was.[^Lando-1-2]
 
+## Behind the scenes
+
+The office first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-1-2] on [[July 8]], [[2015]].[^Marvel-6]
+
 ## Appearances
 
 - [[Han Solo & Chewbacca 9|*Han Solo & Chewbacca* 9]]
@@ -38,3 +42,4 @@ In [[0 ABY]],[^Lando-date-5] the smuggler [[Landonis Balthazar Calrissian|Lando 
 [^Date-3]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *[[Star Wars - Han Solo & Chewbacca|Star Wars: Han Solo & Chewbacca]]* to between around [[8 BBY]] and [[2 BBY]].
 [^Han-Chewie-2-4]: [[Han Solo & Chewbacca 2|*Han Solo & Chewbacca* 2]]
 [^Lando-date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars - Lando (comic series)|*Star Wars: Lando*]] to around [[0 ABY]].
+[^Marvel-6]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))

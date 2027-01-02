@@ -1,8 +1,8 @@
 ---
 title: "Morr"
 source: "https://starwars.fandom.com/wiki/Morr"
-revision: 15012668
-archived: 2026-12-02
+revision: 15919890
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Defel]]"

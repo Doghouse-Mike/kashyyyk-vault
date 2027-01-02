@@ -1,8 +1,8 @@
 ---
 title: "Pooba"
 source: "https://starwars.fandom.com/wiki/Pooba"
-revision: 15817717
-archived: 2026-12-02
+revision: 15919824
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sentient species]]"
@@ -110,4 +110,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Pooba)
 
 - Related categories:
-- Poobas
+- [[Category - Poobas|Poobas]]

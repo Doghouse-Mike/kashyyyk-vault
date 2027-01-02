@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 84"
 aliases:
   - "Star Wars - The Official Magazine 84"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_84"
-revision: 15890136
-archived: 2026-12-21
+revision: 15914592
+archived: 2027-01-02
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -37,7 +37,6 @@ Its [[Database|database]] section covered the [[Confederacy of Independent Syste
 - "[[An Ace in Space]]" (from [[Star Wars Insider 165|*Star Wars Insider* 165]])
 - [[Database]]
 - "[[Scorched]]" (from *Star Wars Insider* 165)
-
 - "Lightsaber Workshop"
 - "[[Inbrief]]"
 - "Galactic Emigrants" Small but fine supporting roles in the saga

@@ -1,8 +1,8 @@
 ---
 title: "Planet of Kadril"
 source: "https://starwars.fandom.com/wiki/Planet_of_Kadril"
-revision: 15133247
-archived: 2026-12-02
+revision: 15914397
+archived: 2027-01-02
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Legends media]]"
@@ -96,7 +96,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Bantha steak - Legends\|Bantha steak]] (Mentioned only) - Blindoo tree (First appearance) - Camocowl (First appearance) - [[Kunda stone]] (First appearance) - Vibro crystal (First appearance) |
+| - [[Bantha steak - Legends\|Bantha steak]] (Mentioned only) - Blindoo tree (First appearance) - Camocowl (First appearance) - [[Grabsole]] (First appearance) - [[Kunda stone]] (First appearance) - Vibro crystal (First appearance) |
 | --- |
 
 ## Notes and references

@@ -3,13 +3,13 @@ title: "Utapaun Security Forces"
 aliases:
   - "Pau'an military"
 source: "https://starwars.fandom.com/wiki/Utapaun_Security_Forces"
-revision: 15905055
-archived: 2026-12-21
+revision: 15914859
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Military units]]"
   - "[[Category - Organizations of Utapau]]"
-counterpart: "[[Utapauan Security Force]]"
+counterpart: "[[Utapaun Security Force]]"
 affiliation:
   - "[[Utapaun Committee]]"
 continuity: "Canon"
@@ -17,7 +17,7 @@ kind: "Organizations"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Utapauan Security Force|Legends]]
+**Other version:** [[Utapaun Security Force|Legends]]
 
 > [!infobox|group] Utapaun Security Forces
 > ![UtapaunSecurityForce-FFp17|250](https://static.wikia.nocookie.net/starwars/images/7/78/UtapaunSecurityForce-FFp17.png/revision/latest/scale-to-width-down/800)

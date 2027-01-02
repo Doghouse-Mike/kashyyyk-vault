@@ -3,8 +3,8 @@ title: "Hutt's dragonsnake"
 aliases:
   - "Hutt’s Dragonsnake"
 source: "https://starwars.fandom.com/wiki/Hutt's_dragonsnake"
-revision: 15750519
-archived: 2026-12-02
+revision: 15914783
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Dragonsnakes]]"
@@ -37,7 +37,7 @@ tags:
 > | Affiliation(s) | [[Hutt Clan]][^TMAG-1] |
 > | Masters | [[The Twins (2)\|The Twins]][^TMAG-1] |
 
-The **Hutt's dragonsnake** was a venomous [[Dragonsnake|dragonsnake]] owned by the [[The Twins (2)|Hutt Twins]] on [[Nal Hutta]], and resided in a Pit underneath The Twins' Palace, accessible via a trapdoor. The Hutts would feed their enemies to the dragonsnake by opening the trapdoor underneath them.[^TMAG-1]
+The **Hutt's dragonsnake** was a venomous [[Dragonsnake|dragonsnake]] owned by the [[The Twins (2)|Hutt Twins]] on [[Nal Hutta]], and resided in a Pit underneath The Twins' Palace, accessible via a trapdoor. The Hutts would feed their enemies to the dragonsnake by opening the trapdoor underneath them.
 
 ## Biography
 

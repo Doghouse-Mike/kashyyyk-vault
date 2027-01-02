@@ -10,8 +10,8 @@ aliases:
   - "Operation Firestar"
   - "Rescue of Demolitions Squad 419"
 source: "https://starwars.fandom.com/wiki/Battle_of_Balmorra_(Galactic_Wars)"
-revision: 15757963
-archived: 2026-12-02
+revision: 15915383
+archived: 2027-01-02
 categories:
   - "[[Category - Battles of Balmorra]]"
   - "[[Category - Battles of the Cold War (Galactic Republic–Sith Empire)]]"
@@ -167,6 +167,7 @@ During the early days of the [[Galactic War]], the Republic sent a military forc
    [[The Sixth Line|"The Sixth Line: Part Two"]] on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com) ([article](https://www.swtor.com/info/news/blog/20150428)) ([backup link](https://web.archive.org/web/20190418213025/https://www.swtor.com/info/news/blog/20150428))
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]* (Mentioned only)
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* (Indirect mention only)
 
 ## Sources
 
@@ -178,7 +179,7 @@ During the early days of the [[Galactic War]], the Republic sent a military forc
    [Concept Art – Balmorra (4)](https://web.archive.org/web/20101103005959/https://www.swtor.com/media/concepts/balmorra-2) on *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*'s [official website](https://www.swtor.com)  ([original link](https://www.swtor.com/media/concepts/balmorra-2) is obsolete)
 - [Balmorra](https://web.archive.org/web/20101225081121/http://www.swtor.com/info/holonet/planets/balmorra) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](http://www.swtor.com/info/holonet/planets/balmorra) is defunct)
 - [[Star Wars - The Official Starships & Vehicles Collection 62|*Star Wars: The Official Starships & Vehicles Collection* 62]] [[Star Wars Planet Index|*Star Wars* Planet Index: Bakura–Byss]]
-- [Balmorra](https://www.swtor.com/holonet/planets/balmorra) on [[The Holonet|*The Old Republic* Holonet]] ([backup link](https://web.archive.org/web/20170810035804/https://www.swtor.com/holonet/planets/balmorra))
+- [Balmorra](https://web.archive.org/web/20170810035804/https://www.swtor.com/holonet/planets/balmorra) on [[The Holonet|*The Old Republic* Holonet]]  ([original site](https://www.swtor.com/holonet/planets/balmorra) is defunct)
 - *[[The Art and Making of Star Wars - The Old Republic|The Art and Making of Star Wars: The Old Republic]]*
 - *[[Star Wars - The Old Republic Explorer's Guide|Star Wars: The Old Republic Explorer's Guide]]*
 - *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*

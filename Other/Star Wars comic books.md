@@ -19,8 +19,8 @@ aliases:
   - "Webstrip"
   - "Webstrips"
 source: "https://starwars.fandom.com/wiki/Star_Wars_comic_books"
-revision: 15402095
-archived: 2026-12-03
+revision: 15919606
+archived: 2027-01-02
 categories:
   - "[[Category - Lists]]"
 tags:
@@ -404,7 +404,7 @@ After [[The Walt Disney Company]] purchased Marvel in [[2009]] and [[Lucasfilm]]
 
 #### One-Shots
 
-- [[Journey to Danger!|*Star Wars: My First Comic Reader* 1]]
+- *[[Journey to Danger!]]*
 - *[[Young Jedi Adventures - My First Comic Reader Level 1|Young Jedi Adventures: My First Comic Reader Level 1]]*
 
 ### [[Yen Press]] Manga
@@ -447,4 +447,4 @@ In other languages
 - [中文](https://starwars.fandom.com/zh/wiki/%E6%98%9F%E7%90%83%E5%A4%A7%E6%88%98%E6%BC%AB%E7%94%BB%E5%88%97%E8%A1%A8)
 
 - Related categories:
-- Comics
+- [[Category - Comics|Comics]]

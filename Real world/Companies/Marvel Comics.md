@@ -7,8 +7,8 @@ aliases:
   - "Marvel UK"
   - "Marvel comics"
 source: "https://starwars.fandom.com/wiki/Marvel_Comics"
-revision: 15907016
-archived: 2026-12-25
+revision: 15919710
+archived: 2027-01-02
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"

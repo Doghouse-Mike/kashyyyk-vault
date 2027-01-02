@@ -3,8 +3,8 @@ title: "Mouth"
 aliases:
   - "Jaw"
 source: "https://starwars.fandom.com/wiki/Mouth"
-revision: 15910886
-archived: 2026-12-27
+revision: 15919842
+archived: 2027-01-02
 categories:
   - "[[Category - Anatomy]]"
   - "[[Category - Canon articles]]"

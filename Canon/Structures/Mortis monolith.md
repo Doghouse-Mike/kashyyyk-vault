@@ -1,8 +1,8 @@
 ---
 title: "Mortis monolith"
 source: "https://starwars.fandom.com/wiki/Mortis_monolith"
-revision: 15714311
-archived: 2026-12-02
+revision: 15915594
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mortis locations]]"
@@ -74,3 +74,4 @@ Once Skywalker and the shuttle, along with the [[Padawan]] [[Ahsoka Tano]] and [
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Monolito_de_Mortis)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%9B%E1%83%9D%E1%83%9C%E1%83%9D%E1%83%9A%E1%83%98%E1%83%97%E1%83%98)

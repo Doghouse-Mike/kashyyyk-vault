@@ -1,12 +1,14 @@
 ---
 title: "Smugglers' Confederation"
 aliases:
+  - "Smuggler Confederation"
   - "Smuggler's Confederacy of the Cularin System"
   - "Smuggler's Confederation"
   - "Smugglers' Confederacy"
+  - "Smugglers' guild"
 source: "https://starwars.fandom.com/wiki/Smugglers'_Confederation"
-revision: 15670695
-archived: 2026-12-03
+revision: 15919554
+archived: 2027-01-02
 categories:
   - "[[Category - Expansion Region organizations]]"
   - "[[Category - Legends articles]]"
@@ -24,6 +26,7 @@ When Nirama replaced Riboga in [[53 BBY - Legends|53 BBY]], he renewed the agree
 
 ## Appearances
 
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned) (as smugglers' guild)
 - "[[Below the Belt - Philanthropy|Below the Belt: Philanthropy]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - [[Millennium Falcon (novel)|*Millennium Falcon*]] (and [[Millennium Falcon (audiobook)|audiobook]]) (Mentioned only)
 

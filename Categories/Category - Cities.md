@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,282)
+## Pages in this category (1,283)
 
 - [[A'Lenba]]
 - [[A'ranni]]
@@ -1027,4 +1027,4 @@ In other languages
 - [[Stomorr]]
 - [[Stone Cities of Bogan]]
 
-*…and 282 more — see this note's backlinks.*
+*…and 283 more — see this note's backlinks.*

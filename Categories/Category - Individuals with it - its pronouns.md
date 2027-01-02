@@ -35,7 +35,7 @@ Related categories:
 - [[Blik]]
 - [[Bor Ifriem]]
 - [[Borrim Shub]]
-- [[Bubbles]]
+- [[Bubbles (rathtar)]]
 - [[Butcher of Brix]]
 - [[Category - Droids with it - its pronouns|Category:Droids with it/its pronouns]]
 - [[Cyborg mech]]

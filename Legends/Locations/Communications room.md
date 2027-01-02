@@ -1,8 +1,8 @@
 ---
 title: "Communications room"
 source: "https://starwars.fandom.com/wiki/Communications_room"
-revision: 15878635
-archived: 2026-12-02
+revision: 15914434
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - New Republic military bases]]"
@@ -28,7 +28,7 @@ tags:
 > ―A New Republic officer, to Kyle Katarn
 >
 
-The **communications room** or **comms station** was a station in the [[New Republic - Legends|New Republic's]] [[Altyr V base]] where an [[Unidentified New Republic officer (auxiliary generator)|officer]] and an [[Astromech droid - Legends|astromech]] worked. In [[10 ABY - Legends|10 ABY]] during the [[Battle of Altyr V (Galactic Civil War)|Battle of Altyr V]], the comm station jammed [[Galactic Empire - Legends|Imperial]] [[Sensor - Legends|sensors]], so [[Jedi - Legends|Jedi]] [[Kyle Katarn]] could sneak aboard and destroy the [[Orbit - Legends|orbiting]] [[Imperial artificial asteroids]]. With the [[Superweapon - Legends|superweapons]] eliminated, the New Republic abandoned the base before a larger Imperial [[Fleet - Legends|fleet]] arrived.
+The **communications room** or **comms station** was a station in the [[New Republic - Legends|New Republic's]] [[Altyr V base]] where an [[Unidentified New Republic officer (comms station)|officer]] and an [[Astromech droid - Legends|astromech]] worked. In [[10 ABY - Legends|10 ABY]] during the [[Battle of Altyr V (Galactic Civil War)|Battle of Altyr V]], the comm station jammed [[Galactic Empire - Legends|Imperial]] [[Sensor - Legends|sensors]], so [[Jedi - Legends|Jedi]] [[Kyle Katarn]] could sneak aboard and destroy the [[Orbit - Legends|orbiting]] [[Imperial artificial asteroids]]. With the [[Superweapon - Legends|superweapons]] eliminated, the New Republic abandoned the base before a larger Imperial [[Fleet - Legends|fleet]] arrived.
 
 ## History
 
@@ -37,7 +37,7 @@ The **communications room** or **comms station** was a station in the [[New Repu
 > ―Mara Jade, to Kyle Katarn
 >
 
-Located in the [[New Republic - Legends|New Republic]] [[Altyr V base|base]] on the [[Planet - Legends|planet]] [[Altyr V]], the communications room provided local comms for base personnel, managed long-range messages, and could also jam specific [[Sensor - Legends|sensors]]. An [[Unidentified New Republic officer (auxiliary generator)|officer]] and an [[Astromech droid - Legends|astromech]] worked in the room.[^MOTS-1] In [[10 ABY - Legends|10 ABY]],[^TNEC-2] the communications room routed a message from the outpost on [[Delta 3]] about an impending [[Galactic Empire - Legends|Imperial]] strike force to the base's [[Ops|command center]]. However, [[Imperial artificial asteroids]] entered [[Orbit - Legends|orbit]], bombarding the base's shields and pinning them down. While a landing party of [[Stormtrooper - Legends|stormtroopers]] [[Battle of Altyr V (Galactic Civil War)|assaults]] the base, the [[Unidentified New Republic officer (Altyr V)|New Republic officer]] suggests to [[Jedi - Legends|Jedi]] [[Kyle Katarn]] that he use the communication room to block Imperial sensors in a stolen [[Lambda-class T-4a shuttle - Legends|shuttle]] to sneak aboard and destroy the [[Asteroid - Legends|asteroids]].[^MOTS-1]
+Located in the [[New Republic - Legends|New Republic]] [[Altyr V base|base]] on the [[Planet - Legends|planet]] [[Altyr V]], the communications room provided local comms for base personnel, managed long-range messages, and could also jam specific [[Sensor - Legends|sensors]]. An [[Unidentified New Republic officer (comms station)|officer]] and an [[Astromech droid - Legends|astromech]] worked in the room.[^MOTS-1] In [[10 ABY - Legends|10 ABY]],[^TNEC-2] the communications room routed a message from the outpost on [[Delta 3]] about an impending [[Galactic Empire - Legends|Imperial]] strike force to the base's [[Ops|command center]]. However, [[Imperial artificial asteroids]] entered [[Orbit - Legends|orbit]], bombarding the base's shields and pinning them down. While a landing party of [[Stormtrooper - Legends|stormtroopers]] [[Battle of Altyr V (Galactic Civil War)|assaults]] the base, the [[Unidentified New Republic officer (Altyr V)|New Republic officer]] suggests to [[Jedi - Legends|Jedi]] [[Kyle Katarn]] that he use the communication room to block Imperial sensors in a stolen [[Lambda-class T-4a shuttle - Legends|shuttle]] to sneak aboard and destroy the [[Asteroid - Legends|asteroids]].[^MOTS-1]
 
 ![The communications room officer|200](https://static.wikia.nocookie.net/starwars/images/c/c9/Altyr_Officer_Two.png/revision/latest/scale-to-width-down/800)
 

@@ -3,8 +3,8 @@ title: "October 1"
 aliases:
   - "Oct 1"
 source: "https://starwars.fandom.com/wiki/October_1"
-revision: 15690746
-archived: 2026-12-02
+revision: 15914555
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -62,6 +62,8 @@ tags:
 - [[2013]] – *[[The Making of Return of the Jedi]]* published.
 - [[2014]] – [[Star Wars - Darth Maul — Son of Dathomir (trade paperback)|*Star Wars: Darth Maul—Son of Dathomir* trade paperback]] published.
 - 2014 – *[[Star Wars Volume 3 - Rebel Girl|Star Wars Volume 3: Rebel Girl]]* published.
+- 2014 – *[[HoloNet News Exclusive - Mas Amedda receives Governor Arihnda Pryce for Lothal report|HoloNet News Exclusive: Mas Amedda receives Governor Arihnda Pryce for Lothal report]]* released.
+- 2014 – [[Star Wars - Das offizielle Magazin 75|*Star Wars - Das offizielle Magazin* 75]] published.[^DOM75-2]
 - [[2016]] – [[Ian Liston]] dies.
 - 2016 – "[[The Holocrons of Fate]]" airs on [[Disney XD]].
 - [[2017]] – *[[Star Wars Forces of Destiny - Volume 1|Star Wars Forces of Destiny: Volume 1]]* published.
@@ -80,6 +82,7 @@ tags:
 ## Notes and references
 
 [^Margaret-Towner-1]: *[[This Week! in Star Wars]]* [New Hasbro Toys, Unlimited Power in Galaxy of Heroes, and More!](https://www.youtube.com/watch?v=yGA5ueum0Mw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201001191313/https://www.youtube.com/watch?v=yGA5ueum0Mw))
+[^DOM75-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on approximately the first of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 75|*Star Wars - Das offizielle Magazin* 75]] was published on **October 1**, [[2014]].
 
 ## External links
 

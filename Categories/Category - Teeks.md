@@ -17,8 +17,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3)
+## Pages in this category (5)
 
 - [[Teek (Teek)]]
 - [[Unidentified dinghy driver]]
 - [[Yeep]]
+- [[Zagge Pon Mecki]]
+- [[Zor Pon Mecki]]

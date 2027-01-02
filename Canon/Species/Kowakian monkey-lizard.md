@@ -5,8 +5,8 @@ aliases:
   - "Kowakian Monkey-Lizard"
   - "Kowakian Monkey-Lizzard"
 source: "https://starwars.fandom.com/wiki/Kowakian_monkey-lizard"
-revision: 15910858
-archived: 2026-12-27
+revision: 15919268
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Domesticated creatures]]"
@@ -138,6 +138,7 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, the species was fir
 ### Non-canon sources
 
 - *[[LEGO Star Wars - Choose Your Side - Doodle Activity Book|LEGO Star Wars: Choose Your Side: Doodle Activity Book]]*
+- *[[LEGO Star Wars Ideas Book]]*
 - [Our Favorite Deep Cuts and Fun Facts from *LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past*](https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-deep-cuts) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250915215738/https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-deep-cuts)) (Picture only)
 - [*LEGO Star Wars: Rebuild the Galaxy*'s Most Outrageous Character Mashups](https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-favorite-mashups) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250923140552/https://www.starwars.com/news/lego-rebuild-the-galaxy-pieces-of-the-past-favorite-mashups))
 

@@ -1,8 +1,8 @@
 ---
 title: "The Weapon of a Jedi, Part 1"
 source: "https://starwars.fandom.com/wiki/The_Weapon_of_a_Jedi,_Part_1"
-revision: 15580969
-archived: 2026-12-03
+revision: 15919693
+archived: 2027-01-02
 categories:
   - "[[Category - 2017 articles and stories]]"
   - "[[Category - Canon media]]"

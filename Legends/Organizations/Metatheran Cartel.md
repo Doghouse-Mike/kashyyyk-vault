@@ -1,8 +1,10 @@
 ---
 title: "Metatheran Cartel"
+aliases:
+  - "Metatheran Trading Cartel"
 source: "https://starwars.fandom.com/wiki/Metatheran_Cartel"
-revision: 15890649
-archived: 2026-12-21
+revision: 15919569
+archived: 2027-01-02
 categories:
   - "[[Category - Commerce and labor guilds and unions]]"
   - "[[Category - Conglomerates]]"
@@ -12,19 +14,26 @@ kind: "Organizations"
 tags:
   - fandom/starwars
 ---
-One of the main power groups in the [[Cularin system - Legends|Cularin system]] in the time leading up to the creation of the [[Galactic Empire - Legends|Empire]], the **Metatheran Cartel** was a trade organization similar to the [[Trade Federation - Legends|Trade Federation]]. It was formed when two member species of the Trade Federation, the [[Caarite|Caarites]] and the [[Filordus|Filordi]], split off during the [[Invasion of Naboo - Legends|blockade of Naboo]] ([[31 BBY - Legends|31 BBY]]), fearing the consequences of the failure of that operation.[^LFC-1] The Caarites were the instigators of this split.
+> [!infobox|group] Metatheran Cartel
+> | | |
+> |---|---|
+> | **General information** | |
+> | Organization type | Trade organization[^LFCG-1] |
+> | Location(s) | [[Cularin - Legends\|Cularin]][^LFCG-1] |
+
+One of the main power groups in the [[Cularin system - Legends|Cularin system]] in the time leading up to the creation of the [[Galactic Empire - Legends|Empire]], the **Metatheran Cartel** was a trade organization similar to the [[Trade Federation - Legends|Trade Federation]]. It was formed when two member species of the Trade Federation, the [[Caarite|Caarites]] and the [[Filordus|Filordi]], split off during the [[Invasion of Naboo - Legends|blockade of Naboo]] ([[31 BBY - Legends|31 BBY]]), fearing the consequences of the failure of that operation.[^LFCG-1] The Caarites were the instigators of this split.
 
 ## History
 
-The Metatheran Cartel chose the Cularin system as the starting place to build up their own power base, opposing the [[Trade Federation - Legends|Trade Federation]] and inviting the [[Sullustan - Legends|Sullustans]] and other species to operate in Cularin. The Trade Federation was busy with the Naboo blockade, but hired [[Pirate - Legends|pirates]] to harass Cartel shipping. This conflict was known locally as the [[Trade Wars]]. When word spread of the Federation's loss at the Battle of Naboo, the pirates believed they would not be paid and changed sides due to an offer of the Cartel. This ended the conflict.[^LFC-1]
+The Metatheran Cartel chose the Cularin system as the starting place to build up their own power base, opposing the [[Trade Federation - Legends|Trade Federation]] and inviting the [[Sullustan - Legends|Sullustans]] and other species to operate in Cularin. The Trade Federation was busy with the Naboo blockade, but hired [[Pirate - Legends|pirates]] to harass Cartel shipping. This conflict was known locally as the [[Trade Wars]]. When word spread of the Federation's loss at the Battle of Naboo, the pirates believed they would not be paid and changed sides due to an offer of the Cartel. This ended the conflict.[^LFCG-1]
 
-Despite breaking off from the Trade Federation, it wasn't a philosophical split. In addition to having legitimate business concerns, the Metatheran Cartel employed many similar tactics as the Federation. Nevertheless, as soon as the Cartel had strengthened its hold on [[Cularin - Legends|Cularin]], it turned against the piracy using patrol ships. They could not, however, stop the piracy altogether.[^LFC-1]
+Despite breaking off from the Trade Federation, it wasn't a philosophical split. In addition to having legitimate business concerns, the Metatheran Cartel employed many similar tactics as the Federation. Nevertheless, as soon as the Cartel had strengthened its hold on [[Cularin - Legends|Cularin]], it turned against the piracy using patrol ships. They could not, however, stop the piracy altogether.[^LFCG-1]
 
-The Cartel made both legitimate and illegal business, ignoring their own trade regulations: They dealt with other interests, including [[SoroSuub Corporation - Legends|SoroSuub Corporation]] and [[Sienar Fleet Systems - Legends|Sienar Fleet Systems]], offering them partnership with preferential trade status, but not membership in the Cartel; they hired, sponsored and pursued smugglers to obtain illegal goods and to handle competitors; they hired pirates to attack smugglers and opposed businesses. The leaders of the Cartel pursued their individual agendas, not worrying about the Cartel's long-term goals. There was no central business organization within the Cartel, so individual Cartel leaders could end up working at cross purposes accidentally, with speakers trying to repair the P.R. debacle later.[^LFC-1]
+The Cartel made both legitimate and illegal business, ignoring their own trade regulations: They dealt with other interests, including [[SoroSuub Corporation - Legends|SoroSuub Corporation]] and [[Sienar Fleet Systems - Legends|Sienar Fleet Systems]], offering them partnership with preferential trade status, but not membership in the Cartel; they hired, sponsored and pursued smugglers to obtain illegal goods and to handle competitors; they hired pirates to attack smugglers and opposed businesses. The leaders of the Cartel pursued their individual agendas, not worrying about the Cartel's long-term goals. There was no central business organization within the Cartel, so individual Cartel leaders could end up working at cross purposes accidentally, with speakers trying to repair the P.R. debacle later.[^LFCG-1]
 
-The Cartel, while centered on Cularin, also opened offices in the homeworlds of its member species, [[Filordis - Legends|Filordis]] and [[Caarimon]].[^LFC-1]
+The Cartel, while centered on Cularin, also opened offices in the homeworlds of its member species, [[Filordis - Legends|Filordis]] and [[Caarimon]].[^LFCG-1]
 
-In Cularin, the Cartel was based in the [[Platform city|platform city]] of [[Tindark]], which was also the base of their allies of [[SoroSuub Corporation - Legends|SoroSuub Corporation]]. The Cartel owned a part of the local spaceport, and rented landing platforms. Some people believe the Cartel used Trade Federation [[Droideka - Legends|droidekas]] instead of patrol officers to keep local security.[^LFC-1]
+In Cularin, the Cartel was based in the [[Platform city|platform city]] of [[Tindark]], which was also the base of their allies of [[SoroSuub Corporation - Legends|SoroSuub Corporation]]. The Cartel owned a part of the local spaceport, and rented landing platforms. Some people believe the Cartel used Trade Federation [[Droideka - Legends|droidekas]] instead of patrol officers to keep local security.[^LFCG-1]
 
 The initial face of the Cartel was the Metatheran envoy to the Cularin system, [[Velin Wir]]. Wir had built a [[Metatheran Cartel jungle base|base]] in the Cularin jungles in secret from Cularin's residents. Though the base was soon revealed,[^ACP-2] Wir engaged in illegal activities, such as hiring pirates to steal from the competition and cutting down [[Ch'hala tree|ch'hala trees]].[^TRW-3]
 
@@ -74,7 +83,7 @@ During the years before the [[Clone Wars - Legends|Clone Wars]], the [[Human - L
 
 ## Notes and references
 
-[^LFC-1]: *[[Living Force Campaign Guide]]*
+[^LFCG-1]: *[[Living Force Campaign Guide]]*
 [^ACP-2]: "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^TRW-3]: "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^ARv-4]: "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

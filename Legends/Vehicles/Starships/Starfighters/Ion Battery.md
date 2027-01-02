@@ -1,8 +1,8 @@
 ---
 title: "Ion Battery"
 source: "https://starwars.fandom.com/wiki/Ion_Battery"
-revision: 15000311
-archived: 2026-12-02
+revision: 15915994
+archived: 2027-01-02
 categories:
   - "[[Category - Ion cannons]]"
   - "[[Category - Legends articles]]"
@@ -20,8 +20,8 @@ height: "10.53 meters"
 shielding:
   - "Rated 600 SBD"
 armament:
-  - "Ion Cannons (2)"
-crew: "4-8"
+  - "Ion cannons (2)"
+crew: "4–8"
 roles:
   - "Asset protection"
   - "Starfighter deterrence"
@@ -38,39 +38,43 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Manufacturer | [[Wandrau Arms Corporation]] |
-> | Model | I/B |
-> | Type | Emplacement weapon |
+> | Manufacturer | [[Wandrau Arms Corporation]][^XWA-1] |
+> | Model | I/B[^XWA-1] |
+> | Type | Emplacement weapon[^XWA-1] |
 > | **Technical specifications** | |
-> | Length | 6.85 meters |
-> | Width | 1.41 meters |
-> | Height/depth | 10.53 meters |
-> | Shielding | Rated 600 SBD |
-> | Hull | Rated 2 RU |
-> | Armament | Ion Cannons (2) |
-> | Crew | 4-8 |
-> | Other systems | • Solar arrays<br>• Crew compartment |
+> | Length | 6.85 meters[^XWA-1] |
+> | Width | 1.41 meters[^XWA-1] |
+> | Height/depth | 10.53 meters[^XWA-1] |
+> | Shielding | Rated 600 SBD[^XWA-1] |
+> | Hull | Rated 2 RU[^XWA-1] |
+> | Armament | Ion cannons (2)[^XWA-1] |
+> | Crew | 4–8[^XWA-1] |
+> | Other systems | • Solar arrays[^XWA-1]<br>• Crew compartment[^XWA-1] |
 > | **Usage** | |
-> | Role(s) | • Asset protection<br>• Starfighter deterrence<br>• Spaceship disabling |
-> | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]]<br>• [[Alliance to Restore the Republic - Legends\|Rebel Alliance]]<br>• Various: private and commercial |
+> | Role(s) | • Asset protection[^XWA-1]<br>• Starfighter deterrence[^XWA-1]<br>• Spaceship disabling[^XWA-1] |
+> | Affiliation | • [[Galactic Empire - Legends\|Galactic Empire]][^XWA-1]<br>• [[Alliance to Restore the Republic - Legends\|Rebel Alliance]][^XWA-1]<br>• Private and commercial operators[^XWA-1] |
 
-The **Ion Battery** was a static defense weapon developed, manufactured and sold by the [[Wandrau Arms Corporation]].
+The **Ion Battery**, also designated model **I/B**, was a static, free-floating defensive weapon platform developed, manufactured, and sold by the [[Wandrau Arms Corporation]]. It was employed by the [[Galactic Empire - Legends|Galactic Empire]], the [[Alliance to Restore the Republic - Legends|Rebel Alliance]], and various private and commercial operators.
 
-This common, free-floating solar-powered [[Ion cannon - Legends|ion cannon]] weapon platform was an extremely effective defensive weapon. When placed in strategic positions around a [[Space station - Legends|space station]] or other vulnerable target, the Ion Battery was able to provide independent firepower that significantly increased the target's protection.
+Measuring 6.85 meters in length, 1.41 meters in width, and 10.53 meters in height, the platform mounted two [[Ion cannon - Legends|ion cannons]] and required a crew of four to eight [[Sentience - Legends|sentient]] gunners housed in a crew compartment. When positioned around a [[Space station - Legends|space station]] or other vulnerable target, it provided independent firepower for asset protection, starfighter deterrence, and ship disabling. Solar arrays flanking the cannons supplied all necessary power, provided the platform was stationed within suitable range of a primary star.
 
-More effective than [[Mine Type B|Mn/T2]] ion cannon mines, the Ion Battery also had the capability of bringing down a spacecraft's shields and knocking out its systems, while leaving the [[Hull - Legends|hull]] intact and the crew alive. This meant that it was also a useful strategic weapon, although of course more expensive than a mine, and subject to the further cost of employing [[Sentience - Legends|sentient]] gunners.
+Compared to [[Mine Type B|Mn/T2]] ion cannon mines, the Ion Battery was more effective at stripping a spacecraft's shields and disabling its systems while leaving the [[Hull - Legends|hull]] intact and its crew alive. However, it was more expensive than a mine and carried the added cost of staffing sentient gunners. Protected by shields rated at 600 SBD, the platform could absorb significant fire, though its lightweight hull—rated at 2 RU—could not withstand even a single hit from a [[Laser - Legends|laser]] cannon.[^XWA-1]
 
-The solar arrays on either side of the cannons provided all the power the weapons needed, so long as the Ion Battery was located a suitable distance from a primary star.
+## Behind the scenes
 
-With an effective shield system rated at 600 SBD, the Ion Battery was able to take some punishment. However, due to its lightweight construction, its hull was very fragile, and was unable to withstand even a single hit from a [[Laser - Legends|laser]] cannon.
+The Ion Battery first appeared in the [[1999]] video game *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*.[^XWA-1]
 
 ## Appearances
 
-- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
+- *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]* (First appearance)
 
 ## Sources
 
 - [[Star Wars - X-Wing Alliance - Prima's Official Strategy Guide|*Star Wars: X-Wing Alliance*: Prima's Official Strategy Guide]]
+
+## Notes and references
+
+[^XWA-1]: *[[Star Wars - X-Wing Alliance|Star Wars: X-Wing Alliance]]*
 
 In other languages
 

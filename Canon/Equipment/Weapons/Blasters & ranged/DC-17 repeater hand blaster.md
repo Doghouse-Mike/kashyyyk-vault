@@ -3,8 +3,8 @@ title: "DC-17 repeater hand blaster"
 aliases:
   - "DC-17 hand blaster"
 source: "https://starwars.fandom.com/wiki/DC-17_repeater_hand_blaster"
-revision: 15707377
-archived: 2026-12-02
+revision: 15915836
+archived: 2027-01-02
 categories:
   - "[[Category - BlasTech Industries products]]"
   - "[[Category - Canon articles]]"

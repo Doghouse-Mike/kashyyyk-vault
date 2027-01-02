@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (606)
+## Pages in this category (605)
 
 - [[Abiss Sol'oras]]
 - [[Acantha]]
@@ -210,7 +210,6 @@ In other languages
 - [[Fligh]]
 - [[Fong Do]]
 - [[Forch Gomou]]
-- [[Forch Gomou - Legends|Forch Gomou/Legends]]
 - [[Foslo]]
 - [[Fost Bramsin]]
 - [[Fowlitz]]

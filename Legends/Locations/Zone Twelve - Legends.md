@@ -3,8 +3,8 @@ title: "Zone Twelve/Legends"
 aliases:
   - "Zone Twelve/Legends"
 source: "https://starwars.fandom.com/wiki/Zone_Twelve/Legends"
-revision: 15781843
-archived: 2026-12-03
+revision: 15915369
+archived: 2027-01-02
 categories:
   - "[[Category - Hoth locations]]"
   - "[[Category - Legends articles]]"
@@ -32,7 +32,8 @@ tags:
 ## Appearances
 
 - [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-- [[Star Wars - The Empire Strikes Back (novelization)|*Star Wars: The Empire Strikes Back* novelization]] (and [[Star Wars - The Empire Strikes Back (unabridged audiobook)|unabridged audiobook]])
+- [[Star Wars - The Empire Strikes Back (novelization)|*Star Wars: The Empire Strikes Back* novelization]] (and [[Star Wars - The Empire Strikes Back (unabridged audiobook)|unabridged audiobook]]) (First mentioned)
+- [[Star Wars (1977) 39|*Star Wars* (1977) 39]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 3 - Resurrection of Evil|Star Wars: A Long Time Ago... Volume 3: Resurrection of Evil]]* and [[Star Wars - Episode V — The Empire Strikes Back (hardcover)|*Star Wars: Episode V — The Empire Strikes Back*]]) (First appearance)
 
 ## Sources
 

@@ -3,8 +3,8 @@ title: "June 19"
 aliases:
   - "Jun 19"
 source: "https://starwars.fandom.com/wiki/June_19"
-revision: 15682812
-archived: 2026-12-02
+revision: 15915572
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,8 +26,15 @@ tags:
 - [[2019]] – [[Doctor Aphra (2016) 33|*Doctor Aphra* (2016) 33]] published.
 - 2019 – [[Star Wars (2015) 67|*Star Wars* (2015) 67]] published.
 - 2019 – [[TIE Fighter 3|*TIE Fighter* 3]] published.
+- 2019 – [[Star Wars - Das offizielle Magazin 94|*Star Wars - Das offizielle Magazin* 94]] published.[^DOM94-1]
 - [[2020]] – "[[Connections (Disney Gallery - The Mandalorian)|Connections]]" premieres on [[Disney+]].
 - [[2024]] – [[Jango Fett 4|*Jango Fett* 4]] published.
+- [[2026]] – [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]] published.[^DOM122-2]
+
+## Notes and references
+
+[^DOM94-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 94](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-94-ydoswm00219) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220626052816/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-94-ydoswm00219))
+[^DOM122-2]: [Vorschau auf *OSWM* und *JOTW* #122 - mit Gewinnspiel!](https://jedi-bibliothek.de/2026/05/oswm-jotw-122-vorschau) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20260614015819/https://jedi-bibliothek.de/2026/05/oswm-jotw-122-vorschau))
 
 ## External links
 

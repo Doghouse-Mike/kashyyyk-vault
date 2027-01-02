@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 101"
 aliases:
   - "Star Wars - The Official Magazine 101"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_101"
-revision: 15890621
-archived: 2026-12-21
+revision: 15915515
+archived: 2027-01-02
 categories:
   - "[[Category - 2021 releases]]"
   - "[[Category - Canon media]]"
@@ -38,7 +38,6 @@ tags:
 - "[[Compassion - A Galaxy of Goodwill|Compassion: A Galaxy of Goodwill]]" (from [[Star Wars Insider 198|*Star Wars Insider* 198]])
 - "[[Starlight - Go Together|Starlight: Go Together]]: Part One" ([[Star Wars Insider 199|*Star Wars Insider* 199]])
 - "[[Database]]"
-
 - "[[Knights at the Roundtable]]" (*Star Wars Insider* 199; Journal of the Whills-exclusive)
 - "[[Super Tactical]]" (*Star Wars Insider* 198; Journal of the Whills-exclusive)
 - "A journey through the galaxy: Rogue One" (by [[Sander de Lange]])

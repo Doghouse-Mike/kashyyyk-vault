@@ -1,8 +1,8 @@
 ---
 title: "Falco Sang"
 source: "https://starwars.fandom.com/wiki/Falco_Sang"
-revision: 15216768
-archived: 2026-12-02
+revision: 15919986
+archived: 2027-01-02
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bounty hunters]]"

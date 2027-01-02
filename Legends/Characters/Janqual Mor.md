@@ -1,8 +1,8 @@
 ---
 title: "Janqual Mor"
 source: "https://starwars.fandom.com/wiki/Janqual_Mor"
-revision: 13926585
-archived: 2026-12-02
+revision: 15919865
+archived: 2027-01-02
 categories:
   - "[[Category - Business owners and executives]]"
   - "[[Category - Corellians]]"

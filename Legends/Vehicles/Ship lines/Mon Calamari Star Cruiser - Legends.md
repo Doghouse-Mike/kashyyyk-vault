@@ -17,8 +17,8 @@ aliases:
   - "Mon Calamari starcruiser"
   - "Rebel Cruiser"
 source: "https://starwars.fandom.com/wiki/Mon_Calamari_Star_Cruiser/Legends"
-revision: 15886122
-archived: 2026-12-21
+revision: 15917755
+archived: 2027-01-02
 categories:
   - "[[Category - Cruiser classes]]"
   - "[[Category - Legends articles]]"

@@ -5,8 +5,8 @@ aliases:
   - "Star Wars Commander"
   - "Star Wars: Commander - Worlds in Conflict"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Commander"
-revision: 15829320
-archived: 2026-12-03
+revision: 15914373
+archived: 2027-01-02
 categories:
   - "[[Category - 2014 releases]]"
   - "[[Category - Canon media]]"
@@ -102,6 +102,10 @@ There were limited campaigns in the game that unlock units, and these campaigns 
 | - [[Han Solo]] - [[Chewbacca]] - [[Leia Skywalker Organa Solo\|Leia Organa]] - [[R2-D2]] - [[Luke Skywalker]] - [[Johhar Kessen]] | - [[Rebel trooper\|Rebel Soldier]] - [[Wookiee warrior]] - [[Bantha Rider]] - [[Pathfinders\|Rebel Pathfinder]] - [[Medical droid\|Medic Droid]] - [[Heavy Soldier]] - [[Rebel Marksman\|Rebel Sharpshooter]] - [[Rebel Vanguard]] - [[Jetpack Trooper]] | - [[Speeder bike]] - [[T2-B Repulsor Tank]] - [[Armored Assault Tank Mk I\|AAT-1 Hover Tank]] - [[All Terrain Attack Pod\|AT-AP]] - [[Juggernaut (Rebel Alliance)\|Juggernaut]] - [[Anti-Vehicle Skiff]] - [[IG-227 Hailfire-class droid tank\|Rebel Hailfire Droid]] - [[All Terrain Tactical Enforcer\|AT-TE]] - [[All Terrain Reconnaissance Transport\|AT-RT Walker]] - [[V-4X-D ski speeder]] - [[All Terrain Defense Turret\|Stolen AT-DT]] | - [[Gamorrean Warrior]] - [[Twi'lek Incinerator]] - [[Luggabeast Munitioneer]] - [[Dowutin Hunter]] | Artic Heavy Trooper  [[Cold-weather Hailfire Droid\|Cold Weather Rebel Hailfire Droid]] |
 
 ## Development
+
+![Key art for Star Wars: Commander|300](https://static.wikia.nocookie.net/starwars/images/a/a1/StarWarsCommander-KeyArt.png/revision/latest/scale-to-width-down/800)
+
+Key art for *Star Wars: Commander*
 
 The game was announced on the Tumblr page of its publisher, [[Disney Interactive]], on [[June 24]], [[2014]]. It had a limited release in certain markets,[^Star-Wars-Commander-Launch-2] including Australia,[^AppAdvice-8] followed by a general release on the iOS platform on August 21, 2014[^Star-Wars-Commander-Launch-2] and a subsequent release on the Android and Windows 8 platforms on September 18, 2014.[^Star-Wars-Commander-on-Android-11] However, the Windows servers and Apple/Android servers are separate from each other, preventing players from interacting across servers.
 

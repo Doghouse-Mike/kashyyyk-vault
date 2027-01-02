@@ -1,8 +1,8 @@
 ---
 title: "Nath"
 source: "https://starwars.fandom.com/wiki/Nath"
-revision: 13948080
-archived: 2026-12-02
+revision: 15919924
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Zabrak culture]]"

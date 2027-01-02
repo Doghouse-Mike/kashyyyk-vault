@@ -4,8 +4,8 @@ aliases:
   - "Star Wars/Marvel: Hope Assembles"
   - "Hope Assembles"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles"
-revision: 15909916
-archived: 2026-12-27
+revision: 15915151
+archived: 2027-01-02
 categories:
   - "[[Category - Future comics]]"
   - "[[Category - Marvel Comics comic miniseries]]"
@@ -23,7 +23,7 @@ tags:
 > | Cover artist(s) | David Marquez[^Marvel-com-2] |
 > | **Publication information** | |
 > | Publisher | [[Marvel Comics]][^Announcement-1] |
-> | Start date | [[January 13]], [[2027]][^Issue-1-3] |
+> | Start date | [[January 20]], [[2027]][^Issue-1-3] |
 > | Format | Miniseries[^Announcement-1] |
 > | Issues | 6[^Announcement-1] |
 
@@ -45,7 +45,7 @@ Full five-part connecting cover
 
 | Issue | Title | Publication date | Trade paperback |
 | --- | --- | --- | --- |
-| 1 | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | [[January 13]], [[2027]][^Issue-1-3] |
+| 1 | [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | [[January 20]], [[2027]][^Issue-1-3] |
 | 2 | [[Star Wars - Marvel - Hope Assembles 2\|*Star Wars/Marvel: Hope Assembles* 2]] | [[February 17]], 2027[^Issue-2-6] |
 | 3 | [[Star Wars - Marvel - Hope Assembles 3\|*Star Wars/Marvel: Hope Assembles* 3]] | [[March 24]], 2027[^Issue-3-7] |
 | 4 | [[Star Wars - Marvel - Hope Assembles 4\|*Star Wars/Marvel: Hope Assembles* 4]] | [[April]] 2027[^EW-4] |
@@ -64,7 +64,7 @@ Full five-part connecting cover
 
 [^Announcement-1]: [*Star Wars* and Marvel Comics Unite in Historic Crossover Event](https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260811180743/https://www.starwars.com/news/star-wars-marvel-comics-crossover-hope-assembles))
 [^Marvel-com-2]: [The 'Star Wars' and Marvel Universes Collide in 'Hope Assembles' Comic Series](https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20260813112151/https://www.marvel.com/articles/comics/star-wars-marvel-hope-assembles-crossover-comic-series-january-2027))
-[^Issue-1-3]: [Full December 2026 Marvel Comics solicitations: New Jessica Jones and Miracleman surprises](https://aiptcomics.com/2026/09/24/full-december-2026-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20260925042736/https://aiptcomics.com/2026/09/24/full-december-2026-marvel-comics-solicitations/))
+[^Issue-1-3]: [Star Wars/Marvel: Hope Assembles (2027) #1](https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20270101024336/https://www.marvel.com/comics/issue/136544/star_warsmarvel_hope_assembles_2027_1)) ‡
 [^EW-4]: [Star Wars and Marvel set first-ever crossover with Kevin Smith-penned comic event: See the cover (exclusive)](https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318) by Nick Romano on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([[August 11]], [[2026]]) ([backup link](https://web.archive.org/web/20260811162856/https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318))
 [^SW-2015-5]: [Disney's Lucasfilm and Marvel Entertainment Join Forces to Publish *Star Wars* Comics and Graphic Novels](https://www.starwars.com/news/lucasfilm-and-marvel-join-forces-to-publish-star-wars-comics-and-graphic-novels) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20190910031541/https://www.starwars.com/news/lucasfilm-and-marvel-join-forces-to-publish-star-wars-comics-and-graphic-novels))
 [^Issue-2-6]: [Full February 2027 Marvel Comics solicitations: Magneto's end, Hulk's infernal war, and Avengers vs. Darth Vader](https://aiptcomics.com/2026/11/19/full-february-2027-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20261120013608/https://aiptcomics.com/2026/11/19/full-february-2027-marvel-comics-solicitations/))
@@ -72,6 +72,7 @@ Full five-part connecting cover
 
 ## External links
 
+- [Full December 2026 Marvel Comics solicitations: New Jessica Jones and Miracleman surprises](https://aiptcomics.com/2026/09/24/full-december-2026-marvel-comics-solicitations/) on [Adventures In Poor Taste](https://aiptcomics.com) ([backup link](https://web.archive.org/web/20260925042736/https://aiptcomics.com/2026/09/24/full-december-2026-marvel-comics-solicitations/))
 - [Star Wars and Marvel set first-ever crossover with Kevin Smith-penned comic event: See the cover (exclusive)](https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318) on [*Entertainment Weekly*](https://en.wikipedia.org/wiki/Entertainment_Weekly) ([backup link](https://web.archive.org/web/20260811162856/https://ew.com/star-wars-marvel-crossover-hope-assembles-comic-event-kevin-smith-exclusive-12037318))
 
 In other languages

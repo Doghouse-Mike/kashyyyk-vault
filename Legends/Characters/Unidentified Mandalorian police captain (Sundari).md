@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Mandalorian police captain (Sundari)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Mandalorian_police_captain_(Sundari)"
-revision: 15808572
-archived: 2026-12-03
+revision: 15917097
+archived: 2027-01-02
 categories:
   - "[[Category - Captains]]"
   - "[[Category - Humans]]"

@@ -1,8 +1,8 @@
 ---
 title: "Crisis on Naboo"
 source: "https://starwars.fandom.com/wiki/Crisis_on_Naboo"
-revision: 15707221
-archived: 2026-12-02
+revision: 15915338
+archived: 2027-01-02
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Canon media]]"
@@ -57,7 +57,7 @@ tags:
 > ―Padmé Amidala, to the Jedi
 >
 
-In the [[Imperial Palace|Jedi Temple]], the members of the [[Jedi High Council]], along with [[Anakin Skywalker|Anakin]] and [[Ahsoka Tano|Ahsoka]], discuss the security measures for [[Supreme Chancellor|Chancellor]] [[Darth Sidious|Palpatine's]] visit to [[Naboo]] for its traditional [[Festival of Light]]. [[Mace Windu]] and [[Yoda]] have since disclosed to the others that [[Obi-Wan Kenobi|Obi-Wan]] is still alive and [[Rako Hardeen|in disguise]], infiltrating [[Count]] [[Dooku]]'s plot to strike against and kidnap the Chancellor. Anakin proves confident and determined to see the mission done – but perhaps a little too much, earning him concerned glances from Windu, Yoda and Ahsoka.
+In the [[Imperial Palace|Jedi Temple]], the members of the [[Jedi High Council]], along with [[Anakin Skywalker]] and [[Ahsoka Tano]], discuss the security measures for [[Supreme Chancellor|Chancellor]] [[Darth Sidious|Palpatine's]] visit to [[Naboo]] for its traditional [[Festival of Light]]. [[Mace Windu]] and [[Yoda]] have since disclosed to the others that [[Obi-Wan Kenobi|Obi-Wan]] is still alive and [[Rako Hardeen|in disguise]], infiltrating [[Count]] [[Dooku]]'s plot to strike against and kidnap the Chancellor. Anakin proves confident and determined to see the mission done – but perhaps a little too much, earning him concerned glances from Windu, Yoda and Ahsoka.
 
 In the meantime, Count Dooku, [[Moralo Eval]], [[Cad Bane]], and his team, consisting of Obi-Wan, [[Embo]], [[Derrown]], and [[Twazzi]], claim possession of a small hangar in [[Theed]] by murdering the mechanics inside. The group congregates, and Bane proceeds to assign his fellow members' individual roles in the plot: Derrown is to take down the deflector shield erected for the Chancellor's protection; Eval is to provide the getaway transport; Embo and Twazzi, disguised as Senate Guards, are assigned to escort the Chancellor; and a disguised Obi-Wan is to provide cover fire and incapacitate the Chancellor with a sniper blaster. A special mapping device is issued to each of them, to lead them to the rendezvous point once the mission has been complete, and a special [[Holographic disguise matrix|holographic disguise matrix]] is used to make them appear as [[Senate Guard|Senate Guards]]. But as they leave for their posts, Dooku takes Bane aside for a moment and advises him to keep a special lookout for Hardeen, of whom the Count has grown suspicious. Finally, Palpatine and his escort, which includes Windu, Anakin and Ahsoka, arrive in Theed, where the Chancellor is welcomed by Queen [[Neeyutnee]] and a group of esteemed [[Galactic Senate|Galactic senators]], among them Naboo's own representative [[Padmé Amidala Naberrie|Padmé Amidala]] and [[Sio Bibble]], governor of Naboo. While security is in place, Palpatine shows little concern for the Count's imminent strike, and in worry of Padmé's safety, Anakin assigns Ahsoka to accompany his wife and the Queen while he takes his place in the mission's front line. While assuming his position, Obi-Wan is finally able to contact Windu and inform him of the important elements of the Count's plan.
 

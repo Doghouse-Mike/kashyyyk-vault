@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Codru-Ji Jedi"
 source: "https://starwars.fandom.com/wiki/Unidentified_Codru-Ji_Jedi"
-revision: 15913560
-archived: 2026-12-31
+revision: 15919756
+archived: 2027-01-02
 categories:
   - "[[Category - Codru-Ji]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -10,7 +10,7 @@ categories:
   - "[[Category - Legends articles]]"
   - "[[Category - New Jedi Order members]]"
 skin_color:
-  - "Fair"
+  - "Light"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -24,15 +24,15 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Codru-Ji]][^Legacy-Era-1] |
 > | Hair color | [[Color - Legends\|Brown]][^Legacy-Era-1] |
-> | Skin color | Fair[^Legacy-Era-1] |
+> | Skin color | Light[^Legacy-Era-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[New Jedi Order]][^Legacy-Era-1] |
 
-A [[Codru-Ji]] **Jedi** with fair skin and [[Color - Legends|brown]] [[Hair - Legends|hair]] served the [[New Jedi Order]].[^Legacy-Era-1] At some point after [[19 ABY - Legends|19 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] was cornered by a [[BL-39 interrogator droid]] while wielding a white-bladed [[Shoto lightsaber - Legends|lightsaber shoto]] in each of their two upper [[Limb - Legends|hands]]. During the encounter, they wore brown [[Jedi apparel - Legends|Jedi robes]] and brown [[Boot - Legends|boots]]. As a [[Jedi training - Legends|trained]] Jedi, the Codru-Ji indiviudal was [[Force-sensitive - Legends|Force-sensitive]].[^Legacy-Era-1]
+A [[Codru-Ji]] **Jedi** with light skin and [[Color - Legends|brown]] [[Hair - Legends|hair]] served the [[New Jedi Order]].[^Legacy-Era-1] At some point after [[19 ABY - Legends|19 ABY]],[^Date-2] the [[Jedi - Legends|Jedi]] was cornered by a [[BL-39 interrogator droid]] while wielding a white-bladed [[Shoto lightsaber - Legends|lightsaber shoto]] in each of their two upper [[Limb - Legends|hands]]. During the encounter, they wore brown [[Jedi apparel - Legends|Jedi robes]] and brown [[Boot - Legends|boots]]. As a [[Jedi training - Legends|trained]] Jedi, the Codru-Ji indiviudal was [[Force-sensitive - Legends|Force-sensitive]].[^Legacy-Era-1]
 
 ## Behind the scenes
 
-This [[Codru-Ji]] was mentioned in *[[Legacy Era Campaign Guide]]*, *[[Star Wars Roleplaying Game]]* source book published by [[Wizards of the Coast]] in [[2009]].[^Legacy-Era-1]
+The Codru-Ji was mentioned in *[[Legacy Era Campaign Guide]]*, a *[[Star Wars Roleplaying Game]]* sourcebook published by [[Wizards of the Coast]] in [[2009]].[^Legacy-Era-1]
 
 ## Sources
 
@@ -41,4 +41,4 @@ This [[Codru-Ji]] was mentioned in *[[Legacy Era Campaign Guide]]*, *[[Star Wars
 ## Notes and references
 
 [^Legacy-Era-1]: *[[Legacy Era Campaign Guide]]*
-[^Date-2]: The *[[Legacy Era Campaign Guide]]* depicts the [[Codru-Ji]] [[Jedi - Legends|Jedi]] facing a [[BL-39 interrogator droid]], which the source book also states was introduced following the [[Galactic Civil War - Legends|Galactic Civil War]]. Since the *[[The Essential Atlas]]* dates the end of the war to [[19 ABY - Legends|19 ABY]], the Jedi must have face the [[Droid - Legends|droid]] at some point after that date.
+[^Date-2]: The *[[Legacy Era Campaign Guide]]* depicts the Codru-Ji [[Jedi - Legends|Jedi]] facing a [[BL-39 interrogator droid]], which the source book also states was introduced following the [[Galactic Civil War - Legends|Galactic Civil War]]. Since the *[[The Essential Atlas]]* dates the end of the war to [[19 ABY - Legends|19 ABY]], the Jedi must have face the [[Droid - Legends|droid]] at some point after that date.

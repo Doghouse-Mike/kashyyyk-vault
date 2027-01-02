@@ -1,8 +1,8 @@
 ---
 title: "Rwook"
 source: "https://starwars.fandom.com/wiki/Rwook"
-revision: 15791482
-archived: 2026-12-03
+revision: 15914483
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Wookiee culture]]"

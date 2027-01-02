@@ -1,8 +1,8 @@
 ---
 title: "Nar Haaska system"
 source: "https://starwars.fandom.com/wiki/Nar_Haaska_system"
-revision: 15410893
-archived: 2026-12-02
+revision: 15920035
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square T-11]]"

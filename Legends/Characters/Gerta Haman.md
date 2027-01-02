@@ -4,8 +4,8 @@ aliases:
   - "Gerta"
   - "Haman"
 source: "https://starwars.fandom.com/wiki/Gerta_Haman"
-revision: 14991562
-archived: 2026-12-02
+revision: 15915019
+archived: 2027-01-02
 categories:
   - "[[Category - Businesspeople]]"
   - "[[Category - Cularin residents]]"
@@ -13,8 +13,6 @@ categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Resistance fighters]]"
-homeworld:
-  - "[[Cularin - Legends]]"
 continuity: "Legends"
 kind: "Characters"
 tags:
@@ -23,13 +21,12 @@ tags:
 > [!infobox|character] Gerta Haman
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Homeworld | [[Cularin - Legends\|Cularin]] |
 > | **Descriptive information** | |
-> | Species | [[Human - Legends\|Human]] |
-> | Gender | [[Gender - Legends\|Female]] |
+> | Species | [[Human - Legends\|Human]][^TRW-1] |
+> | Gender | [[Gender - Legends\|Female]][^TRW-1] |
+> | Pronouns | She/her[^TRW-1] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Jax Warehouse]]<br>• [[Cularin resistance]] |
+> | Affiliation(s) | • [[Jax Warehouse]][^TRW-1]<br>• [[Cularin resistance]][^TRW-1] |
 
 > "*I'm a woman who worked in a warehouse. ... If I'm right or if I'm wrong, I go back to the same job. It's a question of what kind of world I'll be working in when it's all done. What kind of world we'll all be working in. I'm doing this because it has to be done, same as everybody else here.*"
 >
@@ -46,7 +43,7 @@ Gerta decided to disappear with a few other people from [[Gadrin]] and Hedrett, 
 
 Gerta became the informal leader of the resistance, with [[Nim'Ri]] and [[Broof Yurdel]] as her chief advisers. She wanted to avoid bloodshed, and was adamant that the resistance would not be the first to initiate deadly force.[^TRW-1]
 
-Independent gents sent by Master Qel-Bertuk eventually found the resistance base. Haman, Nim'Ri and Yurdel met with them and tried to convince them not to reveal anything about the resistance.[^TRW-1]
+Independent agents sent by Master Qel-Bertuk eventually found the resistance base. Haman, Nim'Ri and Yurdel met with them and tried to convince them not to reveal anything about the resistance.[^TRW-1]
 
 One month later, Haman decided to look for some secret files of the Cartel, specifically reports on how they get their charter for Cularin and their account records of that time, which would specify which Cularin officers were bribed. She obtained speeders for the escape and an advanced, highly-modified datapad (probably a work by famed slicer [[Baylan]]) to extract information from the Cartel's computers, but she also needed someone from outside the resistance to approach the local [[Metatheran Cartel operations office]] in Gadrin. She then asked one of the members of the resistance, [[Corporal - Legends|Corporal]] [[Ortin]] from [[Office of Peace and Security|OPS]], to organize a secret meeting with those independent agents at the [[OPS third sector precinct house]]. Haman returned to the secret base of Cloud Mountain mines using a secret way.[^ARv-2]
 

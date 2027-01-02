@@ -1,8 +1,8 @@
 ---
 title: "Charles Paul Wilson III"
 source: "https://starwars.fandom.com/wiki/Charles_Paul_Wilson_III"
-revision: 15366022
-archived: 2026-12-02
+revision: 15914551
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -17,3 +17,7 @@ tags:
 
 - [[Star Wars Adventures - Tales from Vader's Castle 5|*Star Wars Adventures: Tales from Vader's Castle* 5]]
 - [[Star Wars Adventures - Return to Vader's Castle 5|*Star Wars Adventures: Return to Vader's Castle* 5]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Charles_Paul_Wilson_III)

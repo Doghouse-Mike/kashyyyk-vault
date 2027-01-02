@@ -19,8 +19,8 @@ aliases:
   - "Yu'shaa the Prophet"
   - "Yu'shaa, the Prophet"
 source: "https://starwars.fandom.com/wiki/Nom_Anor"
-revision: 15805227
-archived: 2026-12-02
+revision: 15919900
+archived: 2027-01-02
 categories:
   - "[[Category - Domain Anor]]"
   - "[[Category - Individuals with he - him pronouns]]"

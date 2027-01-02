@@ -3,8 +3,8 @@ title: "September 19"
 aliases:
   - "Sep 19"
 source: "https://starwars.fandom.com/wiki/September_19"
-revision: 15892210
-archived: 2026-12-21
+revision: 15915538
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,15 +28,19 @@ tags:
 - [[2018]] – [[Lando - Double or Nothing 5|*Lando - Double or Nothing* 5]] published.
 - 2018 – *[[Star Wars - Doctor Aphra Vol. 1|Star Wars: Doctor Aphra Vol. 1]]* published.
 - 2018 – [[Star Wars (2015) 54|*Star Wars* (2015) 54]] published.
+- [[2019]] – [[Star Wars - Das offizielle Magazin 95|*Star Wars - Das offizielle Magazin* 95]] published.[^DOM95-2]
 - [[2023]] – *[[Star Wars - Bounty Hunters Vol. 6 — Bedlam on Bestine|Star Wars: Bounty Hunters Vol. 6 — Bedlam on Bestine]]* published.
 - 2023 – [[Star Wars - The High Republic Adventures – The Nameless Terror (trade paperback)|*Star Wars: The High Republic Adventures - The Nameless Terror* trade paperback]] published.
 - 2023 – "[[Part Six - Far, Far Away|Part Six: Far, Far Away]]" airs on Disney+.
+- 2023 – [[Star Wars - Das offizielle Magazin 111|*Star Wars - Das offizielle Magazin* 111]] published.[^DOM111-3]
 - [[2024]] – *[[Padawan's Pride]]* published.
 - [[2025]] – *[[LEGO Star Wars - Rebuild the Galaxy - Pieces of the Past|LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past]]* premiered on Disney+.
 
 ## Notes and references
 
 [^Cynthia-Martin-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^DOM95-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 95](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-95-ydoswm00319) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220627084812/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-95-ydoswm00319))
+[^DOM111-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 111](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-111-ydoswm00323) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231023022812/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-111-ydoswm00323))
 
 ## External links
 

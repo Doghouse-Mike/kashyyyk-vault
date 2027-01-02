@@ -5,8 +5,8 @@ aliases:
   - "Sith Trooper"
   - "Sith trooper officer"
 source: "https://starwars.fandom.com/wiki/Sith_trooper"
-revision: 15819430
-archived: 2026-12-03
+revision: 15916426
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Sith Eternal military specializations]]"
@@ -369,7 +369,7 @@ However, the 2021 reference book *[[Star Wars - The Secrets of the Sith|Star War
 [^FOVillains-41]: *[[Journey to Star Wars - The Rise of Skywalker - First Order Villains|Journey to Star Wars: The Rise of Skywalker: First Order Villains]]*
 [^LEGO-Characters-42]: *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 [^Ultimate-New-43]: *[[Ultimate Star Wars, New Edition]]*
-[^De-Agostini-44]: [Star Wars Bust Collection](https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars) on [[De Agostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20230210163044/https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars))
+[^De-Agostini-44]: [Star Wars Bust Collection](https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars) on [[DeAgostini]]'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20230210163044/https://www.planetadeagostini.es/miniaturas-figuras/bustos-star-wars))
 [^Bust74-45]: [[Star Wars Bust Collection 74|*Star Wars Bust Collection*: Sith Jet Trooper]] [[Character|Character: Sith Jet Trooper]]
 [^Bust71-46]: [[Star Wars Bust Collection 71|*Star Wars Bust Collection*: Sith Trooper]] [[Character|Character: Sith Trooper]]
 [^2025-Character-Encyclopedia-47]: *[[LEGO Star Wars Character Encyclopedia Updated Edition]]* |
@@ -389,4 +389,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82_%D1%81%D0%B8%D1%82%D1%96%D0%B2)
 
 - Related categories:
-- Sith trooper variants
+- [[Category - Sith trooper variants|Sith trooper variants]]

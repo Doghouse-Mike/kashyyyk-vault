@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (36)
+## Pages in this category (37)
 
 - [[A-9 Vigilance interceptor]]
 - [[Arquitens-class 546]]
@@ -30,6 +30,7 @@ In other languages
 - [[Crusader-class corvette]]
 - [[Executor-class Star Dreadnought - Legends|Executor-class Star Dreadnought/Legends]]
 - [[GAT-12j]]
+- [[Gladiator-class Star Destroyer]]
 - [[Gozanti-class Assault Carrier]]
 - [[I-7 Howlrunner]]
 - [[Immobilizer 418 Interdictor-class Heavy Cruiser]]

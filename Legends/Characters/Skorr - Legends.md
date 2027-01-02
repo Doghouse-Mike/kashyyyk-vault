@@ -4,10 +4,10 @@ aliases:
   - "Skorr/Legends"
   - "Skoff"
 source: "https://starwars.fandom.com/wiki/Skorr/Legends"
-revision: 15911771
-archived: 2026-12-29
+revision: 15919994
+archived: 2027-01-02
 categories:
-  - "[[Category - Bounty Hunters' Guild bounty hunters]]"
+  - "[[Category - Bounty hunters]]"
   - "[[Category - Cyborgs with prosthetics]]"
   - "[[Category - Humanoids]]"
   - "[[Category - Individuals of unidentified species]]"

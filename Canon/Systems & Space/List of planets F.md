@@ -1,8 +1,8 @@
 ---
 title: "List of planets F"
 source: "https://starwars.fandom.com/wiki/List_of_planets_F"
-revision: 15685043
-archived: 2026-12-02
+revision: 15919675
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lists of planets]]"
@@ -65,7 +65,7 @@ tags:
 [^Collapse-16]: *[[Collapse of the Republic]]*
 [^Galactic-Defense-17]: *[[Star Wars - Galactic Defense|Star Wars: Galactic Defense]]*
 [^Galaxy-s-Edge-18]: [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] – The park has official backstory elements that, though not directly published for the public, are officially canon per the location's show guides and employees, and the details can be obtained verbally from cast members working the stores.
-[^CV-New-19]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*
+[^CV-New-19]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Spark-of-the-Resistance-20]: *[[Spark of the Resistance]]*
 [^Nobody-s-Listening--21]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Nobody's Listening!]]"
 [^Dawn-of-Rebellion-VG-22]: *[[Star Wars - Dawn of Rebellion - The Visual Guide|Star Wars: Dawn of Rebellion: The Visual Guide]]*
@@ -77,7 +77,7 @@ tags:
 [^Inquisitor-Rise-of-the-Red-Blade-28]: *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]*
 [^Florrum-DB-29]: [Florrum](https://www.starwars.com/databank/florrum) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170806132403/https://www.starwars.com/databank/florrum))
 [^Revival-30]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Revival (episode)|Revival]]"
-[^Gwarm-31]:  [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
+[^Gwarm-31]: [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
 [^Dooku-Captured-32]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Dooku Captured]]"
 [^Florrum-Coordinates-33]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]* places Florrum in what [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] identifies as grid square R-5 of the [[Standard Galactic Grid]].
 [^The-Lost-Jedi-Ship-34]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Lost Jedi Ship]]"

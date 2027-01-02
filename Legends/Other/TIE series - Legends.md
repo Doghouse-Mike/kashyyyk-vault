@@ -6,8 +6,8 @@ aliases:
   - "TIE variants"
   - "TIE-class starfighter"
 source: "https://starwars.fandom.com/wiki/TIE_series/Legends"
-revision: 15793149
-archived: 2026-12-03
+revision: 15918481
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship lines]]"
@@ -118,5 +118,5 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A1%D0%B5%D1%80%D1%96%D1%8F_TIE)
 
 - Related categories:
-- TIE series models
-- TIE series starships
+- [[Category - TIE series models|TIE series models]]
+- [[Category - TIE series starships|TIE series starships]]

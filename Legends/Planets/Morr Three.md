@@ -5,8 +5,8 @@ aliases:
   - "Morr 3"
   - "Morr III"
 source: "https://starwars.fandom.com/wiki/Morr_Three"
-revision: 15780593
-archived: 2026-12-02
+revision: 15919891
+archived: 2027-01-02
 categories:
   - "[[Category - Astronomical objects in the New Territories]]"
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"

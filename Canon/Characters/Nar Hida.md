@@ -1,8 +1,8 @@
 ---
 title: "Nar Hida"
 source: "https://starwars.fandom.com/wiki/Nar_Hida"
-revision: 15714556
-archived: 2026-12-02
+revision: 15920028
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Freighter trampers]]"
@@ -56,7 +56,7 @@ The name originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity,
 [^AND-5]: [[A New Dawn (novel)|*A New Dawn*]]
 [^365Days-6]: *[[Creating the Worlds of Star Wars - 365 Days|Creating the Worlds of Star Wars: 365 Days]]*
 [^Veekhoven-7]: Direct message from [[Tim Veekhoven]] — Used with permission
-[^BMFdate-8]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[De Agostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 50|*Star Wars: Build the Millennium Falcon* 50]] was published around [[December 16]], 2015.
+[^BMFdate-8]: The [[Star Wars - Build the Millennium Falcon 2|second issue]] of the [[DeAgostini]] weekly magazine *[[Star Wars - Build the Millennium Falcon|Star Wars: Build the Millennium Falcon]]* was set to be published on [[January 14]], [[2015]], according to  [De Agostini Publishing: *Build the Millennium Falcon Magazine* & Model](http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp) by Chris Wyman on [[TheForce.net]] ([[January 8]], [[2015]]) ([backup link](https://web.archive.org/web/20161106134715/http://www.theforce.net/story/front/De_Agostini_Publishing_Build_the_Millennium_Falcon_Magazine_Model_161865.asp)). Therefore, [[Star Wars - Build the Millennium Falcon 50|*Star Wars: Build the Millennium Falcon* 50]] was published around [[December 16]], 2015.
 [^Walker-9]: ![StarWarsDotComBlogsLogoStacked|45](https://static.wikia.nocookie.net/starwars/images/a/a6/StarWarsDotComBlogsLogoStacked.png/revision/latest/scale-to-width-down/800) [Nar Hida: The Story Behind the Story](https://web.archive.org/web/20061115052606/https://blogs.starwars.com/narbflick/9) — [[Gregory Walker|NarbFlick]]'s [official blog](https://blogs.starwars.com) on [[Star Wars - Blogs|StarWars.com]]  ([original site](https://blogs.starwars.com/narbflick/9) is defunct)
 [^DB-10]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Hida, Nar](https://web.archive.org/web/20100209162700/http://starwars.com/databank/character/narhida/index.html) in the [[Databank (original)|Databank]]  ([original site](http://starwars.com/databank/character/narhida/index.html) is defunct)
 [^DBDate-11]: [What's the Story, Round 7](https://web.archive.org/web/20080608205917/https://www.starwars.com/databank/updates/news20060928.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/updates/news20060928.html) is defunct)

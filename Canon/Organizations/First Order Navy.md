@@ -4,8 +4,8 @@ aliases:
   - "First Order fleet"
   - "Navy (First Order)"
 source: "https://starwars.fandom.com/wiki/First_Order_Navy"
-revision: 15884081
-archived: 2026-12-02
+revision: 15914457
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - First Order military units]]"
@@ -346,4 +346,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A4%D0%BB%D0%BE%D1%82_%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D1%83)
 
 - Related categories:
-- First Order Navy units
+- [[Category - First Order Navy units|First Order Navy units]]

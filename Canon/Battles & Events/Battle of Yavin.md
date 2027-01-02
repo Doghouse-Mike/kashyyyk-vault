@@ -7,8 +7,8 @@ aliases:
   - "Miracle of Yavin"
   - "The Battle of Yavin"
 source: "https://starwars.fandom.com/wiki/Battle_of_Yavin"
-revision: 15911289
-archived: 2026-12-29
+revision: 15915223
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in the Yavin system]]"
   - "[[Category - Battles of the Galactic Civil War]]"
@@ -176,6 +176,8 @@ Additionally, according to [[Everi Chalis]], Palpatine was convinced that the in
 
 ### Further influence
 
+#### Vader's "master stroke"
+
 > "*The loss of the Death Star made the galaxy think they could rebel. This has shown that the rebellion can* never win*.*"\
 > "*Hmph. It is… satisfactory.*"
 >
@@ -189,17 +191,27 @@ Additionally, according to [[Everi Chalis]], Palpatine was convinced that the in
 
 Darth Vader argues that his "master stroke," the Battle of Mako-Ta, has made up for the loss of the Death Star.
 
-In [[1 ABY]],[^Timelines-41] Vader sprung a major trap against the rebellion in the [[Battle of Mako-Ta]], which he described as an attack on the Alliance's hope itself to Admiral [[Kendal Ozzel]].[^SW-2015-50-42] The battle would end with major rebel leaders dead, over half of the cruisers in the Alliance Navy destroyed, and over ninety percent of the [[Rebel Alliance Starfighter Corps]] lost. In his report to Palpatine, Vader argued his "master stroke," as Palpatine called it, was a success despite some rebel forces managing to escape: whereas the Battle of Yavin had shown weakness in the Empire, the Battle of Mako-Ta did the same for the rebellion, with Vader declaring the galaxy would see it as proof the Alliance would never succeed in its crusade.[^SW-2015-55-40] Ultimately, however, galactic sentiment continued to turn against the Empire as the war continued.[^For-the-Love-43]
+In [[1 ABY]],[^Timelines-41] Vader sprung a major trap against the rebellion in the [[Battle of Mako-Ta]], which he described as an attack on the Alliance's hope itself to Admiral [[Kendal Ozzel]].[^SW-2015-50-42] The battle would end with major rebel leaders dead, over half of the cruisers in the Alliance Navy destroyed, and over ninety percent of the [[Rebel Alliance Starfighter Corps]] lost. In his report to Palpatine, Vader argued his "master stroke," as Palpatine called it, was a success despite some rebel forces managing to escape: whereas the Battle of Yavin had shown weakness in the Empire, the Battle of Mako-Ta did the same for the rebellion, with Vader declaring the galaxy would see it as proof the Alliance would never succeed in its crusade.[^SW-2015-55-40]
 
-Even years after the Battle of Yavin,[^Circa-2-Date-44] Imperial supply lines remained thinly stretched after to the rebellion's victory at Yavin and as the Galactic Civil War continued. Due to those thinly stretched supply lines, the elite stormtroopers of [[Task Force 99]] found themselves left to their own devices while performing their duties. The squad's leader, [[Sergeant]] [[Kreel]], truly believed in the Empire and thought its victory in the Galactic Civil War was inevitable even despite the loss of the Death Star; as he reasoned, the Empire would be able to build twenty more battle stations to make up for the loss of one, whereas the rebels lacked such firepower and could not match Imperial numbers. However, upon landing on the once-Imperial loyal world of [[Horford]][^For-the-Love-43] at some point during or after [[2 ABY]][^Circa-2-Date-44] and seeing how its populous had turned on the regime, Kreel came to believe the war was lost: in seeing people flee from his squad in fear and watching children play as the Heroes of Yavin, he believed the hearts and minds of the galactic populous were what mattered, instead of weapons like the Death Star, and realized stormtroopers like himself had hurt the Empire's reputation. Consumed by fear that they would be remembered as villains once the histories of the war were written, the squadron turned its weapons on the population.[^For-the-Love-43]
+That the Alliance was not totally destroyed at Mako-Ta, however, prevented the battle from being a full physiological victory for the Empire: to some portions of the Imperial Military, the Galactic Civil War came to be defined by battles where the Alliance was on the verge of destruction, only for it to escape from defeat, thereby prolonging the war, which these portions saw had happened before at the [[Battle of Atollon]] and Battle of Yavin. With each successful rebel escape, Imperial morale was damaged more and more.[^Rise-and-Fall-43] Indeed, while the Battle of Mako-Ta had been a major blow to the Alliance[^SW-2015-55-40] and was a blow to rebel morale,[^StarPilots-44] it did not mark the end to rebellion[^Rise-and-Fall-43] as Palpatine and Vader had hoped.[^SW-2015-55-40] Indeed, galactic sentiment ultimately continued to turn against the Empire as the war continued.[^For-the-Love-45]
 
-In [[3 ABY]],[^Date-45] [[Lieutenant]] [[Gorr]] of the *Tarkin's Will*, formerly known as *Fortitude*, proposed to [[Commander]] Ellian Zahra to execute repairs on the Star Destroyer's hull. Zahra replied that the ship represented a memorial to the destruction of the Death Star and told the lieutenant the ship's history during the Battle of Yavin. The commander also mentioned that when Vader offered her any vessel in the [[Imperial Navy|fleet]] to hunt for the rebel remnants, she chose the *Fortitude* because of what it represented. Zahra continued, saying that she picked the ship's crew among those who had lost someone close to them during the Battle of Yavin. After hearing the story, Gorr asked Zahra if she had lost someone during the battle as well and offered his sympathies to her.[^Star-Wars-3-17] Death Star debris could still be found in the atmosphere of Yavin 8[^Outlaws-32] around that same year[^OutlawsDate-46] according to the [[Unidentified Quarren spacer's cousin|cousin]] of a [[Unidentified Quarren spacer|Quarren spacer]], who heard from their cousin what it was like to see the Death Star's destruction and later shared that story to an [[Engineer|engineer]] in the [[Bestine Cantina]][^Outlaws-32] around 3 ABY. Around the same time,[^OutlawsDate-46] an announcement honoring the memory of the Imperials killed in the battle was broadcast in the [[Myrra Spaceport]] on the Outer Rim planet [[Akiva]].[^Outlaws-32]
+#### Continued disruption
+
+Even years after the Battle of Yavin,[^Circa-2-Date-46] Imperial supply lines remained thinly stretched after to the rebellion's victory at Yavin and as the Galactic Civil War continued. Due to those thinly stretched supply lines, the elite stormtroopers of [[Task Force 99]] found themselves left to their own devices while performing their duties. The squad's leader, [[Sergeant]] [[Kreel]], truly believed in the Empire and thought its victory in the Galactic Civil War was inevitable even despite the loss of the Death Star.[^For-the-Love-45]
+
+As he reasoned, the Empire would be able to build twenty more battle stations to make up for the loss of one, whereas the rebels lacked such firepower and could not match Imperial numbers. However, upon landing on the once-Imperial loyal world of [[Horford]][^For-the-Love-45] at some point during or after [[2 ABY]][^Circa-2-Date-46] and seeing how its populous had turned on the regime, Kreel came to believe the war was lost: in seeing people flee from his squad in fear and watching children play as the Heroes of Yavin, he believed the hearts and minds of the galactic populous were what mattered, instead of weapons like the Death Star, and realized stormtroopers like himself had hurt the Empire's reputation. Consumed by fear that they would be remembered as villains once the histories of the war were written, the squadron turned its weapons on the population.[^For-the-Love-45]
+
+#### Reflections around 3 ABY
+
+In [[3 ABY]],[^Date-47] [[Lieutenant]] [[Gorr]] of the *Tarkin's Will*, formerly known as *Fortitude*, proposed to [[Commander]] Ellian Zahra to execute repairs on the Star Destroyer's hull. Zahra replied that the ship represented a memorial to the destruction of the Death Star and told the lieutenant the ship's history during the Battle of Yavin. The commander also mentioned that when Vader offered her any vessel in the [[Imperial Navy|fleet]] to hunt for the rebel remnants, she chose the *Fortitude* because of what it represented. Zahra continued, saying that she picked the ship's crew among those who had lost someone close to them during the Battle of Yavin. After hearing the story, Gorr asked Zahra if she had lost someone during the battle as well and offered his sympathies to her.[^Star-Wars-3-17]
+
+Death Star debris could still be found in the atmosphere of Yavin 8[^Outlaws-32] around that same year[^OutlawsDate-48] according to the [[Unidentified Quarren spacer's cousin|cousin]] of a [[Unidentified Quarren spacer|Quarren spacer]], who heard from their cousin what it was like to see the Death Star's destruction. The [[Spacer|spacer]] later shared that story to an [[Engineer|engineer]] in the [[Bestine Cantina]][^Outlaws-32] around 3 ABY. Around the same time,[^OutlawsDate-48] an announcement honoring the memory of the Imperials killed in the battle was broadcast in the [[Myrra Spaceport]] on the Outer Rim planet [[Akiva]].[^Outlaws-32]
 
 ### New Republic Era
 
-Six years before the [[Hosnian Cataclysm|destruction]] of the [[Hosnian system]], an unofficial political faction in the [[New Republic]]'s [[New Republic Senate|Galactic Senate]] known to admire the Galactic Empire's rule, the [[Centrists]], questioned the official New Republic historical accounts of the Battle of Yavin and the [[Galaxy|Galactic]] Civil War. They believed that the Death Star was destroyed by an Imperial [[Treason|traitor]] and not by Luke Skywalker and the Rebel Alliance. Another Centrist, Senator Ransolm Casterfo, would later remind Leia Organa how the destruction of the Death Star had cost thousand of fairly-innocent workers and employees their lives while listing the flaws of the Rebellion.[^Bloodline-47]
+Six years before the [[Hosnian Cataclysm|destruction]] of the [[Hosnian system]], an unofficial political faction in the [[New Republic]]'s [[New Republic Senate|Galactic Senate]] known to admire the Galactic Empire's rule, the [[Centrists]], questioned the official New Republic historical accounts of the Battle of Yavin and the [[Galaxy|Galactic]] Civil War. They believed that the Death Star was destroyed by an Imperial [[Treason|traitor]] and not by Luke Skywalker and the Rebel Alliance. Another Centrist, Senator Ransolm Casterfo, would later remind Leia Organa how the destruction of the Death Star had cost thousand of fairly-innocent workers and employees their lives while listing the flaws of the Rebellion.[^Bloodline-49]
 
-Some time during the [[New Republic Era]], the [[Ithorian]] cartographer [[Gammit Chond]] created a collection of maps that used a [[Galactic standard calendar (2)|calendar system]] dating all events in reference to the Battle of Yavin.[^GA-48]
+Some time during the [[New Republic Era]], the [[Ithorian]] cartographer [[Gammit Chond]] created a collection of maps that used a [[Galactic standard calendar (2)|calendar system]] dating all events in reference to the Battle of Yavin.[^GA-50]
 
 ## Participants
 
@@ -244,9 +256,10 @@ Some time during the [[New Republic Era]], the [[Ithorian]] cartographer [[Gammi
 | --- | --- | --- | --- |
 | [[Anakin Skywalker\|Darth Vader]][^ANH-1] |  |  | Survived[^ANH-1] |
 | [['Backstabber'\|"Backstabber"]][^ANH-1] |  |  | KIA[^ANH-1] |
-| [[Mithel]][^ANH-1] | [[Black Two]][^X-wing-Expansion-49] |  | KIA[^ANH-1] |
+| [[Mithel]][^ANH-1] | [[Black Two]][^X-wing-Expansion-51] |  | KIA[^ANH-1] |
 | [[Senior Lieutenant\|Sr. Lt.]] [[Iden Versio]][^Inferno-Squad-15] | [[Sigma Three]][^Inferno-Squad-15] |  | Survived[^Inferno-Squad-15] |
-| [['Wampa'\|"Wampa"]][^X-wing-Expansion-49] | [[Black Eleven]][^X-wing-Expansion-49] |  |  |
+| [['Wampa'\|"Wampa"]][^X-wing-Expansion-51] | [[Black Eleven]][^X-wing-Expansion-51] |  |  |
+| [['Dark Curse'\|"Dark Curse"]][^Dark-Curse-52] |  |  | KIA[^ANH-1] |
 | [[Kela Neerik]][^Inferno-Squad-15] | *Black Squadron*[^Inferno-Squad-15] |  |  |
 
 **Death Star Personnel**
@@ -254,24 +267,24 @@ Some time during the [[New Republic Era]], the [[Ithorian]] cartographer [[Gammi
 | Name | Status |
 | --- | --- |
 | [[Grand Moff]] [[Wilhuff Tarkin]][^ANH-1] | KIA[^ANH-1] |
-| [[Colonel\|Col.]] [[Wullf Yularen]][^ALD-50] | KIA[^ALD-50] |
-| [[Admiral\|Adm.]] [[Conan Antonio Motti]][^Motti-Encyclopedia-51] | KIA[^Motti-Encyclopedia-51] |
-| [[General\|Gen.]] [[Trech Molock]][^Rise-and-Fall-52] | KIA[^Rise-and-Fall-52] |
+| [[Colonel\|Col.]] [[Wullf Yularen]][^ALD-53] | KIA[^ALD-53] |
+| [[Admiral\|Adm.]] [[Conan Antonio Motti]][^Motti-Encyclopedia-54] | KIA[^Motti-Encyclopedia-54] |
+| [[General\|Gen.]] [[Trech Molock]][^Rise-and-Fall-43] | KIA[^Rise-and-Fall-43] |
 | [[Lieutenant\|Lt.]] [[Tanbris]][^ANH-1] |  |
 | [[Chief]] [[Moradmin Bast]][^ANH-1] | KIA[^ANH-1] |
-| Chief [[Siward Cass]][^Rise-and-Fall-52] | KIA[^Rise-and-Fall-52] |
+| Chief [[Siward Cass]][^Rise-and-Fall-43] | KIA[^Rise-and-Fall-43] |
 | [[Ensign]] [[Jude Edivon]][^LS-21] | KIA[^LS-21] |
-| [[MSE-6-G735Y]][^Of-MSE-6-and-Men-53] | KIA[^Of-MSE-6-and-Men-53] |
+| [[MSE-6-G735Y]][^Of-MSE-6-and-Men-55] | KIA[^Of-MSE-6-and-Men-55] |
 
 ## Behind the scenes
 
 The Battle of Yavin first appeared in the [[1977]] film, [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]].[^ANH-1]
 
-The timeline of *Star Wars* is most often based upon this event, where events are dated as happening so many years "Before the Battle of Yavin" (BBY) or "After the Battle of Yavin" (ABY).[^GA-48]
+The timeline of *Star Wars* is most often based upon this event, where events are dated as happening so many years "Before the Battle of Yavin" (BBY) or "After the Battle of Yavin" (ABY).[^GA-50]
 
 The short stories in *[[From a Certain Point of View]]* are inconsistent regarding some elements of the battle. "[[Sparks (short story)|Sparks]]" establishes that [[Green Squadron (Rebel Alliance)|Green Squadron]] fought at the Battle of Yavin,[^Sparks-10] whereas "[[Grounded]]" states that only [[Red Squadron (Rebel Alliance)|Red Squadron]] and [[Gold Squadron (Rebel Alliance)|Gold Squadron]] fought at the battle.[^Grounded-18] This article assumes "Sparks" is correct, because "Grounded" additionally establishes that there were 22 [[T-65B X-wing starfighter|T-65B X-wing starfighters]] that fought in the battle, and "[[Duty Roster]]" states that Red Squadron had twelve pilots at the Battle of Yavin.[^Duty-Roster-19] "Grounded" additionally established that 5 X-wings, 1 Y-wing and 1 U-Wing were left behind at the Massassi base because there was no available pilots,[^Grounded-18] whereas "Duty Roster" stated that several pilots stayed behind at the base during the battle.[^Duty-Roster-19] This article assumes that Duty Roster is correct.
 
-The reference book *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]* says a Red Squadron pilot flying as [[Red 16]] took part in the battle,[^SG-54] which cannot be possible if only twelve Red Squadron pilots were involved.[^Duty-Roster-19] Additionally, the *[[Battle of Yavin Scenario Pack]]* released by [[Fantasy Flight Games]] claimed that the [[TIE - IN interceptor|TIE/IN interceptors]] of [[Sigma Squadron]] took part in the battle.[^Yavin-FFG-55] However, other sources confirmed Tarkin refused to send out reinforcements beyond the group of TIE fighters, [[Black Squadron (Galactic Empire)|Black Squadron]], Vader ordered into battle.[^Battles-6][^On-the-Front-Lines-9]
+The reference book *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]* says a Red Squadron pilot flying as [[Red 16]] took part in the battle,[^SG-56] which cannot be possible if only twelve Red Squadron pilots were involved.[^Duty-Roster-19] Additionally, the *[[Battle of Yavin Scenario Pack]]* released by [[Fantasy Flight Games]] claimed that the [[TIE - IN interceptor|TIE/IN interceptors]] of [[Sigma Squadron]] took part in the battle.[^Yavin-FFG-57] However, other sources confirmed Tarkin refused to send out reinforcements beyond the group of TIE fighters, [[Black Squadron (Galactic Empire)|Black Squadron]], Vader ordered into battle.[^Battles-6][^On-the-Front-Lines-9]
 
 ## Appearances
 
@@ -352,19 +365,21 @@ The reference book *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, 
 [^SW-2015-55-40]: [[Star Wars (2015) 55|*Star Wars* (2015) 55]]
 [^Timelines-41]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
 [^SW-2015-50-42]: [[Star Wars (2015) 50|*Star Wars* (2015) 50]]
-[^For-the-Love-43]: "[[For the Love of the Empire]]" — [[A New Legacy 1|*A New Legacy* 1]]
-[^Circa-2-Date-44]: [Marvel Comics Celebrates Their History of Star Wars Comic Book Storytelling in 'Star Wars: A New Legacy' #1](https://www.marvel.com/articles/comics/star-wars-a-new-legacy-1-marvel-comics-history) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20241129085428/https://www.marvel.com/articles/comics/star-wars-a-new-legacy-1-marvel-comics-history)) establishes the events of the story "[[For the Love of the Empire]]" take place after [[Task Force 99]]'s last appearance in [[Star Wars (2015) 61|*Star Wars* (2015) 61]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of to around [[2 ABY]]. As such, the events of the comic occur around 2 [['ABY-BBY' dating system|ABY]] at the absolute earliest, which would put it to around two [[Standard year|years]] after the **Battle of Yavin** per *Star Wars: Timelines*.
-[^Date-45]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars (2020) 3|*Star Wars* (2020) 3]] to [[3 ABY]].
-[^OutlawsDate-46]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
-[^Bloodline-47]: [[Bloodline (novel)|*Bloodline*]]
-[^GA-48]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
-[^X-wing-Expansion-49]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[TIE - ln Fighter Expansion Pack|TIE/ln Fighter Expansion Pack]] Card: ["Mauler" Mithel — Black Two — TIE/ln Fighter](https://xwing-miniatures-second-edition.fandom.com/wiki/%22Mauler%22_Mithel)
-[^ALD-50]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
-[^Motti-Encyclopedia-51]: [Admiral Motti](https://archive.is/ZQ55Q) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-motti) is defunct)
-[^Rise-and-Fall-52]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
-[^Of-MSE-6-and-Men-53]: "[[Of MSE-6 and Men]]" — *[[From a Certain Point of View]]*
-[^SG-54]: *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]*
-[^Yavin-FFG-55]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Battle of Yavin Scenario Pack]] |
+[^Rise-and-Fall-43]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
+[^StarPilots-44]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
+[^For-the-Love-45]: "[[For the Love of the Empire]]" — [[A New Legacy 1|*A New Legacy* 1]]
+[^Circa-2-Date-46]: [Marvel Comics Celebrates Their History of Star Wars Comic Book Storytelling in 'Star Wars: A New Legacy' #1](https://www.marvel.com/articles/comics/star-wars-a-new-legacy-1-marvel-comics-history) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20241129085428/https://www.marvel.com/articles/comics/star-wars-a-new-legacy-1-marvel-comics-history)) establishes the events of the story "[[For the Love of the Empire]]" take place after [[Task Force 99]]'s last appearance in [[Star Wars (2015) 61|*Star Wars* (2015) 61]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of to around [[2 ABY]]. As such, the events of the comic occur around 2 [['ABY-BBY' dating system|ABY]] at the absolute earliest, which would put it to around two [[Standard year|years]] after the **Battle of Yavin** per *Star Wars: Timelines*.
+[^Date-47]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of [[Star Wars (2020) 3|*Star Wars* (2020) 3]] to [[3 ABY]].
+[^OutlawsDate-48]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([[July 19]], [[2024]]): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[[Star Wars Outlaws]]* to [[3 ABY]].
+[^Bloodline-49]: [[Bloodline (novel)|*Bloodline*]]
+[^GA-50]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]*
+[^X-wing-Expansion-51]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[TIE - ln Fighter Expansion Pack|TIE/ln Fighter Expansion Pack]] Card: ["Mauler" Mithel — Black Two — TIE/ln Fighter](https://xwing-miniatures-second-edition.fandom.com/wiki/%22Mauler%22_Mithel)
+[^Dark-Curse-52]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Battle of Yavin Scenario Pack]] Card: ["Dark Curse" — TIE/ln Fighter](https://xwing-miniatures-second-edition.fandom.com/wiki/%22Dark_Curse%22)
+[^ALD-53]: *[[Aftermath - Life Debt|Aftermath: Life Debt]]*
+[^Motti-Encyclopedia-54]: [Admiral Motti](https://archive.is/ZQ55Q) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/admiral-motti) is defunct)
+[^Of-MSE-6-and-Men-55]: "[[Of MSE-6 and Men]]" — *[[From a Certain Point of View]]*
+[^SG-56]: *[[Star Wars Super Graphic - A Visual Guide to a Galaxy Far, Far Away|Star Wars Super Graphic: A Visual Guide to a Galaxy Far, Far Away]]*
+[^Yavin-FFG-57]: *[[Star Wars - X-Wing Second Edition|Star Wars: X-Wing Second Edition]]* — [[Battle of Yavin Scenario Pack]] |
 | --- |
 
 \

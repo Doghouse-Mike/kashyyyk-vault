@@ -1,8 +1,8 @@
 ---
 title: "Bryce Dallas Howard"
 source: "https://starwars.fandom.com/wiki/Bryce_Dallas_Howard"
-revision: 15901725
-archived: 2026-12-21
+revision: 15915228
+archived: 2027-01-02
 categories:
   - "[[Category - Actors who have portrayed Yaddle]]"
   - "[[Category - Star Wars - Tales of the Jedi voice actors]]"
@@ -81,6 +81,7 @@ Howard is the neice of actor [[Clint Howard]].[^EW-6] She is also married to [[S
 - [Skeleton Crew | Creatures & Droids | Now Streaming on Disney+](https://www.youtube.com/watch?v=1b2G66EbJq0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20241210195218/https://www.youtube.com/watch?v=1b2G66EbJq0))
 - [Skeleton Crew | Press All The Buttons | Disney+](https://www.youtube.com/watch?v=goDB1ftTzjA) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250106202050/https://www.youtube.com/watch?v=goDB1ftTzjA))
 - [Directed By… : Meet the Filmmakers of *Star Wars: Skeleton Crew*](https://www.starwars.com/news/skeleton-crew-directed-by) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250116192914/https://www.starwars.com/news/skeleton-crew-directed-by))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

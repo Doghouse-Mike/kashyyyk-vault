@@ -4,8 +4,8 @@ aliases:
   - "Battle"
   - "War"
 source: "https://starwars.fandom.com/wiki/List_of_battles"
-revision: 15900973
-archived: 2026-12-21
+revision: 15915476
+archived: 2027-01-02
 categories:
   - "[[Category - Battles]]"
   - "[[Category - Canon articles]]"
@@ -858,7 +858,7 @@ This is a **list of known battles, wars, disputes, and other deadly conflicts**,
 - [[5 ABY]] – [[Battle above Catadra]]
 - c. [[5 ABY]] - [[Skirmish in the Dune Sea]]
 - c. [[5 ABY]] - [[Raid on a Pyke repulsortrain]]
-- c. [[5 ABY]] - [[Massacre of a Tusken Raider tribe]]
+- c. [[5 ABY]] - [[Tusken massacre]]
 - c. [[5 ABY]] - [[Conflict over agriworlds]]
 - [[5 ABY]] – [[Mission to Vetine]]
 - [[5 ABY]] – [[Skirmish on Takodana]]

@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (390)
+## Pages in this category (392)
 
 - [[Aaron C. Fitzgerald]]
 - [[Aaron See]]
@@ -48,6 +48,7 @@ In other languages
 - [[Alonso Pelayo]]
 - [[Amanda Pastunink]]
 - [[Amber Quillen]]
+- [[Anders Engström]]
 - [[Andre Sterling]]
 - [[Andreas Persson]]
 - [[Andrew Gurney]]
@@ -199,6 +200,7 @@ In other languages
 - [[Jessica Rahmani]]
 - [[Jessica Verran-Lingard]]
 - [[Jim Charmantz]]
+- [[Joan Schneider]]
 - [[Joe Battaglia]]
 - [[Joe Gill]]
 - [[Joel Raabe]]

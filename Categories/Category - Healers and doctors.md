@@ -387,7 +387,7 @@ In other languages
 - [[Vurly]]
 - [[Wag Too]]
 - [[Wag Too - Legends|Wag Too/Legends]]
-- [[Wahl]]
+- [[Wahl (doctor)]]
 - [[Wellin]]
 - [[Woolif]]
 - [[Xanus]]

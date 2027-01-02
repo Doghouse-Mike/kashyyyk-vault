@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (67)
+## Pages in this category (68)
 
 - [[Abyssin ornament]]
 - [[An Empire's Grace]]
@@ -61,6 +61,7 @@ In other languages
 - [[Spires of Victory]]
 - [[Statuary]]
 - [[Statue of Emperor Palpatine]]
+- [[Statue of Flarga the Flatulent]]
 - [[Statue of IG-11]]
 - [[Statue of Karagga the Unyielding]]
 - [[Statue of Mace Windu]]

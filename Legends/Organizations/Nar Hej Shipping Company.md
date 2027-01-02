@@ -3,8 +3,8 @@ title: "Nar Hej Shipping Company"
 aliases:
   - "Nar Hej"
 source: "https://starwars.fandom.com/wiki/Nar_Hej_Shipping_Company"
-revision: 13947938
-archived: 2026-12-02
+revision: 15920042
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Transport companies]]"

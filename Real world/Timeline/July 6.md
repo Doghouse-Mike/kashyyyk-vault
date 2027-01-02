@@ -3,8 +3,8 @@ title: "July 6"
 aliases:
   - "Jul 6"
 source: "https://starwars.fandom.com/wiki/July_6"
-revision: 15913194
-archived: 2026-12-31
+revision: 15914510
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -20,6 +20,7 @@ tags:
 - [[2005]] – [[Star Wars - Das offizielle Magazin 38|*Star Wars - Das offizielle Magazin* 38]] published.[^Date-1]
 - [[2006]] – [[Star Wars - Das offizielle Magazin 42|*Star Wars - Das offizielle Magazin* 42]] published.[^DOM42-2]
 - [[2010]] – *[[Clone Wars Gambit - Siege|Clone Wars Gambit: Siege]]* published.
+- [[2011]] – [[Star Wars - Das offizielle Magazin 62|*Star Wars - Das offizielle Magazin* 62]] published.[^DOM62-3]
 - [[2016]] – [[Han Solo 2|*Han Solo* 2]] published.
 - 2016 – [[Poe Dameron 4|*Poe Dameron* 4]] published.
 - 2016 – [[Star Wars Rebels Magazine 20|*Star Wars Rebels* Magazine 20]] published in Germany.
@@ -31,6 +32,7 @@ tags:
 
 [^Date-1]: *Das Offizielle Magazin* is published every three months, and the previous issues were published in [[January]] and [[April]] [[2005]], meaning that issue 38 was published in [[July]].
 [^DOM42-2]: [Das Offizielle Magazin #42](https://web.archive.org/web/20080423102632/https://www.starwars.com/community/fanclub/mag/news20060706.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20060706.html) is defunct)
+[^DOM62-3]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 62|*Star Wars - Das offizielle Magazin* 62]] was published on **July 6**, [[2011]].
 
 ## External links
 

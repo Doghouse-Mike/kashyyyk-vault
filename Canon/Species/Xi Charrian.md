@@ -4,8 +4,8 @@ aliases:
   - "Charrian"
   - "Charrians"
 source: "https://starwars.fandom.com/wiki/Xi_Charrian"
-revision: 15725156
-archived: 2026-12-03
+revision: 15914354
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Insectoid sentient species]]"
@@ -65,4 +65,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Xi_charriano)
 
 - Related categories:
-- Xi Charrians
+- [[Category - Xi Charrians|Xi Charrians]]

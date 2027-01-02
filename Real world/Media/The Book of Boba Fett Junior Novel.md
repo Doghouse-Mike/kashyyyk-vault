@@ -3,8 +3,8 @@ title: "The Book of Boba Fett Junior Novel"
 aliases:
   - "The Book of Boba Fett (junior novel)"
 source: "https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_Junior_Novel"
-revision: 15913823
-archived: 2026-12-31
+revision: 15915497
+archived: 2027-01-02
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"
@@ -74,7 +74,7 @@ Droid models
 
 Events
 
-| - [[Imperial Era]] (In flashback(s))   - [[Mission to Mandalore]] (Indirect mention only)   - [[Great Purge of Mandalore]] (In flashback(s))     - [[Night of a Thousand Tears]] (In flashback(s)) - [[Massacre of a Tusken Raider tribe]] - [[New Republic Era]]   - [[Fight for the Darksaber]] (First identified as fight for the Darksaber)   - [[Hunt for Grogu]] (Indirect mention only)     - [[Clash on Nevarro]] (Indirect mention only)     - [[Assault on Moff Gideon's cruiser\|Second rescue of Grogu]] (Indirect mention only)   - [[Hunt for Kaba Baiz]]   - [[Mission to Tatooine (Din Djarin)\|Mission to Tatooine]] (Indirect mention only)   - [[Second skirmish on Nevarro]] (Indirect mention only) - [[Republic Era]] (Mentioned only) |
+| - [[Imperial Era]] (In flashback(s))   - [[Mission to Mandalore]] (Indirect mention only)   - [[Great Purge of Mandalore]] (In flashback(s))     - [[Night of a Thousand Tears]] (In flashback(s)) - [[Tusken massacre]] - [[New Republic Era]]   - [[Fight for the Darksaber]] (First identified as fight for the Darksaber)   - [[Hunt for Grogu]] (Indirect mention only)     - [[Clash on Nevarro]] (Indirect mention only)     - [[Assault on Moff Gideon's cruiser\|Second rescue of Grogu]] (Indirect mention only)   - [[Hunt for Kaba Baiz]]   - [[Mission to Tatooine (Din Djarin)\|Mission to Tatooine]] (Indirect mention only)   - [[Second skirmish on Nevarro]] (Indirect mention only) - [[Republic Era]] (Mentioned only) |
 | --- |
 
 Locations

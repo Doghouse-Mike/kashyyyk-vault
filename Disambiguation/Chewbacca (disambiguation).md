@@ -1,8 +1,8 @@
 ---
 title: "Chewbacca (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Chewbacca_(disambiguation)"
-revision: 15371111
-archived: 2026-12-02
+revision: 15919725
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:

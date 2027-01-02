@@ -1,8 +1,8 @@
 ---
 title: "Morr Wenn"
 source: "https://starwars.fandom.com/wiki/Morr_Wenn"
-revision: 15780594
-archived: 2026-12-02
+revision: 15919950
+archived: 2027-01-02
 categories:
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Legends articles]]"

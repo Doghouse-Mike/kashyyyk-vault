@@ -1,8 +1,8 @@
 ---
 title: "Dinosaur"
 source: "https://starwars.fandom.com/wiki/Dinosaur"
-revision: 15398372
-archived: 2026-12-02
+revision: 15914393
+archived: 2027-01-02
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Canon articles]]"
@@ -16,7 +16,7 @@ tags:
 ---
 **Other version:** [[Dinosaur - Legends|Legends]]
 
-A **dinosaur** was a type of entity. The [[Bounty hunter|bounty hunter]] [[Tredgar Volk]] was said to look like a dinosaur.[^Part-II-Audio-1]
+A **dinosaur** was a type of entity. The [[Thuggatoris]] [[Bounty hunter|bounty hunter]] [[Tredgar Volk]] was said to look like a dinosaur.[^Part-II-Audio-1]
 
 ## Behind the scenes
 

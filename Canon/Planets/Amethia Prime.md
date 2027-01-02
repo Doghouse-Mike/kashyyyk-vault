@@ -1,8 +1,8 @@
 ---
 title: "Amethia Prime"
 source: "https://starwars.fandom.com/wiki/Amethia_Prime"
-revision: 15150652
-archived: 2026-12-02
+revision: 15914636
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square L-14]]"
@@ -39,6 +39,10 @@ tags:
 
 **Amethia Prime** was a [[Planet|planet]] located in [[The galaxy|the galaxy]]'s [[Inner Rim Territories|Inner Rim]]. It had at least one large [[Ocean|ocean]] which was spotted with [[Volcano|volcanoes]]. During the [[Imperial Era|Age of the Empire]], [[Crime lord|crime lord]] [[Big String]] based his operations on an island [[Big String's fortress|fortress]] there.[^L2-1]
 
+## Behind the scenes
+
+Amethia Prime appeared in the [[Lando 2|second issue]] of the [[2015]] [[Star Wars comic books|comic]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^L2-1] on [[August 12]], 2015.[^Marvel-3]
+
 ## Appearances
 
 - [[Lando 2|*Lando* 2]] (First appearance)
@@ -47,6 +51,7 @@ tags:
 
 [^L2-1]: [[Lando 2|*Lando* 2]]
 [^Appendix-2]: [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [[Amethia Prime system]]
+[^Marvel-3]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

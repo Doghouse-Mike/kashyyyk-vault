@@ -1,8 +1,8 @@
 ---
 title: "Mor Glayyd"
 source: "https://starwars.fandom.com/wiki/Mor_Glayyd"
-revision: 15012559
-archived: 2026-12-02
+revision: 15919862
+archived: 2027-01-02
 categories:
   - "[[Category - Culture of Ammuud]]"
   - "[[Category - Legends articles]]"

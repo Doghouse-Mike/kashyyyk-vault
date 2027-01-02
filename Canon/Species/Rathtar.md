@@ -1,8 +1,8 @@
 ---
 title: "Rathtar"
 source: "https://starwars.fandom.com/wiki/Rathtar"
-revision: 15818068
-archived: 2026-12-02
+revision: 15919271
+archived: 2027-01-02
 categories:
   - "[[Category - Blaster-resistant creatures]]"
   - "[[Category - Canon articles]]"
@@ -149,6 +149,7 @@ Rathtars first appeared in the [[2015]] film [[Star Wars - Episode VII The Force
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Character Encyclopedia Updated Edition]]*
 
 ## Notes and references
@@ -188,4 +189,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Rathtarit)
 
 - Related categories:
-- Rathtars
+- [[Category - Rathtars|Rathtars]]

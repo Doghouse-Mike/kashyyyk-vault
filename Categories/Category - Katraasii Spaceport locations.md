@@ -15,8 +15,9 @@ Locations found in [[Katraasii Spaceport]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (3)
+## Pages in this category (4)
 
 - [[Katraasii Droid Ballet Studio]]
 - [[Unidentified cantina 1 (Katraasii)]]
 - [[Unidentified cantina 2 (Katraasii)]]
+- [[Unidentified cantina 3 (Katraasii)]]

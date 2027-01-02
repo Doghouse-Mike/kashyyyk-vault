@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (125)
+## Pages in this category (126)
 
 - [[Adi Gallia's second lightsaber - Legends|Adi Gallia's second lightsaber/Legends]]
 - [[Agen Kolar's lightsaber]]
@@ -46,6 +46,7 @@ In other languages
 - [[Category - Turquoise lightsabers|Category:Turquoise lightsabers]]
 - [[Category - Yellow-green lightsabers|Category:Yellow-green lightsabers]]
 - [[Cere Junda's lightsaber]]
+- [[Ceret's lightsaber]]
 - [[Char-Ryl-Roy's lightsaber]]
 - [[Cin Drallig's lightsaber]]
 - [[Coleman Kcaj's lightsaber]]

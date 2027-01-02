@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (48)
+## Pages in this category (50)
 
 - [[André Sogliuzzo]]
 - [[April Stewart]]
@@ -50,9 +50,11 @@ In other languages
 - [[Kevin Schon]]
 - [[Kimberly Brooks]]
 - [[Kristoffer Tabori]]
+- [[Liz Marks]]
 - [[Lloyd Sherr]]
 - [[Michael Gough]]
 - [[Michael Ralph]]
+- [[Nathan Carlson]]
 - [[Neil Kaplan]]
 - [[Neil Ross]]
 - [[Nick Jameson]]

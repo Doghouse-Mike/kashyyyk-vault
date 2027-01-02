@@ -57,7 +57,7 @@ tags:
 
 > [!tip] Trade & places
 > **Major cities:** [[Katraasii Spaceport]]  
-> **Points of interest:** [[Katraasii Droid Ballet Studio]], [[Unidentified cantina 1 (Katraasii)]], [[Unidentified cantina 2 (Katraasii)]]  
+> **Points of interest:** [[Katraasii Droid Ballet Studio]], [[Unidentified cantina 1 (Katraasii)]], [[Unidentified cantina 2 (Katraasii)]], [[Unidentified cantina 3 (Katraasii)]]  
 
 ## Through the eras
 

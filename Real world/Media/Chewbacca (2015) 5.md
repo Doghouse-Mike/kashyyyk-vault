@@ -6,8 +6,8 @@ aliases:
   - "Star Wars: Chewbacca 5"
   - "Star Wars: Chewbacca, Part V"
 source: "https://starwars.fandom.com/wiki/Chewbacca_(2015)_5"
-revision: 14733530
-archived: 2026-12-02
+revision: 15919719
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"

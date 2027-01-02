@@ -7,8 +7,8 @@ aliases:
   - "Clak'dor VII system"
   - "Colu system"
 source: "https://starwars.fandom.com/wiki/Clak'dor_system/Legends"
-revision: 15879726
-archived: 2026-12-02
+revision: 15915747
+archived: 2027-01-02
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Galactic Republic star systems]]"

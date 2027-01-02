@@ -1,13 +1,12 @@
 ---
 title: "Orchard vine"
 source: "https://starwars.fandom.com/wiki/Orchard_vine"
-revision: 15899354
-archived: 2026-12-21
+revision: 15914411
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Plants of the Outer Rim Territories]]"
   - "[[Category - Vines]]"
-designation: "Non-sentient"
 classification:
   - "Plant"
 continuity: "Legends"
@@ -21,25 +20,22 @@ tags:
 > | | |
 > |---|---|
 > | **Biological classification** | |
-> | Designation | [[Sentience - Legends\|Non-sentient]][^AotE-1] |
-> | Classification | [[Plant - Legends\|Plant]][^AotE-1] |
-> | Place of origin | The [[Corporate Sector - Legends\|Corporate Sector]][^AotE-1] |
-> | Found on | [[Wayland - Legends\|Wayland]][^AotE-1] |
+> | Classification | [[Plant - Legends\|Plant]][^Iron-Eclipse-1-1] |
+> | Place of origin | [[Corporate Sector - Legends\|Corporate Sector]][^Iron-Eclipse-1-1] |
+> | Found on | • Corporate Sector[^Iron-Eclipse-1-1]<br>• [[Wayland - Legends\|Wayland]][^Iron-Eclipse-1-1] |
 > | **Specifications** | |
-> | Physical description | Central [[Color - Legends\|pink]] [[Flower - Legends\|flower]] surrounded by leaves[^AotE-1] |
+> | Physical description | • Large central [[Flower - Legends\|flower]][^Iron-Eclipse-1-1]<br>• Bulbous stem[^Iron-Eclipse-1-1]<br>• Pink and yellow leaves[^Iron-Eclipse-1-1] |
 
 > "*The orchard vine on your desk. Also from the Corporate Sector. Also expensive.*"
 >
-> ―[[Jahan Cross]], to [[Milosh Muhrlein]]
+> ―Jahan Cross, to Milosh Muhrlein
 >
 
-**Orchard vines** were a [[Sentience - Legends|non-sentient]] [[Species - Legends|species]] of [[Plant - Legends|plant]] native to the [[Corporate Sector - Legends|Corporate Sector]]. The plants consisted of a large central [[Color - Legends|pink]] [[Flower - Legends|flower]] with orange protrusions, which was surrounded by pink and yellow leaves.[^AotE-1]
-
-During the reign of the [[Galactic Empire - Legends|Galactic Empire]] these plants were considered luxurious, accessible only to the wealthy. [[Rossum Droidworks]], a company based in the Corporate sector, sent an orchard vine as a gift to [[Colonel - Legends|Colonel]] [[Milosh Muhrlein]], the Imperial [[Commander - Legends|commandant]] of [[Imperial Research Station 61]] on the planet [[Wayland - Legends|Wayland]]. Muhrlein, who sold experimental [[Droid - Legends|droids]] and technology from his research station on the [[Black market - Legends|black market]] to Rossum, kept the plant on [[Gender - Legends|his]] desk until [[Imperial Security Bureau - Legends|Imperial Security Bureau]] [[Jahan Cross]] recognized it around the [[Standard year - Legends|year]] [[3 BBY - Legends|3 BBY]]. Cross, who was investigating the commandant's black market dealings, later knocked it to the floor while fighting Muhrlein.[^AotE-1]
+An **orchard vine** was a type of [[Plant - Legends|plant]] from the [[Corporate Sector - Legends|Corporate Sector]] which consisted of a bulbous stem and a large central [[Color - Legends|pink]] [[Flower - Legends|flower]] with orange protrusions, surrounded by pink and yellow leaves. The plants were considered expensive to purchase[^Iron-Eclipse-1-1] in [[3 BBY - Legends|3 BBY]]. That [[Standard year - Legends|year]],[^ron-Eclipse-Date-2] [[Colonel - Legends|Colonel]] [[Milosh Muhrlein]], the Imperial [[Commander - Legends|commandant]] of [[Imperial Research Station 61]] on the [[Planet - Legends|planet]] [[Wayland - Legends|Wayland]], kept an orchard vine on the desk in his office at the research station. [[Imperial Security Bureau - Legends|Imperial Security Bureau]] [[Agent - Legends|agent]] [[Jahan Cross]] noted the plant and its value while investigating the commandant's [[Black market - Legends|black market]] dealings. When Cross confronted Muhrlein, the plant was knocked to the floor during the ensuing scuffle.[^Iron-Eclipse-1-1]
 
 ## Behind the scenes
 
-Orchard vine was featured in [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]], a [[Star Wars comic books|comic book]] written by [[John Ostrander]] and illustrated by [[Stéphane Roux]].[^AotE-1] The name of this plant sounds very similar to the [[D'ian orchid vine|orchid vine]] mentioned in earlier book sources.[^SR-2][^GSWU-3] However, despite the possibility of a typo in the comic, the two plants have completely different appearances and share nothing in common — except perhaps their similar-sounding names.
+An orchard vine appeared in the [[Agent of the Empire – Iron Eclipse 1|first issue]] of the *[[Star Wars - Agent of the Empire – Iron Eclipse|Star Wars: Agent of the Empire – Iron Eclipse]]* [[Star Wars comic books|comic series]], written by [[John Ostrander]], illustrated by [[Stéphane Roux]], and published by [[Dark Horse Comics]][^Iron-Eclipse-1-1] on [[December 14]], [[2011]].[^Marvel-3] Prior to the comic's release, the vine was pictured as part of a preview for the series in the "[[Blaster (department)|Blaster]]" article in the [[Star Wars Insider 130|130th issue]] of the *[[Star Wars Insider]]* magazine[^Insider-130-4] published by [[Titan Magazines]] on [[December 13]] of the same year.[^Insider-130-Date-5]
 
 ## Appearances
 
@@ -49,10 +45,12 @@ Orchard vine was featured in [[Agent of the Empire – Iron Eclipse 1|*Agent of 
 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
-   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (Picture only)
+   "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]] (First pictured)
 
 ## Notes and references
 
-[^AotE-1]: [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]]
-[^SR-2]: *[[Han Solo's Revenge]]*
-[^GSWU-3]: *[[A Guide to the Star Wars Universe]]*
+[^Iron-Eclipse-1-1]: [[Agent of the Empire – Iron Eclipse 1|*Agent of the Empire – Iron Eclipse* 1]]
+[^ron-Eclipse-Date-2]: [Star Wars: Agent of the Empire; new series by John Ostrander](http://boards.theforce.net/posts/31608495) (post by [[John Ostrander|jfostrander01]]) on the [[Jedi Council Forums]]' Literature board ([[March 20]], [[2011]]) ([backup link](https://web.archive.org/web/20200716133418/https://boards.theforce.net/threads/star-wars-agent-of-the-empire-new-series-by-john-ostrander.31607538/page-2))
+[^Marvel-3]: [Star Wars: Agent of the Empire - Iron Eclipse (2011) #1](https://www.marvel.com/comics/issue/54010/star_wars_agent_of_the_empire_-_iron_eclipse_2011_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220524072307/https://www.marvel.com/comics/issue/54010/star_wars_agent_of_the_empire_-_iron_eclipse_2011_1))
+[^Insider-130-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Blaster (department)|Blaster]]" — [[Star Wars Insider 130|*Star Wars Insider* 130]]
+[^Insider-130-Date-5]: ![Star Wars Blog|45](https://static.wikia.nocookie.net/starwars/images/2/2c/Star_Wars_Blog.png/revision/latest/scale-to-width-down/800) [*Star Wars Insider* #130 Preview](https://web.archive.org/web/20111218060957/http://starwarsblog.starwars.com/index.php/2011/12/14/star-wars-insider-130-preview) on the [[Star Wars Blog|The Official *Star Wars* Blog]]  ([original site](http://starwarsblog.starwars.com/index.php/2011/12/14/star-wars-insider-130-preview) is defunct)

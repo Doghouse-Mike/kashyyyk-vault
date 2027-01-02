@@ -4,8 +4,8 @@ aliases:
   - "Huttese (alternative writing system)/Legends"
   - "Huttese (writing system)/Legends"
 source: "https://starwars.fandom.com/wiki/Huttese_(alternative_writing_system)/Legends"
-revision: 15770506
-archived: 2026-12-02
+revision: 15916086
+archived: 2027-01-02
 categories:
   - "[[Category - Hutt culture]]"
   - "[[Category - Legends articles]]"

@@ -1,10 +1,12 @@
 ---
 title: "Ship (sentient spacecraft)"
 source: "https://starwars.fandom.com/wiki/Ship_(sentient_spacecraft)"
-revision: 14201200
-archived: 2026-12-03
+revision: 15914410
+archived: 2027-01-02
 categories:
+  - "[[Category - Individuals of unidentified gender]]"
   - "[[Category - Individuals of unidentified species]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
 skin_color:
   - "Green"
@@ -20,6 +22,7 @@ tags:
 > |---|---|
 > | **Descriptive information** | |
 > | Species | [[Mecho-organic vessel]][^marvel38-1] |
+> | Pronouns | He/him[^marvel38-1] |
 > | Skin color | Green[^marvel38-1] |
 
 > "*Your galaxy is too* real*, my friends. It reminds me of* another*—which I traveled light years to* escape. *I wish you well… but I see now I* belong *to the void. Riding… me, the ship, the computer, our games. May you in time win* happiness *here! Mine… ours… is* out there."

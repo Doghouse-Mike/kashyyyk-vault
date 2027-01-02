@@ -5,8 +5,8 @@ aliases:
   - "Call to the Oblivion"
   - "Chapter 7: Call to the Oblivion"
 source: "https://starwars.fandom.com/wiki/Chapter_7:_Call_to_Oblivion"
-revision: 15895517
-archived: 2026-12-21
+revision: 15914824
+archived: 2027-01-02
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"
@@ -156,7 +156,7 @@ Locations
 
 Organizations and titles
 
-| - [[Commando]] - [[Galactic Empire]]   - [[Galactic Emperor]] (Mentioned only)   - [[Imperial Military]]     - [[Conscription trooper pilot]]     - [[Imperial Army]]       - [[Stormtrooper Corps]]         - [[TK stormtrooper]]   - [[Inquisitorius]]     - [[Inquisitor]]       - [[Brother (Inquisitorius)\|Brother]] - [[Janix's government]]   - Interim Imperial authority (First mentioned) - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]] - [[Jedi hunter]] - [[Law enforcement agency]] - [[Lawsons]] (First identified as Lawsons) - [[Lord]] - [[Mandalorian]] - [[Mercenary]] - [[Merchant]] - [[Officer]]   - [[Lieutenant]]   - [[Sergeant]] - [[Prisoner]] - [[Sith Master]] (Indirect mention only) |
+| - [[Commando]] - [[Galactic Empire]]   - [[Galactic Emperor]] (Mentioned only)   - [[Imperial Military]]     - [[Conscription trooper pilot]]     - [[Imperial Army]]       - [[Stormtrooper Corps]]         - [[TK stormtrooper]]   - [[Inquisitorius]]     - [[Inquisitor]]       - [[Brother (Inquisitorius)\|Brother]] - [[Janix's government]]   - Interim Imperial authority (First mentioned) - [[Jedi]]   - [[Jedi Master]]   - [[Padawan]] - [[Jedi hunter]] - [[Lady]] - [[Law enforcement agency]] - [[Lawsons]] (First identified as Lawsons) - [[Lord]] - [[Mandalorian]] - [[Mercenary]] - [[Merchant]] - [[Officer]]   - [[Lieutenant]]   - [[Sergeant]] - [[Prisoner]] - [[Sith Master]] (Indirect mention only) |
 | --- |
 
 Sentient species

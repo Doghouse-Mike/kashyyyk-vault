@@ -1,8 +1,8 @@
 ---
 title: "Cloud Mountain mines"
 source: "https://starwars.fandom.com/wiki/Cloud_Mountain_mines"
-revision: 15797432
-archived: 2026-12-02
+revision: 15915112
+archived: 2027-01-02
 categories:
   - "[[Category - Cularin locations]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ The base was eventually discovered by the [[Metatheran Cartel]] when a [[Datapad
 
 ## Appearances
 
-- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
 - "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 ## Notes and references

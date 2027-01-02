@@ -10,8 +10,8 @@ aliases:
   - "The Last of the Jedi 8: Against the Empire"
   - "The Last of the Jedi VIII"
 source: "https://starwars.fandom.com/wiki/The_Last_of_the_Jedi:_Against_the_Empire"
-revision: 15646626
-archived: 2026-12-03
+revision: 15915016
+archived: 2027-01-02
 categories:
   - "[[Category - 2007 releases]]"
   - "[[Category - Legends media]]"

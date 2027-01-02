@@ -4,8 +4,8 @@ aliases:
   - "Traxler 906 Marauder"
   - "Trexler Marauder"
 source: "https://starwars.fandom.com/wiki/Trexler_906_Armored_Marauder"
-revision: 15821044
-archived: 2026-12-03
+revision: 15916856
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Repulsorcraft troop transport classes]]"

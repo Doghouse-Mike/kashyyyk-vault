@@ -3,8 +3,8 @@ title: "Head of Security/Legends"
 aliases:
   - "Head of Security/Legends"
 source: "https://starwars.fandom.com/wiki/Head_of_Security/Legends"
-revision: 15913951
-archived: 2026-12-31
+revision: 15917024
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Security occupations]]"
@@ -41,6 +41,7 @@ tags:
    "[[The Monster]]" — [[Star Wars Gamer 2|*Star Wars Gamer* 2]] (reprinted in [[Hyperspace - The Official Star Wars Fan Club|Hyperspace: The Official *Star Wars* Fan Club]])
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[Jedi Dawn]]*
 - *[[Scoundrels]]* (and [[Scoundrels (audiobook)|audiobook]])
 - [[Rebellion 13|*Rebellion* 13]]

@@ -4,8 +4,8 @@ aliases:
   - "Kallidahin/Legends"
   - "Polis Massans"
 source: "https://starwars.fandom.com/wiki/Kallidahin/Legends"
-revision: 15913906
-archived: 2026-12-31
+revision: 15915920
+archived: 2027-01-02
 categories:
   - "[[Category - Cetacean sentient species]]"
   - "[[Category - Legends articles]]"

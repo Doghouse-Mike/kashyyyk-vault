@@ -1,8 +1,8 @@
 ---
 title: "Slime pod"
 source: "https://starwars.fandom.com/wiki/Slime_pod"
-revision: 14343652
-archived: 2026-12-03
+revision: 15919282
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Nal Hutta]]"
@@ -33,6 +33,10 @@ tags:
 - *[[Star Wars - Absolutely Everything You Need to Know|Star Wars: Absolutely Everything You Need to Know]]*
 - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
 - *[[Star Wars - Galaxy's Edge - The Official Black Spire Outpost Cookbook|Star Wars: Galaxy's Edge: The Official Black Spire Outpost Cookbook]]*
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

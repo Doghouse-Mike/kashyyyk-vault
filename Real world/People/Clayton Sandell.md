@@ -1,8 +1,8 @@
 ---
 title: "Clayton Sandell"
 source: "https://starwars.fandom.com/wiki/Clayton_Sandell"
-revision: 15867249
-archived: 2026-12-02
+revision: 15914646
+archived: 2027-01-02
 categories:
   - "[[Category - Reference work authors]]"
 kind: "People"
@@ -99,3 +99,7 @@ He is also an honorary member of the [[501st Legion (fan organization)|501st Leg
 - [Clayton Sandell, Author](https://www.ilm.com/author/clayton-sandell) on [[Industrial Light & Magic]]'s [official website](https://www.ilm.com) ([backup link](https://web.archive.org/web/20261011180331/https://www.ilm.com/author/clayton-sandell))
 - [Official website](https://claytonsandell.com) ([backup link](https://web.archive.org/web/20250710035748/https://claytonsandell.com))
 - Clayton Sandell ([@claytonsandell](https://instagram.com/claytonsandell)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1116-2200-58/https://www.instagram.com:443/claytonsandell))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Clayton_Sandell)

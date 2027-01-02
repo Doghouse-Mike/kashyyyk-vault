@@ -3,8 +3,8 @@ title: "Ebenmal system/Legends"
 aliases:
   - "Ebenmal system/Legends"
 source: "https://starwars.fandom.com/wiki/Ebenmal_system/Legends"
-revision: 15113328
-archived: 2026-12-02
+revision: 15919016
+archived: 2027-01-02
 categories:
   - "[[Category - Irnaj sector locations]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ The **Ebenmal system** was located in the [[Irnaj sector - Legends|Irnaj sector]
 
 ## Behind the scenes
 
-Although the planetoid Ebenmal was mentioned in a databank entry for the [[Star Wars video games|video game]] *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]* in [[2010]],[^II-3] the Ebenmal system was not mentioned until an update for the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]]—an appendix provided to expand the reference book *[[The Essential Atlas]]*—was provided in [[2011]].[^OC-1]
+Although the planetoid Ebenmal was mentioned in a databank entry for the [[Star Wars video games|video game]] *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]* in [[2010]],[^II-3] the Ebenmal system was not mentioned until the fourth update for the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]]—an appendix provided to expand the reference book *[[The Essential Atlas]]*—was published on [[October 18]], [[2012]].[^EAOC-Date-4]
 
 ## Sources
 
@@ -49,3 +49,4 @@ Although the planetoid Ebenmal was mentioned in a databank entry for the [[Star 
 [^OC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Western-Reaches-2]: [Essential Atlas Extra: Sectors of the Mid Rim](https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20170713024921/https://www.starwars.com/news/essential-atlas-extra-sectors-of-the-mid-rim)) places the Irnaj [[Sector - Legends|sector]] in what *[[The Essential Atlas]]* identifies as the [[Western Reaches - Legends|Western Reaches]].
 [^II-3]: *[[Star Wars - The Force Unleashed II|Star Wars: The Force Unleashed II]]* ([PS3](https://en.wikipedia.org/wiki/PlayStation_3)/[Xbox 360](https://en.wikipedia.org/wiki/Xbox_360) "[[Jumptrooper - Legends|Jumptrooper]]" databank entry)
+[^EAOC-Date-4]: The [fourth version](https://web.archive.org/web/20130225032547/http://starwars.com/media/general/atlas-appendix.pdf) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[October 18]], [[2012]] according to [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-175#post-50098044) (post by Eyrezer) on the [[Jedi Council Forums]]' Literature board ([[October 18]], [[2012]]) ([backup link](https://web.archive.org/web/20130224023653/http://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-175#post-50098044)).

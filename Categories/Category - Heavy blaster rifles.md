@@ -18,7 +18,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (18)
+## Pages in this category (17)
 
 - [[4-LOM's DLT-19 heavy blaster rifle]]
 - [[DC-15A blaster rifle]]
@@ -33,7 +33,6 @@ In other languages
 - [[KA74 blaster rifle]]
 - [[RT-97C heavy blaster rifle]]
 - [[RT-97C heavy blaster rifle - Legends|RT-97C heavy blaster rifle/Legends]]
-- [[StarAnvil heavy blaster rifle]]
 - [[TL-40 Fusebreaker]]
 - [[TL-50 Heavy Repeater]]
 - [[Weequay blaster lance - Legends|Weequay blaster lance/Legends]]

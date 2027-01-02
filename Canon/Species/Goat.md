@@ -1,8 +1,8 @@
 ---
 title: "Goat"
 source: "https://starwars.fandom.com/wiki/Goat"
-revision: 15709544
-archived: 2026-12-02
+revision: 15914743
+archived: 2027-01-02
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Canon articles]]"
@@ -19,7 +19,15 @@ tags:
 ---
 **Other version:** [[Goat - Legends|Legends]]
 
-**Goats** were a type of creature that lived in [[The galaxy|the galaxy]]. [[Gill-goat|Gill-goats]] were a [[Species|species]] of goat.[^AEE-1] Other goats like the multi-horned [[Ghoat|ghoat]] were found on the [[Planet|planet]] [[Aldhani]].[^The-Eye-2]
+> [!infobox|species] Goat
+> ![We are sci-fi sheep|250](https://static.wikia.nocookie.net/starwars/images/e/e9/We_are_sci-fi_sheep.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Physical characteristics** | |
+> | Hair color | [[Color\|Black]][^Aldhani-1] |
+
+**Goats** were a type of creature that lived in [[The galaxy|the galaxy]]. [[Gill-goat|Gill-goats]] were a [[Species|species]] of goat.[^AEE-2] Other goats like the multi-horned [[Ghoat|ghoat]] were found on the [[Planet|planet]] [[Aldhani]].[^The-Eye-3]
 
 ## Appearances
 
@@ -47,12 +55,17 @@ tags:
 
 ## Notes and references
 
-[^AEE-1]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
-[^The-Eye-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"
+[^Aldhani-1]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[Aldhani (episode)|Aldhani]]"
+[^AEE-2]: *[[Aftermath - Empire's End|Aftermath: Empire's End]]*
+[^The-Eye-3]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Andor|Star Wars: Andor]]* — "[[The Eye]]"
+
+## External links
+
+- [Goat](https://en.wikipedia.org/wiki/Goat) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 In other languages
 
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%97%E1%83%AE%E1%83%94%E1%83%91%E1%83%98)
 
 - Related categories:
-- Goats
+- [[Category - Goats|Goats]]

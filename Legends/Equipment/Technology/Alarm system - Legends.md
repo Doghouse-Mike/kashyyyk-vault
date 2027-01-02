@@ -4,8 +4,8 @@ aliases:
   - "Alarm system/Legends"
   - "Alarm"
 source: "https://starwars.fandom.com/wiki/Alarm_system/Legends"
-revision: 15913981
-archived: 2026-12-31
+revision: 15919706
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Technology]]"
@@ -29,6 +29,7 @@ Networks of [[Sensor beacon - Legends|sensor beacons]] were set up as a type of 
    "[[The Starfighter Trap]]" — [[Star Wars Gamer 1|*Star Wars Gamer* 1]]
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - [[Star Wars (1977) 3|*Star Wars* (1977) 3]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 1 - Doomworld|Star Wars: A Long Time Ago... Volume 1: Doomworld]]* and [[Star Wars - Episode IV — A New Hope (hardcover)|*Star Wars: Episode IV — A New Hope*]])
 - *[[Winner Lose All]]*
 - *[[Battle for the Golden Sun]]*

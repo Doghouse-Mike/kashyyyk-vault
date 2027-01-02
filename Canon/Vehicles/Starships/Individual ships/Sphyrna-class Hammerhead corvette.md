@@ -7,8 +7,8 @@ aliases:
   - "Hammerhead-class corvette"
   - "Sphyrna-class corvette"
 source: "https://starwars.fandom.com/wiki/Sphyrna-class_Hammerhead_corvette"
-revision: 15751445
-archived: 2026-12-03
+revision: 15915998
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Corellian Engineering Corporation products]]"
@@ -320,4 +320,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9A%D0%BE%D1%80%D0%B2%D0%B5%D1%82_%D1%82%D0%B8%D0%BF%D1%83_%C2%AB%D0%90%D0%BA%D1%83%D0%BB%D0%B0-%D0%BC%D0%BE%D0%BB%D0%BE%D1%82%C2%BB)
 
 - Related categories:
-- Sphyrna-class Hammerhead corvettes
+- [[Category - Sphyrna-class Hammerhead corvettes|Sphyrna-class Hammerhead corvettes]]

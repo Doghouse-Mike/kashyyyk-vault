@@ -1,8 +1,8 @@
 ---
 title: "Dubrovia"
 source: "https://starwars.fandom.com/wiki/Dubrovia"
-revision: 15914313
-archived: 2026-12-31
+revision: 15914676
+archived: 2027-01-02
 categories:
   - "[[Category - Aldino sector locations]]"
   - "[[Category - Astronomical objects in the Mid Rim]]"
@@ -28,6 +28,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Dubrovia
+> ![Dubrovia-AcolyteVG|250](https://static.wikia.nocookie.net/starwars/images/7/72/Dubrovia-AcolyteVG.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -50,11 +52,15 @@ In [[231 BBY]],[^Date-5] the [[Human|human]][^High-Republic-Character-Encycloped
 
 ## Behind the scenes
 
-Dubrovia was mentioned in the [[2021]] young-adult novel *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]*, written by [[Justina Ireland]] and published as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's[^Out-of-the-Shadows-3] [[Phase I - Light of the Jedi|Phase I]].[^Phase-7]
+Dubrovia was first mentioned in the [[2021]] young-adult novel *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]*, written by [[Justina Ireland]] and published as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's[^Out-of-the-Shadows-3] [[Phase I - Light of the Jedi|Phase I]].[^Phase-7]
 
 ## Appearances
 
 - *[[The High Republic - Out of the Shadows|The High Republic: Out of the Shadows]]* (and [[The High Republic - Out of the Shadows (audiobook)|audiobook]]) (First mentioned)
+
+## Sources
+
+- *[[Star Wars - The Acolyte - The Visual Guide|Star Wars: The Acolyte: The Visual Guide]]*
 
 ## Notes and references
 

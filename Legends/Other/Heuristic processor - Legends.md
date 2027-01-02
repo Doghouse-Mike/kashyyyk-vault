@@ -3,8 +3,8 @@ title: "Heuristic processor/Legends"
 aliases:
   - "Heuristic processor/Legends"
 source: "https://starwars.fandom.com/wiki/Heuristic_processor/Legends"
-revision: 15907501
-archived: 2026-12-25
+revision: 15919755
+archived: 2027-01-02
 categories:
   - "[[Category - Droid processors]]"
   - "[[Category - Legends articles]]"
@@ -20,6 +20,7 @@ A **heuristic processor** was an advanced processor, a step up from the standard
 ## Appearances
 
 - *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 
 ## Sources
 

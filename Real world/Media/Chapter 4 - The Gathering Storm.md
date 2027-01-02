@@ -4,8 +4,8 @@ aliases:
   - "Chapter 4: The Gathering Storm"
   - "The Gathering Storm"
 source: "https://starwars.fandom.com/wiki/Chapter_4:_The_Gathering_Storm"
-revision: 15913819
-archived: 2026-12-31
+revision: 15915482
+archived: 2027-01-02
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Canon media]]"
@@ -189,7 +189,7 @@ Droid models
 
 Events
 
-| - [[New Republic Era]]   - [[Attack on Jabba's Palace (Boba Fett)\|Attack on Jabba's Palace]] (In flashback(s))   - [[Attack on the Kintan Striders]] (First appearance) (In flashback(s))   - [[Hunt for Fennec Shand]] (In flashback(s))   - [[Firespray heist\|Recovery of *Slave I*]] (First appearance) (In flashback(s))   - [[War against the Pykes]] (Mentioned only) - [[Massacre of a Tusken Raider tribe]] (Mentioned only) (In flashback(s)) - [[Rescue of Han Solo]] (Indirect mention only) |
+| - [[New Republic Era]]   - [[Attack on Jabba's Palace (Boba Fett)\|Attack on Jabba's Palace]] (In flashback(s))   - [[Attack on the Kintan Striders]] (First appearance) (In flashback(s))   - [[Hunt for Fennec Shand]] (In flashback(s))   - [[Firespray heist\|Recovery of *Slave I*]] (First appearance) (In flashback(s))   - [[War against the Pykes]] (Mentioned only) - [[Tusken massacre]] (Mentioned only) (In flashback(s)) - [[Rescue of Han Solo]] (Indirect mention only) |
 | --- |
 
 Locations

@@ -4,8 +4,8 @@ aliases:
   - "Clone turbo tank"
   - "Turbo Tank"
 source: "https://starwars.fandom.com/wiki/HAVw_A6_Juggernaut"
-revision: 15813119
-archived: 2026-12-02
+revision: 15919720
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Juggernaut variants]]"
@@ -61,7 +61,7 @@ tags:
 > | Maximum speed | 160 [[Kilometer per hour\|kilometers per hour]][^Starfighters-4] |
 > | Power plant | [[Reactor]][^Complete-New-5] |
 > | Hull | Thermally [[Magnet\|superconducting]] [[Armor\|armor]][^Complete-New-5] |
-> | Sensor systems | • Short-range [[Sensor\|sensor]][^Collapse-2]<br>• [[Scanner (disambiguation)\|Scanner]] system[^Complete-New-5] |
+> | Sensor systems | • Short-range [[Sensor\|sensor]][^Collapse-2]<br>• Scanner system[^Complete-New-5] |
 > | Targeting systems | Immersive [[Hologram\|holographic]] fire control [[Computer\|computer]][^Complete-New-5] |
 > | Armament | • Anti-personnel [[Laser cannon\|laser cannons]] (2)[^Ultimate-Star-Wars-1]<br>• Rapid-repeating rotary heavy [[Laser\|laser]] [[Cannon\|cannon]] (1)[^Ultimate-Star-Wars-1]<br>• Retractable [[Hull\|hull]]-mounted anti-personnel flex ordnance [[Launcher\|launchers]] (2)[^Collapse-2]<br>• Twin anti-personnel [[Blaster cannon (2)\|blaster cannons]] (2)[^Ultimate-Star-Wars-1]<br>• Heavy laser cannon [[Turret\|turret]] (1)[^Collapse-2]<br>• Medium [[Anti-personnel laser cannon\|anti-personnel laser cannons]] (2)[^Complete-New-5] |
 > | Crew | • 12[^Ultimate-Star-Wars-1]<br>• [[Pilot]] (1)[^Collapse-2]<br>• Co-pilot (1)[^Collapse-2]<br>• [[Engineer]] (1)[^Collapse-2]<br>• [[Vehicle commander]] (1)[^Collapse-2]<br>• [[Navigator]] (1)[^Collapse-2]<br>• Comms operator (1)[^Collapse-2]<br>• [[Technician\|Technicians]] (6)[^Collapse-2]<br>• [[Gunner\|Gunners]] (8)[^Collapse-2]<br>• Commanding [[Officer\|officer]] (usually a [[Jedi]])[^Complete-New-5] |

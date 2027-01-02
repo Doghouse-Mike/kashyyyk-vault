@@ -4,8 +4,8 @@ aliases:
   - "B-1 Series Mercenary Sentry Droid"
   - "B-1 series mercenary sentry droid"
 source: "https://starwars.fandom.com/wiki/B-1_Mercenary_Droid"
-revision: 15807412
-archived: 2026-12-02
+revision: 15914947
+archived: 2027-01-02
 categories:
   - "[[Category - B1-series battle droid line models]]"
   - "[[Category - Canon articles]]"
@@ -60,11 +60,12 @@ First teased via the promotion of its [[Funko|Funko Pop]][^FunkoTease-3] and pro
 
 - [The Mandalorian and Grogu | Official Trailer | In Theaters May 22](https://www.youtube.com/watch?v=IHWlvwu8t1w) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260217140303/https://www.youtube.com/watch?v=IHWlvwu8t1w))
 - [Trailer - Pedro Pascal Stars in The Mandalorian and Grogu](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20260217174809/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2))
-- [[2026 Topps Star Wars Chrome]] Card: B-1 Mercenary Droid (First identified as B-1 Mercenary Droids)
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #163: B-1 Mercenary Droid (First identified as B-1 Mercenary Droids)
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #163: B-1 Mercenary Droid
 
 ## Notes and references
 
-[^SWCT-1]: [[2026 Topps Star Wars Chrome]] Card: B-1 Mercenary Droid
+[^SWCT-1]: [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: B-1 Mercenary Droid
 [^Mandalorian-and-Grogu-2]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
 [^FunkoTease-3]: [The Next Must-Have Mandalorian and Grogu Funko Pops Have Arrived \[Exclusive](https://collider.com/the-mandalorian-and-grogu-movie-tv-series-funko-pop-collection-images-stormtrooper-guard-droid-garazeb-zeb-orrelios)\] by London, Rob on [*Collider*](https://en.wikipedia.org/wiki/Valnet#Collider) ([[February 12]], [[2026]]) ([backup link](https://web.archive.org/web/20260214013255/https://collider.com/the-mandalorian-and-grogu-movie-tv-series-funko-pop-collection-images-stormtrooper-guard-droid-garazeb-zeb-orrelios))
 [^ActionVerseTease-4]: [The Mandalorian & Grogu Toys Revealed (Exclusive First Look)](https://screenrant.com/mandalorian-grogu-movie-hasbro-toys-action-figures) by Keyes, Rob on [*Screen Rant*](https://en.wikipedia.org/wiki/Screen_Rant) ([[February 13]], [[2026]]) ([backup link](https://web.archive.org/web/20260213162140/https://screenrant.com/mandalorian-grogu-movie-hasbro-toys-action-figures))

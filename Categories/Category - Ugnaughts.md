@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (106)
+## Pages in this category (107)
 
 - [[Alby Ermad]]
 - [[Amigast]]
@@ -115,6 +115,7 @@ In other languages
 - [[Unidentified pirate coxswain]]
 - [[Unidentified Ugnaught]]
 - [[Unidentified Ugnaught (Golak)]]
+- [[Unidentified Ugnaught driver]]
 - [[Unidentified Ugnaught engineer]]
 - [[Unidentified Ugnaught racer]]
 - [[Unidentified Ugnaught salesman]]

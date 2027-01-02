@@ -1,8 +1,8 @@
 ---
 title: "Dibrook"
 source: "https://starwars.fandom.com/wiki/Dibrook"
-revision: 15381066
-archived: 2026-12-02
+revision: 15919318
+archived: 2027-01-02
 categories:
   - "[[Category - Albarrio sector locations]]"
   - "[[Category - Legends articles]]"
@@ -73,10 +73,6 @@ Following the [[Battle of Dibrook]] in 25 ABY, the *[[Heart of Artorias]]* lande
 - [[Invasion - Rescues 3|*Invasion: Rescues* 3]]
 - [[Invasion - Revelations 1|*Invasion: Revelations* 1]]
 - [[Invasion - Revelations 5|*Invasion: Revelations* 5]] (Mentioned only)
-
-## Sources
-
-- *[[The Essential Atlas]]*
 
 ## Notes and references
 

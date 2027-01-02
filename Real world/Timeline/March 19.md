@@ -3,8 +3,8 @@ title: "March 19"
 aliases:
   - "Mar 19"
 source: "https://starwars.fandom.com/wiki/March_19"
-revision: 15690645
-archived: 2026-12-02
+revision: 15915610
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - [[2010]] – "[[Senate Murders]]" airs in the United States on [[Cartoon Network]].
 - [[2014]] – [[Darth Vader and the Cry of Shadows 4|*Darth Vader and the Cry of Shadows* 4]] released.
 - 2014 – [[Dawn of the Jedi - Force War 5|*Dawn of the Jedi: Force War* 5]] released.
+- [[2016]] – [[LEGO Star Wars 10|*LEGO Star Wars* 10]] published.[^LSW10-1]
 - [[2018]] – [[David Bischoff]] dies.
 - 2018 – "[[Hasty Departure]]" airs on YouTube.
 - 2018 – "[[Unexpected Company]]" airs on YouTube.
@@ -42,6 +43,10 @@ tags:
 - [[2025]] – Episodes 12 - 23 of *[[Star Wars - Young Jedi Adventures|Young Jedi Adventures]]* [[Young Jedi Adventures Season Two|Season Two]] premiered on [[Disney+]].
 - 2025 – "[[Nubs and RJ Jam Out]]" released on [[StarWarsKids.com]].
 - 2025 – [[The High Republic Adventures (2023) 16|*The High Republic Adventures* (2023) 16]] published.
+
+## Notes and references
+
+[^LSW10-1]: [LEGO Star Wars Magazin 10](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-10) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-10))
 
 ## External links
 

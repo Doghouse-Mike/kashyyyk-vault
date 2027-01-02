@@ -3,8 +3,8 @@ title: "Nubs"
 aliases:
   - "Darth Nubs"
 source: "https://starwars.fandom.com/wiki/Nubs"
-revision: 15817129
-archived: 2026-12-02
+revision: 15919825
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals with he - him pronouns]]"

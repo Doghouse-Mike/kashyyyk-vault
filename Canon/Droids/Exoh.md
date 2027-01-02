@@ -1,8 +1,8 @@
 ---
 title: "Exoh"
 source: "https://starwars.fandom.com/wiki/Exoh"
-revision: 15914132
-archived: 2026-12-31
+revision: 15914420
+archived: 2027-01-02
 categories:
   - "[[Category - Astromech droids]]"
   - "[[Category - Canon articles]]"
@@ -32,7 +32,7 @@ tags:
 > ―Exoh and Filson Bood
 >
 
-**Exoh** was an [[Astromech droid|astromech droid]] who worked alongside the [[Human|human]] [[Scavenger|salvager]] [[Filson Bood]] during the [[High Republic Era]].[^Pathfinders-1-1] Around [[362 BBY]],[^Date-2] the [[Droid|droid]] and Bood explored an abandoned [[Atticus Cale's shuttle|vessel]] in the [[Jagoth system]] in hopes of salvaging it. However, upon entering the [[Starship|ship]], the two then discovered the lifeless corpse of [[Jedi Master]] [[Atticus Cale]]. In response, their partner Bood called it in to the [[Office of the Frontier]] for aid, canceling their salvaging operation early.[^Pathfinders-1-1]
+**Exoh** was an [[Astromech droid|astromech droid]] who worked alongside the [[Human|human]] [[Scavenger|salvager]] [[Filson Bood]] during the [[High Republic Era]]. The droid had a circular dark [[Color|blue]] [[Sensor|sensor]] and a silver-and-gold-colored plating.[^Pathfinders-1-1] Around [[362 BBY]],[^Date-2] the [[Droid|droid]] and Bood explored an abandoned [[Atticus Cale's shuttle|vessel]] in the [[Jagoth system]] in hopes of salvaging it. However, upon entering the [[Starship|ship]], the two then discovered the lifeless corpse of [[Jedi Master]] [[Atticus Cale]]. In response, their partner Bood called it in to the [[Office of the Frontier]] for aid, canceling their salvaging operation early.[^Pathfinders-1-1]
 
 ## Behind the scenes
 

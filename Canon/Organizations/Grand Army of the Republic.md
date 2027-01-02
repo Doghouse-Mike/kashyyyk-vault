@@ -5,8 +5,8 @@ aliases:
   - "Clone army"
   - "GAR"
 source: "https://starwars.fandom.com/wiki/Grand_Army_of_the_Republic"
-revision: 15912599
-archived: 2026-12-29
+revision: 15914788
+archived: 2027-01-02
 categories:
   - "[[Category - Armies]]"
   - "[[Category - Canon articles]]"
@@ -51,7 +51,7 @@ During the [[Republic Era|waning years]] of the Republic, [[Jedi Master]] [[Sifo
 
 For three [[Standard year|years]], the Grand Army fought on all fronts across a war-torn [[Galaxy|galaxy]], from the [[Outer Rim Sieges|campaigns]] in the [[Outer Rim Territories]] to a [[Battle of Coruscant|Separatist attack]] on the Republic [[Capital|capital]] of [[Coruscant]]. Through the machinations of Palpatine, [[Duel in Palpatine's office|revealed]] to the [[Jedi]] as the [[Sith Lord]] [[Darth]] Sidious, who was behind the war and deceiving both sides, [[Behavioral modification biochip|the clones were ultimately forced to turn against their Jedi leaders]], [[Great Jedi Purge|slaughtering]] them throughout the galaxy and [[Operation - Knightfall|inside]] the [[Imperial Palace|Jedi Temple]] as directed by [[Order 66]].
 
-With the official [[Battle of Utapau|end]] of the Clone Wars, the Grand Army secured the victorious Republic as Palpatine [[Proclamation of the New Order|declared]] himself [[Galactic Emperor|Emperor]] of the [[Galactic Empire]], with the Grand Army of the Republic being absorbed by the [[New Order]] and reorganized into the [[Imperial Army]] as the ultimate evolution of the Grand Army, allowing the remaining clone [[Trooper|troopers]] to serve as the first generation of [[Stormtrooper|stormtroopers]]. However, the continued production of clone soldiers was deemed financially unfeasible, and the Empire terminated its contract with Kamino in the early months of its reign. Over time, the remaining clones in the [[Imperial Military|Imperial military]] were decommissioned due to factors like their advanced aging and were [[Project War-Mantle|replaced]] by [[TK stormtrooper|conscripted soldiers]] instead.
+With the official [[Battle of Utapau|end]] of the Clone Wars, the Grand Army secured the victorious Republic as Palpatine [[Proclamation of the New Order|declared]] himself [[Galactic Emperor|Emperor]] of the [[Galactic Empire]], with the Grand Army of the Republic being absorbed by the [[New Order]] and reorganized into the [[Imperial Army]], allowing the remaining clone [[Trooper|troopers]] to serve as the first generation of [[Stormtrooper|stormtroopers]]. However, the continued production of clone soldiers was deemed financially unfeasible, and the Empire terminated its contract with Kamino in the early months of its reign. Over time, the remaining clones in the [[Imperial Military|Imperial military]] were decommissioned due to factors like their advanced aging and were [[Project War-Mantle|replaced]] by [[TK stormtrooper|conscripted soldiers]] instead.
 
 ## Description
 

@@ -3,8 +3,8 @@ title: "Joint Chiefs of the Imperial Military"
 aliases:
   - "Joint Chiefs"
 source: "https://starwars.fandom.com/wiki/Joint_Chiefs_of_the_Imperial_Military"
-revision: 15913948
-archived: 2026-12-31
+revision: 15914441
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Military organizations]]"
@@ -39,7 +39,7 @@ tags:
 > ―Wilhuff Tarkin, on the Joint Chiefs' endless debates
 >
 
-The **Joint Chiefs of the Imperial Military**, also known as the **Joint Chiefs of the Galactic Empire**, was an [[Advisor|advisory]] board of senior [[General|generals]], [[Admiral|admirals]], and other [[Officer|military officers]] that advised [[Galactic Emperor|Emperor]] [[Darth Sidious|Sheev Palpatine]] on all [[Imperial Military|martial]]-related matters. The cabinet was composed of the chiefs of the [[Imperial Army]] and higher ranking members of the [[Naval chief|naval chiefs]]. Owing to the nature of their job, many were known to work closely with top [[Officer|officers]] of [[Commission for the Preservation of the New Order|COMPNOR]] and its sub-agency the [[Imperial Security Bureau]], [[Imperial Intelligence]] and its sub-agency, the [[Naval Intelligence Agency]], along with members of the [[Imperial Ruling Council]].
+The **Joint Chiefs of the Imperial Military**, also known as the **Joint Chiefs of the Galactic Empire**, was an [[Advisor|advisory]] board of senior [[General|generals]], [[Admiral|admirals]], and other [[Officer|military officers]] that advised the [[Galactic Emperor|Emperor]] on all [[Imperial Military|martial]]-related matters. The cabinet was composed of the chiefs of the [[Imperial Army]] and higher ranking members of the [[Naval chief|naval chiefs]]. Owing to the nature of their job, many were known to work closely with top [[Officer|officers]] of [[Commission for the Preservation of the New Order|COMPNOR]] and its sub-agency the [[Imperial Security Bureau]], [[Imperial Intelligence]] and its sub-agency, the [[Naval Intelligence Agency]], along with members of the [[Imperial Ruling Council]].
 
 ## Description
 

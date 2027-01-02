@@ -1,8 +1,8 @@
 ---
 title: "Christopher Nicholas"
 source: "https://starwars.fandom.com/wiki/Christopher_Nicholas"
-revision: 14366167
-archived: 2026-12-02
+revision: 15914590
+archived: 2027-01-02
 categories:
   - "[[Category - Young Reader authors]]"
 kind: "People"
@@ -62,3 +62,7 @@ tags:
 ## External links
 
 - [Christopher Nicholas](https://www.penguinrandomhouse.com/authors/35338/christopher-nicholas) on [Penguin Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://www.penguinrandomhouse.com) ([backup link](https://web.archive.org/web/20201128024939/https://www.penguinrandomhouse.com/authors/35338/christopher-nicholas))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Christopher_Nicholas)

@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,833)
+## Pages in this category (6,834)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -1035,4 +1035,4 @@ In other languages
 - [[Darth Tanis]]
 - [[Darth Tenebrous]]
 
-*…and 5,833 more — see this note's backlinks.*
+*…and 5,834 more — see this note's backlinks.*

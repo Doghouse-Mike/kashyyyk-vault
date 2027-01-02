@@ -1,8 +1,8 @@
 ---
 title: "Shin Hati's lightsaber"
 source: "https://starwars.fandom.com/wiki/Shin_Hati's_lightsaber"
-revision: 15819009
-archived: 2026-12-03
+revision: 15915328
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Orange lightsabers]]"
@@ -100,6 +100,7 @@ Shin Hati's lightsaber first appeared in the teaser trailer of the [[Star Wars -
 - [SDCC 2023: See *Ahsoka* Props and Costumes from the Lucasfilm Pavilion](https://www.starwars.com/news/sdcc-2023-ahsoka-props) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230721223919/https://www.starwars.com/news/sdcc-2023-ahsoka-props)) (First identified as Shin Hati's lightsaber)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]* (Pictured, but indirect mention only)
 - [[Ahsoka - The Complete First Season|*Ahsoka*: The Complete First Season]] — "[[Darkness Rising]]" Featurette
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

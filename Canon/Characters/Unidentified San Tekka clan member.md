@@ -1,8 +1,8 @@
 ---
 title: "Unidentified San Tekka clan member"
 source: "https://starwars.fandom.com/wiki/Unidentified_San_Tekka_clan_member"
-revision: 15914292
-archived: 2026-12-31
+revision: 15919857
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -28,7 +28,7 @@ tags:
 
 A **member** of the [[San Tekka clan]] lived over a [[Standard century|century]] before[^Out-of-the-Shadows-1] [[231 BBY]].[^Date-2] At one point, they found[^Out-of-the-Shadows-1] the [[Gender|female]][^Defy-the-Storm-3] [[Vollka|vollka]] [[Remy (vollka)|Remy]] as a kit at[^Out-of-the-Shadows-1] the [[Colonies]][^Mirran-Six-4] location [[Mirran Six]].[^Out-of-the-Shadows-1]
 
-In 231 [['ABY-BBY' dating system|BBY]],[^Date-2] while Remy was owned by the individual's descendant—the [[Human|human]] [[Gender|woman]] [[Jordanna Sparkburn]]—on[^Out-of-the-Shadows-1] the [[Outer Rim Territories|Outer Rim]][^Tiikae-5] [[Planet|planet]] [[Tiikae]], Sparkburn told [[Jedi]] [[Padawan]] [[Imri Cantaros]] of how the vollka came to live away from Mirran Six. The woman mentioned her ancestor's discovery of Remy, referring to them as one of her family's more adventurous members.[^Out-of-the-Shadows-1]
+In 231 [['ABY-BBY' dating system|BBY]],[^Date-2] while Remy was owned by the individual's descendant—the [[Human|human]] woman [[Jordanna Sparkburn]]—on[^Out-of-the-Shadows-1] the [[Outer Rim Territories|Outer Rim]][^Tiikae-5] [[Planet|planet]] [[Tiikae]], Sparkburn told [[Jedi]] [[Padawan]] [[Imri Cantaros]] of how the vollka came to live away from Mirran Six. The woman mentioned her ancestor's discovery of Remy, referring to them as one of her family's more adventurous members.[^Out-of-the-Shadows-1]
 
 ## Behind the scenes
 

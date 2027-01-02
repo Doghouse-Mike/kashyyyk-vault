@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (149)
+## Pages in this category (150)
 
 - [[244Core system]]
 - [[Abrion system]]
@@ -101,6 +101,7 @@ In other languages
 - [[Koduma system]]
 - [[Kotchi system]]
 - [[Kubilaï system]]
+- [[Lahodra system]]
 - [[Lamman system - Legends|Lamman system/Legends]]
 - [[Lao-mon system]]
 - [[Lion system]]

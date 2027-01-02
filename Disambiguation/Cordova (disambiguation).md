@@ -1,8 +1,8 @@
 ---
 title: "Cordova (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Cordova_(disambiguation)"
-revision: 12479638
-archived: 2026-12-02
+revision: 15919576
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -22,7 +22,7 @@ tags:
 
 - **[[Georgina Cordova]]**, voice actor of [[Ganodi]]
 - **[[Ismael Cruz Cordova]]**, actor of [[Qin]]
-- **[[Zoraida Córdova]]**, author of *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]* and *[[The High Republic - Convergence|The High Republic: Convergence]]*
+- **[[Zoraida Córdova]]**, author of *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]* and *[[The High Republic - Convergence|The High Republic: Convergence]]*
 
 ---
 

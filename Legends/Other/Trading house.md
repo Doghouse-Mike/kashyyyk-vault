@@ -1,8 +1,8 @@
 ---
 title: "Trading house"
 source: "https://starwars.fandom.com/wiki/Trading_house"
-revision: 15914234
-archived: 2026-12-31
+revision: 15919317
+archived: 2027-01-02
 categories:
   - "[[Category - Businesses]]"
   - "[[Category - Legends articles]]"
@@ -15,6 +15,7 @@ A **trading house** was a commercial and economic [[Merchant - Legends|merchanti
 ## Appearances
 
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 ## Sources
 

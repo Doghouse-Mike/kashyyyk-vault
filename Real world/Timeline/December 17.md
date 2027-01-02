@@ -3,8 +3,8 @@ title: "December 17"
 aliases:
   - "Dec 17"
 source: "https://starwars.fandom.com/wiki/December_17"
-revision: 15912146
-archived: 2026-12-29
+revision: 15914675
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -32,17 +32,19 @@ tags:
 - 2019 – *[[The Moviemaking Magic of Star Wars - Ships & Battles|The Moviemaking Magic of Star Wars: Ships & Battles]]* published.
 - [[2020]] – [[Jeremy Bulloch]] dies.
 - 2020 – *[[The Vow of Silver Dawn]]* begins and the first, second, and third chapters are published.
+- 2020 – [[Star Wars - Das offizielle Magazin 100|*Star Wars - Das offizielle Magazin* 100]] published.[^DOM100-3]
 - [[2024]] – "[[Can't Say I Remember No At Attin]]" aired on Disney+.
 - 2024 – *[[Star Wars Legends Epic Collection - The Empire Vol. 2|Star Wars Legends Epic Collection: The Empire Vol. 2]]* reprinted.
 - [[2025]] – [[Jedi Knights 10|*Jedi Knights* 10]] published.
-- [[2026]] – [[Lance Henriksen]] dies.[^Lance-Henriksen-3]
+- [[2026]] – [[Lance Henriksen]] dies.[^Lance-Henriksen-4]
 - 2026 – [[Young Jedi Adventures - Yoda's Mission (audiobook)|*Young Jedi Adventures: Yoda's Mission* audiobook]] released.
 
 ## Notes and references
 
 [^Rian-Johnson-1]: *[[This Week! in Star Wars]]* [Exciting Lucasfilm Announcements, A New Story From The High Republic, and More!](https://www.youtube.com/watch?v=VSRBvBhqGVY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201217202150/https://www.youtube.com/watch?v=VSRBvBhqGVY))
 [^Jeffrey-Goldman-2]: [Raising Duff Goldman, A Mother's Perspective by Jacqueline Winch](https://web.archive.org/web/20100809232743/http://www.eatnlisten.com/2010/06/17/raisingduffgoldman-jackiewinch) by Jacqueline Winch on [www.eatnlisten.com](http://www.eatnlisten.com) ([[June 17]], [[2010]]) ([original page](http://www.eatnlisten.com/2010/06/17/raisingduffgoldman-jackiewinch) now obsolete)
-[^Lance-Henriksen-3]: [Lance Henriksen obituary](https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary) by Ryan Gilbey on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[December 27]], [[2026]]) ([backup link](https://web.archive.org/web/20261228094048/https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary))
+[^DOM100-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 100](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-100-ydoswm00420) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230128075716/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-100-ydoswm00420))
+[^Lance-Henriksen-4]: [Lance Henriksen obituary](https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary) by Ryan Gilbey on [*The Guardian*](https://en.wikipedia.org/wiki/The_Guardian) ([[December 27]], [[2026]]) ([backup link](https://web.archive.org/web/20261228094048/https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary))
 
 ## External links
 

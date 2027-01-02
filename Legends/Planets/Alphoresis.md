@@ -1,8 +1,8 @@
 ---
 title: "Alphoresis"
 source: "https://starwars.fandom.com/wiki/Alphoresis"
-revision: 15110618
-archived: 2026-12-02
+revision: 15919492
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"
@@ -44,7 +44,7 @@ tags:
 
 ## History
 
-Alphoresis was located in space first explored sometime between [[15,000 BBY - Legends|15,000 BBY]] and [[8000 BBY]].[^TEA-3] Some [[2132 BBY|eleven hundred years]] before [[Operation Influx]], it was the location of a [[Plague|plague]] known as the "[[Breath Stealing]]," which killed everyone on the planet under eight years old. It became known in the [[Galactic Republic - Legends|Galactic Republic's]] history books as a plagueworld as a result.[^EAE-KE-1]
+Alphoresis was located in space first explored sometime between [[15,000 BBY - Legends|15,000 BBY]] and [[8000 BBY]].[^TEA-3] Some [[2132 BBY|eleven hundred years]] before [[Operation Influx]], it was the location of a [[Plague (disambiguation)|plague]] known as the "[[Breath Stealing]]," which killed everyone on the planet under eight years old. It became known in the [[Galactic Republic - Legends|Galactic Republic's]] history books as a plagueworld as a result.[^EAE-KE-1]
 
 It was repopulated afterward, but towards the end of the [[New Sith Wars]], it fell within the [[Daimanate]], one of the many chaotic [[Sith - Legends|Sith]] holdings within the Grumani sector. Some in the Republic speculated that the population had again been stricken with a deadly disease, this time with the [[Candorian plague - Legends|Candorian plague]].[^EAE-KE-1]
 

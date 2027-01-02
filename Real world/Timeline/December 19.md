@@ -3,8 +3,8 @@ title: "December 19"
 aliases:
   - "Dec 19"
 source: "https://starwars.fandom.com/wiki/December_19"
-revision: 15669719
-archived: 2026-12-02
+revision: 15915559
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -30,14 +30,18 @@ tags:
 - [[2018]] – [[Solo - A Star Wars Story Adaptation 3|*Solo: A Star Wars Story Adaptation* 3]] published.
 - 2018 – [[Darth Vader (2017) 25|*Darth Vader* (2017) 25]] published.
 - 2018 – [[Star Wars Adventures (2017) 16|*Star Wars Adventures* (2017) 16]] published.
+- [[2019]] – [[Star Wars - Das offizielle Magazin 96|*Star Wars - Das offizielle Magazin* 96]] published.[^DOM96-2]
 - [[2020]] – *[[The Vow of Silver Dawn]]* chapters six and seven are published.
 - [[2023]] – [[Star Wars - Yoda (trade paperback)|*Star Wars: Yoda* trade paperback]] published.
 - 2023 – [[Outbound Flight (unabridged audiobook)|*Outbound Flight* unabridged audiobook]] released as part of *[[The Essential Legends Collection]]*.
 - 2023 – [[Survivor's Quest (unabridged audiobook)|*Survivor's Quest* unabridged audiobook]] released as part of *The Essential Legends Collection*.
+- [[2025]] – [[Star Wars - Das offizielle Magazin 120|*Star Wars - Das offizielle Magazin* 120]] published.[^DOM120-3]
 
 ## Notes and references
 
 [^Jennifer-Beals-1]: [Jennifer Beals](https://www.biography.com/actor/jennifer-beals) on [*Biography*](https://en.wikipedia.org/wiki/Biography_(TV_program%29#Biography.com) ([[April 2]], [[2014]]) ([backup link](https://web.archive.org/web/20220128114403/https://www.biography.com/actor/jennifer-beals))
+[^DOM96-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 96](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-96-ydoswm00419) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230331031223/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-96-ydoswm00419))
+[^DOM120-3]: [Cover und Inhalt zum *Offiziellen Star Wars Magazin* und *JOTW* #120](https://jedi-bibliothek.de/2025/11/cover-inhalt-offizielles-star-wars-magazin-120/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20251220194443/https://jedi-bibliothek.de/2025/11/cover-inhalt-offizielles-star-wars-magazin-120/))
 
 ## External links
 

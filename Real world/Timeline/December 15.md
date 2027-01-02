@@ -3,8 +3,8 @@ title: "December 15"
 aliases:
   - "Dec 15"
 source: "https://starwars.fandom.com/wiki/December_15"
-revision: 15897725
-archived: 2026-12-21
+revision: 15915539
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -57,12 +57,14 @@ tags:
 - 2020 – [[Star Wars Insider 199|*Star Wars Insider* 199]] published.
 - [[2021]] – [[The High Republic (2021) 12|*The High Republic* (2021) 12]] published.
 - 2021 – *[[The High Republic Adventures Annual 2021]]* published.
+- [[2023]] – [[Star Wars - Das offizielle Magazin 112|*Star Wars - Das offizielle Magazin* 112]] published.[^DOM112-3]
 - [[2026]] – *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*, the ninth expansion for *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*, released.
 
 ## Notes and references
 
 [^ThisWeek-1]: *[[This Week! in Star Wars]]* [Exciting Lucasfilm Announcements, A New Story From The High Republic, and More!](https://www.youtube.com/watch?v=VSRBvBhqGVY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201217202150/https://www.youtube.com/watch?v=VSRBvBhqGVY))
 [^Lee-Jung-jae-2]: [Lee Jung-jae](https://www.britannica.com/biography/Lee-Jung-Jae) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([[January 12]], [[2026]]) ([backup link](https://web.archive.org/web/20250707095840/https://www.britannica.com/biography/Lee-Jung-Jae))
+[^DOM112-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 112](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-112-ydoswm00423) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20231227134149/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-112-ydoswm00423))
 
 ## External links
 

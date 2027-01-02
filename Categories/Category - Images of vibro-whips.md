@@ -3,8 +3,8 @@ title: "Category:Images of vibro-whips"
 aliases:
   - "Category:Images of vibro-whips"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_vibro-whips"
-revision: 14213074
-archived: 2026-12-22
+revision: 15918227
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

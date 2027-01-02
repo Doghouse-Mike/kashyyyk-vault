@@ -3,8 +3,8 @@ title: "January 11"
 aliases:
   - "Jan 11"
 source: "https://starwars.fandom.com/wiki/January_11"
-revision: 15913196
-archived: 2026-12-31
+revision: 15919692
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

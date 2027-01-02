@@ -4,8 +4,8 @@ aliases:
   - "Throne Room Gown/Legends"
   - "Throne room gown/Legends"
 source: "https://starwars.fandom.com/wiki/Throne_Room_Gown/Legends"
-revision: 15814659
-archived: 2026-12-03
+revision: 15918302
+archived: 2027-01-02
 categories:
   - "[[Category - Apparel for nobles]]"
   - "[[Category - Dresses and gowns]]"

@@ -1,8 +1,8 @@
 ---
 title: "BB-4"
 source: "https://starwars.fandom.com/wiki/BB-4"
-revision: 15814119
-archived: 2026-12-02
+revision: 15915317
+archived: 2027-01-02
 categories:
   - "[[Category - BB-series astromech droids]]"
   - "[[Category - Canon articles]]"
@@ -17,8 +17,6 @@ model:
   - "[[BB-series astromech droid]]"
 manufacturer:
   - "[[Industrial Automaton]]"
-equipment:
-  - "Grasping arms (at least 2)"
 continuity: "Canon"
 kind: "Droids"
 tags:
@@ -38,13 +36,12 @@ tags:
 > | Pronouns | He/him[^TCG-1] |
 > | Sensor color | [[Color\|Black]][^DroidFactory-2] |
 > | Plating color | Khaki[^TCG-1] |
-> | Equipment | Grasping arms (at least 2)[^FanDroids-4] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Resistance]][^DroidFactory-2] |
 
-**BB-4** was a [[Color|khaki]]-plated[^TCG-1] [[BB-series astromech droid|BB-series]] [[Astromech droid|astromech droid]] in the service of the [[Resistance]]. Similarly to [[2BB-2]], another BB unit in the service of the Resistance,[^Droids-App-5] the [[Droid|droid]]'s [[Sensor|sensor]] was not fully encased in[^DroidFactory-2] his[^TCG-1] head.[^DroidFactory-2] BB-4 also had a Resistance [[Rebel Alliance starbird|crest]] on his body.[^TLJ-VD-6]
+**BB-4** was a [[Color|khaki]]-plated[^TCG-1] [[BB-series astromech droid|BB-series]] [[Astromech droid|astromech droid]] in the service of the [[Resistance]]. Similarly to [[2BB-2]], another BB unit in the service of the Resistance,[^Droids-App-4] the [[Droid|droid]]'s [[Sensor|sensor]] was not fully encased in[^DroidFactory-2] his[^TCG-1] head.[^DroidFactory-2] BB-4 also had a Resistance [[Rebel Alliance starbird|crest]] on his body.[^TLJ-VD-5]
 
-He rolled about the Resistance's [[Hangar|hangar]] bays of outposts and [[Capital ship|capital ships]] and was also used in the [[Astromech socket|sockets]] of [[T-70 X-wing starfighter|T-70 X-wing starfighters]] for navigation and maintenance.[^Droids-App-5]
+He rolled about the Resistance's [[Hangar|hangar]] bays of outposts and [[Capital ship|capital ships]] and was also used in the [[Astromech socket|sockets]] of [[T-70 X-wing starfighter|T-70 X-wing starfighters]] for navigation and maintenance.[^Droids-App-4]
 
 ## Appearances
 
@@ -72,9 +69,8 @@ He rolled about the Resistance's [[Hangar|hangar]] bays of outposts and [[Capita
 [^TCG-1]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^DroidFactory-2]: [[Star Wars - Droid Factory (toy line)|*Star Wars: Droid Factory* toy line]] (Multipack: [BB-8 · 2BB-2 · BB-4 · BB-9E](http://www.jeditemplearchives.com/content/modules.php?name=JReviews&rop=showcontent&id=3045))  ([backup link](https://web.archive.org/web/20180808184332/http://www.jeditemplearchives.com/content/modules.php?name=JReviews&rop=showcontent&id=3045))
 [^Droidography-3]: *[[Star Wars - Droidography|Star Wars: Droidography]]*
-[^FanDroids-4]: ![Blips-Template|50](https://static.wikia.nocookie.net/starwars/images/4/4f/Blips-Template.png/revision/latest/scale-to-width-down/800) *[[Star Wars Blips]]* — "[[Fan Droids]]"
-[^Droids-App-5]: *[[Star Wars Droids App|Star Wars Droids App by Sphero]]* (Screenshot)
-[^TLJ-VD-6]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
+[^Droids-App-4]: *[[Star Wars Droids App|Star Wars Droids App by Sphero]]* (Screenshot)
+[^TLJ-VD-5]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]*
 
 In other languages
 

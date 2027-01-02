@@ -3,8 +3,8 @@ title: "January 4"
 aliases:
   - "Jan 4"
 source: "https://starwars.fandom.com/wiki/January_4"
-revision: 15680268
-archived: 2026-12-02
+revision: 15914519
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -19,6 +19,7 @@ tags:
 - [[1986]] – [[Return of the Jedi Weekly 133|*Return of the Jedi Weekly* 133]] published.
 - [[2006]] – [[Republic 81|*Republic* 81]] published.
 - [[2009]] – [[Angela Morley]] dies.
+- [[2012]] – [[Star Wars - Das offizielle Magazin 64|*Star Wars - Das offizielle Magazin* 64]] published.[^Date-1]
 - [[2022]] – [[The Story of the Faithful Wookiee (Little Golden Book)|*The Story of the Faithful Wookiee* Little Golden Book adaptation]] published.
 - 2022 – *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]* published.
 - 2022 – [[The High Republic - The Fallen Star (audiobook)|*The High Republic: The Fallen Star* audiobook]] released.
@@ -31,6 +32,10 @@ tags:
 - 2023 – [[The Bad Batch Season 2|*The Bad Batch* Season 2]] premieres on [[Disney+]] with "[[Spoils of War]]" and "[[Ruins of War]]."
 - [[2028]] – *[[Race Across the Galaxy]]* to be published.
 - 2028 – [[Untitled picture book]] to be published.
+
+## Notes and references
+
+[^Date-1]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 64|*Star Wars - Das offizielle Magazin* 64]] was published on **January 4**, [[2012]].
 
 ## External links
 

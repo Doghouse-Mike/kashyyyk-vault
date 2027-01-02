@@ -52,7 +52,7 @@ In other languages
 - [[Ch'manss system - Legends|Ch'manss system/Legends]]
 - [[Chelloa]]
 - [[Chelloa system]]
-- [[Chelloan system]]
+- [[Chelloa system - Legends|Chelloa system/Legends]]
 - [[Chryya]]
 - [[Chryya system]]
 - [[Chryya system - Legends|Chryya system/Legends]]

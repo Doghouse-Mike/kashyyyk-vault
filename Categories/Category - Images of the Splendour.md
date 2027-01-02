@@ -3,8 +3,8 @@ title: "Category:Images of the Splendour"
 aliases:
   - "Category:Images of the Splendour"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_the_Splendour"
-revision: 8979594
-archived: 2026-12-22
+revision: 15916200
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

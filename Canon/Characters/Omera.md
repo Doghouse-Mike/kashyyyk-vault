@@ -1,8 +1,8 @@
 ---
 title: "Omera"
 source: "https://starwars.fandom.com/wiki/Omera"
-revision: 15693526
-archived: 2026-12-02
+revision: 15914923
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Farmers]]"
@@ -147,6 +147,8 @@ Omera was portrayed by [[Julia Jones]] in [[Chapter 4 - Sanctuary|Chapter 4]] of
 - [Explore Jedha of the High Republic Era and More from Marvel's October 2022 *Star Wars* Comics – Exclusive Preview](https://www.starwars.com/news/marvel-october-2022-star-wars-comics-preview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220719130626/https://www.starwars.com/news/marvel-october-2022-star-wars-comics-preview)) (Picture only)
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - *[[Star Wars - The Mandalorian Visual Guide|Star Wars: The Mandalorian Visual Guide]]*
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #95: Omera
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #95: Omera
 - [Omera](https://www.starwars.com/databank/omera) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210124101147/https://www.starwars.com/databank/omera))
 - [Winta](https://www.starwars.com/databank/winta) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20210124100444/https://www.starwars.com/databank/winta))
 

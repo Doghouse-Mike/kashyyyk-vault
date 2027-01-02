@@ -14,7 +14,7 @@ This category is for [[Droid|droid]] factories.
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (34)
+## Pages in this category (35)
 
 - [[Abandoned droid factory]]
 - [[Akiva production plant]]
@@ -47,6 +47,7 @@ This category is for [[Droid|droid]] factories.
 - [[Telti droid construction facility]]
 - [[Thule droid factory]]
 - [[Thule droid factory - Legends|Thule droid factory/Legends]]
+- [[Trishna droid factory]]
 - [[Uxiol Droid Manufacturing plant]]
 - [[Vulpter droid factory]]
 - [[Zann Consortium Droid Works]]

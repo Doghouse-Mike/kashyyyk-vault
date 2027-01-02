@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Junk Maven 1"
 source: "https://starwars.fandom.com/wiki/Unidentified_Junk_Maven_1"
-revision: 15462076
-archived: 2026-12-03
+revision: 15918251
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unidentified species]]"

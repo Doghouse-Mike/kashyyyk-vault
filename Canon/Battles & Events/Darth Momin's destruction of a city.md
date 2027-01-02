@@ -3,8 +3,8 @@ title: "Darth Momin's destruction of a city"
 aliases:
   - "Momin's destruction of a city"
 source: "https://starwars.fandom.com/wiki/Darth_Momin's_destruction_of_a_city"
-revision: 15900764
-archived: 2026-12-21
+revision: 15915129
+archived: 2027-01-02
 categories:
   - "[[Category - Battles of the Sith Wars]]"
   - "[[Category - Canon articles]]"

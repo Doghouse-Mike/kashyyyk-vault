@@ -9,8 +9,8 @@ aliases:
   - "Roche asteroids"
   - "Roche/Legends"
 source: "https://starwars.fandom.com/wiki/Roche_asteroid_field"
-revision: 15790881
-archived: 2026-12-02
+revision: 15918003
+archived: 2027-01-02
 categories:
   - "[[Category - Asteroid fields in the Mid Rim]]"
   - "[[Category - Asteroid fields in the Slice]]"

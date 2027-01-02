@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,537)
+## Pages in this category (1,538)
 
 - [['Dark Curse'|"Dark Curse"]]
 - [[1729's co-pilot]]
@@ -1028,4 +1028,4 @@ In other languages
 - [[Quelev Tapper]]
 - [[Quentin]]
 
-*…and 537 more — see this note's backlinks.*
+*…and 538 more — see this note's backlinks.*

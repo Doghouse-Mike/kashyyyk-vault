@@ -1,8 +1,8 @@
 ---
 title: "Mission to Exegol"
 source: "https://starwars.fandom.com/wiki/Mission_to_Exegol"
-revision: 15907068
-archived: 2026-12-25
+revision: 15914452
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 3 ABY]]"
   - "[[Category - Battles of Exegol]]"

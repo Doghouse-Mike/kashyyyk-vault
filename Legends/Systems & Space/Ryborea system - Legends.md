@@ -4,8 +4,8 @@ aliases:
   - "Ryborea system/Legends"
   - "Ryborea"
 source: "https://starwars.fandom.com/wiki/Ryborea_system/Legends"
-revision: 15143454
-archived: 2026-12-03
+revision: 15918914
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square J-8]]"
@@ -52,8 +52,8 @@ The Ryborea system was established in the [[2012]] reference book *[[The Essenti
 
 ## Sources
 
-- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-- *[[The Essential Guide to Warfare]]* (First mentioned)
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First mentioned)
+- *[[The Essential Guide to Warfare]]*
 
 ## Notes and references
 

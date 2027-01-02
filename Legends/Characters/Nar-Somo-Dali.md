@@ -1,8 +1,8 @@
 ---
 title: "Nar-Somo-Dali"
 source: "https://starwars.fandom.com/wiki/Nar-Somo-Dali"
-revision: 14054367
-archived: 2026-12-02
+revision: 15920039
+archived: 2027-01-02
 categories:
   - "[[Category - Cereans]]"
   - "[[Category - Galactic Republic senators]]"

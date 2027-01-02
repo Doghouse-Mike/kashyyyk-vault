@@ -3,8 +3,8 @@ title: "Storm commando"
 aliases:
   - "Storm Commando"
 source: "https://starwars.fandom.com/wiki/Storm_commando"
-revision: 15671683
-archived: 2026-12-03
+revision: 15915032
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire stormtrooper subvariants]]"
@@ -74,6 +74,9 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Storm commando - 
 - *[[Knights of Fate]]*
 - *[[Gadgets and Gear]]*
 - *[[Starships and Speeders]]*
+- ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800)
+
+   *[[Star Wars - Legion|Star Wars: Legion]]* (New Edition) — [[Special Operations]] Card: Shock and Awe (Picture only)
 
 ## Notes and references
 
@@ -95,15 +98,10 @@ In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Storm commando - 
 [^RS-16]: *[[Star Wars - Rogue Squadron III - Rebel Strike|Star Wars: Rogue Squadron III: Rebel Strike]]*
 [^ROTJ-17]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 
-## External links
-
-- [*Star Wars: Legion* Special Operations (PDF)](https://web.archive.org/web/20240826003510/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/07/Spec-Ops_v1.1.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com)  ([original link](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/07/Spec-Ops_v1.1.pdf) is obsolete) (Picture only)
-- [*Star Wars: Legion* Special Operations (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20250102105430/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf)) (Picture only)
-
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Comando_de_asalto)
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%8A%A4%ED%86%B0_%EC%BD%94%EB%A7%8C%EB%8F%84)
 
 - Related categories:
-- Storm Commando units
+- [[Category - Storm Commando units|Storm Commando units]]

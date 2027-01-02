@@ -13,7 +13,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (157)
+## Pages in this category (158)
 
 - [[Category - Abrams usages with the same archivedate value|Category:Abrams usages with the same archivedate value]]
 - [[Category - Altaya usages with the same archivedate value|Category:Altaya usages with the same archivedate value]]
@@ -142,6 +142,7 @@ tags:
 - [[Category - SWIA usages with the same archivedate value|Category:SWIA usages with the same archivedate value]]
 - [[Category - SWKids usages with the same archivedate value|Category:SWKids usages with the same archivedate value]]
 - [[Category - SWMiniCite usages with the same archivedate value|Category:SWMiniCite usages with the same archivedate value]]
+- [[Category - Target usages with the same archivedate value|Category:Target usages with the same archivedate value]]
 - [[Category - Taschen usages with the same archivedate value|Category:Taschen usages with the same archivedate value]]
 - [[Category - TCG usages with the same archivedate value|Category:TCG usages with the same archivedate value]]
 - [[Category - Threads usages with the same archivedate value|Category:Threads usages with the same archivedate value]]

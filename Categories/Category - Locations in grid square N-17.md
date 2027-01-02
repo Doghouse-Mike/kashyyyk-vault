@@ -52,7 +52,7 @@ In other languages
 - [[Bon'nyuw-Luq sector - Legends|Bon'nyuw-Luq sector/Legends]]
 - [[Byllura]]
 - [[Byllura system]]
-- [[Bylluran system]]
+- [[Byllura system - Legends|Byllura system/Legends]]
 - [[Chal Hudda]]
 - [[Chal Hudda system]]
 - [[Crait]]

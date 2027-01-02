@@ -1,8 +1,8 @@
 ---
 title: "AndWorld Design"
 source: "https://starwars.fandom.com/wiki/AndWorld_Design"
-revision: 14581618
-archived: 2026-12-02
+revision: 15914569
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---
@@ -19,3 +19,7 @@ tags:
 ## External links
 
 - [AndWorld Design Lettering Studio](http://www.andworlddesign.com) on [www.andworlddesign.com](http://www.andworlddesign.com) ([backup link](https://web.archive.org/web/20090917031348/http://www.andworlddesign.com))
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/AndWorld_Design)

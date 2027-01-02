@@ -1,10 +1,11 @@
 ---
 title: "Mecho-organic droid"
 source: "https://starwars.fandom.com/wiki/Mecho-organic_droid"
-revision: 14016516
-archived: 2026-12-02
+revision: 15914407
+archived: 2027-01-02
 categories:
   - "[[Category - Battle droids]]"
+  - "[[Category - Droids with it - its pronouns]]"
   - "[[Category - Legends articles]]"
 class:
   - "Battle droid"
@@ -25,6 +26,7 @@ tags:
 > | Creator | [[Ship (sentient spacecraft)\|Ship]] |
 > | Class | [[Battle droid - Legends\|Battle droid]] |
 > | **Technical specifications** | |
+> | Pronouns | It/its[^Star-Wars-1977-38-1] |
 > | Armament | [[Lightsaber - Legends\|Lightsaber]] |
 
 > "*Killing stroke* blocked? *Not sure that's fair... so many variations at once.*"

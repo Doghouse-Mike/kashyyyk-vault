@@ -3,8 +3,8 @@ title: "Trioculus"
 aliases:
   - "Emperor Trioculus"
 source: "https://starwars.fandom.com/wiki/Trioculus"
-revision: 15807272
-archived: 2026-12-03
+revision: 15914728
+archived: 2027-01-02
 categories:
   - "[[Category - Enslavers]]"
   - "[[Category - Galactic Empire science and engineering personnel]]"

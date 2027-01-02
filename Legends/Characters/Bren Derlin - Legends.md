@@ -4,13 +4,14 @@ aliases:
   - "Bren Derlin/Legends"
   - "Colonel Derlin"
 source: "https://starwars.fandom.com/wiki/Bren_Derlin/Legends"
-revision: 15900575
-archived: 2026-12-21
+revision: 15915344
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance Army officers]]"
   - "[[Category - Alliance Intelligence members]]"
   - "[[Category - Endor strike team personnel]]"
   - "[[Category - Humans]]"
+  - "[[Category - Individuals with he - him pronouns]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Majors]]"
   - "[[Category - Males]]"
@@ -39,6 +40,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]][^FOI-2] |
 > | Gender | [[Gender - Legends\|Male]][^ESBN-3] |
+> | Pronouns | He/him[^ESBN-3] |
 > | Height | 1.7 meters[^GG3-4] |
 > | Hair color | [[Color - Legends\|Brown]][^ESB-5] |
 > | Eye color | Brown[^ESB-5] |

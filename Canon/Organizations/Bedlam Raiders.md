@@ -3,8 +3,8 @@ title: "Bedlam Raiders"
 aliases:
   - "The Bedlam Raiders"
 source: "https://starwars.fandom.com/wiki/Bedlam_Raiders"
-revision: 15809555
-archived: 2026-12-02
+revision: 15916419
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Outer Rim Territories organizations]]"
@@ -100,9 +100,14 @@ Kestis battled the Bedlam Raiders.
 
 Soon after, the surviving Bedlam Raiders and their remaining [[Battle droid|battle droids]] allied with [[Jo (bounty droid)|Jo the Cannibal]] and the [[Haxion Brood]] to [[Death|kill]] Cal and avenge their leaders, but Cal succeeded in killing them, including Jo. Although it already had a presence on Koboh, the Empire avoided the planet, as it thought the world was not valuable enough to justify facing the might of the Raiders, but the power vacuum resulting from their [[Battle at the Koboh Observatory|decimation]] was quickly filled by the Empire, which increased its military presence on the planet.[^Survivor-1]
 
+### Legacy
+
+[[Beaumont Kin]] mentioned the Bedlam Raiders as one of the few groups actively in conflict with the Galactic Empire in its early years that didn't pose a significant threat in his novel, *[[The Rise and Fall of the Galactic Empire]]*.[^RiseFall--5]
+
 ## Appearances
 
 - *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]* (First appearance)
+- *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]* Template:Mtn
 
 ## Sources
 
@@ -120,6 +125,7 @@ Soon after, the surviving Bedlam Raiders and their remaining [[Battle droid|batt
 [^Date-Note-2]: *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]* takes place in [[9 BBY]] per the reasoning here, which includes the end of the **Bedlam Raiders**.
 [^GEstaff-3]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Dok-Ondar's Den of Antiquities]] at [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's Edge]] has backstory elements that, though not directly published for the public, are officially [[Canon|canon]] details that can be obtained verbally from cast members working in the store.
 [^Date-4]: [Star Wars Jedi: Survivor](https://www.starwars.com/games-apps/star-wars-jedi-survivor) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220527232840/https://www.starwars.com/games-apps/star-wars-jedi-survivor)) dates *[[Star Wars Jedi - Survivor|Star Wars Jedi: Survivor]]* to five [[Standard year|years]] after the events of *[[Star Wars Jedi - Fallen Order|Star Wars Jedi: Fallen Order]]*, which equates to [[9 BBY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^RiseFall--5]: *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
 
 In other languages
 
@@ -129,4 +135,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Je%C5%BAd%C5%BAcy_Chaosu)
 
 - Related categories:
-- Bedlam Raiders members
+- [[Category - Bedlam Raiders members|Bedlam Raiders members]]

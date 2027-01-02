@@ -1,8 +1,8 @@
 ---
 title: "The Perfect Weapon"
 source: "https://starwars.fandom.com/wiki/The_Perfect_Weapon"
-revision: 15465805
-archived: 2026-12-03
+revision: 15920015
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 articles and stories]]"
   - "[[Category - Canon eNovellas]]"
@@ -119,7 +119,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Armor]]   - [[Stormtrooper armor]] - [[Baffleweave]] (First appearance) - [[Black market]] - [[Blood]] - [[Bone]] (Mentioned only) - [[Caf]] - [[Candle]] - [[Cantina (2)\|Cantina]] - [[Cigarra]] - [[Clothing]]   - [[Boot]] - [[Galactic Credit Standard]]   - [[Credit chip]] - [[Death]] - [[Desert]] (Mentioned only) - [[Echani (martial art)\|Echani]] (Mentioned only) - [[Egg]] - [[Farm]] (Mentioned only) - [[Flimsiplast]] - [[Foodstuff]]   - [[Nerf steak]] (Mentioned only) - [[Gas]]   - [[Oxygen]] - [[Glass]] - [[Gold]] (Mentioned only) - [[Graffiti]] - [[Heart]] (Mentioned only) - [[Honey]] - [[Hyperspace]] - [[Leather]] - [[Liquor]] (Mentioned only) - [[Medcenter]] - [[Music]]   - [[Jatz]] (First appearance) - [[Plant]]   - [[Fern (plant)\|Fern]]   - [[Sunburst flower]] (First appearance)   - [[Tree]]     - [[Palm tree]] (First identified as palm tree) - [[Plasteel]] - [[Plastoid]] - [[Poison]] (Mentioned only) - [[Red sigil]] (First identified as red sigil) - [[Rishi eel ink]] (First appearance) - [[Rope]] - [[Sabacc]] - [[Silk]] - [[Steel]] - [[Tattoo]] (Mentioned only) - [[Temperature]] (Mentioned only) - [[Time]]   - [[Standard week]] (Mentioned only)   - [[Standard year]] (Mentioned only) - [[Tooth]] - [[Wax]] - [[Wine]] (Mentioned only)   - [[Corellian wine]] (Mentioned only) - [[Youngling]] (Mentioned only) |
+| - [[Armor]]   - [[Stormtrooper armor]] - [[Baffleweave]] (First appearance) - [[Black market]] - [[Blood]] - [[Bone]] (Mentioned only) - [[Caf]] - [[Candle]] - [[Cantina (2)\|Cantina]] - [[Cigarra]] - [[Clothing]]   - [[Boot]] - [[Galactic Credit Standard]]   - [[Credit chip]] - [[Death]] - [[Desert]] (Mentioned only) - [[Echani (martial art)\|Echani]] (Mentioned only) - [[Egg]] - [[Farm]] (Mentioned only) - [[Flimsiplast]] - [[Foodstuff]]   - [[Nerf steak]] (Mentioned only) - [[Gas]]   - [[Oxygen]] - [[Glass]] - [[Gold]] (Mentioned only) - [[Graffiti]] - [[Heart]] (Mentioned only) - [[Honey]] - [[Hyperspace]] - [[Leather]] - [[Liquor]] (Mentioned only) - [[Medcenter]] - [[Music]]   - [[Jatz]] (First appearance) - [[Orphanage]] (First mentioned) - [[Plant]]   - [[Fern (plant)\|Fern]]   - [[Sunburst flower]] (First appearance)   - [[Tree]]     - [[Palm tree]] (First identified as palm tree) - [[Plasteel]] - [[Plastoid]] - [[Poison]] (Mentioned only) - [[Red sigil]] (First identified as red sigil) - [[Rishi eel ink]] (First appearance) - [[Rope]] - [[Sabacc]] - [[Silk]] - [[Steel]] - [[Tattoo]] (Mentioned only) - [[Temperature]] (Mentioned only) - [[Time]]   - [[Standard week]] (Mentioned only)   - [[Standard year]] (Mentioned only) - [[Tooth]] - [[Wax]] - [[Wine]] (Mentioned only)   - [[Corellian wine]] (Mentioned only) - [[Youngling]] (Mentioned only) |
 | --- |
 
 ## Sources

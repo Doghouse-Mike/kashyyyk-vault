@@ -3,8 +3,8 @@ title: "November 3"
 aliases:
   - "Nov 3"
 source: "https://starwars.fandom.com/wiki/November_3"
-revision: 15825047
-archived: 2026-12-02
+revision: 15919664
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -32,8 +32,8 @@ tags:
 - [[2016]] – *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* published.
 - [[2019]] – "[[The Engineer]]" airs on [[Disney Channel]].
 - [[2020]] – *[[Elee & Me]]* published.
-- 2020 – *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]* published.
-- 2020 – *[[The Mandalorian Season 2 Poster Book|Star Wars: The Mandalorian Season 2 Poster Book]]* published.
+- 2020 – *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* published.
+- 2020 – *[[The Mandalorian Season 2 Poster Book]]* published.
 - 2020 – [[Naboo (reference book)|*Naboo*]] published in Spanish.
 - [[2021]] – [[Bounty Hunters 17|*Bounty Hunters* 17]] published.
 - 2021 – [[Star Wars (2020) 18|*Star Wars* (2020) 18]] published.

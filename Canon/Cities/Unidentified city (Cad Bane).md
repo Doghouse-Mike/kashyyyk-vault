@@ -1,8 +1,8 @@
 ---
 title: "Unidentified city (Cad Bane)"
 source: "https://starwars.fandom.com/wiki/Unidentified_city_(Cad_Bane)"
-revision: 15722586
-archived: 2026-12-03
+revision: 15914926
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cities]]"
@@ -53,11 +53,13 @@ A **city** existed[^AGoodTurn-4] on the [[Planet|planet]] [[Duro]][^Durounderwor
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Tales of Destiny]]" — [[Star Wars Insider 236|*Star Wars Insider* 236]] (Indirect mention only)
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #92: Niro
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #92: Niro
 
 ## Notes and references
 
 [^OneGoodDeed-1]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Underworld|Star Wars: Tales of the Underworld]]* — "[[One Good Deed]]"
-[^DurounderworldID-2]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [widevision 2025](https://starwarscardtrader.fandom.com/wiki/widevision_2025), Card: [Duro](https://starwarscardtrader.fandom.com/wiki/Duro_-_widevision_2025)
+[^DurounderworldID-2]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Widevision 2025](https://starwarscardtrader.fandom.com/wiki/Widevision_2025), Card: [Duro](https://starwarscardtrader.fandom.com/wiki/Duro_-_Widevision_2025)
 [^TheGoodLife-3]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Underworld|Star Wars: Tales of the Underworld]]* — "[[The Good Life]]"
 [^AGoodTurn-4]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Tales of the Underworld|Star Wars: Tales of the Underworld]]* — "[[A Good Turn]]"
 

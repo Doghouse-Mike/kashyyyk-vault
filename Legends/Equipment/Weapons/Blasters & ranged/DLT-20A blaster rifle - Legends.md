@@ -6,8 +6,8 @@ aliases:
   - "DLT-20A"
   - "DLT-20A sniper rifle"
 source: "https://starwars.fandom.com/wiki/DLT-20A_blaster_rifle/Legends"
-revision: 15765056
-archived: 2026-12-02
+revision: 15919989
+archived: 2027-01-02
 categories:
   - "[[Category - BlasTech Industries products]]"
   - "[[Category - Imperial Military]]"
@@ -65,7 +65,7 @@ The **DLT-20A** (also called a **"longblaster"** or **"longbarrel"**) was a [[Bl
 
 DLT-20A schematics
 
-The BlasTech DLT-20A blaster rifle was a long-barreled [[Rifle - Legends|rifle]] (sometimes referred to as a "[[Longblaster - Legends|longblaster]]") with a top-mounted rangefinder and electronic sight. It had automatic and semiautomatic settings and a rate of fire very close to that of the [[DC-15A blaster rifle - Legends|DC-15A blaster rifle]] and other longblasters. This was one of the few [[Blaster - Legends|blaster]] models produced with a [[Gription|magnatomic adhesion]] grip, keeping the weapon firmly in the wielder's grip and making them more difficult to disarm.[^Star-Wars-The-Complete-Visual-Dictionary-4] With additional collimating rings and longer conduits of [[Galven coil|galven circuitry]], these rifles have improved consistency in their shots.[^Star-Wars-The-Complete-Visual-Dictionary-4]
+The BlasTech DLT-20A blaster rifle was a long-barreled [[Rifle - Legends|rifle]] (sometimes referred to as a "[[Longblaster - Legends|longblaster]]") with a top-mounted rangefinder and electronic sight. It had automatic and semiautomatic settings and a rate of fire very close to that of the [[DC-15A blaster rifle - Legends|DC-15A blaster rifle]] and other longblasters. This was one of the few [[Blaster - Legends|blaster]] models produced with a magnatomic adhesion grip, keeping the weapon firmly in the wielder's grip and making them more difficult to disarm.[^Star-Wars-The-Complete-Visual-Dictionary-4] With additional collimating rings and longer conduits of [[Galven coil|galven circuitry]], these rifles have improved consistency in their shots.[^Star-Wars-The-Complete-Visual-Dictionary-4]
 
 The DLT-20A required a [[Power cell - Legends|power pack]], which could hold 30 shots. The weapon cost 1,300 [[Galactic Credit Standard - Legends|credits]] to purchase, but its sale and use was restricted to legitimate military organizations and police forces.[^Clone-Wars-Campaign-Guide-1]
 
@@ -77,7 +77,7 @@ The DLT-20A was similar in design to the BlasTech [[A295 blaster rifle - Legends
 
 [[IG-88B - Legends|IG-88]] armed with a DLT-20A blaster rifle
 
-The DLT-20A was primarily used by mounted troops, especially [[Republic recon patrol|Republic recon patrols]] that used local planetary wildlife as their mounts.[^Clone-Wars-Campaign-Guide-1] They favored this rifle since the ability to hit a foe at a great distance was highly valued in their reconnaissance missions.[^Arms-Equipment-Guide-3]
+The DLT-20A was primarily used by mounted troops, especially [[Republic recon patrol|Republic recon patrols]] that used local planetary [[Category - Creatures|wildlife]] as their mounts.[^Clone-Wars-Campaign-Guide-1] They favored this rifle since the ability to hit a foe at a great distance was highly valued in their reconnaissance missions.[^Arms-Equipment-Guide-3]
 
 This weapon was later commonly used by the [[Stormtrooper - Legends|stormtroopers]] of the [[Galactic Empire - Legends|Galactic Empire]] when other standard-issue blasters proved to lack long-range accuracy. The notorious [[Droid - Legends|droid]] [[Bounty hunter - Legends|bounty hunter]] [[IG-88B - Legends|IG-88]] was also known to use this weapon. Because of its high precision, the DLT-20A was often a prized weapon on the black market.[^Star-Wars-The-Complete-Visual-Dictionary-4]
 

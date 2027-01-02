@@ -1,8 +1,8 @@
 ---
 title: "Rescue of Princess Leia"
 source: "https://starwars.fandom.com/wiki/Rescue_of_Princess_Leia"
-revision: 15911283
-archived: 2026-12-29
+revision: 15915133
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 1 BBY]]"
   - "[[Category - Battles in the Alderaan system]]"
@@ -176,20 +176,42 @@ Backing away, Kenobi drew the duel into the open, right in front of the entrance
 
 ### Escape
 
+#### Fleeing the Death Star
+
 > "*Run, Luke, run!*"
 >
 > ―Jedi Master Obi-Wan Kenobi's disembodied voice urging Luke to flee
 >
 
-Luke Skywalker, shocked and distraught by the death of his mentor, cried out in grief. This attracted the attention of the stormtroopers who had been observing the duel, who immediately turned and began shooting at Skywalker. As the firefight commenced, a shocked Vader inspected Kenobi's remains only to find the robes Kenobi had worn piled in a heap; his body had inexplicably vanished. Skywalker, though shocked at seeing Kenobi slain, was able to take out most of the stormtroopers guarding the *Falcon* as Darth Vader turned to the hangar. Seeing this, Skywalker locked out Vader by shooting the blast door's controls at Solo's urging. Though Skywalker, in his anger, was eager to finish off the remaining stormtroopers in the hanger, the disembodied voice of Obi-Wan Kenobi urged Skywalker to board the *Falcon* and escape. Kenobi's earlier deactivation of the station's tractor beam systems allowed the *Millennium Falcon* to leave the Death Star unhindered.[^Episode-IV-1]
+Luke Skywalker, shocked and distraught by the death of his mentor, cried out in grief. This attracted the attention of the stormtroopers who had been observing the duel, who immediately turned and began shooting at Skywalker. As the firefight commenced, a shocked Vader inspected Kenobi's remains only to find the robes Kenobi had worn piled in a heap: his body had inexplicably vanished.[^Episode-IV-1]
+
+Skywalker, though shocked at seeing Kenobi slain, was able to take out most of the stormtroopers guarding the *Falcon* as Darth Vader turned to the hangar. Seeing this, Skywalker locked out Vader by shooting the blast door's controls at Solo's urging,[^Episode-IV-1] leaving Vader alone with Kenobi's cloak once again.[^Vader-1-6] Though Skywalker, in his anger, was eager to finish off the remaining stormtroopers in the hanger, the disembodied voice of Obi-Wan Kenobi urged Skywalker to board the *Falcon* and escape. Kenobi's earlier deactivation of the station's tractor beam systems allowed the *Millennium Falcon* to leave the Death Star unhindered.[^Episode-IV-1]
+
+Meanwhile, [[Moradmin Bast]],[^Vader-1-6] an Imperial [[General|general]] who served as Tarkin's personal aide aboard the Death Star,[^ChiefBast-7] approached Vader to inquire about who the robed figure he had killed had been, to which Vader claimed he had simply been an old man who wrongly believed he could train gifted youth.[^Vader-1-6] Tarkin himself, however, was informed that Kenobi had been found and killed.[^Episode-IV-1]
+
+#### Skirmish with the TIE fighters
 
 As they escaped, the *Falcon* encountered at least four TIE fighters on patrol. Despite Skywalker's grief, he and Solo were able to destroy the pursuing TIE fighters and finally escape to the [[Alliance to Restore the Republic|Rebels]]' [[Great Temple|base]] on [[Yavin 4]]. While Solo congratulated himself on his role in the daring rescue, Princess Organa asserted that it was a ruse and that they were being allowed to escape. However, the rescuers did not know that the Empire had secretly stored a [[Homing beacon|homing beacon]] aboard their ship, which gave the Empire information on the destination of the *Falcon*.[^Episode-IV-1]
+
+## Aftermath
+
+#### Immediate aftermath
+
+As the *Falcon* made its escape, Tarkin affirmed with Vader that the homing beacon had been attached to the freighter, with Tarkin reminding Vader of the risk they were undertaking by agreeing to his plan.[^Episode-IV-1] Vader also contacted [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]],[^Palpatine-8] who was, in secret, his [[Sith Master]] [[Darth]] Sidious,[^TarkinNovel-9] to inform his master about Kenobi's death: the news of Kenobi's death took Sidious by surprise, particularly the knowledge that his body had disappeared upon death and that he had spoken of claiming a power greater than Vader could possibly imagine. Palpatine did not know what Kenobi could have meant, nor why his body had disappeared, and was concerned that something might have been planned outsight of his sight. However, he decided that the Death Star would destroy any remaining threats to his rule and elected to cease his worries.[^Palpatine-8]
+
+Ultimately, the homing beacon worked as planned, bringing the Death Star to Yavin. There, however, the rebels had analyzed the Death Star plans recovered from R2-D2 and determined a weak-point: its [[Thermal exhaust port|thermal exhaust port]]. Rather than flee, the rebels made a final stand at Yavin, allowing the Death Star to arrive and attacking it in the [[Battle of Yavin]]. Using the Force, Skywalker managed to destroy the battle station with a [[Proton torpedo|proton torpedo]],[^Episode-IV-1] striking a massive blow to Imperial power.[^Vader-1-6] Vader, who had been outside of the Death Star within his [[Darth Vader's TIE Advanced|TIE Advanced]] and taking part in the [[Space warfare|space battle]], was able to survive the battle, but all Imperial personnel aboard the Death Star, including Tarkin, were killed in the explosion.[^Episode-IV-1] In the wake of the battle, Skywalker committed himself to the goals of the Rebel Alliance and continued training as a Jedi, albeit now without a master in Kenobi.[^HeirJedi-10]
+
+#### Remembrance
+
+Sidious blamed Vader for the destruction of the Death Star, the effects of which were exacerbated by the Alliance's successful [[Assault on Cymoon|assault on Cymoon]] shortly thereafter.[^Vader-1-6] During that battle, Skywalker confronted Vader in anger, determined to face down the man who had killed Kenobi and,[^StarWars1-11] according to what Kenobi had told him,[^Episode-IV-1] his own father.[^StarWars1-11] Unknown to Skywalker, Vader was, in fact, his father, Anakin Skywalker,[^Episode-V-12] but he had fallen to the dark side before his birth,[^Episode-III-13] which Kenobi had kept from Luke to avoid confusion at the start of his Jedi journey.[^Episode-VI-14] Kenobi's spirit made contact with Skywalker and attempted to warn him from confronting Vader at [[Cymoon 1]], but Skywalker ignored him[^StarWars1-11] and was easily overpowered. Skywalker was only saved when Vader paused, as he noticed that Skywalker was wielding none-other-than [[Skywalker lightsaber|his own Jedi lightsaber]].[^StarWars2-15]
+
+After the rebel victory on Cymoon 1 victory, when Sidious dismissed Vader so he could meet with [[Doctor]] [[Cylo]][^Vader-1-6] about the prospect of replacing Vader,[^Vader-20-16] Sidious asked Vader if he had any last things to report before he departed; in response, Vader suddenly remembered his duel with Kenobi, comments to Bast, and other recent events, such as sensing Skywalker's power in the Force during the Battle of Yavin and his encounter with Skywalker during the assault on Cymoon. Rather than tell his master anything, Vader elected to depart[^Vader-1-6] and began investigating who Skywalker, whose name he did not yet even know, even was.[^Vader-6-17] After Skywalker [[Duel in Ben Kenobi's home|returned to Tatooine]] to recover the [[The Journals of Ben Kenobi|information left to him]] by Kenobi, he crossed paths with Vader's hired bounty hunter, [[Boba Fett]],[^Star-Wars-6-18] who reported Skywalker's last name to Vader. That information revealed to Vader that he had a son, much to his surprise.[^Vader-6-17]
 
 ## Behind the scenes
 
 The rescue of Princess Leia first appeared with the release of the original *[[Star Wars]]* film, [[Star Wars - Episode IV A New Hope|*A New Hope*]].[^Episode-IV-1]
 
-Originally, Obi-Wan survived the duel against Darth Vader and fled aboard the *Falcon*. George Lucas was having problems generating tension in the story, so editor and Lucas's wife [[Marcia Lucas|Marcia]] suggested Obi-Wan be killed.[^6] Lucas eventually agreed that Obi-Wan could be absent from the rest of the film. Actor [[Alec Guinness]] threatened to quit over the change, but Lucas convinced him that the change was better for the overall story.[^Scenes-7]
+Originally, Obi-Wan survived the duel against Darth Vader and fled aboard the *Falcon*. George Lucas was having problems generating tension in the story, so editor and Lucas's wife [[Marcia Lucas|Marcia]] suggested Obi-Wan be killed.[^19] Lucas eventually agreed that Obi-Wan could be absent from the rest of the film. Actor [[Alec Guinness]] threatened to quit over the change, but Lucas convinced him that the change was better for the overall story.[^Scenes-20]
 
 ## Appearances
 
@@ -219,8 +241,21 @@ Originally, Obi-Wan survived the duel against Darth Vader and fled aboard the *F
 [^EOW-3]: "[[End of Watch]]" — *[[From a Certain Point of View]]*
 [^Rogue-One-4]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
 [^The-Baptist-5]: "[[The Baptist]]" — *[[From a Certain Point of View]]*
-[^6]: [The 'secret weapon' behind *Star Wars*](https://www.news.com.au/finance/business/media/the-secret-weapon-behind-star-wars/news-story/75eb078a8b14d93fce23b06e98805ffb) by Chung, Frank on News.com.au ([[December 17]], [[2015]]) ([backup link](https://web.archive.org/web/20200630231231/https://www.news.com.au/finance/business/media/the-secret-weapon-behind-star-wars/news-story/75eb078a8b14d93fce23b06e98805ffb))
-[^Scenes-7]: *[[Star Wars in 100 Scenes]]*
+[^Vader-1-6]: [[Darth Vader (2015) 1|*Darth Vader* (2015) 1]]
+[^ChiefBast-7]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Base Series 1](https://starwarscardtrader.fandom.com/wiki/Base_Series_1), Card: [Chief Bast - Imperial Aide](https://starwarscardtrader.fandom.com/wiki/Chief_Bast_-_Imperial_Aide_-_Base_Series_1)
+[^Palpatine-8]: "[[Palpatine (short story)|Palpatine]]" — *[[From a Certain Point of View]]*
+[^TarkinNovel-9]: [[Tarkin (novel)|*Tarkin*]]
+[^HeirJedi-10]: *[[Heir to the Jedi]]*
+[^StarWars1-11]: [[Star Wars (2015) 1|*Star Wars* (2015) 1]]
+[^Episode-V-12]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^Episode-III-13]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^Episode-VI-14]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^StarWars2-15]: [[Star Wars (2015) 2|*Star Wars* (2015) 2]]
+[^Vader-20-16]: [[Darth Vader (2015) 20|*Darth Vader* (2015) 20]]
+[^Vader-6-17]: [[Darth Vader (2015) 6|*Darth Vader* (2015) 6]]
+[^Star-Wars-6-18]: [[Star Wars (2015) 6|*Star Wars* (2015) 6]]
+[^19]: [The 'secret weapon' behind *Star Wars*](https://www.news.com.au/finance/business/media/the-secret-weapon-behind-star-wars/news-story/75eb078a8b14d93fce23b06e98805ffb) by Chung, Frank on News.com.au ([[December 17]], [[2015]]) ([backup link](https://web.archive.org/web/20200630231231/https://www.news.com.au/finance/business/media/the-secret-weapon-behind-star-wars/news-story/75eb078a8b14d93fce23b06e98805ffb))
+[^Scenes-20]: *[[Star Wars in 100 Scenes]]*
 
 \
 

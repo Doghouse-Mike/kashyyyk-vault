@@ -1,8 +1,8 @@
 ---
 title: "Megan Levens"
 source: "https://starwars.fandom.com/wiki/Megan_Levens"
-revision: 15877980
-archived: 2026-12-02
+revision: 15914565
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -44,4 +44,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Megan_Levens)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%94%E1%83%92%E1%83%90%E1%83%9C_%E1%83%9A%E1%83%94%E1%83%95%E1%83%94%E1%83%9C%E1%83%A1%E1%83%98)

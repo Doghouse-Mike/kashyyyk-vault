@@ -1,8 +1,8 @@
 ---
 title: "Oppo Rancisis's legion"
 source: "https://starwars.fandom.com/wiki/Oppo_Rancisis's_legion"
-revision: 15715192
-archived: 2026-12-02
+revision: 15914507
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grand Army of the Republic legions]]"
@@ -34,3 +34,7 @@ During the [[Clone Wars]], [[Jedi General]] [[Oppo Rancisis]] of the [[Jedi High
 ## Notes and references
 
 [^OSWM-122-1]: "[[Database]]" — [[Star Wars - Das offizielle Magazin 122|*Star Wars - Das offizielle Magazin* 122]]
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Legi%C3%B3n_de_Oppo_Rancisis)

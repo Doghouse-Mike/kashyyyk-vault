@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 79"
 aliases:
   - "Star Wars - The Official Magazine 79"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_79"
-revision: 15889997
-archived: 2026-12-21
+revision: 15914574
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -37,7 +37,6 @@ tags:
 - "[[The End of History]]" (from *Star Wars Insider* 154)
 - [[Database]]
 - "[[Star Wars Style Part 2 - The Empire Strikes Back|*Star Wars* Style Part 2: *The Empire Strikes Back*]]" (from *Star Wars Insider* 154)
-
 - "[[Inside Jabba's Court]]" (from [[Star Wars Insider 143|*Star Wars Insider* 143]])
 - "[[Small Wars]]" (from [[Star Wars Insider 144|*Star Wars Insider* 144]])
 

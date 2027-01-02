@@ -6,8 +6,8 @@ aliases:
   - "List of all canon Star Wars media"
   - "List of media"
 source: "https://starwars.fandom.com/wiki/List_of_Star_Wars_media"
-revision: 15894121
-archived: 2026-12-21
+revision: 15919786
+archived: 2027-01-02
 categories:
   - "[[Category - Media timelines]]"
   - "[[Category - Star Wars media]]"
@@ -5144,7 +5144,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[Star Wars Rebels Magazine 38|*Star Wars Rebels* Magazine 38]] — November 22, 2017
 - *[[Star Wars Workbook - 3rd Grade Math|Star Wars Workbook: 3rd Grade Math]]* — November 28, 2017
 - *[[Star Wars Workbook - 3rd Grade Reading and Writing|Star Wars Workbook: 3rd Grade Reading and Writing]]* — November 28, 2017
-- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|Star Wars: A-wing Deluxe Book and 3D Wood Model]]* — November 28, 2017
+- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]* — November 28, 2017
 - *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - BB-8|Star Wars: BB-8 Deluxe Book and 3D Wood Model]]* — November 28, 2017
 - [[Star Wars Insider 177|*Star Wars Insider* 177]] — November 28, 2017
 - [[Jedi of the Republic – Mace Windu 4|*Jedi of the Republic – Mace Windu* 4]] — November 29, 2017
@@ -6038,7 +6038,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[Star Wars - Build Your Own X-Wing 51|*Star Wars: Build Your Own X-Wing* 51]] — August, 2019
 - [[Star Wars - Build Your Own X-Wing 52|*Star Wars: Build Your Own X-Wing* 52]] — August, 2019
 - "[[Begun, The Clone Wars Have!]]" — *[[Rise of the Separatists]]* — August 2, 2019
-- [[Galaxy's Edge - A Crash of Fate|*Galaxy's Edge: A Crash of Fate*]] — August 6, 2019
+- *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]* — August 6, 2019
 - [[Myths & Fables|*Galaxy's Edge: Myths & Fables*]] — August 6, 2019
 - *[[LEGO Star Wars - Build Your Own Adventure - Galactic Missions|LEGO Star Wars: Build Your Own Adventure: Galactic Missions]]* — August 6, 2019
 - [[Star Wars Bust Collection 40|*Star Wars Bust Collection* 40]] — August 6, 2019
@@ -6631,7 +6631,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
    *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 9 - The Marshal|Chapter 9: The Marshal]]" — October 30, 2020
 - "[[Luke Skywalker (reference book)|Luke Skywalker]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* — October 30, 2020
 - [[Elee & Me|*Galaxy's Edge: Elee & Me*]] — November 3, 2020
-- *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]* — November 3, 2020
+- *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]* — November 3, 2020
 - *[[The Mandalorian Season 2 Poster Book|Star Wars: The Mandalorian Season 2 Poster Book]]* — November 3, 2020
 - [[Star Wars (2020) 8|*Star Wars* (2020) 8]] — November 4, 2020
 - *[[Star Wars Adventures - Shadow of Vader's Castle|Star Wars Adventures: Shadow of Vader's Castle]]* — November 4, 2020
@@ -7144,7 +7144,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - *[[The Mandalorian Season 2 Junior Novel|Star Wars: The Mandalorian Season 2 Junior Novel]]* — January 4, 2022
 - *[[The High Republic - The Fallen Star|The High Republic: The Fallen Star]]* — January 4, 2022
 - *[[The Story of the Faithful Wookiee (Little Golden Book)]]* — January 4, 2022
-- *[[Star Wars - Galaxy of Creatures (book)|Galaxy of Creatures (book)]]* — January 4, 2022
+- *[[Star Wars - Galaxy of Creatures (book)|Star Wars: Galaxy of Creatures (book)]]* — January 4, 2022
 - [[Doctor Aphra (2020) 17|*Doctor Aphra* (2020) 17]] — January 5, 2022
 - *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 2 - The Tribes of Tatooine|Chapter 2: The Tribes of Tatooine]]" — January 5, 2022
 - *[[The Mandalorian - The Path of the Force|The Mandalorian: The Path of the Force]]* — January 11, 2022
@@ -7527,7 +7527,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[Star Wars - Das offizielle Magazin 108|*Star Wars - Das offizielle Magazin* 108]] — December 13, 2022
 - [[Bounty Hunters 29|*Bounty Hunters* 29]] — December 14, 2022
 - [[The Mandalorian 6|*The Mandalorian* 6]] — December 14, 2022
-- [[Journey to Danger!|*Star Wars: My First Comic Reader* 1]] — December 21, 2022
+- *[[Journey to Danger!]]* — December 21, 2022
 - [[Doctor Aphra (2020) 27|*Doctor Aphra* (2020) 27]] — December 28, 2022
 - [[Han Solo & Chewbacca 8|*Han Solo & Chewbacca* 8]] — December 28, 2022
 - [[The High Republic (2022) 3|*The High Republic* (2022) 3]] — December 28, 2022
@@ -7780,7 +7780,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[Hyperspace Stories 5|*Hyperspace Stories* 5]] — May 24, 2023
 - [[Darth Vader – Black, White & Red 2|*Darth Vader – Black, White & Red* 2]] — May 24, 2023
 - [[The Mandalorian - The Manga, Vol. 2|*The Mandalorian: The Manga*, Vol. 2]] — May 25, 2023
-- [[Star Wars - The Bad Batch - The Series Novel|*Star Wars: The Bad Batch* junior novelization]] — May 31, 2023
+- *[[Star Wars - The Bad Batch - The Series Novel|Star Wars: The Bad Batch - The Series Novel]]* — May 31, 2023
 - [[Doctor Aphra (2020) 32|*Doctor Aphra* (2020) 32]] — May 31, 2023
 - [[The High Republic Adventures (2022) 5|*The High Republic Adventures* (2022) 5]] — May 31, 2023
 - [[Sana Starros 4|*Sana Starros* 4]] — May 31, 2023
@@ -8557,7 +8557,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 
    *[[Star Wars - Fun with Nubs|Star Wars: Fun with Nubs]]* — "[[RJ Makes Music]]" — February 22, 2025
 - *[[Reign of the Empire - The Mask of Fear|Reign of the Empire: The Mask of Fear]]* — February 25, 2025
-- *[[Galaxy's Edge - A Batuu Adventure!|Star Wars: Galaxy's Edge: A Batuu Adventure!]]* — February 25, 2025
+- *[[Galaxy's Edge - A Batuu Adventure!|Galaxy's Edge: A Batuu Adventure!]]* — February 25, 2025
 - [[Star Wars Insider 230|*Star Wars Insider* 230]] — February 25, 2025
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
@@ -8773,7 +8773,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Tales from the Occlusion Zone - The Will to Fight|Tales from the Occlusion Zone: The Will to Fight]]" — [[Star Wars Insider 232|*Star Wars Insider* 232]] — June 24, 2025
-- *[[Grogu Cutest In The Galaxy]]* — "[[Episode 10 (Grogu Cutest In The Galaxy)|Episode 10]]" — June 24, 2025
+- *[[Grogu Cutest In The Galaxy]]* — "[[Luke Skywalker teaches Grogu to use the Force]]" — June 24, 2025
 - [[Legacy of Vader 5|*Legacy of Vader* 5]] — June 25, 2025
 - [[The High Republic Adventures (2023) 19|*The High Republic Adventures* (2023) 19]] — June 25, 2025
 - [[Star Wars - Darth Vader 33 (magazine)|*Star Wars: Darth Vader* 33]] — July, 2025
@@ -8872,7 +8872,7 @@ Media are listed by release date. For media listed by in-universe chronology, se
 - [[Jedi Knights 8|*Jedi Knights* 8]] — October 22, 2025
 - [[LEGO Star Wars 128|*LEGO Star Wars* 128]] — October 22, 2025
 - *[[Star Wars - Droid Diaries|Star Wars: Droid Diaries]]* — "[[BB-8 and R2-D2 Go Undercover!]]" — October 24, 2025
-- *[[Grogu Cutest In The Galaxy]]* — "[[Episode 14 (Grogu Cutest In The Galaxy)|Episode 14]]" — October 28, 2025
+- *[[Grogu Cutest In The Galaxy]]* — "[[Hey there Grogu]]" — October 28, 2025
 - [[Boba Fett — Black, White & Red 2|*Boba Fett — Black, White & Red* 2]] — October 29, 2025
 - [[Doctor Aphra – Chaos Agent 5|*Doctor Aphra – Chaos Agent* 5]] — October 29, 2025
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)

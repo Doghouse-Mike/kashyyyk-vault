@@ -1,8 +1,8 @@
 ---
 title: "Alter Environment"
 source: "https://starwars.fandom.com/wiki/Alter_Environment"
-revision: 15755884
-archived: 2026-12-02
+revision: 15919211
+archived: 2027-01-02
 categories:
   - "[[Category - Alter powers]]"
   - "[[Category - Legends articles]]"
@@ -41,11 +41,15 @@ Alter Environment could manipulate temperatures, creating sub-zero temperatures 
 
 This ability utilized the innate [[Force energy]], or life force, of the object being manipulated instead of the Force energy of the user. In other words, someone using this power would use a small amount of his own power to harness the innate power already present. Novices could sense and feel the environment while masters of this ability could control the elements at will. This could lead to the formation of killer waves and lightning storms with minimum effort and concentration, and depending on the amount of energy expended, little stamina. A greater knowledge in physics gave the user more precise control and a larger range of methods of this power, and shortened the time it took to enact. However, a being would need to monitor the effects in order to keep them from spreading to disastrous consequences.
 
-[[Streen]] and the [[Tenebrae|Sith Emperor]] were notable adepts of these talents. The Sith Emperor used this ability to corrupt the environment of the planet [[Dromund Kaas - Legends|Dromund Kaas]]. [[Darth Krayt]] could control the weather of an entire planet while in stasis.[^Riptide-novel-3]
+[[Streen]] and the [[Tenebrae|Sith Emperor]] were notable adepts of these talents.
+
+The [[Tenebrae|Sith Emperor]] demonstrated the ability to manipulate planetary weather on a large scale through the Force. On Dromund Kaas, he used a Sith ritual to create a perpetual lightning storm that ravaged the planet's surface.[^3]This nearly rendering it uninhabitable,but [[Lightning spire|Lightning spires]] were subsequently constructed to absorb the electrical discharges and redirect their energy to power cities.[^LightningSpires-4] He later demonstrated the ability to generate planet-wide storms without a ritual on [[Yavin 4 - Legends|Yavin 4]], using the phenomenon to announce his return. The resulting lightning strikes caused seismic disturbances and significant losses among Darth Marr's forces. [^ShadowofRevan-5] This storm dissipated following the Emperor's departure to Ziost. The [[Alliance Commander]] later remarked that Valkorion had twisted the world on a whim.
+
+[[Darth Krayt]] could control the weather of an entire planet while in stasis.[^Riptide-novel-6]
 
 ## Appearances
 
-| - [[Tales of the Jedi – The Fall of the Sith Empire 4\|*Tales of the Jedi – The Fall of the Sith Empire* 4]] - *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* - *[[Darth Bane - Path of Destruction\|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)\|audiobook]]) - [[Jedi vs. Sith 4\|*Jedi vs. Sith* 4]] - [[Darth Plagueis (novel)\|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)\|audiobook]]) (Mentioned only) - *[[Yoda - Dark Rendezvous\|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)\|unabridged audiobook]]) - *[[The Last of the Jedi - The Desperate Mission\|The Last of the Jedi: The Desperate Mission]]* - *[[Star Wars - The Force Unleashed II\|Star Wars: The Force Unleashed II]]* - *[[The Courtship of Princess Leia]]* (and [[The Courtship of Princess Leia (unabridged audiobook)\|unabridged audiobook]]) (First appearance, in book) - [[Dark Empire II 3\|*Dark Empire II* 3]] - *[[I, Jedi]]* (and [[I, Jedi (unabridged audiobook)\|unabridged audiobook]]) - [[I, Jedi (abridged audiobook)\|*I, Jedi* abridged audiobook]] - [[Jedi Academy - Leviathan 3\|*Jedi Academy: Leviathan* 3]] - [[Jedi Academy - Leviathan 4\|*Jedi Academy: Leviathan* 4]] - *[[Junior Jedi Knights - Anakin's Quest\|Junior Jedi Knights: Anakin's Quest]]* - *[[The New Jedi Order - Traitor\|The New Jedi Order: Traitor]]* - [[The New Jedi Order - Traitor (abridged audiobook)\|*The New Jedi Order: Traitor* abridged audiobook]] - *[[Legacy of the Force - Betrayal\|Legacy of the Force: Betrayal]]* - *[[Legacy of the Force - Invincible\|Legacy of the Force: Invincible]]* - [[Riptide (novel)\|*Riptide*]] - *[[Fate of the Jedi - Allies\|Fate of the Jedi: Allies]]* (and [[Fate of the Jedi - Allies (audiobook)\|audiobook]]) |
+| - [[Tales of the Jedi – The Fall of the Sith Empire 4\|*Tales of the Jedi – The Fall of the Sith Empire* 4]] - *[[Star Wars - The Old Republic\|Star Wars: The Old Republic]]* - *[[Darth Bane - Path of Destruction\|Darth Bane: Path of Destruction]]* (and [[Darth Bane - Path of Destruction (audiobook)\|audiobook]]) - [[Jedi vs. Sith 4\|*Jedi vs. Sith* 4]] - [[Darth Plagueis (novel)\|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)\|audiobook]]) (Mentioned only) - *[[Yoda - Dark Rendezvous\|Yoda: Dark Rendezvous]]* (and [[Yoda - Dark Rendezvous (unabridged audiobook)\|unabridged audiobook]]) - *[[The Last of the Jedi - The Desperate Mission\|The Last of the Jedi: The Desperate Mission]]* - *[[Star Wars - The Force Unleashed II\|Star Wars: The Force Unleashed II]]* - *[[The Courtship of Princess Leia]]* (and [[The Courtship of Princess Leia (unabridged audiobook)\|unabridged audiobook]]) (First appearance, in book) - [[Dark Empire II 3\|*Dark Empire II* 3]] - *[[I, Jedi]]* (and [[I, Jedi (unabridged audiobook)\|unabridged audiobook]]) - [[I, Jedi (abridged audiobook)\|*I, Jedi* abridged audiobook]] - [[Jedi Academy - Leviathan 3\|*Jedi Academy: Leviathan* 3]] - [[Jedi Academy - Leviathan 4\|*Jedi Academy: Leviathan* 4]] - *[[Junior Jedi Knights - Anakin's Quest\|Junior Jedi Knights: Anakin's Quest]]* - *[[The New Jedi Order - Traitor\|The New Jedi Order: Traitor]]* - [[The New Jedi Order - Traitor (abridged audiobook)\|*The New Jedi Order: Traitor* abridged audiobook]] - *[[Legacy of the Force - Betrayal\|Legacy of the Force: Betrayal]]* - *[[Legacy of the Force - Invincible\|Legacy of the Force: Invincible]]* - [[Riptide (novel)\|*Riptide*]] - *[[Fate of the Jedi - Allies\|Fate of the Jedi: Allies]]* (and [[Fate of the Jedi - Allies (audiobook)\|audiobook]]) - *[[The Old Republic - Revan\|The Old Republic: Revan]]* - *[[Star Wars - The Old Republic - Shadow of Revan\|Star Wars: The Old Republic: Shadow of Revan]]* |
 | --- |
 
 ## Sources
@@ -56,7 +60,10 @@ This ability utilized the innate [[Force energy]], or life force, of the object 
 
 [^Jedi-Path-1]: *[[Star Wars - The Jedi Path|Star Wars: The Jedi Path]]*
 [^Fate-of-the-Jedi-Allies-2]: *[[Fate of the Jedi - Allies|Fate of the Jedi: Allies]]*
-[^Riptide-novel-3]: [[Riptide (novel)|*Riptide*]]
+[^3]: Paul S. Kemp, *[[The Old Republic - Revan|The Old Republic: Revan]]* (2011).
+[^LightningSpires-4]: Cite error: Invalid `<ref>` tag; no text was provided for refs named `LightningSpires`
+[^ShadowofRevan-5]: *[[Star Wars - The Old Republic - Shadow of Revan|Star Wars: The Old Republic: Shadow of Revan]]*
+[^Riptide-novel-6]: [[Riptide (novel)|*Riptide*]]<br>• *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — Codex entry: "Lightning Spires".
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Bastion Military Control"
 source: "https://starwars.fandom.com/wiki/Bastion_Military_Control"
-revision: 15631791
-archived: 2026-12-02
+revision: 15914724
+archived: 2027-01-02
 categories:
   - "[[Category - Imperial Remnant military units]]"
   - "[[Category - Legends articles]]"
@@ -26,7 +26,7 @@ tags:
 > ―Gilad Pellaeon
 >
 
-**Bastion Military Control** was an organization based on the [[Planet - Legends|planet]] [[Bastion - Legends|Bastion]]. In [[19 BBY - Legends|19 BBY]], [[Gilad Pellaeon - Legends|Gilad Pellaeon]] demanded that the [[Imperial-class Star Destroyer - Legends|Star Destroyer]] [[Relentless (Dorja)|*Relentless*]] be located by searching records through Bastion Military Control.[^Vision-of-the-Future-1]
+**Bastion Military Control** was an organization based on the [[Planet - Legends|planet]] [[Bastion - Legends|Bastion]]. In [[19 ABY - Legends|19 ABY]], [[Gilad Pellaeon - Legends|Gilad Pellaeon]] demanded that the [[Imperial-class Star Destroyer - Legends|Star Destroyer]] [[Relentless (Dorja)|*Relentless*]] be located by searching records through Bastion Military Control.[^Vision-of-the-Future-1]
 
 ## Appearances
 

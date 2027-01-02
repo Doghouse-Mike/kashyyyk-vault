@@ -1,8 +1,8 @@
 ---
 title: "Beef"
 source: "https://starwars.fandom.com/wiki/Beef"
-revision: 15728712
-archived: 2026-12-02
+revision: 15914949
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"
@@ -78,6 +78,8 @@ Beef first appeared in the [[2024]] [[Disney+]] live-action television series *[
 ## Sources
 
 - [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Skeleton Crew Parallax](https://starwarscardtrader.fandom.com/wiki/Skeleton_Crew_Parallax), Card: Beef
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #154: Beef
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #154: Beef
 
 ## Notes and references
 

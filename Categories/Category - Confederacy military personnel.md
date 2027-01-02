@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (78)
+## Pages in this category (80)
 
 - [[Aidus]]
 - [[B'wuf]]
@@ -94,8 +94,10 @@ In other languages
 - [[Unidentified Death Watch trooper]]
 - [[Unidentified Geonosian spy - Legends|Unidentified Geonosian spy/Legends]]
 - [[Unidentified Geonosian warrior]]
+- [[Unidentified Geonosian warrior (Raxus Prime)]]
 - [[Unidentified grandfather (Asajj Ventress)]]
 - [[Unidentified Jabiimi soldier 1]]
+- [[Unidentified Neimoidian (Raxus Prime)]]
 - [[Unidentified Neimoidian guard]]
 - [[Unidentified Neimoidian guard - Legends|Unidentified Neimoidian guard/Legends]]
 - [[Unidentified Quarren soldier (Gial Ackbar)]]

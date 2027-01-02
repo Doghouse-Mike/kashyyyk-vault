@@ -1,8 +1,8 @@
 ---
 title: "Kronk system"
 source: "https://starwars.fandom.com/wiki/Kronk_system"
-revision: 15914328
-archived: 2026-12-31
+revision: 15914678
+archived: 2027-01-02
 categories:
   - "[[Category - Auril sector locations]]"
   - "[[Category - Canon articles]]"

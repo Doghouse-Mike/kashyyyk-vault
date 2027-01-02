@@ -1,14 +1,14 @@
 ---
 title: "Byllura system"
 source: "https://starwars.fandom.com/wiki/Byllura_system"
-revision: 15161727
-archived: 2026-12-02
+revision: 15919449
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Locations in grid square N-17]]"
   - "[[Category - Star systems in the Outer Rim Territories]]"
-counterpart: "[[Bylluran system]]"
+counterpart: "[[Byllura system - Legends]]"
 region:
   - "[[Outer Rim Territories]]"
 sector:
@@ -19,7 +19,7 @@ kind: "Systems & Space"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Bylluran system|Legends]]
+**Other version:** [[Byllura system - Legends|Legends]]
 
 > [!infobox|astro] Byllura system
 > | | |
@@ -33,7 +33,7 @@ The **Byllura system** was a [[Star system|star system]] located in the [[Gruman
 
 ## Behind the scenes
 
-The Byllura system originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity as the [[Bylluran system]], and was recanonized when it was included in "[[Star Systems of the Galaxy]]," an appendix published alongside the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both were written by [[Jason Fry]].[^Substack-2]
+The Byllura system originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity as the [[Byllura system - Legends|Bylurra system]], and was recanonized when it was included in "[[Star Systems of the Galaxy]]," an appendix published alongside the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both were written by [[Jason Fry]].[^Substack-2]
 
 ## Sources
 

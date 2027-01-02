@@ -3,8 +3,8 @@ title: "Star Wars IncrediBuilds"
 aliases:
   - "IncrediBuilds: Star Wars"
 source: "https://starwars.fandom.com/wiki/Star_Wars_IncrediBuilds"
-revision: 15763529
-archived: 2026-12-03
+revision: 15919646
+archived: 2027-01-02
 kind: "Media"
 tags:
   - fandom/starwars
@@ -39,7 +39,7 @@ The guidebooks contain a detailed look at the subject matter, with a majority of
 - *[[IncrediBuilds - Star Wars - X-Wing|Star Wars: X-Wing Deluxe Book and Model Set]]* (October 18, 2016)
 - *[[IncrediBuilds - Star Wars - Rogue One - Death Star|Star Wars: Rogue One: Death Star Deluxe Book and 3D Wood Model]]* ([[May 23]], [[2017]])
 - *[[IncrediBuilds - Star Wars - Rogue One - AT-ACT|Star Wars: Rogue One: AT-ACT Deluxe Book and 3D Wood Model]]* (May 23, 2017)
-- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|Star Wars: A-wing Deluxe Book and 3D Wood Model]]* ([[November 28]], 2017)
+- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]* ([[November 28]], 2017)
 - *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - BB-8|Star Wars: BB-8 Deluxe Book and 3D Wood Model]]* (November 28, 2017)
 - *[[Star Wars - R2-D2 and X-Wing Book and Model Sets|Star Wars: R2-D2 and X-Wing Book and Model Sets]]* (2017)
 - *[[IncrediBuilds - Star Wars - Resistance Bomber|Star Wars: Resistance Bomber Book and 3D Wood Model]]* ([[September 11]], [[2018]])
@@ -69,4 +69,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/IncrediBuilds)
 
 - Related categories:
-- Star Wars IncrediBuilds
+- [[Category - Star Wars IncrediBuilds|Star Wars IncrediBuilds]]

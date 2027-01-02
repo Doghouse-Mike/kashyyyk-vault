@@ -3,8 +3,8 @@ title: "Zoo/Legends"
 aliases:
   - "Zoo/Legends"
 source: "https://starwars.fandom.com/wiki/Zoo/Legends"
-revision: 15166021
-archived: 2026-12-03
+revision: 15914761
+archived: 2027-01-02
 categories:
   - "[[Category - Entertainment]]"
   - "[[Category - Legends articles]]"
@@ -32,6 +32,7 @@ Notable zoos included [[Bollin Exotic Animal Emporium]] on [[Cularin - Legends|C
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
 - *[[Star Wars - The Old Republic - Galactic Strongholds|Star Wars: The Old Republic: Galactic Strongholds]]* (Mentioned only)
 - [[Darth Plagueis (novel)|*Darth Plagueis*]] (and [[Darth Plagueis (audiobook)|audiobook]])
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]* (Mentioned only)
 - "[[The Price of Business]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[A Mon Alone]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Big Game (scenario)|Big Game]]" — *[[Imperial Entanglements (Star Wars Miniatures Battles)|Imperial Entanglements]]*
@@ -66,4 +67,4 @@ Notable zoos included [[Bollin Exotic Animal Emporium]] on [[Cularin - Legends|C
 - *[[Lords of Nal Hutta]]*
 
 - Related categories:
-- Zoos
+- [[Category - Zoos|Zoos]]

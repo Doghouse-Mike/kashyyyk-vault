@@ -1,8 +1,8 @@
 ---
 title: "Oorn Noth"
 source: "https://starwars.fandom.com/wiki/Oorn_Noth"
-revision: 15588892
-archived: 2026-12-02
+revision: 15920008
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"

@@ -5,8 +5,8 @@ aliases:
   - "DK Books"
   - "DK Publishing"
 source: "https://starwars.fandom.com/wiki/Dorling_Kindersley"
-revision: 15815951
-archived: 2026-12-02
+revision: 15919662
+archived: 2027-01-02
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -58,7 +58,7 @@ DK Publishing is one of the creators of Star Wars Reads Day, an annual celebrati
 - *[[Ultimate Star Wars, New Edition]]*
 - *[[Star Wars - The Rise of Skywalker - The Visual Dictionary|Star Wars: The Rise of Skywalker: The Visual Dictionary]]*
 - *[[The Star Wars Book]]*
-- *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*
+- *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 - *[[Star Wars - I Love You. I Know|Star Wars: I Love You. I Know.]]*
 - *[[The Star Wars Book of Monsters, Ooze and Slime]]*
 - *[[Star Wars Year By Year - A Visual History, New Edition|Star Wars Year By Year: A Visual History, New Edition]]*
@@ -85,7 +85,7 @@ DK Publishing is one of the creators of Star Wars Reads Day, an annual celebrati
 - *[[Star Wars - Character Encyclopedia, Updated and Expanded Edition|Star Wars: Character Encyclopedia, Updated and Expanded Edition]]*
 - *[[Star Wars - The High Republic Character Encyclopedia|Star Wars: The High Republic Character Encyclopedia]]*
 
-### DK Readers
+### [[Category - DK Readers|DK Readers]]
 
 - [[LEGO Star Wars - A New Hope (DK Readers)|*LEGO Star Wars: A New Hope*]]
 - *[[LEGO Star Wars - The Empire Strikes Back|LEGO Star Wars: The Empire Strikes Back]]*

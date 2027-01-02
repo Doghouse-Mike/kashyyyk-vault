@@ -3,8 +3,8 @@ title: "September 27"
 aliases:
   - "Sep 27"
 source: "https://starwars.fandom.com/wiki/September_27"
-revision: 15872565
-archived: 2026-12-03
+revision: 15915546
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -38,11 +38,13 @@ tags:
 - 2023 – [[Hyperspace Stories 9|*Hyperspace Stories* 9]] published.
 - 2023 – [[The Mandalorian Season 2 4|*The Mandalorian Season 2* 4]] published.
 - [[2024]] – "[[The Wild Aklyrr - Lys' Lost Lightsaber|The Wild Aklyrr / Lys' Lost Lightsaber]]" aired on [[Disney Junior]].
+- 2024 – [[Star Wars - Das offizielle Magazin 115|*Star Wars - Das offizielle Magazin* 115]] published.[^DOM115-3]
 
 ## Notes and references
 
 [^This-Week-1]: *[[This Week! in Star Wars]]* [New Hasbro Toys, Unlimited Power in Galaxy of Heroes, and More!](https://www.youtube.com/watch?v=yGA5ueum0Mw) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201001191313/https://www.youtube.com/watch?v=yGA5ueum0Mw))
 [^Jim-Shooter-2]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
+[^DOM115-3]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Das offizielle Star Wars Magazin 115 (03/2024)](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/das-offizielle-star-wars-magazin-115-03-2024-ydoswm00324) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20240926210241/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/das-offizielle-star-wars-magazin-115-03-2024-ydoswm00324))
 
 ## External links
 

@@ -3,8 +3,8 @@ title: "Category:Crimson Nova members"
 aliases:
   - "Category:Crimson Nova members"
 source: "https://starwars.fandom.com/wiki/Category:Crimson_Nova_members"
-revision: 12293067
-archived: 2026-12-21
+revision: 15919988
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty Hunters' Guild]]"
   - "[[Category - Jedi hunters]]"

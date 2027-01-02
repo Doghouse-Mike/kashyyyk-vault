@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Codru-Ji governor"
 source: "https://starwars.fandom.com/wiki/Unidentified_Codru-Ji_governor"
-revision: 15775704
-archived: 2026-12-03
+revision: 15919762
+archived: 2027-01-02
 categories:
   - "[[Category - Codru-Ji]]"
   - "[[Category - Individuals with he - him pronouns]]"

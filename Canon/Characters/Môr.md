@@ -1,8 +1,8 @@
 ---
 title: "Môr"
 source: "https://starwars.fandom.com/wiki/Môr"
-revision: 15475859
-archived: 2026-12-02
+revision: 15919860
+archived: 2027-01-02
 categories:
   - "[[Category - Bodyguards]]"
   - "[[Category - Canon articles]]"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | [[228 BBY]][^Date-1], [[Port Hunavon]][^Script-2] |
+> | Died | [[228 BBY]],[^Date-1] [[Port Hunavon]][^Script-2] |
 > | **Descriptive information** | |
 > | Species | [[Sledfrid]][^Script-2] |
 > | Pronouns | She/her[^Script-2] |

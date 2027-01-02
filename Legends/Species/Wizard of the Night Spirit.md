@@ -4,8 +4,8 @@ aliases:
   - "Wizards of the Night Spirit"
   - "Xerox"
 source: "https://starwars.fandom.com/wiki/Wizard_of_the_Night_Spirit"
-revision: 14950651
-archived: 2026-12-03
+revision: 15917037
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species of Endor]]"

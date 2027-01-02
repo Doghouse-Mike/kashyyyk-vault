@@ -1,8 +1,8 @@
 ---
 title: "Darth Vader's TIE Advanced"
 source: "https://starwars.fandom.com/wiki/Darth_Vader's_TIE_Advanced"
-revision: 15882574
-archived: 2026-12-02
+revision: 15918840
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starships of the Galactic Empire]]"

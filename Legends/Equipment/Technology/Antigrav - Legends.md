@@ -8,8 +8,8 @@ aliases:
   - "Antigravity"
   - "Antigravity field"
 source: "https://starwars.fandom.com/wiki/Antigrav/Legends"
-revision: 15886133
-archived: 2026-12-21
+revision: 15914777
+archived: 2027-01-02
 categories:
   - "[[Category - Gravitational technology]]"
   - "[[Category - Legends articles]]"
@@ -27,6 +27,7 @@ tags:
 ## Appearances
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*
 - *[[The Hive]]*
 - *[[Coruscant Nights I - Jedi Twilight|Coruscant Nights I: Jedi Twilight]]* (Mentioned only)
 - *[[Coruscant Nights III - Patterns of Force|Coruscant Nights III: Patterns of Force]]*

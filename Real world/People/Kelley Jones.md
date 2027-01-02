@@ -1,8 +1,8 @@
 ---
 title: "Kelley Jones"
 source: "https://starwars.fandom.com/wiki/Kelley_Jones"
-revision: 15163529
-archived: 2026-12-02
+revision: 15914547
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book inkers]]"
@@ -21,3 +21,7 @@ tags:
 
    "[[Launchpad]]" — [[Star Wars Insider 212|*Star Wars Insider* 212]]
 - *[[The Art of Star Wars - The High Republic - Volume II|The Art of Star Wars: The High Republic: Volume II]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Kelley_Jones)

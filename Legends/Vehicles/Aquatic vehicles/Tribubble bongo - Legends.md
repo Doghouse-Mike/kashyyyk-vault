@@ -6,8 +6,8 @@ aliases:
   - "Bongo-class submersible"
   - "Gungan Sub"
 source: "https://starwars.fandom.com/wiki/Tribubble_bongo/Legends"
-revision: 15894911
-archived: 2026-12-21
+revision: 15916353
+archived: 2027-01-02
 categories:
   - "[[Category - Gungan vehicle classes]]"
   - "[[Category - Legends articles]]"

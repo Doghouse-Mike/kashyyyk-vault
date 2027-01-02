@@ -1,9 +1,10 @@
 ---
 title: "Yasto Attsmun"
 source: "https://starwars.fandom.com/wiki/Yasto_Attsmun"
-revision: 15725268
-archived: 2026-12-03
+revision: 15915291
+archived: 2027-01-02
 categories:
+  - "[[Category - Business owners and executives]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -34,18 +35,18 @@ tags:
 > | Eye color | Black[^TLJ-6] |
 > | Cybernetics | Left [[Eye\|eye]][^TLJ-6] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | Attsmun Cybernetics[^Tales-3] |
+> | Affiliation(s) | [[Attsmun Cybernetics]][^Tales-3] |
 
 > "*His name is Jerdon Bly, and he'll be entertained tonight by Baron Yasto Attsmun on his yacht, the* Undisputed Victor*.*"
 >
 > ―Contessa Alissyndrex delga Cantonica Provincion gives Lexo Sooger orders to kill Jerdon Bly aboard Yasto Attsmun's yacht
 >
 
-**Yasto Attsmun** was a [[Ungrila]] [[Gender|male]] tyrannical [[Baron|baron]] from [[Listehol]] who was the head of Attsmun Cybernetics[^Tales-3] and owned the [[Yacht (aquatic)|yacht]] *[[Undisputed Victor]]*. During the [[Cold War]] between the [[Resistance]] and the [[First Order]], he spent time on the [[Planet|planet]] [[Cantonica]] where he hosted parties every night aboard his yacht while sailing on the [[Sea of Cantonica]]. During one yacht party, the baron spoke with the [[Arms dealer|arms dealer]] [[Jerdon Bly]], who was [[Death|murdered]] by Attsmun's masseuse [[Lexo Sooger]]. In order to cover his escape, Sooger then spread word that there was a fire onboard the yacht, causing the baron and his guests to quickly evacuate. In the [[Standard year|year]] [[34 ABY]], Attsmun was hosting another party on board his yacht where he made unsuccessful romantic advances toward the club owner [[Ubialla Gheal]]. Later that year, Attsmun sought after an [[Ancient Sith Runestone|ancient Sith Runestone]], eventually leading to his demise.
+**Yasto Attsmun** was a [[Ungrila]] [[Gender|male]] tyrannical [[Baron|baron]] from [[Listehol]] who was the head of [[Attsmun Cybernetics]][^Tales-3] and owned the [[Yacht (aquatic)|yacht]] *[[Undisputed Victor]]*. During the [[Cold War]] between the [[Resistance]] and the [[First Order]], he spent time on the [[Planet|planet]] [[Cantonica]] where he hosted parties every night aboard his yacht while sailing on the [[Sea of Cantonica]]. During one yacht party, the baron spoke with the [[Arms dealer|arms dealer]] [[Jerdon Bly]], who was [[Death|murdered]] by Attsmun's masseuse [[Lexo Sooger]]. In order to cover his escape, Sooger then spread word that there was a fire onboard the yacht, causing the baron and his guests to quickly evacuate. In the [[Standard year|year]] [[34 ABY]], Attsmun was hosting another party on board his yacht where he made unsuccessful romantic advances toward the club owner [[Ubialla Gheal]]. Later that year, Attsmun sought after an [[Ancient Sith Runestone|ancient Sith Runestone]], eventually leading to his demise.
 
 ## Biography
 
-[[Baron]] Yasto Attsmun was a [[Ungrila]][^Bounty-Hunters-4] [[Gender|male]] from [[Listehol]][^HNSNSN-5] and the head of Attsmun Cybernetics, making a fortune for his work selling [[Cybernetics|cybernetics]] and [[Droid|droids]], including the Attsmun Industries Droid, the Attsmun Industries elite Droid, and the Attsmun Industries Heavy Droid, painted in his favourite color, [[Blood|blood]] red.[^Tales-3]
+[[Baron]] Yasto Attsmun was a [[Ungrila]][^Bounty-Hunters-4] [[Gender|male]] from [[Listehol]][^HNSNSN-5] and the head of [[Attsmun Cybernetics]], making a fortune for his work selling [[Cybernetics|cybernetics]] and [[Droid|droids]] painted in his favorite color, [[Blood|blood]] red.[^Tales-3]
 
 ### The constant host
 

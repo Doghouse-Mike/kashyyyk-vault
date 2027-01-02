@@ -4,8 +4,8 @@ aliases:
   - "Adelphi squadron"
   - "New Republic Rangers"
 source: "https://starwars.fandom.com/wiki/Adelphi_Rangers"
-revision: 15821787
-archived: 2026-12-02
+revision: 15920043
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - New Republic starfighter squadrons]]"
@@ -29,7 +29,7 @@ tags:
 > | Commanding officer(s) | [[Colonel]] [[Ward]][^TMAG-2] |
 > | Staff officer(s) | • [[Captain]] [[Carson Teva]][^Chapter-21-1]<br>• [[Lieutenant]] [[Reed]][^Chapter-21-1]<br>• [[Trapper Wolf]][^Chapter-24-3] |
 > | Strength | [[New Republic pilot\|New Republic pilots]][^Chapter-6-4] |
-> | Vehicles | • [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighters]][^TMAG-2]<br>• [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bombers]][^Chapter-21-1]<br>• *[[Red Jammer]]*[^TMAG-2]<br>• [[T-65B X-wing starfighter\|T-65B X-wing starfighters]][^Chapter-10-5]<br>• [[Carson Teva's X-wing]][^Chapter-10-5]<br>• [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support crafts]][^TMAG-2] |
+> | Vehicles | • [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighters]][^TMAG-2]<br>• [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bombers]][^Chapter-21-1]<br>• *[[Red Jammer]]*[^TMAG-2]<br>• [[T-65B X-wing starfighter\|T-65B X-wing starfighters]][^Chapter-10-5]<br>• [[Ward's X-wing]][^TMAG-2]<br>• 1 [[T-65C-A2 X-wing starfighter]][^Chapter-10-5]<br>• [[Carson Teva's X-wing]][^Chapter-10-5]<br>• [[UT-60D U-wing starfighter - support craft\|UT-60D U-wing starfighter/support crafts]][^TMAG-2]<br>• [[Unidentified New Republic U-wing]][^TMAG-2] |
 > | Headquarters | [[Adelphi Base]], [[Adelphi]][^Chapter-21-1] |
 > | Location(s) | • [[Arkanis sector]][^Chapter-5-6]<br>• [[Nevarro system]][^Chapter-12-7] |
 > | **Other information** | |
@@ -128,5 +128,5 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Adelphi-laivue)
 
 - Related categories:
-- Adelphi Rangers personnel
-- Starships of the Adelphi Rangers
+- [[Category - Adelphi Rangers personnel|Adelphi Rangers personnel]]
+- [[Category - Starships of the Adelphi Rangers|Starships of the Adelphi Rangers]]

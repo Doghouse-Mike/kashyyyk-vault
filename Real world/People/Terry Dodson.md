@@ -1,8 +1,8 @@
 ---
 title: "Terry Dodson"
 source: "https://starwars.fandom.com/wiki/Terry_Dodson"
-revision: 15914150
-archived: 2026-12-31
+revision: 15914493
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -15,22 +15,18 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Nationality | [American](https://en.wikipedia.org/wiki/Americans) |
 > | **Career** | |
 > | Occupation | Comic book artist |
-> | Official website | [The Bombshellter – The Official Website of Terry Dodson](http://terrydodsonart.com) |
+> | Official website | [The Bombshellter](http://terrydodsonart.com) |
 
 > "*I am a huge Star Wars fan, so the chance to work with the original characters was too good to pass up, plus being part of the re-launch of the comics at Marvel is great to be a part of.*"
 >
 > ―Terry Dodson
 >
 
-**Terry Dodson** is an [American](https://en.wikipedia.org/wiki/Americans) [[Star Wars comic books|comic book]] artist who penciled the [[Star Wars - Dark Force Rising (comic series)|*Dark Force Rising*]] comic series in [[1997]]. He has also provided art for [[Mark Waid]]'s [[Star Wars - Princess Leia|*Princess Leia*]] limited series. Moreover, Dodson has drawn the [Books-A-Million](https://en.wikipedia.org/wiki/Books-A-Million) variant cover to the [[Shattered Empire 1|first issue]] of the [[Star Wars - Shattered Empire|*Shattered Empire*]] miniseries, and the [CBLDF](https://en.wikipedia.org/wiki/Comic_Book_Legal_Defense_Fund) variant to [[Vader Down 1|*Vader Down* 1]].
+**Terry Dodson** is an [[Star Wars comic books|comic book]] artist who penciled the [[Star Wars - Dark Force Rising (comic series)|*Dark Force Rising*]] comic series in [[1997]]. He has also provided art for [[Mark Waid]]'s [[Star Wars - Princess Leia|*Princess Leia*]] limited series. Moreover, Dodson has drawn the [Books-A-Million](https://en.wikipedia.org/wiki/Books-A-Million) variant cover to the [[Shattered Empire 1|first issue]] of the [[Star Wars - Shattered Empire|*Shattered Empire*]] miniseries, and the [CBLDF](https://en.wikipedia.org/wiki/Comic_Book_Legal_Defense_Fund) variant to [[Vader Down 1|*Vader Down* 1]].
 
 He recalled that as a child after seeing [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], he would buy anything related to the film, including the original [[Star Wars (1977)|Marvel series]], which led to him buying comics. He even recalled his first drawings being that of [[Jawa - Legends|Jawas]] and [[TIE - ln space superiority starfighter - Legends|TIE fighters]], so for him *[[Star Wars]]* and comic books are "intrinsically tied together."[^Marvel-com-1]
-
-Dodson frequently collaborates with inker [[Rachel Dodson]], his wife. They are popular for regularly contributing covers for female superhero comics. Dodson's interior work includes [Warren Ellis's](https://en.wikipedia.org/wiki/Warren_Ellis) [*Storm*](https://marvel.fandom.com/wiki/Storm_Vol_1) and [*Pryde and Wisdom*](https://marvel.fandom.com/wiki/Pryde_and_Wisdom_Vol_1) limited series, [*Harley Quinn*](https://dc.fandom.com/wiki/Harley_Quinn_Vol_1), [*Wonder Woman*](https://dc.fandom.com/wiki/Wonder_Woman_Vol_3), [*Marvel Knights: Spider-Man*](https://marvel.fandom.com/wiki/Marvel_Knights:_Spider-Man_Vol_1), [*Defenders*](https://marvel.fandom.com/wiki/Defenders_Vol_4), and [*Avenging Spider-Man*](https://marvel.fandom.com/wiki/Avenging_Spider-Man_Vol_1) (penciling the story that reintroduced [Carol Danvers](https://marvel.fandom.com/wiki/Carol_Danvers_(Earth-616%29) as Captain Marvel).
 
 ## Sources
 

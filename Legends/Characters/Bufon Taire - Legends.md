@@ -3,8 +3,8 @@ title: "Bufon Taire/Legends"
 aliases:
   - "Bufon Taire/Legends"
 source: "https://starwars.fandom.com/wiki/Bufon_Taire/Legends"
-revision: 15912960
-archived: 2026-12-31
+revision: 15919703
+archived: 2027-01-02
 categories:
   - "[[Category - Bartenders]]"
   - "[[Category - Humans]]"
@@ -89,7 +89,9 @@ By [[22 BBY - Legends|22 BBY]],[^JFBHDate-13][^ITWOSWDate-14] Taire had two assi
 
 Anakin Skywalker (center) tells patrons to go back to their drinks as Bufon Taire (far left) watches
 
-On one [[Standard day - Legends|night]][^aotc-12] not long after,[^NEC-16] Taire was again working behind the bar when Wesell fled into the Outlander after her attempt on the senator's life failed. The [[Jedi - Legends|Jedi]] duo of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] entered, searching for Wesell. The former Jedi went to the bar and signaled Taire, who served him a small glass with a luminescent [[Color - Legends|blue]] liquid. After Kenobi thanked him, Taire proceeded to serve[^aotc-12] the bounty hunter [[Kalyn Farnmir - Legends|Kalyn Farnmir]][^Kalyn-Farnmir-17] and then go to another side of the bar.[^aotc-12] After [[Slythmonger - Legends|slythmonger]] [[Elan Sel'Sabagno - Legends|Elan Sel'Sabagno]] departed the bar, Kenobi tossed back the drink for Taire to refill.[^Novelization-18] A short while later,[^aotc-12] Taire noticed Wesell approaching Kenobi from behind with a [[Blaster - Legends|blaster]],[^SetPiece-19] just before the Jedi turned around and [[Dismemberment - Legends|dismembered]] her [[Limb - Legends|arm]] using his [[Lightsaber - Legends|lightsaber]]. Skywalker told the clubgoers to go back to their drinks and the Jedi left with the bounty hunter.[^aotc-12] While the pair interrogated Wesell outside, Taire was no longer at the club's bar, but though his previously fired assistant bartender was.[^Complete-6]
+On one [[Standard day - Legends|night]][^aotc-12] not long after,[^NEC-16] Taire was again working behind the bar when Wesell fled into the Outlander after her attempt on the senator's life failed. The [[Jedi - Legends|Jedi]] duo of [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]] and [[Anakin Skywalker - Legends|Anakin Skywalker]] entered, searching for Wesell. The former Jedi went to the bar and signaled Taire, who served him a small glass with a luminescent [[Color - Legends|blue]] liquid. After Kenobi thanked him, Taire proceeded to serve[^aotc-12] the bounty hunter [[Kalyn Farnmir - Legends|Kalyn Farnmir]][^Kalyn-Farnmir-17] and then go to another side of the bar.[^aotc-12] After [[Slythmonger - Legends|slythmonger]] [[Elan Sel'Sabagno - Legends|Elan Sel'Sabagno]] departed the bar, Kenobi tossed back the drink for Taire to refill.[^Novelization-18]
+
+A short while later,[^aotc-12] Taire noticed Wesell approaching Kenobi from behind with a [[Blaster - Legends|blaster]],[^SetPiece-19] just moments before the Jedi turned around and [[Dismemberment - Legends|dismembered]] her [[Limb - Legends|arm]] using his [[Lightsaber - Legends|lightsaber]]. Skywalker told the clubgoers to go back to their drinks and the Jedi left with the bounty hunter.[^aotc-12] While the pair interrogated Wesell outside, Taire was no longer at the club's bar, but though his previously fired assistant bartender was.[^Complete-6]
 
 ## Personality and traits
 
@@ -113,16 +115,34 @@ While working at the Outlander Club,[^Jango-Fett-Bounty-Hunter-15][^JFBHDate-13]
 
 The extra playing Bufon Taire (right) with actor [[Ahmed Best]] (center) on set
 
-Bufon Taire was portrayed by an uncredited extra in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^aotc-12] The Outlander Club scenes featuring the character were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-22] Prior to the film's release, Taire was revealed in the documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-23] released on [[July 31]], [[2001]].[^ATBP-Date-24] The character then simultaneously first appeared in an illustration in the film's [[Star Wars - Attack of the Clones Movie Storybook|storybook]], written by [[Jane Mason]] and illustrated by [[Sarah Hines Stephens]]; its [[Star Wars - Episode II Attack of the Clones (novelization)|novelization]] authored by [[R. A. Salvatore]];[^Novelization-18] and in an illustration in the young readers book *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]*, written by [[Eric Arnold]] and illustrated by [[Valerie Reckert]].[^Jango-Fett-Bounty-Hunter-15] All works released on [[April 23]], 2002,[^JFBHRelease-25][^StorybookRelease-26][^Cargo-Bay-27] before the premiere of Episode II in cinemas on [[May 16]], [[2002]].[^Year-28]
+Bufon Taire was portrayed by an uncredited extra in the [[Prequel trilogy|prequel trilogy]] film [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]].[^aotc-12] Concept art for a [[Droid - Legends|robot]] bartender[^DPower-22] on Coruscant[^IG-23] with the production code "dp385" was done by artist [[Dermot Power]].[^DPower-22] Director [[George Lucas]], however, did not go down that route for the character.[^IG-23] The Outlander Club scenes featuring Taire were shot at [[Fox Studios, Sydney]] on [[July 17]], [[2000]].[^Mythmaking-24]
 
-Taire was first named through the [[StarWars.com]] [[Databank (original)|Databank]] entry for the Outlander Club,[^db-9] published on [[June 14]], 2002.[^Coruscant-Nightlife-29] In the [[Star Wars video games|video game]] *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*,[^Jango-Fett-Bounty-Hunter-15] released on [[November 22]], 2002,[^Year-28] Taire was voiced by [[Kevin Michael Richardson]]. In the game's credits[^BH-3] and official guide written by [[David Hodgson|David Hodgsen]][^HunterGuide-20] and released on [[November 26]], 2002,[^Amazon-30] Taire is identified simply as "bartender."[^BH-3][^HunterGuide-20] Additionally, Taire's model is reused for other bartenders servicing the Uscru District.[^BH-3] In "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]," an article published in the [[Star Wars Insider 75|seventy-fifth]] issue of *[[Star Wars Insider]]*[^Who-s-Who-21] on [[April 6]], [[2004]],[^SW-com-31] author [[Daniel Wallace]] stated that Taire's facial scarring implied that Taire could crack a few [[Skeleton - Legends|skulls]] should a fistfight ever break out on the dancefloor.[^Who-s-Who-21]
+Prior to the film's release, Taire was revealed in the web documentary "[[Making Episode II Webdocs|A Twinkle Beyond Pluto]],"[^ATBP-25] released on [[July 31]], [[2001]].[^ATBP-Date-26] The character then simultaneously first appeared in an illustration in the film's [[Star Wars - Attack of the Clones Movie Storybook|storybook]], written by [[Jane Mason]] and illustrated by [[Sarah Hines Stephens]]; its [[Star Wars - Episode II Attack of the Clones (novelization)|novelization]] authored by [[R. A. Salvatore]];[^Novelization-18] and in an illustration in the young readers book *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]*, written by [[Eric Arnold]] and illustrated by [[Valerie Reckert]].[^Jango-Fett-Bounty-Hunter-15] All works released on [[April 23]], 2002,[^JFBHRelease-27][^StorybookRelease-28][^Cargo-Bay-29] before the premiere of Episode II in cinemas on [[May 16]], [[2002]].[^Year-30] Taire was first named through the [[StarWars.com]] [[Databank (original)|Databank]] entry for the Outlander Club,[^db-9] published on [[June 14]], 2002.[^Coruscant-Nightlife-31] The name is a homonym of "bouffont hair."[^Who-s-Who-21]
+
+In the [[Star Wars video games|video game]] *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*,[^Jango-Fett-Bounty-Hunter-15] released on [[November 22]], 2002,[^Year-30] Taire was voiced by [[Kevin Michael Richardson]]. In the game's credits[^BH-3] and official guide written by [[David Hodgson|David Hodgsen]][^HunterGuide-20] and released on [[November 26]], 2002,[^Amazon-32] Taire is identified simply as "bartender."[^BH-3][^HunterGuide-20] Additionally, Taire's model is reused for other bartenders servicing the Uscru District.[^BH-3] In "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]," an article published in the [[Star Wars Insider 75|seventy-fifth]] issue of *[[Star Wars Insider]]*[^Who-s-Who-21] on [[April 6]], [[2004]],[^SW-com-33] author [[Daniel Wallace]] stated that Taire's facial scarring implied that Taire could crack a few [[Skeleton - Legends|skulls]] should a fistfight ever break out on the dancefloor.[^Who-s-Who-21]
 
 The novelization of Episode II incorrectly describes the drink he serves Obi-Wan Kenobi as amber-colored,[^Novelization-18] despite it appearing luminescent blue in the movie.[^aotc-12] The forty-fourth issue of the Fact File describes Taire as Human,[^FF44-8] while the [[2008]] reference book *[[The Complete Star Wars Encyclopedia]]* describes him as [[Humanoid - Legends|humanoid]].[^CSWE-2] As sources published after *The Complete Star Wars Encyclopedia* refer to the character as Human,[^Starships-4][^FF20-1] this article assumes the book is in error describing Taire as humanoid.
+
+### Concept art gallery
+
+**[[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]**
+
+| Storyboards | Concept art | Digital renderings | In-progress artwork |
+| --- | --- | --- | --- |
+
+Concept art
+
+![dp385 "Bartender Robot"[22|185](https://static.wikia.nocookie.net/starwars/images/2/27/DermotPower-BartenderRobot.png/revision/latest/scale-to-width-down/800)
+
+dp385 "Bartender Robot"[^DPower-22]
+
+|  |
+| --- |
 
 ## Appearances
 
 - *[[Star Wars - Bounty Hunter|Star Wars: Bounty Hunter]]*
-- *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]* (First appearance, simultaneous with *Star Wars: Attack of the Clones Movie Storybook* and *Star Wars*: Episode II *Attack of the Clones* novelization) (Appears in illustration)
+- *[[Jango Fett - Bounty Hunter|Jango Fett: Bounty Hunter]]* (First appearance, simultaneous with *[[Star Wars - Attack of the Clones Movie Storybook|Star Wars: Attack of the Clones Movie Storybook]]* and [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]]) (Appears in illustration)
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]]
 - [[Star Wars - Episode II Attack of the Clones (novelization)|*Star Wars*: Episode II *Attack of the Clones* novelization]] (and [[Star Wars - Episode II Attack of the Clones (unabridged audiobook)|unabridged audiobook]])
 - *[[Star Wars - Attack of the Clones Movie Storybook|Star Wars: Attack of the Clones Movie Storybook]]* (Appears in illustration)
@@ -157,16 +177,18 @@ The novelization of Episode II incorrectly describes the drink he serves Obi-Wan
 [^SetPiece-19]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Set Piece|Set Piece: The Outlander Club]]" — [[Star Wars Insider 65|*Star Wars Insider* 65]]
 [^HunterGuide-20]: [[Star Wars - Bounty Hunter - Prima's Official Strategy Guide|*Star Wars: Bounty Hunter*: Prima's Official Strategy Guide]]
 [^Who-s-Who-21]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who in the Outlander Club - It's Ladies' Night|Who's Who in the Outlander Club: It's Ladies' Night]]" — [[Star Wars Insider 75|*Star Wars Insider* 75]]
-[^Mythmaking-22]: *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]*
-[^ATBP-23]: [[Making Episode II Webdocs]]: [Part 5: A Twinkle Beyond Pluto](https://www.starwars.com/video/a-twinkle-beyond-pluto) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191214132902/https://www.starwars.com/video/a-twinkle-beyond-pluto))
-[^ATBP-Date-24]: [*Making Episode II Webdocs* archive](https://web.archive.org/web/20080624031853/https://www.starwars.com/episode-ii/bts/me2/archive.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/me2/archive.html) is defunct)
-[^JFBHRelease-25]: [Book Preview: Episode II Children's Books](https://web.archive.org/web/20050402200900/https://www.starwars.com/eu/lit/young/news20020225.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/young/news20020225.html) is defunct)
-[^StorybookRelease-26]: [Book Preview: Episode II Children's Books](https://web.archive.org/web/20050402200900/https://www.starwars.com/eu/lit/young/news20020225.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/young/news20020225.html) is defunct)
-[^Cargo-Bay-27]: [R.A. Salvatore](https://web.archive.org/web/20071212122911/https://www.randomhouse.com/author/results.pperl?authorid=26771) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=26771) is defunct)
-[^Year-28]: *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
-[^Coruscant-Nightlife-29]: [Coruscant Nightlife](https://web.archive.org/web/20030414012554/https://www.starwars.com/databank/news/2002/06/news20020614.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2002/06/news20020614.html) is defunct)
-[^Amazon-30]: [Star Wars Bounty Hunter (Prima's Official Strategy Guide)](https://www.amazon.com/Bounty-Hunter-Primas-Official-Strategy/dp/0761541640) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20160219200322/https://www.amazon.com/Bounty-Hunter-Primas-Official-Strategy/dp/0761541640))
-[^SW-com-31]: [The New Face of Evil](https://web.archive.org/web/20080604034305/https://www.starwars.com/community/fanclub/mag/news20040315.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040315.html) is defunct) |
+[^DPower-22]: [Star Wars Episode 2:Attack of the Clones](https://dermotpower.com/star-wars-episode-2attack-of-the-clones) on [[Dermot Power]]'s website ([backup link](https://web.archive.org/web/20260211111619/https://dermotpower.com/star-wars-episode-2attack-of-the-clones))
+[^IG-23]: [[Dermot Power]] ([@powerdermot](https://instagram.com/powerdermot)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/CRL725-DB2S) on [[July 11]], [[2021]]): "This poor chap got left out of last week’s nano-tych … based on an Ep 2 coruscant barman concept . GL didn’t go for it." ([backup link](https://megalodon.jp/2026-1231-1700-04/https://www.instagram.com:443/p/CRL725-DB2S))
+[^Mythmaking-24]: *[[Mythmaking - Behind the Scenes of Attack of the Clones|Mythmaking: Behind the Scenes of Attack of the Clones]]*
+[^ATBP-25]: [[Making Episode II Webdocs]]: [Part 5: A Twinkle Beyond Pluto](https://www.starwars.com/video/a-twinkle-beyond-pluto) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191214132902/https://www.starwars.com/video/a-twinkle-beyond-pluto))
+[^ATBP-Date-26]: [*Making Episode II Webdocs* archive](https://web.archive.org/web/20080624031853/https://www.starwars.com/episode-ii/bts/me2/archive.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-ii/bts/me2/archive.html) is defunct)
+[^JFBHRelease-27]: [Book Preview: Episode II Children's Books](https://web.archive.org/web/20050402200900/https://www.starwars.com/eu/lit/young/news20020225.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/young/news20020225.html) is defunct)
+[^StorybookRelease-28]: [Book Preview: Episode II Children's Books](https://web.archive.org/web/20050402200900/https://www.starwars.com/eu/lit/young/news20020225.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/eu/lit/young/news20020225.html) is defunct)
+[^Cargo-Bay-29]: [R.A. Salvatore](https://web.archive.org/web/20071212122911/https://www.randomhouse.com/author/results.pperl?authorid=26771) on [Random House's](https://en.wikipedia.org/wiki/Penguin_Random_House) [official website](https://web.archive.org/web/20060812111353/http://www.randomhouse.com)  ([original site](https://www.randomhouse.com/author/results.pperl?authorid=26771) is defunct)
+[^Year-30]: *[[Star Wars Year by Year - A Visual Chronicle|Star Wars Year by Year: A Visual Chronicle]]*
+[^Coruscant-Nightlife-31]: [Coruscant Nightlife](https://web.archive.org/web/20030414012554/https://www.starwars.com/databank/news/2002/06/news20020614.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2002/06/news20020614.html) is defunct)
+[^Amazon-32]: [Star Wars Bounty Hunter (Prima's Official Strategy Guide)](https://www.amazon.com/Bounty-Hunter-Primas-Official-Strategy/dp/0761541640) on [Amazon.com](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20160219200322/https://www.amazon.com/Bounty-Hunter-Primas-Official-Strategy/dp/0761541640))
+[^SW-com-33]: [The New Face of Evil](https://web.archive.org/web/20080604034305/https://www.starwars.com/community/fanclub/mag/news20040315.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20040315.html) is defunct) |
 | --- |
 
 ## External links

@@ -4,8 +4,8 @@ aliases:
   - "Aftab"
   - "Minibar"
 source: "https://starwars.fandom.com/wiki/Aftab_Ackbar"
-revision: 15880898
-archived: 2026-12-02
+revision: 15914916
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Exegol air team personnel]]"
@@ -187,7 +187,7 @@ Aftab Ackbar was created for the [[December]] [[2019]] film [[Star Wars - Episod
 
 Early in the filmmaking process for *The Rise of Skywalker*, director [[J.J. Abrams]] and screenwriter Chris Terrio discussed Admiral Ackbar's death and wondered if the character could have had a child, resulting in Aftab Ackbar. Originally, Terrio was only temporarily used to voice Ackbar, but Abrams decided to keep it.[^VanityFair-25] In development, Aftab was referred to as "Minibar." He originated in an October [[2017]] version of the story where he was going to appear on the planet that became [[Pasaana]].[^Art-of-22]
 
-According to merchandise released prior to *The Rise of Skywalker*'s release, Ackbar held the rank of general.[^Advance-Graphics-26] This is contradicted by the film's credits and associated media, which list him as a colonel.[^Episode-IX-7][^TROS-VD-5] The [[2021]] [[Star Wars Starships & Vehicles 12|twelfth]] issue of [[De Agostini]]'s *[[Star Wars Starships & Vehicles]]* magazine mistakenly refers to him as "Aftat."[^De-Ag-27]
+According to merchandise released prior to *The Rise of Skywalker*'s release, Ackbar held the rank of general.[^Advance-Graphics-26] This is contradicted by the film's credits and associated media, which list him as a colonel.[^Episode-IX-7][^TROS-VD-5] The [[2021]] [[Star Wars Starships & Vehicles 12|twelfth]] issue of [[DeAgostini|De Agostini]]'s *[[Star Wars Starships & Vehicles]]* magazine mistakenly refers to him as "Aftat."[^De-Ag-27]
 
 ### Non-canon media
 
@@ -240,6 +240,8 @@ In the [[2022]] non-canon [[Star Wars video games|video game]] *[[LEGO Star Wars
 
    "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 219|*Star Wars Insider* 219]]
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #54: Colonel Aftab Ackbar
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #54: Colonel Aftab Ackbar
 - [Aftab Ackbar](https://www.starwars.com/databank/aftab-ackbar) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220716155142/https://www.starwars.com/databank/aftab-ackbar))
 
 ## Notes and references

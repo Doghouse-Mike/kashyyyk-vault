@@ -1,8 +1,8 @@
 ---
 title: "Klothow"
 source: "https://starwars.fandom.com/wiki/Klothow"
-revision: 15896900
-archived: 2026-12-21
+revision: 15915579
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clan mothers]]"
@@ -81,6 +81,7 @@ Klothow first appeared in "[[Part Six - Far, Far Away|Part Six: Far, Far Away]],
    "[[Diana Lee Inosanto (article)|Diana Lee Inosanto]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]]
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - [[2025 Topps Star Wars Chrome|2025 Topps *Star Wars* Chrome]] Card: [#75 - Klothow](https://www.ebay.com/itm/336139608263)  ([backup link](https://web.archive.org/web/20251013152211/https://www.ebay.com/itm/336139608263))
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

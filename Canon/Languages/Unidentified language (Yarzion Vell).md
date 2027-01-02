@@ -1,8 +1,8 @@
 ---
 title: "Unidentified language (Yarzion Vell)"
 source: "https://starwars.fandom.com/wiki/Unidentified_language_(Yarzion_Vell)"
-revision: 15723192
-archived: 2026-12-03
+revision: 15915513
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Languages]]"
@@ -63,7 +63,7 @@ Vell eventually took on his own Padawan, Ordea.[^Kelnacca-1-1] Around [[149 BBY]
 
 The cover of *Fear of the Jedi* 1 erroneously depicts Kelnacca's tattoos in the language.
 
-The language first appeared in [[Revenge - Justice|Revenge / Justice]],"[^Episode-II-7] the second episode of the live-action series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*, which aired on [[June 4]], 2024.[^Announcement-8] Before the release of the episode, it was first depicted in a trailer shown exclusively at [[Celebration Europe (2023)|Celebration Europe]][^Celebration-9] during the [[Lucasfilm]] Studio Showcase on [[April 7]], [[2023]].[^Studio-Showcase-10] It was established to be a language in the one-shot [[Star Wars comic books|comic]] [[The Acolyte - Kelnacca 1|*The Acolyte - Kelnacca* 1]], written by [[Cavan Scott]], illustrated by [[Marika Cresta]], and published by [[Marvel Comics]][^Kelnacca-1-1] on [[September 4]], [[2024]].[^Marvel-11] A piece of concept art created by [[Louis Wiltshire]] depicted Kelnacca with his tattoos in the language.[^Art-of-THR-2-12]
+The language first appeared in [[Revenge - Justice|Revenge / Justice]],"[^Episode-II-7] the second episode of the live-action series *[[Star Wars - The Acolyte|Star Wars: The Acolyte]]*, which aired on [[June 4]], [[2024]].[^Announcement-8] Before the release of the episode, it was first depicted in a trailer shown exclusively at [[Celebration Europe (2023)|Celebration Europe]][^Celebration-9] during the [[Lucasfilm]] Studio Showcase on [[April 7]], [[2023]].[^Studio-Showcase-10] It was established to be a language in the one-shot [[Star Wars comic books|comic]] [[The Acolyte - Kelnacca 1|*The Acolyte - Kelnacca* 1]], written by [[Cavan Scott]], illustrated by [[Marika Cresta]], and published by [[Marvel Comics]][^Kelnacca-1-1] on [[September 4]], 2024.[^Marvel-11] A piece of concept art created by [[Louis Wiltshire]] depicted Kelnacca with his tattoos in the language.[^Art-of-THR-2-12]
 
 The covers of the [[The High Republic – Fear of the Jedi 1|first]] and [[The High Republic – Fear of the Jedi 2|second]] issues of the [[2025]] comic series *[[Star Wars - The High Republic – Fear of the Jedi|Star Wars: The High Republic – Fear of the Jedi]]* both depict Kelnacca with his tattoos in the language.[^Fear-of-the-Jedi-1-13][^Fear-of-the-Jedi-2-14] However, Kelnacca did not receive his tattoos until after Yarzion Vell was knighted,[^Kelnacca-1-1] and Vell is still Kelnacca's Padawan during the events of the comics. The issues had covers illustrated by [[Phil Noto]], were written by Cavan Scott, and were published by Marvel Comics as part of the *[[Star Wars - The High Republic|Star Wars: The High Republic]]* multimedia project's[^Fear-of-the-Jedi-1-13][^Fear-of-the-Jedi-2-14] [[Phase III - Trials of the Jedi|Phase III]] on [[February 19]], 2025,[^ReaderGuide-15] and [[March 26]], 2025, respectively.[^Fear-2-release-date-16]
 

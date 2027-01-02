@@ -21,7 +21,7 @@ This category is for [[Star|stars]] that [[Supernova|died]] or were destroyed.
 - [[Ariarch-17]]
 - [[Caridan (star)]]
 - [[Cron Cluster - Legends|Cron Cluster/Legends]]
-- [[Crseih]]
+- [[Crystal Star]]
 - [[Dassal system's sun]]
 - [[Demophon (star)]]
 - [[Denarii Nova]]

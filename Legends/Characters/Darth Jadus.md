@@ -3,8 +3,8 @@ title: "Darth Jadus"
 aliases:
   - "Jadus"
 source: "https://starwars.fandom.com/wiki/Darth_Jadus"
-revision: 15911945
-archived: 2026-12-29
+revision: 15919895
+archived: 2027-01-02
 categories:
   - "[[Category - Dark Councilors]]"
   - "[[Category - Dromund Kaas residents]]"
@@ -165,6 +165,22 @@ When Darth Malgus later slaughtered his way through Jadus's followers to reach N
 
 Once the illusions were broken, a very much alive Jadus confronted the pair, mocking Malgus for thinking himself worthy of Nul's machine. As Malgus and the Commander realized that Jadus was actually inside the meditation sphere, Jadus revealed that he had upgraded the machine not only to expose people's connection to the Force, but to ensure they would be hunted down—using the resulting chaos to bring the awakened under his sway. Drawing power from the sphere, Jadus proclaimed he would sacrifice both Malgus and the Commander to amplify his words across the galaxy and engaged them in combat, taunting Malgus as someone who had always served another more worthy and summoning another illusion of Vindican. Ultimately, Malgus stabbed Jadus's projection through the chest, causing Jadus to wake in his real body. Ordered to flee and prepare for what was to come, Jadus confidently stated that he was already prepared and piloted the meditation sphere out of the cavern to safety.[^Legacy-Reborn-13]
 
+### A Galaxy in Chaos
+
+#### Decimating the Alliance
+
+Jadus had sent Rivix ahead to [[Odessen]] with a fleet of ships to formally declare the [[Alliance Commander]] a traitor to Jadus' new world order while offering amnesty to any Alliance personnel that could be useful to Jadus. Upon refusal and Rivix ordering the bombardment of the Alliance base, Jadus had joined his fleet on his [[Sith Meditation Sphere]] where within minutes he tormented the [[Eternal Alliance]] by turning them against their leader thereby delivering a critical blow to the once mighty organization and having his forces thwart the Commander and his inner circle while mentally, yet privately, taunting the Commander.[^Galaxy-in-Chaos-14]
+
+Shortly after the Commander reset the power core, Jadus appeared to the Commander declaring that they had no stronghold nor allies and there was no where left to run. Jadus was assaulted by the Commander but Jadus used an illusion to make the Commander assume that Lana Beniko was Jadus thereby straining the bond between the Commander and his most trusted confidant. The Commander and Lana had managed to escape Odessen but Jadus' goal of decimating the Alliance was complete upon the destruction of the [[Alliance base]].[^Galaxy-in-Chaos-14][^Last-Place-You-Look-15]
+
+#### Consolidating Power
+
+Shortly after dealing with the Alliance, Jadus, with Rivix's help, had dissolved the Dark Council and overthrew the [[Darth Vowrawn|Sith]] [[Darth Acina|ruler]] and consolidated every Imperial institution under his rule. Jadus tolerated no opposition and even executed Sith that didn't side with him.[^Last-Place-You-Look-15]
+
+Simultaneously, Jadus had his followers in the Republic plague the Senate with inaction with Jadus having already dealt an immense blow to the Republic by taking out their military leaders, powerful Jedi, Advisors to the Supreme Chancellor, and even Supreme Chancellor Rans, who had perished during the [[Battle on Khar Shian]].[^Last-Place-You-Look-15]
+
+Following these massive victories and decades of preparation, Darth Jadus succeeded in becoming the most powerful individual in the galaxy despite not being able to use Nul's machine.[^Last-Place-You-Look-15]
+
 ## Personality and traits
 
 ![Darth Jadus|180](https://static.wikia.nocookie.net/starwars/images/b/bd/DarthJadus-TOR.png/revision/latest/scale-to-width-down/800)
@@ -191,7 +207,7 @@ His enigmatic nature, coupled with his tendency to uplift ordinary citizens and 
 
 As a Dark Council member, Darth Jadus was immensely powerful with the dark side of the Force, capable of [[Teleportation (Force power) - Legends|teleportation]], [[Force choke]], [[Force lightning - Legends|Force lightning]], [[Mind trick - Legends|Force corruption]], and [[Force healing - Legends|healing]]. Darth Jadus was also talented with his single-bladed [[Sith lightsaber - Legends|Sith lightsaber]].
 
-Imperial Intelligence employees asserted that Darth Jadus' powers were second only to those of the [[Tenebrae|Emperor]]. This was acknowledged by the Emperor himself, who, in a conversation with Cipher Nine, declared Jadus to be the best Sith his Empire had ever produced despite being deeply flawed.[^Star-Wars-The-Old-Republic-Knights-of-the-Fallen-Empire-16]
+Imperial Intelligence employees asserted that Darth Jadus' powers were second only to those of the [[Tenebrae|Emperor]]. This was acknowledged by the Emperor himself, who, in a conversation with Cipher Nine, declared Jadus to be the best Sith his Empire had ever produced despite being deeply flawed.[^Star-Wars-The-Old-Republic-Knights-of-the-Fallen-Empire-18]
 
 Darth Jadus' power was enough to earn the respect and admiration of [[Dread Masters|Dread Master]] [[Raptus]], who revealed to Cipher Nine that Jadus viewed everything in the same way the Dread Masters did.
 
@@ -199,7 +215,7 @@ Those unfortunate enough to find themselves in his presence experienced a physic
 
 ## Behind the scenes
 
-Darth Jadus was first identified in an [[In-universe|in-universe]] [[The Holonet|Holonet]] entry on the website for [[BioWare]]'s [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. Included in this entry are [[Aurebesh - Legends|Aurebesh]] phrases such as "Herald of a New Era," "Daughter is only known apprentice," and "Who is the hand of Jadus." He is voiced by [[Stephen Rashbrook]].[^Star-Wars-The-Old-Republic-Legacy-of-the-Sith-17]
+Darth Jadus was first identified in an [[In-universe|in-universe]] [[The Holonet|Holonet]] entry on the website for [[BioWare]]'s [[Star Wars video games|video game]] *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*. Included in this entry are [[Aurebesh - Legends|Aurebesh]] phrases such as "Herald of a New Era," "Daughter is only known apprentice," and "Who is the hand of Jadus." He is voiced by [[Stephen Rashbrook]].[^Star-Wars-The-Old-Republic-Legacy-of-the-Sith-19]
 
 ### Gameplay alternatives
 
@@ -251,7 +267,7 @@ As for the outcome differences:
 [^TOR-E-2]: *[[Star Wars - The Old Republic Encyclopedia|Star Wars: The Old Republic Encyclopedia]]*
 [^Return-of-Jadus-3]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Codex: "The Return of Jadus"
 [^Masters-Enigma-4]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Master's Enigma" on [[Enigma (research vessel)]]
-[^Galaxy-in-Chaos-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]
+[^Khar-Galaxy-in-Chaos-5]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on [[Khar Shian]]
 [^TPLtDK-6]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "The Path Leads to Dromund Kaas" on [[Dromund Kaas - Legends|Dromund Kaas]]
 [^TEA-7]: *[[The Essential Atlas]]*
 [^DM-8]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "Dark Meeting" on [[Dromund Kaas - Legends|Dromund Kaas]]
@@ -260,10 +276,12 @@ As for the outcome differences:
 [^The-Library-of-Nul-11]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "The Library of Nul" on [[Elom - Legends|Elom]]
 [^On-the-Run-12]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "On the Run" on [[Tatooine - Legends|Tatooine]]
 [^Legacy-Reborn-13]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* — Mission: "Legacy Reborn" on [[Khar Shian]]
-[^SotDL-14]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "Shadow of the Dark Lord" on [[Nar Shaddaa - Legends|Nar Shaddaa]]
-[^ANEoF-15]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "A New Epoch of Fear" on the *[[Dominator (Harrower-class)|Dominator]]*
-[^Star-Wars-The-Old-Republic-Knights-of-the-Fallen-Empire-16]: *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
-[^Star-Wars-The-Old-Republic-Legacy-of-the-Sith-17]: *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (credits)
+[^Galaxy-in-Chaos-14]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Galaxy in Chaos" on Odessen
+[^Last-Place-You-Look-15]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]* — Mission: "Last Place You Look" on Odessen
+[^SotDL-16]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "Shadow of the Dark Lord" on [[Nar Shaddaa - Legends|Nar Shaddaa]]
+[^ANEoF-17]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* — [[Cipher Nine|Imperial Agent]] Mission: "A New Epoch of Fear" on the *[[Dominator (Harrower-class)|Dominator]]*
+[^Star-Wars-The-Old-Republic-Knights-of-the-Fallen-Empire-18]: *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
+[^Star-Wars-The-Old-Republic-Legacy-of-the-Sith-19]: *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]* (credits)
 
 ## External links
 

@@ -1,8 +1,8 @@
 ---
 title: "Shukut"
 source: "https://starwars.fandom.com/wiki/Shukut"
-revision: 15148370
-archived: 2026-12-02
+revision: 15919547
+archived: 2027-01-02
 categories:
   - "[[Category - Astronomical objects in the Outer Rim Territories]]"
   - "[[Category - Canon articles]]"
@@ -36,7 +36,7 @@ tags:
 > | **Societal information** | |
 > | Other species | [[Human\|Humans]][^Scum-and-Villainy-3] |
 
-**Shukut** was the [[Homeworld|homeworld]] of the [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Ketsu Onyo]].[^Scum-and-Villainy-3]
+**Shukut** was an astronomical object[^Scum-and-Villainy-3] located in the [[Mandalore system]][^Fry-2] within the [[Outer Rim Territories|Outer Rim's]] [[Mandalore sector]]. It was situated in grid square O-7 of the [[Standard Galactic Grid]][^Appendix-1] and was the [[Homeworld|homeworld]] of the [[Human|human]] [[Mandalorian]] [[Bounty hunter|bounty hunter]] [[Ketsu Onyo]].[^Scum-and-Villainy-3]
 
 ## Behind the scenes
 

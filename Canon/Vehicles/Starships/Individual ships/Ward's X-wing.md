@@ -1,8 +1,8 @@
 ---
 title: "Ward's X-wing"
 source: "https://starwars.fandom.com/wiki/Ward's_X-wing"
-revision: 15913287
-archived: 2026-12-31
+revision: 15914950
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starships of the Adelphi Rangers]]"
@@ -35,6 +35,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|starship] Ward's X-wing
+> ![WardXwing-MandoAndGrogu|250](https://static.wikia.nocookie.net/starwars/images/0/0e/WardXwing-MandoAndGrogu.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |

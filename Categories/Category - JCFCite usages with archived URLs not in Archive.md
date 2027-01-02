@@ -3,8 +3,8 @@ title: "Category:JCFCite usages with archived URLs not in Archive"
 aliases:
   - "Category:JCFCite usages with archived URLs not in Archive"
 source: "https://starwars.fandom.com/wiki/Category:JCFCite_usages_with_archived_URLs_not_in_Archive"
-revision: 15839852
-archived: 2026-12-22
+revision: 15919109
+archived: 2027-01-02
 categories:
   - "[[Category - ArchiveAccess tracking categories - Empty]]"
   - "[[Category - Hidden categories]]"

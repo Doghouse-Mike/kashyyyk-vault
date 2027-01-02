@@ -1,8 +1,8 @@
 ---
 title: "Genarius"
 source: "https://starwars.fandom.com/wiki/Genarius"
-revision: 15908937
-archived: 2026-12-25
+revision: 15915120
+archived: 2027-01-02
 categories:
   - "[[Category - Cularin system locations]]"
   - "[[Category - Gas giants]]"
@@ -137,6 +137,7 @@ When the *[[Living Force Campaign Guide]]* discussed Riboga setting up the Centr
 
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]* (Mentioned only)
 - [[Head Trip]] on [[Wizards.com]] ([backup link](https://web.archive.org/web/20091015131221/http://www.wizards.com/default.asp?x=starwars/article/sw20010419a)) ([original site](http://www.wizards.com/default.asp?x=starwars/article/sw20010419a) is defunct)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First mentioned)
 - "[[The Price of Business]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Clouds of Genarius - Head in the Clouds|Clouds of Genarius: Head in the Clouds]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Clouds of Genarius - Clouded Paths|Clouds of Genarius: Clouded Paths]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

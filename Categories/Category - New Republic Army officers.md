@@ -47,4 +47,4 @@ In other languages
 - [[Unidentified captain (Temperance)]]
 - [[Unidentified New Republic commander]]
 - [[Unidentified New Republic officer (Altyr V)]]
-- [[Unidentified New Republic officer (auxiliary generator)]]
+- [[Unidentified New Republic officer (comms station)]]

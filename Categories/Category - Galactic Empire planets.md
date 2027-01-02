@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,322)
+## Pages in this category (1,324)
 
 - [[Aaldus 6]]
 - [[Aargonar - Legends|Aargonar/Legends]]
@@ -748,6 +748,8 @@ In other languages
 - [[Kyrouac]]
 - [[Lafra]]
 - [[Lahn]]
+- [[Lahodra VI]]
+- [[Lahodra VII]]
 - [[Lan Barell - Legends|Lan Barell/Legends]]
 - [[Lan Fellov]]
 - [[Lan Tundi]]
@@ -1022,7 +1024,5 @@ In other languages
 - [[Rhen Var - Legends|Rhen Var/Legends]]
 - [[Rhommamool - Legends|Rhommamool/Legends]]
 - [[Riflor - Legends|Riflor/Legends]]
-- [[Rindao]]
-- [[Ringo Vinda]]
 
-*…and 322 more — see this note's backlinks.*
+*…and 324 more — see this note's backlinks.*

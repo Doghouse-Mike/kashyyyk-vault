@@ -6,8 +6,8 @@ aliases:
   - "Star Wars 39: The Empire Strikes Back: Beginning"
   - "The Empire Strikes Back: Beginning"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1977)_39"
-revision: 15686403
-archived: 2026-12-03
+revision: 15915368
+archived: 2027-01-02
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Comic film adaptations]]"
@@ -107,7 +107,7 @@ Recolored cover art
 
 Characters
 
-| - [[2-1B - Legends\|2-1B]] - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] - [[Bren Derlin - Legends\|Bren Derlin]] - [[FX-7 - Legends\|FX-7]] - [[Tigran Jamiro - Legends\|Tigran Jamiro]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] (Appears as a ghost or spirit) - [[One-Arm]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Kendal Ozzel - Legends\|Kendal Ozzel]] - [[Firmus Piett - Legends\|Firmus Piett]] - [[R2-D2 - Legends\|R2-D2]] - [[R3-A2 - Legends\|R3-A2]] - [[Carlist Rieekan - Legends\|Carlist Rieekan]] - [[Zev Senesca - Legends\|Zev Senesca]] - [[Skorr - Legends\|Skorr]] (Indirect mention only) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] (Mentioned only) - [[Unidentified probe droid (Hoth)\|Unidentified probe droid]] - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Maximilian Veers - Legends\|Maximilian Veers]] (Mentioned only) - [[Yoda - Legends\|Yoda]] (Mentioned only) |
+| - [[2-1B - Legends\|2-1B]] - [[C-3PO - Legends\|C-3PO]] - [[Chewbacca - Legends\|Chewbacca]] - [[Bren Derlin - Legends\|Bren Derlin]] - [[FX-7 - Legends\|FX-7]] - [[Tigran Jamiro - Legends\|Tigran Jamiro]] - [[Obi-Wan Kenobi - Legends\|Obi-Wan Kenobi]] (Appears as a ghost or spirit) - [[One-Arm]] - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Kendal Ozzel - Legends\|Kendal Ozzel]] - [[Firmus Piett - Legends\|Firmus Piett]] - [[R2-D2 - Legends\|R2-D2]] - [[R3-A2 - Legends\|R3-A2]] - [[Carlist Rieekan - Legends\|Carlist Rieekan]] - [[Zev Senesca - Legends\|Zev Senesca]] - [[Skorr - Legends\|Skorr]] (Indirect mention only) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Han Solo - Legends\|Han Solo]] - [[Jabba Desilijic Tiure - Legends\|Jabba Desilijic Tiure]] (Mentioned only) - [[Unidentified probe droid (Hoth)\|Unidentified probe droid]] - [[Unidentified tauntaun]] - [[Anakin Skywalker - Legends\|Darth Vader]] - [[Maximilian Veers - Legends\|Maximilian Veers]] (Mentioned only) - [[Yoda - Legends\|Yoda]] (Mentioned only) |
 | --- |
 
 Organisms
@@ -127,7 +127,7 @@ Events
 
 Locations
 
-| - [[Dagobah system - Legends\|Dagobah system]] (Mentioned only) - [[Chaos - Legends\|Hell]] (Mentioned only) - [[Hoth system - Legends\|Hoth system]]   - [[Hoth - Legends\|Hoth]]     - [[Echo Base - Legends\|Echo Base]]       - [[Echo Base medical center - Legends\|Echo Base medical center]]     - [[Echo Station 3-8]] - [[Ord Mantell - Legends\|Ord Mantell]] (Mentioned only) - [[Tatooine - Legends\|Tatooine]] (Mentioned only) |
+| - [[Dagobah system - Legends\|Dagobah system]] (Mentioned only) - [[Chaos - Legends\|Hell]] (Mentioned only) - [[Hoth system - Legends\|Hoth system]]   - [[Hoth - Legends\|Hoth]]     - [[Echo Base - Legends\|Echo Base]]       - [[Echo Base medical center - Legends\|Echo Base medical center]]     - [[Echo Station 3-8]]     - [[Zone Twelve - Legends\|Zone Twelve]] - [[Ord Mantell - Legends\|Ord Mantell]] (Mentioned only) - [[Tatooine - Legends\|Tatooine]] (Mentioned only) |
 | --- |
 
 Organizations and titles
@@ -137,7 +137,7 @@ Organizations and titles
 
 Sentient species
 
-| - [[Human - Legends\|Human]]   - [[Corellian - Legends\|Corellian]] - [[Hutt - Legends\|Hutt]] (Mentioned only) - [[Wookiee - Legends\|Wookiee]]   - [[Rwook]] |
+| - [[Gank - Legends\|Gank]] (Mentioned only) - [[Human - Legends\|Human]]   - [[Corellian - Legends\|Corellian]] - [[Hutt - Legends\|Hutt]] (Mentioned only) - [[Wookiee - Legends\|Wookiee]]   - [[Rwook]] |
 | --- |
 
 Vehicles and vessels

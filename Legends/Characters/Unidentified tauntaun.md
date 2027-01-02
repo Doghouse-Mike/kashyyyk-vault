@@ -1,8 +1,8 @@
 ---
 title: "Unidentified tauntaun"
 source: "https://starwars.fandom.com/wiki/Unidentified_tauntaun"
-revision: 15885405
-archived: 2026-12-03
+revision: 15914516
+archived: 2027-01-02
 categories:
   - "[[Category - Females]]"
   - "[[Category - Individuals with unspecified pronouns]]"
@@ -45,7 +45,9 @@ The Tauntauns were primarily animated through stop motion animation.[^YT-3]
 
 ## Appearances
 
-- [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]] (First appearance)
+- [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+- [[Star Wars - The Empire Strikes Back (novelization)|*Star Wars: The Empire Strikes Back* novelization]] (and [[Star Wars - The Empire Strikes Back (unabridged audiobook)|unabridged audiobook]]) (First appearance)
+- [[Star Wars (1977) 39|*Star Wars* (1977) 39]] (recolorized in *[[Star Wars - A Long Time Ago... Volume 3 - Resurrection of Evil|Star Wars: A Long Time Ago... Volume 3: Resurrection of Evil]]* and [[Star Wars - Episode V — The Empire Strikes Back (hardcover)|*Star Wars: Episode V — The Empire Strikes Back*]])
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
 title: "Valentina Pinto"
 source: "https://starwars.fandom.com/wiki/Valentina_Pinto"
-revision: 15878010
-archived: 2026-12-03
+revision: 15914554
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -37,4 +37,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Valentina_Pinto)
 - [polski](https://www.ossus.pl/biblioteka/Valentina_Pinto)

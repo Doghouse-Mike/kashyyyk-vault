@@ -1,8 +1,8 @@
 ---
 title: "Obica"
 source: "https://starwars.fandom.com/wiki/Obica"
-revision: 15271803
-archived: 2026-12-02
+revision: 15919512
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

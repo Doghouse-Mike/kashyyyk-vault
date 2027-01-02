@@ -7,8 +7,8 @@ aliases:
   - "Starcraft"
   - "Starships"
 source: "https://starwars.fandom.com/wiki/Starship"
-revision: 15910175
-archived: 2026-12-27
+revision: 15915208
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Spacecraft]]"
@@ -37,24 +37,24 @@ Due to the complex nature of ships, a variety of power sources were required to 
 
 Individual starships were registered with the [[Bureau of Ships and Services]] (BoSS), an organization founded millennia before the [[Clone Wars]] responsible for maintaining ship registrations, [[Identification Friend or Foe transponder|transponders]], and pilots' licenses.[^Rise-6] The [[Corellian Engineering Corporation]],[^Cross-4] [[Kuat Drive Yards]],[^USW-7] [[Sienar Fleet Systems]],[^Art-Attack-8] [[Incom Corporation]], and [[Mon Calamari Shipyards]][^USW-7] were major manufacturers of starships.
 
-Types of starships included the [[Shuttle|shuttle]], [[Transport|transport]], [[Freighter|freighter]], [[Yacht|yacht]],[^Episode-I-9] [[Scout ship|scout ship]],[^Kay-s-Curse-10] [[Starfighter|starfighter]],[^Episode-I-9] [[Warship|warship]],[^Episode-IV-1] [[Hospital ship|hospital ship]],[^TRF-11] and [[Space station|space station]].[^Rogue-One-12]
+Types of starships included the [[Shuttle|shuttle]], [[Transport|transport]], [[Freighter|freighter]], [[Yacht|yacht]],[^Episode-I-9] [[Scout ship|scout ship]],[^Kay-s-Curse-10] [[Starfighter|starfighter]],[^Episode-I-9] [[Warship|warship]],[^Episode-IV-1] [[Hospital ship|hospital ship]],[^TRF-11] and [[Space station|space station]].[^Rogue-One-12] Some pilots called starships "**birds**" as a [[List of phrases and slang|slang term and shorthand]].[^The-Extra-Five-13]
 
 ## Characteristics
 
-![Starfighters and larger transports fly over as capital ships take fire from the surface during the '"`UNIQ--ref-00000013-QINU`"'|300](https://static.wikia.nocookie.net/starwars/images/5/5e/DarkInk-HothEvacuation.png/revision/latest/scale-to-width-down/800)
+![Starfighters and larger transports fly over as capital ships take fire from the surface during the '"`UNIQ--ref-00000014-QINU`"'|300](https://static.wikia.nocookie.net/starwars/images/5/5e/DarkInk-HothEvacuation.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Starfighters and larger transports fly over as capital ships take fire from the surface during the '"`UNIQ--ref-00000013-QINU`"'
+> Starfighters and larger transports fly over as capital ships take fire from the surface during the '"`UNIQ--ref-00000014-QINU`"'
 
-Starfighters and larger transports fly over [[Hoth]] as capital ships take fire from the surface during the [[Battle of Hoth]][^Episode-V-13]
+Starfighters and larger transports fly over [[Hoth]] as capital ships take fire from the surface during the [[Battle of Hoth]][^Episode-V-14]
 
-A starship's first and foremost purpose was to ferry its occupants through the void of [[Realspace|space]].[^Episode-IV-1] For this purpose, starships were covered with an [[Atmosphere|atmospherically]] sealed [[Hull|hull]][^Complete-new-14] and protected from space-borne debris[^Episode-IV-1] and [[Radiation|radiation]][^Cross-4] by [[Deflector shield|deflector shields]].[^Episode-IV-1] To enter and exit a starship, its occupants had to use pressurized gates called [[Airlock|airlocks]]; these took the form of hatches or doors in the hull.[^Secret-Cargo-15] Finally, to allow passengers to occupy the starship comfortably, most models were equipped with [[Life support|life support]] systems which converted the air,[^The-Cold-16] ambient temperature,[^Force-Collector-17] and pressure inside the hull to levels survivable by most [[Species|species]].[^ROUVG-18]
+A starship's first and foremost purpose was to ferry its occupants through the void of [[Realspace|space]].[^Episode-IV-1] For this purpose, starships were covered with an [[Atmosphere|atmospherically]] sealed [[Hull|hull]][^Complete-new-15] and protected from space-borne debris[^Episode-IV-1] and [[Radiation|radiation]][^Cross-4] by [[Deflector shield|deflector shields]].[^Episode-IV-1] To enter and exit a starship, its occupants had to use pressurized gates called [[Airlock|airlocks]]; these took the form of hatches or doors in the hull.[^Secret-Cargo-16] Finally, to allow passengers to occupy the starship comfortably, most models were equipped with [[Life support|life support]] systems which converted the air,[^The-Cold-17] ambient temperature,[^Force-Collector-18] and pressure inside the hull to levels survivable by most [[Species|species]].[^ROUVG-19]
 
-To propel themselves through space starships were equipped with [[Engine|engines]], more specifically [[Sublight engine|sublight engines]], which worked by burning and expelling [[Fuel|fuel]] from the starship's fuel tank or by mixing exotic components from an onboard [[Reactor|reactor]].[^MFOWM-19] More complex drives, such as the [[Twin ion engine|twin ion engine]], utilized accelerated [[Ion cannon|ions]] and other subatomic particles.[^TFOWM-20][^RSOWM-21] Some starships were also equipped with a [[Hyperdrive|hyperdrive]], which allowed the craft to enter [[Hyperspace|hyperspace]] and travel a greater distance in less time,[^DB-hyperdrive-22] while also requiring the use of a [[Navigation computer|navigation computer]] to safely guide the ship through pre-charted [[Hyperspace route|hyperspace routes]].[^MFOWM-19] Finally, an important but often overlooked component of every space-borne vessel was the [[Gyrocomputer|gyrocomputer]], which utilized [[Control momentum gyroscope|control momentum gyroscopes]] to provide a location reference while in the absence of [[Planet|planetary]] terrain.[^BMF-25-23]
+To propel themselves through space starships were equipped with [[Engine|engines]], more specifically [[Sublight engine|sublight engines]], which worked by burning and expelling [[Fuel|fuel]] from the starship's fuel tank or by mixing exotic components from an onboard [[Reactor|reactor]].[^MFOWM-20] More complex drives, such as the [[Twin ion engine|twin ion engine]], utilized accelerated [[Ion cannon|ions]] and other subatomic particles.[^TFOWM-21][^RSOWM-22] Some starships were also equipped with a [[Hyperdrive|hyperdrive]], which allowed the craft to enter [[Hyperspace|hyperspace]] and travel a greater distance in less time,[^DB-hyperdrive-23] while also requiring the use of a [[Navigation computer|navigation computer]] to safely guide the ship through pre-charted [[Hyperspace route|hyperspace routes]].[^MFOWM-20] Finally, an important but often overlooked component of every space-borne vessel was the [[Gyrocomputer|gyrocomputer]], which utilized [[Control momentum gyroscope|control momentum gyroscopes]] to provide a location reference while in the absence of [[Planet|planetary]] terrain.[^BMF-25-24]
 
-There were as many starship types as there were professions in the [[Galaxy|galaxy]]. These types were separated into classes, primarily denoting the starship's purpose (e.g., [[Starfighter|starfighter]], [[Transport|transport]], [[Freighter|freighter]]) as well as the [[Anaxes War College System]], which classified ships according to their size (e.g., [[Corvette|corvette]], [[Frigate|frigate]], [[Battlecruiser|battlecruiser]]).[^Battles-that-Changed-the-Galaxy-24] A starship's class affected its build; for example, combat-focused classes, such as starfighters, included built-in weapons, such as [[Laser cannon|laser cannons]], and typically lacked a hyperdrive.[^Star-Wars-Complete-New-25]
+There were as many starship types as there were professions in the [[Galaxy|galaxy]]. These types were separated into classes, primarily denoting the starship's purpose (e.g., [[Starfighter|starfighter]], [[Transport|transport]], [[Freighter|freighter]]) as well as the [[Anaxes War College System]], which classified ships according to their size (e.g., [[Corvette|corvette]], [[Frigate|frigate]], [[Battlecruiser|battlecruiser]]).[^Battles-that-Changed-the-Galaxy-25] A starship's class affected its build; for example, combat-focused classes, such as starfighters, included built-in weapons, such as [[Laser cannon|laser cannons]], and typically lacked a hyperdrive.[^Star-Wars-Complete-New-26]
 
-Starship components included [[Repulsorlift|repulsorlifts]],[^Cross-4] [[Artificial gravity|artificial gravity]],[^dark-26] [[Deflector shield|deflector shields]], [[Hull|hulls]],[^Episode-IV-1] [[Sublight engine|sublight engines]],[^Builders-27] [[Navigation computer|navigation computers]],[^MFOWM-19] [[Gyrocomputer|gyrocomputer]],[^BMF-25-23] [[Hyperdrive|hyperdrives]],[^DB-hyperdrive-22] [[Life support|life support]],[^ROUVG-18] [[Acceleration compensator|acceleration compensators]], [[Reactor|reactors]],[^Cross-4] [[Blaster cannon (2)|blaster cannons]], [[Laser cannon|laser cannons]],[^Complete-Vehicles-2018-28] [[Turbolaser|turbolasers]],[^Star-Wars-Complete-New-25] [[Missile|missiles]],[^TVE-29] [[Sensor|sensors]],[^MFOWM-19] [[Flight computer|flight computers]], [[Tractor beam|tractor beams]],[^Cross-4] [[Airlock|airlocks]],[^Secret-Cargo-15] [[Docking tube|docking tubes]],[^The-Rebellion-Begins-30] [[Hangar|hangars]][^Episode-III-31] and [[Escape pod|escape pods]].[^SWEOSAOV-32]
+Starship components included [[Repulsorlift|repulsorlifts]],[^Cross-4] [[Artificial gravity|artificial gravity]],[^dark-27] [[Deflector shield|deflector shields]], [[Hull|hulls]],[^Episode-IV-1] [[Sublight engine|sublight engines]],[^Builders-28] [[Navigation computer|navigation computers]],[^MFOWM-20] [[Gyrocomputer|gyrocomputer]],[^BMF-25-24] [[Hyperdrive|hyperdrives]],[^DB-hyperdrive-23] [[Life support|life support]],[^ROUVG-19] [[Acceleration compensator|acceleration compensators]], [[Reactor|reactors]],[^Cross-4] [[Blaster cannon (2)|blaster cannons]], [[Laser cannon|laser cannons]],[^Complete-Vehicles-2018-29] [[Turbolaser|turbolasers]],[^Star-Wars-Complete-New-26] [[Missile|missiles]],[^TVE-30] [[Sensor|sensors]],[^MFOWM-20] [[Flight computer|flight computers]], [[Tractor beam|tractor beams]],[^Cross-4] [[Airlock|airlocks]],[^Secret-Cargo-16] [[Docking tube|docking tubes]],[^The-Rebellion-Begins-31] [[Hangar|hangars]][^Episode-III-32] and [[Escape pod|escape pods]].[^SWEOSAOV-33]
 
 [[Carbon-freezing]] was once a critical part of a starship, before the invention of the hyperdrive.[^Beware-2]
 
@@ -99,26 +99,27 @@ Starship components included [[Repulsorlift|repulsorlifts]],[^Cross-4] [[Artific
 [^Kay-s-Curse-10]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars Resistance]]* — "[[Kaz's Curse]]"
 [^TRF-11]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
 [^Rogue-One-12]: *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*
-[^Episode-V-13]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
-[^Complete-new-14]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^Secret-Cargo-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Secret Cargo]]"
-[^The-Cold-16]: *[[Adventures in Wild Space - The Cold|Adventures in Wild Space: The Cold]]*
-[^Force-Collector-17]: *[[Force Collector]]*
-[^ROUVG-18]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
-[^MFOWM-19]: *[[YT-1300 Millennium Falcon Owners' Workshop Manual]]*
-[^TFOWM-20]: *[[TIE Fighter Owners' Workshop Manual]]*
-[^RSOWM-21]: *[[Rebel Starfighters Owners' Workshop Manual]]*
-[^DB-hyperdrive-22]: [Hyperdrive](https://www.starwars.com/databank/hyperdrive) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191123102636/https://www.starwars.com/databank/hyperdrive))
-[^BMF-25-23]: [[Star Wars - Build the Millennium Falcon 25|*Star Wars: Build the Millennium Falcon* 25]] [[Secrets of Spaceflight|Secrets of Spaceflight: Gyrocomputers]]
-[^Battles-that-Changed-the-Galaxy-24]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
-[^Star-Wars-Complete-New-25]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
-[^dark-26]: *[[Adventures in Wild Space - The Dark|Adventures in Wild Space: The Dark]]*
-[^Builders-27]: *[[Star Wars Builders - Starfighters|Star Wars Builders: Starfighters]]*
-[^Complete-Vehicles-2018-28]: [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
-[^TVE-29]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
-[^The-Rebellion-Begins-30]: *[[The Rebellion Begins]]*
-[^Episode-III-31]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
-[^SWEOSAOV-32]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
+[^The-Extra-Five-13]: "[[The Extra Five Percent]]" — *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
+[^Episode-V-14]: [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]]
+[^Complete-new-15]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
+[^Secret-Cargo-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars Rebels]]* — "[[Secret Cargo]]"
+[^The-Cold-17]: *[[Adventures in Wild Space - The Cold|Adventures in Wild Space: The Cold]]*
+[^Force-Collector-18]: *[[Force Collector]]*
+[^ROUVG-19]: *[[Star Wars - Rogue One - The Ultimate Visual Guide|Star Wars: Rogue One: The Ultimate Visual Guide]]*
+[^MFOWM-20]: *[[YT-1300 Millennium Falcon Owners' Workshop Manual]]*
+[^TFOWM-21]: *[[TIE Fighter Owners' Workshop Manual]]*
+[^RSOWM-22]: *[[Rebel Starfighters Owners' Workshop Manual]]*
+[^DB-hyperdrive-23]: [Hyperdrive](https://www.starwars.com/databank/hyperdrive) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191123102636/https://www.starwars.com/databank/hyperdrive))
+[^BMF-25-24]: [[Star Wars - Build the Millennium Falcon 25|*Star Wars: Build the Millennium Falcon* 25]] [[Secrets of Spaceflight|Secrets of Spaceflight: Gyrocomputers]]
+[^Battles-that-Changed-the-Galaxy-25]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
+[^Star-Wars-Complete-New-26]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
+[^dark-27]: *[[Adventures in Wild Space - The Dark|Adventures in Wild Space: The Dark]]*
+[^Builders-28]: *[[Star Wars Builders - Starfighters|Star Wars Builders: Starfighters]]*
+[^Complete-Vehicles-2018-29]: [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]]
+[^TVE-30]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
+[^The-Rebellion-Begins-31]: *[[The Rebellion Begins]]*
+[^Episode-III-32]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
+[^SWEOSAOV-33]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 
 ## External links
 

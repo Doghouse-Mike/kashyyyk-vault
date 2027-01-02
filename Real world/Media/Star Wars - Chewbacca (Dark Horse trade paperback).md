@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Chewbacca (Dark Horse trade paperback)"
   - "Star Wars: Chewbacca (Dark Horse TPB)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Chewbacca_(Dark_Horse_trade_paperback)"
-revision: 15639224
-archived: 2026-12-03
+revision: 15919711
+archived: 2027-01-02
 categories:
   - "[[Category - 2001 releases]]"
   - "[[Category - Dark Horse Comics trade paperbacks]]"

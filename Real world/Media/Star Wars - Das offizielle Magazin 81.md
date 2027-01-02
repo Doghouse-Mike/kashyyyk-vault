@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 81"
 aliases:
   - "Star Wars - The Official Magazine 81"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_81"
-revision: 15890106
-archived: 2026-12-21
+revision: 15914582
+archived: 2027-01-02
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -39,7 +39,6 @@ tags:
 - "[[Blade Squadron - Zero Hour|Blade Squadron: Zero Hour]]"
 - [[Database]]
 - "[[Star Wars Style Part 3 - The Empire Strikes Back|*Star Wars* Style Part 3: *The Empire Strikes Back*]]" (from [[Star Wars Insider 155|*Star Wars Insider* 155]])
-
 - "[[Kathleen Kennedy & Bryan Burk - Co-Producers|Kathleen Kennedy & Bryan Burk: Co-Producers]]" (from *Star Wars Insider* 162)
 - "The Clone Wars and the Expanded Universe"
 

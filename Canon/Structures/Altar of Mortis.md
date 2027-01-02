@@ -1,8 +1,8 @@
 ---
 title: "Altar of Mortis"
 source: "https://starwars.fandom.com/wiki/Altar_of_Mortis"
-revision: 15029310
-archived: 2026-12-02
+revision: 15915553
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mortis locations]]"
@@ -56,4 +56,5 @@ After the weapon materialized before the [[Jedi Master]], Kenobi took it to Skyw
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Altar_de_Mortis)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%99%E1%83%A3%E1%83%A0%E1%83%97%E1%83%AE%E1%83%94%E1%83%95%E1%83%94%E1%83%9A%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/O%C5%82tarz_na_Mortis)

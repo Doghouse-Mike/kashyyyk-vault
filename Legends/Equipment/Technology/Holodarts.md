@@ -4,8 +4,8 @@ aliases:
   - "Dart board"
   - "Darts (game)"
 source: "https://starwars.fandom.com/wiki/Holodarts"
-revision: 15914272
-archived: 2026-12-31
+revision: 15914348
+archived: 2027-01-02
 categories:
   - "[[Category - Hologames]]"
   - "[[Category - Legends articles]]"

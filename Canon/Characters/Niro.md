@@ -1,8 +1,8 @@
 ---
 title: "Niro"
 source: "https://starwars.fandom.com/wiki/Niro"
-revision: 15871354
-archived: 2026-12-02
+revision: 15914925
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Duros]]"
@@ -70,6 +70,8 @@ Niro first appeared via the trailer for the [[2025]] [[Disney+]] animated minise
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Tales of Destiny]]" — [[Star Wars Insider 236|*Star Wars Insider* 236]]
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #92: Niro
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #92: Niro
 
 ## Notes and references
 

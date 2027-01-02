@@ -1,8 +1,8 @@
 ---
 title: "Nar Bo Sholla system"
 source: "https://starwars.fandom.com/wiki/Nar_Bo_Sholla_system"
-revision: 15686100
-archived: 2026-12-02
+revision: 15920029
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hyperlane nexuses]]"

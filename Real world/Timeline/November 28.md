@@ -3,8 +3,8 @@ title: "November 28"
 aliases:
   - "Nov 28"
 source: "https://starwars.fandom.com/wiki/November_28"
-revision: 15798857
-archived: 2026-12-02
+revision: 15915604
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,6 +26,7 @@ tags:
 - [[2007]] – [[Knights of the Old Republic 23|*Knights of the Old Republic* 23]] published.
 - [[2010]] – [[Jon D'Agostino]] dies.
 - [[2012]] – [[Dawn of the Jedi - The Prisoner of Bogan 1|Dawn of the Jedi: The Prisoner of Bogan 1]] published.
+- [[2015]] – [[LEGO Star Wars 6|*LEGO Star Wars* 6]] published.[^LSW6-3]
 - [[2017]] – [[Star Wars Insider 177|*Star Wars Insider* 177]] published.
 - [[2018]] – [[Geonosis]] and [[Obi-Wan Kenobi]] added to *[[Star Wars Battlefront II]]*.
 - 2018 – [[Darth Vader (2017) 24|*Darth Vader* (2017) 24]] published.
@@ -36,6 +37,7 @@ tags:
 
 [^Walter-Velez-1]: [Velez, Walter](https://sf-encyclopedia.com/entry/velez_walter) on [*The Encyclopedia of Science Fiction*](https://en.wikipedia.org/wiki/The_Encyclopedia_of_Science_Fiction) ([backup link](https://web.archive.org/web/20220815092223/https://sf-encyclopedia.com/entry/velez_walter))
 [^Mary-Elizabeth-Winstead-2]: [Mary Elizabeth Winstead](https://web.archive.org/web/20121104014757/http://www.maxim.com/todays-girl/mary-elizabeth-winstead-1) on [*Maxim*](https://en.wikipedia.org/wiki/Maxim_(magazine%29) ([original page](http://www.maxim.com/todays-girl/mary-elizabeth-winstead-1) now obsolete)
+[^LSW6-3]: [LEGO Star Wars Magazin 6](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-6) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-6))
 
 ## External links
 

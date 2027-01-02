@@ -1,8 +1,8 @@
 ---
 title: "Nath Alico"
 source: "https://starwars.fandom.com/wiki/Nath_Alico"
-revision: 15591982
-archived: 2026-12-02
+revision: 15919914
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance Intelligence members]]"
   - "[[Category - Canon articles]]"

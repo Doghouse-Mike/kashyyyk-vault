@@ -3,8 +3,8 @@ title: "Mammal"
 aliases:
   - "Mammalian"
 source: "https://starwars.fandom.com/wiki/Mammal"
-revision: 15887728
-archived: 2026-12-21
+revision: 15919836
+archived: 2027-01-02
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Canon articles]]"

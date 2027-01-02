@@ -3,8 +3,8 @@ title: "Essfour"
 aliases:
   - "Essfor"
 source: "https://starwars.fandom.com/wiki/Essfour"
-revision: 15879029
-archived: 2026-12-02
+revision: 15914714
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"

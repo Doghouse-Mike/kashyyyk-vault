@@ -3,8 +3,8 @@ title: "Star Wars Kids (1997) 2"
 aliases:
   - "Star Wars Kids 2 (1997)"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Kids_(1997)_2"
-revision: 14763145
-archived: 2026-12-03
+revision: 15918992
+archived: 2027-01-02
 categories:
   - "[[Category - 1997 releases]]"
   - "[[Category - Legends media]]"
@@ -56,4 +56,5 @@ tags:
 
 In other languages
 
+- [ქართული](https://starwars.fandom.com/ka/wiki/Star_Wars_Kids_(1997%29_2)
 - [suomi](https://www.jedipedia.fi/wiki/Star_Wars_Kids_2)

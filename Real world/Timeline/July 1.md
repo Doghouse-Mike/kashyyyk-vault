@@ -3,8 +3,8 @@ title: "July 1"
 aliases:
   - "Jul 1"
 source: "https://starwars.fandom.com/wiki/July_1"
-revision: 15913209
-archived: 2026-12-31
+revision: 15914566
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -45,6 +45,7 @@ tags:
 - [[2014]] – [[StarWars.com]] revamped.
 - [[2015]] – [[Darth Vader (2015) 7|*Darth Vader* (2015) 7]] published.
 - 2015 – [[Princess Leia 5|*Princess Leia* 5]] published.
+- 2015 – [[Star Wars - Das offizielle Magazin 78|*Star Wars - Das offizielle Magazin* 78]] published.[^DOM78-3]
 - [[2020]] – [[Episode 5 (Star Wars - Jedi Temple Challenge)|*Star Wars: Jedi Temple Challenge* - Episode 5]] premieres.
 - [[2024]] – [[Star Wars Day-at-a-Time Calendar 2025|*Star Wars* Day-at-a-Time Calendar 2025]] released
 - [[2025]] – *[[Star Wars - The High Republic Adventures – Dispatches from the Occlusion Zone (trade paperback)|Star Wars: The High Republic Adventures – Dispatches from the Occlusion Zone (trade paperback)]]* published.
@@ -55,6 +56,7 @@ tags:
 
 [^This-Week-1]: *[[This Week! in Star Wars]]* [San Diego Comic-Con Exclusives, Brand New LEGO Art, and More!](https://www.youtube.com/watch?v=-BZX-WxjhFE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200703022849/https://www.youtube.com/watch?v=-BZX-WxjhFE))
 [^Date-2]: [Homepage](https://web.archive.org/web/20090302081405/http://www.oswfc.de:80) on *Offiziellen Star Wars Magazin* Website (recorded on March 2, 2009; content not present on [current version](http://www.oswfc.de:80))
+[^DOM78-3]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on approximately the first of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and **July 1**, [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 78|*Star Wars - Das offizielle Magazin* 78]] was published on **July 1**, [[2015]].
 
 ## External links
 

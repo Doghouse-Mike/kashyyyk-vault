@@ -3,8 +3,8 @@ title: "Gaaten orphanage"
 aliases:
   - "Unidentified orphanage"
 source: "https://starwars.fandom.com/wiki/Gaaten_orphanage"
-revision: 15709154
-archived: 2026-12-02
+revision: 15920000
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gaaten locations]]"
@@ -22,14 +22,14 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
-> | Type | Orphanage[^The-Orphanage-1] |
+> | Type | [[Orphanage]][^The-Orphanage-1] |
 > | Location | A [[Unidentified city (Gaaten)\|city]], [[Gaaten]][^The-Orphanage-1] |
 
-According to legend, the **Gaaten orphanage** was an orphanage located in an old building in a [[Unidentified city (Gaaten)|city]] on the [[Planet|planet]] [[Gaaten]], which hosted [[Youngling|children]] displaced by the [[Clone Wars]]. The [[Force-sensitive]] [[Refugee|refugee]] children [[Samil]], [[Gee'far]], and [[Elish]] lived there. During the [[Imperial Era]], [[The Grand Inquisitor|the Grand Inquisitor]], [[Grand Inquisitor|leader]] of the [[Inquisitorius]], snuck in at [[Local day|night]] and [[Project Harvester|abducted]] the children, prompting a legend about a monster at the orphanage. The staff there were unsuccessful in preventing the [[Inquisitor]]'s attacks, but he was ultimately repelled by [[Great Jedi Purge]] survivor [[Kira Vantala]], who Elish had asked for help.
+According to legend, the **Gaaten orphanage** was an [[Orphanage|orphanage]] located in an old building in a [[Unidentified city (Gaaten)|city]] on the [[Planet|planet]] [[Gaaten]], which hosted [[Youngling|children]] displaced by the [[Clone Wars]]. The [[Force-sensitive]] [[Refugee|refugee]] children [[Samil]], [[Gee'far]], and [[Elish]] lived there. During the [[Imperial Era]], [[The Grand Inquisitor|the Grand Inquisitor]], [[Grand Inquisitor|leader]] of the [[Inquisitorius]], snuck in at [[Local day|night]] and [[Project Harvester|abducted]] the children, prompting a legend about a monster at the orphanage. The staff there were unsuccessful in preventing the [[Inquisitor]]'s attacks, but he was ultimately repelled by [[Great Jedi Purge]] survivor [[Kira Vantala]], who Elish had asked for help.
 
 ## Description
 
-The Gaaten orphanage[^Maul-2] was located in an old, derelict building in a [[Unidentified city (Gaaten)|city]] on[^The-Orphanage-1] the [[Outer Rim Territories|Outer Rim]][^SWSystems-3] [[Planet|planet]] [[Gaaten]]. The grounds surrounding it were littered with ruins and debris from ancient buildings, and an [[Unidentified temple (Gaaten)|abandoned temple]] lay a short distance away. Inside the orphanage was a dormitory with several [[Bunk|bunks]] where the [[Youngling|children]] [[Sleep|slept]] and a single [[Viewport|window]] overlooking the ruins below. There were also schoolrooms and staff offices.[^The-Orphanage-1]
+The Gaaten orphanage[^Maul-2] was located in an old, derelict building in a [[Unidentified city (Gaaten)|city]] on[^The-Orphanage-1] the [[Outer Rim Territories|Outer Rim]][^SWSystems-3] [[Planet|planet]] [[Gaaten]]. The grounds surrounding it were littered with ruins and debris from ancient buildings, and an [[Unidentified temple (Gaaten)|abandoned temple]] lay a short distance away. Inside the [[Orphanage|orphanage]] was a dormitory with several [[Bunk|bunks]] where the [[Youngling|children]] [[Sleep|slept]] and a single [[Viewport|window]] overlooking the ruins below. There were also schoolrooms and staff offices.[^The-Orphanage-1]
 
 ## History
 
@@ -58,7 +58,7 @@ Ultimately, both the orphanage and the once great city surrounding it fell into 
 
 ## Behind the scenes
 
-The orphanage appeared in flashbacks in "[[The Orphanage (short story)|The Orphanage]]," a short story written by [[George Mann]] as part of the [[2020]] short horror anthology *[[Dark Legends]]*.[^The-Orphanage-1] It was first identified as the Gaaten orphanage in the English edition of the [[De Agostini]] [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] book "[[Darth Maul and Other Followers of the Dark Side]]," released in [[2023]].[^Maul-2]
+The orphanage appeared in flashbacks in "[[The Orphanage (short story)|The Orphanage]]," a short story written by [[George Mann]] as part of the [[2020]] short horror anthology *[[Dark Legends]]*.[^The-Orphanage-1] It was first identified as the Gaaten orphanage in the English edition of the [[DeAgostini|De Agostini]] [[Star Wars Encyclopedia (series)|*Star Wars Encyclopedia*]] book "[[Darth Maul and Other Followers of the Dark Side]]," released in [[2023]].[^Maul-2]
 
 ## Appearances
 

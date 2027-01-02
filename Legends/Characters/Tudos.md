@@ -1,8 +1,8 @@
 ---
 title: "Tudos"
 source: "https://starwars.fandom.com/wiki/Tudos"
-revision: 15197333
-archived: 2026-12-03
+revision: 15915571
+archived: 2027-01-02
 categories:
   - "[[Category - Galactic Republic senators]]"
   - "[[Category - Humans]]"

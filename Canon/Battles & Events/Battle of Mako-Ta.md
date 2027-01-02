@@ -4,8 +4,8 @@ aliases:
   - "Assault on the Mako-Ta Space Docks"
   - "Party at the Mako-Ta Space Docks"
 source: "https://starwars.fandom.com/wiki/Battle_of_Mako-Ta"
-revision: 15905449
-archived: 2026-12-21
+revision: 15915290
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 1 ABY]]"
   - "[[Category - Battles in the Noonian sector]]"
@@ -22,10 +22,11 @@ tags:
 > | | |
 > |---|---|
 > | Previous | Eventually the [[Mutiny on Mon Cala\|mutiny on Mon Cala]][^Star-Wars-49-1] |
-> | Next | [[Skirmish on Hubin]][^SW-59-2] |
-> | Conflict | [[Galactic Civil War]][^Star-Wars-50-3] |
-> | Date | • [[1 ABY]][^Timelines-4]<br>• 20 [[Imperial calendar\|AFE]][^Battles-5] |
-> | Place | [[Mako-Ta Space Docks]][^Star-Wars-50-3] |
+> | Concurrent | [[Mid Rim Retreat\|Mid Rim Offensive]][^Timelines-2] |
+> | Next | [[Skirmish on Hubin]][^SW-59-3] |
+> | Conflict | [[Galactic Civil War]][^Star-Wars-50-4] |
+> | Date | • [[1 ABY]][^Timelines-2]<br>• 20 [[Imperial calendar\|AFE]][^Battles-5] |
+> | Place | [[Mako-Ta Space Docks]][^Star-Wars-50-4] |
 > | Outcome | • [[Galactic Empire]] tactical[^Star-Wars-55-6] and psychological victory[^StarPilots-7] (Psychological victory incomplete)[^RiseandFall-8]<br>• Heavy casualties to the [[Alliance High Command]][^Star-Wars-55-6]<br>• The [[Alliance to Restore the Republic\|Rebel Alliance]] loses more than half of its cruisers and 90 percent of its [[Starfighter\|starfighters]][^Star-Wars-55-6]<br>• Imperial forces fail to wipe out the Rebellion entirely[^Star-Wars-55-6]<br>• A portion of the Alliance leadership and fleet escape[^Star-Wars-55-6]<br>• Impacts on morale for the Alliance[^StarPilots-7] and Empire[^RiseandFall-8]<br>• Major hit to rebel morale[^StarPilots-7]<br>• Damage to Imperial morale as the Rebellion escapes once again, prolonging the war[^RiseandFall-8] |
 
 > "*Now they understand. I feel their terror. Most satisfactory.*"\
@@ -55,13 +56,13 @@ After a meeting with [[Kendal Ozzel]] and [[Maximilian Veers]] on [[Mustafar]], 
 
 To this end, he contacted [[Monarch of Shu-Torun|Queen]] [[Trios]] of [[Shu-Torun]], instructing her to [[Battle for Jedha|take over]] [[Mining|mining]] operations in the ruins of [[Jedha]], after which she would pretend to defect to the Alliance and sabotage them from within.[^Shu-Torun-Lives-14]
 
-After the [[Mutiny on Mon Cala|mutiny]] on [[Mon Cala]], the Rebel Alliance found itself in posession of several Mon Cala cruisers that could easily be refitted into full-fledged warships. The ships were brought to the [[Mako-Ta Space Docks]] to be refitted, where Trios provided many Shu-Torun engineers to help with the work, providing many critical components and systems.[^Star-Wars-50-3]
+After the [[Mutiny on Mon Cala|mutiny]] on [[Mon Cala]], the Rebel Alliance found itself in posession of several Mon Cala cruisers that could easily be refitted into full-fledged warships. The ships were brought to the [[Mako-Ta Space Docks]] to be refitted, where Trios provided many Shu-Torun engineers to help with the work, providing many critical components and systems.[^Star-Wars-50-4]
 
-As work on the ships concluded, Mon Mothma called many dignitaries who supported the Alliance to the station to celebrate their victory and show the new [[Rebel Alliance Navy|fleet]] to their allies. During this party, [[Leia Skywalker Organa Solo|Leia Organa]] spoke with Trios, thanking her for providing the materials and technology to outfit the fleet. Alliance [[Starfighter|starfighters]], [[Luke Skywalker]] among their pilots, did a flyby before landing in the [[Hangar|hangar]] of [[General]] [[Jan Dodonna]]'s cruiser, the [[Republic (MC80A Home One Type Heavy Star Cruiser)|*Republic*]]. The mood among the Rebels was high, some even believing that the Empire did not stand any chance against the Rebellion now.[^Star-Wars-50-3]
+As work on the ships concluded, Mon Mothma called many dignitaries who supported the Alliance to the station to celebrate their victory and show the new [[Rebel Alliance Navy|fleet]] to their allies. During this party, [[Leia Skywalker Organa Solo|Leia Organa]] spoke with Trios, thanking her for providing the materials and technology to outfit the fleet. Alliance [[Starfighter|starfighters]], [[Luke Skywalker]] among their pilots, did a flyby before landing in the [[Hangar|hangar]] of [[General]] [[Jan Dodonna]]'s cruiser, the [[Republic (MC80A Home One Type Heavy Star Cruiser)|*Republic*]]. The mood among the Rebels was high, some even believing that the Empire did not stand any chance against the Rebellion now.[^Star-Wars-50-4]
 
-Meanwhile, [[Han Solo]], [[Chewbacca]], and [[C-3PO]] traveled to the [[Ring of Kafrene]], where Solo negotiated a deal for a set of [[Transponder code|transponder codes]]. They encountered a pair of [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]]'s [[Bounty hunter|bounty hunters]], who were after Solo because of his debt to the Hutt. Solo escaped from the hunters, promising that he would pay Jabba back eventually.[^Star-Wars-50-3]
+Meanwhile, [[Han Solo]], [[Chewbacca]], and [[C-3PO]] traveled to the [[Ring of Kafrene]], where Solo negotiated a deal for a set of [[Transponder code|transponder codes]]. They encountered a pair of [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]]'s [[Bounty hunter|bounty hunters]], who were after Solo because of his debt to the Hutt. Solo escaped from the hunters, promising that he would pay Jabba back eventually.[^Star-Wars-50-4]
 
-As the rebel sub-groups reported to Organa, [[General]] [[Vanden Huyck Willard]] of [[Delta Group]] told Organa to wish Mothma good luck in her speech. Mothma gave her speech and promised that the [[Fleet|fleet]] would help their allies whenever they needed it. The Rebel [[Starship|ships]] attempted to jump to [[Hyperspace|hyperspace]], but found that they could not. Leia, realizing that they had been betrayed, asked where Trios was, but the Queen of Shu-Torun had already left for [[Trios' ship|her ship]]. The party was then interrupted by the arrival of [[Death Squadron]], which had been secretly contacted by Trios shortly beforehand.[^Star-Wars-50-3]
+As the rebel sub-groups reported to Organa, [[General]] [[Vanden Huyck Willard]] of [[Delta Group]] told Organa to wish Mothma good luck in her speech. Mothma gave her speech and promised that the [[Fleet|fleet]] would help their allies whenever they needed it. The Rebel [[Starship|ships]] attempted to jump to [[Hyperspace|hyperspace]], but found that they could not. Leia, realizing that they had been betrayed, asked where Trios was, but the Queen of Shu-Torun had already left for [[Trios' ship|her ship]]. The party was then interrupted by the arrival of [[Death Squadron]], which had been secretly contacted by Trios shortly beforehand.[^Star-Wars-50-4]
 
 ## The Battle
 
@@ -72,7 +73,7 @@ As the rebel sub-groups reported to Organa, [[General]] [[Vanden Huyck Willard]]
 
 The *Executor* and its escort fire on the *Yavin's Hope*.
 
-After the Empire's arrival at the docks, [[Darth]] Vader instructed his ships to wait for the rebels to take in their situation. The Rebel cruisers attempted to scramble their fighters, only to realize that their cargo bay doors would not work, nor would their turbolasers or propulsion engines. Satisfied with the Rebels' realization of their helplessness, Vader ordered the closest Rebel [[Cruiser|cruiser]] to be destroyed, that being the *[[Yavin's Hope]]*. Despite its captain, Vanden Willard, ordering his crew to divert all power to the [[Deflector shield|shields]], the cruiser was incinerated along with everyone aboard. [[Admiral]] Ozzel asked Vader what their next target was, and Vader responded "hope," elaborating that the Rebellion's hope would be next to die.[^Star-Wars-50-3]
+After the Empire's arrival at the docks, [[Darth]] Vader instructed his ships to wait for the rebels to take in their situation. The Rebel cruisers attempted to scramble their fighters, only to realize that their cargo bay doors would not work, nor would their turbolasers or propulsion engines. Satisfied with the Rebels' realization of their helplessness, Vader ordered the closest Rebel [[Cruiser|cruiser]] to be destroyed, that being the *[[Yavin's Hope]]*. Despite its captain, Vanden Willard, ordering his crew to divert all power to the [[Deflector shield|shields]], the cruiser was incinerated along with everyone aboard. [[Admiral]] Ozzel asked Vader what their next target was, and Vader responded "hope," elaborating that the Rebellion's hope would be next to die.[^Star-Wars-50-4]
 
 ### Hope Dies
 
@@ -122,6 +123,8 @@ Meanwhile, the X-wing piloted by Solo and R2-D2 was damaged, preventing them fro
 
 ## Aftermath
 
+### Alliance escape
+
 > "*It seems your "Master Stroke" falls short. The Rebels were not annihilated, my apprentice.*"\
 > "*They lost over half their cruisers, they have lost over 90 percent of their fighters. What is left cannot be described as a rebellion. They can no longer hurt us, we will annihilate them at our leisure. The loss of the Death Star made the galaxy think they could rebel. This has shown that the rebellion can* never win*.*"\
 > "*Hmph. It is...satisfactory.*"
@@ -131,11 +134,23 @@ Meanwhile, the X-wing piloted by Solo and R2-D2 was damaged, preventing them fro
 
 Landing on [[Corosi 7]], Organa, Skywalker, and Solo managed to get into contact with Mothma, who informed them that the Rebel Fleet was under order to go into hiding, reorganize themselves, and carry on the fight separately. To get back to Ackbar's cruiser, and the *Millennium Falcon* still on board with Chewbacca, they would have to find their own way back. To honor their actions taken in the battle (and fill positions lost), Mothma also gave each of them promotions. Leia Organa was promoted to general, Skywalker to commander, and Solo was promoted to [[Colonel|colonel]], although he rejected the promotion. The trio made their way to [[Nar Shaddaa]], where they were able to get assistance from [[Sana Starros]].
 
-The Alliance lost over half the cruisers they gained from the Mon Cala, as well as several experienced and talented commanders and over ninety percent of the Alliance starfighter corps. The loss was also a severe blow to their morale, as the Empire showed they still held the upper hand in this conflict. While initially displeased by the lack of a total defeat for the Alliance, Emperor [[Darth Sidious|Sheev Palpatine]] still deemed Vader's efforts satisfactory once he explained the blow he had inflicted.[^Star-Wars-55-6]
+The Alliance lost over half the cruisers, as well as several experienced and talented commanders and over ninety percent of the Alliance starfighter corps. The loss was also a severe blow to their morale, as the Empire showed they still held the upper hand in this conflict. While initially displeased by the lack of a total defeat for the Alliance, Emperor [[Darth Sidious|Sheev Palpatine]] still deemed Vader's efforts satisfactory once he explained the blow he had inflicted.[^Star-Wars-55-6]
+
+The ranks of the Rebel Alliance were decimated as a result of the Battle of Mako-Ta, but it would manage to rebuild in time; indeed, the pilots [[Karie Neth]] and [[Lanna]] actually joined the Alliance in the immediate aftermath of the battle.[^The-Extra-Five-15] Further, the [[Mid Rim Retreat|Mid Rim Offensive]] campaign continued elsewhere in the galaxy[^Timelines-2] despite the devastation wrought upon the Alliance at Mako-Ta. Neth and Lanna even found themselves taking part in the campaign as support technicians. While they had wanted to fly as pilots, they were informed there simply were not enough starfighters to account for them.[^The-Extra-Five-15]
+
+The Battle of Mako-Ta ended as a psychological victory for the Empire because rebel morale was heavily impacted by the battle,[^StarPilots-7] which was to say nothing of the wider galactic response.[^Star-Wars-55-6] However, the impact on Imperial morale was not entirely positive: the Alliance had been cornered but then had been able to escape once again, much as the Alliance had done before at the [[Battle of Atollon]] and at the Battle of Yavin. The rebel escape eroded Imperial morale to some degree because the war, rather than ending, simply dragged on.[^RiseandFall-8]
+
+### Legacy
+
+In history, the Battle of Mako-Ta stood out as a notable example of the Empire successfully discovering and responding to a rebel base and manufacturing site.[^RiseandFall-8] Beyond having joined at a low point for the Alliance, the next three years of Karie Neth's service would be defined, in her mind, by abandoning both destroyed bases and the corpses of fallen comrades on six different worlds.[^The-Extra-Five-15]
+
+Despite the hopes of Vader and Palpatine that the Battle of Mako-Ta could reverse the Empire's faltering public image by instilling fear,[^Star-Wars-55-6] public sentiment would, ultimately, continue to turn against the Empire as the Galactic Civil War continued.[^16] The conflict culminated in the [[Battle of Endor]] in [[4 ABY]], in which Vader returned to the [[Light side of the Force|light side of the Force]] and killed Palpatine, and the [[Battle of Jakku]] in [[5 ABY]], in which the Empire was finally defeated by the [[New Republic]].[^Timelines-2]
+
+Historian [[Beaumont Kin]] mentioned the Battle of Mako-Ta and how it impacted the course of the Galactic Civil War, including its impact on rebel operations and Imperial morale, in his book *[[The Rise and Fall of the Galactic Empire]]*.[^RiseandFall-8] Antilles mentioned the Battle of Mako-Ta in his book *[[Star Pilots - A History of Space Combat (book)|Star Pilots: A History of Space Combat]]*.[^StarPilots-7]
 
 ## Behind the scenes
 
-The assault on the Mako-Ta Space Docks is depicted in *[[Star Wars Book XI - Hope Dies|Star Wars Book XI: Hope Dies]]*, the eleventh story arc from the [[Marvel Comics]]' [[Star Wars (2015)|*Star Wars*]] [[Star Wars comic books|comic book]] series, with the battle taking up the majority of the story arc. The story arc featured the death of several Rebel high-ranking officers, such as Lajaie and Dodonna, who appeared in the [[2016]] [[Star Wars Anthology Series|*Star Wars* Anthology]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]* and the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] but were absent in the next [[Star Wars - Episode V The Empire Strikes Back|two]] [[Star Wars - Episode VI Return of the Jedi|movies]] of the *[[Star Wars]]* [[Original trilogy|original trilogy]]. This is a result of lead writer [[Kieron Gillen]] coming up with the battle as a way to kill off these characters and explain how the heroes rose through the ranks of the Rebel Alliance so quickly.[^Kieron-s-Tweet-15]
+The assault on the Mako-Ta Space Docks is depicted in *[[Star Wars Book XI - Hope Dies|Star Wars Book XI: Hope Dies]]*, the eleventh story arc from the [[Marvel Comics]]' [[Star Wars (2015)|*Star Wars*]] [[Star Wars comic books|comic book]] series, with the battle taking up the majority of the story arc. The story arc featured the death of several Rebel high-ranking officers, such as Lajaie and Dodonna, who appeared in the [[2016]] [[Star Wars Anthology Series|*Star Wars* Anthology]] film *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]* and the [[1977]] film [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] but were absent in the next [[Star Wars - Episode V The Empire Strikes Back|two]] [[Star Wars - Episode VI Return of the Jedi|movies]] of the *[[Star Wars]]* [[Original trilogy|original trilogy]]. This is a result of lead writer [[Kieron Gillen]] coming up with the battle as a way to kill off these characters and explain how the heroes rose through the ranks of the Rebel Alliance so quickly.[^Kieron-s-Tweet-17]
 
 ## Appearances
 
@@ -178,9 +193,9 @@ The assault on the Mako-Ta Space Docks is depicted in *[[Star Wars Book XI - Hop
 ## Notes and references
 
 [^Star-Wars-49-1]: [[Star Wars (2015) 49|*Star Wars* (2015) 49]]
-[^SW-59-2]: [[Star Wars (2015) 59|*Star Wars* (2015) 59]]
-[^Star-Wars-50-3]: [[Star Wars (2015) 50|*Star Wars* (2015) 50]]
-[^Timelines-4]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^Timelines-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]*
+[^SW-59-3]: [[Star Wars (2015) 59|*Star Wars* (2015) 59]]
+[^Star-Wars-50-4]: [[Star Wars (2015) 50|*Star Wars* (2015) 50]]
 [^Battles-5]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
 [^Star-Wars-55-6]: [[Star Wars (2015) 55|*Star Wars* (2015) 55]]
 [^StarPilots-7]: *[[Star Wars - Star Pilots|Star Wars: Star Pilots]]*
@@ -191,7 +206,9 @@ The assault on the Mako-Ta Space Docks is depicted in *[[Star Wars Book XI - Hop
 [^Ships-of-FO-and-R-12]: "[[Starships of the First Order and the Resistance]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 [^Star-Wars-54-13]: [[Star Wars (2015) 54|*Star Wars* (2015) 54]]
 [^Shu-Torun-Lives-14]: "[[Shu-Torun Lives]]" — [[Star Wars (2015) 50|*Star Wars* (2015) 50]]
-[^Kieron-s-Tweet-15]: [[Kieron Gillen]] ([@kierongillen](https://twitter.com/kierongillen)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/kierongillen/status/1083315031297703937)): "I did. I came from me thinking "how did our heroes climb the ranks so quickly?" and the answer being "a huge disaster which created a lot of places in CoC."" (screenshot)
+[^The-Extra-Five-15]: "[[The Extra Five Percent]]" — *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]*
+[^16]: "[[For the Love of the Empire]]" — [[A New Legacy 1|*A New Legacy* 1]]
+[^Kieron-s-Tweet-17]: [[Kieron Gillen]] ([@kierongillen](https://twitter.com/kierongillen)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/kierongillen/status/1083315031297703937)): "I did. I came from me thinking "how did our heroes climb the ranks so quickly?" and the answer being "a huge disaster which created a lot of places in CoC."" (screenshot)
 
 \
 

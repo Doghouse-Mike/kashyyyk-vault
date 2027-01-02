@@ -1,8 +1,8 @@
 ---
 title: "The Young Jedi"
 source: "https://starwars.fandom.com/wiki/The_Young_Jedi"
-revision: 15886025
-archived: 2026-12-21
+revision: 15919776
+archived: 2027-01-02
 categories:
   - "[[Category - 2023 releases]]"
   - "[[Category - Canon media]]"

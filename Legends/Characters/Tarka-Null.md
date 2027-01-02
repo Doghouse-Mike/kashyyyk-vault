@@ -1,8 +1,8 @@
 ---
 title: "Tarka-Null"
 source: "https://starwars.fandom.com/wiki/Tarka-Null"
-revision: 15908948
-archived: 2026-12-25
+revision: 15914528
+archived: 2027-01-02
 categories:
   - "[[Category - Artists]]"
   - "[[Category - Individuals of unspecified gender]]"

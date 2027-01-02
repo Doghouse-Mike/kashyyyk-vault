@@ -1,8 +1,8 @@
 ---
 title: "Mission to Hutta"
 source: "https://starwars.fandom.com/wiki/Mission_to_Hutta"
-revision: 15913536
-archived: 2026-12-31
+revision: 15914754
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 3645 BBY]]"
   - "[[Category - Battles of Nal Hutta]]"
@@ -18,7 +18,7 @@ tags:
 > | | |
 > |---|---|
 > | Conflict | [[Cold War (Galactic Republic–Sith Empire)\|Cold War]][^Fatal-Alliance-1] |
-> | Date | Around [[3645 BBY]][^Fatal-Alliance-Date-2] |
+> | Date | c. [[3645 BBY]][^Fatal-Alliance-Date-2] |
 > | Place | [[Nal Hutta - Legends\|Hutta]][^Fatal-Alliance-1] |
 
 > "*Ever been to Hutta before?*"\

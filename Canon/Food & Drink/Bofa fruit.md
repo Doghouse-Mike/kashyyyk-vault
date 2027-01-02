@@ -1,8 +1,8 @@
 ---
 title: "Bofa fruit"
 source: "https://starwars.fandom.com/wiki/Bofa_fruit"
-revision: 15017896
-archived: 2026-12-02
+revision: 15918018
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Fruits and vegetables]]"
@@ -17,6 +17,8 @@ tags:
 **Other version:** [[Bofa fruit - Legends|Legends]]
 
 > [!infobox|food] Bofa fruit
+> ![YJABofaFruit|250](https://static.wikia.nocookie.net/starwars/images/b/b7/YJABofaFruit.jpg/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Historical information** | |

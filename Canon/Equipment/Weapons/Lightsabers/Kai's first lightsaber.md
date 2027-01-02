@@ -4,8 +4,8 @@ aliases:
   - "Kai Brightstar's lightsaber"
   - "Kai's lightsaber"
 source: "https://starwars.fandom.com/wiki/Kai's_first_lightsaber"
-revision: 15814048
-archived: 2026-12-02
+revision: 15919821
+archived: 2027-01-02
 categories:
   - "[[Category - Blue lightsabers]]"
   - "[[Category - Canon articles]]"

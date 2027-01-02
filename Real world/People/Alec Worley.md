@@ -1,8 +1,8 @@
 ---
 title: "Alec Worley"
 source: "https://starwars.fandom.com/wiki/Alec_Worley"
-revision: 14651784
-archived: 2026-12-02
+revision: 15919700
+archived: 2027-01-02
 categories:
   - "[[Category - Comic authors]]"
 kind: "People"

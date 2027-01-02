@@ -3,8 +3,8 @@ title: "Taborr's gang"
 aliases:
   - "Taborr Val Dorn's pirate gang"
 source: "https://starwars.fandom.com/wiki/Taborr's_gang"
-revision: 15912070
-archived: 2026-12-29
+revision: 15919810
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Pirate organizations]]"

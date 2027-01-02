@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (124)
+## Pages in this category (126)
 
 - [[Abediah Viess' base]]
 - [[Abyssin Outpost]]
@@ -79,6 +79,7 @@ In other languages
 - [[Judlie]]
 - [[Kaudine]]
 - [[Labor Outpost]]
+- [[Lahodra VII base]]
 - [[Lohn Genden's base]]
 - [[Lot 452]]
 - [[Lovely Carrion Flightknife hangar]]
@@ -132,6 +133,7 @@ In other languages
 - [[Theed Hangar - Legends|Theed Hangar/Legends]]
 - [[Thul training camp]]
 - [[Tionese staging post]]
+- [[Trishna Imperial base]]
 - [[Ulgo Technical Works Camp]]
 - [[Ulgo war camp]]
 - [[Ultragungan Droidtech Camp]]

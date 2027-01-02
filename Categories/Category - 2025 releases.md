@@ -18,11 +18,12 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (419)
+## Pages in this category (420)
 
 - [[2024 Topps Star Wars Chrome Black]]
 - [[2024 Topps Star Wars Hyperspace]]
 - [[2025 Topps Star Wars Chrome]]
+- [[2025 Topps Star Wars Chrome Sapphire Edition]]
 - [[2025 Topps Star Wars Meiyo]]
 - [[A Good Turn]]
 - [[A Mission to Remember]]
@@ -93,7 +94,6 @@ In other languages
 - [[Doctor Aphra – Chaos Agent 4]]
 - [[Doctor Aphra – Chaos Agent 5]]
 - [[Doug Chiang - The Star Wars Legacy|Doug Chiang: The Star Wars Legacy]]
-- [[Episode 10 (Grogu Cutest In The Galaxy)]]
 - [[Essentials Kit (new edition)]]
 - [[Ever Been to Ghorman_|Ever Been to Ghorman?]]
 - [[Ewoks (2024) 4]]
@@ -189,6 +189,7 @@ In other languages
 - [[LEGO Star Wars - The Chosen One|LEGO Star Wars: The Chosen One]]
 - [[Little Lost Droid]]
 - [[LM-432 Crab Droids Unit Expansion]]
+- [[Luke Skywalker teaches Grogu to use the Force]]
 - [[Make It Stop]]
 - [[Making Friends]]
 - [[Master of Evil]]

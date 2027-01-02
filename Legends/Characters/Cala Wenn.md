@@ -1,8 +1,8 @@
 ---
 title: "Cala Wenn"
 source: "https://starwars.fandom.com/wiki/Cala_Wenn"
-revision: 15760001
-archived: 2026-12-02
+revision: 15919948
+archived: 2027-01-02
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"

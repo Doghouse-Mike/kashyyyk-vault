@@ -1,10 +1,10 @@
 ---
-title: "Category:Images of TIE Series spacecraft"
+title: "Category:Images of TIE series spacecraft"
 aliases:
-  - "Category:Images of TIE Series spacecraft"
-source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE_Series_spacecraft"
-revision: 11979746
-archived: 2026-12-22
+  - "Category:Images of TIE series spacecraft"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE_series_spacecraft"
+revision: 15918351
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

@@ -1,8 +1,8 @@
 ---
 title: "Blackbolt"
 source: "https://starwars.fandom.com/wiki/Blackbolt"
-revision: 15419120
-archived: 2026-12-02
+revision: 15914601
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captains]]"

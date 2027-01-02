@@ -3,8 +3,8 @@ title: "Category:Images of TIE Advanced x1s"
 aliases:
   - "Category:Images of TIE Advanced x1s"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE_Advanced_x1s"
-revision: 12557634
-archived: 2026-12-22
+revision: 15918442
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

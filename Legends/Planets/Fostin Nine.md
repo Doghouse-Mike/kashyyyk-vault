@@ -3,8 +3,8 @@ title: "Fostin Nine"
 aliases:
   - "Fostin IX"
 source: "https://starwars.fandom.com/wiki/Fostin_Nine"
-revision: 15767361
-archived: 2026-12-02
+revision: 15919501
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

@@ -6,8 +6,8 @@ aliases:
   - "Lord Janu"
   - "Unidentified Imperial warlord (commander)"
 source: "https://starwars.fandom.com/wiki/Janu_Coin"
-revision: 15913714
-archived: 2026-12-31
+revision: 15915206
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crime lords]]"
@@ -99,7 +99,7 @@ When Djarin came to, he found that Coin had stripped him of his weapons and [[Je
 
 ### The incursion
 
-The group then headed to Coin's seaside estate. Inside, Coin briefed several [[Stormtrooper|stormtroopers]] and Hogsbreth about enforcement operations on Shakari, stating that they were to immediately depart in full gear, as he had heard rumors about the Mandalorians being monsters. Djarin then arrived and confirmed the rumors were true and that he was to take him into custody. Janu immediately ordered his stormtroopers to take him as he obscured the display, having Hogsbreth take his place, while Orrelios took out the rest of the stormtroopers inside. When Coin attempted to escape, the [[Lasat]] stopped him and the two took a landspeeder back to the [[Razor Crest 2.0]]. However, more stormtroopers on [[Landspeeder|landspeeder]] chased after them. During the pursuit, Djarin contacted Grogu to prepare the ship for takeoff, but the child accidentally fired two [[Missile|missiles]]; hitting one of the stormtrooper landspeeders but missing the stolen landspeeder. Once the group made it inside the gunship, Rotta stopped the second [[Speeder|speeder]] from moving up the [[Entry ramp|entry ramp]] and toppled it as Janu was held near one of the ships' hammock.[^MandalorianandGrogu-4]
+The group then headed to Coin's seaside estate. Inside, Coin briefed several [[Stormtrooper|stormtroopers]] and Hogsbreth about enforcement operations on Shakari, stating that they were to immediately depart in full gear, as he had heard rumors about the Mandalorians being monsters. Djarin then arrived and confirmed the rumors were true and that he was to take him into custody. Janu immediately ordered his stormtroopers to take him as he obscured the display, having Hogsbreth take his place, while Orrelios took out the rest of the stormtroopers inside. When Coin attempted to escape, the [[Lasat]] stopped him and the two took a landspeeder back to the *[[Razor Crest 2.0]]*. However, more stormtroopers on [[Landspeeder|landspeeder]] chased after them. During the pursuit, Djarin contacted Grogu to prepare the ship for takeoff, but the child accidentally fired two [[Missile|missiles]]; hitting one of the stormtrooper landspeeders but missing the stolen landspeeder. Once the group made it inside the gunship, Rotta stopped the second [[Speeder|speeder]] from moving up the [[Entry ramp|entry ramp]] and toppled it as Janu was held near one of the ships' hammock.[^MandalorianandGrogu-4]
 
 ![Janu Coin is brought to New Republic custody by Din Djain.|300](https://static.wikia.nocookie.net/starwars/images/d/d0/JanuCoinDelivered-TMaG.png/revision/latest/scale-to-width-down/800)
 
@@ -122,7 +122,7 @@ Janu Coin was a bald, light-skinned [[Human|human]][^Chapter23-1] [[Gender|male]
 
 ## Equipment
 
-Janu Coin wore an unadorned [[Color|black]] [[Imperial officer's uniform]] with a [[Belt|belt]] and a pair of black [[Glove|gloves]] and [[Boot|boots]] whilst attending a Shadow Council meeting via hologram in 9 ABY.[^Chapter23-1] Several years later, he wore a red shirt beneath a grey suit jacket, in order keep his alter persona as Lord Janu.[^Star-Wars-The-Mandalorian-and-Grogu-8]
+Janu Coin wore an unadorned [[Color|black]] [[Imperial officer's uniform]] with a [[Belt|belt]] and a pair of black [[Glove|gloves]] and [[Boot|boots]] whilst attending a Shadow Council meeting via hologram in 9 ABY.[^Chapter23-1] Several years later, he wore a red shirt beneath a grey suit jacket, in order keep his alter persona as Lord Janu.[^MandalorianandGrogu-4]
 
 ## Behind the scenes
 
@@ -138,7 +138,7 @@ Janu Coin wore an unadorned [[Color|black]] [[Imperial officer's uniform]] with 
 
 Lord Janu's appearance in "Chapter 23: The Spies"
 
-Janu Coin, portrayed by [[Jonny Coyne]], appeared in hologram form in "[[Chapter 23 - The Spies|Chapter 23: The Spies]],"[^Chapter23-1] the seventh episode of the [[Disney+]] television show *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*'s [[The Mandalorian Season Three|third season]], though was only referred as "Commander" and was credited as one of a number of "Warlords". The episode aired on [[April 12]], [[2023]].[^Companion-9] Janu was confirmed to be returning for the [[May 22]], [[2026]] live-action film, *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*, in the [[May]] [[2026]] issue of [*Empire*](https://en.wikipedia.org/wiki/Empire_(magazine%29) magazine, with director and co-writer [[Jon Favreau]] teasing that fans would like the warlord's name when they heard it.[^Empire-3] Janu Coin's first name was revealed by the caption of image from the magazine issue when it was posted on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) on [[March 24]], 2026.[^Getty-10] His surname was revealed in the film itself.[^MandalorianandGrogu-4]
+Janu Coin, portrayed by [[Jonny Coyne]], appeared in hologram form in "[[Chapter 23 - The Spies|Chapter 23: The Spies]],"[^Chapter23-1] the seventh episode of the [[Disney+]] television show *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]*'s [[The Mandalorian Season Three|third season]], though was only referred as "Commander" and was credited as one of a number of "Warlords". The episode aired on [[April 12]], [[2023]].[^Companion-8] Janu was confirmed to be returning for the [[May 22]], [[2026]] live-action film, *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*, in the [[May]] [[2026]] issue of [*Empire*](https://en.wikipedia.org/wiki/Empire_(magazine%29) magazine, with director and co-writer [[Jon Favreau]] teasing that fans would like the warlord's name when they heard it.[^Empire-3] Janu Coin's first name was revealed by the caption of image from the magazine issue when it was posted on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) on [[March 24]], 2026.[^Getty-9] His surname was revealed in the film itself.[^MandalorianandGrogu-4]
 
 ## Appearances
 
@@ -175,9 +175,8 @@ Janu Coin, portrayed by [[Jonny Coyne]], appeared in hologram form in "[[Chapter
 [^Mandos3Date-5]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 16 - The Rescue|Chapter 16: The Rescue]]" to [[9 ABY]]. In addition, ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] also dates "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to 9 [['ABY-BBY' dating system|ABY]] per *Timelines*. "Part Seven: Dreams and Madness" takes place after the [[Liberation of Mandalore|liberation of Mandalore]], which is the main event depicted in "[[Chapter 23 - The Spies|Chapter 23: The Spies]]" and "[[Chapter 24 - The Return|Chapter 24: The Return]]," the final two episodes of [[The Mandalorian Season Three|*The Mandalorian* Season Three]]. Therefore, the events of "Chapter 23: The Spies" must take place in 9 ABY as well.
 [^Season3Graphic-6]: [[The Mandalorian – The Graphic Novel of Season 3|*The Mandalorian* – The Graphic Novel of Season 3]]
 [^11Date-7]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
-[^Star-Wars-The-Mandalorian-and-Grogu-8]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
-[^Companion-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars - The Mandalorian Season Three Companion|*Star Wars: The Mandalorian* Season Three Companion]]" — [[Star Wars Insider 222|*Star Wars Insider* 222]]
-[^Getty-10]: [THND-013615 R](https://dam.gettyimages.com/thewaltdisneystudios/allaccess/#!asset/hc968sf4xx57p8snxm8pb93s) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([[March 24]], [[2026]]) ([backup link](https://ghostarchive.org/archive/0wIC4))
+[^Companion-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Star Wars - The Mandalorian Season Three Companion|*Star Wars: The Mandalorian* Season Three Companion]]" — [[Star Wars Insider 222|*Star Wars Insider* 222]]
+[^Getty-9]: [THND-013615 R](https://dam.gettyimages.com/thewaltdisneystudios/allaccess/#!asset/hc968sf4xx57p8snxm8pb93s) by [[The Walt Disney Company|The Walt Disney Studios]] on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([[March 24]], [[2026]]) ([backup link](https://ghostarchive.org/archive/0wIC4))
 
 ## External links
 

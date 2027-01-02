@@ -325,7 +325,7 @@ In other languages
 - [[United Tribes Command]]
 - [[Upland Liberation Front]]
 - [[Utapau Skyforce - Legends|Utapau Skyforce/Legends]]
-- [[Utapauan Security Force]]
+- [[Utapaun Security Force - Legends|Utapaun Security Force/Legends]]
 - [[Utapaun Security Forces]]
 - [[Valo militia]]
 - [[Velko Jahen's platoon]]

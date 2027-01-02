@@ -23,7 +23,7 @@ In other languages
 
 - [[Blueblossom (acklay)]]
 - [[Breebik]]
-- [[Bubbles]]
+- [[Bubbles (rathtar)]]
 - [[Devo]]
 - [[Dewflower]]
 - [[Driggit Parse]]

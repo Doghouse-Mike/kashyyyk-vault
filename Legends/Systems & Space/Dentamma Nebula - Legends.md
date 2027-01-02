@@ -4,8 +4,8 @@ aliases:
   - "Dentamma Nebula/Legends"
   - "Dentamma Nebula system/Legends"
 source: "https://starwars.fandom.com/wiki/Dentamma_Nebula/Legends"
-revision: 15764686
-archived: 2026-12-02
+revision: 15918916
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-19]]"

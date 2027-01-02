@@ -4,8 +4,8 @@ aliases:
   - "Human being"
   - "Humans"
 source: "https://starwars.fandom.com/wiki/Human"
-revision: 15910174
-archived: 2026-12-27
+revision: 15919791
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Human and Near-Human species]]"

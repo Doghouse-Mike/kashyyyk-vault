@@ -6,8 +6,8 @@ aliases:
   - "Riders in the Void"
   - "Star Wars 38: Riders in the Void"
 source: "https://starwars.fandom.com/wiki/Star_Wars_(1977)_38"
-revision: 15589214
-archived: 2026-12-03
+revision: 15914406
+archived: 2027-01-02
 categories:
   - "[[Category - 1980 releases]]"
   - "[[Category - Legends media]]"
@@ -93,12 +93,7 @@ Digital edition
 
 Characters
 
-| - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Ship (sentient spacecraft)\|Ship]] (First appearance) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Unidentified Star Destroyer captain]] (First appearance) |
-| --- |
-
-Droid models
-
-| - [[Mecho-organic droid]] (First appearance) |
+| - [[Mecho-organic droid]] (First appearance) - [[Leia Organa Solo - Legends\|Leia Organa]] - [[Ship (sentient spacecraft)\|Ship]] (First appearance) - [[Luke Skywalker - Legends\|Luke Skywalker]] - [[Unidentified Star Destroyer captain]] (First appearance) |
 | --- |
 
 Events

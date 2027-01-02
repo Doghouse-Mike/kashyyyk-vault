@@ -3,8 +3,8 @@ title: "Battle of Tatooine (disambiguation)"
 aliases:
   - "Battle of tatooine"
 source: "https://starwars.fandom.com/wiki/Battle_of_Tatooine_(disambiguation)"
-revision: 13867172
-archived: 2026-12-02
+revision: 15914746
+archived: 2027-01-02
 categories:
   - "[[Category - Battles of Tatooine]]"
   - "[[Category - Disambiguation pages]]"
@@ -21,6 +21,7 @@ There have been several **battles of** or **on [[Tatooine]]**:
 - [[Skirmish on Tatooine]]
 - [[Galactic Civil War]]
   - [[Attack on Saponza's homestead]]
+  - [[Battle for Tatooine]]
   - [[Attack on a Tusken Raider camp]]
   - [[Duel in Ben Kenobi's home]]
   - [[Rescue of Han Solo]]

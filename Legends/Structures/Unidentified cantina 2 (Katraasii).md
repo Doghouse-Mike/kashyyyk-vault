@@ -1,8 +1,8 @@
 ---
 title: "Unidentified cantina 2 (Katraasii)"
 source: "https://starwars.fandom.com/wiki/Unidentified_cantina_2_(Katraasii)"
-revision: 15913710
-archived: 2026-12-31
+revision: 15918553
+archived: 2027-01-02
 categories:
   - "[[Category - Cantinas]]"
   - "[[Category - Katraasii Spaceport locations]]"
@@ -34,7 +34,11 @@ tags:
 
 A **cantina** was located in the [[City - Legends|city]] [[Katraasii Spaceport|spaceport]] on the [[Planet - Legends|planet]] [[Katraasii]]. It included two rooms below a long circular staircase, and each room featured art pieces of flashing [[Fire - Legends|fire-breathing]], [[Color - Legends|green]] [[Snake - Legends|snake-like]] creatures. The first room eight booths with individual tables and small lamps. A hallway led to [[Cantina - Legends|cantina's]] bar and its keeper.[^MOTS-1]
 
-In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] while Katraasii was under [[Galactic Empire - Legends|Imperial]] rule, the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]], on a [[Mission to negotiate supplies from Ka'Pa the Hutt|favor]] to [[Ka'Pa]] the [[Hutt - Legends|Hutt]] in exchange for supplies to the [[New Republic - Legends|New Republic]], searched the streets of the [[Spaceport - Legends|spaceport]] looking for [[Abron Mar]], [[Lieutenant - Legends|lieutenat]] of the [[Crime lord - Legends|crime boss]] [[Takara]], Ka'Pa's rival. After Jade chased Mar from a different [[Unidentified cantina 1 (Katraasii)|cantina]], she visited the cantina looking for a lead on Takara when his [[Takara's organization|henchmen]] attacked her in the main room.[^MOTS-1]
+In [[10 ABY - Legends|10 ABY]],[^MotSDate-2] while Katraasii was under [[Galactic Empire - Legends|Imperial]] rule, the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]], on a [[Mission to negotiate supplies from Ka'Pa the Hutt|favor]] to [[Ka'Pa]] the [[Hutt - Legends|Hutt]] in exchange for supplies to the [[New Republic - Legends|New Republic]], searched the streets of the [[Spaceport - Legends|spaceport]] looking for [[Abron Mar]], [[Lieutenant - Legends|lieutenat]] of the [[Crime lord - Legends|crime boss]] [[Takara]], Ka'Pa's rival. Simultaneously, patrons including a [[Human - Legends|Human]] and a [[Gran - Legends|Gran]] henchmen stood at a table in the front room with a [[Weequay - Legends|Weequay]] [[Gangster - Legends|gangster]] nearby. Two ither Weequays and two Grans stood, armed, at the backroom's bar with its lone bartender.[^MOTS-1]
+
+After Jade chased Mar from a different [[Unidentified cantina 1 (Katraasii)|cantina]], she visited the cantina looking for a lead on Takara when his [[Takara's organization|henchmen]] attacked her in the main room.[^MOTS-1]
+
+Assumption ends here.
 
 ## Behind the scenes
 

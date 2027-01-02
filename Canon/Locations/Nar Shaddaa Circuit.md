@@ -1,8 +1,8 @@
 ---
 title: "Nar Shaddaa Circuit"
 source: "https://starwars.fandom.com/wiki/Nar_Shaddaa_Circuit"
-revision: 15895817
-archived: 2026-12-21
+revision: 15920047
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Nar Shaddaa locations]]"

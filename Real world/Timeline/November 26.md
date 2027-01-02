@@ -3,8 +3,8 @@ title: "November 26"
 aliases:
   - "Nov 26"
 source: "https://starwars.fandom.com/wiki/November_26"
-revision: 15696795
-archived: 2026-12-02
+revision: 15915619
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - [[2013]] – *[[Scoundrels]]* paperback published.
 - 2013 – *[[Star Wars - A Very Vader Valentine's Day|Star Wars: A Very Vader Valentine's Day]]* published.
 - [[2016]] – "[[The Wynkahthu Job]]" airs on [[Disney XD]].
+- 2016 – [[LEGO Star Wars 18|*LEGO Star Wars* 18]] published.[^LSW18-2]
 - [[2019]] – *[[Star Wars - Age of Resistance — Heroes|Star Wars: Age of Resistance — Heroes]]* published.
 - [[2024]] – *[[Star Wars - Darth Vader Modern Era Epic Collection - Shadows and Secrets|Star Wars: Darth Vader Modern Era Epic Collection: Shadows and Secrets]]* published.
 - [[2025]] – [[Boba Fett — Black, White & Red 3|*Boba Fett — Black, White & Red* 3]] published.
@@ -32,6 +33,7 @@ tags:
 ## Notes and references
 
 [^Daniel-Davis-1]: [Daniel Davis](https://web.archive.org/web/20141224173201/http://www.playbillvault.com/Person/Detail/56654/Daniel-Davis) on [*Playbill*](https://en.wikipedia.org/wiki/Playbill) ([original page](http://www.playbillvault.com/Person/Detail/56654/Daniel-Davis) now obsolete)
+[^LSW18-2]: [LEGO Star Wars Magazin 18](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-18) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-18))
 
 ## External links
 

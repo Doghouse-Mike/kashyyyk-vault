@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (126)
+## Pages in this category (127)
 
 - [[Allania Jakien]]
 - [[Allania Jakien's father]]
@@ -137,6 +137,7 @@ In other languages
 - [[Unidentified Cloud City technician]]
 - [[Unidentified human Bespinite]]
 - [[Unidentified Twi'lek bodyguard]]
+- [[Unidentified Ugnaught driver]]
 - [[Unidentified Ugnaught worker]]
 - [[Uran Lavint]]
 - [[Vanraya]]

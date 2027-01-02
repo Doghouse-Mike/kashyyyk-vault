@@ -1,14 +1,13 @@
 ---
 title: "Oculus (device)"
 source: "https://starwars.fandom.com/wiki/Oculus_(device)"
-revision: 15913050
-archived: 2026-12-31
+revision: 15914446
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Technology]]"
 affiliation:
   - "[[First Order]]"
-  - "[[Sith]]"
   - "[[Sith Eternal]]"
 continuity: "Canon"
 kind: "Technology"
@@ -24,16 +23,16 @@ tags:
 > | Creators | [[Attendants]][^TLJ-VD-1] |
 > | Locations | • [[Snoke's throne room]][^Episode-VIII-2]<br>• [[Sith Citadel\|Sith citadel]][^Episode-IX-3] |
 > | **Usage and history** | |
-> | Affiliation | • [[First Order]][^Episode-VIII-2]<br>• [[Sith]][^Episode-IX-3]<br>• [[Sith Eternal]][^Episode-IX-3] |
+> | Affiliation | • [[First Order]][^Episode-VIII-2]<br>• [[Sith Eternal]][^Episode-IX-3] |
 
 > "*Look here, now. The entire Resistance, on those transports... Soon, they will all be gone.*"
 >
 > ―Snoke, to Rey
 >
 
-The **oculus** was a device created by the [[Attendants]][^TLJ-VD-1] and used by the [[First Order]] and the [[Sith]]. Stationed in [[Snoke's throne room]] on board his [[Mega-class Star Dreadnought|*Mega*-class Star Dreadnought]] the *[[Supremacy]]*, it functioned as a sophisticated magnifying glass, enabling its user to better see things that were [[Kilometer|kilometers]] away. In [[34 ABY]], during the [[Battle of Oetchi]], when [[Rey Skywalker|Rey]] was brought before [[Supreme Leader]] [[Snoke]], he forced her to use it to watch the destruction of [[Resistance]] transports fleeing the Resistance warship, the [[Raddus (MC85 Star Cruiser)|*Raddus*]], for the planet [[Crait]].[^Episode-VIII-2]
+The **oculus** was a device created by the [[Attendants]][^TLJ-VD-1] and used by [[Supreme Leader]] [[Snoke]] of the [[First Order]], and the [[Sith Eternal]]. Stationed in [[Snoke's throne room]] on board his [[Mega-class Star Dreadnought|*Mega*-class Star Dreadnought]] the *[[Supremacy]]*, it functioned as a sophisticated magnifying glass, enabling its user to better see things that were [[Kilometer|kilometers]] away. In [[34 ABY]], during the [[Battle of Oetchi]], when [[Rey Skywalker|Rey]] was brought before Snoke, he forced her to use it to watch the destruction of [[Resistance]] transports fleeing the Resistance warship, the [[Raddus (MC85 Star Cruiser)|*Raddus*]], for the planet [[Crait]].[^Episode-VIII-2]
 
-There was also an oculus device in the [[Sith Citadel]] on [[Exegol]] used by the [[Sith Eternal]].[^Episode-IX-3]
+There was also an oculus device in the [[Sith Citadel]] on [[Exegol]].[^Episode-IX-3]
 
 ## Appearances
 

@@ -1,8 +1,8 @@
 ---
 title: "Timeline of canon books"
 source: "https://starwars.fandom.com/wiki/Timeline_of_canon_books"
-revision: 15912560
-archived: 2026-12-29
+revision: 15919790
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Media timelines]]"
@@ -97,7 +97,7 @@ This is a **timeline for narrative books considered [[Canon|canon]] in the new c
 | [[19 BBY]]–[[10 BBY]][^Low-Red-Moon-date-20] | ON | *[[Star Wars Outlaws - Low Red Moon\|Star Wars Outlaws: Low Red Moon]]*  - Exact placement currently unknown. - Chapter 1 occurs during the [[Clone Wars]], while the epilogue takes place during the events of *[[Star Wars Outlaws]]*. | [[Mike Chen (author)\|Mike Chen]] | 2026-02-03 |
 | [[19 BBY]][^LYC-13] | JRA | *[[Revenge of the Sith - The Film Novel]]*  - Junior novelization of [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. | Elizabeth Barfety | 2015-09-09 |
 | [[19 BBY]][^LYC-13] | JRA | [[Revenge of the Sith (French junior novelization)\|*Revenge of the Sith* French junior novelization]]  - Junior novelization of [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. | [[Catherine Kalengula]] | 2017-06-28 |
-| [[19 BBY]][^LYC-13] | JRA | [[Star Wars - The Bad Batch - The Series Novel\|*Star Wars: The Bad Batch* junior novelization]]  - Junior novelization of *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]*'s first season. | [[S.T. Bende]] | 2023-05-31 |
+| [[19 BBY]][^LYC-13] | JRA | *[[Star Wars - The Bad Batch - The Series Novel\|Star Wars: The Bad Batch - The Series Novel]]*  - Junior novelization of *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]*'s first season. | [[S.T. Bende]] | 2023-05-31 |
 | [[19 BBY]][^LYC-13] | YR | [[Revenge of the Sith (Little Golden Book)\|*Revenge of the Sith*]]  - Young readers adaptation of [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. | [[Geof Smith]] | 2015-07-28 |
 | [[19 BBY]][^LYC-13] | YR | *[[Revenge of the Sith Read-Along Storybook and CD]]*  - Young readers adaptation of [[Star Wars - Episode III Revenge of the Sith\|*Star Wars*: Episode III *Revenge of the Sith*]]. |  | 2017-03-07 |
 | c. [[19 BBY]] | ON | *[[Reign of the Empire - The Mask of Fear\|Reign of the Empire: The Mask of Fear]]* | [[Alexander Freed]] | 2025-02-25 |
@@ -311,7 +311,7 @@ This is a **timeline for narrative books considered [[Canon|canon]] in the new c
 | [[34 ABY]][^LYC-13] | YR | *[[The Last Jedi - Rey's Journey\|The Last Jedi: Rey's Journey]]*  - Young readers adaptation of [[Star Wars - Episode VIII The Last Jedi\|*Star Wars*: Episode VIII *The Last Jedi*]]. | [[Ella Patrick]] | 2017-12-15 |
 | [[34 ABY]][^LYC-13] | YR | *[[The Last Jedi - Rose and Finn's Secret Mission\|The Last Jedi: Rose and Finn's Secret Mission]]*  - Young readers adaptation of [[Star Wars - Episode VIII The Last Jedi\|*Star Wars*: Episode VIII *The Last Jedi*]]. | [[Ella Patrick]] | 2017-12-15 |
 | [[34 ABY]][^LYC-13] | YR | *[[Chewie and the Porgs]]*  - Occurs concurrently to [[Star Wars - Episode VIII The Last Jedi\|*Star Wars*: Episode VIII *The Last Jedi*]]. | [[Kevin Shinick]] | 2017-12-15 |
-| c. [[34 ABY]][^GoC-Date-68] | YR | [[Star Wars - Galaxy of Creatures (book)\|*Galaxy of Creatures*]] | [[Kristin Baver]] | 2022-01-04 |
+| c. [[34 ABY]][^GoC-Date-68] | YR | [[Star Wars - Galaxy of Creatures (book)\|*Star Wars: Galaxy of Creatures*]] | [[Kristin Baver]] | 2022-01-04 |
 | [[34 ABY]][^Timelines-8] | ON | *[[Resistance Reborn]]* | [[Rebecca Roanhorse]] | 2019-11-05 |
 | Between [[34 ABY]] and [[35 ABY]][^Legacy-69] | ON | [[Legacy (novel)\|*Legacy*]] | [[Madeleine Roux]] | 2026-07-28 |
 |  | YR | *[[C-3PO Does NOT Like Sand!]]*  - Exact placement currently unknown. | [[Caitlin Kennedy]] | 2019-06-04 |
@@ -319,8 +319,8 @@ This is a **timeline for narrative books considered [[Canon|canon]] in the new c
 |  | OJR | *[[Choose Your Destiny - A Finn & Poe Adventure\|Choose Your Destiny: A Finn & Poe Adventure]]*  - Exact placement currently unknown. | [[Cavan Scott]] | 2019-10-04 |
 |  | OJR | *[[Spark of the Resistance]]*  - Exact placement currently unknown. | [[Justina Ireland]] | 2019-10-04 |
 |  | OJR | *[[Pirate's Price]]* | [[Lou Anders]] | 2019-01-08 |
-| [[34 ABY]][^Crash-of-Fate-70] | YA | *[[Galaxy's Edge - A Crash of Fate\|A Crash of Fate]]*  - Exact placement currently unknown. | [[Zoraida Córdova]] | 2019-08-06 |
-| [[34 ABY]][^Crash-of-Fate-70] | YR | [[Galaxy's Edge - A Batuu Adventure!\|Star Wars: Galaxy's Edge: A Batuu Adventure!]] | [[Jeneanne DeBois]] | 2025-02-15 |
+| [[34 ABY]][^Crash-of-Fate-70] | YA | *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]*  - Exact placement currently unknown. | [[Zoraida Córdova]] | 2019-08-06 |
+| [[34 ABY]][^Crash-of-Fate-70] | YR | [[Galaxy's Edge - A Batuu Adventure!\|Galaxy's Edge: A Batuu Adventure!]] | [[Jeneanne DeBois]] | 2025-02-15 |
 |  | YR | *[[Elee & Me]]*  - Exact placement currently unknown. | [[Amy Ratcliffe]] | 2020-11-03 |
 | [[35 ABY]] | NA | *[[Star Wars - The Rise of Skywalker - Expanded Edition\|Star Wars: The Rise of Skywalker: Expanded Edition]]*  - Novelization of [[Star Wars - Episode IX The Rise of Skywalker\|*Star Wars:* Episode IX *The Rise of Skywalker*]]. | [[Rae Carson]] | 2020-03-17 |
 | [[35 ABY]] | JRA | *[[Star Wars - The Rise of Skywalker - A Junior Novel\|Star Wars: The Rise of Skywalker: A Junior Novel]]*  - Junior novelization of [[Star Wars - Episode IX The Rise of Skywalker\|*Star Wars:* Episode IX *The Rise of Skywalker*]]. | [[Michael Kogge]] | 2020-04-16 |

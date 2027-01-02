@@ -5,8 +5,8 @@ aliases:
   - "Luke Skywalker's lightsaber/Canon"
   - "Luke's lightsaber"
 source: "https://starwars.fandom.com/wiki/Luke_Skywalker's_green_lightsaber"
-revision: 15880332
-archived: 2026-12-02
+revision: 15917701
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Green lightsabers]]"

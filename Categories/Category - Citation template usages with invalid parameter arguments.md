@@ -3,10 +3,10 @@ title: "Category:Citation template usages with invalid parameter arguments"
 aliases:
   - "Category:Citation template usages with invalid parameter arguments"
 source: "https://starwars.fandom.com/wiki/Category:Citation_template_usages_with_invalid_parameter_arguments"
-revision: 15914276
-archived: 2026-12-31
+revision: 15914840
+archived: 2027-01-02
 categories:
-  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - High-priority template and page issues - Empty]]"
   - "[[Category - Template usages with invalid parameter values]]"
 tags:
   - fandom/starwars

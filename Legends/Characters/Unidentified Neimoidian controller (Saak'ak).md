@@ -3,8 +3,8 @@ title: "Unidentified Neimoidian controller (Saak'ak)"
 aliases:
   - "Neimoidian controller (Saak'ak)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Neimoidian_controller_(Saak'ak)"
-revision: 15776766
-archived: 2026-12-03
+revision: 15917104
+archived: 2027-01-02
 categories:
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals with unspecified pronouns]]"

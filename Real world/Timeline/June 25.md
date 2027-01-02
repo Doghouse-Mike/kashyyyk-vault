@@ -3,8 +3,8 @@ title: "June 25"
 aliases:
   - "Jun 25"
 source: "https://starwars.fandom.com/wiki/June_25"
-revision: 15602655
-archived: 2026-12-02
+revision: 15915544
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -31,8 +31,13 @@ tags:
 - [[2022]] – [[Lop & Ochō (manga)|*Lop & Ochō*]] manga adaptation published in Japan.
 - [[2024]] – [[Star Wars Insider 226|*Star Wars Insider* 226]] published.
 - 2024 – "[[Night]]" airs on Disney+.
+- 2024 – [[Star Wars - Das offizielle Magazin 114|*Star Wars - Das offizielle Magazin* 114]] published.[^DOM114-1]
 - [[2025]] – [[Legacy of Vader 5|*Legacy of Vader* 5]] published.
 - 2025 – [[The High Republic Adventures (2023) 19|*The High Republic Adventures* (2023) 19]] published.
+
+## Notes and references
+
+[^DOM114-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Das offizielle Star Wars Magazin 114 (02/2024)](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/das-offizielle-star-wars-magazin-114-02-2024-ydoswm00224) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20240621161054/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/das-offizielle-star-wars-magazin-114-02-2024-ydoswm00224))
 
 ## External links
 

@@ -1,8 +1,10 @@
 ---
 title: "Irstat"
+aliases:
+  - "Irstadt"
 source: "https://starwars.fandom.com/wiki/Irstat"
-revision: 15913952
-archived: 2026-12-31
+revision: 15919004
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Tarasin culture]]"
@@ -16,8 +18,9 @@ tags:
 > | | |
 > |---|---|
 > | **Familial information** | |
-> | Species | [[Tarasin]] |
-> | Other locations | [[Cularin - Legends\|Cularin]] |
+> | Family type | Tribal community[^LFCG-1] |
+> | Species | [[Tarasin]][^LFCG-1] |
+> | Place(s) of origin | [[Cularin - Legends\|Cularin]][^LFCG-1] |
 
 **Irstats** were [[Tarasin]] tribal groups that dwelled on the [[Planet - Legends|planet]] [[Cularin - Legends|Cularin]]. Irstats usually consisted of between about thirty or fifty members, although some irstats were larger and the [[Hiironi irstat]]—the most populous irstat—had over three hundred members. Each irstat was led by an [[Irstat-Kes]], who was usually the second oldest [[Gender - Legends|female]] member of the tribe. The eldest female in the irstat held the title "[[Mother (title) - Legends|Mother]]" and acted as a figurehead for the tribe, by embodying the best aspects of Tarasin culture. Mothers and Irstat-Kes' were often [[Force Adept|Force Adepts]], although this was not mandatory.[^LFCG-1]
 

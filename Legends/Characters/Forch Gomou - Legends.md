@@ -3,10 +3,9 @@ title: "Forch Gomou/Legends"
 aliases:
   - "Forch Gomou/Legends"
 source: "https://starwars.fandom.com/wiki/Forch_Gomou/Legends"
-revision: 15911887
-archived: 2026-12-29
+revision: 15914471
+archived: 2027-01-02
 categories:
-  - "[[Category - Coruscanti]]"
   - "[[Category - Individuals of unspecified gender]]"
   - "[[Category - Individuals of unspecified species]]"
   - "[[Category - Individuals with unspecified pronouns]]"

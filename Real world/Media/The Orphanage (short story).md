@@ -1,8 +1,8 @@
 ---
 title: "The Orphanage (short story)"
 source: "https://starwars.fandom.com/wiki/The_Orphanage_(short_story)"
-revision: 15468322
-archived: 2026-12-03
+revision: 15920017
+archived: 2027-01-02
 categories:
   - "[[Category - 2020 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -92,7 +92,7 @@ Weapons and technology
 
 Miscellanea
 
-| - [[Bath]] (Mentioned only) (In flashback(s)) - [[Blood]] (Mentioned only) (In flashback(s)) - [[Bone]] (Mentioned only) (In flashback(s)) - [[City]] (In flashback(s)) - [[Clothing]] (In flashback(s))   - [[Belt]] (In flashback(s)) - [[Ear]] (In flashback(s)) - [[Eye]] (In flashback(s)) - [[The Force]] (In flashback(s))   - [[Dark side of the Force]] (In flashback(s))   - [[Force power]] (In flashback(s))     - [[Force Stasis]] (In flashback(s))     - [[Telekinesis]] (In flashback(s))       - [[Force push]] (In flashback(s))   - [[Force-sensitive]] (In flashback(s)) - [[The galaxy]] (In flashback(s))   - [[Galaxy]] (In flashback(s)) - [[Glass]] (In flashback(s)) - [[Heart]] (In flashback(s)) - [[Language]] (In flashback(s))   - [[Galactic Basic Standard]] (In flashback(s)) - [[Lung]] (In flashback(s)) - [[Moon]] (Mentioned only) (In flashback(s)) - [[Mouth]] (In flashback(s)) - [[Dream\|Nightmare]] (Mentioned only) (In flashback(s)) - [[Order 66]] (Indirect mention only) (In flashback(s)) - [[Parent]] (Mentioned only) (In flashback(s)) - [[Ghost (folklore)\|Phantom]] (Mentioned only) (In flashback(s)) - [[Planet]] (In flashback(s)) - [[Project Harvester]] (In flashback(s)) - [[Sector]] (In flashback(s)) - [[Sleep]] (In flashback(s)) - [[Star]] (In flashback(s)) - [[Stone]] (In flashback(s)) - [[Time]] (In flashback(s))   - [[Standard day]] (In flashback(s))   - [[Standard hour]] (In flashback(s))   - [[Standard month]] (In flashback(s))   - [[Standard week]] (In flashback(s))   - [[Standard year]] (In flashback(s)) - [[Tooth]] (In flashback(s)) - [[Universe]] (In flashback(s)) - [[Viewport\|Window]] (In flashback(s)) - [[Youngling]] (In flashback(s)) |
+| - [[Bath]] (Mentioned only) (In flashback(s)) - [[Blood]] (Mentioned only) (In flashback(s)) - [[Bone]] (Mentioned only) (In flashback(s)) - [[City]] (In flashback(s)) - [[Clothing]] (In flashback(s))   - [[Belt]] (In flashback(s)) - [[Ear]] (In flashback(s)) - [[Eye]] (In flashback(s)) - [[The Force]] (In flashback(s))   - [[Dark side of the Force]] (In flashback(s))   - [[Force power]] (In flashback(s))     - [[Force Stasis]] (In flashback(s))     - [[Telekinesis]] (In flashback(s))       - [[Force push]] (In flashback(s))   - [[Force-sensitive]] (In flashback(s)) - [[The galaxy]] (In flashback(s))   - [[Galaxy]] (In flashback(s)) - [[Glass]] (In flashback(s)) - [[Heart]] (In flashback(s)) - [[Language]] (In flashback(s))   - [[Galactic Basic Standard]] (In flashback(s)) - [[Lung]] (In flashback(s)) - [[Moon]] (Mentioned only) (In flashback(s)) - [[Mouth]] (In flashback(s)) - [[Dream\|Nightmare]] (Mentioned only) (In flashback(s)) - [[Order 66]] (Indirect mention only) (In flashback(s)) - [[Orphanage]] (In flashback(s)) (First pictured) - [[Parent]] (Mentioned only) (In flashback(s)) - [[Ghost (folklore)\|Phantom]] (Mentioned only) (In flashback(s)) - [[Planet]] (In flashback(s)) - [[Project Harvester]] (In flashback(s)) - [[Sector]] (In flashback(s)) - [[Sleep]] (In flashback(s)) - [[Star]] (In flashback(s)) - [[Stone]] (In flashback(s)) - [[Time]] (In flashback(s))   - [[Standard day]] (In flashback(s))   - [[Standard hour]] (In flashback(s))   - [[Standard month]] (In flashback(s))   - [[Standard week]] (In flashback(s))   - [[Standard year]] (In flashback(s)) - [[Tooth]] (In flashback(s)) - [[Universe]] (In flashback(s)) - [[Viewport\|Window]] (In flashback(s)) - [[Youngling]] (In flashback(s)) |
 | --- |
 
 ## Notes and references

@@ -3,8 +3,8 @@ title: "Ryloth Ark"
 aliases:
   - "Ark of the Covenant"
 source: "https://starwars.fandom.com/wiki/Ryloth_Ark"
-revision: 15791515
-archived: 2026-12-03
+revision: 15914827
+archived: 2027-01-02
 categories:
   - "[[Category - Archaeological artifacts of the Twi'leks]]"
   - "[[Category - Legends articles]]"
@@ -48,6 +48,8 @@ In [[5 ABY - Legends|5 ABY]], twenty-seven years after the Battle of Ryloth, it 
 
 ## Behind the scenes
 
+The Ryloth Ark first appeared in "[[L'Arche d'Alliance]]," an [[List of unlicensed sources|unlicensed]] roleplaying adventure in the [[Dragon Radieux 17|seventeenth issue]] of *[[Dragon Radieux]]*, published in [[September]] [[1988]]. Identified only as the Ark, the artifact is among a group of crates stolen from an Imperial warehouse in the [[Fomalhaut system]] by Rebel operatives. The Ark, contained within a small, strange cylinder of black stone, is finely chiseled and shines with a surprising dark light. Like a living being, the Ark emanates a powerful Force aura felt by all. The surface of the Ark is covered in inscriptions that are indecipherable. The stone cylinder originates from [[Al'Moab III]], leading the Rebels to travel to the [[Al'Moab system]] to investigate.[^AA-7]
+
 ![and near the Ark (as hieroglyphs) in Raiders of the Lost Ark|230](https://static.wikia.nocookie.net/starwars/images/e/e9/R2C3PO_Ark.jpg/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -55,11 +57,11 @@ In [[5 ABY - Legends|5 ABY]], twenty-seven years after the Battle of Ryloth, it 
 
 [[R2-D2 - Legends|R2-D2]] and [[C-3PO - Legends|C-3PO]] near the Ark (as hieroglyphs) in *Raiders of the Lost Ark*
 
-The Ryloth Ark first appeared in "[[Liberty on Ryloth]]," the twenty-first episode in [[The Clone Wars - Season One|season one]] of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television series. It was inspired by the real-life religious artifact known as the [Ark of the Covenant](https://en.wikipedia.org/wiki/Ark_of_the_Covenant).[^CWGuide-7] According to the [Jewish Tanakh](https://en.wikipedia.org/wiki/Tanakh) and the Bible, the Ark of the Covenant was a wooden chest plated with gold in which the stone tablets inscribed with the [Ten Commandments](https://en.wikipedia.org/wiki/Ten_Commandments) were housed.[^RA-8]
+The Ryloth Ark later appeared in "[[Liberty on Ryloth]]," the twenty-first episode in [[The Clone Wars - Season One|season one]] of the *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* television series. It was inspired by the real-life religious artifact known as the [Ark of the Covenant](https://en.wikipedia.org/wiki/Ark_of_the_Covenant).[^CWGuide-8] According to the [Jewish Tanakh](https://en.wikipedia.org/wiki/Tanakh) and the Bible, the Ark of the Covenant was a wooden chest plated with gold in which the stone tablets inscribed with the [Ten Commandments](https://en.wikipedia.org/wiki/Ten_Commandments) were housed.[^RA-9]
 
-A famed, long-lost artifact in real life, the Ark was the focus of the first [[Indiana Jones]] movie, titled *Raiders of the Lost Ark*. Since *Star Wars* creator [[George Lucas]] also produced the [[Indiana Jones (franchise)|*Indiana Jones* franchise]], the Ryloth Ark was added into *The Clone Wars* as an homage.[^SWi-9]
+A famed, long-lost artifact in real life, the Ark was the focus of the first [[Indiana Jones]] movie, titled *Raiders of the Lost Ark*. Since *Star Wars* creator [[George Lucas]] also produced the [[Indiana Jones (franchise)|*Indiana Jones* franchise]], the Ryloth Ark was added into *The Clone Wars* as an homage.[^SWi-10]
 
-In the "[[Ask Lobot]]" feature of [[Star Wars Insider 111|*Star Wars Insider* 111]], the Keeper of the [[Holocron continuity database]], [[Leland Chee]], declared that the Ark of the Covenant's presence in "Liberty on Ryloth" was just "a fun [[Easter egg (virtual)|Easter egg]] to look for" and not meant to be part of the *Star Wars* continuity.[^SWi-9] However, the artifact has been explicitly brought into [[Star Wars Legends|the Legends continuity]] by authors [[Greg Mitchell]] and [[Abel G. Peña]], who mentioned the Ryloth Ark and its numerous copies in *[[The Star Wars Spy Game - SPIN Declassified|The Star Wars Spy Game: SPIN Declassified]]*, an article written for the official [[StarWars.com]] blog.[^SPINblog-2] In Part 2 of *[[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]*, another official blog article, Peña also mentioned a work of fiction called *Piethet Brighteyes and the raiders of the Ryloth Ark*.[^Warlords-3]
+In the "[[Ask Lobot]]" feature of [[Star Wars Insider 111|*Star Wars Insider* 111]], the Keeper of the [[Holocron continuity database]], [[Leland Chee]], declared that the Ark of the Covenant's presence in "Liberty on Ryloth" was just "a fun [[Easter egg (virtual)|Easter egg]] to look for" and not meant to be part of the *Star Wars* continuity.[^SWi-10] However, the artifact has been explicitly brought into [[Star Wars Legends|the Legends continuity]] by authors [[Greg Mitchell]] and [[Abel G. Peña]], who mentioned the Ryloth Ark and its numerous copies in *[[The Star Wars Spy Game - SPIN Declassified|The Star Wars Spy Game: SPIN Declassified]]*, an article written for the official [[StarWars.com]] blog.[^SPINblog-2] In Part 2 of *[[The Imperial Warlords - Despoilers of an Empire|The Imperial Warlords: Despoilers of an Empire]]*, another official blog article, Peña also mentioned a work of fiction called *Piethet Brighteyes and the raiders of the Ryloth Ark*.[^Warlords-3]
 
 ## Appearances
 
@@ -87,9 +89,10 @@ In the "[[Ask Lobot]]" feature of [[Star Wars Insider 111|*Star Wars Insider* 11
 [^NEC-4]: *[[The New Essential Chronology]]*
 [^TLCOTJ-5]: *[[The Lost City of the Jedi]]*
 [^WWGA-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's Who - Imperial Grand Admirals|Who's Who: Imperial Grand Admirals]]" — [[Star Wars Insider 66|*Star Wars Insider* 66]]
-[^CWGuide-7]: [*The Clone Wars* Episode Guide: Liberty on Ryloth](https://web.archive.org/web/20110717065909/https://www.starwars.com/theclonewars/guide/episode021.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode021.html) is defunct)
-[^RA-8]: [Ark of the Covenant](http://jewishencyclopedia.com/articles/1777-ark-of-the-covenant) on Jewish Encyclopedia ([backup link](https://web.archive.org/web/20200601044505/http://jewishencyclopedia.com/articles/1777-ark-of-the-covenant))
-[^SWi-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Ask Lobot]]" — [[Star Wars Insider 111|*Star Wars Insider* 111]]
+[^AA-7]: "[[L'Arche d'Alliance]]" — [[Dragon Radieux 17|*Dragon Radieux* 17]]
+[^CWGuide-8]: [*The Clone Wars* Episode Guide: Liberty on Ryloth](https://web.archive.org/web/20110717065909/https://www.starwars.com/theclonewars/guide/episode021.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/theclonewars/guide/episode021.html) is defunct)
+[^RA-9]: [Ark of the Covenant](http://jewishencyclopedia.com/articles/1777-ark-of-the-covenant) on Jewish Encyclopedia ([backup link](https://web.archive.org/web/20200601044505/http://jewishencyclopedia.com/articles/1777-ark-of-the-covenant))
+[^SWi-10]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Ask Lobot]]" — [[Star Wars Insider 111|*Star Wars Insider* 111]]
 
 ## External links
 

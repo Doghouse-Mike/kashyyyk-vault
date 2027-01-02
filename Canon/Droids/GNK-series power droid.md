@@ -6,8 +6,8 @@ aliases:
   - "Gonk"
   - "Gonk droid"
 source: "https://starwars.fandom.com/wiki/GNK-series_power_droid"
-revision: 15910147
-archived: 2026-12-27
+revision: 15915959
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Alliance to Restore the Republic]]"

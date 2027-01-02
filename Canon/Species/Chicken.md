@@ -1,8 +1,8 @@
 ---
 title: "Chicken"
 source: "https://starwars.fandom.com/wiki/Chicken"
-revision: 15810679
-archived: 2026-12-02
+revision: 15919236
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Domesticated creatures]]"
@@ -53,6 +53,10 @@ tags:
 - *[[Star Wars - Galaxy's Edge - The Official Black Spire Outpost Cookbook|Star Wars: Galaxy's Edge: The Official Black Spire Outpost Cookbook]]*
 - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
 
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
+
 ## Notes and references
 
 [^Battlefront-2-1]: *[[Star Wars Battlefront II]]*
@@ -68,4 +72,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Gallina)
 
 - Related categories:
-- Hens
+- [[Category - Hens|Hens]]

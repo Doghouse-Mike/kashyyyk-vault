@@ -1,8 +1,8 @@
 ---
 title: "Luleo Primoc"
 source: "https://starwars.fandom.com/wiki/Luleo_Primoc"
-revision: 15816177
-archived: 2026-12-02
+revision: 15920021
+archived: 2027-01-02
 categories:
   - "[[Category - Actors]]"
   - "[[Category - Canon articles]]"
@@ -27,7 +27,7 @@ tags:
 > | Eye color | [[Color\|Black]][^Solo-2] |
 > | Skin color | Green[^Solo-2] |
 
-**Luleo Primoc** was a [[Musician|musician]] who performed on the *[[First Light]]* in [[10 BBY]]. The tiny [[Gallusian]] was a chart-topping singer with hits such as[^OfficialGuide-1] "[[Your Love is Gravy]]" and "[[Carve Your Name in My Heart]]"[^USWNE-3] in the [[Standard year|years]] before the [[Clone Wars]] and was also known for starring in a series of [[Holodrama|holomovies]] while wearing a dashing [[Humanoid|humanoid]] [[Exosuit|exo-suit]]. When performing aboard the *First Light*, he sang from inside a [[Repulsorlift|repulsorlift]]-fitted flask filled with formaldehyde and was paired with bestselling recording artist [[Aurodia Ventafoli]]. In the months following the Clone War an advertisement for Primoc and Ventafoli could be seen on a rotating video billboard at the [[Safa Toma Speedway]] on Safa Toma. Although past his prime, Primoc was still favored by retro-collectors and enthusiasts.[^OfficialGuide-1] At one point, Primoc also recorded his own version of the classic [[Huttese]] holiday jingle "[[Joh Blastoh]]."[^Life-Day-4]
+**Luleo Primoc** was a [[Musician|musician]] who performed on the *[[First Light]]* in [[10 BBY]]. The tiny [[Gallusian]] was a chart-topping singer with hits such as[^OfficialGuide-1] "[[Your Love is Gravy]]" and "[[Carve Your Name in My Heart]]"[^USWNE-3] in the [[Standard year|years]] before the [[Clone Wars]] and was also known for starring in a series of [[Holodrama|holomovies]] while wearing a dashing [[Humanoid|humanoid]] [[Exosuit|exo-suit]]. When performing aboard the *First Light*, he sang from inside a [[Repulsorlift|repulsorlift]]-fitted flask filled with formaldehyde and was paired with bestselling recording artist [[Aurodia Ventafoli]]. In the months following the Clone Wars, an advertisement for Primoc and Ventafoli could be seen on a rotating video billboard at the [[Safa Toma Speedway]] on Safa Toma. Although past his prime, Primoc was still favored by retro-collectors and enthusiasts.[^OfficialGuide-1] At one point, Primoc also recorded his own version of the classic [[Huttese]] holiday jingle "[[Joh Blastoh]]."[^Life-Day-4]
 
 ## Behind the scenes
 

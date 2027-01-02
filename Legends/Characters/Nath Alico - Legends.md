@@ -3,8 +3,8 @@ title: "Nath Alico/Legends"
 aliases:
   - "Nath Alico/Legends"
 source: "https://starwars.fandom.com/wiki/Nath_Alico/Legends"
-revision: 13348472
-archived: 2026-12-02
+revision: 15919915
+archived: 2027-01-02
 categories:
   - "[[Category - Agents of the Galactic Empire]]"
   - "[[Category - Alliance Intelligence members]]"

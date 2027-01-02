@@ -3,8 +3,8 @@ title: "September 1"
 aliases:
   - "Sep 1"
 source: "https://starwars.fandom.com/wiki/September_1"
-revision: 15696779
-archived: 2026-12-03
+revision: 15919767
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"

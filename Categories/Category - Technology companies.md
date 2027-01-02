@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (183)
+## Pages in this category (184)
 
 - [[AccuTronics]]
 - [[Agrierd Intergalactics]]
@@ -34,6 +34,7 @@ In other languages
 - [[Ansible Incoporated]]
 - [[Artellian Securities]]
 - [[Atlas Corp]]
+- [[Attsmun Cybernetics]]
 - [[Bakur Repulsor Corporation]]
 - [[Bansche Tech]]
 - [[Bardrin Group]]

@@ -3,8 +3,8 @@ title: "Donloor Noth"
 aliases:
   - "Donloor"
 source: "https://starwars.fandom.com/wiki/Donloor_Noth"
-revision: 15588891
-archived: 2026-12-02
+revision: 15920007
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"

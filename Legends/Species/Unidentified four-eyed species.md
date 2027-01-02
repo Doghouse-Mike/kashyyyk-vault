@@ -1,8 +1,8 @@
 ---
 title: "Unidentified four-eyed species"
 source: "https://starwars.fandom.com/wiki/Unidentified_four-eyed_species"
-revision: 15543837
-archived: 2026-12-03
+revision: 15916354
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Sentient species]]"

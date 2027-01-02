@@ -1,8 +1,8 @@
 ---
 title: "Unidentified pink pachydermoid species"
 source: "https://starwars.fandom.com/wiki/Unidentified_pink_pachydermoid_species"
-revision: 15723442
-archived: 2026-12-03
+revision: 15916202
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Elephantine sentient species]]"

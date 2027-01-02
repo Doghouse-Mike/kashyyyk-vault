@@ -3,8 +3,8 @@ title: "L'écume de l'espace"
 aliases:
   - "L'ecume de l'espace"
 source: "https://starwars.fandom.com/wiki/L'écume_de_l'espace"
-revision: 15809227
-archived: 2026-12-02
+revision: 15919787
+archived: 2027-01-02
 categories:
   - "[[Category - 1988 miscellaneous releases]]"
   - "[[Category - Casus Belli adventures]]"
@@ -45,52 +45,52 @@ The story took place between and during [[Star Wars - Episode IV A New Hope|Epis
 
 Characters
 
-| - [[Barezz (disambiguation)\|Barezz]] - [[Ershack]] - Ulgar Mataviek - Gorth Vodlam - Olias Gorben - Dinia Olsen - Simeon Simovoc - [[Anakin Skywalker - Legends\|Darth Vader]] (Mentioned only) |
+| - [[Mar Barezz]] (as Barezz) - [[Ershack]] (First mentioned) - Olias Gorben (First mentioned) - Ulgar Mataviek (First mentioned) - Dinia Olsen (First mentioned) - Simeon Simovoc (First mentioned) - [[Anakin Skywalker - Legends\|Darth Vader]] (Mentioned only) - Gorth Vodlam (First mentioned) |
 | --- |
 
 Organisms
 
-| - [[Krodyur]] - [[Orthar]] - [[Snow Siren]] |
+| - [[Conifer - Legends\|Conifer]] (Indirect mention only) - [[Dog - Legends\|Dog]] (Mentioned only) - [[Fish - Legends\|Fish]] (Mentioned only) - [[Grass - Legends\|Grass]] - [[Insect - Legends\|Insect]]   - Cockroach (First mentioned) - [[Krodyur]] (First mentioned) - [[Lizard - Legends\|Lizard]]   - [[Snow lizard - Legends\|Snow lizard]]     - [[Orthar]] (First appearance) (First pictured) - [[Octopus - Legends\|Octopus]] (Mentioned only)   - Forest octopus (First mentioned) - [[Snake - Legends\|Snake]] (Mentioned only) - Snow siren (First mentioned) - Tiger-serpent (First mentioned) - [[Vine - Legends\|Vine]] |
 | --- |
 
 Droid models
 
-| - [[Assassin droid - Legends\|Assassin droid]] |
+| - [[Assassin droid - Legends\|Assassin droid]] - [[Astromech droid - Legends\|Astromech droid]]   - [[R-series - Legends\|R-series]]     - [[R2-series astromech droid - Legends\|R2-series astromech droid]] |
 | --- |
 
 Events
 
-| - [[Battle of Yavin - Legends\|Battle of Yavin]] (Mentioned only) - [[Battle of Abelard]] (Mentioned only) |
+| - [[Galactic Civil War - Legends\|Galactic Civil War]]   - [[Battle of Abelard]] (First mentioned)   - [[Battle of Yavin - Legends\|Battle of Yavin]] (Mentioned as Battle of the Death Star)   - [[Destruction of Alderaan - Legends\|Destruction of Alderaan]] (Mentioned only)   - Search for the *Solemnis* (First appearance) (First pictured) |
 | --- |
 
 Locations
 
-| - [[Alderaan - Legends\|Alderaan]] (Mentioned only) - [[Aldorus system]]   - [[Aldorus]]   - [[Aldorus IV]]     - [[Dromal]]   - [[Aldorus VI]] - [[Kubilaï system]]   - [[Ristal]] - [[Abelard system]] (Mentioned only)   - [[Abelard]] (Mentioned only) - [[Hoth - Legends\|Hoth]] - [[Ordali system]]   - [[Shingra]]     - Kommba - [[Dantooine - Legends\|Dantooine]] (Mentioned only) - [[Tabor V]]   - [[Karthren]]     - *Steel Cerberus*   - Dead Triangle - [[Chryselia]] (Mentioned only) - Bralia University |
+| - [[Abelard system]] (First mentioned)   - [[Abelard]] (First mentioned)     - Abelard Imperial base (First mentioned) - [[Alderaan - Legends\|Alderaan]] (Mentioned only) - [[Aldorus system]] (First mentioned)   - [[Aldorus]] (First mentioned)   - [[Aldorus IV]] (First mentioned)     - [[Dromal]] (First mentioned)       - Dropout Bar (First mentioned)   - [[Aldorus VI]] (First mentioned) - Bralia University (First mentioned)   - Repulsor technology department (First mentioned) - [[Chryselia]] (First mentioned) - [[Dantooine - Legends\|Dantooine]] (Mentioned only) - [[Hoth system - Legends\|Hoth system]] (Mentioned only)   - [[Hoth - Legends\|Hoth]] (Mentioned only)     - [[Echo Base - Legends\|Echo Base]] (Indirect mention only) - [[Kubilaï system]] (First mentioned)   - [[Ristal]] (First mentioned) - [[Ordali system]] (First appearance) (First pictured)   - [[Shingra]] (First mentioned)     - Komba (First mentioned) - [[Tabor system]] (First appearance)   - [[Tabor V]] (First appearance) (First pictured)     - Dead Triangle (First appearance) (First pictured)       - Xyrass village (First appearance) (First pictured)     - [[Karthren]] (First mentioned) (First pictured)       - Steel Cerberus (First mentioned) |
 | --- |
 
 Organizations and titles
 
-| - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Stormtrooper - Legends\|Stormtrooper]]   - [[Imperial Security Bureau - Legends\|Imperial Security Bureau]]   - [[Imperial Office of Customs - Legends\|Imperial Customs]] - [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]] - [[INFRAC]] - [[Snake's Guild]] |
+| - [[Alliance to Restore the Republic - Legends\|Alliance to Restore the Republic]]   - [[Alliance Special Forces - Legends\|Rebel commando]] (Mentioned only) - [[Bounty hunter - Legends\|Bounty hunter]] - [[Captain - Legends\|Captain]] (Mentioned only) - [[Colonel - Legends\|Colonel]] - [[Commander - Legends\|Commander]] - [[Commando - Legends\|Commando]] (Mentioned only) - [[Darth - Legends\|Darth]] (Mentioned only) - [[Galactic Empire - Legends\|Galactic Empire]]   - [[Imperial Navy - Legends\|Imperial Navy]]     - [[Imperial Academy - Legends\|Imperial Academy]] (as Imperial Naval Academy)   - [[Imperial Office of Customs - Legends\|Imperial Office of Customs]]   - [[Imperial Security Bureau - Legends\|Imperial Security Bureau]] (as Imperial Surveillance Bureau)   - [[Stormtrooper - Legends\|Stormtrooper]] - [[Garrison - Legends\|Garrison]] (Mentioned only) - [[Gunner - Legends\|Gunner]] - [[INFRAC]] (First mentioned) - [[Law enforcement agency - Legends\|Law enforcement agency]] (Mentioned only) - [[Lieutenant - Legends\|Lieutenant]] (Mentioned only) - [[Merchant - Legends\|Merchant]] - [[Miner - Legends\|Miner]] - [[Navigator - Legends\|Navigator]] - [[Pilot - Legends\|Pilot]] - [[Pirate - Legends\|Pirate]] - [[Privateer - Legends\|Privateer]] - [[Prospector - Legends\|Prospector]] - [[Prostitute - Legends\|Prostitute]] - [[Snake's Guild]] (First mentioned) - [[Soldier - Legends\|Soldier]] - Tabor V planetary government (First mentioned) - [[Technician - Legends\|Technician]] - [[Thief - Legends\|Thief]] |
 | --- |
 
 Sentient species
 
-| - [[Xyrass]] |
+| - [[Human - Legends\|Human]] - [[Mon Calamari - Legends\|Mon Calamari]] (Mentioned only) - Taborian (First mentioned) - [[Xyrass]] |
 | --- |
 
 Vehicles and vessels
 
-| - *Daris Calimanium* - *[[Solemnis]]* - [[Imperial Customs Frigate]] - [[Starfighter]]   - [[TIE - ln space superiority starfighter - Legends\|TIE/ln space superiority starfighter]] |
+| - Antigrav barge (First mentioned) - [[Death Star - Legends\|Death Star]] (Mentioned only)   - [[DS-1 Orbital Battle Station - Legends\|DS-1 Orbital Battle Station]] (Mentioned only) - [[Speeder - Legends\|Speeder]]   - [[Snowspeeder - Legends\|Snowspeeder]] (as snow speeder) - [[Starship - Legends\|Starship]]   - [[Capital ship - Legends\|Capital ship]]     - [[Frigate - Legends\|Frigate]]       - [[Imperial Customs Frigate]]   - [[Starfighter]]     - [[TIE series - Legends\|TIE series]]       - [[TIE - ln space superiority starfighter - Legends\|TIE/ln space superiority starfighter]]   - [[Transport - Legends\|Transport]]     - [[Escape pod - Legends\|Escape pod]]     - [[Freighter - Legends\|Freighter]]       - *Daris Calimanium* (First mentioned)       - *[[Solemnis]]* (First appearance) (First pictured)     - Mon Calamari transport (First mentioned)       - *Mataviek Raider* (First mentioned)     - [[Yacht - Legends\|Yacht]]       - [[Luxury yacht - Legends\|Luxury yacht]] |
 | --- |
 
 Weapons and technology
 
-| - [[Proton torpedo - Legends\|Proton torpedo]] - [[Blaster - Legends\|Blaster]] |
+| - [[Airlock - Legends\|Airlock]] - [[Antigrav - Legends\|Antigrav]]   - [[Repulsorlift - Legends\|Repulsorlift]] - [[Armor - Legends\|Armor]]   - [[Helmet - Legends\|Helmet]]     - [[Darth Vader's armor - Legends\|Darth Vader's helmet]] (Mentioned only) - [[Arrow - Legends\|Arrow]] - [[Blaster - Legends\|Blaster]]   - [[Blaster cannon - Legends\|Blaster cannon]] - [[Bomb - Legends\|Bomb]]   - [[Time bomb]] - [[Bow - Legends\|Bow]] - [[Breath mask - Legends\|Breath mask]] (as respirator) - [[Club - Legends\|Club]] - [[Comlink - Legends\|Comlink]] (as communicator) - [[Computer - Legends\|Computer]]   - [[Navigation computer - Legends\|Navigation computer]] (as navcomputer) - [[Directional landing beacon]] (First identified as automatic beacon) - [[Droid - Legends\|Droid]] - [[Grenade - Legends\|Grenade]]   - [[Gas grenade - Legends\|Gas grenade]] - [[Hologram - Legends\|Hologram]] - [[Holoprojector - Legends\|Holoprojector]] (as holographic projector) - [[Homing beacon - Legends\|Homing beacon]] (as electronic tracking device) - [[Hyperdrive - Legends\|Hyperdrive]] - [[Knife - Legends\|Knife]]   - [[Dagger - Legends\|Dagger]] (Mentioned only) - [[Laser - Legends\|Laser]] - [[Medpac - Legends\|Medpac]] (Mentioned only) - [[Mine - Legends\|Mine]] - [[Plasteel - Legends\|Plasteel]] - Powder rifle (First mentioned) - [[Proton torpedo - Legends\|Proton torpedo]] - [[Subspace transceiver\|Radio]] - [[Turret - Legends\|Turret]]   - [[Laser turret - Legends\|Laser turret]] - [[Vibroblade - Legends\|Vibroblade]] (as vibro-blade) |
 | --- |
 
 Miscellanea
 
-| - [[Colonel - Legends\|Colonel]] - [[Ytterbium]] - [[Ore - Legends\|Ore]]   - [[Uranium - Legends\|Uranium]] - [[Pirate - Legends\|Pirates]] - [[Slavery - Legends\|Slavery]] |
+| - [[Asteroid - Legends\|Asteroid]] - [[Atmosphere - Legends\|Atmosphere]] - [[Bounty - Legends\|Bounty]] (Mentioned only) - [[Brothel - Legends\|Brothel]] - [[Cabaret - Legends\|Cabaret]] - [[Cantina - Legends\|Cantina]] (as bar, inn) - [[Casino - Legends\|Casino]] (as gambling den) - [[City - Legends\|City]]   - [[Capital - Legends\|Capital]] - [[Cockpit - Legends\|Cockpit]] - [[Death - Legends\|Death]] - [[Diet - Legends\|Diet]] - [[The Force - Legends\|The Force]] (Mentioned only) - [[Forest - Legends\|Forest]] - [[Galactic Credit Standard - Legends\|Galactic Credit Standard]] (as credits) - [[Gambling - Legends\|Gambling]] - [[Gemstone - Legends\|Gemstone]] - [[Gravity - Legends\|Gravity]] - [[Hangar - Legends\|Hangar]] - [[Hotel - Legends\|Hotel]] - [[Hyperspace - Legends\|Hyperspace]] - [[Jungle - Legends\|Jungle]] - [[Kilometer - Legends\|Kilometer]] - [[Language - Legends\|Language]]   - [[Galactic Basic Standard - Legends\|Galactic Basic Standard]] - [[Limb - Legends\|Limb]] - [[Metal - Legends\|Metal]] - [[Meter - Legends\|Meter]] - [[Mining - Legends\|Mining]] (Mentioned only) - [[Mountain - Legends\|Mountain]] - [[Ore - Legends\|Ore]] (Mentioned only)   - [[Iron - Legends\|Iron]] (Mentioned only)   - [[Tin - Legends\|Tin]] (Mentioned only)   - [[Uranium - Legends\|Uranium]] (Mentioned only) - [[Oxygen - Legends\|Oxygen]] - [[Planet - Legends\|Planet]]   - [[Gas giant - Legends\|Gas giant]] - [[Sabacc - Legends\|Sabacc]] (Mentioned only) - [[Sector - Legends\|Sector]] - [[Slavery - Legends\|Slavery]] - [[Spaceport - Legends\|Spaceport]] - Special Vintage (First mentioned) - [[Species - Legends\|Species]]   - [[Alien - Legends\|Alien]] - [[Standard day - Legends\|Standard day]] - [[Standard month - Legends\|Standard month]] - [[Standard week - Legends\|Standard week]] - [[Standard year - Legends\|Standard year]] - [[Star - Legends\|Star]] - [[Star system - Legends\|Star system]] - [[Steel - Legends\|Steel]] (Mentioned only) - [[Stone - Legends\|Stone]] - Supreme Being (Mentioned only) - [[Swamp - Legends\|Swamp]] - [[Temperature - Legends\|Temperature]] - [[Torture - Legends\|Torture]] (Mentioned only) - [[University - Legends\|University]] (Mentioned only) - [[Volcano - Legends\|Volcano]] (Mentioned only) - [[Ytterbium]] |
 | --- |
 
 ## Notes and references

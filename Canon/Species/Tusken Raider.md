@@ -9,8 +9,8 @@ aliases:
   - "Tusken Shaman"
   - "Tuskens"
 source: "https://starwars.fandom.com/wiki/Tusken_Raider"
-revision: 15901065
-archived: 2026-12-21
+revision: 15915473
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -143,7 +143,7 @@ In [[22 BBY]], a month before the [[First Battle of Geonosis]], Sand People atta
 
 Tusken Raiders destroy Ezra's ship.
 
-In [[2 BBY]],[^Twin-Suns-date-27] while searching for [[Jedi Master]] [[Obi-Wan Kenobi]] on Tatooine, Padawan [[Ezra Bridger]] and [[C1-10P]] were ambushed by a group of Tusken Raiders, who succeeded in destroying their [[RZ-1T trainer]] with their cycler rifles before being killed by the former [[Sith apprentice]] [[Maul]].[^Twin-Suns-28]
+In [[2 BBY]],[^Twin-Suns-date-27] while searching for [[Jedi Master]] [[Obi-Wan Kenobi]] on Tatooine, Padawan [[Ezra Bridger]] and [[C1-10P]] were ambushed by a group of Tusken Raiders, who succeeded in destroying their [[RZ-1T A-wing|RZ-1T trainer]] with their cycler rifles before being killed by the former [[Sith apprentice]] [[Maul]].[^Twin-Suns-28]
 
 Around two years later,[^Twin-Suns-date-27] a young female Tusken Raider named [[Reirin]] who dreamed of proving herself to her people was active. She chafed at her clan's restrictions on women fighting, even though she was one of the best fighters in her clan. Eventually, Reirin left, having been hired by a trader in Mos Eisley to recover an item from a tribe of Jawas, in exchange for passage off Tatooine. She used the distraction of R5-D4's malfunction, after being purchased by Owen Lars and Luke Skywalker, to sneak aboard the sandcrawler.[^Reirin-29]
 
@@ -173,7 +173,7 @@ The [[Alliance to Restore the Republic|Rebel Alliance]] [[Agent|agent]] [[Gita]]
 
 Members of the clan that captured Boba Fett.
 
-Following Commander Skywalker's [[Rescue of Han Solo|rescue]] of Captain [[Han Solo]] from [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]], a [[Unidentified Tusken Raider tribe|tribe]] of Tusken Raiders captured bounty hunter Boba Fett. They also captured a [[Unidentified Rodian prisoner|Rodian]]. When Fett attempted to escape, he was defeated by one of the raiders, though he began to earn their respect upon defeating a [[Sand beast|sand beast]].[^Stranger-in-a-Strange-Land-36] A [[Tusken warrior|warrior]] instructed Fett how to fight with a Gaderffii stick, and Fett taught members of the tribe how to use [[Speeder bike|speeder bikes]]. Eventually, after leading the tribe into a [[Raid on a Pyke repulsortrain|victory]] against an interloping [[Pyke Syndicate]] [[Tatooine repulsor train|repulsortrain]] that had attacked the tribe on multiple occasions, Fett was inducted into the tribe. The Tuskens used a [[Horned gekko|gekko]] that crawled inside Fett's body, giving him a vision and making him walk in the desert, until he came across a [[Wortwood tree|Wortwood]] [[Tree|tree]], from which he broke a [[Wood|branch]] to forge his own gaderffii stick in a [[Gaderffii stick workshop]].[^Tribes-of-Tatooine-37] However, the tribe was [[Massacre of a Tusken Raider tribe|massacred]] some time later,[^Chapter-3-38] by the Pyke Syndicate, who painted the symbol of a speeder bike gang known as the [[Kintan Striders Gang|Kintan Striders]] to put the blame on them.[^Chapter-7-39]
+Following Commander Skywalker's [[Rescue of Han Solo|rescue]] of Captain [[Han Solo]] from [[Jabba Desilijic Tiure|Jabba]] the [[Hutt]], a [[Unidentified Tusken Raider tribe|tribe]] of Tusken Raiders captured bounty hunter Boba Fett. They also captured a [[Unidentified Rodian prisoner|Rodian]]. When Fett attempted to escape, he was defeated by one of the raiders, though he began to earn their respect upon defeating a [[Sand beast|sand beast]].[^Stranger-in-a-Strange-Land-36] A [[Tusken warrior|warrior]] instructed Fett how to fight with a Gaderffii stick, and Fett taught members of the tribe how to use [[Speeder bike|speeder bikes]]. Eventually, after leading the tribe into a [[Raid on a Pyke repulsortrain|victory]] against an interloping [[Pyke Syndicate]] [[Tatooine repulsor train|repulsortrain]] that had attacked the tribe on multiple occasions, Fett was inducted into the tribe. The Tuskens used a [[Horned gekko|gekko]] that crawled inside Fett's body, giving him a vision and making him walk in the desert, until he came across a [[Wortwood tree|Wortwood]] [[Tree|tree]], from which he broke a [[Wood|branch]] to forge his own gaderffii stick in a [[Gaderffii stick workshop]].[^Tribes-of-Tatooine-37] However, the tribe was [[Tusken massacre|massacred]] some time later,[^Chapter-3-38] by the Pyke Syndicate, who painted the symbol of a speeder bike gang known as the [[Kintan Striders Gang|Kintan Striders]] to put the blame on them.[^Chapter-7-39]
 
 Prior to the [[Battle of Jakku]], the [[Sheriff]] of Freetown, Cobb Vanth, struck a deal with local Tusken Raiders to protect his settlement from criminal elements. Like Vanth's community, the Tuskens despised criminals particularly slavers. When the [[Red Key Raiders]] under [[Crime lord|crime lord]] [[Lorgan Movellan]] [[Skirmish in Freetown|captured]] Freetown, the Tusken tribe ambushed the criminals and liberated the town.[^Empire-s-End-19]
 

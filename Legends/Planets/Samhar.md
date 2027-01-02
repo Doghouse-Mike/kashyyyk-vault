@@ -1,8 +1,8 @@
 ---
 title: "Samhar"
 source: "https://starwars.fandom.com/wiki/Samhar"
-revision: 15103423
-archived: 2026-12-02
+revision: 15919517
+archived: 2027-01-02
 categories:
   - "[[Category - Arboreal planets]]"
   - "[[Category - Grumani sector locations]]"

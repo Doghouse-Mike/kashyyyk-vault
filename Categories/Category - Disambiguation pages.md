@@ -28,7 +28,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (5,499)
+## Pages in this category (5,507)
 
 - [['The Loop' (disambiguation)|"The Loop" (disambiguation)]]
 - [[1138 (disambiguation)]]
@@ -1031,4 +1031,4 @@ In other languages
 - [[Corvis (disambiguation)]]
 - [[Corvus (disambiguation)]]
 
-*…and 4,499 more — see this note's backlinks.*
+*…and 4,507 more — see this note's backlinks.*

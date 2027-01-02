@@ -3,8 +3,8 @@ title: "Dagger of Mortis"
 aliases:
   - "Mortis Dagger"
 source: "https://starwars.fandom.com/wiki/Dagger_of_Mortis"
-revision: 15706888
-archived: 2026-12-02
+revision: 15915570
+archived: 2027-01-02
 categories:
   - "[[Category - Antique weaponry]]"
   - "[[Category - Canon articles]]"
@@ -98,4 +98,5 @@ The Son, however, was able to take the dagger from the Jedi, killing Skywalker's
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Daga_de_Mortis)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98%E1%83%A1%E1%83%98%E1%83%A1_%E1%83%AE%E1%83%90%E1%83%9C%E1%83%AF%E1%83%90%E1%83%9A%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Sztylet_z_Mortis)

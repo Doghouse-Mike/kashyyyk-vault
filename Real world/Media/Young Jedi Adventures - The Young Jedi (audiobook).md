@@ -3,8 +3,8 @@ title: "Young Jedi Adventures: The Young Jedi (audiobook)"
 aliases:
   - "Young Jedi Adventures: The Young Jedi (audiobook)"
 source: "https://starwars.fandom.com/wiki/Young_Jedi_Adventures:_The_Young_Jedi_(audiobook)"
-revision: 15876184
-archived: 2026-12-03
+revision: 15919777
+archived: 2027-01-02
 categories:
   - "[[Category - 2026 releases]]"
   - "[[Category - Canon media]]"

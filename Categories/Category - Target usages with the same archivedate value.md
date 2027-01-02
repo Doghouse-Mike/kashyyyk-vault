@@ -3,12 +3,12 @@ title: "Category:Target usages with the same archivedate value"
 aliases:
   - "Category:Target usages with the same archivedate value"
 source: "https://starwars.fandom.com/wiki/Category:Target_usages_with_the_same_archivedate_value"
-revision: 15913501
-archived: 2026-12-31
+revision: 15914993
+archived: 2027-01-02
 categories:
-  - "[[Category - ArchiveAccess tracking categories]]"
+  - "[[Category - ArchiveAccess tracking categories - Empty]]"
   - "[[Category - Hidden categories]]"
-  - "[[Category - Same archivedate usages]]"
+  - "[[Category - Same archivedate usages - Empty]]"
   - "[[Category - Target archive usages]]"
 tags:
   - fandom/starwars

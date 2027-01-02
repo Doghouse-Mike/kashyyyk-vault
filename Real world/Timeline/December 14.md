@@ -3,8 +3,8 @@ title: "December 14"
 aliases:
   - "Dec 14"
 source: "https://starwars.fandom.com/wiki/December_14"
-revision: 15696801
-archived: 2026-12-02
+revision: 15915521
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -29,6 +29,7 @@ tags:
 - [[2021]] – *[[Star Wars - Doctor Aphra Vol. 3 — War of the Bounty Hunters|Star Wars: Doctor Aphra Vol. 3 — War of the Bounty Hunters]]* published.
 - 2021 – *[[Star Wars - Attack of the Clones Graphic Novel Adaptation|Star Wars: Attack of the Clones Graphic Novel Adaptation]]* published.
 - 2021 – [[Star Wars Insider 207|*Star Wars Insider* 207]] published.
+- 2021 – [[Star Wars - Das offizielle Magazin 104|*Star Wars - Das offizielle Magazin* 104]] published.[^DOM104-2]
 - [[2022]] – [[Bounty Hunters 29|*Bounty Hunters* 29]] published.
 - 2022 – [[The Mandalorian 6|*The Mandalorian* (2022) 6]] published.
 - [[2023]] – *[[Disney 100 - A Century of Dreams|Disney 100: A Century of Dreams]]* airs on ABC.
@@ -36,6 +37,7 @@ tags:
 ## Notes and references
 
 [^Debbie-Lee-Carrington-1]: *[[This Week! in Star Wars]]* [Exciting Lucasfilm Announcements, A New Story From The High Republic, and More!](https://www.youtube.com/watch?v=VSRBvBhqGVY) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201217202150/https://www.youtube.com/watch?v=VSRBvBhqGVY))
+[^DOM104-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 104](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-104-ydoswm00421) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220808221738/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-104-ydoswm00421))
 
 ## External links
 

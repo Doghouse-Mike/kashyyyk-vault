@@ -3,8 +3,8 @@ title: "Veo Holden"
 aliases:
   - "Holden"
 source: "https://starwars.fandom.com/wiki/Veo_Holden"
-revision: 15913026
-archived: 2026-12-31
+revision: 15914581
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -85,7 +85,7 @@ Veo Holden was created for the [[2024]] [[Disney+]] live-action series *[[Star W
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Holden)
-- [français](https://starwars.fandom.com/fr/wiki/Holden)
+- [français](https://starwars.fandom.com/fr/wiki/Veo_Holden)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%95%E1%83%94%E1%83%9D_%E1%83%B0%E1%83%9D%E1%83%9A%E1%83%93%E1%83%94%E1%83%9C%E1%83%98)
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Veo_Holden)
 - [polski](https://www.ossus.pl/biblioteka/Holden)

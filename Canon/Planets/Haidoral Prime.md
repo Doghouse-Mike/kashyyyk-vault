@@ -1,8 +1,8 @@
 ---
 title: "Haidoral Prime"
 source: "https://starwars.fandom.com/wiki/Haidoral_Prime"
-revision: 15897367
-archived: 2026-12-21
+revision: 15919248
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire planets]]"

@@ -4,8 +4,8 @@ aliases:
   - "DTS-series Dismantler Droid"
   - "Dismantler droid"
 source: "https://starwars.fandom.com/wiki/DTS-series_dismantler_droid"
-revision: 15707959
-archived: 2026-12-02
+revision: 15915853
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Demolition droid models]]"

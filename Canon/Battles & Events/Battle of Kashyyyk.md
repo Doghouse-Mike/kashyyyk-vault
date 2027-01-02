@@ -4,8 +4,8 @@ aliases:
   - "Battle of Kachirho"
   - "Droid attack on the Wookiees"
 source: "https://starwars.fandom.com/wiki/Battle_of_Kashyyyk"
-revision: 15900011
-archived: 2026-12-21
+revision: 15915512
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 19 BBY]]"
   - "[[Category - Battles of Kashyyyk]]"
@@ -245,5 +245,6 @@ The battle first appeared in [[Star Wars - Episode III Revenge of the Sith|*Star
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Batalla_de_Kashyyyk)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%90%E1%83%A8%E1%83%98%E1%83%98%E1%83%98%E1%83%99%E1%83%98%E1%83%A1_%E1%83%91%E1%83%A0%E1%83%AB%E1%83%9D%E1%83%9A%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AD%E3%83%A3%E3%83%83%E3%82%B7%E3%83%BC%E3%82%AF%E3%81%AE%E6%88%A6%E3%81%84)
 - [Türkçe](https://starwarsturkiye.com/wiki/Kashyyyk_Sava%C5%9F%C4%B1)

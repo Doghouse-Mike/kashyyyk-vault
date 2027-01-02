@@ -4,8 +4,8 @@ aliases:
   - "Captain Peavey"
   - "Peavey"
 source: "https://starwars.fandom.com/wiki/Edrison_Peavey"
-revision: 15525200
-archived: 2026-12-02
+revision: 15914952
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -140,6 +140,8 @@ Edrison Peavey was portrayed by [[Adrian Edmondson]] in the [[2017]] film [[Star
    "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 220|*Star Wars Insider* 220]]
 - *[[Star Wars - The Rise and Fall of the Galactic Empire|Star Wars: The Rise and Fall of the Galactic Empire]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #150: Captain Peavey
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #150: Captain Peavey
 - [Captain Peavey](https://www.starwars.com/databank/captain-peavey) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220221053231/https://www.starwars.com/databank/captain-peavey))
 
 ## Notes and references

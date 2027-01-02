@@ -1,8 +1,8 @@
 ---
 title: "Corrupter (Imperial-class)"
 source: "https://starwars.fandom.com/wiki/Corrupter_(Imperial-class)"
-revision: 15733407
-archived: 2026-12-02
+revision: 15915801
+archived: 2027-01-02
 categories:
   - "[[Category - Flagships]]"
   - "[[Category - Imperial II-class Star Destroyers]]"

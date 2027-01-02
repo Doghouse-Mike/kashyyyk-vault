@@ -30,7 +30,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7,941)
+## Pages in this category (7,952)
 
 - [['Backdraft'|"Backdraft"]]
 - [['Deathfire'|"Deathfire"]]
@@ -939,6 +939,7 @@ In other languages
 - [[Brel Ti Vorne]]
 - [[Bren]]
 - [[Bren Derlin]]
+- [[Bren Derlin - Legends|Bren Derlin/Legends]]
 - [[Brencoyle]]
 - [[Brendol Hux]]
 - [[Brendrak]]
@@ -1031,6 +1032,5 @@ In other languages
 - [[Buzz]]
 - [[Buzz - Legends|Buzz/Legends]]
 - [[By't Distombe]]
-- [[Byph]]
 
-*…and 6,941 more — see this note's backlinks.*
+*…and 6,952 more — see this note's backlinks.*

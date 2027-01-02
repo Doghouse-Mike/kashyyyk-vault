@@ -1,8 +1,8 @@
 ---
 title: "Shawn Lee"
 source: "https://starwars.fandom.com/wiki/Shawn_Lee"
-revision: 14436661
-archived: 2026-12-03
+revision: 15914572
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book letterers]]"
 kind: "People"
@@ -18,3 +18,7 @@ tags:
 - *[[Star Wars Adventures - Ghosts of Vader's Castle 3|Star Wars Adventures: Ghosts of Vader's Castle 3]]*
 - *[[Star Wars Adventures - Ghosts of Vader's Castle 4|Star Wars Adventures: Ghosts of Vader's Castle 4]]*
 - *[[Star Wars Adventures - Ghosts of Vader's Castle 5|Star Wars Adventures: Ghosts of Vader's Castle 5]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Shawn_Lee)

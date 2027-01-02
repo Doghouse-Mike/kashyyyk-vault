@@ -1,10 +1,11 @@
 ---
 title: "Carver's squad"
 source: "https://starwars.fandom.com/wiki/Carver's_squad"
-revision: 15533173
-archived: 2026-12-02
+revision: 15914817
+archived: 2027-01-02
 categories:
   - "[[Category - 61st Mobile Infantry personnel]]"
+  - "[[Category - Alliance to Restore the Republic squads]]"
   - "[[Category - Canon articles]]"
   - "[[Category - Military units]]"
 affiliation:

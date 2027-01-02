@@ -1,8 +1,8 @@
 ---
 title: "Mission to Bracca"
 source: "https://starwars.fandom.com/wiki/Mission_to_Bracca"
-revision: 15045002
-archived: 2026-12-02
+revision: 15919225
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 34 ABY]]"
   - "[[Category - Battles of Bracca]]"
@@ -113,3 +113,4 @@ The mission to Bracca was first seen in *[[Resistance Reborn]]*. In the text, it
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Misi%C3%B3n_a_Bracca)
+- [polski](https://www.ossus.pl/biblioteka/Misja_na_Bracce)

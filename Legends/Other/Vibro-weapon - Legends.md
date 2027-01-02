@@ -5,8 +5,8 @@ aliases:
   - "Vibroweapon"
   - "Vibroweapons"
 source: "https://starwars.fandom.com/wiki/Vibro-weapon/Legends"
-revision: 15914013
-archived: 2026-12-31
+revision: 15918231
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Melee weaponry]]"

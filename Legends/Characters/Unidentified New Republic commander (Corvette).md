@@ -1,8 +1,8 @@
 ---
 title: "Unidentified New Republic commander (Corvette)"
 source: "https://starwars.fandom.com/wiki/Unidentified_New_Republic_commander_(Corvette)"
-revision: 15914153
-archived: 2026-12-31
+revision: 15919819
+archived: 2027-01-02
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -33,7 +33,7 @@ tags:
 > ―Mara Jade, to the commander's body
 >
 
-A [[Color - Legends|brown-haired]], light skinned [[Human - Legends|Human]] was a [[New Republic Defense Fleet - Legends|New Republic navy]] **commander** who oversaw a [[Unidentified Corellian corvette (Jedi holocron)|Corellian corvette]]. Like other [[New Republic - Legends|New Republic]] [[Officer - Legends|officers]], they wore a [[Clothing - Legends|uniform]] that consisted of white cap, a tan jacket, which displayed a small square [[Rebel command insignia - Legends|command insignia]] with five red pips, a black belt, white pants, and black boots.[^MOTS-2] In [[10 ABY - Legends|10 ABY]],[^MotSDate-1] the [[Commander - Legends|commander's]] [[Corvette - Legends|corvette]] transported a [[Jedi holocron - Legends|Jedi holocron]] with assistance from the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] and her commanding [[Unidentified New Republic commander|officer]]. While in dangerous space, the [[Lumini pirates - Legends|Lumini pirates]] [[Seizure of the Jedi holocron|attacked]] and boarded their [[CR90 corvette - Legends|starship]]. The invading [[Pirate - Legends|pirates]] [[Death - Legends|killed]] them, but Jade, who found their body, used their emergency code key to access the corvette's various stations. While the pirates stole the commander's cargo, Jade later retrieved the stolen [[Kaerobani's holocron|holocron]] from the [[Kaerobani's base|pirates' base]] and returned the artifact to the New Republic, completing the commander's mission.[^MOTS-2]
+A [[Color - Legends|brown]]-[[Hair - Legends|haired]], light skinned [[Human - Legends|Human]] was a [[New Republic Defense Fleet - Legends|New Republic navy]] **commander** who oversaw a [[Unidentified Corellian corvette (Jedi holocron)|Corellian corvette]]. Like other [[New Republic - Legends|New Republic]] [[Officer - Legends|officers]], they wore a [[Clothing - Legends|uniform]] that consisted of white cap, a tan jacket, which displayed a small square [[Rebel command insignia - Legends|command insignia]] with five red pips, a black [[Belt - Legends|belt]], white pants, and black [[Boot - Legends|boots]].[^MOTS-2] In [[10 ABY - Legends|10 ABY]],[^MotSDate-1] the [[Commander - Legends|commander's]] [[Corvette - Legends|corvette]] transported a [[Jedi holocron - Legends|Jedi holocron]] with assistance from the [[Jedi - Legends|Jedi]] [[Mara Jade Skywalker|Mara Jade]] and her commanding [[Unidentified New Republic commander|officer]]. While in dangerous space, the [[Lumini pirates - Legends|Lumini pirates]] [[Seizure of the Jedi holocron|attacked]] and boarded their [[CR90 corvette - Legends|starship]]. The invading [[Pirate - Legends|pirates]] [[Death - Legends|killed]] them, but Jade, who found their body, used their emergency code key to access the corvette's various stations. While the pirates stole the commander's cargo, Jade later retrieved the stolen [[Kaerobani's holocron|holocron]] from the [[Kaerobani's base|pirates' base]] and returned the artifact to the New Republic, completing the commander's mission.[^MOTS-2]
 
 ## Behind the scenes
 

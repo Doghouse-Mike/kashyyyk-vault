@@ -1,14 +1,13 @@
 ---
 title: "Debnoli"
 source: "https://starwars.fandom.com/wiki/Debnoli"
-revision: 15911772
-archived: 2026-12-29
+revision: 15919993
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
   - "[[Category - Males]]"
-  - "[[Category - Sharpshooters and snipers]]"
   - "[[Category - Smugglers]]"
   - "[[Category - Tatooinians]]"
 skin_color:

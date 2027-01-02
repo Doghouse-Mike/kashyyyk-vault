@@ -3,8 +3,8 @@ title: "Nar Haaska system/Legends"
 aliases:
   - "Nar Haaska system/Legends"
 source: "https://starwars.fandom.com/wiki/Nar_Haaska_system/Legends"
-revision: 15139057
-archived: 2026-12-02
+revision: 15920036
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square T-11]]"

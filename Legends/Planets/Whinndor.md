@@ -1,8 +1,8 @@
 ---
 title: "Whinndor"
 source: "https://starwars.fandom.com/wiki/Whinndor"
-revision: 15103469
-archived: 2026-12-02
+revision: 15919490
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Nautolan (Nakano Lash)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Nautolan_(Nakano_Lash)"
-revision: 15821646
-archived: 2026-12-03
+revision: 15916700
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -24,7 +24,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Glee Anselm]][^Bounty-Hunters-5-1] |
-> | Died | By c. [[10 BBY]], Glee Anselm[^Date-note-2] |
+> | Died | By c. [[33 BBY]], Glee Anselm[^Date-2] |
 > | **Descriptive information** | |
 > | Species | [[Nautolan]][^Bounty-Hunters-5-1] |
 > | Eye color | [[Color\|Black]][^Bounty-Hunters-5-1] |
@@ -52,7 +52,7 @@ The Nautolan first appeared as a depiction on a grave in [[Bounty Hunters 2|*Bou
 ## Notes and references
 
 [^Bounty-Hunters-5-1]: [[Bounty Hunters 5|*Bounty Hunters* 5]]
-[^Date-note-2]: [[Bounty Hunters 5|*Bounty Hunters* 5]] establishes that the [[Nautolan]] [[Death|died]] on [[Glee Anselm]] before the [[Mission to Corellia (Nakano Lash's crew)|skirmish on Corellia]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to around [[10 BBY]].
+[^Date-2]: [[Jango Fett 3|*Jango Fett* 3]] establishes that the [[Nautolan]] [[Death|died]] on [[Glee Anselm]] before the [[Heist of the Hope of Glee Anselm|heist of the Hope of Glee Anselm]]. Since writer [[Ethan Sacks]] confirmed the [[Star Wars - Jango Fett (comic series)|*Star Wars: Jango Fett*]] [[Star Wars comic books|comic series]] takes place around [[33 BBY]], per here, the Nautolan must have die by around that [[Standard year|year]].
 [^Bounty-Hunters-2-3]: [[Bounty Hunters 2|*Bounty Hunters* 2]]
 [^Marvel-4]: [Star Wars: Bounty Hunters (2020) #2](https://www.marvel.com/comics/issue/80120/star_wars_bounty_hunters_2020_2) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200326233739/https://www.marvel.com/comics/issue/80120/star_wars_bounty_hunters_2020_2))
 

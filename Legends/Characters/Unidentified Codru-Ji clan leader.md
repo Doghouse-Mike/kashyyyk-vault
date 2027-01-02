@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Codru-Ji clan leader"
 source: "https://starwars.fandom.com/wiki/Unidentified_Codru-Ji_clan_leader"
-revision: 15466703
-archived: 2026-12-03
+revision: 15919760
+archived: 2027-01-02
 categories:
   - "[[Category - Codru-Ji]]"
   - "[[Category - Females]]"

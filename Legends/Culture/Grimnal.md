@@ -1,8 +1,8 @@
 ---
 title: "Grimnal"
 source: "https://starwars.fandom.com/wiki/Grimnal"
-revision: 13693875
-archived: 2026-12-02
+revision: 15915185
+archived: 2027-01-02
 categories:
   - "[[Category - Corellian culture]]"
   - "[[Category - Legends articles]]"
@@ -24,7 +24,7 @@ The **grimnal** was an ancient measurement of [[Time - Legends|time]] on [[Corel
 
 ## Appearances
 
-- *[[Ambush at Corellia]]*
+- *[[Ambush at Corellia]]* (First mentioned)`
 
 ## Sources
 

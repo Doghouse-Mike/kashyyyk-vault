@@ -1,8 +1,8 @@
 ---
 title: "The Black Spire"
 source: "https://starwars.fandom.com/wiki/The_Black_Spire"
-revision: 15574145
-archived: 2026-12-03
+revision: 15919560
+archived: 2027-01-02
 categories:
   - "[[Category - 2019 articles and stories]]"
   - "[[Category - Canon media]]"
@@ -72,7 +72,7 @@ Organisms
 
 Locations
 
-| - [[Outer Rim Territories]] (In flashback(s))   - [[Trilon sector]] (In flashback(s))     - [[Batuu system]] (In flashback(s))       - [[Batuu]] (In flashback(s))         - [[Black Spire Outpost]] (In flashback(s))           - [[Black Spire]] (In flashback(s))           - [[Trilon Wishing Tree]] (Mentioned only) (In flashback(s))         - [[Saka Homestead]] (First appearance, simultaneous with *[[Galaxy's Edge - A Crash of Fate\|A Crash of Fate]]*) (In flashback(s))         - [[Surabat River Valley]] (In flashback(s))           - [[Sampa's Cradle]] (First appearance) (In flashback(s))           - [[Sampa Grott's home]] (First appearance) (In flashback(s)) - [[Wild Space]] (Mentioned only) (In flashback(s)) |
+| - [[Outer Rim Territories]] (In flashback(s))   - [[Trilon sector]] (In flashback(s))     - [[Batuu system]] (In flashback(s))       - [[Batuu]] (In flashback(s))         - [[Black Spire Outpost]] (In flashback(s))           - [[Black Spire]] (In flashback(s))           - [[Trilon Wishing Tree]] (Mentioned only) (In flashback(s))         - [[Saka Homestead]] (First appearance, simultaneous with *[[Galaxy's Edge - A Crash of Fate\|Galaxy's Edge: A Crash of Fate]]*) (In flashback(s))         - [[Surabat River Valley]] (In flashback(s))           - [[Sampa's Cradle]] (First appearance) (In flashback(s))           - [[Sampa Grott's home]] (First appearance) (In flashback(s)) - [[Wild Space]] (Mentioned only) (In flashback(s)) |
 | --- |
 
 Organizations and titles

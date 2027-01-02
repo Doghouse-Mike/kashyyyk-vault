@@ -1,8 +1,8 @@
 ---
 title: "Anthony Breznican"
 source: "https://starwars.fandom.com/wiki/Anthony_Breznican"
-revision: 15848453
-archived: 2026-12-02
+revision: 15914610
+archived: 2027-01-02
 categories:
   - "[[Category - Reference work authors]]"
 kind: "People"
@@ -40,3 +40,7 @@ tags:
 ## External links
 
 - [Anthony Breznican](https://en.wikipedia.org/wiki/Anthony_Breznican) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Anthony_Breznican)

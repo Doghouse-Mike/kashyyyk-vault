@@ -1,8 +1,8 @@
 ---
 title: "Lars Mikkelsen"
 source: "https://starwars.fandom.com/wiki/Lars_Mikkelsen"
-revision: 15790342
-archived: 2026-12-02
+revision: 15915265
+archived: 2027-01-02
 categories:
   - "[[Category - Actors who have portrayed Thrawn]]"
   - "[[Category - Star Wars Rebels voice actors]]"
@@ -88,6 +88,7 @@ tags:
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[[Diana Lee Inosanto (article)|Diana Lee Inosanto]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]]
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

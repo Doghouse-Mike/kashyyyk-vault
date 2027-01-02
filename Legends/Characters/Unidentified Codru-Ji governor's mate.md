@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Codru-Ji governor's mate"
 source: "https://starwars.fandom.com/wiki/Unidentified_Codru-Ji_governor's_mate"
-revision: 15775705
-archived: 2026-12-03
+revision: 15919761
+archived: 2027-01-02
 categories:
   - "[[Category - Codru-Ji]]"
   - "[[Category - Females]]"

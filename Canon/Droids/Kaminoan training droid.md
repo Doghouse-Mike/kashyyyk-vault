@@ -1,21 +1,16 @@
 ---
 title: "Kaminoan training droid"
 source: "https://starwars.fandom.com/wiki/Kaminoan_training_droid"
-revision: 15712130
-archived: 2026-12-02
+revision: 15919991
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Droid models of the Galactic Empire]]"
   - "[[Category - Training droid models]]"
 class:
   - "Training droid"
-affiliation:
-  - "[[Galactic Empire]]"
 armament:
   - "Stun blasters"
-equipment:
-  - "Repulsorlift"
-  - "Stabilizer"
 continuity: "Canon"
 kind: "Droids"
 tags:
@@ -31,9 +26,6 @@ tags:
 > | Class | [[Training droid]][^Aftermath-1] |
 > | **Technical specifications** | |
 > | Armament | [[Stun blaster\|Stun blasters]][^Aftermath-1] |
-> | Equipment | • [[Repulsorlift]][^Aftermath-1]<br>• [[Stabilizer]][^Aftermath-1] |
-> | **Chronological and political information** | |
-> | Affiliation | [[Galactic Empire]][^Aftermath-1] |
 
 The **Kaminoan training droid**[^Twitter-2] was a model of [[Training droid|training droid]] in use in the [[Tipoca City]] [[Tipoca City Training Facility|Training Facility]] on [[Kamino]][^Aftermath-1] by [[19 BBY]].[^Date-3] They were roughly [[Human|human]]-sized and floated in the air using twin adjustable [[Repulsorlift|repulsorlift]] [[Stabilizer|stabilizers]]. For combat simulations, the [[Droid|droids]] were equipped with two short retractable [[Stun blaster|stun blasters]], a pincer and a [[Color|blue]] [[Photoreceptor|photoreceptor]] which could track and analyze [[Clone trooper|clone trooper]] movements. They were fairly easy to disable with merely two [[Training blaster|training blaster]] bolts being enough to short-circuit them.[^Aftermath-1]
 

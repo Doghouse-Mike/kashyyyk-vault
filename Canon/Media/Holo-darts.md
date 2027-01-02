@@ -1,8 +1,8 @@
 ---
 title: "Holo-darts"
 source: "https://starwars.fandom.com/wiki/Holo-darts"
-revision: 15272272
-archived: 2026-12-02
+revision: 15914347
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hologames]]"

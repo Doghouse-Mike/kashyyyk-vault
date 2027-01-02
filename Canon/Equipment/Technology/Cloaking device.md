@@ -3,8 +3,8 @@ title: "Cloaking device"
 aliases:
   - "Cloaking field"
 source: "https://starwars.fandom.com/wiki/Cloaking_device"
-revision: 15905186
-archived: 2026-12-21
+revision: 15915519
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Stealth technology]]"
@@ -124,5 +124,6 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Dispositivo_de_camuflaje)
 - [français](https://starwars.fandom.com/fr/wiki/Dispositif_de_dissimulation)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A8%E1%83%94%E1%83%A1%E1%83%90%E1%83%9C%E1%83%98%E1%83%A6%E1%83%91%E1%83%90%E1%83%95%E1%83%98_%E1%83%9B%E1%83%9D%E1%83%AC%E1%83%A7%E1%83%9D%E1%83%91%E1%83%98%E1%83%9A%E1%83%9D%E1%83%91%E1%83%90)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0%E8%A3%85%E7%BD%AE)
 - [suomi](https://www.jedipedia.fi/wiki/Verhoamislaite)

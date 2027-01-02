@@ -1,8 +1,8 @@
 ---
 title: "Halthor"
 source: "https://starwars.fandom.com/wiki/Halthor"
-revision: 15104005
-archived: 2026-12-02
+revision: 15919650
+archived: 2027-01-02
 categories:
   - "[[Category - Halthor sector locations]]"
   - "[[Category - Legends articles]]"
@@ -45,7 +45,6 @@ tags:
 > | Class | Terrestrial |
 > | Atmosphere | [[Atmosphere - Legends#Type I atmospheres\|Type I]] (Breathable) |
 > | Terrain | Barren |
-> | Fauna | • A blue species<br>• A brown species<br>• A brown-furred species<br>• A gray species<br>• A green species<br>• A pink species<br>• A red species |
 > | **Societal information** | |
 > | Socio-cultural group(s) | [[Halthorian\|Halthorians]][^Knights-of-the-Old-Republic-War-2-3] |
 > | Affiliation | [[Mandalorian Neo-Crusaders - Legends\|Mandalorian Neo-Crusaders]] |

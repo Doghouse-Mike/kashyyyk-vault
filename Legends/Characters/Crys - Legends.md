@@ -3,8 +3,8 @@ title: "Crys/Legends"
 aliases:
   - "Crys/Legends"
 source: "https://starwars.fandom.com/wiki/Crys/Legends"
-revision: 15914082
-archived: 2026-12-31
+revision: 15918301
+archived: 2027-01-02
 categories:
   - "[[Category - Clone troopers]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -56,7 +56,7 @@ tags:
 > ―Crys, reporting to Obi-Wan Kenobi
 >
 
-Crys was the name[^TD-2] of one of the many [[Cloning - Legends|clones]][^SWE-1] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]],[^clone-troopers-4] [[Reproduction - Legends|created]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]][^SWE-1] to fight for the [[Galactic Republic - Legends|Republic's]] [[Grand Army of the Republic - Legends|Grand Army]].[^clone-troopers-4] In [[21 BBY - Legends|21 BBY]],[^Date-5] during the [[Clone Wars - Legends|Clone Wars]] between the Galactic Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]], the Separatist [[General - Legends|General]] [[Grievous - Legends|Grievous]] escaped to the surface of the planet [[Saleucami - Legends|Saleucami]] in a [[Landing craft - Legends|landing craft]], after [[Battle of Saleucami - Legends|battling]] Republic forces in [[Orbit - Legends|orbit]] above the the world. However, the general was forced to use an [[Escape pod - Legends|escape pod]] after the craft was damaged by debris[^GI-6] and crash-landed on the surface of Saleucami.[^TD-2]
+Crys was the name[^TD-2] of one of the many [[Cloning - Legends|clones]][^SWE-1] of the [[Mandalorian - Legends|Mandalorian]] [[Bounty hunter - Legends|bounty hunter]] [[Jango Fett - Legends|Jango Fett]],[^clone-troopers-4] [[Reproduction - Legends|created]] on the [[Planet - Legends|planet]] [[Kamino - Legends|Kamino]][^SWE-1] to fight for the [[Galactic Republic - Legends|Republic's]] [[Grand Army of the Republic - Legends|Grand Army]].[^clone-troopers-4] In [[21 BBY - Legends|21 BBY]],[^Date-5] during the [[Clone Wars - Legends|Clone Wars]] between the Galactic Republic and the [[Confederacy of Independent Systems - Legends|Confederacy of Independent Systems]], the Separatist [[General - Legends|General]] [[Grievous - Legends|Grievous]] escaped to the surface of the planet [[Saleucami - Legends|Saleucami]] in a [[Landing craft - Legends|landing craft]], after [[Battle of Saleucami - Legends|battling]] Republic forces in [[Orbit - Legends|orbit]] above the world. However, the general was forced to use an [[Escape pod - Legends|escape pod]] after the craft was damaged by debris[^GI-6] and crash-landed on the surface of Saleucami.[^TD-2]
 
 ![Crys, Cody, and Kenobi examine the battle droid.|250](https://static.wikia.nocookie.net/starwars/images/0/03/Crys-Examiner.png/revision/latest/scale-to-width-down/800)
 
@@ -65,7 +65,7 @@ Crys was the name[^TD-2] of one of the many [[Cloning - Legends|clones]][^SWE-1]
 
 Crys, Cody, and Kenobi examine the battle droid.
 
-To find the Confederate general on Saleucami, Crys; [[High Jedi General - Legends|Jedi General]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]]; [[Clone Commander - Legends|Clone Commander]] [[Cody - Legends|Cody]]; and a group of [[Clone trooper - Legends|clone troopers]] ventured to the planet's surface. After landing on the planet in several [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ships]], the Republic forces deployed to search for Grievous. They soon found remnants of Grievous's landing craft and also an intact, albeit deactivated, [[B1-series battle droid - Legends|B1-series battle droid]]. Kenobi ordered his [[Trooper - Legends|troopers]] to load the [[Droid - Legends|droid]] on board an [[All Terrain Tactical Enforcer - Legends|AT-TE]] [[Walker - Legends|walker]] so that a [[Robolobotomy - Legends|robolobotomy]] could be performed on it later.[^TD-2]
+To find the Confederate general on Saleucami, Crys; [[High Jedi General - Legends|Jedi General]] [[Obi-Wan Kenobi - Legends|Obi-Wan Kenobi]]; [[Clone Commander - Legends|Clone Commander]] [[Cody - Legends|Cody]]; and a group of [[Clone trooper - Legends|clone troopers]] ventured to the planet's surface. After landing on the planet in several [[Acclamator-class transgalactic military assault ship - Legends|*Acclamator*-class assault ships]], the Republic forces deployed to search for Grievous. They soon found remnants of Grievous's landing craft and also an intact, albeit deactivated, [[B1-series battle droid - Legends|B1-series battle droids]]. Kenobi ordered his [[Trooper - Legends|troopers]] to load the [[Droid - Legends|droid]] on board an [[All Terrain Tactical Enforcer - Legends|AT-TE]] [[Walker - Legends|walker]] so that a [[Robolobotomy - Legends|robolobotomy]] could later be performed on it.[^TD-2]
 
 Inside the AT-TE, Crys and Cody began the robolobotomy, and the two broke the [[Battle droid - Legends|battle droid's]] access codes, which activated the [[Guidance system - Legends|guidance system]] of the droid. Soon after, Kenobi appeared, and Crys, with Cody, told the [[Jedi Master - Legends|Jedi Master]] that the droid held information of an escape pod that crashed due to a near-collision with another pod during its [[Atmosphere - Legends|atmospheric]] descent; the other escape pod was simultaneously being located by Grievous on the planet's surface. With this information, Cody was able to determine an approximate location of the escape pod that Grievous was after. After discovering the pod, Crys and the rest of the team found Grievous and his [[Troop - Legends|troops]] by the escape pod and engaged the droid forces. While both sides fought briefly, a [[Sheathipede-class transport shuttle - Legends|shuttle]] arrived to extract Grievous from the area. After Grievous escaped in the shuttle, Kenobi requested a [[Transport - Legends|transport]] to pick up Crys and the other Republic troops.[^TD-2]
 
@@ -76,7 +76,7 @@ Inside the AT-TE, Crys and Cody began the robolobotomy, and the two broke the [[
 > ―Obi-Wan Kenobi, to Crys
 >
 
-Crys was able to perform a robolotomy on a B1 battle droid and successfully used this ability on Saleucami, giving the Republic troops the chance to find and engage Grievous. After completing the robolotomy,[^TD-2] he[^epguide-3] gave Kenobi a short and useful report. On their hunt for Grievous, Crys and Cody worked close together with their superior [[Jedi - Legends|Jedi]] [[Officer - Legends|officer]], and Kenobi even gave orders to his men via Crys.[^TD-2] As a clone of Jango Fett,[^clone-troopers-4] Crys stood 1.83 [[Meter - Legends|meters]] tall,[^SWE-1] had [[Color - Legends|brown]] [[Eye - Legends|eyes]], tan skin, and blond [[Hair - Legends|hair]].[^TD-2]
+Crys was able to perform a robolotomy on a B1 battle droid and successfully used this ability on Saleucami, giving the Republic troops the chance to find and engage Grievous. After completing the robolotomy,[^TD-2] he[^epguide-3] gave Kenobi a short and useful report. On their hunt for Grievous, Crys and Cody worked close together with their superior [[Jedi - Legends|Jedi]] [[Officer - Legends|officer]], and Kenobi even gave orders to his men via Crys.[^TD-2] As a clone of Jango Fett,[^clone-troopers-4] Crys stood 1.83 [[Meter - Legends|meters]] tall,[^SWE-1] had [[Color - Legends|brown]] [[Eye - Legends|eyes]], tan skin, and [[Hair dye - Legends|bleached]] blond [[Hair - Legends|hair]].[^TD-2]
 
 ## Equipment
 

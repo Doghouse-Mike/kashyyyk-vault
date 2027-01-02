@@ -3,8 +3,8 @@ title: "Viga system/Legends"
 aliases:
   - "Viga system/Legends"
 source: "https://starwars.fandom.com/wiki/Viga_system/Legends"
-revision: 15143458
-archived: 2026-12-03
+revision: 15918896
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations along the Hydian Way]]"
@@ -51,7 +51,7 @@ The Viga system shared its name with the [[Politics - Legends|political]] organi
 
 ## Behind the scenes
 
-The Viga system was established in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and [[Jason Fry]], which placed it in grid square M-7.[^EAOC-1]
+The Viga system was established in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and [[Jason Fry]], which placed it in grid square M-7.[^EAOC-1] It was added in the Companion's second iteration, which was released on [[November 24]], 2009.[^EAOC-Date-6]
 
 ## Sources
 
@@ -65,6 +65,7 @@ The Viga system was established in the [[StarWars.com]] [[Star Wars - The Essent
 [^Northern-Dependencies-3]: *[[The Essential Guide to Warfare]]* places the Viga [[Star system - Legends|system]] in grid square M-7 as part of the [[Expansion Region - Legends|Expansion Region]]. *[[The Essential Atlas]]* places that section of the region in the [[Northern Dependencies - Legends|Northern Dependencies]].
 [^EGtW-4]: *[[The Essential Guide to Warfare]]*
 [^JQ-5]: *[[Jedi Quest - The False Peace|Jedi Quest: The False Peace]]*
+[^EAOC-Date-6]: The [second version](https://web.archive.org/web/20100202172943/http://starwars.com/atlas/index.html?page=2) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[November 24]], [[2009]] according to  [*Star Wars: The Essential Atlas* Online Companion](https://web.archive.org/web/20100102055857/https://www.starwars.com/atlas/index.html) on [[StarWars.com]] ([[November 24]], [[2009]])  ([original site](https://www.starwars.com/atlas/index.html) is defunct).
 
 In other languages
 

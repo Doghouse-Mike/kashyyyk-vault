@@ -1,8 +1,8 @@
 ---
 title: "Mary Elizabeth Winstead"
 source: "https://starwars.fandom.com/wiki/Mary_Elizabeth_Winstead"
-revision: 15689186
-archived: 2026-12-02
+revision: 15915251
+archived: 2027-01-02
 categories:
   - "[[Category - Actors who have portrayed Hera Syndulla]]"
   - "[[Category - Star Wars - Ahsoka actors]]"
@@ -72,6 +72,7 @@ tags:
    "[[Launchpad]]" — [[Star Wars Insider 222|*Star Wars Insider* 222]]
 - [*Star Wars*: Best of 2023](https://www.starwars.com/news/star-wars-best-of-2023) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20231218150207/https://www.starwars.com/news/star-wars-best-of-2023))
 - [Ewan McGregor Honored with Star on the Hollywood Walk of Fame](https://www.starwars.com/news/ewan-mcgregor-honored-with-star-on-hollywood-walk-of-fame) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240912210807/https://www.starwars.com/news/ewan-mcgregor-honored-with-star-on-hollywood-walk-of-fame))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

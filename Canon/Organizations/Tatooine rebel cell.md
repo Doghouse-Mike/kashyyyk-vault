@@ -3,8 +3,8 @@ title: "Tatooine rebel cell"
 aliases:
   - "Saponza's Gang"
 source: "https://starwars.fandom.com/wiki/Tatooine_rebel_cell"
-revision: 15906502
-archived: 2026-12-21
+revision: 15914360
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mercenary units]]"

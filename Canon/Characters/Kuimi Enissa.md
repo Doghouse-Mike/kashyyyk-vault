@@ -1,8 +1,8 @@
 ---
 title: "Kuimi Enissa"
 source: "https://starwars.fandom.com/wiki/Kuimi_Enissa"
-revision: 15577294
-archived: 2026-12-02
+revision: 15919238
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"

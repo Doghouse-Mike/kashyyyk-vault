@@ -4,8 +4,8 @@ aliases:
   - "TIE crawler/Legends"
   - "Century tank"
 source: "https://starwars.fandom.com/wiki/TIE_crawler/Legends"
-revision: 15807061
-archived: 2026-12-03
+revision: 15918246
+archived: 2027-01-02
 categories:
   - "[[Category - Crawler and wheeled vehicle models]]"
   - "[[Category - Legends articles]]"
@@ -73,7 +73,7 @@ The **TIE crawler**, also known as the **century tank** or **TIE tank**, was a l
 
 ![crawler .|180](https://static.wikia.nocookie.net/starwars/images/0/0b/TIEcrawler_schem.jpg/revision/latest/scale-to-width-down/800)
 
-[[TIE series - Legends|TIE]] crawler schematics.
+[[TIE series - Legends|TIE]] crawler [[Category - Technical drawing images|schematics]].
 
 The TIE crawler resembled a [[TIE series - Legends|TIE]] [[Starfighter - Legends|starfighter]] cockpit suspended between two massive tank treads. It could hold only a single person, who acted as [[Pilot - Legends|pilot]] and [[Gunner - Legends|gunner]].
 

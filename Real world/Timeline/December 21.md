@@ -3,8 +3,8 @@ title: "December 21"
 aliases:
   - "Dec 21"
 source: "https://starwars.fandom.com/wiki/December_21"
-revision: 15900893
-archived: 2026-12-21
+revision: 15914607
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -29,6 +29,7 @@ tags:
 - [[2011]] – [[Knight Errant - Deluge 5|*Knight Errant: Deluge* 5]] published.
 - [[2016]] – [[Doctor Aphra (2016) 2|*Doctor Aphra* (2016) 2]] published.
 - 2016 – [[Star Wars Rebels Magazine 26|*Star Wars Rebels* Magazine 26]] published.
+- [[2017]] – [[Star Wars - Das offizielle Magazin 88|*Star Wars - Das offizielle Magazin* 88]] published.[^DOM88-2]
 - [[2019]] – [[Gerry Alanguilan]] dies.
 - [[2020]] – *[[The Vow of Silver Dawn]]* chapters eight and nine are published.
 - [[2021]] – *[[Star Wars - Darth Vader Vol. 3 — War of the Bounty Hunters|Star Wars: Darth Vader Vol. 3 — War of the Bounty Hunters]]* published.
@@ -40,6 +41,7 @@ tags:
 ## Notes and references
 
 [^Sam-Jackson-1]: [Samuel L. Jackson](https://www.britannica.com/biography/Samuel-L-Jackson) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260107225257/https://www.britannica.com/biography/Samuel-L-Jackson))
+[^DOM88-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 88](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-88-ydoswm00417) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220812211917/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-88-ydoswm00417))
 
 ## External links
 

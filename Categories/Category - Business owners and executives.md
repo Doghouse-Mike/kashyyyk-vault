@@ -21,7 +21,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (934)
+## Pages in this category (935)
 
 - [[93D]]
 - [[Aarrba]]
@@ -934,6 +934,7 @@ In other languages
 - [[Xavier Gateway]]
 - [[Xizor - Legends|Xizor/Legends]]
 - [[Xot (individual)]]
+- [[Yasto Attsmun]]
 - [[Yav Yiyar]]
 - [[Yem Leksende]]
 - [[Yin Vocta]]

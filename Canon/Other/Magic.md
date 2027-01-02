@@ -3,8 +3,8 @@ title: "Magic"
 aliases:
   - "Magician"
 source: "https://starwars.fandom.com/wiki/Magic"
-revision: 15816240
-archived: 2026-12-02
+revision: 15915254
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Phenomena]]"
@@ -43,6 +43,7 @@ Types of magic included [[Gungan magic]],[^TSWB-2] the dark side [[Force power|p
 - *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* (First identified as sorcercy)
 - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
 - *[[Star Wars - The High Republic - The Lightsaber Collection|Star Wars: The High Republic: The Lightsaber Collection]]*
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 
@@ -66,4 +67,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AF%E1%83%90%E1%83%93%E1%83%9D%E1%83%A5%E1%83%A0%E1%83%9D%E1%83%91%E1%83%90)
 
 - Related categories:
-- Magic
+- [[Category - Magic|Magic]]

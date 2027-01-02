@@ -3,8 +3,8 @@ title: "Sanrafsix/Legends"
 aliases:
   - "Sanrafsix/Legends"
 source: "https://starwars.fandom.com/wiki/Sanrafsix/Legends"
-revision: 15782736
-archived: 2026-12-02
+revision: 15919482
+archived: 2027-01-02
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Eriadu Authority planets]]"
@@ -135,10 +135,10 @@ Sanrafsix was first mentioned in the [[2009]] reference book *[[The Essential At
 
 - *[[The Essential Atlas]]* (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
+- [[The Knight Errant Gazetteer|*Essential Atlas* Extra: The *Knight Errant* Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 - *[[The Essential Guide to Warfare]]*
-- [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
 - [[Star Wars - Edge of the Empire Core Rulebook|*Star Wars: Edge of the Empire* Core Rulebook]]
-- *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]*
+- *[[The Official Star Wars Fact File Collector's Guide & Galaxy Chart]]* (Appears as point(s) on [[The galaxy|galactic]] map(s))
 - [[Sports in the Star Wars Galaxy|Sports in the *Star Wars* Galaxy]] [Part 1: This Is Podracing](https://web.archive.org/web/20170327231516/https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) on [[StarWars.com]]  ([original link](https://www.starwars.com/news/this-is-podracing-sports-in-the-star-wars-galaxy-part-1) is obsolete)
 - [[Star Wars - Age of Rebellion Core Rulebook|*Star Wars: Age of Rebellion* Core Rulebook]]
 - [[Star Wars - Force and Destiny Core Rulebook|*Star Wars: Force and Destiny* Core Rulebook]]

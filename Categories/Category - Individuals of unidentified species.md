@@ -24,7 +24,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (1,226)
+## Pages in this category (1,227)
 
 - [[0-0-0's creator]]
 - [[26-424]]
@@ -343,6 +343,7 @@ In other languages
 - [[Gorg Singo]]
 - [[Gorian Shard]]
 - [[Gorian Shard's helmsman]]
+- [[Gorj Gapal]]
 - [[Gormaanda]]
 - [[Gormaanda - Legends|Gormaanda/Legends]]
 - [[Gorrm]]
@@ -1025,6 +1026,5 @@ In other languages
 - [[Unidentified felinoid female Mandalorian Knight]]
 - [[Unidentified female (Pizztov)]]
 - [[Unidentified female biologist]]
-- [[Unidentified fin-headed Jedi Master]]
 
-*…and 226 more — see this note's backlinks.*
+*…and 227 more — see this note's backlinks.*

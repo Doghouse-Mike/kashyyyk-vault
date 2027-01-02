@@ -7,8 +7,8 @@ aliases:
   - "Star Wars Complete Vehicles, New Edition"
   - "Star Wars: Complete Vehicles (2020)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles,_New_Edition"
-revision: 15913794
-archived: 2026-12-31
+revision: 15919687
+archived: 2027-01-02
 categories:
   - "[[Category - 2020 releases]]"
   - "[[Category - Canon media]]"
@@ -25,7 +25,7 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Author(s) | • [[Pablo Hidalgo]][^DK-1]<br>• [[Jason Fry]][^DK-1] |
-> | Illustrator(s) | [[Richard Chasemore]], [[Hans Jenssen]], [[Kemp Remillard]], [[John R. Mullaney\|John Mullaney]][^DK-1] |
+> | Illustrator(s) | [[Richard Chasemore]], [[Hans Jenssen]], [[Kemp Remillard]], [[John R. Mullaney]][^DK-1] |
 > | **Publication information** | |
 > | Publisher | [[Dorling Kindersley]][^DK-1] |
 > | Release date | [[November 3]], [[2020]][^DK-1] |
@@ -35,7 +35,7 @@ tags:
 > | Series | *[[Incredible Cross-Sections]]* |
 > | Preceded by | [[Star Wars - Complete Vehicles (2018)\|*Star Wars: Complete Vehicles* (2018)]] |
 
-***Star Wars: Complete Vehicles, New Edition*** is a reference book in the *[[Incredible Cross-Sections]]* written by [[Pablo Hidalgo]] and [[Jason Fry]] and illustrated by [[Richard Chasemore]], [[Hans Jenssen]], [[Kemp Remillard]] and [[John R. Mullaney|John Mullaney]] and published by [[Dorling Kindersley|DK]] on [[November 3]], [[2020]]. It is an updated edition of [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]].
+***Star Wars: Complete Vehicles, New Edition*** is a reference book in the *[[Incredible Cross-Sections]]* written by [[Pablo Hidalgo]] and [[Jason Fry]] and illustrated by [[Richard Chasemore]], [[Hans Jenssen]], [[Kemp Remillard]] and [[John R. Mullaney]] and published by [[Dorling Kindersley|DK]] on [[November 3]], [[2020]]. It is an updated edition of [[Star Wars - Complete Vehicles (2018)|*Star Wars: Complete Vehicles* (2018)]].
 
 ## Publisher's summary
 

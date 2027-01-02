@@ -3,11 +3,11 @@ title: "Category:C usages to be converted to other templates"
 aliases:
   - "Category:C usages to be converted to other templates"
 source: "https://starwars.fandom.com/wiki/Category:C_usages_to_be_converted_to_other_templates"
-revision: 15831357
-archived: 2026-12-21
+revision: 15914998
+archived: 2027-01-02
 categories:
   - "[[Category - Hidden categories]]"
-  - "[[Category - Low-priority template and page issues]]"
+  - "[[Category - Low-priority template and page issues - Empty]]"
 tags:
   - fandom/starwars
 ---

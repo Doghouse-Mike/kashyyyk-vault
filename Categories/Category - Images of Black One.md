@@ -3,8 +3,8 @@ title: "Category:Images of Black One"
 aliases:
   - "Category:Images of Black One"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Black_One"
-revision: 11991006
-archived: 2026-12-21
+revision: 15918781
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

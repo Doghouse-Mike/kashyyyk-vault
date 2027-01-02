@@ -5,8 +5,8 @@ aliases:
   - "Porgs"
   - "Roasted porg"
 source: "https://starwars.fandom.com/wiki/Porg"
-revision: 15909362
-archived: 2026-12-25
+revision: 15919239
+archived: 2027-01-02
 categories:
   - "[[Category - Aquatic creatures]]"
   - "[[Category - Birds]]"
@@ -203,6 +203,7 @@ At the theme park attraction [[Star Wars - Galaxy's Edge|*Star Wars*: Galaxy's E
 
 ### Non-canon sources
 
+- *[[LEGO Star Wars Ideas Book]]*
 - *[[LEGO Star Wars Yoda's Galaxy Atlas]]*
 - [LEGO Star Wars Summer Vacation | Official Trailer | Disney+](https://www.youtube.com/watch?v=RZnXjJqJp8g) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220621140442/https://www.youtube.com/watch?v=RZnXjJqJp8g)) ([Posted on StarWars.com](https://web.archive.org/web/20220621162626/https://www.starwars.com/video/official-trailer-lego-star-wars-summer-vacation))
 - [5 Things We Love About the *LEGO Star Wars Summer Vacation* Trailer](https://www.starwars.com/news/lego-star-wars-summer-vacation-trailer) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220621141432/https://www.starwars.com/news/lego-star-wars-summer-vacation-trailer))

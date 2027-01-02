@@ -1,8 +1,8 @@
 ---
 title: "Kamino"
 source: "https://starwars.fandom.com/wiki/Kamino"
-revision: 15913006
-archived: 2026-12-31
+revision: 15914447
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Extragalactic planets]]"
@@ -107,9 +107,9 @@ tags:
 > ―Clone Captain Rex, to Obi-Wan Kenobi
 >
 
-**Kamino** was an [[Water|aquatic]] [[Planet|planet]] located in a remote [[Kamino system|star system]] of [[The galaxy|the galaxy]]. Kamino was regarded as both being in [[Wild Space]] and [[Extragalactic|extragalactic]] due to its secluded location from the wider [[Galaxy|galaxy]]. It was inhabited by the [[Kaminoan|Kaminoans]]—a race of tall, elegant beings with long necks who were regarded as a mysterious [[Species|species]] that tended to keep to themselves. They were also known for their [[Cloning|cloning]] technology, which was used to create a [[Grand Army of the Republic|clone army]] for the [[Galactic Republic]].
+**Kamino** was an [[Water|aquatic]] [[Planet|planet]] located in a remote [[Kamino system|star system]] in [[Wild Space]] of [[The galaxy|the galaxy]]. Kamino was sometimes classed as [[Extragalactic|extragalactic]] due to its secluded location. It was inhabited by the [[Kaminoan|Kaminoans]]—a race of tall, elegant beings with long necks who were regarded as a mysterious [[Species|species]] that tended to keep to themselves. They were also known for their [[Cloning|cloning]] technology, which was used to create a [[Grand Army of the Republic|clone army]] for the [[Galactic Republic]].
 
-During the final [[Standard year|years]] of the Republic, Kamino's existence was erased from the [[Jedi]] records by [[Count of Serenno|Count]] [[Dooku]]. [[Jedi Knight]] [[Obi-Wan Kenobi]], who was investigating [[Plot to assassinate Senator Amidala|the attempt to assassinate]] [[Padmé Amidala Naberrie|Padmé Amidala]], [[Mission to Kamino (Separatist Crisis)|traced]] the [[Bounty hunter|bounty hunter]] [[Jango Fett]] to the planet, where he discovered the cloning program. With the outbreak of the [[Clone Wars]], Kamino became a prime target for the [[Confederacy of Independent Systems]] and a vital asset for the Republic, resulting in at least two attempts to invade the watery world. During the early days of the [[Galactic Empire]], with the cloning program halted, Kamino's civilization was almost completely wiped out via orbital bombardment of all cities and structures, including the capital of [[Tipoca City]], leaving only a small diaspora of Kaminoans in Imperial custody or scattered amongst the stars as all that remained.
+Largely isolated from the wider galaxy, Kamino's existence was erased from the [[Jedi]] records by [[Count of Serenno|Count]] [[Dooku]]. [[Jedi Knight]] [[Obi-Wan Kenobi]], who was investigating [[Plot to assassinate Senator Amidala|the attempt to assassinate]] [[Padmé Amidala Naberrie|Padmé Amidala]], [[Mission to Kamino (Separatist Crisis)|traced]] the [[Bounty hunter|bounty hunter]] [[Jango Fett]] to the planet, where he discovered the cloning program. With the outbreak of the [[Clone Wars]], Kamino became a prime target for the [[Confederacy of Independent Systems]] and a vital asset for the Republic, resulting in at least two attempts to invade the watery world. During the early days of the [[Galactic Empire]], with the cloning program halted, Kamino's civilization was almost completely wiped out via orbital bombardment of all cities and structures, including the capital of [[Tipoca City]], leaving only a small diaspora of Kaminoans in Imperial custody or scattered amongst the stars as all that remained.
 
 ## Description
 

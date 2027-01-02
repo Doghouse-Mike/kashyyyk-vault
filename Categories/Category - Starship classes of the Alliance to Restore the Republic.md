@@ -172,7 +172,7 @@ In other languages
 - [[RM-09 Alliance shuttle]]
 - [[RZ-1 A-wing interceptor]]
 - [[RZ-1 A-wing interceptor - Legends|RZ-1 A-wing interceptor/Legends]]
-- [[RZ-1T trainer]]
+- [[RZ-1T A-wing]]
 - [[Scurrg H-6 Bomber]]
 - [[Sentinel-class landing craft - Legends|Sentinel-class landing craft/Legends]]
 - [[Space ARC battle cruiser]]

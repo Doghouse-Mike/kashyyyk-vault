@@ -3,8 +3,8 @@ title: "December 28"
 aliases:
   - "Dec 28"
 source: "https://starwars.fandom.com/wiki/December_28"
-revision: 15586436
-archived: 2026-12-02
+revision: 15915605
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -21,12 +21,17 @@ tags:
 - 2005 – [[Star Wars - General Grievous (trade paperback)|*Star Wars: General Grievous* trade paperback]] released.
 - [[2010]] – [[Red Harvest (novel)|*Red Harvest*]] published.
 - [[2011]] – [[Crimson Empire III - Empire Lost 3|*Crimson Empire III: Empire Lost* 3]] published.
+- [[2015]] – [[LEGO Star Wars 7|*LEGO Star Wars* 7]] published.[^LSW7-1]
 - [[2021]] – *[[Star Wars Vol. 3 - War of the Bounty Hunters|Star Wars Vol. 3: War of the Bounty Hunters]]* published.
 - [[2022]] – [[Doctor Aphra (2020) 27|*Doctor Aphra* (2020) 27]] published.
 - 2022 – [[Han Solo & Chewbacca 8|*Han Solo & Chewbacca* 8]] published.
 - 2022 – [[The High Republic (2022) 3|*The High Republic* (2022) 3]] published.
 - 2022 – [[The High Republic — The Blade 1|*The High Republic — The Blade* 1]] published.
 - 2022 – [[Yoda 2|*Yoda* 2]] published.
+
+## Notes and references
+
+[^LSW7-1]: [LEGO Star Wars Magazin 7](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-7) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-7))
 
 ## External links
 

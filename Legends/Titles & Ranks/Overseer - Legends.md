@@ -6,8 +6,8 @@ aliases:
   - "Overseer (CIS)"
   - "Overseer (Galactic Empire)"
 source: "https://starwars.fandom.com/wiki/Overseer/Legends"
-revision: 15907258
-archived: 2026-12-25
+revision: 15919298
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Occupations]]"
@@ -26,6 +26,7 @@ The [[Muun - Legends|Muun]] [[Juhm]] was the overseer of the [[Gwori shipyards]]
 ## Appearances
 
 - [[Star Wars - Invasion of Theed Adventure Game|*Star Wars: Invasion of Theed* Adventure Game]]
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[The Clone Wars - Secret Missions 1 - Breakout Squad|The Clone Wars: Secret Missions 1: Breakout Squad]]*
 - *[[The Clone Wars - Secret Missions 2 - Curse of the Black Hole Pirates|The Clone Wars: Secret Missions 2: Curse of the Black Hole Pirates]]*
 - *[[The Clone Wars - Secret Missions 3 - Duel at Shattered Rock|The Clone Wars: Secret Missions 3: Duel at Shattered Rock]]*

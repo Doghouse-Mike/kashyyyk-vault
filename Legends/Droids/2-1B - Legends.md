@@ -7,13 +7,14 @@ aliases:
   - "Two OneBee"
   - "Two-Onebee"
 source: "https://starwars.fandom.com/wiki/2-1B/Legends"
-revision: 15757560
-archived: 2026-12-02
+revision: 15915343
+archived: 2027-01-02
 categories:
   - "[[Category - 2-1B surgical droids]]"
   - "[[Category - Droids of the Alliance to Restore the Republic]]"
   - "[[Category - Droids of the Galactic Empire]]"
   - "[[Category - Droids of the New Republic]]"
+  - "[[Category - Droids with he - him pronouns]]"
   - "[[Category - Droids with masculine programming]]"
   - "[[Category - Imperial defectors]]"
   - "[[Category - Legends articles]]"
@@ -57,6 +58,7 @@ tags:
 > | Height | 1.5 [[Meter - Legends\|meters]] (4 [[Foot - Legends\|ft]], 11 in)[^CharEnc-1] |
 > | Mass | 40 [[Kilogram - Legends\|kilograms]][^H2H-2] |
 > | Gender | [[Gender - Legends\|Masculine programming]] |
+> | Pronouns | He/him[^ESBN-3] |
 > | Sensor color | Yellow |
 > | Equipment | • Computer interface tether (range of 5 meters)<br>• Medical diagnostic computer<br>• Analytical computer<br>• Modular arm attachments<br>• Surgical attachments<br>• Hypodermic injectors<br>• Medicine dispensers |
 > | **Chronological and political information** | |
@@ -77,19 +79,19 @@ The droid was highly sophisticated, belonging to the older, yet remarkably astut
 
 2-1B performs a necropsy on a dead [[Tauntaun - Legends|tauntaun]].
 
-One of Too-Onebee's earliest assignments found him serving the [[Galactic Empire - Legends|Galactic Empire]] on the [[Planet - Legends|planet]] [[Firro]], a world recently subjugated by the Imperials. There, he was tasked with providing medical care to the civilians of Firro who were injured by Imperial atrocities. It was Too-Onebee's thankless job to mop up after what the Empire had left of the people there. After months of treating an unending parade of wounded, the number of people coming to see Too-Onebee began to decrease as the Empire settled in for a long occupation of the planet. It was then that the talented medical droid came under notice of [[Lord - Legends|Lord]] [[Cuvir]], the newly proclaimed [[Governor - Legends|Governor]] of Firro while on an inspection of a crowded relief station. Cuvir, seeing the droid's determined efficiency and skill, took Too-Onebee as his own personal physician, ignoring the needs of the civilian wounded. Too-Onebee was distressed at having to leave the large numbers of wounded and disapproved of his new master's overbearing ways, but was forced to serve him faithfully in accordance with his overriding programming directive—to heal living beings no matter whom they might be. Nevertheless, he longed to serve those he thought were on the "right" side.[^GG3-4]
+One of Too-Onebee's earliest assignments found him serving the [[Galactic Empire - Legends|Galactic Empire]] on the [[Planet - Legends|planet]] [[Firro]], a world recently subjugated by the Imperials. There, he was tasked with providing medical care to the civilians of Firro who were injured by Imperial atrocities. It was Too-Onebee's thankless job to mop up after what the Empire had left of the people there. After months of treating an unending parade of wounded, the number of people coming to see Too-Onebee began to decrease as the Empire settled in for a long occupation of the planet. It was then that the talented medical droid came under notice of [[Lord - Legends|Lord]] [[Cuvir]], the newly proclaimed [[Governor - Legends|Governor]] of Firro while on an inspection of a crowded relief station. Cuvir, seeing the droid's determined efficiency and skill, took Too-Onebee as his own personal physician, ignoring the needs of the civilian wounded. Too-Onebee was distressed at having to leave the large numbers of wounded and disapproved of his new master's overbearing ways, but was forced to serve him faithfully in accordance with his overriding programming directive—to heal living beings no matter whom they might be. Nevertheless, he longed to serve those he thought were on the "right" side.[^GG3-5]
 
-Too-Onebee's opportunity to do the "right" thing would soon come. He accompanied Lord Cuvir on a visit to the planet [[Wor Tandell - Legends|Wor Tandell]]. While inspecting the medical facilities at the governor's mansion, he witnessed the assassination of Cuvir at the hands of one of the governor's aides. Staying true to his programming, Too-Onebee attempted to treat the mortally wounded Cuvir, despite believing him to be the most evil being he had ever encountered. The droid soon discovered the aide to be an undercover [[Alliance to Restore the Republic - Legends|Rebel]] agent who identified himself only as Tiree. The man was, in actuality, agent [[Tay Vanis]]. Vanis had been secretly collecting information on [[Imperial Navy - Legends|Imperial fleet]] movements in the [[Tandell system]] when he was discovered by Cuvir. Vanis was forced to kill the Governor to protect his mission. Too-Onebee believed the man, having long dreamed about the rumored Rebellion. He accompanied Vanis in his escape and joined the Rebel Alliance. The droid served with Vanis on a few missions before being assigned to his most important role for the Rebellion.[^GG3-4]
+Too-Onebee's opportunity to do the "right" thing would soon come. He accompanied Lord Cuvir on a visit to the planet [[Wor Tandell - Legends|Wor Tandell]]. While inspecting the medical facilities at the governor's mansion, he witnessed the assassination of Cuvir at the hands of one of the governor's aides. Staying true to his programming, Too-Onebee attempted to treat the mortally wounded Cuvir, despite believing him to be the most evil being he had ever encountered. The droid soon discovered the aide to be an undercover [[Alliance to Restore the Republic - Legends|Rebel]] agent who identified himself only as Tiree. The man was, in actuality, agent [[Tay Vanis]]. Vanis had been secretly collecting information on [[Imperial Navy - Legends|Imperial fleet]] movements in the [[Tandell system]] when he was discovered by Cuvir. Vanis was forced to kill the Governor to protect his mission. Too-Onebee believed the man, having long dreamed about the rumored Rebellion. He accompanied Vanis in his escape and joined the Rebel Alliance. The droid served with Vanis on a few missions before being assigned to his most important role for the Rebellion.[^GG3-5]
 
 ![2-1B tends to Luke Skywalker on Hoth.|200](https://static.wikia.nocookie.net/starwars/images/e/e6/21BTendsLuke.jpg/revision/latest/scale-to-width-down/800)
 
 2-1B tends to Luke Skywalker on Hoth.
 
-Along with [[FX-7 - Legends|FX-7]], Too-Onebee arrived at [[Echo Base - Legends|Echo Base]] on [[Hoth - Legends|Hoth]] and was quickly assigned as the head of the [[Echo Base medical center - Legends|base infirmary]]. Too-Onebee was named chief of surgery.[^GG3-4] The two medical droids treated a variety of injuries and patients, including [[Luke Skywalker - Legends|Luke Skywalker's]] [[Wampa - Legends|wampa]] scarring in [[3 ABY - Legends|3 ABY]]. After the [[Battle of Hoth - Legends|Battle of Hoth]], Too-Onebee was evacuated aboard the [[GR-75 medium transport - Legends|GR-75 medium transport]] [[Bright Hope - Legends|*Bright Hope*]]. After the [[Transport - Legends|transport]] was destroyed attempting to run the Imperial blockade, Too-Onebee reached the Rebel underground on the planet [[Darlyn Boda - Legends|Darlyn Boda]], where he served for a short time, before finally reaching the secret [[Haven (rendezvous point)|Rebel rendezvous point]]. There, he was immediately assigned to the [[EF76 Nebulon-B escort frigate - Legends|EF76 Nebulon-B escort frigate]] [[Redemption - Legends|*Redemption*]] to treat surviving wounded from Hoth.[^OPF-5]
+Along with [[FX-7 - Legends|FX-7]], Too-Onebee arrived at [[Echo Base - Legends|Echo Base]] on [[Hoth - Legends|Hoth]] and was quickly assigned as the head of the [[Echo Base medical center - Legends|base infirmary]]. Too-Onebee was named chief of surgery.[^GG3-5] The two medical droids treated a variety of injuries and patients, including [[Luke Skywalker - Legends|Luke Skywalker's]] [[Wampa - Legends|wampa]] scarring in [[3 ABY - Legends|3 ABY]]. After the [[Battle of Hoth - Legends|Battle of Hoth]], Too-Onebee was evacuated aboard the [[GR-75 medium transport - Legends|GR-75 medium transport]] [[Bright Hope - Legends|*Bright Hope*]]. After the [[Transport - Legends|transport]] was destroyed attempting to run the Imperial blockade, Too-Onebee reached the Rebel underground on the planet [[Darlyn Boda - Legends|Darlyn Boda]], where he served for a short time, before finally reaching the secret [[Haven (rendezvous point)|Rebel rendezvous point]]. There, he was immediately assigned to the [[EF76 Nebulon-B escort frigate - Legends|EF76 Nebulon-B escort frigate]] [[Redemption - Legends|*Redemption*]] to treat surviving wounded from Hoth.[^OPF-6]
 
 Luke Skywalker was so impressed with the droid's skill and expertise that he specifically requested him to treat the wounds he sustained in his [[Duel on Cloud City - Legends|battle]] with [[Anakin Skywalker - Legends|Darth Vader]] on [[Bespin - Legends|Bespin]] while recovering aboard the *Redemption*.
 
-Too-Onebee was reassigned to the [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] [[Home One - Legends|*Home One*]] sometime thereafter, where he served during the [[Battle of Endor - Legends|Battle of Endor]].[^ROTJ-6][^BTM-7][^SWI054-8]
+Too-Onebee was reassigned to the [[Mon Calamari Star Cruiser - Legends|Mon Calamari Star Cruiser]] [[Home One - Legends|*Home One*]] sometime thereafter, where he served during the [[Battle of Endor - Legends|Battle of Endor]].[^ROTJ-7][^BTM-8][^SWI054-9]
 
 Too-Onebee treated Luke Skywalker for injuries suffered from his confrontation with the Emperor, and continued to serve the [[New Republic - Legends|New Republic]] after [[4 ABY - Legends|4 ABY]].
 
@@ -97,7 +99,7 @@ Too-Onebee treated Luke Skywalker for injuries suffered from his confrontation w
 
 For a brief period, 2-1B had his own regular column in various official *[[Star Wars]]* magazines. In this short-lived feature he would respond to reader mail. He was portrayed as having a large ego, constantly mocking FX-7 and claiming that he was the hero of the Rebellion for such acts as saving Luke Skywalker. This was referenced by [[Daniel Wallace]] with the quote that accompanied 2-1B's entry in *[[The New Essential Guide to Droids]]*. The article was a "response" concerning how [[Mara Jade Skywalker|Mara Jade]], an [[Star Wars Legends|Expanded Universe]] character, was given a model and the cover of the *[[Star Wars Insider]]*, while 2-1B, a character who was actually from the films, was not given a cover shot.
 
-Two 2-1B units are seen working on [[Anakin Skywalker - Legends|Darth Vader]] in the Imperial rehabilitation center on [[Coruscant - Legends|Coruscant]] at the end of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]; but neither of them is intended to be the same unit droid shown in [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], who heals Luke's injuries from the [[Wampa - Legends|Wampa]] and repairs his hand after his duel in [[Cloud City - Legends|Cloud City]].[^SWArchive-Sith-Snapshots-2-1B-MD-9]
+Two 2-1B units are seen working on [[Anakin Skywalker - Legends|Darth Vader]] in the Imperial rehabilitation center on [[Coruscant - Legends|Coruscant]] at the end of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]; but neither of them is intended to be the same unit droid shown in [[Star Wars - Episode V The Empire Strikes Back|*Star Wars*: Episode V *The Empire Strikes Back*]], who heals Luke's injuries from the [[Wampa - Legends|Wampa]] and repairs his hand after his duel in [[Cloud City - Legends|Cloud City]].[^SWArchive-Sith-Snapshots-2-1B-MD-10]
 
 ## Appearances
 
@@ -118,13 +120,14 @@ Two 2-1B units are seen working on [[Anakin Skywalker - Legends|Darth Vader]] in
 
 [^CharEnc-1]: *[[Star Wars Character Encyclopedia]]*
 [^H2H-2]: *[[Star Wars - Head-to-Head Tag Teams|Star Wars: Head-to-Head Tag Teams]]*
-[^The-New-Essential-Guide-to-Droids-3]: *[[The New Essential Guide to Droids]]*
-[^GG3-4]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
-[^OPF-5]: "[[Of Possible Futures - The Tale of Zuckuss and 4-LOM|Of Possible Futures: The Tale of Zuckuss and 4-LOM]]" — *[[Tales of the Bounty Hunters]]*
-[^ROTJ-6]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
-[^BTM-7]: *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
-[^SWI054-8]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Dear 2-1B]]" — [[Star Wars Insider 54|*Star Wars Insider* 54]]
-[^SWArchive-Sith-Snapshots-2-1B-MD-9]: [*Sith* Snapshots: 2-1B, MD](https://web.archive.org/web/20051127063904/https://www.starwars.com/episode-iii/explore/sithsnap/2005/11/sithsnap20051123.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/11/sithsnap20051123.html) is defunct)
+[^ESBN-3]: [[Star Wars - The Empire Strikes Back (novelization)|*Star Wars: The Empire Strikes Back* novelization]]
+[^The-New-Essential-Guide-to-Droids-4]: *[[The New Essential Guide to Droids]]*
+[^GG3-5]: *[[Galaxy Guide 3 - The Empire Strikes Back|Galaxy Guide 3: The Empire Strikes Back]]*
+[^OPF-6]: "[[Of Possible Futures - The Tale of Zuckuss and 4-LOM|Of Possible Futures: The Tale of Zuckuss and 4-LOM]]" — *[[Tales of the Bounty Hunters]]*
+[^ROTJ-7]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
+[^BTM-8]: *[[Star Wars - Behind the Magic|Star Wars: Behind the Magic]]*
+[^SWI054-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Dear 2-1B]]" — [[Star Wars Insider 54|*Star Wars Insider* 54]]
+[^SWArchive-Sith-Snapshots-2-1B-MD-10]: [*Sith* Snapshots: 2-1B, MD](https://web.archive.org/web/20051127063904/https://www.starwars.com/episode-iii/explore/sithsnap/2005/11/sithsnap20051123.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/episode-iii/explore/sithsnap/2005/11/sithsnap20051123.html) is defunct)
 
 In other languages
 

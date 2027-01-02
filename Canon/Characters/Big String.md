@@ -1,8 +1,8 @@
 ---
 title: "Big String"
 source: "https://starwars.fandom.com/wiki/Big_String"
-revision: 14765519
-archived: 2026-12-02
+revision: 15914635
+archived: 2027-01-02
 categories:
   - "[[Category - Amphibians]]"
   - "[[Category - Canon articles]]"
@@ -57,7 +57,7 @@ Big String was a crime lord and member amphibian species. String had [[Color|gre
 
 ## Behind the scenes
 
-Big String first appeared as a minor antagonist in the [[2015]] [[Marvel Comics]] story [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. He was written by [[Charles Soule]], drawn by [[Alex Maleev]], and colored by [[Paul Mounts]].
+Big String appeared in the [[Lando 2|second issue]] of the [[2015]] [[Star Wars comic books|comic]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-2-1] on [[August 12]], 2015.[^Marvel-2]
 
 ## Appearances
 
@@ -66,6 +66,7 @@ Big String first appeared as a minor antagonist in the [[2015]] [[Marvel Comics]
 ## Notes and references
 
 [^Lando-2-1]: [[Lando 2|*Lando* 2]]
+[^Marvel-2]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

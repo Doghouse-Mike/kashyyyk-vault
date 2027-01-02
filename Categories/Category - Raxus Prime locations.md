@@ -16,8 +16,9 @@ This category is for specific locations on [[Raxus Prime - Legends|Raxus Prime]]
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (7)
+## Pages in this category (8)
 
+- [[Boba Fett's room (Raxus Prime)]]
 - [[Central Station]]
 - [[Dooku's headquarters]]
 - [[Imperial Ore Facility]]

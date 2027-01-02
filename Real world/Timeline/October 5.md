@@ -3,8 +3,8 @@ title: "October 5"
 aliases:
   - "Oct 5"
 source: "https://starwars.fandom.com/wiki/October_5"
-revision: 15750394
-archived: 2026-12-02
+revision: 15914514
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,6 +22,7 @@ tags:
 - [[2004]] – [[Star Wars Insider 78|*Star Wars Insider* 78]] published.
 - [[2009]] – *[[The Clone Wars - Force Jump Training]]* released on [[StarWars.com]].
 - [[2010]] – [[Star Wars - The Force Unleashed II (novelization)|*The Force Unleashed II*]] published.
+- [[2011]] – [[Star Wars - Das offizielle Magazin 63|*Star Wars - Das offizielle Magazin* 63]] published.[^DOM63-1]
 - [[2021]] – *[[Queen's Peril]]* published in paperback.
 - 2021 – *[[The High Republic - Showdown at the Fair|The High Republic: Showdown at the Fair]]* published.
 - 2021 – [[Star Wars Adventures - Smuggler's Run (trade paperback)|*Star Wars Adventures: Smuggler's Run* trade paperback]] published.
@@ -42,3 +43,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/10%E6%9C%885%E6%97%A5)
 - [suomi](https://www.jedipedia.fi/wiki/5._lokakuuta)
 - [Türkçe](https://starwarsturkiye.com/wiki/5_Ekim)
+
+[^DOM63-1]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 63|*Star Wars - Das offizielle Magazin* 63]] was published on **October 5**, [[2011]].

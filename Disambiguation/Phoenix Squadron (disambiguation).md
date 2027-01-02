@@ -1,8 +1,8 @@
 ---
 title: "Phoenix Squadron (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Phoenix_Squadron_(disambiguation)"
-revision: 14529809
-archived: 2026-12-02
+revision: 15915342
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -11,6 +11,10 @@ tags:
 **Phoenix Squadron** may refer to:
 
 ## [[Canon]]
+
+![A-wing interceptors of Phoenix Squadron|350](https://static.wikia.nocookie.net/starwars/images/7/74/PhoenixSquadronFighters-ALT.png/revision/latest/scale-to-width-down/800)
+
+A-wing interceptors of Phoenix Squadron
 
 ### Events
 

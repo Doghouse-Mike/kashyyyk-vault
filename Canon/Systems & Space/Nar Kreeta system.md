@@ -1,8 +1,8 @@
 ---
 title: "Nar Kreeta system"
 source: "https://starwars.fandom.com/wiki/Nar_Kreeta_system"
-revision: 15686101
-archived: 2026-12-02
+revision: 15920037
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hyperlane nexuses]]"

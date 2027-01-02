@@ -3,8 +3,8 @@ title: "Fakir system/Legends"
 aliases:
   - "Fakir system/Legends"
 source: "https://starwars.fandom.com/wiki/Fakir_system/Legends"
-revision: 15193523
-archived: 2026-12-02
+revision: 15919175
+archived: 2027-01-02
 categories:
   - "[[Category - Fakir sector locations]]"
   - "[[Category - Legends articles]]"

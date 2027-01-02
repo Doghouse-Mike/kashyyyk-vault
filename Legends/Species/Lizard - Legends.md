@@ -4,8 +4,8 @@ aliases:
   - "Lizard/Legends"
   - "Junction lizard"
 source: "https://starwars.fandom.com/wiki/Lizard/Legends"
-revision: 15913017
-archived: 2026-12-31
+revision: 15915099
+archived: 2027-01-02
 categories:
   - "[[Category - Biological classifications]]"
   - "[[Category - Legends articles]]"
@@ -29,6 +29,7 @@ Other species of lizards found throughout the galaxy included [[Acid lizard|acid
 
 - *[[Star Wars - The Old Republic - Rise of the Hutt Cartel|Star Wars: The Old Republic: Rise of the Hutt Cartel]]*
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Padawan Lost]]" (Mentioned only)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 

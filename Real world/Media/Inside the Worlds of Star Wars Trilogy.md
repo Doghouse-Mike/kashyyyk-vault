@@ -6,8 +6,8 @@ aliases:
   - "Inside the Worlds of Star Wars"
   - "Inside the Worlds of the Star Wars Trilogy"
 source: "https://starwars.fandom.com/wiki/Inside_the_Worlds_of_Star_Wars_Trilogy"
-revision: 15789953
-archived: 2026-12-02
+revision: 15919681
+archived: 2027-01-02
 categories:
   - "[[Category - 2004 releases]]"
   - "[[Category - DK cutaway reference books]]"
@@ -24,14 +24,14 @@ tags:
 > |---|---|
 > | **Attribution information** | |
 > | Author(s) | [[James Luceno]] |
-> | Illustrator(s) | [[Richard Chasemore]] and [[Hans Jenssen]] and [[John R. Mullaney\|John Mullaney]][^Insider-234-1] |
+> | Illustrator(s) | [[Richard Chasemore]] and [[Hans Jenssen]] and [[John R. Mullaney]][^Insider-234-1] |
 > | **Publication information** | |
 > | Publisher | [[Dorling Kindersley]] |
 > | Release date | • [[August 5]], [[2004]] (UK)[^UK-2]<br>• [[August 16]], 2004 (US)[^US-3] |
 > | Media type | Hardcover |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 0756603072 |
 
-***Inside the Worlds of Star Wars Trilogy*** is a [[Star Wars Legends|*Star Wars* Legends]] reference book that covers the locations of the [[Original trilogy|original trilogy]]. It was written by [[James Luceno]] and illustrated by [[Hans Jenssen]] and [[Richard Chasemore]] and [[John R. Mullaney|John Mullaney]] with [[Curtis Saxton]] as consultant and was published by [[Dorling Kindersley|DK]] on [[August 5]], [[2004]].
+***Inside the Worlds of Star Wars Trilogy*** is a [[Star Wars Legends|*Star Wars* Legends]] reference book that covers the locations of the [[Original trilogy|original trilogy]]. It was written by [[James Luceno]] and illustrated by [[Hans Jenssen]] and [[Richard Chasemore]] and [[John R. Mullaney]] with [[Curtis Saxton]] as consultant and was published by [[Dorling Kindersley|DK]] on [[August 5]], [[2004]].
 
 ## Contents
 

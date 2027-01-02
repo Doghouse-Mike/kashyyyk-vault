@@ -4,8 +4,8 @@ aliases:
   - "Hachette"
   - "Hachette Heroes"
 source: "https://starwars.fandom.com/wiki/Hachette_Jeunesse"
-revision: 15762251
-archived: 2026-12-02
+revision: 15919543
+archived: 2027-01-02
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -70,7 +70,7 @@ tags:
 | 2019 | *Star Wars Resistance: Triple Darkness* | *[[Star Wars Resistance - Triples Ténèbres\|Star Wars Resistance: Triples Ténèbres]]* | "[[The High Tower]]" |
 | 2019 | *Star Wars Resistance: The Survivor* | *[[Star Wars Resistance - La Rescapée\|Star Wars Resistance: La Rescapée]]* | "[[Signal from Sector Six]]" |
 | 2019 | *Star Wars Resistance: Yeager's Secret* | *[[Star Wars Resistance - Le Secret de Yeager\|Star Wars Resistance: Le Secret de Yeager]]* | "[[Fuel for the Fire]]," "[[The Platform Classic]]" |
-| [[2023]] | *[[Star Wars - The Bad Batch - The Series Novel\|Star Wars: The Bad Batch (junior novelization)]]* | *Star Wars: The Bad Batch - Le roman de la série* | *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* |
+| [[2023]] | *[[Star Wars - The Bad Batch - The Series Novel\|Star Wars: The Bad Batch - The Series Novel]]* | *Star Wars: The Bad Batch - Le roman de la série* | *[[Star Wars - The Bad Batch\|Star Wars: The Bad Batch]]* |
 
 ### Translated works
 

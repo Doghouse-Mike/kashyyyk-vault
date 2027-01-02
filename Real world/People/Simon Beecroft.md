@@ -1,8 +1,8 @@
 ---
 title: "Simon Beecroft"
 source: "https://starwars.fandom.com/wiki/Simon_Beecroft"
-revision: 15835936
-archived: 2026-12-03
+revision: 15914626
+archived: 2027-01-02
 categories:
   - "[[Category - Editors]]"
   - "[[Category - Reference work authors]]"
@@ -52,4 +52,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Simon_Beecroft)
 - [polski](https://www.ossus.pl/biblioteka/Simon_Beecroft)

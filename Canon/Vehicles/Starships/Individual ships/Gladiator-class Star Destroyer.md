@@ -1,17 +1,20 @@
 ---
 title: "Gladiator-class Star Destroyer"
 source: "https://starwars.fandom.com/wiki/Gladiator-class_Star_Destroyer"
-revision: 15709512
-archived: 2026-12-02
+revision: 15915431
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Kuat Drive Yards products]]"
   - "[[Category - Star Destroyer classes]]"
   - "[[Category - Starship classes of the Galactic Empire]]"
+  - "[[Category - Starship classes of the Imperial Remnant]]"
 counterpart: "[[Gladiator-class Star Destroyer - Legends]]"
 affiliation:
   - "[[Galactic Empire]]"
   - "[[Imperial Navy]]"
+  - "[[Imperial Remnant]]"
+  - "[[Thrawn's forces]]"
 type: "Escort frigate-classed Star Destroyer"
 model:
   - "[[Star Destroyer]]"
@@ -76,7 +79,7 @@ tags:
 > | Consumables | 2 [[Standard year\|years]][^Starships-and-Speeders-1] |
 > | **Usage** | |
 > | Role(s) | • Anti-[[Starship\|starship]][^Starships-and-Speeders-1]<br>• [[Blockade]][^Nexus-of-Power-3]<br>• Escort[^Starships-and-Speeders-1]<br>• [[Flagship]][^Nexus-of-Power-3]<br>• Long-range patrol[^Starships-and-Speeders-1]<br>• [[Orbital bombardment]][^Starships-and-Speeders-1]<br>• Star Destroyer escort (intended)[^Starships-and-Speeders-1] |
-> | Affiliation | • [[Galactic Empire]][^Starships-and-Speeders-1]<br>• [[Imperial Navy]][^Starships-and-Speeders-1] |
+> | Affiliation | • [[Galactic Empire]][^Starships-and-Speeders-1]<br>• [[Imperial Navy]][^Starships-and-Speeders-1]<br>• [[Imperial Remnant]][^AhsokaS2-trailer-4]<br>• [[Thrawn's forces]][^AhsokaS2-trailer-4] |
 
 The ***Gladiator*-class Star Destroyer**, otherwise simply referred to as the **Gladiator**, was a type of [[Capital ship|capital ship]] deployed by the [[Galactic Empire]] and its [[Imperial Navy|naval branch]] during its [[Imperial Era|reign]] over [[The galaxy|the galaxy]]. Initially designed by [[Starship|starship]] designer [[Walex Cantwell Blissex I]], the [[Warship|warship]] was designed to serve as a [[Star Destroyer]] escort for the [[Galactic Republic]] during the [[Clone Wars]], but was repurposed to perform as an independent, long-range patrol vessel. Capable of pacifying entire [[Star system|star systems]] for as long as two years without receiving supplies, the *Gladiator*-class operated a thousand-man crew of [[Officer|officers]], [[Pilot|pilots]] and other crew members, was the smallest of the Star Destroyers deployed by the Imperial Navy, measuring to 600 meters in length. The warship also held the capacity to perform system patrols, [[Orbital bombardment|orbital bombardments]] and escort missions, and consisted of a variation of its line, which was designated the *[[Gladiator I]]*.
 
@@ -119,45 +122,49 @@ Initially designed by Walex Blissex for action during the [[Clone Wars]] between
 
 A *Gladiator*-class Star Destroyer attacks the Royal City of Toydaria.
 
-During the Imperial Era, a group of three *Gladiator*-class Star Destroyers, three [[VT-49 Decimator|VT-49 Decimators]], and [[TIE - sa tactical bomber|TIE/sa tactical bombers]] destroyed an [[MC80 Liberty Type Heavy Star Cruiser|MC80 *Liberty* Type Heavy Star Cruiser]],[^Focus-Fire-4] while another attacked the [[Royal City (Toydaria)|Royal City]] of [[Toydaria]].[^Turbolaser-Salvo-5] As a result of making a good patrol craft, many Gladiators were dispatched to patrol duties in the [[Outer Rim Territories]] through remote systems that the [[Alliance to Restore the Republic|Rebel Alliance]] used to establish secret bases. The Empire believed these vessels were enough to perform their duties, and during this [[Time|time]] expected them to encounter [[Pirate|pirates]] in converted [[Freighter|freighters]] or salvaged starfighters. When a Gladiator did appear over a world that supported the Rebel Alliance, rebel forces there had little options except attempt to remain hidden, flee, or attempt to destroy the Gladiators.[^Starships-and-Speeders-1]
+During the Imperial Era, a group of three *Gladiator*-class Star Destroyers, three [[VT-49 Decimator|VT-49 Decimators]], and [[TIE - sa tactical bomber|TIE/sa tactical bombers]] destroyed an [[MC80 Liberty Type Heavy Star Cruiser|MC80 *Liberty* Type Heavy Star Cruiser]],[^Focus-Fire-5] while another attacked the [[Royal City (Toydaria)|Royal City]] of [[Toydaria]].[^Turbolaser-Salvo-6] As a result of making a good patrol craft, many Gladiators were dispatched to patrol duties in the [[Outer Rim Territories]] through remote systems that the [[Alliance to Restore the Republic|Rebel Alliance]] used to establish secret bases. The Empire believed these vessels were enough to perform their duties, and during this [[Time|time]] expected them to encounter [[Pirate|pirates]] in converted [[Freighter|freighters]] or salvaged starfighters. When a Gladiator did appear over a world that supported the Rebel Alliance, rebel forces there had little options except attempt to remain hidden, flee, or attempt to destroy the Gladiators.[^Starships-and-Speeders-1]
 
 During the [[Galactic Civil War]], the *[[Blood Ambition]]*, a *[[Gladiator I]]* variant, served as the [[Flagship|flagship]] of a [[Ralchio Nervi's task force|naval task force]] led by [[Captain]] [[Ralchio Nervi]]. The [[Task force|task force]] consisted of the [[Raider I-class corvette|*Raider I*-class corvettes]] *[[Sargantuan]]* and *[[Warhawk]]*, an [[Erle Hovlinn's invasion force|invasion force]] that consisted of two [[Battalion|battalions]] and was led by [[Lieutenant Colonel]] [[Erle Hovlinn]], and [[Squadron|squadrons]] of [[TIE - ln space superiority starfighter|TIE fighters]]. The task force participated in the [[Battle of Xorrn]], where it was destroyed.[^Friends-2]
 
 ## Behind the scenes
 
-The *Gladiator*-class Star Destroyer was first introduced into the *[[Star Wars]]* [[Canon|canon]] with *[[Nexus of Power]]*[^Nexus-of-Power-3] and further elaborated upon by *[[Starships and Speeders]]*.[^Starships-and-Speeders-1] It first appeared in [[Star Wars Legends|*Star Wars* Legends]] in *[[The Pirates of Tarnoonga]]*.[^Pirates-6]
+The *Gladiator*-class Star Destroyer was first introduced into the *[[Star Wars]]* [[Canon|canon]] with *[[Nexus of Power]]*[^Nexus-of-Power-3] and further elaborated upon by *[[Starships and Speeders]]*.[^Starships-and-Speeders-1] It first appeared in [[Star Wars Legends|*Star Wars* Legends]] in *[[The Pirates of Tarnoonga]]*.[^Pirates-7]
 
-In his concept art for an unused command ship for [[Ben Solo|Kylo Ren]] in [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], [[Ryan Church]] illustrated a design that closely resembles the *Gladiator*-class.[^Art-of-TROS-7]
+In his concept art for an unused command ship for [[Ben Solo|Kylo Ren]] in [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], [[Ryan Church]] illustrated a design that closely resembles the *Gladiator*-class.[^Art-of-TROS-8]
 
 ## Appearances
 
 - *[[Friends Like These]]* (First appearance)
+- *[[Ahsoka Season 2]]*
 
 ## Sources
 
 - *[[Nexus of Power]]* (First mentioned)
 - *[[Starships and Speeders]]*
 - [[Star Wars Starships & Vehicles 4|*Star Wars Starships & Vehicles*: Imperial Star Destroyer]] [[Starships and Vehicles|Starships and Vehicles: Star Destroyers and Siege Dreadnoughts]]
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Spark of Rebellion (Star Wars - Unlimited)|Spark of Rebellion]]* Card: [Gladiator Star Destroyer](https://starwarsunlimited.com/cards?cid=8294130780)  ([backup link](https://megalodon.jp/2026-1120-1506-26/https://starwarsunlimited.com:443/cards?cid=8294130780))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Spark of Rebellion (Star Wars - Unlimited)|Spark of Rebellion]]* Card: [Gladiator Star Destroyer](https://starwarsunlimited.com/cards?cid=8294130780)  (content now obsolete; [backup link](https://megalodon.jp/2026-1120-1506-26/https://starwarsunlimited.com:443/cards?cid=8294130780))
 
 - [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]*
 
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Focus Fire](https://starwarsunlimited.com/cards?cid=8905858173)  ([backup link](https://megalodon.jp/2026-0919-1337-48/https://starwarsunlimited.com:443/cards?cid=8905858173))
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Turbolaser Salvo](https://starwarsunlimited.com/cards?cid=8174214418)  ([backup link](https://megalodon.jp/2026-0919-1149-35/https://starwarsunlimited.com:443/cards?cid=8174214418))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Focus Fire](https://starwarsunlimited.com/cards?cid=8905858173)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1337-48/https://starwarsunlimited.com:443/cards?cid=8905858173))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Turbolaser Salvo](https://starwarsunlimited.com/cards?cid=8174214418)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1149-35/https://starwarsunlimited.com:443/cards?cid=8174214418))
+
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 
 [^Starships-and-Speeders-1]: *[[Starships and Speeders]]*
 [^Friends-2]: *[[Friends Like These]]*
 [^Nexus-of-Power-3]: *[[Nexus of Power]]*
-[^Focus-Fire-4]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Focus Fire](https://starwarsunlimited.com/cards?cid=8905858173)  ([backup link](https://megalodon.jp/2026-0919-1337-48/https://starwarsunlimited.com:443/cards?cid=8905858173))
-[^Turbolaser-Salvo-5]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Turbolaser Salvo](https://starwarsunlimited.com/cards?cid=8174214418)  ([backup link](https://megalodon.jp/2026-0919-1149-35/https://starwarsunlimited.com:443/cards?cid=8174214418))
-[^Pirates-6]: ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Pirates of Tarnoonga]]"
-[^Art-of-TROS-7]: *[[The Art of Star Wars - The Rise of Skywalker|The Art of Star Wars: The Rise of Skywalker]]*
+[^AhsokaS2-trailer-4]: [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
+[^Focus-Fire-5]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Focus Fire](https://starwarsunlimited.com/cards?cid=8905858173)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1337-48/https://starwarsunlimited.com:443/cards?cid=8905858173))
+[^Turbolaser-Salvo-6]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Jump to Lightspeed (Star Wars - Unlimited)|Jump to Lightspeed]]* Card: [Turbolaser Salvo](https://starwarsunlimited.com/cards?cid=8174214418)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1149-35/https://starwarsunlimited.com:443/cards?cid=8174214418))
+[^Pirates-7]: ![DroidsLogoMini|44](https://static.wikia.nocookie.net/starwars/images/0/0f/DroidsLogoMini.jpg/revision/latest/scale-to-width-down/800) *[[Star Wars - Droids - The Adventures of R2-D2 and C-3PO|Star Wars: Droids: The Adventures of R2-D2 and C-3PO]]* — "[[The Pirates of Tarnoonga]]"
+[^Art-of-TROS-8]: *[[The Art of Star Wars - The Rise of Skywalker|The Art of Star Wars: The Rise of Skywalker]]*
 
 In other languages
 
 - [čeština](https://starwars.fandom.com/cs/wiki/Hv%C4%9Bzdn%C3%BD_destruktor_t%C5%99%C3%ADdy_Gladiator)
 
 - Related categories:
-- Gladiator-class Star Destroyers
+- [[Category - Gladiator-class Star Destroyers|Gladiator-class Star Destroyers]]

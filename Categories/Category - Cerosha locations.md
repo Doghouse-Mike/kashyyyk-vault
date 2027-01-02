@@ -16,11 +16,13 @@ This category is for locations on [[Cerosha]].
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6)
+## Pages in this category (8)
 
 - [[Boralic Sea]]
 - [[Cairos]]
 - [[Mock]]
 - [[Müch]]
 - [[Solace]]
+- [[Solace orphanage]]
 - [[Unidentified Brotherhood of the Ninth Door temple]]
+- [[Unidentified pirate camp (Cerosha)]]

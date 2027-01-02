@@ -1,8 +1,8 @@
 ---
 title: "Broof Yurdel"
 source: "https://starwars.fandom.com/wiki/Broof_Yurdel"
-revision: 15558561
-archived: 2026-12-02
+revision: 15915042
+archived: 2027-01-02
 categories:
   - "[[Category - Cularin Militia members]]"
   - "[[Category - Cularin residents]]"
@@ -27,6 +27,7 @@ tags:
 > | **Descriptive information** | |
 > | Species | [[Gungan - Legends\|Gungan]][^TRW-1] |
 > | Gender | [[Gender - Legends\|Male]][^TRW-1] |
+> | Pronouns | He/him[^TRW-1] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Gungan Grand Army - Legends\|Gungan Grand Army]][^TRW-1]<br>• [[Gungan Security]][^TRW-1]<br>• [[Cularin resistance]][^TRW-1][^ARv-2]<br>• [[Cularin Militia]][^CME-3] |
 
@@ -89,5 +90,3 @@ When the [[Thaereian military]] seemed to be exceeding its mandate in protecting
 [^TRW-1]: "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^ARv-2]: "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 [^CME-3]: [Cularin's Militia: Exposed!](https://web.archive.org/web/20090603045620/http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030109exposed) on [[Wizards.com]]  ([original site](http://www.wizards.com/default.asp?x=starwars/livingforce/swlf20030109exposed) is defunct)
-
-≈

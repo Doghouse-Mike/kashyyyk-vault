@@ -3,8 +3,8 @@ title: "Disney Gallery: The Book of Boba Fett"
 aliases:
   - "Disney Gallery: The Book of Boba Fett"
 source: "https://starwars.fandom.com/wiki/Disney_Gallery:_The_Book_of_Boba_Fett"
-revision: 15692723
-archived: 2026-12-02
+revision: 15915496
+archived: 2027-01-02
 categories:
   - "[[Category - 2022 releases]]"
   - "[[Category - Disney Gallery]]"
@@ -63,7 +63,7 @@ Droid models
 
 Events
 
-| - [[Imperial Era]]   - [[Mission to Mandalore]]   - [[Great Purge of Mandalore]]     - [[Night of a Thousand Tears]] - [[New Republic Era]]   - [[Attack on Jabba's Palace (Boba Fett)\|Attack on Jabba's Palace]]   - [[Attack on the Kintan Striders]]   - [[Battle of Tython (9 ABY)\|Battle of Tython]]   - [[Hunt for Fennec Shand]]   - [[Firespray heist\|Recovery of *Slave I*]]   - [[War against the Pykes]] - [[Massacre of a Tusken Raider tribe]] - [[Rescue of Han Solo]] |
+| - [[Imperial Era]]   - [[Mission to Mandalore]]   - [[Great Purge of Mandalore]]     - [[Night of a Thousand Tears]] - [[New Republic Era]]   - [[Attack on Jabba's Palace (Boba Fett)\|Attack on Jabba's Palace]]   - [[Attack on the Kintan Striders]]   - [[Battle of Tython (9 ABY)\|Battle of Tython]]   - [[Hunt for Fennec Shand]]   - [[Firespray heist\|Recovery of *Slave I*]]   - [[War against the Pykes]] - [[Tusken massacre]] - [[Rescue of Han Solo]] |
 | --- |
 
 Locations

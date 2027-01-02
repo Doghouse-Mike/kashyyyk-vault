@@ -3,8 +3,8 @@ title: "Star Wars Insider 163"
 aliases:
   - "Insider 163"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Insider_163"
-revision: 15770261
-archived: 2026-12-03
+revision: 15919721
+archived: 2027-01-02
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Star Wars Insider issues]]"

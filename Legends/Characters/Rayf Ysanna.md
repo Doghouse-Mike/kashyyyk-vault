@@ -4,8 +4,8 @@ aliases:
   - "Rayf"
   - "Rayf Solusar"
 source: "https://starwars.fandom.com/wiki/Rayf_Ysanna"
-revision: 15805936
-archived: 2026-12-02
+revision: 15919849
+archived: 2027-01-02
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Jedi trainees of the New Jedi Order]]"
@@ -26,16 +26,16 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Homeworld | [[Ossus - Legends\|Ossus]] |
-> | Born | [[5 BBY - Legends\|5 BBY]][^DE2-1] |
+> | Homeworld | [[Ossus - Legends\|Ossus]][^DEII-3-1] |
+> | Born | [[5 BBY - Legends\|5 BBY]][^DEII-3-1] |
 > | Died | [[11 ABY - Legends\|11 ABY]],[^TNEC-2] [[Onderon - Legends\|Onderon]][^Empire-s-End-2-3] |
 > | **Descriptive information** | |
 > | Species | [[Human - Legends\|Human]] |
 > | Gender | [[Gender - Legends\|Male]] |
 > | Hair color | [[Color - Legends\|Black]] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | • [[Ysanna - Legends\|Ysanna]]<br>• [[New Jedi Order]]<br>• [[New Republic - Legends\|New Republic]] |
-> | Masters | • [[Luke Skywalker - Legends\|Luke Skywalker]]<br>• [[Empatojayos Brand]][^DE2-1] |
+> | Affiliation(s) | • [[Ysanna - Legends\|Ysanna]][^DEII-3-1]<br>• [[New Jedi Order]][^DEII-6-4]<br>• [[New Republic - Legends\|New Republic]] |
+> | Masters | • [[Luke Skywalker - Legends\|Luke Skywalker]][^DEII-6-4]<br>• [[Empatojayos Brand]][^DEII-6-4] |
 
 > "*The sons of the Jedi are strong in the Force.*"
 >
@@ -58,7 +58,7 @@ While protecting [[Han Solo - Legends|Han Solo]] and [[Leia Organa Solo - Legend
 
 While on the planet [[Onderon - Legends|Onderon]] during the events of [[Star Wars - Empire's End|*Empire's End*]], Rayf was depicted wielding a green-bladed lightsaber. Yet within the flashback sequences of [[Crimson Empire 3|*Crimson Empire* #3]], he is erroneously depicted with a blue-bladed lightsaber.
 
-Although Rayf appeared in the *[[Dark Empire II (audio drama)|Dark Empire II audio drama]]*, all mention and depiction of him from *[[Star Wars - Empire's End|Star Wars: Empire's End]]*, including his death, is cut from the [[Empire's End (audio drama)|audio drama]]. The [[Ysanna - Legends|Ysanna]] only mention Jem as having left with Luke and Kam and Rayf's role of protecting Leia and Anakin on Onderon is replaced by [[Modon Kira (Galactic Civil War)|Modon Kira]].[^EEAudio-5]
+Although Rayf appeared in the *[[Dark Empire II (audio drama)|Dark Empire II audio drama]]*, all mention and depiction of him from *[[Star Wars - Empire's End|Star Wars: Empire's End]]*, including his death, is cut from the [[Empire's End (audio drama)|audio drama]]. The [[Ysanna - Legends|Ysanna]] only mention Jem as having left with Luke and Kam and Rayf's role of protecting Leia and Anakin on Onderon is replaced by [[Modon Kira (Galactic Civil War)|Modon Kira]].[^EEAudio-6]
 
 ## Appearances
 
@@ -89,11 +89,12 @@ Although Rayf appeared in the *[[Dark Empire II (audio drama)|Dark Empire II aud
 
 ## Notes and references
 
-[^DE2-1]: ° *[[Star Wars - Dark Empire II|Star Wars: Dark Empire II]]*
+[^DEII-3-1]: [[Dark Empire II 3|*Dark Empire II* 3]]
 [^TNEC-2]: *[[The New Essential Chronology]]*
 [^Empire-s-End-2-3]: [[Empire's End 2|*Empire's End* 2]]
-[^EE1-4]: [[Empire's End 1|*Empire's End* 1]]
-[^EEAudio-5]: [[Empire's End (audio drama)|*Empire's End* audio drama]]
+[^DEII-6-4]: [[Dark Empire II 6|*Dark Empire II* 6]]
+[^EE1-5]: [[Empire's End 1|*Empire's End* 1]]
+[^EEAudio-6]: [[Empire's End (audio drama)|*Empire's End* audio drama]]
 
 In other languages
 

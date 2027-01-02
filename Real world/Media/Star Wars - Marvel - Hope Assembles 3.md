@@ -3,8 +3,8 @@ title: "Star Wars/Marvel: Hope Assembles 3"
 aliases:
   - "Star Wars/Marvel: Hope Assembles 3"
 source: "https://starwars.fandom.com/wiki/Star_Wars/Marvel:_Hope_Assembles_3"
-revision: 15909933
-archived: 2026-12-27
+revision: 15915192
+archived: 2027-01-02
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Future comics]]"

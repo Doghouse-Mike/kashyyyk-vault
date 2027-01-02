@@ -1,8 +1,8 @@
 ---
 title: "Fissark Tozan"
 source: "https://starwars.fandom.com/wiki/Fissark_Tozan"
-revision: 15878441
-archived: 2026-12-02
+revision: 15915414
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Individuals of unspecified gender]]"
@@ -43,4 +43,5 @@ tags:
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Fissark_Tozan)
 - [polski](https://www.ossus.pl/biblioteka/Fissark_Tozan)

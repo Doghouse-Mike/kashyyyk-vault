@@ -1,8 +1,8 @@
 ---
 title: "Sul-Nath-Rune"
 source: "https://starwars.fandom.com/wiki/Sul-Nath-Rune"
-revision: 15820150
-archived: 2026-12-03
+revision: 15919966
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cereans]]"

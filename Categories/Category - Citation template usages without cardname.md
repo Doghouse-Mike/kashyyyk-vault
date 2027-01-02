@@ -3,10 +3,10 @@ title: "Category:Citation template usages without cardname"
 aliases:
   - "Category:Citation template usages without cardname"
 source: "https://starwars.fandom.com/wiki/Category:Citation_template_usages_without_cardname"
-revision: 15875068
-archived: 2026-12-21
+revision: 15914995
+archived: 2027-01-02
 categories:
-  - "[[Category - High-priority template and page issues]]"
+  - "[[Category - High-priority template and page issues - Empty]]"
   - "[[Category - Template usages with missing parameters]]"
 tags:
   - fandom/starwars

@@ -3,8 +3,8 @@ title: "Category:Images of Venisa Doza's X-wing"
 aliases:
   - "Category:Images of Venisa Doza's X-wing"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Venisa_Doza's_X-wing"
-revision: 12610086
-archived: 2026-12-22
+revision: 15918785
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

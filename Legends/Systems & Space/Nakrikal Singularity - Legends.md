@@ -4,8 +4,8 @@ aliases:
   - "Nakrikal Singularity/Legends"
   - "Nakrikal Singularity system/Legends"
 source: "https://starwars.fandom.com/wiki/Nakrikal_Singularity/Legends"
-revision: 15781357
-archived: 2026-12-02
+revision: 15919471
+archived: 2027-01-02
 categories:
   - "[[Category - Black holes]]"
   - "[[Category - Grumani sector locations]]"
@@ -82,8 +82,8 @@ The Nakrikal Singularity was first mentioned in [[The Knight Errant Gazetteer|*E
 
 ## Sources
 
+- [[The Knight Errant Gazetteer|*Essential Atlas* Extra: The *Knight Errant* Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) (First mentioned)
 - [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
-- [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) (First mentioned)
 
 ## Notes and references
 

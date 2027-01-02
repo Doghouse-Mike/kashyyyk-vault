@@ -5,8 +5,8 @@ aliases:
   - "Vac tube"
   - "Vacc tube"
 source: "https://starwars.fandom.com/wiki/Toilet"
-revision: 15820886
-archived: 2026-12-03
+revision: 15914386
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Hygiene]]"
@@ -27,7 +27,7 @@ A toilet at the [[Narkina 5 Imperial Prison Complex]]
 > ―[[G'kolu]], to [[Teal]]
 >
 
-A **toilet**, also known as a **lavatory** or **vacc tube**, was a fixture often found in various buildings, such as private homes and businesses, as well as [[Starship|starships]] like the *[[Wayward Current]]*, used for the disposal of bodily wastes.[^Legends-1] After sneaking aboard [[Rose Tico]]'s and [[Finn]]'s [[Resistance transport pod|transport pod]] to [[Mission to Canto Bight|accompany]] them to [[Canto Bight]], [[BB-8]] was found by Finn in the ship's toilet.[^Expanded-Edition-2]
+A **toilet**, also known as a **lavatory** or **vacc tube**, was a fixture often found in various buildings, such as private homes and businesses, as well as [[Starship|starships]] like the *[[Wayward Current]]*, used for the disposal of [[Urine|bodily wastes]].[^Legends-1] After sneaking aboard [[Rose Tico]]'s and [[Finn]]'s [[Resistance transport pod|transport pod]] to [[Mission to Canto Bight|accompany]] them to [[Canto Bight]], [[BB-8]] was found by Finn in the ship's toilet.[^Expanded-Edition-2]
 
 [[Zev Senesca]], one of the [[Alliance to Restore the Republic|Rebels]] stationed at [[Echo Base]] on the [[Water|ice]]-[[Planet|planet]] of [[Hoth]], observed that some the Rebels attempted to find solace in their surroundings by extolling the natural beauty of the expansive ice plains and glaciers. Senesca, on the other hand, would prefer to exchange all the natural splendor in [[The galaxy|the galaxy]] for a toilet that did not subject one to freezing [[Temperature|temperatures]] while seated.[^Rogue-Two-3]
 

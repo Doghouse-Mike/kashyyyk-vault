@@ -4,8 +4,8 @@ aliases:
   - "Sensorscope/Legends"
   - "Droid sensorscope"
 source: "https://starwars.fandom.com/wiki/Sensorscope/Legends"
-revision: 15784743
-archived: 2026-12-03
+revision: 15918012
+archived: 2027-01-02
 categories:
   - "[[Category - Droid sensors]]"
   - "[[Category - General purpose sensors]]"

@@ -1,8 +1,8 @@
 ---
 title: "Darker"
 source: "https://starwars.fandom.com/wiki/Darker"
-revision: 14979535
-archived: 2026-12-02
+revision: 15915862
+archived: 2027-01-02
 categories:
   - "[[Category - Force entities]]"
   - "[[Category - Legends articles]]"

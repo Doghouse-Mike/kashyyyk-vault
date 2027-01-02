@@ -1,8 +1,8 @@
 ---
 title: "Kassek-Ka's clan"
 source: "https://starwars.fandom.com/wiki/Kassek-Ka's_clan"
-revision: 10780777
-archived: 2026-12-02
+revision: 15914711
+archived: 2027-01-02
 categories:
   - "[[Category - Codru-Ji clans]]"
   - "[[Category - Legends articles]]"

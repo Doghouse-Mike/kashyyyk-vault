@@ -4,8 +4,8 @@ aliases:
   - "Mission to Reclem Station"
   - "Skirmish in the Sereeda Waypoint"
 source: "https://starwars.fandom.com/wiki/Mission_to_Reklam_Station"
-revision: 15824192
-archived: 2026-12-02
+revision: 15915294
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 2 BBY]]"
   - "[[Category - Battles in the Tharin sector]]"
@@ -28,7 +28,7 @@ tags:
 > | Objective | Steal a [[Squadron\|squadron]] of [[BTL-A4 Y-wing assault starfighter - bomber\|Y-wing starfighters]] from [[Reklam Station]][^Steps-1] |
 > | Date | [[2 BBY]][^Timelines-2] |
 > | Place | • [[Sereeda Waypoint]][^Steps-1]<br>• Reklam Station, [[Yarma]][^Steps-1] |
-> | Outcome | • [[Phoenix Cell]] victory[^Steps-1]<br>• 6 Y-Wings captured[^Steps-1]<br>• The *[[Phantom]]* is destroyed[^Steps-1]<br>• Reklam Station destroyed[^Steps-1]<br>• Beginning of the Lothal campaign[^Steps-1] |
+> | Outcome | • [[Phoenix Cell]] victory[^Steps-1]<br>• 7 Y-Wings captured[^Steps-1]<br>• The *[[Phantom]]* is destroyed[^Steps-1]<br>• Reklam Station destroyed[^Steps-1]<br>• Beginning of the Lothal campaign[^Steps-1] |
 
 > "*If we could steal a squadron's worth...*"\
 > "*They would be key to building a strike fleet.*"
@@ -36,7 +36,7 @@ tags:
 > ―Hera Syndulla and Jun Sato discussing the mission objective
 >
 
-In [[2 BBY]], [[Phoenix Cell]] launched a **mission to Reklam Station** to steal a [[Squadron|squadron]] of [[BTL-A4 Y-wing assault starfighter - bomber|BTL-A4 Y-wing assault starfighter/bombers]] from the [[Galactic Empire]] on [[Reklam Station]]. A team of rebels led by the newly appointed [[Lieutenant Commander]] [[Ezra Bridger]] raided the station. Despite losing the [[Shuttle|shuttle]] *[[Phantom]]*, the rebels succeeded in stealing six Y-wings and liberating several [[Ugnaught]] laborers. Under orders from [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]], [[Governor]] [[Arihnda Pryce]]'s Imperial forces allowed the rebels to escape into [[Hyperspace|hyperspace]].
+In [[2 BBY]], [[Phoenix Cell]] launched a **mission to Reklam Station** to steal a [[Squadron|squadron]] of [[BTL-A4 Y-wing assault starfighter - bomber|BTL-A4 Y-wing assault starfighter/bombers]] from the [[Galactic Empire]] on [[Reklam Station]]. A team of rebels led by the newly appointed [[Lieutenant Commander]] [[Ezra Bridger]] raided the station. Despite losing the [[Shuttle|shuttle]] *[[Phantom]]*, the rebels succeeded in stealing seven Y-wings and liberating several [[Ugnaught]] laborers. Under orders from [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]], [[Governor]] [[Arihnda Pryce]]'s Imperial forces allowed the rebels to escape into [[Hyperspace|hyperspace]].
 
 ## Prelude
 

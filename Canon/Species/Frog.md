@@ -4,8 +4,8 @@ aliases:
   - "Belsavis frog"
   - "Frog/Canon"
 source: "https://starwars.fandom.com/wiki/Frog"
-revision: 15709079
-archived: 2026-12-02
+revision: 15919263
+archived: 2027-01-02
 categories:
   - "[[Category - Amphibians]]"
   - "[[Category - Canon articles]]"
@@ -88,6 +88,10 @@ A [[Unidentified Nal Hutta frog|large species of frog]] lived in a [[Swamp|swamp
 - *[[Star Wars - The Secrets of the Bounty Hunters|Star Wars: The Secrets of the Bounty Hunters]]*
 - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]*
 
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
+
 ## Notes and references
 
 [^Ep-6-1]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
@@ -115,4 +119,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AB%E3%82%A8%E3%83%AB)
 
 - Related categories:
-- Frogs
+- [[Category - Frogs|Frogs]]

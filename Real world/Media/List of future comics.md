@@ -4,8 +4,8 @@ aliases:
   - "Future comics"
   - "Upcoming comics"
 source: "https://starwars.fandom.com/wiki/List_of_future_comics"
-revision: 15909507
-archived: 2026-12-25
+revision: 15915155
+archived: 2027-01-02
 categories:
   - "[[Category - Future comics]]"
   - "[[Category - Future hardcover collections]]"
@@ -19,9 +19,9 @@ This is a **list of future *[[Star Wars]]* [[Star Wars comic books|comics]]**.
 
 | Title | Type | Publish date |
 | --- | --- | --- |
-| [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | Comic book | [[January 13]], [[2027]] |
-| *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1\|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]* | Hardcover | [[January 19]], 2027 |
+| *[[Star Wars Legends - The Clone Wars Omnibus Vol. 1\|Star Wars Legends: The Clone Wars Omnibus Vol. 1]]* | Hardcover | [[January 19]], [[2027]] |
 | [[Ahsoka — Escape from Thrawn 1\|*Ahsoka — Escape from Thrawn* 1]] | Comic book | [[January 20]], 2027 |
+| [[Star Wars - Marvel - Hope Assembles 1\|*Star Wars/Marvel: Hope Assembles* 1]] | Comic book | January 20, 2027 |
 | [[Star Wars - Galaxy's Edge – Echoes of the Empire (trade paperback)\|*Star Wars: Galaxy's Edge – Echoes of the Empire*]] | Trade paperback | [[January 26]], 2027 |
 | [[Star Wars - Skywalker Strikes (compact edition)\|*Star Wars: Skywalker Strikes* compact edition]] | Trade paperback | January 26, 2027 |
 | *[[Star Wars Jedi - Fallen Order - The Manga, Vol. 1\|Star Wars Jedi: Fallen Order: The Manga, Vol. 1]]* | Manga paperback | January 26, 2027 |

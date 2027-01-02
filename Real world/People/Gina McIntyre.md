@@ -1,8 +1,8 @@
 ---
 title: "Gina McIntyre"
 source: "https://starwars.fandom.com/wiki/Gina_McIntyre"
-revision: 14232900
-archived: 2026-12-02
+revision: 15914605
+archived: 2027-01-02
 categories:
   - "[[Category - Non-fiction authors]]"
 kind: "People"
@@ -30,3 +30,7 @@ tags:
 ## Notes and references
 
 [^Icons-1]: *[[Star Wars Icons - Han Solo|Star Wars Icons: Han Solo]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Gina_McIntyre)

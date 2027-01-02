@@ -25,7 +25,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (138)
+## Pages in this category (139)
 
 - [[Acaadi]]
 - [[Ako Domi]]
@@ -106,6 +106,7 @@ In other languages
 - [[Lerred]]
 - [[Lexia Ginorra]]
 - [[Lilith]]
+- [[Lokan]]
 - [[Lycan]]
 - [[Lyla]]
 - [[Lyrrad]]

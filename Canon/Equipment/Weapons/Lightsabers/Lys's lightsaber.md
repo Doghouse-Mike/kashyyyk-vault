@@ -4,8 +4,8 @@ aliases:
   - "Lys Solay's lightsaber"
   - "Lys' lightsaber"
 source: "https://starwars.fandom.com/wiki/Lys's_lightsaber"
-revision: 15816205
-archived: 2026-12-02
+revision: 15919814
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Purple lightsabers]]"

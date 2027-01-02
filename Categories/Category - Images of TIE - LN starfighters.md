@@ -3,8 +3,8 @@ title: "Category:Images of TIE/LN starfighters"
 aliases:
   - "Category:Images of TIE/LN starfighters"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/LN_starfighters"
-revision: 15655242
-archived: 2026-12-22
+revision: 15918461
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

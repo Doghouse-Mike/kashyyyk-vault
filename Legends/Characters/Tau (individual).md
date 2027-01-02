@@ -3,8 +3,8 @@ title: "Tau (individual)"
 aliases:
   - "Xesh (Force Hound)"
 source: "https://starwars.fandom.com/wiki/Tau_(individual)"
-revision: 15649755
-archived: 2026-12-03
+revision: 15916917
+archived: 2027-01-02
 categories:
   - "[[Category - Force Hounds]]"
   - "[[Category - Humans]]"

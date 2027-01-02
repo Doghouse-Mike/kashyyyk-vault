@@ -4,8 +4,8 @@ aliases:
   - "Kai Brightstar's second lightsaber"
   - "Yoda's training lightsaber"
 source: "https://starwars.fandom.com/wiki/Brightstar's_second_lightsaber"
-revision: 15902464
-archived: 2026-12-21
+revision: 15919809
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Green lightsabers]]"

@@ -23,7 +23,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (318)
+## Pages in this category (319)
 
 - [['Chaser'|"Chaser"]]
 - [['Deathfire'|"Deathfire"]]
@@ -302,6 +302,7 @@ In other languages
 - [[Unidentified conscription trooper pilot]]
 - [[Unidentified Imperial Navy Pilot (Archeon Nebula)]]
 - [[Unidentified Imperial pilot (Amara Kel)]]
+- [[Unidentified Imperial pilot (Lahodra VI)]]
 - [[Unidentified Imperial pilot (Lothal)]]
 - [[Unidentified Imperial shuttle pilot (Jedha)]]
 - [[Unidentified pilot (Furious)]]

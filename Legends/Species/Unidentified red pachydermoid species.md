@@ -4,8 +4,8 @@ aliases:
   - "Red elephant species"
   - "Red pachydermoid species"
 source: "https://starwars.fandom.com/wiki/Unidentified_red_pachydermoid_species"
-revision: 15808708
-archived: 2026-12-03
+revision: 15916397
+archived: 2027-01-02
 categories:
   - "[[Category - Elephantine sentient species]]"
   - "[[Category - Legends articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Phaegon III"
 source: "https://starwars.fandom.com/wiki/Phaegon_III"
-revision: 15389928
-archived: 2026-12-02
+revision: 15919514
+archived: 2027-01-02
 categories:
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Legends articles]]"

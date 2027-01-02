@@ -3,8 +3,8 @@ title: "March 1"
 aliases:
   - "Mar 1"
 source: "https://starwars.fandom.com/wiki/March_1"
-revision: 15900695
-archived: 2026-12-21
+revision: 15915623
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -46,6 +46,7 @@ tags:
 - [[2013]] – "[[The Wrong Jedi]]" airs in Canada.
 - [[2016]] – *[[Dark Disciple]]* paperback published.
 - [[2017]] – [[Star Wars (2015) 29|*Star Wars* (2015) 29]] published.
+- 2017 – [[LEGO Star Wars 21|*LEGO Star Wars* 21]] published.[^LSW21-3]
 - [[2019]] – "[[Han Solo – Taking Flight for his Friends]]" airs on YouTube.
 - [[2022]] – *[[The High Republic - Mission to Disaster|The High Republic: Mission to Disaster]]* published in hardcover.
 - 2022 – [[Star Wars - Galactic Starcruiser|*Star Wars*: Galactic Starcruiser]] opens.
@@ -64,6 +65,7 @@ tags:
 
 [^Steven-Barnes-1]: [Steven E. Barnes](https://www.thehistorymakers.org/biography/steven-e-barnes) on *[The HistoryMakers](https://thehistorymakers.org/)* ([backup link](https://web.archive.org/web/20261218090314/https://www.thehistorymakers.org/biography/steven-e-barnes))
 [^Ron-Howard-2]: *[[This Week! in Star Wars]]* [Ben Solo Turns to the Dark Side, The Rise of Skywalker Expands, and More!](https://www.youtube.com/watch?v=GgnODdf3L3Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235405/https://www.youtube.com/watch?v=GgnODdf3L3Y)) ([Posted on StarWars.com](https://web.archive.org/web/20200323171134/https://www.starwars.com/video/ben-solo-turns-to-the-dark-side-the-rise-of-skywalker-expands-and-more))
+[^LSW21-3]: [LEGO Star Wars Magazin 21](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-21) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-21))
 
 ## External links
 

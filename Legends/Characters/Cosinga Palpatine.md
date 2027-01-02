@@ -3,8 +3,8 @@ title: "Cosinga Palpatine"
 aliases:
   - "Cosinga"
 source: "https://starwars.fandom.com/wiki/Cosinga_Palpatine"
-revision: 15420669
-archived: 2026-12-02
+revision: 15914713
+archived: 2027-01-02
 categories:
   - "[[Category - Bureaucrats]]"
   - "[[Category - Humans]]"

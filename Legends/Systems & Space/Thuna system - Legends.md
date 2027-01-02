@@ -3,8 +3,8 @@ title: "Thuna system/Legends"
 aliases:
   - "Thuna system/Legends"
 source: "https://starwars.fandom.com/wiki/Thuna_system/Legends"
-revision: 15773469
-archived: 2026-12-03
+revision: 15918907
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Locations in grid square I-6]]"
@@ -45,7 +45,7 @@ Assumption ends here.
 
 The Thuna system was first mentioned in *[[Scavenger's Guide to Droids]]*, a [[2009]] sourcebook published by [[Wizards of the Coast]] for the *[[Star Wars Roleplaying Game]]*. *Scavenger's Guide to Droids* described the system in a [[Roleplaying game|roleplaying]] adventure seed, which this article assumes plays out as described.[^Scavenger-s-Guide-2]
 
-The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the 2009 reference book *[[The Essential Atlas]]* was the first source to identify the system by its proper name and placed it in grid square I-6.[^EAOC-1]
+The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the 2009 reference book *[[The Essential Atlas]]* was the first source to identify the system by its proper name and placed it in grid square I-6.[^EAOC-1] It was added in the Companion's second iteration, which was released on [[November 24]], 2009.[^EAOC-Date-4]
 
 ## Sources
 
@@ -57,6 +57,7 @@ The [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online C
 [^EAOC-1]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 [^Scavenger-s-Guide-2]: *[[Scavenger's Guide to Droids]]*
 [^Date-3]: *[[Scavenger's Guide to Droids]]* establishes that the production of [[MEV-series medical evacuation droid|MEV-series medical evacuation droids]] began ten [[Standard year - Legends|years]] before the [[First Battle of Geonosis - Legends|start]] of the [[Clone Wars - Legends|Clone Wars]], which corresponds to [[32 BBY - Legends|32 BBY]] per *[[The New Essential Chronology]]*. According to *Scavenger's Guide to Droids*, a MEV-series [[Medical droid - Legends|droid]] was involved in the consequences of the [[Groundquake - Legends|groundquake]] on [[Thuna III]], therefore the disaster must have occurred at some point by that date.
+[^EAOC-Date-4]: The [second version](https://web.archive.org/web/20100202172943/http://starwars.com/atlas/index.html?page=2) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[November 24]], [[2009]] according to  [*Star Wars: The Essential Atlas* Online Companion](https://web.archive.org/web/20100102055857/https://www.starwars.com/atlas/index.html) on [[StarWars.com]] ([[November 24]], [[2009]])  ([original site](https://www.starwars.com/atlas/index.html) is defunct).
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Katraasii Spaceport"
 source: "https://starwars.fandom.com/wiki/Katraasii_Spaceport"
-revision: 15913712
-archived: 2026-12-31
+revision: 15914421
+archived: 2027-01-02
 categories:
   - "[[Category - Cities]]"
   - "[[Category - Legends articles]]"
@@ -11,6 +11,7 @@ points_of_interest:
   - "[[Abron Mar]]"
   - "[[Unidentified cantina 1 (Katraasii)]]"
   - "[[Unidentified cantina 2 (Katraasii)]]"
+  - "[[Unidentified cantina 3 (Katraasii)]]"
 population:
   - "Humans"
   - "Ugnaughts"
@@ -32,7 +33,7 @@ tags:
 > |---|---|
 > | **Location information** | |
 > | Celestial body | [[Katraasii]][^MOTS-1] |
-> | Points of interest | • [[Katraasii Droid Ballet Studio]][^MOTS-1]<br>• [[Abron Mar]]'s favorite [[Unidentified cantina 1 (Katraasii)\|cantina]][^MOTS-1]<br>• A [[Unidentified cantina 2 (Katraasii)\|cantina]][^MOTS-1] |
+> | Points of interest | • [[Katraasii Droid Ballet Studio]][^MOTS-1]<br>• [[Abron Mar]]'s favorite [[Unidentified cantina 1 (Katraasii)\|cantina]][^MOTS-1]<br>• A [[Unidentified cantina 2 (Katraasii)\|cantina]][^MOTS-1]<br>• A [[Unidentified cantina 3 (Katraasii)\|cantina]][^MOTS-1] |
 > | **Societal information** | |
 > | Population | • [[Human - Legends\|Humans]][^MOTS-1]<br>• [[Ugnaught - Legends\|Ugnaughts]][^MOTS-1]<br>• [[Gran - Legends\|Gran]][^MOTS-1]<br>• [[Trandoshan - Legends\|Trandoshans]][^MOTS-1]<br>• [[Weequay - Legends\|Weequay]][^MOTS-1] |
 > | Affiliation | • [[Takara's organization]][^MOTS-1]<br>• [[Dark Empire]][^MOTS-1] |

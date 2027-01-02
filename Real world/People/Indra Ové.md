@@ -1,8 +1,8 @@
 ---
 title: "Indra Ové"
 source: "https://starwars.fandom.com/wiki/Indra_Ové"
-revision: 15596164
-archived: 2026-12-02
+revision: 15914579
+archived: 2027-01-02
 categories:
   - "[[Category - Star Wars - Episode IX The Rise of Skywalker actors]]"
   - "[[Category - Star Wars - The Acolyte actors]]"
@@ -36,3 +36,7 @@ tags:
 
 - [Indra Ové](https://en.wikipedia.org/wiki/Indra_Ov%C3%A9) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Indra Ové](https://www.imdb.com/name/nm0654049) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Indra_Ov%C3%A9)

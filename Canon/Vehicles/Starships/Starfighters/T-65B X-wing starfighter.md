@@ -4,8 +4,8 @@ aliases:
   - "T-65B"
   - "T-65B \"X-wing\" Multi-Role starfighter"
 source: "https://starwars.fandom.com/wiki/T-65B_X-wing_starfighter"
-revision: 15910842
-archived: 2026-12-27
+revision: 15915063
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Starship classes of the Alliance to Restore the Republic]]"
@@ -129,13 +129,6 @@ The T-65B X-wing [[Starfighter|starfighter]],[^Ultimate-Star-Wars-1] referred to
 
 It had two pairs of wing-like strike foils, or [[S-foils]], mounted at the rear of the craft on opposite sides. Normally, the foils on each side locked in place flush against each other; during combat, however, the foils were folded out. This gave the craft its distinctive "X"-like appearance when viewed from the front or rear. The S-foils were controlled by an [[S-foil servo actuator]] located in the back of the starfighter.[^SWCT-9] With the S-foils open in attack position, the craft had a greater spread of fire as opposed to whilst shut.[^youtube-rebels-recon-29]
 
-![Carson Teva in the cockpit of his T-65B X-wing|275](https://static.wikia.nocookie.net/starwars/images/b/b1/Carson-in-Xwing.jpg/revision/latest/scale-to-width-down/800)
-
-> [!quote] Image text
-> Carson Teva in the cockpit of his T-65B X-wing
-
-Carson Teva in the cockpit of his T-65B X-wing
-
 The [[Cockpit|cockpit]] had flight controls similar to those of the [[T-16 skyhopper]], an [[Airspeeder|airspeeder]] also produced by Incom Corporation,[^Encyc-2][^RSOWM-3] along with a [[Targeting computer|targeting computer]] with holographic imaging system.[^RSOWM-3] Under the X-wing was a cargo compartment,[^SWCT-9] a [[Repulsorlift|repulsorlift]], and three reinforced landing legs to protect the craft from rough landings and take-offs.[^RSOWM-3] Painted stripes on the rear of the S-foils identified each craft.[^Databank-X-wing-History-30]
 
 S-foils in attack position provided the X-wing with additional stabilizer surfaces during air travel. While listed with a maximum atmospheric speed of 1,050 kph,[^RSOWM-3] the X-wing could otherwise fly at supersonic speeds.[^RSOWM-3][^Shadow-Fall-31] Indeed, with the engines at maximum thrust an X-wing could travel so fast it would glow hot from atmospheric friction. Doing so put tremendous strain on the starfighter and the pilot themselves however: after just several minutes of maneuvering at these velocities, gradual system failures began and even the cannons themselves were at risk of melting from the heat.[^Alphabet-Squadron-32] When traveling high in a planet's upper atmosphere, an X-wing could achieve speeds fast enough to cause the pilot's head to swim and their vision to glitter.[^Shadow-Fall-31]
@@ -244,7 +237,15 @@ Skywalker later recovered his X-wing from Bespin during a subsequent [[Mission t
 
 For the climactic [[Battle of Endor]], the Rebel Alliance assembled their entire fleet for the assault on the [[DS-2 Death Star II Mobile Battle Station]]. X-wings were assigned to [[Red Squadron (Rebel Alliance)|Red Squadron]] for the battle under the command of Wedge Antilles. Although several X-wings were destroyed, Antilles used his fighter to destroy the battle station's power regulator, contributing to its destruction.[^ROTJ-48] X-wing fighters were also present at the [[Battle of Jakku]],[^Battlefront-21] and at least one fighter was shot down during the battle and its wreckage was preserved at the [[Desert|desert]] surface for nearly thirty years.[^Episode-VII-49]
 
-### Legacy
+### New Republic Era
+
+#### Continued usage by the New Republic
+
+With the end of the Galactic Civil War, both the T-65B and T-65C-A2 X-wing starfighters continued to see use by the victorious New Republic as part of the [[New Republic Defense Fleet]].[^TMAG-50] However, the government made major efforts to demilitarize and downsize its military[^LastShot-51] under the [[Military Disarmament Act]]. Under its framework, the fleet was reduced by ninety-precent of its former size.[^Who-s-Boss-52] X-wings, including the T-65B, remained a part of[^TMAG-50] the reduced[^Who-s-Boss-52] fleet and were deployed into the [[Fenril crisis]][^SW9-53] around [[6 ABY]].[^6ABYDate-54] During the crisis, multiple X-wings assembled as part of the New Republic's response to the [[Battle of Nagi]].[^SW9-53] New Republic X-wings, including the T-65B, also made efforts to patrol the Outer Rim.[^BOBFChapter5-55]
+
+In [[9 ABY]],[^MandoDate-56] several T-65Bs were lured to the [[The Roost|the Roost]] [[Space station|space station]] by the [[Bounty hunter|bounty hunter]] [[Din Djarin]], who exposed the station's role in the [[Bothan-Five incident|*Bothan-Five* incident]]. After arriving, the X-wings attacked[^Chapter-6-57] and destroyed the station.[^Jib-Dodger-card-58] Around [[14 ABY]],[^MandoGroguDate-59] several T-65B X-wings, along with the [[Carson Teva's X-wing|T-65C-A2]] piloted by Captain [[Carson Teva]], were part of the [[Battle of Nal Hutta (Din Djarin)|Battle of Nal Hutta]], an operation aimed at rescuing Djarin from [[The Twins (2)|two Hutt twins]] and punishing the twins for working with the galaxy's [[Imperial holdouts]]. [[Colonel]] [[Ward]] flew a [[Ward's X-wing|T-65B]] and used it during the operation.[^TMAG-50]
+
+#### Later history and legacy
 
 > "*Compared to the Resistance's current T-70 X-Wing squadrons, these stats still hold up pretty well. I'm always happy to fly a T-65.*"
 >
@@ -258,9 +259,9 @@ For the climactic [[Battle of Endor]], the Rebel Alliance assembled their entire
 
 The X-wing starfighters once used by the Rebel Alliance were remembered as a symbol of freedom.
 
-Even as the years passed and the galaxy progressed into the peaceful [[New Republic Era]], the X-wing was remembered as a symbol of the Galactic Civil War and Rebel Alliance. As it was put by [[Senator]] [[Varish Vicly]], the public continued to regard X-wing pilots as great heroes of the Alliance, even if memories of the conflict grew more distant with time.[^Bloodline-24] In the years following the destruction of the Galactic Empire, newer X-wing models, such as the [[T-70 X-wing starfighter]] would eventually fall into the hands of the [[Resistance]], and the [[T-85 X-wing starfighter|T-85 X-wing]] would see use in the [[New Republic Defense Fleet]].[^Before-the-Awakening-36] Despite the wide-spread retiring of T-65s in favor of newer models, Luke Skywalker, now a Jedi Master, continued to use Red Five as his main starship.[^Episode-VIII-51]
+Even as the years passed and the galaxy progressed into the peaceful [[New Republic Era]], the X-wing was remembered as a symbol of the Galactic Civil War and Rebel Alliance. As it was put by [[Senator]] [[Varish Vicly]], the public continued to regard X-wing pilots as great heroes of the Alliance, even if memories of the conflict grew more distant with time.[^Bloodline-24] In the years following the destruction of the Galactic Empire, newer X-wing models, such as the [[T-70 X-wing starfighter]] would eventually fall into the hands of the [[Resistance]], and the [[T-85 X-wing starfighter|T-85 X-wing]] would see use in the New Republic Defense Fleet.[^Before-the-Awakening-36] Despite the wide-spread retiring of T-65s in favor of newer models, Luke Skywalker, now a Jedi Master, continued to use Red Five as his main starship.[^Episode-VIII-61]
 
-While training a [[Jedi Order|new generation of Jedi]], Skywalker lost his students when the [[Dark side adept|dark side adept]] [[Snoke]] drew Skywalker's nephew, [[Ben Solo]] to the [[Dark side of the Force|dark side of the Force]]. Becoming "Kylo Ren," Solo and the [[Knights of Ren]] killed all of Skywalker's students and burned his [[Jedi Temple of Luke Skywalker|Jedi temple]].[^Episode-VIII-51] In search of the [[First Jedi Temple]], Skywalker went into [[Exile (punishment)|exile]][^Episode-VII-49] and traveled aboard his X-wing alone. After traveling to [[Ahch-To]], he purposely ditched his X-wing in a shallow inlet, leaving himself stranded on the [[Temple Island|island]], and cut himself from [[The Force|the Force]], until [[Rey Skywalker|Rey]] came to be his final apprentice before dying and becoming one with the Force.[^Episode-VIII-51]
+While training a [[Jedi Order|new generation of Jedi]], Skywalker lost his students when the [[Dark side adept|dark side adept]] [[Snoke]] drew Skywalker's nephew, [[Ben Solo]] to the [[Dark side of the Force|dark side of the Force]]. Becoming "Kylo Ren," Solo and the [[Knights of Ren]] killed all of Skywalker's students and burned his [[Jedi Temple of Luke Skywalker|Jedi temple]].[^Episode-VIII-61] In search of the [[First Jedi Temple]], Skywalker went into [[Exile (punishment)|exile]][^Episode-VII-49] and traveled aboard his X-wing alone. After traveling to [[Ahch-To]], he purposely ditched his X-wing in a shallow inlet, leaving himself stranded on the [[Temple Island|island]], and cut himself from [[The Force|the Force]], until [[Rey Skywalker|Rey]] came to be his final apprentice before dying and becoming one with the Force.[^Episode-VIII-61]
 
 Rey later purposely crash-landed [[Kylo Ren's TIE whisper]] on Ahch-To, wanting to do the same thing Luke did, but his [[Force spirit|spirit]] lifted his old X-wing out of the water for her to travel to [[Exegol]] and then return to the [[Resistance base (Ajan Kloss)|Resistance base]] on [[Ajan Kloss]] after the war [[Battle of Exegol|ended]].[^Episode-IX-25]
 
@@ -274,11 +275,11 @@ Several models, including both "hero" and "pyro" models (simpler casts taken fro
 
 Despite the number of models built, they were ultimately used in effects shots with little regards to continuity (such as Red One appearing in the trench with Red Five). When the effects teams on the Special Editions later created new footage for the Battle of Yavin using CGI, only two different sets of markings were recreated—those of Red Two and Five—and applied to all X-wings in the revised battle scenes.
 
-For the *[[Star Wars Anthology Series]]* film, *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, the X-wings at the Rebel base were realized by a combination of full-size props and cutouts, similar to the fighters in the original *Star Wars* film.[^Star-Wars-Archeology-52]
+For the *[[Star Wars Anthology Series]]* film, *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]*, the X-wings at the Rebel base were realized by a combination of full-size props and cutouts, similar to the fighters in the original *Star Wars* film.[^Star-Wars-Archeology-62]
 
 A new version of the X-wing, known as the T-70 X-wing starfighter, appears in [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. With its wings closed, the craft looks much closer to Ralph McQuarrie's original concept sketches than the effects models from the final films. However, the wings on this version scissor open along the span rather than split across the chord as in the original design, resulting in distinct forward and aft wings, with the forward lower wings being somewhat narrower in chord than the aft upper wings.
 
-*[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]* stated that Luke Skywalker had salvaged an S-foil from the X-wing which he used as a door for his [[Luke's hut|hut]].[^TLJ-VD-53] This is apparently contradicted by [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], which depicts his X-wing with its S-foils intact.[^Episode-IX-25]
+*[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]* stated that Luke Skywalker had salvaged an S-foil from the X-wing which he used as a door for his [[Luke's hut|hut]].[^TLJ-VD-63] This is apparently contradicted by [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]], which depicts his X-wing with its S-foils intact.[^Episode-IX-25]
 
 ## Appearances
 
@@ -352,10 +353,20 @@ A new version of the X-wing, known as the T-70 X-wing starfighter, appears in [[
 [^Battles-Change-47]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
 [^ROTJ-48]: [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
 [^Episode-VII-49]: [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]
-[^Star-Wars-The-Rebel-Files-50]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
-[^Episode-VIII-51]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
-[^Star-Wars-Archeology-52]: [Star Wars Archaeology Panel | Star Wars Celebration Europe 2016](https://www.youtube.com/watch?v=JUafi3EWBY8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200321185811/https://www.youtube.com/watch?v=JUafi3EWBY8))
-[^TLJ-VD-53]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]* |
+[^TMAG-50]: *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]*
+[^LastShot-51]: *[[Last Shot]]*
+[^Who-s-Boss-52]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[Who's the Boss_|Who's the Boss?]]" — [[Star Wars Insider 224|*Star Wars Insider* 224]]
+[^SW9-53]: [[Star Wars (2025) 9|*Star Wars* (2025) 9]]
+[^6ABYDate-54]: [Marvel's New Star Wars Series to Explore the New Republic Erae](https://www.ign.com/articles/marvels-new-star-wars-series-to-explore-the-new-republic-era) by Schedeen, Jessie on [*IGN*](https://en.wikipedia.org/wiki/IGN) ([[January 21]], [[2025]]) ([backup link](https://web.archive.org/web/20250121171444/https://www.ign.com/articles/marvels-new-star-wars-series-to-explore-the-new-republic-era)) states that the events of [[Star Wars (2025)|*Star Wars* (2025)]] begin around two [[Standard year|years]] after the events of [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]], which *[[Star Wars - Timelines|Star Wars: Timelines]]* dates to [[4 ABY]]. Therefore, the events of [[Star Wars (2025) 9|*Star Wars* (2025) 9]] must take place around [[6 ABY]].
+[^BOBFChapter5-55]: *[[Star Wars - The Book of Boba Fett|Star Wars: The Book of Boba Fett]]* — "[[Chapter 5 - Return of the Mandalorian|Chapter 5: Return of the Mandalorian]]"
+[^MandoDate-56]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of "[[Chapter 1 - The Mandalorian|Chapter 1: The Mandalorian]]" of [[The Mandalorian Season One|*The Mandalorian* Season One]] to [[9 ABY]]. In addition, ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[[A Certain Point of View (department)|A Certain Point of View]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]] also dates "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" to nine [[Standard year|years]] after the events of [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]], which corresponds to 9 [['ABY-BBY' dating system|ABY]] per *Timelines*. "Part Seven: Dreams and Madness" takes place after the [[Liberation of Mandalore|liberation of Mandalore]], which is the main event depicted in "[[Chapter 23 - The Spies|Chapter 23: The Spies]]" and "[[Chapter 24 - The Return|Chapter 24: The Return]]," the final two episodes of [[The Mandalorian Season Three|*The Mandalorian* Season Three]]. Therefore, Seasons One through Three of *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* must all be set in 9 ABY as well.
+[^Chapter-6-57]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 6 - The Prisoner|Chapter 6: The Prisoner]]"
+[^Jib-Dodger-card-58]: [[2023 Topps Star Wars|2023 Topps *Star Wars*]] Card: [Jib Dodger](https://www.tcdb.com/ViewCard.cfm/sid/370777/cid/22170344)  ([backup link](https://web.archive.org/web/20230820032544/https://www.tcdb.com/ViewCard.cfm/sid/370777/cid/22170344))
+[^MandoGroguDate-59]: "[[Growing Up]]" — *[[Star Wars - The Mandalorian and Grogu Official Podcast|Star Wars: The Mandalorian and Grogu Official Podcast]]* established that the events of *[[Star Wars - The Mandalorian and Grogu|Star Wars: The Mandalorian and Grogu]]* take place about ten [[Standard year|years]] into the thirty-year period between [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]] and [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]. Since *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the events of *Return of the Jedi* to [[4 ABY]], *The Mandalorian and Grogu* must take place around [[14 ABY]].
+[^Star-Wars-The-Rebel-Files-60]: *[[Star Wars - The Rebel Files|Star Wars: The Rebel Files]]*
+[^Episode-VIII-61]: [[Star Wars - Episode VIII The Last Jedi|*Star Wars*: Episode VIII *The Last Jedi*]]
+[^Star-Wars-Archeology-62]: [Star Wars Archaeology Panel | Star Wars Celebration Europe 2016](https://www.youtube.com/watch?v=JUafi3EWBY8) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200321185811/https://www.youtube.com/watch?v=JUafi3EWBY8))
+[^TLJ-VD-63]: *[[Star Wars - The Last Jedi - The Visual Dictionary|Star Wars: The Last Jedi: The Visual Dictionary]]* |
 | --- |
 
 ## External links

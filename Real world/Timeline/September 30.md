@@ -3,8 +3,8 @@ title: "September 30"
 aliases:
   - "Sep 30"
 source: "https://starwars.fandom.com/wiki/September_30"
-revision: 15913211
-archived: 2026-12-31
+revision: 15915518
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -34,6 +34,7 @@ tags:
 - [[2020]] – [[Doctor Aphra (2020) 4|*Doctor Aphra* (2020) 4]] published.
 - 2020 – [[Star Wars Adventures - The Clone Wars – Battle Tales 5|*Star Wars Adventures: The Clone Wars – Battle Tales* 5]] published.
 - 2020 – [[R2-D2 (reference book)|*R2-D2*]] published in [French](https://en.wikipedia.org/wiki/French_language).
+- [[2021]] – [[Star Wars - Das offizielle Magazin 103|*Star Wars - Das offizielle Magazin* 103]] published.[^DOM103-2]
 - [[2024]] – [[Robert Watts]] dies.
 - [[2025]] – *[[William Shakespeare's The Force Doth Awaken - Star Wars Part the Seventh|William Shakespeare's The Force Doth Awaken: Star Wars Part the Seventh]]* reprinted.
 - 2025 – *[[William Shakespeare's Jedi the Last - Star Wars Part the Eighth|William Shakespeare's Jedi the Last: Star Wars Part the Eighth]]* reprinted.
@@ -42,6 +43,7 @@ tags:
 ## Notes and references
 
 [^Date-1]: [*Star Wars: Das Offiziel Magazin* #51](https://web.archive.org/web/20090312020704/https://www.starwars.com/vault/books/news20080930b.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/vault/books/news20080930b.html) is defunct)
+[^DOM103-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 103](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-103-ydoswm00321) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20220816041458/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-103-ydoswm00321))
 
 ## External links
 

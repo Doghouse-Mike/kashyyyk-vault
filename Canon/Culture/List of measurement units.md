@@ -4,8 +4,8 @@ aliases:
   - "Degree"
   - "In"
 source: "https://starwars.fandom.com/wiki/List_of_measurement_units"
-revision: 15892157
-archived: 2026-12-21
+revision: 15919676
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lists]]"
@@ -146,7 +146,7 @@ Although US/Imperial measurements, such as the foot and the inch, have been used
 [^EOSAOV-7]: *[[Star Wars Encyclopedia of Starfighters and Other Vehicles]]*
 [^Epic-Battles-8]: *[[Star Wars Rebels - Visual Guide - Epic Battles|Star Wars Rebels: Visual Guide: Epic Battles]]*
 [^Visual-Dictionary-9]: *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
-[^CVNE-10]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*
+[^CVNE-10]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Catalyst-11]: *[[Catalyst - A Rogue One Novel|Catalyst: A Rogue One Novel]]*
 [^Centimeter-12]: *[[Star Wars - Character Encyclopedia, Updated and Expanded Edition|Star Wars: Character Encyclopedia, Updated and Expanded Edition]]* establishes that the height of [[R5-D4]] is 97 centimeters, while  [R5-D4](https://www.starwars.com/databank/r5-d4) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20170904003357/https://www.starwars.com/databank/r5-d4)) gives the height as 0.97 [[Meter|meters]].
 [^BB-Episode-Guide-13]: ["The Bad Batch" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-bad-batch-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200418015147/https://www.starwars.com/series/clone-wars/the-bad-batch-episode-guide))

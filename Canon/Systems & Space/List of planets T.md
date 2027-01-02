@@ -1,8 +1,8 @@
 ---
 title: "List of planets T"
 source: "https://starwars.fandom.com/wiki/List_of_planets_T"
-revision: 15790053
-archived: 2026-12-02
+revision: 15919649
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lists of planets]]"
@@ -199,7 +199,7 @@ tags:
 [^JTC-E8-77]: *[[Star Wars - Jedi Temple Challenge|Star Wars: Jedi Temple Challenge]]* — "[[Episode 8 (Star Wars - Jedi Temple Challenge)|Episode 8]]"
 [^Kai-s-Bad-Day-78]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Kai's Bad Day]]"
 [^Character-Encyclopedia-79]: *[[Star Wars Character Encyclopedia - Updated and Expanded|Star Wars Character Encyclopedia: Updated and Expanded]]*
-[^A-Wing-80]: *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|Star Wars: A-wing Deluxe Book and 3D Wood Model]]*
+[^A-Wing-80]: *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]*
 [^ToT-1-81]: [[Hyperspace Stories—Tides of Terror 1|*Hyperspace Stories—Tides of Terror* 1]]
 [^Interview-82]: [Paul Sun-Hyung Lee Is Living The Star Wars Dream](https://www.youtube.com/watch?v=4dzHXKuTDts) on the [[Star Wars Explained]] [YouTube channel](https://www.youtube.com/@StarWarsExplained) ([backup link](https://web.archive.org/web/20260818000725/https://www.youtube.com/watch?v=4dzHXKuTDts))
 [^Outlaws-83]: *[[Star Wars Outlaws]]*

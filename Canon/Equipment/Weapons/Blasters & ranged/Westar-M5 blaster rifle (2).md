@@ -4,8 +4,8 @@ aliases:
   - "Westar-M5 blaster rifle"
   - "Westar-M5"
 source: "https://starwars.fandom.com/wiki/Westar-M5_blaster_rifle"
-revision: 15757931
-archived: 2026-12-03
+revision: 15917137
+archived: 2027-01-02
 categories:
   - "[[Category - Blaster rifles]]"
   - "[[Category - Canon articles]]"

@@ -1,8 +1,8 @@
 ---
 title: "Korin Pers"
 source: "https://starwars.fandom.com/wiki/Korin_Pers"
-revision: 15712539
-archived: 2026-12-02
+revision: 15914606
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -110,7 +110,7 @@ Korin Pers was the respected Sava who was a reputable expert on ancient antiquit
 
 ## Behind the scenes
 
-Korin Pers first appeared as a secondary character [[Star Wars - Lando (comic series)|*Star Wars: Lando*]], a [[Star Wars comic books|comic book]] published in [[2015]] which was written by [[Charles Soule]] and illustrated by [[Alex Maleev]].
+Korin Pers first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^L1-2] on [[July 8]], [[2015]].[^Marvel-8]
 
 ## Appearances
 
@@ -145,6 +145,7 @@ Korin Pers first appeared as a secondary character [[Star Wars - Lando (comic se
 [^L4-5]: [[Lando 4|*Lando* 4]]
 [^Episode-III-6]: [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]]
 [^L2-7]: [[Lando 2|*Lando* 2]]
+[^Marvel-8]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

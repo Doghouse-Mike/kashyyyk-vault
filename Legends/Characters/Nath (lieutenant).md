@@ -1,8 +1,8 @@
 ---
 title: "Nath (lieutenant)"
 source: "https://starwars.fandom.com/wiki/Nath_(lieutenant)"
-revision: 15808114
-archived: 2026-12-02
+revision: 15919925
+archived: 2027-01-02
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"

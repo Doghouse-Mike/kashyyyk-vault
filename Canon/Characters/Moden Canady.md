@@ -4,8 +4,8 @@ aliases:
   - "Canady"
   - "Captain Canady"
 source: "https://starwars.fandom.com/wiki/Moden_Canady"
-revision: 15714184
-archived: 2026-12-02
+revision: 15914953
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Captains]]"
@@ -121,6 +121,8 @@ In the [[2020]] reference book *[[Star Wars - Book of Lists|Star Wars: Book of L
 - [In *Star Wars: Battles that Changed the Galaxy*, Go Inside the Crucible of War](https://www.starwars.com/news/star-wars-battles-that-changed-the-galaxy-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210617191043/https://www.starwars.com/news/star-wars-battles-that-changed-the-galaxy-announce))
 - *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #157: Captain Canady
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #157: Captain Canady
 - [Captain Canady](https://www.starwars.com/databank/captain-canady) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20220221085200/https://www.starwars.com/databank/captain-canady))
 
 ## Notes and references

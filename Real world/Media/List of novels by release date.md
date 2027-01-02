@@ -3,8 +3,8 @@ title: "List of novels by release date"
 aliases:
   - "List of novels"
 source: "https://starwars.fandom.com/wiki/List_of_novels_by_release_date"
-revision: 15676188
-archived: 2026-12-02
+revision: 15919616
+archived: 2027-01-02
 categories:
   - "[[Category - Media timelines]]"
 kind: "Media"
@@ -470,7 +470,7 @@ The following is a list of *[[Star Wars]]* novels by release date:
 - *[[Master & Apprentice]]* – [[April 16]]
 - [[Alphabet Squadron (novel)|*Alphabet Squadron*]] – [[June 11]]
 - *[[Thrawn - Treason|Thrawn: Treason]]* – [[July 23]]
-- *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]* – [[August 6]]
+- *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]* – [[August 6]]
 - *[[Myths & Fables]]* – [[August 6]]
 - *[[Galaxy's Edge - Black Spire|Galaxy's Edge: Black Spire]]* – [[August 27]]
 - [[Star Wars Galaxy of Adventures (book)|*Star Wars Galaxy of Adventures* chapter book]] – [[September 17]]\]
@@ -536,7 +536,7 @@ The following is a list of *[[Star Wars]]* novels by release date:
 - *[[The High Republic - Cataclysm|The High Republic: Cataclysm]]* - [[April 4]]
 - *[[The High Republic - Quest for Planet X|The High Republic: Quest for Planet X]]* - April 4
 - *[[The High Republic - Path of Vengeance|The High Republic: Path of Vengeance]]* - [[May 2]]
-- [[Star Wars - The Bad Batch - The Series Novel|*Star Wars: The Bad Batch* junior novelization]] - [[May 31]]
+- *[[Star Wars - The Bad Batch - The Series Novel|Star Wars: The Bad Batch - The Series Novel]]* - [[May 31]]
 - *[[Inquisitor - Rise of the Red Blade|Inquisitor: Rise of the Red Blade]]* - [[July 18]]
 - *[[From a Certain Point of View - Return of the Jedi|From a Certain Point of View: Return of the Jedi]]* - [[August 29]]
 - *[[The High Republic - Tales of Light and Life|The High Republic: Tales of Light and Life]] -* [[September 5]]

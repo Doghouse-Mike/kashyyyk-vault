@@ -5,8 +5,8 @@ aliases:
   - "Star Wars: Chewbacca 3 (Marvel)"
   - "Star Wars: Chewbacca, Part III"
 source: "https://starwars.fandom.com/wiki/Chewbacca_(2015)_3"
-revision: 15356828
-archived: 2026-12-02
+revision: 15919717
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"

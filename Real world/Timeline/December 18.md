@@ -3,8 +3,8 @@ title: "December 18"
 aliases:
   - "Dec 18"
 source: "https://starwars.fandom.com/wiki/December_18"
-revision: 15524226
-archived: 2026-12-02
+revision: 15915577
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -56,8 +56,11 @@ tags:
 - 2024 – *[[The High Republic Adventures Phase III - The Wedding Spectacular]]* published.
 - [[2025]] – 10th anniversary of [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]].
 - 2025 – [[Han & Chewie Return! (audiobook)|*Han & Chewie Return!* audiobook]] released.
+- [[2026]] – [[Star Wars - Das offizielle Magazin 124|*Star Wars - Das offizielle Magazin* 124]] published.[^DOM124-1]
 
-\
+## Notes and references
+
+[^DOM124-1]: [Vorschau auf *OSWM* und *JOTW* #124](https://jedi-bibliothek.de/2026/12/vorschau-oswm-und-jotw-124/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20261219090342/https://jedi-bibliothek.de/2026/12/vorschau-oswm-und-jotw-124/))
 
 ## External links
 

@@ -5,8 +5,8 @@ aliases:
   - "A New Hope Activity Book"
   - "Star Wars A New Hope Activity Book"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_A_New_Hope:_Activity_Book"
-revision: 15691239
-archived: 2026-12-03
+revision: 15915581
+archived: 2027-01-02
 categories:
   - "[[Category - 2015 releases]]"
   - "[[Category - Canon media]]"
@@ -54,7 +54,7 @@ Organisms
 
 Droid models
 
-| - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R4 astromech droid]]     - [[R5 series astromech droid]] - [[LIN demolitionmech autonomous minelayer]] (Picture only) - [[Power droid]]   - [[GNK-series power droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]] - [[WED Treadwell repair droid]] (Picture only)   - [[WED-15 Septoid Treadwell]] (Picture only) |
+| - [[Astromech droid]]   - [[R-series]]     - [[R2-series astromech droid]]     - [[R4-series astromech droid\|R4 astromech droid]]     - [[R5 series astromech droid]] - [[LIN demolitionmech autonomous minelayer]] (Picture only) - [[Power droid]]   - [[GNK-series power droid]] - [[Protocol droid]]   - [[3PO-series protocol droid]] - [[WED Treadwell repair droid]] (Picture only)   - [[WED-15 Septoid Treadwell]] (Picture only) |
 | --- |
 
 Events

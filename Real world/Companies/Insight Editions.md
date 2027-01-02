@@ -1,8 +1,8 @@
 ---
 title: "Insight Editions"
 source: "https://starwars.fandom.com/wiki/Insight_Editions"
-revision: 15889582
-archived: 2026-12-21
+revision: 15919642
+archived: 2027-01-02
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"
@@ -90,7 +90,7 @@ tags:
 - *[[IncrediBuilds - Star Wars - Millennium Falcon|Star Wars: Millennium Falcon Deluxe Book and Model Set]]* ([[October 18]], 2016)
 - *[[IncrediBuilds - Star Wars - X-Wing|Star Wars: X-Wing Deluxe Book and Model Set]]* (October 18, 2016)
 - *[[IncrediBuilds - Star Wars - Rogue One - Death Star|Star Wars: Rogue One: Death Star Deluxe Book and 3D Wood Model]]* ([[May 23]], [[2017]])
-- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|Star Wars: A-wing Deluxe Book and 3D Wood Model]]* ([[November 28]], 2017)
+- *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - A-wing|IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing]]* ([[November 28]], 2017)
 - *[[IncrediBuilds - Journey to Star Wars - The Last Jedi - BB-8|Star Wars: BB-8 Deluxe Book and 3D Wood Model]]* (November 28, 2017)
 - *[[Star Wars - R2-D2 and X-Wing Book and Model Sets|Star Wars: R2-D2 and X-Wing Book and Model Sets]]* (2017)
 - *[[IncrediBuilds - Star Wars - Star Destroyer|Star Wars: Star Destroyer Book and 3D Wood Model]]* ([[November 16]], 2018)

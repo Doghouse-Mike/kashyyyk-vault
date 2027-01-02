@@ -1,8 +1,8 @@
 ---
 title: "Kai Brightstar"
 source: "https://starwars.fandom.com/wiki/Kai_Brightstar"
-revision: 15814047
-archived: 2026-12-02
+revision: 15919826
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humans]]"
@@ -508,9 +508,9 @@ Solay thought deeply on how to rescue the droids, theorizing that the bird had p
 
 Kai Brightstar with his lightsaber
 
-Kai Brightstar was a [[Human|human]] [[Gender|boy]] with dark skin, [[Color|brown]] eyes and brown hair. He was [[Force-sensitive]] and was familiar with [[Lightsaber combat|lightsaber combat]]. Due to his eagerness to learn the ways of [[The Force|the Force]], Brightstar sometimes encountered situations that he was not prepared for.[^THR-Character-Encyclopedia-5] He was ambitious[^SWI-224-28] and had an intense desire to prove himself, especially to Jedi he looked up to.[^TToSS-29]
+Kai Brightstar was a [[Human|human]] [[Gender|boy]] with dark skin, [[Color|brown]] eyes and brown hair. He was [[Force-sensitive]] and was familiar with [[Lightsaber combat|lightsaber combat]]. Due to his eagerness to learn the ways of [[The Force|the Force]], Brightstar sometimes encountered situations that he was not prepared for.[^THR-Character-Encyclopedia-5] He was ambitious[^SWI-224-28] and had an intense desire to prove himself, especially to Jedi he looked up to.[^TToSS-29] He was scared of [[Spider|spiders]].[^A-Sticky-Situation-30]
 
-As a Jedi youngling, Brightstar wore traditional [[Color|gold]] and yellow [[Jedi apparel|Jedi robes]] native to the High Republic Era along with a pair of green finger-less [[Glove|gloves]] and an orange [[Cloak|cloak]]. He carried a [[Kai's first lightsaber|blue single-bladed training lightsaber]] until it was lost, with which he then replaced with [[Brightstar's second lightsaber|Yoda's old green training lightsaber.]][^Meet-the-Young-Jedi-3] He managed to recover his blue lightsaber[^Unmasked-30] and developed [[Jar'Kai]] with the two training weapons against the sentient droid [[Apexx]] before he repented. When he was older, he utilized his own two single-bladed lightsabers, one of them being green and the other being blue.[^Making-Friends-31]
+As a Jedi youngling, Brightstar wore traditional [[Color|gold]] and yellow [[Jedi apparel|Jedi robes]] native to the High Republic Era along with a pair of green finger-less [[Glove|gloves]] and an orange [[Cloak|cloak]]. He carried a [[Kai's first lightsaber|blue single-bladed training lightsaber]] until it was lost, with which he then replaced with [[Brightstar's second lightsaber|Yoda's old green training lightsaber.]][^Meet-the-Young-Jedi-3] He managed to recover his blue lightsaber[^Unmasked-31] and developed [[Jar'Kai]] with the two training weapons against the sentient droid [[Apexx]] before he repented. When he was older, he utilized his own two single-bladed lightsabers, one of them being green and the other being blue.[^Making-Friends-32]
 
 ## Behind the scenes
 
@@ -519,9 +519,9 @@ As a Jedi youngling, Brightstar wore traditional [[Color|gold]] and yellow [[Jed
 > ―Kai Brightstar's voice actor Jamaal Avery Jr.
 >
 
-Kai Brightstar is a character that was developed for the [[2023]] [[Disney Junior]] and [[Disney+]] animated television series *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*. Brightstar is voiced by [[Jamaal Avery Jr|Jamaal Avery Jr.]][^Twitter-33] He auditioned for the role of of Brightstar during the [COVID-19 pandemic](https://en.wikipedia.org/wiki/COVID-19_pandemic). Due to lockdown conditions, Avery Jr. auditioned for the role inside his father's closet. During an interview with [[Kristin Baver]], Avery Jr. said the character reminded him of himself, stating "He's outgoing. He goes into every situation with the best foot forward and the best mindset."[^Meet-the-Young-Jedi-interview-32]
+Kai Brightstar is a character that was developed for the [[2023]] [[Disney Junior]] and [[Disney+]] animated television series *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]*. Brightstar is voiced by [[Jamaal Avery Jr|Jamaal Avery Jr.]][^Twitter-34] He auditioned for the role of of Brightstar during the [COVID-19 pandemic](https://en.wikipedia.org/wiki/COVID-19_pandemic). Due to lockdown conditions, Avery Jr. auditioned for the role inside his father's closet. During an interview with [[Kristin Baver]], Avery Jr. said the character reminded him of himself, stating "He's outgoing. He goes into every situation with the best foot forward and the best mindset."[^Meet-the-Young-Jedi-interview-33]
 
-Avery also said that he hoped that the series particularly the friendship between Brightstar and co-star [[Juliet Donenfeld]]'s character [[Lys Solay]] would teach children the importance of seeking help from friends and family in times of trouble. He said that Brightstar liked to do everything himself and was reluctant to seek help. Solay's character would remind him that it was alright to accept help from others.[^Meet-the-Young-Jedi-interview-32]
+Avery also said that he hoped that the series particularly the friendship between Brightstar and co-star [[Juliet Donenfeld]]'s character [[Lys Solay]] would teach children the importance of seeking help from friends and family in times of trouble. He said that Brightstar liked to do everything himself and was reluctant to seek help. Solay's character would remind him that it was alright to accept help from others.[^Meet-the-Young-Jedi-interview-33]
 
 In [[2024]], it was announced that [[JeCobi Swain]] would take over the role of Kai Brightstar from Avery Jr. in the last three episodes of [[Young Jedi Adventures Season One|Season 1]], due to the former aging out of the role and Swain would continue voicing him for the entirety of [[Young Jedi Adventures Season Two|Season 2]].
 
@@ -534,29 +534,29 @@ In [[2025]], [[Ja'Siah Young]] was announced to replace Swain in the role of Kai
 
 Concept art
 
-![Concept design by J. Chou[34|185](https://static.wikia.nocookie.net/starwars/images/0/0d/YJAConcept4-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
+![Concept design by J. Chou[35|185](https://static.wikia.nocookie.net/starwars/images/0/0d/YJAConcept4-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
 
-Concept design by J. Chou[^Chou-Concept-34]
+Concept design by J. Chou[^Chou-Concept-35]
 
-![Concept design by J. Chou[34|185](https://static.wikia.nocookie.net/starwars/images/3/36/YJAConcept1-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
+![Concept design by J. Chou[35|185](https://static.wikia.nocookie.net/starwars/images/3/36/YJAConcept1-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
 
-Concept design by J. Chou[^Chou-Concept-34]
+Concept design by J. Chou[^Chou-Concept-35]
 
-![Concept design by J. Chou[34|185](https://static.wikia.nocookie.net/starwars/images/c/c2/YJAConcept6-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
+![Concept design by J. Chou[35|185](https://static.wikia.nocookie.net/starwars/images/c/c2/YJAConcept6-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
 
-Concept design by J. Chou[^Chou-Concept-34]
+Concept design by J. Chou[^Chou-Concept-35]
 
-![Concept design by J. Chou[34|185](https://static.wikia.nocookie.net/starwars/images/9/9f/YJAConcept5-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
+![Concept design by J. Chou[35|185](https://static.wikia.nocookie.net/starwars/images/9/9f/YJAConcept5-JoeyChou.jpg/revision/latest/scale-to-width-down/800)
 
-Concept design by J. Chou[^Chou-Concept-34]
+Concept design by J. Chou[^Chou-Concept-35]
 
-![Concept design by B. Pontillas[35|185](https://static.wikia.nocookie.net/starwars/images/3/3f/JediYounglingsConcept1-BobbyPontillas.jpg/revision/latest/scale-to-width-down/800)
+![Concept design by B. Pontillas[36|185](https://static.wikia.nocookie.net/starwars/images/3/3f/JediYounglingsConcept1-BobbyPontillas.jpg/revision/latest/scale-to-width-down/800)
 
-Concept design by B. Pontillas[^Pontillas-Concept-35]
+Concept design by B. Pontillas[^Pontillas-Concept-36]
 
-![Concept design by B. Pontillas[35|185](https://static.wikia.nocookie.net/starwars/images/5/5d/KaiBrightstarConcept1-BobbyPontillas.jpg/revision/latest/scale-to-width-down/800)
+![Concept design by B. Pontillas[36|185](https://static.wikia.nocookie.net/starwars/images/5/5d/KaiBrightstarConcept1-BobbyPontillas.jpg/revision/latest/scale-to-width-down/800)
 
-Concept design by B. Pontillas[^Pontillas-Concept-35]
+Concept design by B. Pontillas[^Pontillas-Concept-36]
 
 |  |
 | --- |
@@ -634,12 +634,13 @@ Concept design by B. Pontillas[^Pontillas-Concept-35]
 [^CS-27]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Creature Safari]]"
 [^SWI-224-28]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Young Jedi]]"
 [^TToSS-29]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[The Tale of Short Spire]]"
-[^Unmasked-30]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Unmasked]]"
-[^Making-Friends-31]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Making Friends]]"
-[^Meet-the-Young-Jedi-interview-32]: [Meet the Young Jedi: Stars Jamaal Avery Jr. and Juliet Donenfeld on Making *Star Wars: Young Jedi Adventures*](https://www.starwars.com/news/young-jedi-adventures-meet-the-jedi-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230519154942/https://www.starwars.com/news/young-jedi-adventures-meet-the-jedi-interview))
-[^Twitter-33]: [[Star Wars]] ([@StarWars](https://twitter.com/StarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWars/status/1568748577681469440)): "Incoming transmission. Jamaal Avery Jr. and Emma Berman star as Kai Brightstar and Nash Durango in Star Wars: Young Jedi Adventures coming in 2023." ([backup link](https://web.archive.org/web/20220911051417/https://twitter.com/StarWars/status/1568748577681469440))
-[^Chou-Concept-34]: [Star Wars: Young Jedi Adventures](https://www.joeyart.com/star-wars-young-jedi-adventures) on Joey Chou's [official website](https://www.joeyart.com) ([backup link](https://web.archive.org/web/20250625183522/https://www.joeyart.com/star-wars-young-jedi-adventures))
-[^Pontillas-Concept-35]: [Disney Television Animation](https://bobby-pontillas.com/disneydesigntv) on Bobby Pontillas' [official website](https://bobby-pontillas.com) ([backup link](https://web.archive.org/web/20250625175550/https://bobby-pontillas.com/disneydesigntv))
+[^A-Sticky-Situation-30]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[A Sticky Situation]]"
+[^Unmasked-31]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Unmasked]]"
+[^Making-Friends-32]: *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* — "[[Making Friends]]"
+[^Meet-the-Young-Jedi-interview-33]: [Meet the Young Jedi: Stars Jamaal Avery Jr. and Juliet Donenfeld on Making *Star Wars: Young Jedi Adventures*](https://www.starwars.com/news/young-jedi-adventures-meet-the-jedi-interview) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230519154942/https://www.starwars.com/news/young-jedi-adventures-meet-the-jedi-interview))
+[^Twitter-34]: [[Star Wars]] ([@StarWars](https://twitter.com/StarWars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/StarWars/status/1568748577681469440)): "Incoming transmission. Jamaal Avery Jr. and Emma Berman star as Kai Brightstar and Nash Durango in Star Wars: Young Jedi Adventures coming in 2023." ([backup link](https://web.archive.org/web/20220911051417/https://twitter.com/StarWars/status/1568748577681469440))
+[^Chou-Concept-35]: [Star Wars: Young Jedi Adventures](https://www.joeyart.com/star-wars-young-jedi-adventures) on Joey Chou's [official website](https://www.joeyart.com) ([backup link](https://web.archive.org/web/20250625183522/https://www.joeyart.com/star-wars-young-jedi-adventures))
+[^Pontillas-Concept-36]: [Disney Television Animation](https://bobby-pontillas.com/disneydesigntv) on Bobby Pontillas' [official website](https://bobby-pontillas.com) ([backup link](https://web.archive.org/web/20250625175550/https://bobby-pontillas.com/disneydesigntv))
 
 ## External links
 

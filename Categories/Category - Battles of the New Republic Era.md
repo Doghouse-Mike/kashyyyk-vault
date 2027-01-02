@@ -74,7 +74,6 @@ In other languages
 - [[Invasion of a world]]
 - [[Kijimi summit]]
 - [[Liberation of Mandalore]]
-- [[Massacre of a Tusken Raider tribe]]
 - [[Merchant Uprising]]
 - [[Mutiny on the Colossus]]
 - [[Pillage of hyperspace routes]]
@@ -100,3 +99,4 @@ In other languages
 - [[Strike on Reuss VIII]]
 - [[Strike on Svivren]]
 - [[Suppression of the Aeos system]]
+- [[Tusken massacre]]

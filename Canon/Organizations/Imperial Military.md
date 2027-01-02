@@ -6,8 +6,8 @@ aliases:
   - "Imperial forces"
   - "Imperial military"
 source: "https://starwars.fandom.com/wiki/Imperial_Military"
-revision: 15899747
-archived: 2026-12-21
+revision: 15914455
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Militaries]]"
@@ -50,9 +50,9 @@ The **Imperial Military**, also referred to as the **Imperial Armed Forces**, co
 
 [[Imperialization|Created]] from the [[Republic Military]] following the [[Proclamation of the New Order|transformation]] from [[Galactic Republic]] to the Empire, the nascent Imperial Military served [[Galactic Emperor]] [[Darth Sidious|Sheev Palpatine]] and underwent a massive militarization effort and was tasked with aggressive enforcement and suppressing [[Planet|planets]], ultimately expansing and encroaching into the unexplored regions of [[The galaxy|the galaxy]]—and was largely unchallenged and came to be feared.
 
-Despite being a massive technological force, the Imperial Military would be faced with a [[Early rebellion against the Galactic Empire|growing rebellion]] [[Standard year|years]] into it reign which caused concern within the Imperial Military, ultimately resulting in the formation of the [[Alliance to Restore the Republic]] and the [[Galactic Civil War]]. The Imperial [[Stormtrooper|stormtroopers]] and [[Star Destroyer|Star Destroyers]] were deployed and fought across the galaxy to retain control. Even after the [[Battle of Yavin|loss]] of the [[Death Star]] over [[Yavin]], the Empire was able to almost defeat the rebels during the [[Battle of Hoth]]. However, the Alliance [[Unity Day attack|endured]] and continued its effort. Six months later, the Imperial Military suffered a sudden and crushing defeat at the [[Battle of Endor]].
+Despite being a massive technological force, the Imperial Military would be faced with a [[Early rebellion against the Galactic Empire|growing rebellion]] which caused concern within the Imperial Military, ultimately resulting in the formation of the [[Alliance to Restore the Republic]] and the [[Galactic Civil War]]. The Imperial [[Stormtrooper|stormtroopers]] and [[Star Destroyer|Star Destroyers]] were deployed and fought across the galaxy to retain control. Even after the [[Battle of Yavin|loss]] of the [[Death Star]] over [[Yavin]], the Empire was able to almost defeat the rebels during the [[Battle of Hoth]]. However, the Alliance [[Unity Day attack|endured]] and continued its effort. Six months later, the Imperial Military suffered a sudden and crushing defeat at the [[Battle of Endor]].
 
-After successive defeats by [[New Republic]] as well as the power vacuum left in the wake of the [[Emperor]]'s death following [[Endor]], the Imperial Military ultimately [[Battle of Jakku|fell]] along with the Empire on [[Jakku]]. Years later, several scattered and fragmented [[Imperial holdouts|holdouts]] unified and established a collective [[Imperial Remnant]], where they awaited the return of [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]] and a renewed military, and [[Campaign against Thrawn's forces|campaign]] against the New Republic.
+After successive defeats by [[New Republic]] as well as the power vacuum left in the wake of the [[Emperor]]'s death following [[Endor]], the Imperial Military ultimately [[Battle of Jakku|fell]] with the Empire on [[Jakku]] and broke into various [[Imperial holdouts|holdouts]] as the Galactic Empire gradually withered away, and fractured and shrunken into the [[Imperial Remnant]], where they awaited the return of [[Grand Admiral]] [[Mitth'raw'nuruodo|Thrawn]] and a renewed military, and [[Campaign against Thrawn's forces|campaign]] against the New Republic.
 
 Eventually, the [[First Order]] [[Cold War|emerged]] from the [[Unknown Regions]], built from [[Unknown Regions Imperial remnant|the groundwork]] [[Contingency|designed by secret plans]] which formed the basis of their [[First Order military|new military]] that intended for the First Order conquest the [[Galaxy|galaxy]].
 

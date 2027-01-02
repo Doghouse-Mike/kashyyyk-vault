@@ -6,8 +6,8 @@ aliases:
   - "All Terrain Armored Transport (early rebellion against the Empire)"
   - "All Terrain Armored Transport (original)"
 source: "https://starwars.fandom.com/wiki/All_Terrain_Armored_Transport_(Prototype)"
-revision: 15908721
-archived: 2026-12-25
+revision: 15915725
+archived: 2027-01-02
 categories:
   - "[[Category - AT-series models]]"
   - "[[Category - Canon articles]]"

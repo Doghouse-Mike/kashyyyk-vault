@@ -1,12 +1,13 @@
 ---
 title: "Unidentified orphanage (Naboo)"
 source: "https://starwars.fandom.com/wiki/Unidentified_orphanage_(Naboo)"
-revision: 15821672
-archived: 2026-12-03
+revision: 15919975
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Naboo locations]]"
   - "[[Category - Orphanages]]"
+type: "Orphanage"
 continuity: "Canon"
 kind: "Structures"
 tags:
@@ -16,6 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **General information** | |
+> | Type | [[Orphanage]][^Midnight-Horizon-1] |
 > | Location | [[Naboo]][^Midnight-Horizon-1] |
 
 > "*I was wondering–when we join the Jedi Order, we leave behind all the trappings of our families, our lives, our world. I was in an orphanage, actually, so I didn't have a family, but…*"
@@ -23,7 +25,7 @@ tags:
 > ―Lula Talisola, to [[Savina Besatrix Malagán]]
 >
 
-An **orphanage** was located on[^Midnight-Horizon-1] the [[Planet|planet]][^Naboo-3] [[Naboo]]. During the [[High Republic Era]], the [[Force-sensitive]] [[Human|human]] [[Gender|female]] [[Lula Mrala-Talisola|Lula Talisola]] lived in the orphanage until her [[Force power|abilities]] in [[The Force|the Force]] was discovered by former [[Jedi]] [[Padawan]] [[Kantam Sy]] and she was taken to the [[Jedi Temple (Endovar)|Jedi Temple]] on [[Endovar]] to be [[Jedi training (2)|trained]] by Sy.[^Midnight-Horizon-1]
+An **orphanage** was located on[^Midnight-Horizon-1] the [[Planet|planet]][^Naboo-3] [[Naboo]]. During the [[High Republic Era]], the [[Force-sensitive]] [[Human|human]] [[Gender|female]] [[Lula Mrala-Talisola|Lula Talisola]] lived in the [[Orphanage|orphanage]] until her [[Force power|abilities]] in [[The Force|the Force]] was discovered by former [[Jedi]] [[Padawan]] [[Kantam Sy]] and she was taken to the [[Jedi Temple (Endovar)|Jedi Temple]] on [[Endovar]] to be [[Jedi training (2)|trained]] by Sy.[^Midnight-Horizon-1]
 
 ## Appearances
 

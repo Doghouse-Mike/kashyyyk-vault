@@ -1,8 +1,8 @@
 ---
 title: "Cirra Mace"
 source: "https://starwars.fandom.com/wiki/Cirra_Mace"
-revision: 14975413
-archived: 2026-12-02
+revision: 15915709
+archived: 2027-01-02
 categories:
   - "[[Category - Antique weaponry]]"
   - "[[Category - Legends articles]]"
@@ -23,7 +23,7 @@ tags:
 > | **Usage and history** | |
 > | Affiliation | Cirra akia |
 
-The **Cirra Mace** was a ceremonial weapon that was very important to the [[Cirra]] akia, the most warlike clan of the [[Aramandi]] people in the [[Brak sector - Legends|Brak sector]].
+The **Cirra Mace** was a ceremonial weapon that was very important to the [[Cirra]] [[Akia|akia]], the most warlike clan of the [[Aramandi]] people in the [[Brak sector - Legends|Brak sector]].
 
 ## Description
 

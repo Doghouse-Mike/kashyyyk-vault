@@ -3,8 +3,8 @@ title: "Category:Images of TIE/D automated starfighters"
 aliases:
   - "Category:Images of TIE/D automated starfighters"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/D_automated_starfighters"
-revision: 12557815
-archived: 2026-12-22
+revision: 15918452
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

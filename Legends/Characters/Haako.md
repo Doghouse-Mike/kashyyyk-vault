@@ -1,8 +1,8 @@
 ---
 title: "Haako"
 source: "https://starwars.fandom.com/wiki/Haako"
-revision: 14276856
-archived: 2026-12-02
+revision: 15919970
+archived: 2027-01-02
 categories:
   - "[[Category - Chadra-Fan]]"
   - "[[Category - Individuals with he - him pronouns]]"

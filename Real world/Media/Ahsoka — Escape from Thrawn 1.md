@@ -3,8 +3,8 @@ title: "Ahsoka — Escape from Thrawn 1"
 aliases:
   - "Ahsoka - Escape from Thrawn 1"
 source: "https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_1"
-revision: 15912772
-archived: 2026-12-29
+revision: 15915144
+archived: 2027-01-02
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon media]]"
@@ -15,7 +15,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|comic] Ahsoka — Escape from Thrawn 1
-> ![EscapeFromThrawn1-Solicit|250](https://static.wikia.nocookie.net/starwars/images/3/3b/EscapeFromThrawn1-Solicit.jpg/revision/latest/scale-to-width-down/800)
+> ![Ahsoka-EscapeFromThrawn-1-Final-Cover|250](https://static.wikia.nocookie.net/starwars/images/a/ae/Ahsoka-EscapeFromThrawn-1-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|
@@ -46,9 +46,13 @@ tags:
 
 ### Cover gallery
 
+![Final cover by Phil Noto|185](https://static.wikia.nocookie.net/starwars/images/a/ae/Ahsoka-EscapeFromThrawn-1-Final-Cover.jpg/revision/latest/scale-to-width-down/800)
+
+Final cover by [[Phil Noto]]
+
 ![Solicit cover by Phil Noto|185](https://static.wikia.nocookie.net/starwars/images/3/3b/EscapeFromThrawn1-Solicit.jpg/revision/latest/scale-to-width-down/800)
 
-Solicit cover by [[Phil Noto]]
+Solicit cover by Phil Noto
 
 ## Appearances
 

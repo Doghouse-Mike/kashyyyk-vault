@@ -31,7 +31,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (12,071)
+## Pages in this category (12,081)
 
 - [['Avenger'|"Avenger"]]
 - [['Blackout'|"Blackout"]]
@@ -1034,4 +1034,4 @@ In other languages
 - [[Brankton]]
 - [[Brantis Mo Fresk]]
 
-*…and 11,071 more — see this note's backlinks.*
+*…and 11,081 more — see this note's backlinks.*

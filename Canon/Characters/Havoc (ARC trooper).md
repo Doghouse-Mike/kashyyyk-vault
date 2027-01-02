@@ -1,8 +1,8 @@
 ---
 title: "Havoc (ARC trooper)"
 source: "https://starwars.fandom.com/wiki/Havoc_(ARC_trooper)"
-revision: 15710124
-archived: 2026-12-02
+revision: 15914786
+archived: 2027-01-02
 categories:
   - "[[Category - Advanced Recon Commandos]]"
   - "[[Category - Canon articles]]"
@@ -29,15 +29,15 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Kamino]][^Join-the-Battle-1] |
-> | Died | [[21 BBY]],[^Battle-date-2] [[Kamino]][^ARC-Troopers-3] |
+> | Died | [[21 BBY]], [[Kamino]][^Battle-date-2] |
 > | **Descriptive information** | |
 > | Species | [[Human]] ([[Cloning\|clone]])[^Join-the-Battle-1] |
 > | Pronouns | He/him[^Join-the-Battle-1] |
 > | Genetic donor(s) | [[Jango Fett]][^Join-the-Battle-1] |
 > | Height | 1.83 [[Meter\|meters]] (6 [[Foot\|ft]])[^Join-the-Battle-1] |
-> | Mass | 80 [[Kilogram\|kilograms]][^Weight-4] |
-> | Hair color | [[Color\|Black]][^Vintage-5] |
-> | Skin color | Tan[^Vintage-5] |
+> | Mass | 80 [[Kilogram\|kilograms]][^Weight-3] |
+> | Hair color | [[Color\|Black]][^Vintage-4] |
+> | Skin color | Tan[^Vintage-4] |
 > | **Chronological & political information** | |
 > | Affiliation(s) | • [[Galactic Republic]][^Join-the-Battle-1]<br>• [[Rancor Battalion]][^Join-the-Battle-1] |
 
@@ -61,7 +61,7 @@ Havoc (front left), with other members of Rancor Battalion ambush a column of B2
 
 [[Reproduction|Grown]] on the [[Planet|planet]] [[Kamino]] from the [[DNA]] of [[Jango Fett]], a [[Bounty hunter|bounty hunter]] who became the [[Clone template|template]] of the [[Kaminoan]] [[Clone trooper|clone trooper]] [[Army|army]], the [[Cloning|clone]] who became named Havoc served as a clone [[Trooper|trooper]] in the [[Grand Army of the Republic]]. During his service, Havoc proved himself as a [[Soldier|soldier]] and was rewarded with a promotion to become an [[Advanced Recon Commando]], or ARC trooper.[^Join-the-Battle-1] He eventually came to obtain the [[Military rank|military rank]] of [[Clone Commander]].[^Card-Trader-6]
 
-As an ARC trooper, Havoc[^Join-the-Battle-1] was trained in the [[ARC program]],[^Note-7] and received experimental [[Clone trooper armor|clone trooper armor]]. Havoc participated in the [[The galaxy|galactic]]-wide [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems|Separatist Alliance]],[^ARC-Troopers-3] serving in Republic's [[Rancor Battalion]] alongside [[Clone Commander|Clone ARC Commanders]] [[Colt]],[^Join-the-Battle-1] [[Blitz]], and [[Hammer (ARC trooper)|Hammer]].[^ARC-Troopers-3] At some point, Havoc joined Colt, Blitz, and another ARC trooper in a mission to a [[Forest|forested]] environment, where they hid from a group of [[B2-series super battle droid|B2-series super battle droids]] and prepared to ambush them.[^BattleCards-8]
+As an ARC trooper, Havoc[^Join-the-Battle-1] was trained in the [[ARC program]],[^Note-7] and received experimental [[Clone trooper armor|clone trooper armor]]. Havoc participated in the [[The galaxy|galactic]]-wide [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems|Separatist Alliance]],[^ARC-Troopers-5] serving in Republic's [[Rancor Battalion]] alongside [[Clone Commander|Clone ARC Commanders]] [[Colt]],[^Join-the-Battle-1] [[Blitz]], and [[Hammer (ARC trooper)|Hammer]].[^ARC-Troopers-5] At some point, Havoc joined Colt, Blitz, and another ARC trooper in a mission to a [[Forest|forested]] environment, where they hid from a group of [[B2-series super battle droid|B2-series super battle droids]] and prepared to ambush them.[^BattleCards-8]
 
 ### Cadet training
 
@@ -85,11 +85,11 @@ Havoc then accompanied Commander Colt, Blitz, and the other trainers to oversee 
 
 Havoc assigning Echo and Fives to be sharpshooters for the upcoming battle
 
-Havoc and Commander Colt continued to serve on Kamino. When the [[Confederacy of Independent Systems|Separatist]] leader, General [[Grievous]] and assassin [[Asajj Ventress]] launched their surprise [[Battle of Kamino|attack]] on Kamino, Havoc assigned troopers [[Fives]] and [[Echo]] as snipers. He and other clone troopers then fought off the [[Trident-class assault ship|*Trident*-class assault ships]] and the [[AQ-series battle droid|aqua droids]]. During the firefight, he told [[Clone 99|99]] to keep away, saying it was not his place. While 99 was running Havoc was shot twice by aqua droids. He survived the first blast that hit his shoulder-plating [[Pauldron|pauldron]] armor, but a few seconds later, he was shot again in the face and died. Despite his death, the clone troopers were able to fight the Separatists off Kamino.[^ARC-Troopers-3]
+Havoc and Commander Colt continued to serve on Kamino. When the [[Confederacy of Independent Systems|Separatist]] leader, General [[Grievous]] and assassin [[Asajj Ventress]] launched their surprise [[Battle of Kamino|attack]] on Kamino, Havoc assigned troopers [[Fives]] and [[Echo]] as snipers. He and other clone troopers then fought off the [[Trident-class assault ship|*Trident*-class assault ships]] and the [[AQ-series battle droid|aqua droids]]. During the firefight, he told [[Clone 99|99]] to keep away, saying it was not his place. While 99 was running Havoc was shot twice by aqua droids. He survived the first blast that hit his shoulder-plating [[Pauldron|pauldron]] armor, but a few seconds later, he was shot again in the face and died. Despite his death, the clone troopers were able to fight the Separatists off Kamino.[^ARC-Troopers-5]
 
 ## Personality and traits
 
-A [[Human|human]] clone of Jango Fett, Havoc was 1.83 [[Meter|meters]] (6 [[Foot|ft]]) tall[^Join-the-Battle-1] and weighed eighty [[Kilogram|kilograms]].[^Weight-4]
+A [[Human|human]] clone of Jango Fett, Havoc was 1.83 [[Meter|meters]] (6 [[Foot|ft]]) tall[^Join-the-Battle-1] and weighed eighty [[Kilogram|kilograms]].[^Weight-3]
 
 ## Skills and abilities
 
@@ -97,7 +97,7 @@ Havoc had received ARC training at one point prior to serving as an ARC trooper,
 
 ## Equipment
 
-At [[Reproduction|birth]], like the other clone troopers, Havoc was implanted by the Kaminoan [[Scientist|scientists]] with a [[Behavioral modification biochip|behavioral modification biochip]] to ensure that the trooper would not resist certain [[Executive Order Codes for the Grand Army of the Republic|orders]].[^Clones-12] As an ARC trooper, Havoc made use of white [[Phase I ARC Trooper Armor]] with blue markings, which included a [[Helmet|helmet]] with a [[Rangefinder|rangefinder]]; a [[Kama|kama]]; a double [[Pauldron|pauldron]]; additional gray [[Armor|armor]] plating on the chest, arms, and legs; a survival pack; and two [[Holster|holsters]] for [[DC-17 repeater hand blaster|DC-17 repeater hand blasters]]. Additionally, Havoc was armed with a [[DC-15A blaster rifle]].[^ARC-Troopers-3] He also had ammunition cartridges on top of his chest plates.[^Join-the-Battle-1]
+At [[Reproduction|birth]], like the other clone troopers, Havoc was implanted by the Kaminoan [[Scientist|scientists]] with a [[Behavioral modification biochip|behavioral modification biochip]] to ensure that the trooper would not resist certain [[Executive Order Codes for the Grand Army of the Republic|orders]].[^Clones-12] As an ARC trooper, Havoc made use of white [[Phase I ARC Trooper Armor]] with blue markings, which included a [[Helmet|helmet]] with a [[Rangefinder|rangefinder]]; a [[Kama|kama]]; a double [[Pauldron|pauldron]]; additional gray [[Armor|armor]] plating on the chest, arms, and legs; a survival pack; and two [[Holster|holsters]] for [[DC-17 repeater hand blaster|DC-17 repeater hand blasters]]. Additionally, Havoc was armed with a [[DC-15A blaster rifle]].[^ARC-Troopers-5] He also had ammunition cartridges on top of his chest plates.[^Join-the-Battle-1]
 
 ## Appearances
 
@@ -119,10 +119,10 @@ At [[Reproduction|birth]], like the other clone troopers, Havoc was implanted by
 ## Notes and references
 
 [^Join-the-Battle-1]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
-[^Battle-date-2]: *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates the [[Battle of Kamino]], in which Havoc died, to [[21 BBY]].
-[^ARC-Troopers-3]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[ARC Troopers (episode)|ARC Troopers]]"
-[^Weight-4]: [[2015 Topps Star Wars Chrome Perspectives|2015 Topps *Star Wars* Chrome Perspectives]] – Jedi Temple Archives Card: [Clone Troopers](https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)  ([backup link](https://web.archive.org/web/20230305210222/https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)) — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]
-[^Vintage-5]: *[[Star Wars - The Vintage Collection|Star Wars: The Vintage Collection]]* (Pack: [#274: ARC Commander Havoc](https://galacticfigures.com/figureDetails.aspx?id=30504))  ([backup link](https://web.archive.org/web/20230804015904/https://galacticfigures.com/figureDetails.aspx?id=30504))
+[^Battle-date-2]: *[[Star Wars - Timelines|Star Wars: Timelines]]* dates the [[Battle of Kamino]], in which Havoc died, to [[21 BBY]].
+[^Weight-3]: [[2015 Topps Star Wars Chrome Perspectives|2015 Topps *Star Wars* Chrome Perspectives]] – Jedi Temple Archives Card: [Clone Troopers](https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)  ([backup link](https://web.archive.org/web/20230305210222/https://www.tcdb.com/ViewCard.cfm/sid/114595/cid/8022627/2015-Topps-Chrome-Star-Wars-Perspectives-Jedi-vs.-Sith-23-J-Clone-Troopers)) — Based on corresponding data for [[Cloning|clones]] of [[Jango Fett]]
+[^Vintage-4]: *[[Star Wars - The Vintage Collection|Star Wars: The Vintage Collection]]* (Pack: [#274: ARC Commander Havoc](https://galacticfigures.com/figureDetails.aspx?id=30504))  ([backup link](https://web.archive.org/web/20230804015904/https://galacticfigures.com/figureDetails.aspx?id=30504))
+[^ARC-Troopers-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[ARC Troopers (episode)|ARC Troopers]]"
 [^Card-Trader-6]: [[Star Wars - Card Trader|*Star Wars*: Card Trader]] Set: [Rank & File](https://starwarscardtrader.fandom.com/wiki/Rank_%26_File), Card: [Clone ARC Commander Havoc](https://starwarscardtrader.fandom.com/wiki/Clone_ARC_Commander_Havoc_-_Rank_%26_File)
 [^Note-7]: *[[Rise of the Separatists]]* establishes that [[Advanced Recon Commando|Advanced Recon Commandos]] receive [[ARC program]] training prior to becoming ARC [[Trooper|troopers]].
 [^BattleCards-8]: [*Star Wars: Legion* 2025 Updated Battle Cards (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2025/04/DOC13_BattleCards-1.pdf) on [[Asmodee Group|Asmodee's]] [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20250510214924/https://cdn.svc.asmodee.net/production-amgcom/uploads/2025/04/DOC13_BattleCards-1.pdf))

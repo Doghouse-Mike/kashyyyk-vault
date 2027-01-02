@@ -3,8 +3,8 @@ title: "March 18"
 aliases:
   - "Mar 18"
 source: "https://starwars.fandom.com/wiki/March_18"
-revision: 15499138
-archived: 2026-12-02
+revision: 15915514
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,10 +26,12 @@ tags:
 - [[2019]] - *[[Star Wars - Force Arena|Star Wars: Force Arena]]* is shut down.
 - [[2020]] – [[Star Wars (2020) 4|*Star Wars* (2020) 4]] published.
 - 2020 – [[Star Wars Adventures (2017) 31|*Star Wars Adventures* (2017) 31]] published.
+- [[2021]] – [[Star Wars - Das offizielle Magazin 101|*Star Wars - Das offizielle Magazin* 101]] published.[^DOM101-2]
 
 ## Notes and references
 
 [^John-Mollo-1]: *[[This Week! in Star Wars]]* [Behind the Scenes of Star Wars: The Rise of Skywalker, LEGO Bucketheads, and More!](https://www.youtube.com/watch?v=5Khli2XjI6Y) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501235722/https://www.youtube.com/watch?v=5Khli2XjI6Y))
+[^DOM101-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 101](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-101-ydoswm00121) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230326210135/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-101-ydoswm00121))
 
 ## External links
 

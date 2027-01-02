@@ -1,8 +1,8 @@
 ---
 title: "Kirtania"
 source: "https://starwars.fandom.com/wiki/Kirtania"
-revision: 15386104
-archived: 2026-12-02
+revision: 15915913
+archived: 2027-01-02
 categories:
   - "[[Category - Galactic Empire planets]]"
   - "[[Category - Jungle planets]]"
@@ -45,7 +45,7 @@ fauna:
   - "[[Screecher]]"
   - "[[Web weaver]]"
 flora:
-  - "[[Liana]]"
+  - "[[Liana (vine)]]"
 native_species:
   - "Araquia"
 other_species:
@@ -90,7 +90,7 @@ tags:
 > | Climate | [[Temperature - Legends\|Temperate]][^QM-2] |
 > | Gravity | [[Gravity - Legends\|Standard]][^QM-2] |
 > | Terrain | • Arctic[^QM-2]<br>• [[Desert - Legends\|Desert]][^QM-2]<br>• [[Jungle - Legends\|Jungle]][^QM-2]<br>• [[Mountain - Legends\|Mountains]][^QM-2]<br>• Plains[^QM-2] |
-> | Flora | [[Liana]][^QM-2] |
+> | Flora | [[Liana (vine)\|Liana]][^QM-2] |
 > | Fauna | • [[Croaker]][^QM-2]<br>• [[Jungle slinker]][^QM-2]<br>• [[Predator lizard]][^QM-2]<br>• [[River serpent]][^QM-2]<br>• [[Screecher\|Swinging screecher]][^QM-2]<br>• [[Web weaver]][^QM-2] |
 > | **Societal information** | |
 > | Native species | [[Araquia]][^QM-2] |
@@ -143,4 +143,4 @@ During the Galactic Civil War, a group of Rebels based at an [[Tiragga Alliance 
 [^QM-2]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[[The Quality of Mercy]]" — [[Star Wars Adventure Journal 1|*Star Wars Adventure Journal* 1]]
 
 - Related categories:
-- Kirtania locations
+- [[Category - Kirtania locations|Kirtania locations]]

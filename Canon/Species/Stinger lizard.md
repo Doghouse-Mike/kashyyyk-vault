@@ -1,8 +1,8 @@
 ---
 title: "Stinger lizard"
 source: "https://starwars.fandom.com/wiki/Stinger_lizard"
-revision: 15894522
-archived: 2026-12-21
+revision: 15919884
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Yavin 4]]"
@@ -31,11 +31,11 @@ tags:
 > | Point of origin | [[Yavin 4]][^DV-6-1] |
 > | Habitat | • [[Forest]][^DV-6-1]<br>• [[Jungle]][^DV-6-1] |
 
-**Stinger lizards** were an exotic [[Species|species]] of [[Lizard|lizard]] [[Homeworld|native]] to the [[Forest|forested]] [[Jungle|jungle]] [[Moon|moon]] [[Yavin 4]], the fourth moon of the [[Gas giant|gas giant]] [[Yavin Prime]].[^DV-6-1]
+**Stinger lizards** were an exotic type of [[Lizard|lizard]] [[Homeworld|native]] to the [[Forest|forested]] [[Jungle|jungle]] [[Moon|moon]] [[Yavin 4]], the fourth moon of the [[Gas giant|gas giant]] [[Yavin Prime]].[^DV-6-1]
 
 ## Behind the scenes
 
-Stinger lizards were mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the "Planets" section of [[Star Wars - Darth Vader 6 (magazine)|*Star Wars: Darth Vader* 6]], an issue of [[DeAgostini|De Agostini]]'s [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] magazine[^DV-6-1] which published around [[February]] [[2025]].[^Issue-Date-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Stinger lizard - Legends|stinger lizards]] first appeared in *[[Young Jedi Knights - Lightsabers|Young Jedi Knights: Lightsabers]]*, the fourth book in the *[[Star Wars - Young Jedi Knights|Star Wars: Young Jedi Knights]]* novel series which was written by [[Kevin J. Anderson]] and [[Rebecca Moesta]] and published in [[March]] [[1996]].[^TERC-3]
+Stinger lizards were mentioned in the current *[[Star Wars]]* [[Canon|canon]] in the "Planets" section of [[Star Wars - Darth Vader 6 (magazine)|*Star Wars: Darth Vader* 6]], an issue of [[DeAgostini]]'s [[Star Wars - Darth Vader (magazine)|*Star Wars: Darth Vader*]] magazine[^DV-6-1] which published around [[February]] [[2025]].[^Issue-Date-2] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, [[Stinger lizard - Legends|stinger lizards]] first appeared in *[[Young Jedi Knights - Lightsabers|Young Jedi Knights: Lightsabers]]*, the fourth book in the *[[Star Wars - Young Jedi Knights|Star Wars: Young Jedi Knights]]* novel series which was written by [[Kevin J. Anderson]] and [[Rebecca Moesta]] and published in [[1996]].[^TERC-3]
 
 ## Sources
 

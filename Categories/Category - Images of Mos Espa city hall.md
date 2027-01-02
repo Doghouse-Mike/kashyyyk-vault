@@ -1,10 +1,10 @@
 ---
-title: "Category:Images of Mos Espa city hall"
+title: "Category:Images of Mos Espa City Hall"
 aliases:
-  - "Category:Images of Mos Espa city hall"
-source: "https://starwars.fandom.com/wiki/Category:Images_of_Mos_Espa_city_hall"
-revision: 13441973
-archived: 2026-12-22
+  - "Category:Images of Mos Espa City Hall"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_Mos_Espa_City_Hall"
+revision: 15917757
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

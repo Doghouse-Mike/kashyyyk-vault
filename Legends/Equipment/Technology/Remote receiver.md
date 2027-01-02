@@ -3,8 +3,8 @@ title: "Remote receiver"
 aliases:
   - "Remote data link"
 source: "https://starwars.fandom.com/wiki/Remote_receiver"
-revision: 15871598
-archived: 2026-12-02
+revision: 15919782
+archived: 2027-01-02
 categories:
   - "[[Category - Communications]]"
   - "[[Category - Droid parts]]"
@@ -21,6 +21,7 @@ They were also used at [[Hapan]] [[Honor duel|Honor duelling]] to recognize a co
 ## Appearances
 
 - "[[Peril on Naboo]]" — *[[Secrets of Naboo]]*
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - *[[The New Jedi Order - Agents of Chaos II - Jedi Eclipse|The New Jedi Order: Agents of Chaos II: Jedi Eclipse]]*
 
 ## Sources

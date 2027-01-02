@@ -1,8 +1,8 @@
 ---
 title: "Barus Rava"
 source: "https://starwars.fandom.com/wiki/Barus_Rava"
-revision: 15911915
-archived: 2026-12-29
+revision: 15919323
+archived: 2027-01-02
 categories:
   - "[[Category - Humans]]"
   - "[[Category - Legends articles]]"
@@ -87,7 +87,7 @@ A short while later, as Rava's fleet was finishing off the Hidden Chain forces, 
 
 #### Final Stand and Sacrifice
 
-In the aftermath of the admiral's bombardment, Darth Jadus made his move. After escaping Khar Shian in a [[Sith Meditation Sphere]], the renegade Sith Lord ordered[[Darth Jadus's power base|his forces]] imbedded within Rava's fleet to eliminate the Republic leadership. Facing treachery from his own men, Rava, along with Rans and Sal-Deron, mounted a fierce defense from the bridge of his flagship. Wielding a [[Blaster rifle - Legends|blaster rifle]] and taking cover behind the console he used to oversee the battle, Rava supported the Supreme Chancellor as she coordinated the defense of the bridge. In the midst of a desperate defense, the battle devolved into pure chaos as the admiral's ships were turned against one another. In the midst of being swarmed by disloyal fighter squadrons, Arn Peralun contacted the Alliance Commander (who had survived the orbital bombardment) and requested immediate assistance on behalf of the remaining Republic forces.[^Galaxy-in-Chaos-2]
+In the aftermath of the admiral's bombardment, Darth Jadus made his move. After escaping Khar Shian in a [[Sith Meditation Sphere]], the renegade Sith Lord ordered [[Darth Jadus's power base|his forces]] imbedded within Rava's fleet to eliminate the Republic leadership. Facing treachery from his own men, Rava, along with Rans and Sal-Deron, mounted a fierce defense from the bridge of his flagship. Wielding a [[Blaster rifle - Legends|blaster rifle]] and taking cover behind the console he used to oversee the battle, Rava supported the Supreme Chancellor as she coordinated the defense of the bridge. In the midst of a desperate defense, the battle devolved into pure chaos as the admiral's ships were turned against one another. In the midst of being swarmed by disloyal fighter squadrons, Arn Peralun contacted the Alliance Commander (who had survived the orbital bombardment) and requested immediate assistance on behalf of the remaining Republic forces.[^Galaxy-in-Chaos-2]
 
 Trapped on his own bridge and with dwindling loyal forces, Rava spoke with Rans behind cover, insisting that they couldn't let Jadus's forces take them. When the Chancellor concurred, Rava, after a moment's hesitation, chose to take drastic actions. Instructing the Chancellor to initiate the cruiser's [[Self-destruct mechanism - Legends|self destruct]] sequence, Rava informed Rans that he would be launching the [[Escape pod - Legends|escape pods]] in case any survivors had gotten to them. Promising to be quick, Rava bolted from cover and charged across the bridge, making a break for the launch controls. In the chaos, a traitorous Republic soldier landed a shot on him, but Rava survived and returned fire, gunning him down. As Rava pressed on despite his injury, Rans followed through with his plan. While Sal-Deron covered her, she armed the detonation sequence. After the Jedi Master was gunned down, Rans reluctantly pushed the button before being shot herself. In a few seconds, Rava's flagship was destroyed. Whether he was able to make it to the escape pod launch controls is unknown. Regardless, Admiral Barus Rava perished in a fiery blaze, taking as many of the Republic's enemies with him as he could.[^Galaxy-in-Chaos-2]
 

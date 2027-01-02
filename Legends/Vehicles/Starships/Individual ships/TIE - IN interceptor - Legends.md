@@ -11,8 +11,8 @@ aliases:
   - "TIE/in starfighter"
   - "Tie intercepter"
 source: "https://starwars.fandom.com/wiki/TIE/IN_interceptor/Legends"
-revision: 15904258
-archived: 2026-12-21
+revision: 15916844
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Starship classes of the Galactic Empire]]"

@@ -15,10 +15,11 @@ aliases:
   - "Supreme Warlord Harssk"
   - "Warlord Harrsk"
 source: "https://starwars.fandom.com/wiki/Blitzer_Harrsk"
-revision: 15875850
-archived: 2026-12-02
+revision: 15916204
+archived: 2027-01-02
 categories:
   - "[[Category - Cyborgs with prosthetics]]"
+  - "[[Category - Death Squadron personnel]]"
   - "[[Category - Humans]]"
   - "[[Category - Imperial Navy admirals of the Galactic Empire]]"
   - "[[Category - Imperial warlords]]"
@@ -204,3 +205,4 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Blitzer_Harrsk)
 - [español](https://starwars.fandom.com/es/wiki/Blitzer_Harrsk)
 - [Türkçe](https://starwarsturkiye.com/wiki/Blitzer_Harrsk)
+- [українська](https://starwars.fandom.com/uk/wiki/%D0%91%D0%BB%D1%96%D1%82%D0%B7%D0%B5%D1%80_%D0%93%D0%B0%D1%80%D1%80%D1%81%D0%BA)

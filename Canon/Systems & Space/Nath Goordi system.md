@@ -1,8 +1,8 @@
 ---
 title: "Nath Goordi system"
 source: "https://starwars.fandom.com/wiki/Nath_Goordi_system"
-revision: 15158713
-archived: 2026-12-02
+revision: 15919918
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Locations in grid square Q-7]]"

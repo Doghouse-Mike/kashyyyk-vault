@@ -5,8 +5,8 @@ aliases:
   - "Unidentified tri-bladed lightsaber"
   - "Unidentified triple-bladed lightsaber"
 source: "https://starwars.fandom.com/wiki/Lokan's_lightsaber"
-revision: 15912217
-archived: 2026-12-29
+revision: 15915443
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Turquoise lightsabers]]"
@@ -46,7 +46,7 @@ The [[Jedi]] [[Lokan]] wielded a [[Color|cyan]] **lightsaber**. The weapon could
 
 The Ubese Thorn-Back War Dragon, by Mark Rehkopf.
 
-The lightsaber is set to appear in [[Ahsoka Season 2|Season Two]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, which will premiere on [[January 20]], [[2027]]. The lightsaber was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, a similar [[Lightsaber - Legends|lightsaber]] appeared in the [[Star Wars Galaxy Magazine 3|third issue]] of *[[Star Wars Galaxy Magazine]]*, published in [[1995]]. The weapon was created by [[Mark Rehkopf]] as part of their entry in the magazine's "[[Design An Alien]]" competion, which invited fans to submit their original creature designs, based on the [[Original trilogy|original]] *[[Star Wars]]* trilogy.[^Design-an-Alien-5]
+The lightsaber is set to appear in [[Ahsoka Season 2|Season Two]] of the live-action television series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*, which will premiere on [[January 20]], [[2027]]. The lightsaber was first shown in the season's first teaser trailer released on [[August 14]], [[2026]].[^Teaser-4] In the [[Star Wars Legends|*Star Wars* Legends]] continuity, a similar [[Lightsaber - Legends|lightsaber]] appeared in the [[Star Wars Galaxy Magazine 7|seventh issue]] of *[[Star Wars Galaxy Magazine]]*, published in [[1996]]. The weapon was created by [[Mark Rehkopf]] as part of their entry in the magazine's "[[Design An Alien]]" competion, which invited fans to submit their original creature designs, based on the [[Original trilogy|original]] *[[Star Wars]]* trilogy.[^Design-an-Alien-5]
 
 The audio description for *[[Ahsoka Season 2 - A Special Look|Ahsoka Season 2: A Special Look]]* in [[Disney+]] states that the lightsaber is green.[^Special-Look-AD-3] However, in the teaser trailer and in the special look itself, the lightsaber is visually depicted to be cyan.[^Special-Look-1][^Teaser-4] This article assumes the visual depiction to be correct.
 
@@ -58,6 +58,7 @@ The audio description for *[[Ahsoka Season 2 - A Special Look|Ahsoka Season 2: A
 
 - [Star Wars: Ahsoka Season 2 | Teaser Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=Fdar7gTQnog) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260815061338/https://www.youtube.com/watch?v=Fdar7gTQnog)) (First pictured)
 - *[[Ahsoka Season 2 - A Special Look|Ahsoka Season 2: A Special Look]]*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

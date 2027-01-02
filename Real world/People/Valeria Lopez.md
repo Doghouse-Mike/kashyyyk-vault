@@ -1,8 +1,8 @@
 ---
 title: "Valeria Lopez"
 source: "https://starwars.fandom.com/wiki/Valeria_Lopez"
-revision: 14238994
-archived: 2026-12-03
+revision: 15914571
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book letterers]]"
 kind: "People"
@@ -14,3 +14,7 @@ tags:
 ## Sources
 
 - *[[Star Wars Adventures - Shadow of Vader's Castle|Star Wars Adventures: Shadow of Vader's Castle]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Valeria_Lopez)

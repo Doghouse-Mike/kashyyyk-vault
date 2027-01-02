@@ -20,7 +20,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (10,171)
+## Pages in this category (10,172)
 
 - [['Deathfire'|"Deathfire"]]
 - [['Deathfire' - Legends|"Deathfire"/Legends]]
@@ -1023,4 +1023,4 @@ In other languages
 - [[Brother Claw]]
 - [[Brotwu]]
 
-*…and 9,171 more — see this note's backlinks.*
+*…and 9,172 more — see this note's backlinks.*

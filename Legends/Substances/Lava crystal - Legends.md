@@ -3,8 +3,8 @@ title: "Lava crystal/Legends"
 aliases:
   - "Lava crystal/Legends"
 source: "https://starwars.fandom.com/wiki/Lava_crystal/Legends"
-revision: 15879568
-archived: 2026-12-02
+revision: 15918780
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Lightsaber crystals]]"
@@ -20,11 +20,11 @@ tags:
 
 A lava crystal
 
-A **lava crystal** was a [[Lightsaber crystal - Legends|lightsaber crystal]] that could only be found on volcanic [[Planet - Legends|planets]] and [[Moon - Legends|moons]] such as [[Mustafar - Legends|Mustafar]].[^SWG-1] It generated a red-orange blade that resembled lava and inflicted heat-based damage.[^SWG-1] The crystal itself was less focused and concentrated than normal crystals, therefore lava itself was generated from the extreme heat of the dense, heavy blade, creating bits of flame and lava that sometimes splashed and dripped out from the blade itself.[^TCG-2] This crystal was rumored to be very powerful.[^SWG-1]
+A **lava crystal** was a [[Lightsaber crystal - Legends|lightsaber crystal]] that could only be found on volcanic [[Planet - Legends|planets]] and [[Moon - Legends|moons]] such as [[Mustafar - Legends|Mustafar]].[^SWG-1] It generated a red-orange blade that resembled lava and inflicted heat-based damage.[^SWG-1] Because the crystal itself was less focused and concentrated than normal crystals, lava was generated from the extreme heat of the dense, heavy blade, creating bits of flame and lava that sometimes splashed and dripped out from the blade itself.[^TCG-2] It was rumored to be very powerful.[^SWG-1]
 
 ## Behind the scenes
 
-Lava crystals were first introduced in the 2005 expansion *[[Star Wars Galaxies - Trials of Obi-Wan|Trials of Obi-Wan]]* for the MMORPG *[[Star Wars Galaxies]]*, where the crystal is created using the [[Chu-Gon Dar cube]], a warmly glowing engine component, a warmly glowing skull, and a warmly glowing artifact.[^SWG-1][^Cube-3] On December 15, 2009, the crystal was also featured as a loot card in *[[The Nightsister's Revenge]]*, an expansion set for the *[[Star Wars Galaxies Trading Card Game]]*.[^TCG-2]
+Lava crystals were first introduced in the 2005 expansion *[[Star Wars Galaxies - Trials of Obi-Wan|Trials of Obi-Wan]]* for the MMORPG *[[Star Wars Galaxies]]*, where the crystal was created using the [[Chu-Gon Dar cube]], a warmly glowing engine component, a warmly glowing skull, and a warmly glowing artifact.[^SWG-1][^Cube-3] On December 15, 2009, the crystal was also featured as a loot card in *[[The Nightsister's Revenge]]*, an expansion set for the *[[Star Wars Galaxies Trading Card Game]]*.[^TCG-2]
 
 ## Appearances
 

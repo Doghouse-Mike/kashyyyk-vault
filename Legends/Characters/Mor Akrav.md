@@ -1,8 +1,8 @@
 ---
 title: "Mor Akrav"
 source: "https://starwars.fandom.com/wiki/Mor_Akrav"
-revision: 14332642
-archived: 2026-12-02
+revision: 15919864
+archived: 2027-01-02
 categories:
   - "[[Category - Keshiri]]"
   - "[[Category - Legends articles]]"

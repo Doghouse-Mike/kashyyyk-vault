@@ -1,8 +1,8 @@
 ---
 title: "Nose"
 source: "https://starwars.fandom.com/wiki/Nose"
-revision: 15817112
-archived: 2026-12-02
+revision: 15919832
+archived: 2027-01-02
 categories:
   - "[[Category - Anatomy]]"
   - "[[Category - Canon articles]]"

@@ -20,9 +20,10 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (294)
+## Pages in this category (295)
 
 - [[2026 Topps Star Wars Chrome]]
+- [[2026 Topps Star Wars Chrome Sapphire Edition]]
 - [[74-Z Speeder Bikes Unit Expansion (new edition)]]
 - [[A Hidden Weapon]]
 - [[A Lawless Time]]

@@ -5,8 +5,8 @@ aliases:
   - "Gauntlet fighter"
   - "Kom'rk-class fighter"
 source: "https://starwars.fandom.com/wiki/Kom'rk-class_fighter/transport"
-revision: 15906315
-archived: 2026-12-21
+revision: 15916201
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - MandalMotors products]]"

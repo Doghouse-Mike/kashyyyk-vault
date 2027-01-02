@@ -3,8 +3,8 @@ title: "Acid/Legends"
 aliases:
   - "Acid/Legends"
 source: "https://starwars.fandom.com/wiki/Acid/Legends"
-revision: 15871613
-archived: 2026-12-02
+revision: 15914720
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Substances]]"
@@ -22,6 +22,7 @@ tags:
 
 - *[[Star Wars - Knights of the Old Republic|Star Wars: Knights of the Old Republic]]*
 - *[[Star Wars - The Old Republic|Star Wars: The Old Republic]]*
+- *[[Boba Fett - Crossfire|Boba Fett: Crossfire]]*
 - *[[The Cestus Deception]]* (Mentioned only)
 - "[[EndTimes - The Eye|EndTimes: The Eye]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[The Traitor's Gambit]]" – *[[Dawn of Defiance]]* [campaign](https://web.archive.org/web/20091217092716/http://wizards.com/default.asp?x=starwars/article/dodcampaign)
@@ -65,4 +66,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/%C3%81cido/Leyendas)
 
 - Related categories:
-- Acids
+- [[Category - Acids|Acids]]

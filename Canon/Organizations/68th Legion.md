@@ -3,8 +3,8 @@ title: "68th Legion"
 aliases:
   - "18th Legion"
 source: "https://starwars.fandom.com/wiki/68th_Legion"
-revision: 15532910
-archived: 2026-12-02
+revision: 15914364
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Imperial Army legions]]"
@@ -17,6 +17,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|group] 68th Legion
+> ![BattleforTatooineImperial-SWCommander|250](https://static.wikia.nocookie.net/starwars/images/a/a1/BattleforTatooineImperial-SWCommander.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **General information** | |

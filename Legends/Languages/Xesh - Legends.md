@@ -3,8 +3,8 @@ title: "Xesh/Legends"
 aliases:
   - "Xesh/Legends"
 source: "https://starwars.fandom.com/wiki/Xesh/Legends"
-revision: 15376843
-archived: 2026-12-03
+revision: 15917020
+archived: 2027-01-02
 categories:
   - "[[Category - Aurebesh]]"
   - "[[Category - Legends articles]]"

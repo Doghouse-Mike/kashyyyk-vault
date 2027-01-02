@@ -3,8 +3,8 @@ title: "November 6"
 aliases:
   - "Nov 6"
 source: "https://starwars.fandom.com/wiki/November_6"
-revision: 15706640
-archived: 2026-12-02
+revision: 15914652
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -24,11 +24,13 @@ tags:
 - [[2009]] – *[[The Old Republic, Threat of Peace Act 3 - Uncertain Surrender|The Old Republic, Threat of Peace Act 3: Uncertain Surrender]]* webcomic begins publishing online.
 - [[2013]] – *[[2013 Topps Star Wars Illustrated - A New Hope|2013 Topps Star Wars Illustrated: A New Hope]]* released.
 - [[2017]] – "[[Kindred]]" and "[[Crawler Commandeers]]" air on [[Disney XD]].
-- [[2018]] – *[[Star Wars - Millennium Falcon - A 3D Owner's Guide|Star Wars: Millennium Falcon: A 3D Owner's Guide]]* published.
+- [[2018]] – *[[Leia, Princess of Alderaan]]*, [[Disney–Lucasfilm Press]] edition paperback published.
 - 2018 – [[Star Wars - Lando - Double or Nothing (trade paperback)|*Star Wars: Lando — Double or Nothing*]] published.
 - 2018 – [[Star Wars - The Last Jedi Adaptation (trade paperback)|*Star Wars: The Last Jedi Adaptation* trade paperback]] published.
 - 2018 – *[[Star Wars - Darth Vader - Dark Lord of the Sith Vol. 1|Star Wars: Darth Vader - Dark Lord of the Sith Vol. 1]]* published.
 - 2018 – *[[Star Wars - Droidography|Star Wars: Droidography]]* published.
+- 2018 – *[[Learn to Draw Star Wars - Droids & Vehicles|Learn to Draw Star Wars: Droids & Vehicles]]* published.
+- 2018 – *[[Learn to Draw Star Wars - Villains|Learn to Draw Star Wars: Villains]]* published.
 - [[2019]] – [[Doctor Aphra (2016) 38|*Doctor Aphra* (2016) 38]] published.
 - [[2020]] – "[[Chapter 10 - The Passenger|Chapter 10: The Passenger]]" premiered on [[Disney+]].
 - [[2024]] – [[Ahsoka 5|*Ahsoka* 5]] published.

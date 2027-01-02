@@ -13,7 +13,7 @@ tags:
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (186)
+## Pages in this category (187)
 
 - [[Category - Abrams usages with custom archivedate|Category:Abrams usages with custom archivedate]]
 - [[Category - Acme usages with custom archivedate|Category:Acme usages with custom archivedate]]
@@ -25,6 +25,8 @@ tags:
 - [[Category - Arcanaut usages with custom archivedate|Category:Arcanaut usages with custom archivedate]]
 - [[Category - ArenaNews usages with custom archivedate|Category:ArenaNews usages with custom archivedate]]
 - [[Category - ArtStation usages with custom archivedate|Category:ArtStation usages with custom archivedate]]
+- [[Category - Asmodee usages with custom archivedate|Category:Asmodee usages with custom archivedate]]
+- [[Category - AtomicMassGames usages with custom archivedate|Category:AtomicMassGames usages with custom archivedate]]
 - [[Category - Audible usages with custom archivedate|Category:Audible usages with custom archivedate]]
 - [[Category - BandaiCite usages with custom archivedate|Category:BandaiCite usages with custom archivedate]]
 - [[Category - BeckerMayer usages with custom archivedate|Category:BeckerMayer usages with custom archivedate]]
@@ -113,7 +115,6 @@ tags:
 - [[Category - LucasArts usages with custom archivedate|Category:LucasArts usages with custom archivedate]]
 - [[Category - Lucasfilm usages with custom archivedate|Category:Lucasfilm usages with custom archivedate]]
 - [[Category - MadCave usages with custom archivedate|Category:MadCave usages with custom archivedate]]
-- [[Category - Marvel usages with custom archivedate|Category:Marvel usages with custom archivedate]]
 - [[Category - Merlin usages with custom archivedate|Category:Merlin usages with custom archivedate]]
 - [[Category - MetallicImpressions usages with custom archivedate|Category:MetallicImpressions usages with custom archivedate]]
 - [[Category - Minecraft usages with custom archivedate|Category:Minecraft usages with custom archivedate]]

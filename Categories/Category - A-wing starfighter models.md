@@ -27,5 +27,5 @@ In other languages
 - [[R-22 Spearhead starfighter]]
 - [[RZ-1 A-wing interceptor]]
 - [[RZ-1 A-wing interceptor - Legends|RZ-1 A-wing interceptor/Legends]]
-- [[RZ-1T trainer]]
+- [[RZ-1T A-wing]]
 - [[RZ-2 A-wing interceptor]]

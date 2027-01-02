@@ -9,8 +9,8 @@ aliases:
   - "Imperial Walkers"
   - "TB-TT"
 source: "https://starwars.fandom.com/wiki/All_Terrain_Armored_Transport"
-revision: 15910189
-archived: 2026-12-27
+revision: 15914473
+archived: 2027-01-02
 categories:
   - "[[Category - AT-series models]]"
   - "[[Category - Canon articles]]"
@@ -79,7 +79,7 @@ The **All Terrain Armored Transport** (**AT-AT**) was a four-legged combat [[Wal
 
 ### Early prototype model
 
-The The retroactively named All Terrain Armored Transport (Prototype) (AT-AT/P) was the original prototype model of combat [[Walker|walker]] [[Transport|transport]] used by the [[Imperial Army]] of the [[Galactic Empire]]. The AT-AT/P was larger than the final AT-AT model as mass and material tolerances were pushed to their limits[^DRVG-4] and featured two [[Heavy laser cannon|heavy laser cannon]] [[Turret|turrets]], four anti-personnel [[Blaster|blasters]], and a dorsal twin [[Laser|laser]] turret at the rear.[^Rebels-Visual-Guide-18]
+The retroactively named All Terrain Armored Transport (Prototype) (AT-AT/P) was the original prototype model of combat [[Walker|walker]] [[Transport|transport]] used by the [[Imperial Army]] of the [[Galactic Empire]]. The AT-AT/P was larger than the final AT-AT model as mass and material tolerances were pushed to their limits[^DRVG-4] and featured two [[Heavy laser cannon|heavy laser cannon]] [[Turret|turrets]], four anti-personnel [[Blaster|blasters]], and a dorsal twin [[Laser|laser]] turret at the rear.[^Rebels-Visual-Guide-18]
 
 ### Later model
 

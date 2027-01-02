@@ -3,8 +3,8 @@ title: "January 8"
 aliases:
   - "Jan 8"
 source: "https://starwars.fandom.com/wiki/January_8"
-revision: 15913173
-archived: 2026-12-31
+revision: 15914544
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,7 +22,10 @@ tags:
 - [[2002]] – [[Star Wars Gamer 8|*Star Wars Gamer* 8]] published at newsstands.
 - [[2003]] – [[Republic 48|*Republic* 48]] published.
 - 2003 – [[Star Wars - Das offizielle Magazin 28|*Star Wars - Das offizielle Magazin* 28]] published.[^DOM28-3]
-- [[2014]] – [[The Official Star Wars Fact File Part 1 (2014)|*The Official Star Wars Fact File Part 1*]] published.
+- [[2014]] – *[[Star Wars Omnibus - Adventures|Star Wars Omnibus: Adventures]]* released.
+- 2014 – [[Star Wars (2013) 13|*Star Wars* (2013) 13]] released.
+- 2014 – [[The Official Star Wars Fact File Part 1 (2014)|*The Official Star Wars Fact File Part 1*]] published.
+- 2014 – [[Star Wars - Das offizielle Magazin 72|*Star Wars - Das offizielle Magazin* 72]] published.[^DOM72-4]
 - [[2018]] – *[[Star Wars - The Classic Newspaper Comics Vol. 2|Star Wars: The Classic Newspaper Comics Vol. 2]]* released.
 - [[2019]] – *[[Pirate's Price]]* published.
 - 2019 – *[[Star Wars - Doctor Aphra Vol. 4 — The Catastrophe Con|Star Wars: Doctor Aphra Vol. 4 — The Catastrophe Con]]* published.
@@ -35,6 +38,7 @@ tags:
 [^Lee-J-Ames-1]: [PASSINGS: Phyllis Gebauer, Les Guthrie, Freda Koblick, Lee Ames, Brian Haw](https://www.latimes.com/local/obituaries/la-me-passings-20110621-story.html) by Phyllis Gebauer on the [*Los Angeles Times*](https://en.wikipedia.org/wiki/Los_Angeles_Times) ([backup link](https://web.archive.org/web/20221201203737/https://www.latimes.com/local/obituaries/la-me-passings-20110621-story.html))
 [^Date-2]: [*Offizielles Star Wars Magazin* #4](https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-4) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20241226200036/https://jedi-bibliothek.de/datenbank/ausgabe/offizielles-star-wars-magazin-4))
 [^DOM28-3]: [*Das Offizielle Magazin* #28](https://web.archive.org/web/20050402023041/https://www.starwars.com/community/news/2003/01/news20030106.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/news/2003/01/news20030106.html) is defunct)
+[^DOM72-4]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on approximately the first of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 72|*Star Wars - Das offizielle Magazin* 72]] was published on [[January 1]], [[2014]].
 
 ## External links
 

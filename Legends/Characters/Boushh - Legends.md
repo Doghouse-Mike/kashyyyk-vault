@@ -4,8 +4,8 @@ aliases:
   - "Boushh/Legends"
   - "Boussh"
 source: "https://starwars.fandom.com/wiki/Boushh/Legends"
-revision: 15911978
-archived: 2026-12-29
+revision: 15919985
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Individuals with he - him pronouns]]"

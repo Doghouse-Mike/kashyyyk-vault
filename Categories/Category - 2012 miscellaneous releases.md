@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (49)
+## Pages in this category (48)
 
 - [[Chronicling The Clone Wars]]
 - [[Star Wars Galaxy Comic 17]]
@@ -69,4 +69,3 @@ In other languages
 - [[Star Wars - The Official Chess Collection 7|Star Wars: The Official Chess Collection 7]]
 - [[Star Wars - The Official Chess Collection 8|Star Wars: The Official Chess Collection 8]]
 - [[Star Wars - The Official Chess Collection 9|Star Wars: The Official Chess Collection 9]]
-- [[The Knight Errant Gazetteer]]

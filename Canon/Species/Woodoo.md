@@ -1,8 +1,8 @@
 ---
 title: "Woodoo"
 source: "https://starwars.fandom.com/wiki/Woodoo"
-revision: 15647821
-archived: 2026-12-03
+revision: 15919293
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Tatooine]]"
@@ -48,6 +48,10 @@ In the current *[[Star Wars]]* [[Canon|canon]], Woodoos first appeared in the no
 ## Sources
 
 - *[[Star Wars - Character Encyclopedia, Updated and Expanded Edition|Star Wars: Character Encyclopedia, Updated and Expanded Edition]]*
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

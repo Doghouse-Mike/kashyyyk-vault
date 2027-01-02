@@ -1,8 +1,8 @@
 ---
 title: "Ariana Greenblatt"
 source: "https://starwars.fandom.com/wiki/Ariana_Greenblatt"
-revision: 15775055
-archived: 2026-12-02
+revision: 15915237
+archived: 2027-01-02
 categories:
   - "[[Category - Actors who have portrayed Ahsoka Tano]]"
   - "[[Category - Star Wars - Ahsoka actors]]"
@@ -38,6 +38,7 @@ tags:
    *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* — "[[Part Five - Shadow Warrior|Part Five: Shadow Warrior]]"
 - [Behind the Scenes of *Ahsoka*: Images from the Cast](https://www.starwars.com/news/ahsoka-behind-the-scenes) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20231118011059/https://www.starwars.com/news/ahsoka-behind-the-scenes))
 - [Anakin and Ahsoka: Animation → Live Action | Star Wars Commentary with Dave Filoni](https://www.youtube.com/watch?v=XtZW9lWy6Kc) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20261020141319/https://www.youtube.com/watch?v=XtZW9lWy6Kc))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

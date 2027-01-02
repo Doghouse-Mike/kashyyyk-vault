@@ -1,8 +1,8 @@
 ---
 title: "Phoenix Squadron"
 source: "https://starwars.fandom.com/wiki/Phoenix_Squadron"
-revision: 15716264
-archived: 2026-12-02
+revision: 15915285
+archived: 2027-01-02
 categories:
   - "[[Category - Alliance to Restore the Republic starfighter squadrons]]"
   - "[[Category - Canon articles]]"
@@ -28,7 +28,7 @@ tags:
 > | **Organizational information** | |
 > | Commanding officer(s) | • [[Commander]] [[Jun Sato]][^Siege-1]<br>• "[[Phoenix Leader (Ibaar)\|Phoenix Leader]]" (Ibaar)[^Wings-2]<br>• [[Captain]] [[Hera Syndulla]][^Rebel-Assault-3] |
 > | Staff officer(s) | Captain [[Chazzar]][^Divide-and-Conquer-4] |
-> | Vehicles | • [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bombers]][^INR-5]<br>• [[RZ-1 A-wing interceptor\|RZ-1 A-wing interceptors]][^Siege-1]<br>• [[RZ-1T trainer]][^THoF-6]<br>• [[T-65B X-wing starfighter\|T-65B X-wing starfighters]][^Rebel-Assault-3] |
+> | Vehicles | • [[BTL-A4 Y-wing assault starfighter - bomber\|BTL-A4 Y-wing assault starfighter/bombers]][^INR-5]<br>• [[RZ-1 A-wing interceptor\|RZ-1 A-wing interceptors]][^Siege-1]<br>• [[RZ-1T A-wing\|RZ-1T trainer]][^THoF-6]<br>• [[T-65B X-wing starfighter\|T-65B X-wing starfighters]][^Rebel-Assault-3] |
 > | Headquarters | • *[[Phoenix Home]]*[^Siege-1]<br>• *[[Phoenix Nest]]*[^The-Forgotten-Droid-7]<br>• [[Great Temple]], [[Yavin 4]][^INR-5] |
 > | Location(s) | • [[Garel City Spaceport]], [[Garel]][^Stealth-Strike-8]<br>• [[Chopper Base]], [[Atollon]][^The-Mystery-of-Chopper-Base-9] |
 > | **Historical information** | |
@@ -40,7 +40,7 @@ tags:
 
 ## Organization
 
-![Phoenix Squadron A-wings launch from the Phoenix Home.|250](https://static.wikia.nocookie.net/starwars/images/f/f3/Phoenix_Home_SWA.png/revision/latest/scale-to-width-down/800)
+![Phoenix Squadron A-wings launch from the Phoenix Home.|300](https://static.wikia.nocookie.net/starwars/images/f/f3/Phoenix_Home_SWA.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
 > Phoenix Squadron A-wings launch from the Phoenix Home.
@@ -117,7 +117,7 @@ Phoenix Squadron flying in formation over Atollon
 
 At Chopper Base, Syndulla told [[Wedge Antilles]] and [[Derek Klivian|Derek "Hobbie" Klivian]] to hurry up because they were late for a training exercise.[^Warhead-22]
 
-Knowing Kenobi was out there, Bridger commandeered Phoenix Squadron's [[RZ-1T trainer]] to find the Jedi. Bridger traveled to [[Tatooine]] where he was attacked by [[Tusken Raider|Tusken Raiders]] and the trainer was destroyed. Bridger pleaded for Kenobi's help, but Kenobi had his own [[Luke Skywalker|responsibility]] on Tatooine. Therefore, Bridger was forced to return empty handed.[^Twin-Suns-23]
+Knowing Kenobi was out there, Bridger commandeered Phoenix Squadron's [[RZ-1T A-wing|RZ-1T trainer]] to find the Jedi. Bridger traveled to [[Tatooine]] where he was attacked by [[Tusken Raider|Tusken Raiders]] and the trainer was destroyed. Bridger pleaded for Kenobi's help, but Kenobi had his own [[Luke Skywalker|responsibility]] on Tatooine. Therefore, Bridger was forced to return empty handed.[^Twin-Suns-23]
 
 ### Battle of Atollon
 
@@ -205,4 +205,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Anka_Filosu)
 
 - Related categories:
-- Phoenix Squadron personnel
+- [[Category - Phoenix Squadron personnel|Phoenix Squadron personnel]]

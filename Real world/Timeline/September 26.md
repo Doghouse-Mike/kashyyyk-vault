@@ -3,8 +3,8 @@ title: "September 26"
 aliases:
   - "Sep 26"
 source: "https://starwars.fandom.com/wiki/September_26"
-revision: 15715435
-archived: 2026-12-03
+revision: 15915556
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -43,12 +43,14 @@ tags:
 - 2023 – *[[Star Wars Insider 221]]* published.
 - 2023 – "[[Part Seven - Dreams and Madness|Part Seven: Dreams and Madness]]" airs on Disney+.
 - [[2025]] – "[[Helping Chewbacca Save The Millennium Falcon!]]" released on [[StarWarsKids.com]].
+- 2025 – [[Star Wars - Das offizielle Magazin 119|*Star Wars - Das offizielle Magazin* 119]] published.[^DOM119-4]
 
 ## Notes and references
 
 [^This-Week-1]: *[[This Week! in Star Wars]]* [A New Lightsaber from Star Wars: The High Republic, Building The Mandalorian's Ship, and More!](https://www.youtube.com/watch?v=rQdgd0o5oX4) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200924190146/https://www.youtube.com/watch?v=rQdgd0o5oX4))
 [^Tom-Veitch-2]: [[Rick Veitch]] ([@people/Rick-Veitch/100014761510449](https://www.facebook.com/people/Rick-Veitch/100014761510449)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/permalink.php?story_fbid=1296854830816555&id=100014761510449) on [[February 18]], [[2022]]) (screenshot)
 [^Craig-Chaquico-3]: [About Craig](https://craigchaquico.com/about-craig-2) on [[Craig Chaquico]]'s [official website](https://craigchaquico.com) ([backup link](https://web.archive.org/web/20260427002837/https://craigchaquico.com/about-craig-2))
+[^DOM119-4]: [Cover und Vorschauseiten zum *Offiziellen Star Wars Magazin* #119](https://jedi-bibliothek.de/2025/09/cover-und-vorschau-offizielles-star-wars-magazin-jotw-119/) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250923212644/https://jedi-bibliothek.de/2025/09/cover-und-vorschau-offizielles-star-wars-magazin-jotw-119/))
 
 ## External links
 

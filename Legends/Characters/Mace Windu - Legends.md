@@ -10,8 +10,8 @@ aliases:
   - "Tet-Ami"
   - "Windoo"
 source: "https://starwars.fandom.com/wiki/Mace_Windu/Legends"
-revision: 15912281
-archived: 2026-12-29
+revision: 15914694
+archived: 2027-01-02
 categories:
   - "[[Category - 21st Nova Corps personnel]]"
   - "[[Category - Individuals with he - him pronouns]]"
@@ -1072,7 +1072,7 @@ The Jedi marched into Palpatine's office and Windu promptly announced that the C
 
 Windu and Sidious battle.
 
-The two viciously battled through the Chancellor's private office and lounging room into his main office. Noticing the immeasurable connection his opponent held with the Dark Side, Windu surrendered himself completley to the essentials of Vaapad: to enjoy the thrill of battle, to fight on instinct. Fully unleashing the power of his lightsaber style, Windu forced all of Sidious's dark energy back at him in an equally chaotic, quick series of attacks. Driving Sidious back with an offensive march, Windu steered the battle towards the office bay-window, which was promptly shattered by their whirling blades. By bringing the duel to the ledge of the window-sill above the sheer drop of the Coruscant cityscape,[^Revenge-of-the-Sith-6] Windu prompted Sidious to channel more energy into a Force-powered grip on the ledge, and less into the Force powered speed that he was using against Windu. Suddenly, he felt Anakin Skywalker approaching the office and an overwhelming sense of fear. This was the tipping point, for Windu deduced that Skywalker was Sidious' shatterpoint. As the Jedi realized the depth of the Sith Lord's trust in Skywalker, Sidious tried to knock Windu over the ledge. Recovering in time,[^rotsn-29] Windu delivered a well-placed kick to Sidious' face, which caused him to drop his saber into the streets below.[^Revenge-of-the-Sith-6]
+The two viciously battled through the Chancellor's private office and lounging room into his main office. Noticing the immeasurable connection his opponent held with the Dark Side, Windu surrendered himself completely to the essentials of Vaapad: to enjoy the thrill of battle, to fight on instinct. Fully unleashing the power of his lightsaber style, Windu forced all of Sidious's dark energy back at him in an equally chaotic, quick series of attacks. Driving Sidious back with an offensive march, Windu steered the battle towards the office bay-window, which was promptly shattered by their whirling blades. By bringing the duel to the ledge of the window-sill above the sheer drop of the Coruscant cityscape,[^Revenge-of-the-Sith-6] Windu prompted Sidious to channel more energy into a Force-powered grip on the ledge, and less into the Force powered speed that he was using against Windu. Suddenly, he felt Anakin Skywalker approaching the office and an overwhelming sense of fear. This was the tipping point, for Windu deduced that Skywalker was Sidious' shatterpoint. As the Jedi realized the depth of the Sith Lord's trust in Skywalker, Sidious tried to knock Windu over the ledge. Recovering in time,[^rotsn-29] Windu delivered a well-placed kick to Sidious' face, which caused him to drop his saber into the streets below.[^Revenge-of-the-Sith-6]
 
 Skywalker appeared just as Windu cornered Sidious and again stated that he was under arrest. When the Jedi Master proclaimed Sidious defeated, this enraged the Sith Lord. He unleashed a barrage of [[Force lightning - Legends|Force lightning]] against Windu, driving him back. Grunting with exertion, Windu redirected the lightning back with his lightsaber, melting away the Chancellor's features in a display of the "superconducting loop" of Vaapad. Horrified, Skywalker watched the Jedi Master brutally contend with Sidious.[^Revenge-of-the-Sith-6]
 

@@ -1,10 +1,10 @@
 ---
-title: "Category:Images of TIE/In interceptors"
+title: "Category:Images of TIE/IN interceptors"
 aliases:
-  - "Category:Images of TIE/In interceptors"
-source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/In_interceptors"
-revision: 12557949
-archived: 2026-12-22
+  - "Category:Images of TIE/IN interceptors"
+source: "https://starwars.fandom.com/wiki/Category:Images_of_TIE/IN_interceptors"
+revision: 15918460
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

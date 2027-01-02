@@ -1,8 +1,8 @@
 ---
 title: "Nar Hekka"
 source: "https://starwars.fandom.com/wiki/Nar_Hekka"
-revision: 15564283
-archived: 2026-12-02
+revision: 15920040
+archived: 2027-01-02
 categories:
   - "[[Category - Ice planets]]"
   - "[[Category - Legends articles]]"
@@ -99,7 +99,7 @@ Centuries before the [[Yuuzhan Vong War]], an eccentric boss of a [[Hutt Clan]] 
 
 Nar Hekka was the home and business headquarters of [[Tagta]] the Hutt, a subordinate to [[Jiliac Desilijic Tiron|Jiliac]].
 
-It was assumedly conquered by [[Yuuzhan Vong]] [[Warmaster]] [[Nas Choka]] during the [[Yuuzhan Vong War]]'s subjugation of [[Hutt Space - Legends|Hutt Space]], though the amount of botanical plant life on the planet may have granted it some concessions. It was [[Terraforming - Legends|vongformed]] by the Yuuzhan Vong.
+It was assumedly conquered by [[Yuuzhan Vong]] [[Warmaster (2)|Warmaster]] [[Nas Choka]] during the [[Yuuzhan Vong War]]'s subjugation of [[Hutt Space - Legends|Hutt Space]], though the amount of botanical plant life on the planet may have granted it some concessions. It was [[Terraforming - Legends|vongformed]] by the Yuuzhan Vong.
 
 As a result, Vong vegetation came to be added to the existing plant life.[^TEA-1]
 

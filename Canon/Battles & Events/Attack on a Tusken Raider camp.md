@@ -1,8 +1,8 @@
 ---
 title: "Attack on a Tusken Raider camp"
 source: "https://starwars.fandom.com/wiki/Attack_on_a_Tusken_Raider_camp"
-revision: 15649275
-archived: 2026-12-02
+revision: 15915474
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 0 ABY]]"
   - "[[Category - Battles of Tatooine]]"

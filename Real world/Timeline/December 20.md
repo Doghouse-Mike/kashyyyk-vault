@@ -3,8 +3,8 @@ title: "December 20"
 aliases:
   - "Dec 20"
 source: "https://starwars.fandom.com/wiki/December_20"
-revision: 15689836
-archived: 2026-12-02
+revision: 15915550
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -27,6 +27,7 @@ tags:
 - [[2017]] – [[Doctor Aphra (2016) 15|*Doctor Aphra* (2016) 15]] published.
 - 2017 – [[Poe Dameron 22|*Poe Dameron* 22]] published.
 - 2017 – [[Star Wars Rebels Magazine 39|*Star Wars Rebels* Magazine 39]] published.
+- [[2018]] – [[Star Wars - Das offizielle Magazin 92|*Star Wars - Das offizielle Magazin* 92]] published.[^DOM92-1]
 - [[2019]] – [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]] released.
 - 2019 – The [[Star Wars - The Rise of Skywalker (soundtrack)|soundtrack]] of *The Rise of Skywalker* released.
 - 2019 – *[[Star Wars - The Rise of Skywalker - The Galactic Guide|Star Wars: The Rise of Skywalker: The Galactic Guide]]* published.
@@ -36,6 +37,12 @@ tags:
 - 2023 – [[Doctor Aphra (2020) 39|*Doctor Aphra* (2020) 39]] published.
 - 2023 – [[Revelations (2023) 1|*Revelations* (2023) 1]] published.
 - 2023 – [[The High Republic (2023) 2|*The High Republic* (2023) 2]] published.
+- [[2024]] – [[Star Wars - Das offizielle Magazin 116|*Star Wars - Das offizielle Magazin* 116]] published.[^DOM116-2]
+
+## Notes and references
+
+[^DOM92-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 92](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-92-ydoswm00418) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230208065550/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-92-ydoswm00418))
+[^DOM116-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 116](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-116-ydoswm00424) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20250111154018/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-116-ydoswm00424))
 
 ## External links
 

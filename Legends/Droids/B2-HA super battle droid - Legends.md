@@ -8,8 +8,8 @@ aliases:
   - "Heavy Super Battle Droid"
   - "Heavy super battle droid"
 source: "https://starwars.fandom.com/wiki/B2-HA_super_battle_droid/Legends"
-revision: 15565269
-archived: 2026-12-02
+revision: 15915658
+archived: 2027-01-02
 categories:
   - "[[Category - B-series battle droid models]]"
   - "[[Category - Droid models of the Confederacy of Independent Systems]]"
@@ -145,4 +145,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/B2-HA_Super_Battle_Droid)
 
 - Related categories:
-- B2-HA super battle droids
+- [[Category - B2-HA super battle droids|B2-HA super battle droids]]

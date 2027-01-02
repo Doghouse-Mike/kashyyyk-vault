@@ -3,8 +3,8 @@ title: "Gorg"
 aliases:
   - "Chuba"
 source: "https://starwars.fandom.com/wiki/Gorg"
-revision: 15836023
-archived: 2026-12-02
+revision: 15919267
+archived: 2027-01-02
 categories:
   - "[[Category - Amphibians]]"
   - "[[Category - Canon articles]]"
@@ -71,6 +71,10 @@ The [[2023]] non-[[Canon|canon]] [[Star Wars video games|video game]] *[[LEGO St
 | - *[[Star Wars - Absolutely Everything You Need to Know\|Star Wars: Absolutely Everything You Need to Know]]* (First identified as Gorg) - *[[Star Wars - The Visual Encyclopedia\|Star Wars: The Visual Encyclopedia]]* - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded\|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]* - *[[The Last Jedi - Bomber Command\|The Last Jedi: Bomber Command]]* - *[[The Last Jedi - Rose Tico - Resistance Fighter\|The Last Jedi: Rose Tico: Resistance Fighter]]* (Picture only) - *[[Solo - A Star Wars Story - Tales from Vandor\|Solo: A Star Wars Story: Tales from Vandor]]* (Mentioned only) - *[[Star Wars - The Complete Visual Dictionary, New Edition\|Star Wars: The Complete Visual Dictionary, New Edition]]* - *[[Star Wars By the Numbers]]*: [Every Creature in the Star Wars Movies](https://web.archive.org/web/20211217030312/https://www.youtube.com/watch?v=liYY0_DcgE8) on the official [[StarWarsKids.com\|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=liYY0_DcgE8) is obsolete) - *[[Star Wars - How Not to Get Eaten by Ewoks and Other Galactic Survival Skills\|Star Wars: How Not to Get Eaten by Ewoks and Other Galactic Survival Skills]]* - *[[Star Wars - Creatures Big & Small\|Star Wars: Creatures Big & Small]]* - "[[Database]]" — [[Star Wars - Das offizielle Magazin 99\|*Star Wars - Das offizielle Magazin* 99]] - "[[Tatooine (reference book)\|Tatooine]]" — *[[Star Wars Encyclopedia (series)\|Star Wars Encyclopedia]]* - [SWCA 2022: 5 Product Reveals We Love from the *Star Wars* Merchandise Sneak Peek Panel](https://www.starwars.com/news/swca-2022-disney-parks-merchandise-panel) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220528220823/https://www.starwars.com/news/swca-2022-disney-parks-merchandise-panel)) - *[[Star Wars - Dawn of Rebellion - The Visual Guide\|Star Wars: Dawn of Rebellion: The Visual Guide]]* - [*Star Wars: Young Jedi Adventures* Returns for Season 2](https://www.starwars.com/news/young-jedi-adventures-season-2-and-nubs-shorts) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20240614163337/https://www.starwars.com/news/young-jedi-adventures-season-2-and-nubs-shorts)) - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy\|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]* - [Bitey](https://www.starwars.com/databank/bitey) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190910140046/https://www.starwars.com/databank/bitey)) - [Gorg](https://www.starwars.com/databank/gorg) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20190909203641/https://www.starwars.com/databank/gorg)) - [Hype Fazon](https://www.starwars.com/databank/hype-fazon) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200418133357/https://www.starwars.com/databank/hype-fazon)) (Picture only) - [Office of Acquisitions](https://www.starwars.com/databank/office-of-acquisitions) in the [[Databank (2014-)\|Databank]] ([backup link](https://web.archive.org/web/20200222121335/https://www.starwars.com/databank/office-of-acquisitions)) |
 | --- |
 
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
+
 ## Notes and references
 
 [^VE-1]: *[[Star Wars - The Visual Encyclopedia|Star Wars: The Visual Encyclopedia]]*
@@ -91,4 +95,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B4%E3%83%BC%E3%82%B0)
 
 - Related categories:
-- Gorgs
+- [[Category - Gorgs|Gorgs]]

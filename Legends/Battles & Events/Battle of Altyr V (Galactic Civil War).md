@@ -1,8 +1,8 @@
 ---
 title: "Battle of Altyr V (Galactic Civil War)"
 source: "https://starwars.fandom.com/wiki/Battle_of_Altyr_V_(Galactic_Civil_War)"
-revision: 15897355
-archived: 2026-12-21
+revision: 15914431
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 10 ABY]]"
   - "[[Category - Battles of Altyr V]]"
@@ -63,7 +63,7 @@ Katarn released a docked [[RZ-1 A-wing interceptor - Legends|A-wing]] which fell
 
 Assumption ends here.
 
-Nevertheless, Katarn defeated several stormtroopers and [[All Terrain Scout Transport - Legends|AT-STs]], and he traveled back to Ops to route enemy troopers. The station's officer directed Katarn to the [[Communications room]] who could not block enemy [[Sensor - Legends|sensors]] without power. Once arrived, the [[Unidentified New Republic officer (auxiliary generator)|comms station officer]] asked Katarn to reactive the auxiliary reactor. The Jedi restored power, and the officer jammed Imperial frequencies to give Katarn an opening to sneak aboard one of the asteroids.[^MOTS-2]
+Nevertheless, Katarn defeated several stormtroopers and [[All Terrain Scout Transport - Legends|AT-STs]], and he traveled back to Ops to route enemy troopers. The station's officer directed Katarn to the [[Communications room]] who could not block enemy [[Sensor - Legends|sensors]] without power. Once arrived, the [[Unidentified New Republic officer (comms station)|comms station officer]] asked Katarn to reactive the auxiliary reactor. The Jedi restored power, and the officer jammed Imperial frequencies to give Katarn an opening to sneak aboard one of the asteroids.[^MOTS-2]
 
 ### Aboard the asteroid
 

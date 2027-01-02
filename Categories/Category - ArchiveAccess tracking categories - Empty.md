@@ -16,7 +16,7 @@ This is a holding pen for these maintenance categories that are empty; they are 
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (529)
+## Pages in this category (531)
 
 - [[Category - Abrams usages with archived URLs not in Archive|Category:Abrams usages with archived URLs not in Archive]]
 - [[Category - Abrams usages with custom archivedate|Category:Abrams usages with custom archivedate]]
@@ -43,9 +43,12 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - ArenaNews usages with archived URLs not in Archive|Category:ArenaNews usages with archived URLs not in Archive]]
 - [[Category - ArenaNews usages with custom archivedate|Category:ArenaNews usages with custom archivedate]]
 - [[Category - ArenaNews usages with the same archivedate value|Category:ArenaNews usages with the same archivedate value]]
+- [[Category - ArtStation usages with archived URLs not in Archive|Category:ArtStation usages with archived URLs not in Archive]]
 - [[Category - ArtStation usages with custom archivedate|Category:ArtStation usages with custom archivedate]]
 - [[Category - Asmodee usages with archived URLs not in Archive|Category:Asmodee usages with archived URLs not in Archive]]
+- [[Category - Asmodee usages with custom archivedate|Category:Asmodee usages with custom archivedate]]
 - [[Category - AtomicMassGames usages with archived URLs not in Archive|Category:AtomicMassGames usages with archived URLs not in Archive]]
+- [[Category - AtomicMassGames usages with custom archivedate|Category:AtomicMassGames usages with custom archivedate]]
 - [[Category - Audible usages with archived URLs not in Archive|Category:Audible usages with archived URLs not in Archive]]
 - [[Category - Audible usages with custom archivedate|Category:Audible usages with custom archivedate]]
 - [[Category - BandaiCite usages with archived URLs not in Archive|Category:BandaiCite usages with archived URLs not in Archive]]
@@ -297,7 +300,6 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - MadCave usages with custom archivedate|Category:MadCave usages with custom archivedate]]
 - [[Category - MadCave usages with the same archivedate value|Category:MadCave usages with the same archivedate value]]
 - [[Category - Marvel usages with archived URLs not in Archive|Category:Marvel usages with archived URLs not in Archive]]
-- [[Category - Marvel usages with custom archivedate|Category:Marvel usages with custom archivedate]]
 - [[Category - Merlin usages with archived URLs not in Archive|Category:Merlin usages with archived URLs not in Archive]]
 - [[Category - Merlin usages with custom archivedate|Category:Merlin usages with custom archivedate]]
 - [[Category - Merlin usages with the same archivedate value|Category:Merlin usages with the same archivedate value]]
@@ -421,7 +423,6 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - StudioFun usages with archived URLs not in Archive|Category:StudioFun usages with archived URLs not in Archive]]
 - [[Category - StudioFun usages with custom archivedate|Category:StudioFun usages with custom archivedate]]
 - [[Category - StudioFun usages with the same archivedate value|Category:StudioFun usages with the same archivedate value]]
-- [[Category - Substack usages with archived URLs not in Archive|Category:Substack usages with archived URLs not in Archive]]
 - [[Category - Substack usages with custom archivedate|Category:Substack usages with custom archivedate]]
 - [[Category - Suvudu usages with archived URLs not in Archive|Category:Suvudu usages with archived URLs not in Archive]]
 - [[Category - Suvudu usages with custom archivedate|Category:Suvudu usages with custom archivedate]]
@@ -452,6 +453,7 @@ This is a holding pen for these maintenance categories that are empty; they are 
 - [[Category - SWU usages with archived URLs not in Archive|Category:SWU usages with archived URLs not in Archive]]
 - [[Category - Target usages with archived URLs not in Archive|Category:Target usages with archived URLs not in Archive]]
 - [[Category - Target usages with custom archivedate|Category:Target usages with custom archivedate]]
+- [[Category - Target usages with the same archivedate value|Category:Target usages with the same archivedate value]]
 - [[Category - Taschen usages with archived URLs not in Archive|Category:Taschen usages with archived URLs not in Archive]]
 - [[Category - Taschen usages with custom archivedate|Category:Taschen usages with custom archivedate]]
 - [[Category - Taschen usages with the same archivedate value|Category:Taschen usages with the same archivedate value]]

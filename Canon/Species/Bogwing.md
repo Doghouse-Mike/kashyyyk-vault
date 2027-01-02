@@ -1,8 +1,8 @@
 ---
 title: "Bogwing"
 source: "https://starwars.fandom.com/wiki/Bogwing"
-revision: 15704571
-archived: 2026-12-02
+revision: 15919255
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Creatures of Aleen]]"
@@ -91,7 +91,11 @@ The bogwings were originally supposed to appear in the episode "[[Hunt for Ziro]
 - *[[Star Wars By the Numbers]]*: [Every Creature in the Star Wars Movies](https://web.archive.org/web/20211217030312/https://www.youtube.com/watch?v=liYY0_DcgE8) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=liYY0_DcgE8) is obsolete)
 - "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]*
 - *[[Star Wars Bestiary, Vol. 1 - Creatures of the Galaxy|Star Wars Bestiary, Vol. 1: Creatures of the Galaxy]]* (Picture only)
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Multi-Troop Transport](https://starwarsunlimited.com/cards?cid=0857435973)  ([backup link](https://megalodon.jp/2026-0919-1151-12/https://starwarsunlimited.com:443/cards?cid=0857435973)) (Picture only)
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Twilight of the Republic]]* Card: [Multi-Troop Transport](https://starwarsunlimited.com/cards?cid=0857435973)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1151-12/https://starwarsunlimited.com:443/cards?cid=0857435973)) (Picture only)
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

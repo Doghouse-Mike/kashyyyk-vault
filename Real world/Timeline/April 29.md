@@ -3,8 +3,8 @@ title: "April 29"
 aliases:
   - "Apr 29"
 source: "https://starwars.fandom.com/wiki/April_29"
-revision: 15750319
-archived: 2026-12-02
+revision: 15915625
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,6 +28,7 @@ tags:
 - [[2011]] – *[[The Clone Wars - The Valsedian Operation|The Clone Wars: The Valsedian Operation]]* webcomic concludes.
 - [[2015]] – [[Princess Leia 3|*Princess Leia* 3]] published.
 - [[2016]] – [[Jok Church]] dies.
+- [[2017]] – [[LEGO Star Wars 23|*LEGO Star Wars* 23]] published.[^LSW23-4]
 - [[2025]] – "[[Ever Been to Ghorman_|Ever Been to Ghorman?]]", "[[I Have Friends Everywhere]]", and "[[What a Festive Evening]]" aired on Disney+.
 - 2025 – *[[Star Wars - Crimson Reign Omnibus|Star Wars: Crimson Reign Omnibus]]* published.
 - 2025 – *[[Star Wars - The High Republic Adventures — Crash Zone|Star Wars: The High Republic Adventures — Crash Zone]]* published.
@@ -41,6 +42,7 @@ tags:
 [^Irvin-Kershner-1]: *[[This Week! in Star Wars]]* [New Cassian Andor Series Cast Announced, Brand New Star Wars Day Merchandise, and More!](https://www.youtube.com/watch?v=ze6IdByPoIE) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200609043206/https://www.youtube.com/watch?v=ze6IdByPoIE))
 [^Steve-Blum-Year-2]: ["Talking Toons With Rob Paulsen: Episode 53 with Guest: Steve Blum"](http://talkintoons.nerdistind.libsynpro.com/053-steve-blum-on-talkin-toons-with-rob-paulsen-weekly-voice-acting-and-voice-over-tips) on *Talking Toons* ([[August 11]], [[2012]]) ([backup link](https://web.archive.org/web/20200201035342/http://talkintoons.nerdistind.libsynpro.com/053-steve-blum-on-talkin-toons-with-rob-paulsen-weekly-voice-acting-and-voice-over-tips)) (Timestamps: (00:59:19) Blum states that he is 52 in 2012, at the time of the podcast airing.)
 [^Steve-Blum-Day-3]: Steve Blum ([@blumspew](https://twitter.com/blumspew)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/blumspew/status/857975130768723968)): "Wow everybody! Thanks for all the amazing BD wishes! Technically not till tomorrow, but now I get to celebrate twice! Love you all!!" (screenshot)
+[^LSW23-4]: [LEGO Star Wars Magazin 23](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-23) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-23))
 
 ## External links
 

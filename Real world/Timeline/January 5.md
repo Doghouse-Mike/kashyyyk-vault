@@ -3,8 +3,8 @@ title: "January 5"
 aliases:
   - "Jan 5"
 source: "https://starwars.fandom.com/wiki/January_5"
-revision: 15669635
-archived: 2026-12-02
+revision: 15914490
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -17,6 +17,7 @@ tags:
 - [[1985]] – [[Return of the Jedi Weekly 81|*Return of the Jedi Weekly* 81]] published.
 - [[2000]] – *[[Star Wars Tales 2]]* published.
 - [[2004]] – [[Destabilization (article)|*Destabilization*]] article published on [[Wizards of the Coast]] website.
+- [[2011]] – [[Star Wars - Das offizielle Magazin 60|*Star Wars - Das offizielle Magazin* 60]] published.[^DOM60-2]
 - [[2013]] – "[[Missing in Action]]" airs on [[Cartoon Network]].
 - [[2015]] – "[[Path of the Jedi]]" airs on [[Disney XD]].
 - 2015 – [[Khan Bonfils]] dies.
@@ -52,6 +53,7 @@ tags:
 ## Notes and references
 
 [^Clancy-Brown-1]: [UPI Almanac for Saturday, Jan. 5, 2019](https://www.upi.com/Top_News/2019/01/05/UPI-Almanac-for-Saturday-Jan-5-2019/9081546481545) on [United Press International](https://en.wikipedia.org/wiki/United_Press_International) (**January 5**, [[2019]]) ([backup link](https://web.archive.org/web/20190105134420/https://www.upi.com/Top_News/2019/01/05/UPI-Almanac-for-Saturday-Jan-5-2019/9081546481545))
+[^DOM60-2]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 60|*Star Wars - Das offizielle Magazin* 60]] was published on **January 5**, [[2011]].
 
 ## External links
 

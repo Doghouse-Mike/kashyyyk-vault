@@ -10,8 +10,8 @@ aliases:
   - "Obi-Wan Kenobi's hut"
   - "Obi-wan's house"
 source: "https://starwars.fandom.com/wiki/Ben_Kenobi's_home/Legends"
-revision: 15791859
-archived: 2026-12-02
+revision: 15915784
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Residential buildings]]"

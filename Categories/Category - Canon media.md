@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (6,090)
+## Pages in this category (6,092)
 
 - [[1.4 FD Laser Cannon Team Unit Expansion]]
 - [[10 Star Wars Greatest Tabletop Games]]
@@ -85,8 +85,10 @@ In other languages
 - [[2024 Topps Star Wars Chrome Sapphire Edition]]
 - [[2024 Topps Throwback Thursday Star Wars]]
 - [[2025 Topps Star Wars Chrome]]
+- [[2025 Topps Star Wars Chrome Sapphire Edition]]
 - [[2025 Topps Star Wars Meiyo]]
 - [[2026 Topps Star Wars Chrome]]
+- [[2026 Topps Star Wars Chrome Sapphire Edition]]
 - [[2026 Twin Suns]]
 - [[3 Out-of-This-World Tales!]]
 - [[3 Tales of Adventure]]
@@ -1022,7 +1024,5 @@ In other languages
 - [[Doctor Aphra (2016) 5]]
 - [[Doctor Aphra (2016) 6]]
 - [[Doctor Aphra (2016) 7]]
-- [[Doctor Aphra (2016) 8]]
-- [[Doctor Aphra (2016) 9]]
 
-*…and 5,090 more — see this note's backlinks.*
+*…and 5,092 more — see this note's backlinks.*

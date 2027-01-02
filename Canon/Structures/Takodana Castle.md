@@ -5,8 +5,8 @@ aliases:
   - "Maz's Castle"
   - "Maz's castle"
 source: "https://starwars.fandom.com/wiki/Takodana_Castle"
-revision: 15820312
-archived: 2026-12-03
+revision: 15917981
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Castles]]"
@@ -52,7 +52,7 @@ tags:
 
 Takodana Castle was situated on Nymeve Lake.
 
-Situated by [[Nymeve Lake]] on [[Takodana]],[^Life-Debt-3] this fortress had a main hall and hosted travelers, [[Smuggler|smugglers]], criminals, and beings of all walks of life. It had sensor grids and advanced communications gear. Beneath the main levels, the fortress contained dungeons, storerooms, and catacombs which housed tombs of ancient [[Jedi]]. The castle courtyard contained a massive statue of Maz Kanata, gifted to her by her [[Maz Kanata's husband|former husband]].[^CL2016-5]
+Situated by [[Nymeve Lake]] on [[Takodana]],[^Life-Debt-3] this fortress had a main hall and hosted travelers, [[Smuggler|smugglers]], [[Category - Criminals|criminals]], and beings of all walks of life. It had sensor grids and advanced communications gear. Beneath the main levels, the fortress contained dungeons, storerooms, and catacombs which housed tombs of ancient [[Jedi]]. The castle courtyard contained a massive statue of Maz Kanata, gifted to her by her [[Maz Kanata's husband|former husband]].[^CL2016-5]
 
 ## History
 

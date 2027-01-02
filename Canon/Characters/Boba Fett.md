@@ -7,8 +7,8 @@ aliases:
   - "Bobba Fett"
   - "Supertrooper"
 source: "https://starwars.fandom.com/wiki/Boba_Fett"
-revision: 15913256
-archived: 2026-12-31
+revision: 15915470
+archived: 2027-01-02
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Bounty Hunters' Guild bounty hunters]]"
@@ -826,7 +826,7 @@ The Pyke replies that he has spoken with his superiors on [[Oba Diah]], who are 
 
 Fett returns only to find that the clan has been slaughtered.
 
-Fett rides across the Dune Sea on his bantha to return to his Tusken camp. As he approaches the encampment, he notices flames in the distance. Fett walks on foot to the Tusken village only to find that the clan has been [[Massacre of a Tusken Raider tribe|slaughtered]]. He discovers burnt tents and several fallen banthas. While surveying the destruction, he finds the remains of Tuskens lying on the ground. Fett also recognizes the marking of a gang that he had encountered earlier on Tatooine. Feeling responsible for the massacre, Fett cremates the remains of his Tusken friends before recovering his Gaderffii stick. After paying his respects to the dead, Fett rides away on his bantha.[^Streets-92]
+Fett rides across the Dune Sea on his bantha to return to his Tusken camp. As he approaches the encampment, he notices flames in the distance. Fett walks on foot to the Tusken village only to find that the clan has been [[Tusken massacre|slaughtered]]. He discovers burnt tents and several fallen banthas. While surveying the destruction, he finds the remains of Tuskens lying on the ground. Fett also recognizes the marking of a gang that he had encountered earlier on Tatooine. Feeling responsible for the massacre, Fett cremates the remains of his Tusken friends before recovering his Gaderffii stick. After paying his respects to the dead, Fett rides away on his bantha.[^Streets-92]
 
 #### Saving Fennec Shand
 

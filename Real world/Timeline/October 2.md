@@ -3,8 +3,8 @@ title: "October 2"
 aliases:
   - "Oct 2"
 source: "https://starwars.fandom.com/wiki/October_2"
-revision: 15706605
-archived: 2026-12-02
+revision: 15914654
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -26,6 +26,7 @@ tags:
 - 2008 – *[[HoloNet News — A Galaxy Divided]]* podcast released online.
 - [[2009]] – [[Star Wars - The Clone Wars|*The Clone Wars*]]: [[The Clone Wars - Season Two|Season Two]] premieres with "[[Holocron Heist]]" and "[[Cargo of Doom]]" on [[Cartoon Network]].
 - [[2012]] – *[[The Essential Reader's Companion]]* published.
+- [[2013]] – [[Star Wars - Das offizielle Magazin 71|*Star Wars - Das offizielle Magazin* 71]] published.[^DOM71-1]
 - [[2015]] – *[[The Star Wars Trilogy]]* reprinted as part of the [[Barnes & Noble Collectible Editions]] series.
 - [[2017]] – "[[Tracker Trouble]]" airs on YouTube.
 - [[2018]] – *[[Galactic Adventures Storybook Collection]]* published.
@@ -35,12 +36,18 @@ tags:
 - 2018 – *[[Choose Your Destiny - A Luke & Leia Adventure|Choose Your Destiny: A Luke & Leia Adventure]]* published.
 - 2018 – *[[Star Wars - Be More Vader|Star Wars: Be More Vader]]* published.
 - 2018 – *[[Star Wars - Be More Yoda|Star Wars: Be More Yoda]]* published.
+- 2018 – [[Star Wars - Das offizielle Magazin 91|*Star Wars - Das offizielle Magazin* 91]] published.[^DOM91-2]
 - [[2019]] – [[Doctor Aphra (2016) 37|*Doctor Aphra* (2016) 37]] published.
 - 2019 – [[Star Wars Adventures - Return to Vader's Castle 1|*Star Wars Adventures: Return to Vader's Castle* 1]] published.
 - 2019 – [[Star Wars (2015) 72|*Star Wars* (2015) 72]] published.
 - [[2020]] – *[[Star Wars - Squadrons|Star Wars: Squadrons]]* released.
 - [[2024]] – [[Battle of Jakku — Insurgency Rising 1|*Battle of Jakku — Insurgency Rising* 1]] published.
 - 2024 – [[Inquisitors 4|*Inquisitors* 4]] published.
+
+## Notes and references
+
+[^DOM71-1]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
+[^DOM91-2]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 91](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-91-ydoswm00318) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230203033933/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-91-ydoswm00318))
 
 ## External links
 

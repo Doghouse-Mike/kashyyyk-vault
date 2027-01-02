@@ -3,8 +3,8 @@ title: "December 16"
 aliases:
   - "Dec 16"
 source: "https://starwars.fandom.com/wiki/December_16"
-revision: 15898903
-archived: 2026-12-21
+revision: 15914591
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -34,6 +34,7 @@ tags:
 - 2016 – *[[Star Wars - Rogue One - Rebel Dossier|Star Wars: Rogue One: Rebel Dossier]]* published.
 - 2016 – *[[Star Wars - Rogue One - Ultimate Sticker Encyclopedia|Star Wars: Rogue One: Ultimate Sticker Encyclopedia]]* published.
 - 2016 – [[Star Wars Insider 170|*Star Wars Insider* 170]] published.
+- 2016 – [[Star Wars - Das offizielle Magazin 84|*Star Wars - Das offizielle Magazin* 84]] published.[^DOM84-2]
 - [[2020]] – [[Darth Vader (2020) 8|*Darth Vader* (2020) 8]] published.
 - [[2021]] – [[Doug Robinson]] dies.
 - [[2023]] – *[[Star Wars - Young Jedi Adventures|Star Wars: Young Jedi Adventures]]* wins two Emmy Awards for "Outstanding Editing for a Preschool Animated Program" and "Outstanding Sound Mixing and Sound Editing for a Preschool Animated Program."
@@ -43,6 +44,7 @@ tags:
 ## Notes and references
 
 [^Xander-Berkeley-1]: [Celebrity birthdays for the week of Dec. 10-16](https://apnews.com/article/celebrity-birthdays-december-2023-swift-d46aaa0a824be075dc43557903f163f7) on [Associated Press News](https://en.wikipedia.org/wiki/Associated_Press) ([[December 4]], [[2023]]): "Dec. 16: \[…\] Actor Xander Berkeley ('The Walking Dead') is 68." ([backup link](https://web.archive.org/web/20240319033315/https://apnews.com/article/celebrity-birthdays-december-2023-swift-d46aaa0a824be075dc43557903f163f7))
+[^DOM84-2]: [The *Official Star Wars Magazine* will move to Panini in 2017](https://jedi-bibliothek.de/2016/12/panini-2017-offizielles-star-wars-magazin) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20230205045735/https://jedi-bibliothek.de/2016/12/panini-2017-offizielles-star-wars-magazin))
 
 ## External links
 

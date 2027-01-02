@@ -4,8 +4,8 @@ aliases:
   - "Blinding rayfish"
   - "Rayfish"
 source: "https://starwars.fandom.com/wiki/Ray"
-revision: 15651387
-archived: 2026-12-02
+revision: 15919252
+archived: 2027-01-02
 categories:
   - "[[Category - Bioluminescent creatures]]"
   - "[[Category - Canon articles]]"
@@ -85,6 +85,10 @@ Ray, along with fellow scalefish [[Doo|doo]], [[Mee|mee]], [[Faa|faa]], [[See|se
 - *[[Star Wars - Absolutely Everything You Need to Know, Updated and Expanded|Star Wars: Absolutely Everything You Need to Know, Updated and Expanded]]*
 - *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 - *[[Star Wars - Alien Archive|Star Wars: Alien Archive]]*
+
+### Non-canon sources
+
+- *[[LEGO Star Wars Ideas Book]]*
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Ceret"
 source: "https://starwars.fandom.com/wiki/Ceret"
-revision: 15705289
-archived: 2026-12-02
+revision: 15919973
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cyborgs with prosthetics]]"
@@ -61,7 +61,7 @@ Ceret and Terec joined [[Jedi Master]] [[Sskeer]] and [[Jedi Knight]] [[Keeve Tr
 
 ### Mission to Sedri Minor
 
-Upon confirming that an outpost was stationed on [[Sedri Minor]], [[Marshal]] [[Avar Kriss]] dispatched Master Sskeer and Ceret to the planet in the hopes that they could trace the shipment of [[Vratixia renanicus]] back to its origin. After landing, a mysterious [[Rodian]] caught Ceret's attention and drew[^THR-2-3] them[^THR-3-5] deeper into the crop fields, after which they were attacked by a [[Drengir]] vine and abducted into its underground lair. When Master Sskeer attempted to find the missing [[Jedi]], he only discovered Ceret's lightsaber lying alone on the ground.[^THR-2-3]
+Upon confirming that an outpost was stationed on [[Sedri Minor]], [[Marshal]] [[Avar Kriss]] dispatched Master Sskeer and Ceret to the planet in the hopes that they could trace the shipment of [[Vratixia renanicus]] back to its origin. After landing, a mysterious [[Rodian]] caught Ceret's attention and drew[^THR-2-3] them[^THR-3-5] deeper into the crop fields, after which they were attacked by a [[Drengir]] vine and abducted into its underground lair. When Master Sskeer attempted to find the missing [[Jedi]], he only discovered [[Ceret's lightsaber]] lying alone on the ground.[^THR-2-3]
 
 After arriving on the planet alongside Marshal Kriss, Master Sskeer and a wounded but strangely plagued Jedi Terec, Jedi Keeve Trennis found Ceret in the Drengir's lair after searching through a sinkhole with the stray [[Bartol]]. Ceret was incapacitated and strung up by thick vines, stretching into their ears, nose and mouth. After Trennis freed Ceret, they warned her of the Drengir that lay in the caves. The Drengir took control of Ceret's mind, subsequently causing their bond-twin Terec to become affected by the power of the Drengir. Ceret held back Bartol as the Drengir attempted to infest Trennis' mind, but she was saved by Marshal Kriss.
 
@@ -77,15 +77,15 @@ The Drengir would return, and the Jedi had to work together with the Hutts again
 
 ## Equipment
 
-Unlike their sibling, Ceret has a [[Blue (disambiguation)|blue]]-bladed lightsaber.[^The-High-Republic-2023-2-12]
+Ceret utilized a [[Color|green]]-bladed lightsaber.[^THR-2-3]
 
 ## Powers and abilities
 
-As a Jedi Knight Ceret possessed a strong connection to the Force and was a skilled lightsaber duelist.[^THR-8-13] Thanks to their connection to their bond-twin they were alway aware of their status and could comunicate through telepathy but as a consequence they could also feel their anguish and pain.[^THR-10-14] They were able to enter a [[Hibernation trance]] [^THR-11-15] and could override a person's conscious thougts with a [[Mind trick]].[^The-High-Republic-2023-4-16] Ceret could pilot a [[Jedi Vector]].
+As a Jedi Knight Ceret possessed a strong connection to the Force and was a skilled lightsaber duelist.[^THR-8-12] Thanks to their connection to their bond-twin they were alway aware of their status and could comunicate through telepathy but as a consequence they could also feel their anguish and pain.[^THR-10-13] They were able to enter a [[Hibernation trance]] [^THR-11-14] and could override a person's conscious thougts with a [[Mind trick]].[^The-High-Republic-2023-4-15] Ceret could pilot a [[Jedi Vector]].
 
 ## Behind the scenes
 
-Ceret first appeared along with Terec in [[The High Republic (2021) 2|*The High Republic* 2]].[^THR-2-3] A post on the *[[Star Wars]]* [Instagram](https://en.wikipedia.org/wiki/Instagram) for [International Transgender Day of Visibility](https://en.wikipedia.org/wiki/International_Transgender_Day_of_Visibility) in [[2021]] expanded upon Ceret's [[In-universe|in-universe]] pronouns to confirm that Ceret and Terec are both [trans non-binary](https://en.wikipedia.org/wiki/Genderqueer). The post included [[Javier Garrón]]'s [[The High Republic (2021) 6|*The High Republic* (2021) 6]] variant cover,[^Instagram-4] part of the line of Pride Month variant covers for [[Marvel Comics|Marvel]] comic books released in [[June]] 2021, which features LGBTQIA+ artists paired with LGBTQIA+ characters.[^SW-com-Marvel-Celebrates-17]
+Ceret first appeared along with Terec in [[The High Republic (2021) 2|*The High Republic* 2]].[^THR-2-3] A post on the *[[Star Wars]]* [Instagram](https://en.wikipedia.org/wiki/Instagram) for [International Transgender Day of Visibility](https://en.wikipedia.org/wiki/International_Transgender_Day_of_Visibility) in [[2021]] expanded upon Ceret's [[In-universe|in-universe]] pronouns to confirm that Ceret and Terec are both [trans non-binary](https://en.wikipedia.org/wiki/Genderqueer). The post included [[Javier Garrón]]'s [[The High Republic (2021) 6|*The High Republic* (2021) 6]] variant cover,[^Instagram-4] part of the line of Pride Month variant covers for [[Marvel Comics|Marvel]] comic books released in [[June]] 2021, which features LGBTQIA+ artists paired with LGBTQIA+ characters.[^SW-com-Marvel-Celebrates-16]
 
 ## Appearances
 
@@ -110,12 +110,11 @@ Ceret first appeared along with Terec in [[The High Republic (2021) 2|*The High 
 [^Trials-of-the-Jedi-9]: *[[The High Republic - Trials of the Jedi|The High Republic: Trials of the Jedi]]*
 [^THR-4-10]: [[The High Republic (2021) 4|*The High Republic* (2021) 4]]
 [^THR-5-11]: [[The High Republic (2021) 5|*The High Republic* (2021) 5]]
-[^The-High-Republic-2023-2-12]: [[The High Republic (2023) 2|*The High Republic* (2023) 2]]
-[^THR-8-13]: [[The High Republic (2021) 8|*The High Republic* (2021) 8]]
-[^THR-10-14]: [[The High Republic (2021) 10|*The High Republic* (2021) 10]]
-[^THR-11-15]: [[The High Republic (2021) 11|*The High Republic* (2021) 11]]
-[^The-High-Republic-2023-4-16]: [[The High Republic (2023) 4|*The High Republic* (2023) 4]]
-[^SW-com-Marvel-Celebrates-17]: [Marvel Celebrates Sana Starros and More in *Star Wars* Pride Month Comics Covers this June](https://www.starwars.com/news/marvel-star-wars-pride-month-covers) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210318171126/https://www.starwars.com/news/marvel-star-wars-pride-month-covers))
+[^THR-8-12]: [[The High Republic (2021) 8|*The High Republic* (2021) 8]]
+[^THR-10-13]: [[The High Republic (2021) 10|*The High Republic* (2021) 10]]
+[^THR-11-14]: [[The High Republic (2021) 11|*The High Republic* (2021) 11]]
+[^The-High-Republic-2023-4-15]: [[The High Republic (2023) 4|*The High Republic* (2023) 4]]
+[^SW-com-Marvel-Celebrates-16]: [Marvel Celebrates Sana Starros and More in *Star Wars* Pride Month Comics Covers this June](https://www.starwars.com/news/marvel-star-wars-pride-month-covers) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20210318171126/https://www.starwars.com/news/marvel-star-wars-pride-month-covers))
 
 ## External links
 

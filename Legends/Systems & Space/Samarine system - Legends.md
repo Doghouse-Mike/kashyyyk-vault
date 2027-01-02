@@ -3,8 +3,8 @@ title: "Samarine system/Legends"
 aliases:
   - "Samarine system/Legends"
 source: "https://starwars.fandom.com/wiki/Samarine_system/Legends"
-revision: 15679130
-archived: 2026-12-03
+revision: 15918880
+archived: 2027-01-02
 categories:
   - "[[Category - D'Astan sector locations]]"
   - "[[Category - Legends articles]]"
@@ -38,7 +38,7 @@ The **Samarine system** was located in[^EAOC-1] [[Samarine Province]],[^EAOC-1][
 
 ## Behind the scenes
 
-The Samarine [[Star system - Legends|system]] was introduced in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]* by [[Daniel Wallace]] and [[Jason Fry]], which placed it in grid square O-5.[^EAOC-1]
+The Samarine [[Star system - Legends|system]] was introduced in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]* by [[Daniel Wallace]] and [[Jason Fry]], which placed it in grid square O-5.[^EAOC-1] It was added in the Companion's second iteration, which was released on [[November 24]], 2009.[^EAOC-Date-5]
 
 ## Sources
 
@@ -50,6 +50,7 @@ The Samarine [[Star system - Legends|system]] was introduced in the [[StarWars.c
 [^NewTerritories-2]: [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) places the Samarine [[Star system - Legends|system]] in grid square O-5 as part of the [[D'Astan sector - Legends|D'Astan sector]], an area  [[Star Wars - The Essential Atlas Online Companion|The Essential Atlas Extra: Outer Rim Sectors]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) ([backup link](https://web.archive.org/web/20180325111127/https://www.starwars.com/news/essential-atlas-outer-rim-sectors)) depicts as part of what *[[The Essential Atlas]]* identifies as the [[New Territories - Legends|New Territories]].
 [^GG9-3]: *[[Galaxy Guide 9 - Fragments from the Rim|Galaxy Guide 9: Fragments from the Rim]]*
 [^Email-4]: Email from Jason Fry on [[April 12]], [[2023]] — Used with permission
+[^EAOC-Date-5]: The [second version](https://web.archive.org/web/20100202172943/http://starwars.com/atlas/index.html?page=2) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[November 24]], [[2009]] according to  [*Star Wars: The Essential Atlas* Online Companion](https://web.archive.org/web/20100102055857/https://www.starwars.com/atlas/index.html) on [[StarWars.com]] ([[November 24]], [[2009]])  ([original site](https://www.starwars.com/atlas/index.html) is defunct).
 
 In other languages
 

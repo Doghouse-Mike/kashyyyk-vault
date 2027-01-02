@@ -4,8 +4,8 @@ aliases:
   - "IDW"
   - "IDW Comics"
 source: "https://starwars.fandom.com/wiki/IDW_Publishing"
-revision: 15878658
-archived: 2026-12-02
+revision: 15919695
+archived: 2027-01-02
 categories:
   - "[[Category - Publishing companies (real-world)]]"
 kind: "Companies"

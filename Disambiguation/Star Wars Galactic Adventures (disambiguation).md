@@ -3,8 +3,8 @@ title: "Star Wars Galactic Adventures (disambiguation)"
 aliases:
   - "Star Wars Galactic Adventures"
 source: "https://starwars.fandom.com/wiki/Star_Wars_Galactic_Adventures_(disambiguation)"
-revision: 15279676
-archived: 2026-12-03
+revision: 15919597
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -16,7 +16,7 @@ tags:
 - [[Star Wars Galactic Adventures (2016)|***Star Wars Galactic Adventures***]], a [[2016]] children's storybook featuring six original trilogy stories
 - ***[[Galactic Adventures Storybook Collection]]***, a [[2018]] children's storybook adapting various junior novels and [[Star Wars comic books|comic books]]
 - ***[[Galactic Adventures Storybook Collection (audiobook)]]***, a [[2026]] audiobook version of the 2018 storybook collection.
-- **[[Journey to Danger!|*Star Wars: My First Comic Reader* 1]]**, a [[2022]] digital comic, released as ***Star Wars Galactic Adventures*** in Spain
+- ***[[Journey to Danger!]]***, a [[2022]] digital comic, released as ***Star Wars Galactic Adventures*** in Spain
 
 ---
 

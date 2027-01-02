@@ -3,10 +3,10 @@ title: "StarAnvil heavy blaster rifle"
 aliases:
   - "StarAnvil Heavy Blaster Rifle"
 source: "https://starwars.fandom.com/wiki/StarAnvil_heavy_blaster_rifle"
-revision: 15401802
-archived: 2026-12-03
+revision: 15919990
+archived: 2027-01-02
 categories:
-  - "[[Category - Heavy blaster rifles]]"
+  - "[[Category - Blaster rifles]]"
   - "[[Category - Imperial Munitions products]]"
   - "[[Category - Legends articles]]"
 affiliation:
@@ -41,7 +41,7 @@ tags:
 > | **Usage and history** | |
 > | Affiliation | [[Galactic Empire - Legends\|Galactic Empire]][^gundark-1] |
 
-The **StarAnvil** was designed as the ultimate [[Blaster - Legends|blaster]] rifle. It took the [[Scope - Legends|scope]] technology of a [[Sporting blaster - Legends|sporting blaster]] and combined it with the power of a long blaster to create a nasty and powerful [[Heavy blaster rifle - Legends|heavy blaster rifle]].
+The **StarAnvil** was designed as the ultimate [[Blaster - Legends|blaster]] rifle. It took the scope technology of a sporting blaster and combined it with the power of a long blaster to create a nasty and powerful [[Heavy blaster rifle - Legends|heavy blaster rifle]].
 
 It was made on the factory-[[Moon - Legends|moon]] of [[Cuthbern]]. The factory was annexed by the [[Galactic Empire - Legends|Empire]] and was later destroyed by a [[Alliance to Restore the Republic - Legends|Rebel]] attack. Due to this, very few StarAnvils were produced and all attempts at re-engineering them failed.[^AE-2]
 

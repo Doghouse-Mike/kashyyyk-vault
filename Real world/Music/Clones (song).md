@@ -1,8 +1,8 @@
 ---
 title: "Clones (song)"
 source: "https://starwars.fandom.com/wiki/Clones_(song)"
-revision: 15762557
-archived: 2026-12-02
+revision: 15917750
+archived: 2027-01-02
 categories:
   - "[[Category - Musical pieces]]"
 length: "04:00"
@@ -18,7 +18,7 @@ tags:
 > | Recorded | 2003 |
 > | Released | February 25, 2004 |
 > | Performed by | [Ash](https://en.wikipedia.org/wiki/Ash_(band%29) |
-> | Genre | [Alternative metal](https://en.wikipedia.org/wiki/Alternative_metal) |
+> | Genre | [Alternative rock](https://en.wikipedia.org/wiki/Alternative_Rock) |
 > | **Musical details** | |
 > | Length | 04:00 |
 > | **Usage information** | |

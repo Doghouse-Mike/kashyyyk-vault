@@ -1,8 +1,8 @@
 ---
 title: "Tredgar Volk"
 source: "https://starwars.fandom.com/wiki/Tredgar_Volk"
-revision: 15840642
-archived: 2026-12-03
+revision: 15914389
+archived: 2027-01-02
 categories:
   - "[[Category - Bounty hunters]]"
   - "[[Category - Canon articles]]"
@@ -104,6 +104,7 @@ Tredgar Volk was portrayed by creature performer [[Cary Gunnar Lee]][^Actor-7] i
 
 ## Sources
 
+- [[Star Wars - Card Trader|*Star Wars*: Card Trader]]
 - [Obi-Wan Kenobi | Teaser Trailer | Disney+](https://www.youtube.com/watch?v=TWTfhyvzTx0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220312233854/https://www.youtube.com/watch?v=TWTfhyvzTx0)) ([Posted on StarWars.com](https://web.archive.org/web/20220311151402/https://www.starwars.com/video/teaser-trailer-obi-wan-kenobi)) (First pictured)
 - *[[This Week! in Star Wars]]* [Obi-Wan Kenobi Teaser Trailer, Behind the Scenes of LEGO Star Wars: The Skywalker Saga, and More!](https://www.youtube.com/watch?v=wAfaGz8SUXU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220311225814/https://www.youtube.com/watch?v=wAfaGz8SUXU)) ([Posted on StarWars.com](https://web.archive.org/web/20220311151411/https://www.starwars.com/video/obi-wan-kenobi-teaser-trailer-behind-the-scenes-of-lego-star-wars-the-skywalker-saga-and-more))
 - [Obi-Wan Kenobi | Official Trailer | Disney+](https://www.youtube.com/watch?v=3Yh_6_zItPU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220504125328/https://www.youtube.com/watch?v=3Yh_6_zItPU)) ([Posted on StarWars.com](https://web.archive.org/web/20220504161559/https://www.starwars.com/video/official-trailer-obi-wan-kenobi))

@@ -1,8 +1,8 @@
 ---
 title: "Jordan Hembrough"
 source: "https://starwars.fandom.com/wiki/Jordan_Hembrough"
-revision: 15762730
-archived: 2026-12-02
+revision: 15914651
+archived: 2027-01-02
 categories:
   - "[[Category - Disney employees]]"
   - "[[Category - Models]]"
@@ -73,4 +73,5 @@ Before working on *Our Star Wars Stories*, Hembrough worked with [[Topps]] tradi
 
 In other languages
 
+- [français](https://starwars.fandom.com/fr/wiki/Jordan_Hembrough)
 - [Türkçe](https://starwarsturkiye.com/wiki/Jordan_Hembrough)

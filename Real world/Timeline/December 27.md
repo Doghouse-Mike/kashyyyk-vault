@@ -3,8 +3,8 @@ title: "December 27"
 aliases:
   - "Dec 27"
 source: "https://starwars.fandom.com/wiki/December_27"
-revision: 15581608
-archived: 2026-12-02
+revision: 15915621
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -25,6 +25,7 @@ tags:
 - 2011 – [[Red Harvest (novel)|*Red Harvest*]] paperback released.
 - [[2016]] – [[Carrie Fisher]] dies.
 - 2016 – *[[LEGO Star Wars - The Official Stormtrooper Training Manual|LEGO Star Wars: The Official Stormtrooper Training Manual]]* published.
+- 2016 – [[LEGO Star Wars 19|*LEGO Star Wars* 19]] published.[^LSW19-1]
 - [[2017]] – [[Star Wars Adventures (2017) 5|*Star Wars Adventures* (2017) 5]] published.
 - 2017 – [[Jedi of the Republic – Mace Windu 5|*Jedi of the Republic – Mace Windu* 5]] published.
 - 2017 – [[The Last Jedi – The Storms of Crait 1|*Star Wars: The Last Jedi – The Storms of Crait* 1]] published.
@@ -33,6 +34,10 @@ tags:
 - [[2023]] – [[Dark Droids 5|*Dark Droids* 5]] published.
 - 2023 – [[The Mandalorian Season 2 7|*The Mandalorian Season 2* 7]] published.
 - [[2024]] – [[Olivia Hussey]] dies.
+
+## Notes and references
+
+[^LSW19-1]: [LEGO Star Wars Magazin 19](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-19) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-19))
 
 ## External links
 

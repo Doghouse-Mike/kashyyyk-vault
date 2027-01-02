@@ -3,8 +3,8 @@ title: "Kryze Fortress"
 aliases:
   - "Kryze Castle"
 source: "https://starwars.fandom.com/wiki/Kryze_Fortress"
-revision: 15712618
-archived: 2026-12-02
+revision: 15916256
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Castles]]"

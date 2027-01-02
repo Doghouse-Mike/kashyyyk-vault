@@ -5,8 +5,8 @@ aliases:
   - "Star Wars : Le côté obscur"
   - "Star Wars: El Lado Oscuro"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_The_Dark_Side"
-revision: 15900983
-archived: 2026-12-21
+revision: 15919847
+archived: 2027-01-02
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -45,7 +45,7 @@ The book included new information surrounding the [[Inquisitorius]], which accor
 
 ### Contradictions
 
-- The book states that many of the [[Clone trooper|clone troopers]] who marched in the [[Operation - Knightfall|siege of the Jedi Temple]] did so without the influence of their [[Behavioral modification biochip|behavioral modification biochip]], but "[[Shattered]]" and "[[Victory and Death]]" established that members of the [[501st Legion]] would not have taken part in [[Order 66]] without the chips.
+- The book states that many of the [[Clone trooper|clone troopers]] who marched in the [[Operation - Knightfall|siege of the Jedi Temple]] did so without the influence of their [[Behavioral modification biochip|behavioral modification biochip]], but "[[Shattered]]"[^Shattered-5] and "[[Victory and Death]]" established that members of the [[501st Legion]] would not have taken part in [[Order 66]] without the chips.[^Victory-and-Death-6] Likewise, the "[[Highlights of the Saga]]" department from [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection* 16]] explains that the 501st's march on the Jedi Temple and execution of Order 66 was guaranteed by their control chips.[^Highlights16-7]
 
 ## Media
 
@@ -128,6 +128,9 @@ Miscellanea
 [^amazon-es-2]: [*El lado oscuro* (Hachette Heroes - Star Wars - Especializados)](https://www.amazon.es/dp/8416857415) on [Amazon.es](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20200321173332/https://www.amazon.es/dp/8416857415))
 [^amazon-fr-3]: [*Star Wars : Le côté obscur*](https://www.amazon.fr/dp/2017003808) on [Amazon.fr](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20200714123442/https://www.amazon.fr/dp/2017003808))
 [^Barr-s-Tweet-4]: [[Tricia Barr]] ([@fangirlcantina](https://twitter.com/fangirlcantina)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/fangirlcantina/status/1095743784279777281)): "Thanks for reading. The Dark Side does include some new information on Brothers and Sisters for those interested in possible expansion of things we saw in #StarWarsRebels. That info came directly from Story Group. Not sure where all of it will show up later." ([backup link](https://web.archive.org/web/20191222031408/https://twitter.com/fangirlcantina/status/1095743784279777281)) (screenshot)
+[^Shattered-5]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Shattered]]"
+[^Victory-and-Death-6]: *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Victory and Death]]"
+[^Highlights16-7]: [[Star Wars Helmet Collection 16|*Star Wars Helmet Collection*: 501st Legion Stormtrooper]] Highlights of the Saga: The Fall of the Jedi
 
 ## External links
 

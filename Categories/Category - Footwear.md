@@ -19,7 +19,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (29)
+## Pages in this category (30)
 
 - [[Adarian traveler's sandals]]
 - [[Aleemas]]
@@ -31,6 +31,7 @@ In other languages
 - [[Darth Vader's armor - Legends|Darth Vader's armor/Legends]]
 - [[Gamorrean tracker's footgear]]
 - [[Geta]]
+- [[Grabsole]]
 - [[Gungan sandals]]
 - [[Injecto-kit shoes]]
 - [[Leaf shoe]]

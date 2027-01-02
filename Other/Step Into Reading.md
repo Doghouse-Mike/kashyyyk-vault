@@ -1,8 +1,8 @@
 ---
 title: "Step Into Reading"
 source: "https://starwars.fandom.com/wiki/Step_Into_Reading"
-revision: 15883420
-archived: 2026-12-03
+revision: 15919805
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---
@@ -39,4 +39,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/Step_Into_Reading)
 
 - Related categories:
-- Step Into Reading
+- [[Category - Step Into Reading|Step Into Reading]]

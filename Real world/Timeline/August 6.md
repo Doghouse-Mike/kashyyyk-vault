@@ -3,8 +3,8 @@ title: "August 6"
 aliases:
   - "Aug 6"
 source: "https://starwars.fandom.com/wiki/August_6"
-revision: 15690790
-archived: 2026-12-02
+revision: 15919549
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -21,7 +21,7 @@ tags:
 - [[2010]] – *[[Timeline 9 - The Mandalorian Wars|Timeline 9: The Mandalorian Wars]]* released on [StarWarsTheOldRepublic.com](http://www.swtor.com).
 - [[2013]] – *[[Star Wars - Agent of the Empire Volume 2—Hard Targets|Star Wars: Agent of the Empire Volume 2—Hard Targets]]* published.
 - [[2015]] – [[The Official Star Wars Fact File Part 31|*The Official Star Wars Fact File* Part 31]] published.
-- [[2019]] – *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]* published.
+- [[2019]] – *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]* published.
 - 2019 – *[[LEGO Star Wars - Build Your Own Adventure - Galactic Missions|LEGO Star Wars: Build Your Own Adventure: Galactic Missions]]* published in the U.S.
 - 2019 – *[[Myths & Fables]]* published.
 - [[2020]] – *[[Star Wars Annual 2021]]* published.

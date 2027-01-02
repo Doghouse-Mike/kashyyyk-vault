@@ -1,8 +1,8 @@
 ---
 title: "Rory McCann"
 source: "https://starwars.fandom.com/wiki/Rory_McCann"
-revision: 15909870
-archived: 2026-12-27
+revision: 15915240
+archived: 2027-01-02
 categories:
   - "[[Category - Star Wars - Ahsoka actors]]"
 kind: "People"
@@ -33,6 +33,7 @@ McCann also portrayed [[Brasso]] in some scenes of the [[Andor Season 1|first se
 ## Sources
 
 - [5 Things We Learned at the *Star Wars* Celebration Japan *Ahsoka* Panel](https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20250420022618/https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

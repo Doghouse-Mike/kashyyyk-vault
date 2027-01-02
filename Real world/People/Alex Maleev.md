@@ -1,8 +1,8 @@
 ---
 title: "Alex Maleev"
 source: "https://starwars.fandom.com/wiki/Alex_Maleev"
-revision: 15914177
-archived: 2026-12-31
+revision: 15914495
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book cover artists]]"
   - "[[Category - Comic book pencillers]]"
@@ -15,20 +15,16 @@ tags:
 >
 > | | |
 > |---|---|
-> | **Biographical information** | |
-> | Nationality | [Bulgarian](https://en.wikipedia.org/wiki/Bulgarians) |
 > | **Career** | |
 > | Occupation | Comic book artist |
-> | Official website | [http://maleev.com](http://maleev.com) |
+> | Official website | [maleev.com](https://maleev.com) |
 
 > "*Alex has been amazing so far.* Star Wars *is ultimately a realistic fantasy universe, which gives him a chance to design all new creatures, vehicles, etc., while still being very grounded and making it all feel lived-in. That was one of the hallmarks of the Original Trilogy, and it's always been part of Alex's style as well, so it meshes really well.*"
 >
 > ―Charles Soule
 >
 
-**Alex Maleev** is a [Bulgarian](https://en.wikipedia.org/wiki/Bulgarians) [[Star Wars comic books|comic book]] artist who has collaborated with [[Charles Soule]] on the [[Marvel Comics]] limited series [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. He has also drawn variant covers for the first issues of Marvel's main [[Star Wars (2015)|*Star Wars*]] series and [[Star Wars - Vader Down|*Vader Down*]] crossover event, as well as for the second issue of the [[Star Wars - Princess Leia|*Princess Leia*]] miniseries.
-
-Maleev is best known for illustrating [Brian Michael Bendis](https://en.wikipedia.org/wiki/Brian_Michael_Bendis)' [*Daredevil*](https://marvel.fandom.com/wiki/Daredevil_Vol_2) run, and the two have also collaborated on [*Spider-Woman*](https://marvel.fandom.com/wiki/Spider-Woman_Vol_4), [*Moon Knight*](https://marvel.fandom.com/wiki/Moon_Knight_Vol_4), and [*Scarlet*](https://marvel.fandom.com/wiki/Scarlet_Vol_1).
+**Alex Maleev** is a [[Star Wars comic books|comic book]] artist who has collaborated with [[Charles Soule]] on the [[Marvel Comics]] limited series [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. He has also drawn variant covers for the first issues of Marvel's main [[Star Wars (2015)|*Star Wars*]] series and [[Star Wars - Vader Down|*Vader Down*]] crossover event, as well as for the second issue of the [[Star Wars - Princess Leia|*Princess Leia*]] miniseries.
 
 ## Works
 
@@ -61,9 +57,9 @@ Maleev is best known for illustrating [Brian Michael Bendis](https://en.wikipedi
 
 ## External links
 
-- Alex Maleev ([@alexmaleev](https://www.facebook.com/alexmaleev)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) (**[backup link](https://web.archive.org/web/20150822004213/https://www.facebook.com/alexmaleev)**)
-- Alex Maleev ([@alexmaleev](https://twitter.com/alexmaleev)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) (**[backup link](https://web.archive.org/web/20110401023958/https://twitter.com/alexmaleev)**)
 - [Official website](http://maleev.com) ([backup link](https://web.archive.org/web/20021018085716/http://maleev.com))
+- Alex Maleev ([@alexmaleev](https://www.facebook.com/alexmaleev)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([backup link](https://web.archive.org/web/20150822004213/https://www.facebook.com/alexmaleev))
+- Alex Maleev ([@alexmaleev](https://twitter.com/alexmaleev)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20110401023958/https://twitter.com/alexmaleev))
 - [Alex Maleev](https://en.wikipedia.org/wiki/Alex_Maleev) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 - [Alex Maleev](https://www.imdb.com/name/nm0539304) at the [Internet Movie Database](https://en.wikipedia.org/wiki/IMDb)
 

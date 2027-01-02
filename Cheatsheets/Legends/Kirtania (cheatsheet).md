@@ -71,7 +71,7 @@ tags:
 > **Climate:** Temperate  
 > **Terrain:** Arctic, Desert, Jungle, Mountains, Plains  
 > **Fauna:** [[Croaker]], [[Jungle slinker]], [[Predator lizard]], [[River serpent]], [[Screecher]], [[Web weaver]]  
-> **Flora:** [[Liana]]  
+> **Flora:** [[Liana (vine)]]  
 
 > [!info] People & power
 > **Population:** 1,500 Araquia; 2 million Humans; 10,000 non-native races  

@@ -3,8 +3,8 @@ title: "October 7"
 aliases:
   - "Oct 7"
 source: "https://starwars.fandom.com/wiki/October_7"
-revision: 15911440
-archived: 2026-12-29
+revision: 15914577
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,6 +28,7 @@ tags:
 - 2015 – [[Shattered Empire 2|*Shattered Empire* 2]] published.
 - 2015 – [[Star Wars (2015) 10|*Star Wars* (2015) 10]] published.
 - 2015 – [[Star Wars Rebels Magazine 10|*Star Wars Rebels* Magazine 10]] published in the United Kingdom.
+- 2015 – [[Star Wars - Das offizielle Magazin 79|*Star Wars - Das offizielle Magazin* 79]] published.[^DOM79-3]
 - [[2018]] – "[[The Recruit]]" premieres on [[Disney Channel]].
 - [[2019]] – [[Andor Season 1|*Andor* Season 1]] began filming.
 - [[2020]] – [[Star Wars (2020) 7|*Star Wars* (2020) 7]] published.
@@ -39,6 +40,7 @@ tags:
 
 [^Howard-Chaykin-1]: [Comics Industry Birthdays](https://web.archive.org/web/20110218031356/http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) by [[John Jackson Miller]] on *[Comics Buyer's Guide](https://en.wikipedia.org/wiki/Comics_Buyer%27s_Guide)* ([[June 10]], [[2005]]) ([original page](http://cbgxtra.com/knowledge-base/for-your-reference/comics-industry-birthdays) now obsolete)
 [^Steve-Behling-2]: Steve Behling ([@thatsbelievable](https://twitter.com/thatsbelievable)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/thatsbelievable/status/1286962499850588161) on [[July 25]], [[2020]]) ([backup link](https://web.archive.org/web/20200725120026/https://twitter.com/thatsbelievable/status/1286962499850588161))
+[^DOM79-3]: [Update on the publication schedule of the Official Star Wars Magazine](https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20250225043723/https://jedi-bibliothek.de/2015/07/update-zur-erscheinungsweise-des-offiziellen-star-wars-magazins))
 
 ## External links
 

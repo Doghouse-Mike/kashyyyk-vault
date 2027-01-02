@@ -12,8 +12,8 @@ aliases:
   - "Ur-Damin"
   - "Ur-Damo"
 source: "https://starwars.fandom.com/wiki/Huttese/Legends"
-revision: 15896593
-archived: 2026-12-21
+revision: 15916064
+archived: 2027-01-02
 categories:
   - "[[Category - Hutt culture]]"
   - "[[Category - Klatooinian culture]]"

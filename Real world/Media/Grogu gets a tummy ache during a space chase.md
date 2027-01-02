@@ -4,8 +4,8 @@ aliases:
   - "Episode 11"
   - "Episode 11 (Grogu Cutest In The Galaxy)"
 source: "https://starwars.fandom.com/wiki/Grogu_gets_a_tummy_ache_during_a_space_chase"
-revision: 15887572
-archived: 2026-12-21
+revision: 15914989
+archived: 2027-01-02
 categories:
   - "[[Category - 2025 releases]]"
   - "[[Category - Canon media]]"
@@ -26,7 +26,7 @@ tags:
 > | Air date | [[July 8]], [[2025]][^Instagram-1] |
 > | **Episode chronology** | |
 > | Timeline | [[9 ABY]][^Date-2] |
-> | Prior episode | "[[Episode 10 (Grogu Cutest In The Galaxy)\|Episode 10]]" |
+> | Prior episode | "[[Luke Skywalker teaches Grogu to use the Force]]" |
 > | Next episode | "[[Grogu vs. a Jedi training remote]]" |
 
 "**Grogu gets a tummy ache during a space chase**"[^YouTube-3] is the eleventh episode of the animated web series *[[Grogu Cutest In The Galaxy]]* released on [[July 8]], [[2025]]. It was posted by *[[Star Wars]]* Japan on [Instagram Reels](https://en.wikipedia.org/wiki/Instagram_Reels),[^Instagram-1] and later on the [[StarWarsKids.com|Star Wars Kids]] [YouTube](https://en.wikipedia.org/wiki/YouTube).[^YouTube-3]
@@ -39,6 +39,10 @@ tags:
 
 While [[Din Djarin]] pilots the *[[Razor Crest]]*, [[Din Grogu|Grogu]] nibbles on a [[Blue macaron|blue macaron]]. The *Razor Crest* is being chased and fired upon by a [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighter]], and spins a few times as an evasive action. Due to the spinning, Grogu feels sick and vomits. Djarin helps clean Grogu up.
 
+## Continuity
+
+"Grogu gets a tummy ache during a space chase" adapts the episode "[[Chapter 12 - The Siege|Chapter 12: The Siege]]." However, it depicts the TIE fighter chasing the *Razor Crest*,[^Tummy-Ache-4] when it actually happens the other way around in the episode.[^The-Siege-5]
+
 ## Appearances
 
 **By type**
@@ -50,6 +54,11 @@ While [[Din Djarin]] pilots the *[[Razor Crest]]*, [[Din Grogu|Grogu]] nibbles o
 Characters
 
 | - [[Din Djarin]] - [[Din Grogu\|Grogu]] |
+| --- |
+
+Events
+
+| - [[Second skirmish on Nevarro]] |
 | --- |
 
 Sentient species
@@ -75,8 +84,10 @@ Miscellanea
 ## Notes and references
 
 [^Instagram-1]: [[Star Wars|スター・ウォーズ]]公式 ([@starwarsjapan](https://instagram.com/starwarsjapan)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/reel/DL17ib8xLK-)) ([backup link](https://megalodon.jp/2026-1009-2254-01/https://www.instagram.com:443/reel/DL17ib8xLK-))
-[^Date-2]: *[[Grogu Cutest In The Galaxy]]* — "**Grogu gets a tummy ache during a space chase**" features [[Din Grogu|Grogu]] in the *[[Razor Crest]]* placing the episode during the events of [[The Mandalorian Season One|*The Mandalorian* Season One]] or [[The Mandalorian Season Two|*The Mandalorian* Season Two]], which takes place in [[9 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
+[^Date-2]: *[[Grogu Cutest In The Galaxy]]* — "**Grogu gets a tummy ache during a space chase**" adapts "[[Chapter 12 - The Siege|Chapter 12: The Siege]]," which takes place in [[9 ABY]] per *[[Star Wars - Timelines|Star Wars: Timelines]]*.
 [^YouTube-3]: [Grogu gets a tummy ache during a space chase 🤢 | Grogu Cutest In The Galaxy](https://www.youtube.com/watch?v=QtaT4S0Dj4w) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids) ([backup link](https://web.archive.org/web/20261103063203/https://www.youtube.com/watch?v=QtaT4S0Dj4w))
+[^Tummy-Ache-4]: *[[Grogu Cutest In The Galaxy]]* — "**Grogu gets a tummy ache during a space chase**"
+[^The-Siege-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - The Mandalorian|Star Wars: The Mandalorian]]* — "[[Chapter 12 - The Siege|Chapter 12: The Siege]]"
 
 ## External links
 

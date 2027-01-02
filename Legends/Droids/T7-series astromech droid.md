@@ -1,8 +1,8 @@
 ---
 title: "T7-series astromech droid"
 source: "https://starwars.fandom.com/wiki/T7-series_astromech_droid"
-revision: 14997636
-archived: 2026-12-03
+revision: 15915381
+archived: 2027-01-02
 categories:
   - "[[Category - Astromech droid models]]"
   - "[[Category - Droid models of the Jedi Order]]"
@@ -49,6 +49,8 @@ Around the year [[3643 BBY]], combat upgrades that were available to the T7-seri
 - *[[Star Wars - The Old Republic - Knights of the Fallen Empire|Star Wars: The Old Republic: Knights of the Fallen Empire]]*
 - *[[Star Wars - The Old Republic - Knights of the Eternal Throne|Star Wars: The Old Republic: Knights of the Eternal Throne]]*
 - *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]*
+- *[[Star Wars - The Old Republic - Legacy of the Sith|Star Wars: The Old Republic: Legacy of the Sith]]*
+- *[[Star Wars - The Old Republic - Masters of the Force|Star Wars: The Old Republic: Masters of the Force]]*
 
 ## Sources
 

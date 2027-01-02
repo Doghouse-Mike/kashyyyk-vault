@@ -1,8 +1,8 @@
 ---
 title: "Ralakili"
 source: "https://starwars.fandom.com/wiki/Ralakili"
-revision: 15818037
-archived: 2026-12-02
+revision: 15914914
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminals]]"
@@ -57,6 +57,8 @@ Ralakili is a character created for the [[2018]] film *[[Solo - A Star Wars Stor
 - *[[The Star Wars Book]]*
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 - *[[Chikyu no Arukikata Sutā Wōzu]]* (Indirect mention only)
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #36: Ralakili
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #36: Ralakili
 - [WG-22](https://www.starwars.com/databank/wg-22) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20191225160724/https://www.starwars.com/databank/wg-22))
 
 ## Notes and references

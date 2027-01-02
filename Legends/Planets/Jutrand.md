@@ -1,8 +1,8 @@
 ---
 title: "Jutrand"
 source: "https://starwars.fandom.com/wiki/Jutrand"
-revision: 15399129
-archived: 2026-12-02
+revision: 15919508
+archived: 2027-01-02
 categories:
   - "[[Category - Confederacy of Independent Systems planets]]"
   - "[[Category - Ecumenopolises]]"

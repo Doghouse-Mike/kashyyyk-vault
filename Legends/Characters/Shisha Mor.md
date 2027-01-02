@@ -1,8 +1,8 @@
 ---
 title: "Shisha Mor"
 source: "https://starwars.fandom.com/wiki/Shisha_Mor"
-revision: 11982533
-archived: 2026-12-03
+revision: 15919866
+archived: 2027-01-02
 categories:
   - "[[Category - Crime lords]]"
   - "[[Category - Individuals of unspecified gender]]"

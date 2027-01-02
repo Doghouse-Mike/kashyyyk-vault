@@ -1,8 +1,8 @@
 ---
 title: "Translator unit"
 source: "https://starwars.fandom.com/wiki/Translator_unit"
-revision: 15907547
-archived: 2026-12-25
+revision: 15919797
+archived: 2027-01-02
 categories:
   - "[[Category - Droid parts]]"
   - "[[Category - Legends articles]]"
@@ -16,6 +16,7 @@ A **translator unit** was a piece of equipment that could be installed on [[Droi
 
 ## Appearances
 
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800)
 
    "[[Bungo n' Rusti Get Carry-Out]]" — [[Star Wars Adventure Journal 11|*Star Wars Adventure Journal* 11]]

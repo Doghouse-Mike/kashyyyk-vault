@@ -1,8 +1,8 @@
 ---
 title: "Mor Reesbon"
 source: "https://starwars.fandom.com/wiki/Mor_Reesbon"
-revision: 15012560
-archived: 2026-12-02
+revision: 15919863
+archived: 2027-01-02
 categories:
   - "[[Category - Culture of Ammuud]]"
   - "[[Category - Legends articles]]"

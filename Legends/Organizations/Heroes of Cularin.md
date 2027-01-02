@@ -1,8 +1,8 @@
 ---
 title: "Heroes of Cularin"
 source: "https://starwars.fandom.com/wiki/Heroes_of_Cularin"
-revision: 14776796
-archived: 2026-12-02
+revision: 15917033
+archived: 2027-01-02
 categories:
   - "[[Category - Expansion Region organizations]]"
   - "[[Category - Legends articles]]"
@@ -24,6 +24,7 @@ The **Heroes of Cularin** was the name given to the large and disparate group of
 ## Appearances
 
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Inside-out - Uffel's Prisoners|Inside-out: Uffel's Prisoners]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 ## Sources

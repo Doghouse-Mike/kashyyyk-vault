@@ -1,8 +1,8 @@
 ---
 title: "Nack Movers"
 source: "https://starwars.fandom.com/wiki/Nack_Movers"
-revision: 15873778
-archived: 2026-12-02
+revision: 15914805
+archived: 2027-01-02
 categories:
   - "[[Category - Assassins]]"
   - "[[Category - Canon articles]]"
@@ -50,7 +50,7 @@ tags:
 
 Nack Movers was a [[Gender|male]] [[Trandoshan]] [[Assassin|assassin]] who lived on the [[Planet|planet]] [[Coruscant]] during the [[Clone Wars]] and worked as a hit man for the criminal underworld. Attempts by the [[Police officer|police officers]] in the [[Coruscant Security Force]] to link Movers to his crimes were thwarted by bribes and intimidation, as documented by [[Law enforcement agency|police]] [[Inspector]] [[Tanivos Exantor Divo]]. Divo's files noted that Movers appeared to have been trained by the [[Malkite poisoners (2)|Malkite poisoners]], as [[Poison|poison]] was his weapon of choice.[^Scum-and-Villainy-Case-Files-3]
 
-### Buying a Lightsaber & death
+### Buying a lightsaber & death
 
 ![Nack Movers' dead body|180](https://static.wikia.nocookie.net/starwars/images/9/98/Nack_Movers.png/revision/latest/scale-to-width-down/800)
 
@@ -92,10 +92,8 @@ Nack Movers first appeared in the episode "[[Lightsaber Lost]]" of *[[Star Wars 
 ## Sources
 
 - ["Lightsaber Lost" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20191021031748/https://www.starwars.com/series/clone-wars/lightsaber-lost-episode-guide))
-
-   [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct)
-
-   [Ione Marcy](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/ionemarcy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ionemarcy) is defunct)
+- [Cassie Cryar](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/cassiecryar) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/cassiecryar) is defunct)
+- [Ione Marcy](https://web.archive.org/web/20131014183146/http://starwars.com/explore/encyclopedia/characters/ionemarcy) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/characters/ionemarcy) is defunct)
 - [[Star Wars Helmet Collection 12|*Star Wars Helmet Collection*: Imperial Gunner]] Databank A-Z: Cosians–Dagobah
 - *[[Ultimate Star Wars]]*
 - *[[Star Wars - Scum and Villainy - Case Files on the Galaxy's Most Notorious|Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*

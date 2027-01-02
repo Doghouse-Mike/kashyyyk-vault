@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 83"
 aliases:
   - "Star Wars - The Official Magazine 83"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_83"
-revision: 15890130
-archived: 2026-12-21
+revision: 15914589
+archived: 2027-01-02
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -36,7 +36,6 @@ tags:
 - "[[Star Wars Style Part 5 - Return of the Jedi|*Star Wars* Style Part 5: *Return of the Jedi*]]" (from *Star Wars Insider* 157)
 - "[[Here's Hera!]]" (from [[Star Wars Insider 165|*Star Wars Insider* 165]])
 - "[[Last Call at the Zero Angle]]" (from [[Star Wars Insider 156|*Star Wars Insider* 156]])
-
 - [[Jedi Toy Box]]
 - [[Database]]
 
@@ -54,7 +53,7 @@ Newsstand cover
 
 ## Notes and references
 
-[^Date-1]: [*Offiziellen Star Wars Magazin* Website](http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) ([backup link](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]], though that schedule shifted to [[March]], [[June]], [[September]] and [[December]] following [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]'s release in December 2015. Thus, issue 83 was released on [[September 7]], [[2016]].
+[^Date-1]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]], though that schedule shifted to [[March]], [[June]], [[September]] and [[December]] following [[Star Wars - Episode VII The Force Awakens|*Star Wars*: Episode VII *The Force Awakens*]]'s release in December 2015. Thus, issue 83 was released on [[September 7]], [[2016]].
 
 In other languages
 

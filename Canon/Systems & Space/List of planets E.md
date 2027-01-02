@@ -1,8 +1,8 @@
 ---
 title: "List of planets E"
 source: "https://starwars.fandom.com/wiki/List_of_planets_E"
-revision: 15771596
-archived: 2026-12-02
+revision: 15919573
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lists of planets]]"
@@ -104,7 +104,7 @@ tags:
 [^Tarkin-36]: [[Tarkin (novel)|*Tarkin*]]
 [^Commander-37]: *[[Star Wars - Commander|Star Wars: Commander]]*
 [^HRA-1-38]: [[The High Republic Adventures 1 (disambiguation)|The High Republic Adventures 1]]
-[^A-Crash-of-Fate-39]: *[[Galaxy's Edge - A Crash of Fate|A Crash of Fate]]*
+[^A-Crash-of-Fate-39]: *[[Galaxy's Edge - A Crash of Fate|Galaxy's Edge: A Crash of Fate]]*
 [^Heart-of-Eroudac-40]: "[[The Adventures of Churo the Hutt and the Heart of Eroudac]]" — *[[The High Republic Adventures Phase III Annual]]*
 [^Eroudac-Coordinates-41]: *[[Star Wars - Galaxy's Edge - Traveler's Guide to Batuu|Star Wars: Galaxy's Edge: Traveler's Guide to Batuu]]* places Eroudac in what [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]] identifies as grid square P-15 of the [[Standard Galactic Grid]].
 [^Uprising-42]: *[[Star Wars - Uprising|Star Wars: Uprising]]*

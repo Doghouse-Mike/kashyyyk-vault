@@ -3,8 +3,8 @@ title: "October 22"
 aliases:
   - "Oct 22"
 source: "https://starwars.fandom.com/wiki/October_22"
-revision: 15666197
-archived: 2026-12-02
+revision: 15915618
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,6 +22,7 @@ tags:
 - [[2010]] – "[[Assassin (episode)|Assassin]]" first airs on [[Cartoon Network]].
 - [[2013]] – [[Star Wars Insider 145|*Star Wars Insider* 145]] published.
 - [[2016]] – "[[The Last Battle]]" airs on [[Disney XD]].
+- 2016 – [[LEGO Star Wars 17|*LEGO Star Wars* 17]] published.[^LSW17-2]
 - [[2019]] – *[[Star Wars - The Old Republic - Onslaught|Star Wars: The Old Republic: Onslaught]]* released.
 - [[2021]] – [[Star Wars Rebels (webcomic)|*Star Wars Rebels*]] manga adaptation ended serialization in Japan.
 - [[2025]] – [[Jedi Knights 8|*Jedi Knights* 8]] published.
@@ -30,6 +31,7 @@ tags:
 ## Notes and references
 
 [^Michael-Heisler-1]: [More 1980s Letterers Part 2](https://kleinletters.com/Blog/more-1980s-letterers-part-2) by [[Todd Klein]] on [Todd's Blog](https://kleinletters.com/Blog) ([[December 20]], [[2023]]) ([backup link](https://web.archive.org/web/20251122100233/https://kleinletters.com/Blog/more-1980s-letterers-part-2))
+[^LSW17-2]: [LEGO Star Wars Magazin 17](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-17) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-17))
 
 ## External links
 

@@ -1,8 +1,8 @@
 ---
 title: "Blue Gown of the Sullen Moon"
 source: "https://starwars.fandom.com/wiki/Blue_Gown_of_the_Sullen_Moon"
-revision: 15704497
-archived: 2026-12-02
+revision: 15915408
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Lorrdian culture]]"

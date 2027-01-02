@@ -1,8 +1,8 @@
 ---
 title: "The Witch of Wakenfell"
 source: "https://starwars.fandom.com/wiki/The_Witch_of_Wakenfell"
-revision: 15890786
-archived: 2026-12-21
+revision: 15914967
+archived: 2027-01-02
 categories:
   - "[[Category - 2027 releases]]"
   - "[[Category - Canon young-adult novels]]"
@@ -20,7 +20,7 @@ tags:
 > | **Publication information** | |
 > | Publisher | [[Panini]] ([German](https://en.wikipedia.org/wiki/German_language) version)[^AmazonDE-1] |
 > | Release date | [[October 19]], [[2027]][^AmazonDE-1] |
-> | Pages | 352 (German edition)°[^AmazonDE-1] |
+> | Pages | 352 ([German](https://en.wikipedia.org/wiki/German_language) version)[^AmazonDE-1] |
 > | [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) | 9783833249365 |
 
 A new [[Canon|canon]] young-adult novel is written by [[George Mann]].[^AmazonDE-1] It was first revealed around early November [[2026]][^JediBibliothek-2] in it's translated [German language](https://en.wikipedia.org/wiki/German_language) edition on German [Amazon](https://en.wikipedia.org/wiki/Amazon_(company%29) where it is set to be released by [[Panini]] on [[October 19]], [[2027]] under the title ***Die Hexe von Wakenfell*** (translating to ***The Witch of Wakenfell***). The book is described as a horror coming of age novel with original characters against the backdrop of familiar existing *[[Star Wars]]* events and characters and will feature "old legends, dark rituals and scary secrets" meeting with the *Star Wars* [[The galaxy|galaxy]].[^AmazonDE-1]

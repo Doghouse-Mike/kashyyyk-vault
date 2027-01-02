@@ -1,8 +1,8 @@
 ---
 title: "Battle for Tatooine"
 source: "https://starwars.fandom.com/wiki/Battle_for_Tatooine"
-revision: 15808933
-archived: 2026-12-02
+revision: 15915068
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 0 ABY]]"
   - "[[Category - Battles of the operations on Tatooine]]"
@@ -13,7 +13,7 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|battle300] Battle for Tatooine
-> ![Rebel army|250](https://static.wikia.nocookie.net/starwars/images/2/24/Rebel_army.png/revision/latest/scale-to-width-down/800)
+> ![BattleforTatooineRebel-SWCommander|250](https://static.wikia.nocookie.net/starwars/images/5/5f/BattleforTatooineRebel-SWCommander.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
 > |---|---|

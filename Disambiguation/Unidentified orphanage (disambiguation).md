@@ -1,8 +1,8 @@
 ---
 title: "Unidentified orphanage (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Unidentified_orphanage_(disambiguation)"
-revision: 15025799
-archived: 2026-12-03
+revision: 15915436
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -19,6 +19,7 @@ tags:
 
 - [[Unidentified orphanage (Meastrinnar)]], an orphanage on the planet [[Meastrinnar]] where a [[Pacification of Meastrinnar|massacre]] took place
 - [[Unidentified Botajef orphanage]], a [[Commission for the Preservation of the New Order - Legends|COMPNOR]] orphanage on [[Botajef - Legends|Botajef]]
+- [[Unidentified orphanage (Bespin)]], an orphanage on the planet [[Bespin - Legends|Bespin]]
 
 ---
 

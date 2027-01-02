@@ -3,8 +3,8 @@ title: "Star Wars: Complete Vehicles (2018)"
 aliases:
   - "Star Wars: Complete Vehicles (2018)"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles_(2018)"
-revision: 15904923
-archived: 2026-12-21
+revision: 15919686
+archived: 2027-01-02
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -22,7 +22,7 @@ tags:
 > | **Attribution information** | |
 > | Author(s) | • [[Kerrie Dougherty]]<br>• [[Jason Fry]]<br>• [[Pablo Hidalgo]]<br>• [[Curtis Saxton]]<br>• [[David West Reynolds (real person)\|David West Reynolds]]<br>• [[Ryder Windham]] |
 > | Cover artist | [[Kemp Remillard]] |
-> | Illustrator(s) | • [[Richard Chasemore]]<br>• [[Jon Hall]]<br>• [[Hans Jenssen]]<br>• [[John R. Mullaney\|John Mullaney]]<br>• Kemp Remillard |
+> | Illustrator(s) | • [[Richard Chasemore]]<br>• [[Jon Hall]]<br>• [[Hans Jenssen]]<br>• [[John R. Mullaney]]<br>• Kemp Remillard |
 > | Editor(s) | [[David Fentiman]] |
 > | **Publication information** | |
 > | Publisher | [[Dorling Kindersley]] |

@@ -3,8 +3,8 @@ title: "Star Wars: Ahsoka Official Podcast"
 aliases:
   - "Star Wars: Ahsoka Official Podcast"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka_Official_Podcast"
-revision: 15906997
-archived: 2026-12-25
+revision: 15915219
+archived: 2027-01-02
 categories:
   - "[[Category - Canon media]]"
   - "[[Category - Disney+ Originals]]"
@@ -23,6 +23,10 @@ tags:
 > | First aired | [[January 20]], [[2027]][^Next-on-Disney-and-Hulu-January-2027-1] |
 
 ***Star Wars: Ahsoka Official Podcast*** is an upcoming podcast about the making of the TV series *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]*. It will premire on [[Disney+]] alongside [[Ahsoka Season 2|*Ahsoka* Season 2]] on [[January 20]], [[2027]], and will release new episode on [[January 27]] of that year.[^Next-on-Disney-and-Hulu-January-2027-1]
+
+## Sources
+
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

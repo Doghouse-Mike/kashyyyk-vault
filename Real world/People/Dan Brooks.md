@@ -3,8 +3,8 @@ title: "Dan Brooks"
 aliases:
   - "Daniel Brooks"
 source: "https://starwars.fandom.com/wiki/Dan_Brooks"
-revision: 15861082
-archived: 2026-12-02
+revision: 15914629
+archived: 2027-01-02
 categories:
   - "[[Category - Other Lucasfilm employees]]"
 kind: "People"
@@ -48,3 +48,7 @@ tags:
 - Dan Brooks ([@therealdanbrooks](https://instagram.com/therealdanbrooks)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([backup link](https://megalodon.jp/2026-1111-1817-07/https://www.instagram.com:443/therealdanbrooks))
 - Dan Brooks ([@dan\_brooks](https://twitter.com/dan_brooks)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([backup link](https://web.archive.org/web/20130808171559/https://twitter.com/dan_brooks))
 - [Interview with Dan Brooks](https://starwars.fandom.com/f/p/4400000000003917858) on [[Wookieepedia]]
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Dan_Brooks)

@@ -1,8 +1,8 @@
 ---
 title: "Qi Lozar"
 source: "https://starwars.fandom.com/wiki/Qi_Lozar"
-revision: 15114355
-archived: 2026-12-02
+revision: 15919516
+archived: 2027-01-02
 categories:
   - "[[Category - Desert planets]]"
   - "[[Category - Grumani sector locations]]"

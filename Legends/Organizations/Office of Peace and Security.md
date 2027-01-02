@@ -3,8 +3,8 @@ title: "Office of Peace and Security"
 aliases:
   - "OPS"
 source: "https://starwars.fandom.com/wiki/Office_of_Peace_and_Security"
-revision: 15913041
-archived: 2026-12-31
+revision: 15919561
+archived: 2027-01-02
 categories:
   - "[[Category - Bureaucratic and government organizations]]"
   - "[[Category - Law enforcement agencies]]"
@@ -14,7 +14,14 @@ kind: "Organizations"
 tags:
   - fandom/starwars
 ---
-The **Office of Peace and Security**, usually known as **OPS**, was the [[Law enforcement agency - Legends|police force]] for [[Gadrin]] and [[Hedrett]].[^ACP-1] Several of [[Cularin - Legends|Cularin's]] [[Platform city|platform cities]] also had OPS divisions in their cities, while others supplied their own police forces. OPS also seemed to have some jurisdiction over the unsettled jungles of [[Cularin - Legends|Cularin]], sometimes taking action against smugglers or other criminals who attempted to hide their illegal activities in the forests.
+> [!infobox|group] Office of Peace and Security
+> | | |
+> |---|---|
+> | **General information** | |
+> | Organization type | [[Law enforcement agency - Legends\|Law enforcement agency]][^ACP-1] |
+> | Headquarters | [[Cularin - Legends\|Cularin]][^ACP-1] |
+
+The **Office of Peace and Security**, usually known as **OPS**, was the [[Law enforcement agency - Legends|police force]] for [[Gadrin]][^ACP-1] and [[Hedrett]].[^TRW-2] Several of [[Cularin - Legends|Cularin's]] [[Platform city|platform cities]] also had OPS divisions in their cities, while others supplied their own police forces. OPS also seemed to have some jurisdiction over the unsettled jungles of [[Cularin - Legends|Cularin]], sometimes taking action against smugglers or other criminals who attempted to hide their illegal activities in the forests.
 
 In Gadrin and Hedrett, the security forces of the local trading concerns such as [[House Hirskaala]] or [[Renna's Transport Service]] had jurisdiction that superseded OPS in cases directly affecting the trading concern and their industrial security. They had the right to arrest and interrogate suspects, though those suspects ultimately would be turned over to OPS for punishment. OPS was responsible for reviewing the security forces to make sure they were competent.[^ACP-1]
 
@@ -23,6 +30,7 @@ The uniform for OPS [[Police officer - Legends|officers]] consisted of pressed w
 ## Appearances
 
 - "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (First appearance)
+- "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome) (Mentioned only)
 - "[[Eye of the Sun - Revelation and Refutation|Eye of the Sun: Revelation and Refutation]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Trade Wars - Consignment|Trade Wars: Consignment]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 - "[[Trade Wars - Mix 'n Match|Trade Wars: Mix 'n Match]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
@@ -50,6 +58,7 @@ The uniform for OPS [[Police officer - Legends|officers]] consisted of pressed w
 ## Notes and references
 
 [^ACP-1]: "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+[^TRW-2]: "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
 
 - Related categories:
 - [[Category - Office of Peace and Security officers|Office of Peace and Security officers]]

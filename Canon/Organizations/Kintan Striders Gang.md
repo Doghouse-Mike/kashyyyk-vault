@@ -3,8 +3,8 @@ title: "Kintan Striders Gang"
 aliases:
   - "Kintan Striders"
 source: "https://starwars.fandom.com/wiki/Kintan_Striders_Gang"
-revision: 15460582
-archived: 2026-12-02
+revision: 15915489
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Criminal organizations]]"
@@ -27,7 +27,7 @@ tags:
 > | **Historical information** | |
 > | Date dissolved | [[9 ABY]][^9-ABY-4] |
 
-The **Kintan Striders Gang** was a [[Nikto]] gang active in the [[Dune Sea]] on [[Tatooine]] during the early [[New Republic Era]]. The gang was from the Nikto [[Homeworld|homeworld]] of [[Kintan]], and were named after the creature [[Kintan strider]]. While a prisoner of a Tusken tribe, [[Boba Fett]] witnessed the [[Speeder bike|speeder bike]] gang raid a [[Farmer|farmer]]'s compound on Tatooine. The gang left their mark on a wall. He later tracked down members of the gang at [[Tosche Station]] on the outskirts of [[Anchorhead]]. While members of the gang were being rowdy and hassling [[Camie Marstrap]] and [[Laze Loneozner]], Boba Fett entered. The gang fought the former [[Bounty hunter|bounty hunter]] and were defeated. Boba Fett took their speeder bikes back to his [[Unidentified Tusken Raider tribe|Tusken tribe]]. After Fett's Tusken tribe was [[Massacre of a Tusken Raider tribe|massacred]], with the Striders' logo found as [[Graffiti|graffiti]] on the ruins, he [[Attack on the Kintan Striders|attacked]] a group of Kintan Striders and destroyed them, despite the Striders' having been framed by the [[Pyke Syndicate]].
+The **Kintan Striders Gang** was a [[Nikto]] gang active in the [[Dune Sea]] on [[Tatooine]] during the early [[New Republic Era]]. The gang was from the Nikto [[Homeworld|homeworld]] of [[Kintan]], and were named after the creature [[Kintan strider]]. While a prisoner of a Tusken tribe, [[Boba Fett]] witnessed the [[Speeder bike|speeder bike]] gang raid a [[Farmer|farmer]]'s compound on Tatooine. The gang left their mark on a wall. He later tracked down members of the gang at [[Tosche Station]] on the outskirts of [[Anchorhead]]. While members of the gang were being rowdy and hassling [[Camie Marstrap]] and [[Laze Loneozner]], Boba Fett entered. The gang fought the former [[Bounty hunter|bounty hunter]] and were defeated. Boba Fett took their speeder bikes back to his [[Unidentified Tusken Raider tribe|Tusken tribe]]. After Fett's Tusken tribe was [[Tusken massacre|massacred]], with the Striders' logo found as [[Graffiti|graffiti]] on the ruins, he [[Attack on the Kintan Striders|attacked]] a group of Kintan Striders and destroyed them, despite the Striders' having been framed by the [[Pyke Syndicate]].
 
 ## Description
 
@@ -56,7 +56,7 @@ Fett donated the stolen Kintan Strider bikes to his Tusken tribe, training their
 
 *Slave I* massacres the Kintan Striders
 
-Wishing not to be taken advantage of, the Pyke boss had his men [[Massacre of a Tusken Raider tribe|slaughter]] the Tusken Raider tribe[^Honor-15] while Fett was meeting with him, leaving behind the Kintan Strider's signature emblem to frame the gang.[^Streets-9] Falling for the Pykes' trick,[^Honor-15] Fett vowed revenge on the Nikto bikers. After reclaiming his [[Firespray-31-class patrol and attack craft|*Firespray*-31-class patrol and attack craft]],[^Storm-11] *[[Slave I]]*,[^Slave-I-16] in [[9 ABY]],[^9-ABY-4] Fett [[Attack on the Kintan Striders|intercepted]] the Kintan Striders while they rode through the dunes of Tatooine and opened fire on them. The Nikto bikers were all [[Death|killed]] as a result.[^Storm-11]
+Wishing not to be taken advantage of, the Pyke boss had his men [[Tusken massacre|slaughter]] the Tusken Raider tribe[^Honor-15] while Fett was meeting with him, leaving behind the Kintan Strider's signature emblem to frame the gang.[^Streets-9] Falling for the Pykes' trick,[^Honor-15] Fett vowed revenge on the Nikto bikers. After reclaiming his [[Firespray-31-class patrol and attack craft|*Firespray*-31-class patrol and attack craft]],[^Storm-11] *[[Slave I]]*,[^Slave-I-16] in [[9 ABY]],[^9-ABY-4] Fett [[Attack on the Kintan Striders|intercepted]] the Kintan Striders while they rode through the dunes of Tatooine and opened fire on them. The Nikto bikers were all [[Death|killed]] as a result.[^Storm-11]
 
 ## Appearances
 

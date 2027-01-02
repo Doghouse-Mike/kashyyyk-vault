@@ -3,8 +3,8 @@ title: "Tora-Asi's lightsabers"
 aliases:
   - "Lily Tora-Asi's lightsabers"
 source: "https://starwars.fandom.com/wiki/Tora-Asi's_lightsabers"
-revision: 15721381
-archived: 2026-12-03
+revision: 15918350
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Green lightsabers]]"

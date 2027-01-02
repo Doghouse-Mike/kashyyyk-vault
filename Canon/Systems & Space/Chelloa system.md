@@ -1,14 +1,14 @@
 ---
 title: "Chelloa system"
 source: "https://starwars.fandom.com/wiki/Chelloa_system"
-revision: 15161731
-archived: 2026-12-02
+revision: 15919455
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Grumani sector locations]]"
   - "[[Category - Locations in grid square M-17]]"
   - "[[Category - Star systems in the Outer Rim Territories]]"
-counterpart: "[[Chelloan system]]"
+counterpart: "[[Chelloa system - Legends]]"
 region:
   - "[[Outer Rim Territories]]"
 sector:
@@ -19,7 +19,7 @@ kind: "Systems & Space"
 tags:
   - fandom/starwars
 ---
-**Other version:** [[Chelloan system|Legends]]
+**Other version:** [[Chelloa system - Legends|Legends]]
 
 > [!infobox|astro] Chelloa system
 > | | |
@@ -33,7 +33,7 @@ The **Chelloa system** was a [[Star system|star system]] located in the [[Gruman
 
 ## Behind the scenes
 
-The Chelloa system originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity as the [[Chelloan system]], and was recanonized when it was included in "[[Star Systems of the Galaxy]]," an appendix published alongside the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both were written by [[Jason Fry]].[^Substack-2]
+The Chelloa system originated in the [[Star Wars Legends|*Star Wars* Legends]] continuity as the [[Chelloa system - Legends|Chelloan system]], and was recanonized when it was included in "[[Star Systems of the Galaxy]]," an appendix published alongside the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] on [[StarWars.com]][^Appendix-1] on [[June 24]], [[2025]]. Both were written by [[Jason Fry]].[^Substack-2]
 
 ## Sources
 

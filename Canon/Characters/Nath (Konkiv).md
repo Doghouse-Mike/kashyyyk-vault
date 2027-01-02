@@ -1,8 +1,8 @@
 ---
 title: "Nath (Konkiv)"
 source: "https://starwars.fandom.com/wiki/Nath_(Konkiv)"
-revision: 15714585
-archived: 2026-12-02
+revision: 15919913
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire deserters]]"

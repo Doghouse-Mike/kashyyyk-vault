@@ -1,8 +1,8 @@
 ---
 title: "Jacen Syndulla"
 source: "https://starwars.fandom.com/wiki/Jacen_Syndulla"
-revision: 15820584
-archived: 2026-12-02
+revision: 15915316
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Force-sensitives]]"
@@ -175,6 +175,7 @@ Though Filoni says he has not given much thought to where the character might go
 - [*Ahsoka* Analyzed: 5 Highlights from "Fallen Jedi"](https://www.starwars.com/news/ahsoka-part-4-fallen-jedi-highlights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230911131859/https://www.starwars.com/news/ahsoka-part-4-fallen-jedi-highlights))
 - [*Ahsoka* Analyzed: 5 Highlights from "Part Five: Shadow Warrior"](https://www.starwars.com/news/ahsoka-part-5-shadow-warrior-highlights) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230918131827/https://www.starwars.com/news/ahsoka-part-5-shadow-warrior-highlights))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 - [Hera Syndulla](https://www.starwars.com/databank/hera-syndulla) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230729215358/https://www.starwars.com/databank/hera-syndulla))
 - [Jacen Syndulla](https://www.starwars.com/jacen-syndulla) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230921014727/https://www.starwars.com/jacen-syndulla))
 - [The *Ghost*](https://www.starwars.com/databank/ghost) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20260902222309/https://www.starwars.com/databank/ghost))

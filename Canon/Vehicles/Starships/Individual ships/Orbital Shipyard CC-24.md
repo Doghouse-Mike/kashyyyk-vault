@@ -1,8 +1,8 @@
 ---
 title: "Orbital Shipyard CC-24"
 source: "https://starwars.fandom.com/wiki/Orbital_Shipyard_CC-24"
-revision: 15687584
-archived: 2026-12-02
+revision: 15914628
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Galactic Empire shipyards]]"
@@ -108,6 +108,10 @@ The shipyard meets its end over Castell.
 
 The three [[Warship|warships]] quickly arrived in the Castell system, and [[Commodore]] [[Idel]] of the leading [[Idel's Star Destroyer|Star Destroyer]] had been instructed by the Emperor to perform an "object lesson" to those who failed to protect the Emperor's property. Therefore, the three [[Star Destroyer|Star Destroyers]] simultaneously [[Targeting computer|targeted]] the shipyard and opened [[Laser|fire]] with their [[Turbolaser|turbolasers]]. The shipyard exploded and was totally annihilated,[^Lando-2-3] [[Death|killing]] all those aboard, including Pasqual.[^White-Q-A-7]
 
+## Behind the scenes
+
+Orbital Shipyard CC-24 first appeared in the [[Lando 1|first issue]] of the [[2015]] [[Star Wars comic books|comic book]] miniseries [[Star Wars - Lando (comic series)|*Star Wars: Lando*]]. The issue was written by [[Charles Soule]], illustrated by [[Alex Maleev]], and published by [[Marvel Comics]][^Lando-1-2] on [[July 8]], [[2015]].[^Marvel-8]
+
 ## Appearances
 
 - [[Lando 1|*Lando* 1]] (First appearance)
@@ -132,6 +136,7 @@ The three [[Warship|warships]] quickly arrived in the Castell system, and [[Comm
 [^Slice-5]: "[[Scarif and Other Planets in the Outer Rim]]" — *[[Star Wars Encyclopedia (series)|Star Wars Encyclopedia]]* defines [[The Slice|the Slice]] as the area of [[Realspace|space]] between the [[Perlemian Trade Route]] and the [[Corellian Run]], and *[[The Living Force]]* establishes the edge of the [[Core Worlds]] as the coreward border of the Slice.  [[Star Systems of the Galaxy]] on [[StarWars.com]] ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) places the [[Castell system]] in grid square M-9, which the [[Star Wars Galaxy Map|*Star Wars* Galaxy Map]] shows falls within the Slice as defined previously.
 [^TFABG-6]: [[Star Wars - The Force Awakens Beginner Game|*Star Wars: The Force Awakens* Beginner Game]]
 [^White-Q-A-7]: [[Jordan D. White]], the editor of [[Star Wars]] comics at [[Marvel Comics]], confirmed that Pasqual is dead on this [webpage](http://jordandwhiteqna.tumblr.com/post/126675909320/was-pasqal-aboard-orbital-shipyard-cc-24-when-it%7C).
+[^Marvel-8]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [[Marvel Comics]]' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

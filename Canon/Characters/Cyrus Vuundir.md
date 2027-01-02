@@ -5,8 +5,8 @@ aliases:
   - "Taborr Val Dorn"
   - "Taborr Val-Dorn"
 source: "https://starwars.fandom.com/wiki/Cyrus_Vuundir"
-revision: 15866697
-archived: 2026-12-02
+revision: 15919817
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Humanoids]]"

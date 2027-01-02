@@ -1,8 +1,8 @@
 ---
 title: "Raid on a Pyke repulsortrain"
 source: "https://starwars.fandom.com/wiki/Raid_on_a_Pyke_repulsortrain"
-revision: 15818013
-archived: 2026-12-02
+revision: 15915488
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 5 ABY]]"
   - "[[Category - Battles of Tatooine]]"
@@ -19,7 +19,7 @@ tags:
 > | | |
 > |---|---|
 > | Previous | [[Skirmish in the Dune Sea]][^The-Tribes-of-Tatooine-1] |
-> | Next | Eventually the [[Massacre of a Tusken Raider tribe\|massacre of a Tusken Raider tribe]][^Chapter-3-2] |
+> | Next | Eventually the [[Tusken massacre]][^Chapter-3-2] |
 > | Date | [[5 ABY]][^Flashback-Chap-2-Date-3] |
 > | Place | [[Dune Sea]][^The-Tribes-of-Tatooine-1] |
 > | Outcome | • [[Unidentified Tusken Raider tribe\|Tusken Raider tribe]] victory[^The-Tribes-of-Tatooine-1]<br>• The train is incapacitated[^The-Tribes-of-Tatooine-1] |
@@ -50,7 +50,7 @@ The traveler then told Fett that his people thought the Tuskens were uncivilized
 
 As the Pyke survivors left, one of the Tuskens opened up a water cart, causing some of them to gather their containers to collect as much water as possible. The chieftain then arrived with two escorts; seeing the train disabled and his people gathering water, he nodded to Fett in respect. Fett would later be inducted as a member of the tribe.[^The-Tribes-of-Tatooine-1]
 
-The Pykes returned to Anchorhead where they presented the terms to their [[Pyke Boss|boss]], who then reported it to his superiors at [[Oba Diah]], although they refused to pay the Tuskens, as they head already paid the [[Kintan Striders Gang]] for payment.[^Streets-7] The Pykes [[Massacre of a Tusken Raider tribe|massacred]] the tribe and subsequently framed the Kintan Striders so they could avoid paying altogether.[^Honor-8] When Fett returned, he saw his tribe killed and burned them on a pyre per tradition before slaughtering the gang himself.[^Streets-7] Fett would only learn the truth from bounty hunter [[Cad Bane]] when the Pykes attempted to [[War against the Pykes|seize]] [[Tatooine]] for themselves.[^Honor-8]
+The Pykes returned to Anchorhead where they presented the terms to their [[Pyke Boss|boss]], who then reported it to his superiors at [[Oba Diah]], although they refused to pay the Tuskens, as they head already paid the [[Kintan Striders Gang]] for payment.[^Streets-7] The Pykes [[Tusken massacre|massacred]] the tribe and subsequently framed the Kintan Striders so they could avoid paying altogether.[^Honor-8] When Fett returned, he saw his tribe killed and burned them on a pyre per tradition before slaughtering the gang himself.[^Streets-7] Fett would only learn the truth from bounty hunter [[Cad Bane]] when the Pykes attempted to [[War against the Pykes|seize]] [[Tatooine]] for themselves.[^Honor-8]
 
 ## Appearances
 

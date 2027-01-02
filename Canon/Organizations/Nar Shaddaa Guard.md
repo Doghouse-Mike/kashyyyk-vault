@@ -1,8 +1,8 @@
 ---
 title: "Nar Shaddaa Guard"
 source: "https://starwars.fandom.com/wiki/Nar_Shaddaa_Guard"
-revision: 15816954
-archived: 2026-12-02
+revision: 15920049
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Guards]]"

@@ -1,8 +1,8 @@
 ---
 title: "Otee Nom"
 source: "https://starwars.fandom.com/wiki/Otee_Nom"
-revision: 13957292
-archived: 2026-12-02
+revision: 15919901
+archived: 2027-01-02
 categories:
   - "[[Category - Females]]"
   - "[[Category - Force Adepts]]"

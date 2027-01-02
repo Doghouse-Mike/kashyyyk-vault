@@ -8,8 +8,8 @@ aliases:
   - "Mobile loading gantry (Trask)"
   - "Trask walker"
 source: "https://starwars.fandom.com/wiki/Heavy_industrial_crane_transport"
-revision: 15710170
-archived: 2026-12-02
+revision: 15916005
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Crane transport models]]"

@@ -3,8 +3,8 @@ title: "Chewbacca (2000) 1"
 aliases:
   - "Star Wars: Chewbacca 1"
 source: "https://starwars.fandom.com/wiki/Chewbacca_(2000)_1"
-revision: 15271245
-archived: 2026-12-02
+revision: 15919146
+archived: 2027-01-02
 categories:
   - "[[Category - 2000 releases]]"
   - "[[Category - Comics that need plot summary]]"

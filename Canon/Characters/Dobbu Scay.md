@@ -3,8 +3,8 @@ title: "Dobbu Scay"
 aliases:
   - "Dabbu Scay"
 source: "https://starwars.fandom.com/wiki/Dobbu_Scay"
-revision: 15828072
-archived: 2026-12-02
+revision: 15914932
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Gamblers]]"
@@ -162,6 +162,8 @@ In the [[2026]] [[Fuse Games]] [[Star Wars video games|video game]] *[[Star Wars
 - *[[Star Wars Full Circle]]*: [Clone Force 99](https://web.archive.org/web/20210517195430/https://www.youtube.com/watch?v=w7lZc0s0TYo) on the official [[StarWarsKids.com|*Star Wars* Kids]] [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=w7lZc0s0TYo) is obsolete) (as Dabbu Scay)
 - [10 Surprising Star Wars Cameos You Didn't Even Notice | Disney+](https://www.youtube.com/watch?v=dAmy0CzKwB0) on the official [[Disney+]] [YouTube channel](https://www.youtube.com/c/disneyplus) ([backup link](https://web.archive.org/web/20210824202802/https://www.youtube.com/watch?v=dAmy0CzKwB0))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [[2026 Topps Star Wars Chrome|2026 Topps *Star Wars* Chrome]] Card: #126: Dobbu Scay
+- [[2026 Topps Star Wars Chrome Sapphire Edition|2026 Topps *Star Wars* Chrome Sapphire Edition]] Card: #126: Dobbu Scay
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Lakesis"
 source: "https://starwars.fandom.com/wiki/Lakesis"
-revision: 15891446
-archived: 2026-12-21
+revision: 15915312
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Clan mothers]]"
@@ -87,6 +87,7 @@ Lakesis
 
    "[[Diana Lee Inosanto (article)|Diana Lee Inosanto]]" — [[Star Wars Insider 228|*Star Wars Insider* 228]]
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

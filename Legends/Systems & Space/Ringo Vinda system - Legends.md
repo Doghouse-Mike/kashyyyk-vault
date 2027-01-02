@@ -3,8 +3,8 @@ title: "Ringo Vinda system/Legends"
 aliases:
   - "Ringo Vinda system/Legends"
 source: "https://starwars.fandom.com/wiki/Ringo_Vinda_system/Legends"
-revision: 15791621
-archived: 2026-12-03
+revision: 15919055
+archived: 2027-01-02
 categories:
   - "[[Category - Eucer sector locations]]"
   - "[[Category - Legends articles]]"
@@ -39,7 +39,7 @@ The **Ringo Vinda system** was a [[Star system - Legends|star system]] located i
 
 ## Behind the scenes
 
-The Ringo Vinda system first appeared in "[[The Unknown]],"[^The-Unknown-2] the first episode of the animated series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*' [[The Clone Wars - The Lost Missions|sixth season]],[^Episode-Guide-4] which originally aired in [Germany](https://en.wikipedia.org/wiki/Germany) on [[February 15]], [[2014]].[^Jedi-News-5] It was first identified in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and [[Jason Fry]], which placed the system in grid square R-7.[^EAOC-1]
+The Ringo Vinda system first appeared in "[[The Unknown]],"[^The-Unknown-2] the first episode of the animated series *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]*' [[The Clone Wars - The Lost Missions|sixth season]],[^Episode-Guide-4] which originally aired in [Germany](https://en.wikipedia.org/wiki/Germany) on [[February 15]], [[2014]].[^Jedi-News-5] It was first identified in the [[StarWars.com]] [[Star Wars - The Essential Atlas Online Companion|Online Companion]] to the [[2009]] reference book *[[The Essential Atlas]]*, authored by [[Daniel Wallace]] and [[Jason Fry]], which placed the system in grid square R-7.[^EAOC-1] It was added in the Companion's fifth iteration, which was published on [[June 29]], [[2015]].[^EAOC-Date-6]
 
 ## Appearances
 
@@ -57,3 +57,4 @@ The Ringo Vinda system first appeared in "[[The Unknown]],"[^The-Unknown-2] the 
 [^FF-2014-52-Ringo-Vinda-3]: [[The Official Star Wars Fact File Part 52|*The Official Star Wars Fact File Part* 52]] 20 BBY 55-60: Clone conspiracy
 [^Episode-Guide-4]: ["The Unknown" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-unknown-episode-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200222040600/https://www.starwars.com/series/clone-wars/the-unknown-episode-guide))
 [^Jedi-News-5]: [*Star Wars: The Clone Wars*: Season Six Launching 15th February In Germany](http://www.jedinews.co.uk/misc/articles/star-wars-the-clone-wars-season-six-launching-15th-february-in-germany) by Mark Newbold on [Jedi News](https://jedinews.co.uk) ([[January 16]], [[2014]]) ([backup link](https://web.archive.org/web/20170425214828/http://www.jedinews.co.uk/misc/articles/star-wars-the-clone-wars-season-six-launching-15th-february-in-germany))
+[^EAOC-Date-6]: The [final version](https://web.archive.org/web/20230405100953/https://lumiere-a.akamaihd.net/v1/documents/starwars_7c65cf9e.pdf) of the [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] was published on [[June 29]], [[2015]] according to  [The Further Adventures of *Star Wars: The Essential Atlas*](https://www.starwars.com/news/the-further-adventures-of-star-wars-the-essential-atlas) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20200105064531/https://www.starwars.com/news/the-further-adventures-of-star-wars-the-essential-atlas)).

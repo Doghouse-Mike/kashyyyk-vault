@@ -3,8 +3,8 @@ title: "Adi Gallia's Jedi Starfighter"
 aliases:
   - "Adi Gallia's Delta-7B Aethersprite-class light interceptor"
 source: "https://starwars.fandom.com/wiki/Adi_Gallia's_Jedi_Starfighter"
-revision: 15446926
-archived: 2026-12-02
+revision: 15916303
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Delta-7B Aethersprite-class light interceptors]]"

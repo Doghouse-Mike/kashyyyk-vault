@@ -3,8 +3,8 @@ title: "Cyberneticist"
 aliases:
   - "Cyborgist"
 source: "https://starwars.fandom.com/wiki/Cyberneticist"
-revision: 15459801
-archived: 2026-12-02
+revision: 15914712
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Cybernetics]]"
@@ -49,4 +49,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%99%E1%83%98%E1%83%91%E1%83%94%E1%83%A0%E1%83%9C%E1%83%94%E1%83%A2%E1%83%98%E1%83%99%E1%83%9D%E1%83%A1%E1%83%98)
 
 - Related categories:
-- Cyberneticists
+- [[Category - Cyberneticists|Cyberneticists]]

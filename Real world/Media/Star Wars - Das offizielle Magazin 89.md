@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 89"
 aliases:
   - "Star Wars - The Official Magazine 89"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_89"
-revision: 15890441
-archived: 2026-12-21
+revision: 15914624
+archived: 2027-01-02
 categories:
   - "[[Category - 2018 releases]]"
   - "[[Category - Canon media]]"
@@ -36,7 +36,6 @@ tags:
 - "[[Hera's Journey]]" (from *Star Wars Insider* 176)
 - "[[The Last Battle of Colonel Jace Malcom]]" (from [[Star Wars Insider 137|*Star Wars Insider* 137]])
 - [[Database]]
-
 - "[[Developing the Dykstraflex]]" (from [[Star Wars Insider 177|*Star Wars Insider* 177]]; Journal of the Whills-exclusive)
 
 ## Media

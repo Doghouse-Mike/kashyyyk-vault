@@ -1,8 +1,8 @@
 ---
 title: "Rescue at Mordant Citadel"
 source: "https://starwars.fandom.com/wiki/Rescue_at_Mordant_Citadel"
-revision: 15911950
-archived: 2026-12-29
+revision: 15914450
+archived: 2027-01-02
 categories:
   - "[[Category - Battles in 18 BBY]]"
   - "[[Category - Battles of Luunata]]"

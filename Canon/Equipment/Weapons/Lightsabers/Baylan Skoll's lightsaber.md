@@ -1,8 +1,8 @@
 ---
 title: "Baylan Skoll's lightsaber"
 source: "https://starwars.fandom.com/wiki/Baylan_Skoll's_lightsaber"
-revision: 15914281
-archived: 2026-12-31
+revision: 15915325
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Orange lightsabers]]"
@@ -105,6 +105,7 @@ According to showrunner [[Dave Filoni]], Skoll's lightsaber being orange instead
 - [SDCC 2023: See *Ahsoka* Props and Costumes from the Lucasfilm Pavilion](https://www.starwars.com/news/sdcc-2023-ahsoka-props) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20230721223919/https://www.starwars.com/news/sdcc-2023-ahsoka-props)) (First identified as Baylan Skoll's lightsaber)
 - [*Star Wars* Holiday Gift Guide 2025](https://web.archive.org/web/20251118054516/https://www.starwars.com/news/star-wars-holiday-gift-guide) on [[StarWars.com]] (recorded on November 18, 2025; content not present on [current version](https://www.starwars.com/news/star-wars-holiday-gift-guide))
 - [[Ahsoka - The Complete First Season|*Ahsoka*: The Complete First Season]] — "[[Darkness Rising]]" Featurette
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 - [Baylan Skoll](https://www.starwars.com/databank/baylan-skoll) in the [[Databank (2014-)|Databank]] ([backup link](https://web.archive.org/web/20230728181640/https://www.starwars.com/databank/baylan-skoll))
 
 ## Notes and references

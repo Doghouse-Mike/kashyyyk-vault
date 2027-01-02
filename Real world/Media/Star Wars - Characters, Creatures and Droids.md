@@ -4,8 +4,8 @@ aliases:
   - "Star Wars: Characters, Creatures and Droids"
   - "Star Wars: Characters, Creatures, and Droids"
 source: "https://starwars.fandom.com/wiki/Star_Wars:_Characters,_Creatures_and_Droids"
-revision: 15911460
-archived: 2026-12-29
+revision: 15914975
+archived: 2027-01-02
 categories:
   - "[[Category - 2003 releases]]"
   - "[[Category - Legends media]]"

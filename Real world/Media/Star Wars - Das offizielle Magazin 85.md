@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 85"
 aliases:
   - "Star Wars - The Official Magazine 85"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_85"
-revision: 15900017
-archived: 2026-12-21
+revision: 15914599
+archived: 2027-01-02
 categories:
   - "[[Category - 2017 releases]]"
   - "[[Category - Star Wars - Das offizielle Magazin issues]]"
@@ -52,7 +52,6 @@ In addition to the regular Newsstand edition, the official Star Wars magazine is
 - "[[The Voice of the Empire]]" (from *Star Wars Insider* 170)
 - "[[Third Strike]]" (from [[Star Wars Insider 169|*Star Wars Insider* 169]])
 - "[[Kindred Spirits]]" (from [[Star Wars Insider 159|*Star Wars Insider* 159]])
-
 - [[Database]]
 
 The Newsstand Edition of the Magazine was also bundled with the German Trade Hardcover Release of the *[[Star Wars - In the Shadow of Yavin|In the Shadow of Yavin]]* arc of the [[Star Wars (2013)|2013 Star Wars comic book series]].

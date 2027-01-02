@@ -3,8 +3,8 @@ title: "MC95B"
 aliases:
   - "MC95B Star Cruiser"
 source: "https://starwars.fandom.com/wiki/MC95B"
-revision: 15816407
-archived: 2026-12-02
+revision: 15917753
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mon Calamari cruiser variants]]"

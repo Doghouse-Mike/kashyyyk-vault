@@ -1,8 +1,8 @@
 ---
 title: "Kosh Teradoc"
 source: "https://starwars.fandom.com/wiki/Kosh_Teradoc"
-revision: 15875906
-archived: 2026-12-02
+revision: 15915447
+archived: 2027-01-02
 categories:
   - "[[Category - Federated Teradoc Union personnel]]"
   - "[[Category - Humans]]"

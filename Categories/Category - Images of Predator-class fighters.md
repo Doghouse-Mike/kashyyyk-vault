@@ -3,8 +3,8 @@ title: "Category:Images of Predator-class fighters"
 aliases:
   - "Category:Images of Predator-class fighters"
 source: "https://starwars.fandom.com/wiki/Category:Images_of_Predator-class_fighters"
-revision: 11964153
-archived: 2026-12-22
+revision: 15918468
+archived: 2027-01-02
 tags:
   - fandom/starwars
 ---

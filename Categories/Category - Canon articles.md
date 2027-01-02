@@ -32,7 +32,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (61,888)
+## Pages in this category (61,893)
 
 - [['Accu-Strike' integrated targeting computer|"Accu-Strike" integrated targeting computer]]
 - [['Autoguard' Cybernetic Reflex Suite|"Autoguard" Cybernetic Reflex Suite]]
@@ -1035,4 +1035,4 @@ In other languages
 - [[Acoustic signaller]]
 - [[ACP Repeater Gun]]
 
-*…and 60,888 more — see this note's backlinks.*
+*…and 60,893 more — see this note's backlinks.*

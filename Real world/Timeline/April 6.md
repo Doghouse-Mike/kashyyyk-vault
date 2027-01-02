@@ -3,8 +3,8 @@ title: "April 6"
 aliases:
   - "Apr 6"
 source: "https://starwars.fandom.com/wiki/April_6"
-revision: 15913195
-archived: 2026-12-31
+revision: 15914509
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -22,6 +22,7 @@ tags:
 - 2004 – *[[Boba Fett - A New Threat|Boba Fett: A New Threat]]* published.
 - 2004 – [[Star Wars Insider 75|*Star Wars Insider* 75]] published.
 - [[2006]] – [[Star Wars - Das offizielle Magazin 41|*Star Wars - Das offizielle Magazin* 41]] published.[^Date-2]
+- [[2011]] – [[Star Wars - Das offizielle Magazin 61|*Star Wars - Das offizielle Magazin* 61]] published.[^DOM61-3]
 - [[2016]] – *[[Rogue One - A Star Wars Story|Rogue One: A Star Wars Story]]* teaser trailer releases on the *Star Wars* YouTube channel.
 - [[2021]] – [[Doctor Aphra (script)|*Doctor Aphra*]] published.
 - 2021 – *[[Star Wars Vol. 2 - Operation Starlight|Star Wars Vol. 2: Operation Starlight]]* published.
@@ -42,6 +43,7 @@ tags:
 
 [^Billy-Dee-Williams-1]: *[[This Week! in Star Wars]]* [Shakespeare meets Star Wars: The Rise of Skywalker, Your Fan Art, and More!](https://www.youtube.com/watch?v=5ZzBeDtSnr0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200502000339/https://www.youtube.com/watch?v=5ZzBeDtSnr0))
 [^Date-2]: [Das Offizielle Magazin #41](https://web.archive.org/web/20080517023652/https://www.starwars.com/community/fanclub/mag/news20060404.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/community/fanclub/mag/news20060404.html) is defunct)
+[^DOM61-3]: [*Offiziellen Star Wars Magazin* Website](https://web.archive.org/web/20090805120555/http://www.oswfc.de:80) on [www.oswfc.de:80](http://www.oswfc.de:80) (recorded on August 5, 2009; content not present on [current version](http://www.oswfc.de:80)) indicates that *[[Star Wars - Das offizielle Magazin]]* is published every 3 months on the first Wednesday of the month in [[January]], [[April]], [[July]] and [[October]]. Issues 53 and 54 were published on [[April 1]] and [[July 1]], [[2009]], and from that it can be determined that [[Star Wars - Das offizielle Magazin 61|*Star Wars - Das offizielle Magazin* 61]] was published on **April 6**, [[2011]].
 
 ## External links
 

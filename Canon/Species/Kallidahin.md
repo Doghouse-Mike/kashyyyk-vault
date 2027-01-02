@@ -3,8 +3,8 @@ title: "Kallidahin"
 aliases:
   - "Polis Massan"
 source: "https://starwars.fandom.com/wiki/Kallidahin"
-revision: 15814107
-archived: 2026-12-02
+revision: 15915921
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Outer Rim Territories sentient species]]"
@@ -96,4 +96,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Kallidahinowie)
 
 - Related categories:
-- Kallidahin
+- [[Category - Kallidahin|Kallidahin]]

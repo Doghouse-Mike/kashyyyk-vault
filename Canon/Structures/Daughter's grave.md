@@ -1,8 +1,8 @@
 ---
 title: "Daughter's grave"
 source: "https://starwars.fandom.com/wiki/Daughter's_grave"
-revision: 15482491
-archived: 2026-12-02
+revision: 15915557
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mortis locations]]"
@@ -43,6 +43,7 @@ This **grave** was the [[Daughter]]'s [[Burial|tomb]] on the [[Planet|planet]] [
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Tumba_de_la_Hija)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%98%E1%83%A1_%E1%83%A1%E1%83%90%E1%83%A4%E1%83%9A%E1%83%90%E1%83%95%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Gr%C3%B3b_C%C3%B3rki)
 - [Türkçe](https://starwarsturkiye.com/wiki/K%C4%B1z%27%C4%B1n_mezar%C4%B1)
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D0%B0_%D0%94%D0%BE%D0%BD%D1%8C%D0%BA%D0%B8)

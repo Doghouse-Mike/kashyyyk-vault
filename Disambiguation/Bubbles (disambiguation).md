@@ -1,8 +1,10 @@
 ---
 title: "Bubbles (disambiguation)"
+aliases:
+  - "Bubbles"
 source: "https://starwars.fandom.com/wiki/Bubbles_(disambiguation)"
-revision: 14429009
-archived: 2026-12-02
+revision: 15919934
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
@@ -12,7 +14,7 @@ tags:
 
 ## [[Canon]]
 
-- **[[Bubbles]]**, a [[Rathtar|rathtar]]
+- **[[Bubbles (rathtar)|Bubbles]]**, a [[Rathtar|rathtar]]
 - **[[Bubbles (individual)|Bubbles]]**, a [[Xi'Dec]]
 - **[[Nysillin and Bubbles]]**
 - **[[Nysillin and Bubbles with Brub Berry Essence]]**

@@ -22,7 +22,7 @@ In other languages
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (317)
+## Pages in this category (318)
 
 - [[1044 Chapel]]
 - [[113 Kantal Boulevard]]
@@ -220,6 +220,7 @@ In other languages
 - [[Ord Jannak Capital Building]]
 - [[Ore processing center]]
 - [[Orphanage]]
+- [[Orphanage - Legends|Orphanage/Legends]]
 - [[Pahum Cultural Center - Legends|Pahum Cultural Center/Legends]]
 - [[Pathfinding class chalet]]
 - [[People's Tower]]

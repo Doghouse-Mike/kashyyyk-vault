@@ -3,8 +3,8 @@ title: "August 20"
 aliases:
   - "Aug 20"
 source: "https://starwars.fandom.com/wiki/August_20"
-revision: 15887171
-archived: 2026-12-21
+revision: 15915615
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -23,6 +23,7 @@ tags:
 - [[2007]] – *[[Star Wars - I Want to Be a Jedi (2007)|Star Wars: I Want to Be a Jedi]]* published (Hardcover, paperback)
 - [[2008]] – [[Knights of the Old Republic 32|*Knights of the Old Republic* 32]] published.
 - [[2014]] – [[Darth Maul — Son of Dathomir 4|*Darth Maul—Son of Dathomir* 4]] published.
+- [[2016]] – [[LEGO Star Wars 15|*LEGO Star Wars* 15]] published.[^LSW15-4]
 - [[2019]] – *[[Rey and Pals]]* published.
 - 2019 – *[[Star Wars Vol. 11 - The Scourging of Shu-Torun|Star Wars Vol. 11: The Scourging of Shu-Torun]]* published.
 - [[2021]] – *[[Star Wars - The Bad Batch – Vol. 2 (Episodes 9-16) (Original Soundtrack)|Star Wars: The Bad Batch, Volume 2 (Episodes 9-16)]]* released.
@@ -34,6 +35,7 @@ tags:
 [^Greg-Bear-1]: [Greg Bear: News](https://www.gregbear.com/news.php#420) on [[Greg Bear]]'s [official website](https://www.gregbear.com) ([backup link](https://web.archive.org/web/20221120162401/https://www.gregbear.com/news.php#420))
 [^James-Marsters-2]: *[[This Week! in Star Wars]]* [The Child Gets Even Cuter, Luke and Darth Vader Duel in LEGO, and More!](https://www.youtube.com/watch?v=DgWbImzjUKU) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200820190713/https://www.youtube.com/watch?v=DgWbImzjUKU))
 [^Amy-Adams-3]: [Amy Adams](https://www.britannica.com/biography/Amy-Adams) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica) ([backup link](https://web.archive.org/web/20260312152713/https://www.britannica.com/biography/Amy-Adams))
+[^LSW15-4]: [LEGO Star Wars Magazin 15](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-15) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-15))
 
 ## External links
 

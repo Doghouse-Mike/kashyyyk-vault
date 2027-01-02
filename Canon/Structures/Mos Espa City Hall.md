@@ -3,8 +3,8 @@ title: "Mos Espa City Hall"
 aliases:
   - "Mos Espa city hall"
 source: "https://starwars.fandom.com/wiki/Mos_Espa_City_Hall"
-revision: 15454452
-archived: 2026-12-02
+revision: 15917770
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Mos Espa locations]]"

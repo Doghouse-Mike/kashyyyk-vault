@@ -1,8 +1,8 @@
 ---
 title: "Stifling"
 source: "https://starwars.fandom.com/wiki/Stifling"
-revision: 15557324
-archived: 2026-12-03
+revision: 15919022
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - In-universe articles]]"
@@ -49,5 +49,5 @@ The Stifling was first mentioned in the [[Chapter 16 - The Rescue|finale]] of *[
 In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Stifling)
-- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%90%E1%83%AE%E1%83%A8%E1%83%9D%E1%83%91%E1%83%90)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%A2%E1%83%98%E1%83%A4%E1%83%9A%E1%83%98%E1%83%9C%E1%83%92%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%95%E3%83%AA%E3%83%B3%E3%82%B0)

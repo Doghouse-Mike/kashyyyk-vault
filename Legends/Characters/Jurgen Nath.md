@@ -1,8 +1,8 @@
 ---
 title: "Jurgen Nath"
 source: "https://starwars.fandom.com/wiki/Jurgen_Nath"
-revision: 15773530
-archived: 2026-12-02
+revision: 15919933
+archived: 2027-01-02
 categories:
   - "[[Category - Criminals]]"
   - "[[Category - Humans]]"

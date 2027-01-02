@@ -6,8 +6,8 @@ aliases:
   - "Menari"
   - "The Manarai"
 source: "https://starwars.fandom.com/wiki/Manarai"
-revision: 15777830
-archived: 2026-12-02
+revision: 15914690
+archived: 2027-01-02
 categories:
   - "[[Category - Coruscant dining establishments]]"
   - "[[Category - Legends articles]]"
@@ -61,7 +61,7 @@ Sometime during the reign of the [[Galactic Empire - Legends|Galactic Empire]],[
 
 Xizor was visiting the restaurant three to four times per month, enjoying [[Moonglow]] at his specific table (anyone eating at, or who had reservations at that table at the times that he visited were forced to automatically give it up).[^soten-5]
 
-One of its clients was [[Wendell Wright-Sims|Wendell\_Wright-Sims]].[^SES-2]
+One of its clients was [[Wendell Wright-Sims]].[^SES-2]
 
 In [[3 ABY - Legends|3.5 ABY]],[^Date-1] Prince Xizor secretly arranged to have the meddlesome [[Imperial Advisor - Legends|Imperial Advisor]] [[Fendrilon Koozar]] [[Death - Legends|killed]] at the Manarai, and Va'ran added a dose of [[Thetametabuterin|thetametabuterin]] to his [[Wroonian flycatcher filet]]. This recipe later produced an uncontrollable fit in Koozar, who died soon after.[^meal-4]
 

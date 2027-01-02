@@ -3,8 +3,8 @@ title: "Jason Fry"
 aliases:
   - "Jason C. Fry"
 source: "https://starwars.fandom.com/wiki/Jason_Fry"
-revision: 15750517
-archived: 2026-12-02
+revision: 15919663
+archived: 2027-01-02
 categories:
   - "[[Category - Non-fiction authors]]"
   - "[[Category - Novel authors]]"
@@ -90,7 +90,7 @@ In [[2017]], Fry was tapped to write the [[Star Wars - The Last Jedi - Expanded 
 | 2018 | *[[Solo - A Star Wars Story - Tales from Vandor\|Solo: A Star Wars Story: Tales from Vandor]]* | Replica journal | Author[^Tales-from-Vandor-49] | Canon |  |
 | [[2019]] | *[[Star Wars - The Galactic Explorer's Guide\|Star Wars: The Galactic Explorer's Guide]]* | Reference book | Author[^Galactic-Explorer-s-Guide-50] | Canon |  |
 | [[2020]] | "[[Sharing the Same Face]]" | Short story, [[The Clone Wars - Stories of Light and Dark (audiobook)\|audiobook]] | Author[^Same-Face-51] | Canon | Published in *[[The Clone Wars - Stories of Light and Dark\|The Clone Wars: Stories of Light and Dark]]*[^Same-Face-51] |
-| 2020 | *[[Star Wars - Complete Vehicles, New Edition\|Star Wars Complete Vehicles, New Edition]]* | Reference book | Author[^Complete-Vehicles-New-52] | Canon | Co-written with [[Pablo Hidalgo]][^Complete-Vehicles-New-52] |
+| 2020 | *[[Star Wars - Complete Vehicles, New Edition\|Star Wars: Complete Vehicles, New Edition]]* | Reference book | Author[^Complete-Vehicles-New-52] | Canon | Co-written with [[Pablo Hidalgo]][^Complete-Vehicles-New-52] |
 | 2020 | "[[Rendezvous Point (short story)\|Rendezvous Point]]" | Short story | Author[^Rendezvous-Point-53] | Canon | Published in *[[From a Certain Point of View - The Empire Strikes Back\|From a Certain Point of View: The Empire Strikes Back]]*[^Rendezvous-Point-53] |
 | [[2021]] | *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!\|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]* | Reference book | Author[^Join-the-Battle--54] | Canon |  |
 | 2021 | *[[Star Wars - Battles that Changed the Galaxy\|Star Wars: Battles that Changed the Galaxy]]* | Reference book | Author[^Changed-the-Galaxy-55] | Canon | Co-written with [[Cole Horton]], [[Chris Kempshall]], and [[Amy Ratcliffe]][^Changed-the-Galaxy-55] |
@@ -252,7 +252,7 @@ Jason and [[Daniel Wallace]] in *[[The Essential Atlas]]*
 [^Tales-from-Vandor-49]: *[[Solo - A Star Wars Story - Tales from Vandor|Solo: A Star Wars Story: Tales from Vandor]]*
 [^Galactic-Explorer-s-Guide-50]: *[[Star Wars - The Galactic Explorer's Guide|Star Wars: The Galactic Explorer's Guide]]*
 [^Same-Face-51]: "[[Sharing the Same Face]]"
-[^Complete-Vehicles-New-52]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars Complete Vehicles, New Edition]]*
+[^Complete-Vehicles-New-52]: *[[Star Wars - Complete Vehicles, New Edition|Star Wars: Complete Vehicles, New Edition]]*
 [^Rendezvous-Point-53]: "[[Rendezvous Point (short story)|Rendezvous Point]]"
 [^Join-the-Battle--54]: *[[Star Wars - The Clone Wars - Character Encyclopedia - Join the Battle!|Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!]]*
 [^Changed-the-Galaxy-55]: *[[Star Wars - Battles that Changed the Galaxy|Star Wars: Battles that Changed the Galaxy]]*
@@ -277,6 +277,7 @@ In other languages
 
 - [Deutsch](https://www.jedipedia.net/wiki/Jason_Fry)
 - [español](https://starwars.fandom.com/es/wiki/Jason_Fry)
+- [français](https://starwars.fandom.com/fr/wiki/Jason_Fry)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%AF%E1%83%94%E1%83%98%E1%83%A1%E1%83%9D%E1%83%9C_%E1%83%A4%E1%83%A0%E1%83%90%E1%83%98)
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%82%BD%E3%83%B3%E3%83%BB%E3%83%95%E3%83%A9%E3%82%A4)
 - [polski](https://www.ossus.pl/biblioteka/Jason_Fry)

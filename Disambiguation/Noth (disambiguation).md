@@ -1,19 +1,24 @@
 ---
 title: "Noth (disambiguation)"
 source: "https://starwars.fandom.com/wiki/Noth_(disambiguation)"
-revision: 7514309
-archived: 2026-12-02
+revision: 15920004
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
   - fandom/starwars
 ---
-**Noth** can refer to:
+**Noth** can refer to one of the following:
 
-- [[Donloor Noth]]; Oorn's father
-- [[Oorn Noth]]; a [[Zabrak - Legends|Zabrak]] racer
-- [[Turos Noth]]; a city on the planet [[Teyr - Legends|Teyr]]
-- [[Noth]]; a [[Near-Human]] from [[Alvorine]]
+- **[[Noth]]**, a [[Near-Human]]
+- **[[Noth Armin]]**, a [[Human - Legends|Human]] [[Jedi Knight - Legends|Jedi Knight]]
+- **[[Donloor Noth]]**, a [[Zabrak - Legends|Zabrak]] [[Noble - Legends|noble]]
+- **[[Oorn Noth]]**, a Zabrak noble
+- **[[Turos Noth]]**, a [[City - Legends|city]] on the [[Planet - Legends|planet]] [[Teyr - Legends|Teyr]]
+
+## See also
+
+- **[[Nath (disambiguation)]]**
 
 ---
 

@@ -3,8 +3,8 @@ title: "Star Wars - Das offizielle Magazin 82"
 aliases:
   - "Star Wars - The Official Magazine 82"
 source: "https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_82"
-revision: 15890120
-archived: 2026-12-21
+revision: 15914585
+archived: 2027-01-02
 categories:
   - "[[Category - 2016 releases]]"
   - "[[Category - Canon media]]"
@@ -40,7 +40,6 @@ Forty years of droid power with C-3PO Anthony Daniels breathes new life into the
 - [[Database]]
 - "[[Bait]]" (from *Star Wars Insider* 162)
 - "[[Star Wars Style Part 4 - Return of the Jedi|*Star Wars* Style Part 4: *Return of the Jedi*]]" (from [[Star Wars Insider 156|*Star Wars Insider* 156]])
-
 - "The Force in Death Valley"
 - "[[Rebel Bluff]]"
 - "[[Boba Begins]]" (from [[Star Wars Insider 99|*Star Wars Insider* 99]])

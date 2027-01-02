@@ -5,8 +5,8 @@ aliases:
   - "Pegasus Tri-Wing"
   - "Tri-wing"
 source: "https://starwars.fandom.com/wiki/Tri-Wing_S-91x_Pegasus_Starfighter"
-revision: 15834708
-archived: 2026-12-03
+revision: 15920099
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Incom Corporation products]]"
@@ -46,7 +46,6 @@ tags:
 > | Passengers | 2[^Porsche-Introduction-2] |
 > | Other systems | • [[Lamp\|Headlights]][^Porsche-Introduction-2]<br>• Landing gear[^Porsche-Introduction-2] |
 > | **Usage** | |
-> | Year introduced | During or prior to [[9 BBY]] |
 > | Affiliation | • [[New Republic]][^Designer-Alliance-Video-1]<br>• [[Resistance]][^Note-3] |
 
 > "*Ooh. A Tri-wing. That's a new one.*"
@@ -94,7 +93,7 @@ The Tri-Wing S-91 Pegasus Starfighter was active during the [[Imperial Era]],[^P
 
 Concept art of the spacecraft.
 
-The Tri-Wing S-91x Pegasus Starfighter was a collaboration between the car maker [Porsche](https://en.wikipedia.org/wiki/Porsche) and [[Lucasfilm]], who teamed up specifically to create this starship as part of the marketing and promotion for [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]. Its design was revealed in a video published by the car maker, and was stated to appear in future *Star Wars* media.
+The Tri-Wing S-91x Pegasus Starfighter was a collaboration between the car maker [Porsche](https://en.wikipedia.org/wiki/Porsche) and [[Lucasfilm]], who teamed up specifically to create this starship as part of the marketing and promotion for [[Star Wars - Episode IX The Rise of Skywalker|*Star Wars*: Episode IX *The Rise of Skywalker*]]. Its design was revealed in a video published by the car maker, and was stated to appear in future *Star Wars* media.[^Designer-Alliance-Video-1]
 
 The combined effort was marketed as The Designer Alliance, as the team consisted of seven members from Porsche and Lucasfilm, with the team being led by Lucasfilm Vice President Executive Creative Director [[Doug Chiang]] and Porsche Vice President Style [Michael Mauer](https://en.wikipedia.org/wiki/Michael_Mauer). Team members included Lucasfilm's [[Amy Beth Christenson]],[^Designer-Alliance-Video-1] [[Ryan Church]] along with Porsche's Salar Vakili, Doeke de Walle, Emiel Burki, Fabian Schmoelz,[^Designer-Alliance-Site-9] Tobias Benedini,[^Designer-Alliance-Video-1] and Sophie Tillema,[^Designer-Alliance-Site-9] and the alliance first met at Porsche headquarters in [Weissach](https://en.wikipedia.org/wiki/Weissach), [Germany](https://en.wikipedia.org/wiki/Germany). Later meetings included meetings in the [Porsche Museum](https://en.wikipedia.org/wiki/Porsche_Museum,_Stuttgart) in [Stuttgart](https://en.wikipedia.org/wiki/Stuttgart) and in [[Skywalker Ranch]] in [San Francisco](https://en.wikipedia.org/wiki/San_Francisco) [California](https://en.wikipedia.org/wiki/California), with the design phase of the project lasting six weeks.[^Designer-Alliance-Video-1]
 
@@ -151,7 +150,7 @@ On [[December 13]], [[2019]], the ship was revealed citing its inspirations as b
 - *[[Star Wars - Fascinating Facts|Star Wars: Fascinating Facts]]*
 - [Part I Episode Guide | Obi-Wan Kenobi](https://www.starwars.com/series/obi-wan-kenobi/part-i-guide) on [[StarWars.com]] ([backup link](https://web.archive.org/web/20220805050821/https://www.starwars.com/series/obi-wan-kenobi/part-i-guide))
 - *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
-- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Pegasus Tri-Wing](https://starwarsunlimited.com/cards?cid=5027901038)  ([backup link](https://megalodon.jp/2026-1118-1905-17/https://starwarsunlimited.com:443/cards?cid=5027901038))
+- [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Pegasus Tri-Wing](https://starwarsunlimited.com/cards?cid=5027901038)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1905-17/https://starwarsunlimited.com:443/cards?cid=5027901038))
 
 ## Notes and references
 
@@ -159,7 +158,7 @@ On [[December 13]], [[2019]], the ship was revealed citing its inspirations as b
 [^Porsche-Introduction-2]: [Introducing the Tri-Wing S-91x Pegasus Starfighter](https://www.porsche.com/usa/aboutporsche/e-performance/magazine/e-performance-star-wars-2) on [www.porsche.com](https://www.porsche.com) ([backup link](https://web.archive.org/web/20200318193733/https://www.porsche.com/usa/aboutporsche/e-performance/magazine/e-performance-star-wars-2))
 [^Note-3]: Official images from  [Introducing the Tri-Wing S-91x Pegasus Starfighter](https://www.porsche.com/usa/aboutporsche/e-performance/magazine/e-performance-star-wars-2) on [www.porsche.com](https://www.porsche.com) ([backup link](https://web.archive.org/web/20200318193733/https://www.porsche.com/usa/aboutporsche/e-performance/magazine/e-performance-star-wars-2)) of the Tri-Wing S-91x Pegasus [[Starfighter]] include a [[Resistance pilot]] due to the uniform and [[Rebel Alliance starbird|Resistance starbird]]. Since the starfighter is a "New Republic Light Assault Starship," it cannot have been part of the [[Alliance to Restore the Republic]], since according to *[[Aftermath - Empire's End|Aftermath: Empire's End]]*, the Alliance transitioned into the [[New Republic]].
 [^Part-I-4]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* — "[[Part I]]"
-[^SWU-5]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Pegasus Tri-Wing](https://starwarsunlimited.com/cards?cid=5027901038)  ([backup link](https://megalodon.jp/2026-1118-1905-17/https://starwarsunlimited.com:443/cards?cid=5027901038))
+[^SWU-5]: [[Star Wars - Unlimited|*Star Wars*: Unlimited]] — *[[Ashes of the Empire]]* Card: [Pegasus Tri-Wing](https://starwarsunlimited.com/cards?cid=5027901038)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1905-17/https://starwarsunlimited.com:443/cards?cid=5027901038))
 [^Kenobi-Timeline-6]: *[[Star Wars - Obi-Wan Kenobi|Star Wars: Obi-Wan Kenobi]]* establishes that it's set ten [[Standard year|years]] after the events of [[Star Wars - Episode III Revenge of the Sith|*Star Wars*: Episode III *Revenge of the Sith*]], which *[[Star Wars - Galactic Atlas|Star Wars: Galactic Atlas]]* dates to [[19 BBY]]. Therefore, the events of *Obi-Wan Kenobi*, must be set in [[9 BBY]].
 [^2024-Encyclopedia-7]: *[[Star Wars Encyclopedia - The Comprehensive Guide to the Star Wars Galaxy|Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy]]*
 [^Porsche-8]: [Porsche and Lucasfilm jointly design a fantasy starship](https://newsroom.porsche.com/en/2019/company/porsche-lucasfilm-star-wars-fantasy-starship-18990.html) on [newsroom.porsche.com](https://newsroom.porsche.com) ([backup link](https://web.archive.org/web/20200316165719/https://newsroom.porsche.com/en/2019/company/porsche-lucasfilm-star-wars-fantasy-starship-18990.html))

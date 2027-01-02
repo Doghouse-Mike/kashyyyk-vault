@@ -4,8 +4,8 @@ aliases:
   - "Dulok/Legends"
   - "Duloks"
 source: "https://starwars.fandom.com/wiki/Dulok/Legends"
-revision: 15799471
-archived: 2026-12-02
+revision: 15919240
+archived: 2027-01-02
 categories:
   - "[[Category - Enslaved sentient species]]"
   - "[[Category - Legends articles]]"
@@ -506,4 +506,4 @@ In other languages
 - [Nederlands](https://starwars.fandom.com/nl/wiki/Dulok)
 
 - Related categories:
-- Duloks
+- [[Category - Duloks|Duloks]]

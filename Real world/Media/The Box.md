@@ -1,8 +1,8 @@
 ---
 title: "The Box"
 source: "https://starwars.fandom.com/wiki/The_Box"
-revision: 15497446
-archived: 2026-12-03
+revision: 15915336
+archived: 2027-01-02
 categories:
   - "[[Category - 2012 releases]]"
   - "[[Category - Canon media]]"
@@ -57,7 +57,7 @@ tags:
 > ―Moralo Eval
 >
 
-The trio consisting of the [[Rako Hardeen|disguised]] Obi-Wan, Moralo Eval, and Cad Bane arrives at [[Castle Serenno]] on [[Serenno]], where the [[Dooku|Count]] himself welcomes them, although the latter chastises Eval for his delay. From the Count, Obi-Wan and Bane learn that a contest is about to take place, and the two of them are invited to participate. The participants already on site include some of the galaxy's most successful—and notorious—bounty hunters: Next to Bane and Obi-Wan's disguise template, are [[Embo]], [[Derrown]], [[Twazzi]], [[Sixtat]], [[Jakoli]], [[Mantu]], [[Kiera Swan]], [[Sinrich]], and [[Onca]] (whose [[Bulduga|brother]] was just moments before murdered by Bane for his hat). Unarmed, all of them are to face a life-and-death challenge in the Box, a huge floating structure designed by Eval and filled with deathtraps; and only the first five survivors will be chosen for the task Dooku has in store for them, in return for a handsome reward. Meanwhile, in the [[Imperial Palace|Jedi Temple]] on Coruscant, [[Anakin Skywalker]]'s suspicions about Obi-Wan are in the meantime confirmed by none other than Master [[Yoda]] himself, who apologizes for the deception but also makes it clear that due to Anakin's temper it would become too dangerous for Obi-Wan to involve himself in the mission.
+The trio consisting of the [[Rako Hardeen|disguised]] [[Obi-Wan Kenobi]], [[Moralo Eval]], and [[Cad Bane]] arrives at [[Castle Serenno]] on [[Serenno]], where [[Count]] [[Dooku]] himself welcomes them, although the latter chastises Eval for his delay. From the Count, Obi-Wan and Bane learn that a contest is about to take place, and the two of them are invited to participate. The participants already on site include some of the galaxy's most successful—and notorious—bounty hunters: Next to Bane and Obi-Wan's disguise template, are [[Embo]], [[Derrown]], [[Twazzi]], [[Sixtat]], [[Jakoli]], [[Mantu]], [[Kiera Swan]], [[Sinrich]], and [[Onca]] (whose [[Bulduga|brother]] was just moments before murdered by Bane for his hat). Unarmed, all of them are to face a life-and-death challenge in the Box, a huge floating structure designed by Eval and filled with deathtraps; and only the first five survivors will be chosen for the task Dooku has in store for them, in return for a handsome reward. Meanwhile, in the [[Imperial Palace|Jedi Temple]] on Coruscant, [[Anakin Skywalker]]'s suspicions about Obi-Wan are in the meantime confirmed by none other than Master [[Yoda]] himself, who apologizes for the deception but also makes it clear that due to Anakin's temper it would become too dangerous for Obi-Wan to involve himself in the mission.
 
 ![The contestants of The Box|300](https://static.wikia.nocookie.net/starwars/images/8/87/RoguesGallery-SWI132.jpg/revision/latest/scale-to-width-down/800)
 

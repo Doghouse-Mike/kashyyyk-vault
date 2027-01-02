@@ -8,8 +8,8 @@ aliases:
   - "Smuggler's Moon"
   - "Smugglers' Moon"
 source: "https://starwars.fandom.com/wiki/Nar_Shaddaa"
-revision: 15912739
-archived: 2026-12-29
+revision: 15920045
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Ecumenopolises]]"

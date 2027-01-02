@@ -3,14 +3,21 @@ title: "Wenn (disambiguation)"
 aliases:
   - "Wenn"
 source: "https://starwars.fandom.com/wiki/Wenn_(disambiguation)"
-revision: 13801286
-archived: 2026-12-03
+revision: 15919946
+archived: 2027-01-02
 categories:
   - "[[Category - Disambiguation pages]]"
 tags:
   - fandom/starwars
 ---
-**Wenn** could refer to either [[Cala Wenn|Cala]] or [[Morr Wenn]], two servants of [[Adar Tallon - Legends|Adar Tallon]].
+**Wenn** can refer to one of the following:
+
+- **[[Cala Wenn]]**, a servant to [[Adar Tallon - Legends|Adar Tallon]]
+- **[[Morr Wenn]]**, a servant to Adar Tallon
+
+## See also
+
+- **[[Wennen (disambiguation)]]**
 
 ---
 

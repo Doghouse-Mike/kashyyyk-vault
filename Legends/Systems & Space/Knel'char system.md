@@ -3,8 +3,8 @@ title: "Knel'char system"
 aliases:
   - "Darkknell system/Legends"
 source: "https://starwars.fandom.com/wiki/Knel'char_system"
-revision: 15774873
-archived: 2026-12-02
+revision: 15919458
+archived: 2027-01-02
 categories:
   - "[[Category - Confederacy of Independent Systems star systems]]"
   - "[[Category - Grumani sector locations]]"
@@ -69,8 +69,8 @@ The **Knel'char system**,[^EAOC-1] also known as the **Darkknell system**,[^TEA-
 ## Sources
 
 - *[[The Essential Atlas]]*
-- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) (First identified as Knel'char system)
-- [[The Knight Errant Gazetteer|Essential Atlas Extra: The Knight Errant Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter))
+- [[The Knight Errant Gazetteer|*Essential Atlas* Extra: The *Knight Errant* Gazetteer]] on [[StarWars.com]] ([article](https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) ([backup link](https://web.archive.org/web/20200424153042/https://www.starwars.com/news/essential-atlas-extra-the-knight-errant-gazetter)) (as Knel'char system)
+- [[Star Wars - The Essential Atlas Online Companion|*Star Wars: The Essential Atlas* Online Companion]] on [[StarWars.com]] ([article](https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion)) ([backup link](https://web.archive.org/web/20170807125129/https://www.starwars.com/news/star-wars-the-essential-atlas-online-companion))
 
 ## Notes and references
 

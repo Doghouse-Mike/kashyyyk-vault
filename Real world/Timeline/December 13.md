@@ -3,8 +3,8 @@ title: "December 13"
 aliases:
   - "Dec 13"
 source: "https://starwars.fandom.com/wiki/December_13"
-revision: 15290027
-archived: 2026-12-02
+revision: 15918885
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -33,6 +33,7 @@ tags:
 - [[2022]] – *[[Star Wars - War of the Bounty Hunters Omnibus|Star Wars: War of the Bounty Hunters Omnibus]]* published.
 - 2022 – *[[Star Wars - Obi-Wan — A Jedi's Purpose|Star Wars: Obi-Wan — A Jedi's Purpose]]* published.
 - 2022 – *[[Star Wars Legends Epic Collection - The Rebellion Vol. 5|Star Wars Legends Epic Collection: The Rebellion Vol. 5]]* published.
+- 2022 – [[Star Wars - Das offizielle Magazin 108|*Star Wars - Das offizielle Magazin* 108]] published.[^DOM108-1]
 - [[2023]] – [[Bounty Hunters 41|*Bounty Hunters* 41]] published.
 - 2023 – [[Hyperspace Stories 12|*Hyperspace Stories* 12]] published.
 - 2023 – [[The High Republic – Shadows of Starlight 3|*The High Republic – Shadows of Starlight* 3]] published.
@@ -46,3 +47,5 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/13_de_diciembre)
 - [日本語](https://starwars.fandom.com/ja/wiki/12%E6%9C%8813%E6%97%A5)
 - [suomi](https://www.jedipedia.fi/wiki/13._joulukuuta)
+
+[^DOM108-1]: ![Panini-Template|50](https://static.wikia.nocookie.net/starwars/images/4/46/Panini-Template.svg/revision/latest) [Star Wars - Das offizielle Magazin 108](https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-108-ydoswm00422) on [[Panini]]'s [official German website](https://paninishop.de) ([backup link](https://web.archive.org/web/20230204025635/https://www.paninishop.de/star-wars-tv-und-film-science-fiction-magazine/star-wars-das-offizielle-magazin-108-ydoswm00422))

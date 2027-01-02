@@ -3,8 +3,8 @@ title: "T-85 X-wing starfighter"
 aliases:
   - "T-85 X-wing"
 source: "https://starwars.fandom.com/wiki/T-85_X-wing_starfighter"
-revision: 15820273
-archived: 2026-12-03
+revision: 15917725
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Incom-FreiTek products]]"

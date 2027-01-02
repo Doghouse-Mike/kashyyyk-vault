@@ -5,8 +5,8 @@ aliases:
   - "Sun Rit"
   - "Sun fac"
 source: "https://starwars.fandom.com/wiki/Sun_Fac/Legends"
-revision: 15797200
-archived: 2026-12-03
+revision: 15915273
+archived: 2027-01-02
 categories:
   - "[[Category - Clerical workers and assistants]]"
   - "[[Category - Geonosians]]"
@@ -91,6 +91,7 @@ In cut and/or alternate *Attack of the Clones* scenes, Sun Fac was voiced by [[C
 
 - *[[Star Wars - Attack of the Clones - The Visual Dictionary|Star Wars: Attack of the Clones: The Visual Dictionary]]*
 - [Splitting the Galaxy](https://web.archive.org/web/20030402030551/https://www.starwars.com/databank/news/2002/05/news20020524.html) on [[StarWars.com]]  ([original site](https://www.starwars.com/databank/news/2002/05/news20020524.html) is defunct) (Picture only)
+- [[Star Wars - Characters, Creatures and Droids|*Star Wars*: Characters, Creatures and Droids]]
 - *[[Geonosis and the Outer Rim Worlds]]*
 - [[The Official Star Wars Fact File 133|*The Official Star Wars Fact File* 133]] FAC 1-2: Sun Fac
 - *[[The New Essential Chronology]]*

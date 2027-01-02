@@ -5,8 +5,8 @@ aliases:
   - "Mandalorian Alphabet"
   - "Mandalorian alphabet"
 source: "https://starwars.fandom.com/wiki/Mandalorian_(writing_system)/Legends"
-revision: 15875723
-archived: 2026-12-02
+revision: 15917747
+archived: 2027-01-02
 categories:
   - "[[Category - Alphabets]]"
   - "[[Category - Legends articles]]"
@@ -107,7 +107,7 @@ THEMSELVES IN [CHAINS](https://en.wikipedia.org/wiki/Catenation) OF GREAT SENGTH
 8 Supposed to read "then"\
 9 Supposed to read "strength"
 
-Another monitor showing a readout of the analysis of the [[Ardees Beverage]] read "[[Slabin - Legends|SLABIN]] [COMPOUND](https://en.wikipedia.org/wiki/Chemical_compound)" and "SLBIN" *\[sic\]* followed by a set of nonsensical data. The menu on the screen listed alternatives for "[[Poison - Legends|POISONS]]," "SEDATIVES," "[[Stimulant - Legends|STIMULANTS]]," "[BARBITUATES](https://en.wikipedia.org/wiki/Barbiturate)" *\[sic\]*, "HALUCINOGENS" *\[sic\]* and "BILLING."[^Corruption-5]
+Another monitor showing a readout of the analysis of the [[Ardees Beverage]] read "[[Slabin - Legends|SLABIN]] [COMPOUND](https://en.wikipedia.org/wiki/Chemical_compound)" and "SLBIN" *\[sic\]* followed by a set of nonsensical data. The menu on the screen listed alternatives for "[[Poison - Legends|POISONS]]," "[[Category - Sedatives|SEDATIVES]]," "[[Stimulant - Legends|STIMULANTS]]," "[BARBITUATES](https://en.wikipedia.org/wiki/Barbiturate)" *\[sic\]*, "[[Category - Hallucinogens|HALUCINOGENS]]" *\[sic\]* and "BILLING."[^Corruption-5]
 
 A third readout said:[^Corruption-5]
 

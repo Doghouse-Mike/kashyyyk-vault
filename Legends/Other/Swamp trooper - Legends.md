@@ -3,8 +3,8 @@ title: "Swamp trooper/Legends"
 aliases:
   - "Swamp trooper/Legends"
 source: "https://starwars.fandom.com/wiki/Swamp_trooper/Legends"
-revision: 15560503
-archived: 2026-12-03
+revision: 15915651
+archived: 2027-01-02
 categories:
   - "[[Category - Imperial Army troopers variants]]"
   - "[[Category - Legends articles]]"

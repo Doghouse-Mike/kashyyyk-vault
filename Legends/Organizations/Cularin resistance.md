@@ -1,8 +1,8 @@
 ---
 title: "Cularin resistance"
 source: "https://starwars.fandom.com/wiki/Cularin_resistance"
-revision: 15890659
-archived: 2026-12-21
+revision: 15915584
+archived: 2027-01-02
 categories:
   - "[[Category - Legends articles]]"
   - "[[Category - Resistance groups]]"
@@ -16,15 +16,15 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Founder(s) | [[Gerta Haman]][^TRW-1] |
-> | Location(s) | [[Cularin - Legends\|Cularin]] |
+> | Location(s) | [[Cularin - Legends\|Cularin]][^TRW-1] |
 > | **Historical information** | |
-> | Date founded | [[31 BBY - Legends\|31 BBY]] |
+> | Date founded | [[31 BBY - Legends\|31 BBY]][^Date-2] |
 
 The **Cularin resistance** was a group organized to resist the perceived threat of the [[Metatheran Cartel]] on [[Cularin - Legends|Cularin]].[^TRW-1]
 
 ## History
 
-When [[Velin Wir]] of the Metatheran Cartel announced the Cartel's plans to establish a trading and distribution center on Cularin, only to reveal shortly thereafter that such a [[Metatheran Cartel jungle base|center]] had already been built,[^ACP-2] it raised concerns among many Cularin citizens. Political activist [[Gerta Haman]] was concerned enough to gather a resistance to find proof of the Cartel's wrong-doing, and if necessary, fight to prevent the Cartel becoming too powerful and plundering the planet's resources.[^TRW-1]
+When [[Velin Wir]] of the Metatheran Cartel announced the Cartel's plans to establish a trading and distribution center on Cularin, only to reveal shortly thereafter that such a [[Metatheran Cartel jungle base|center]] had already been built,[^ACP-3] it raised concerns among many Cularin citizens. Political activist [[Gerta Haman]] was concerned enough to gather a resistance to find proof of the Cartel's wrong-doing, and if necessary, fight to prevent the Cartel becoming too powerful and plundering the planet's resources.[^TRW-1]
 
 Gerta Haman turned to a previous supporter of her efforts, [[Kris Wahl]], to be one of her financial backers, and she (or another friend of the [[Hiironi irstat]] acting on her behalf, perhaps [[Nim'Ri]] or [[Shayne Gerrare]]) approached Mother [[Dariana]] of the Hiironi for a suitable sanctuary to use as the resistance's base. Mother Dariana pointed her to the [[Cloud Mountain mines]].[^TRW-1]
 
@@ -68,4 +68,5 @@ The resistance's logo is the source of the name for the [[Eye of the Sun trilogy
 ## Notes and references
 
 [^TRW-1]: "[[Eye of the Sun - The Resistance Within|Eye of the Sun: The Resistance Within]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
-[^ACP-2]: "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)
+[^Date-2]: The events of the [[Living Force (roleplaying campaign)|*Living Force* roleplaying campaign]] are set one [[Standard year - Legends|year]] after the events of [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] according to the *[[Living Force Campaign Guide]]*. *[[The New Essential Chronology]]* dates [[Star Wars - Episode I The Phantom Menace|*Star Wars*: Episode I *The Phantom Menace*]] to the year [[32 BBY - Legends|32 BBY]], giving a date of [[31 BBY - Legends|31 BBY]].
+[^ACP-3]: "[[Eye of the Sun - A Cularin Presence|Eye of the Sun: A Cularin Presence]]" – [[Living Force (roleplaying campaign)|*Living Force*]] [campaign](https://web.archive.org/web/20100227075400/http://wizards.com/default.asp?x=starwars/swlfwelcome)

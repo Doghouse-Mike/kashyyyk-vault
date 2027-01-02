@@ -1,8 +1,8 @@
 ---
 title: "Composite-beam pinpoint laser turret"
 source: "https://starwars.fandom.com/wiki/Composite-beam_pinpoint_laser_turret"
-revision: 15826605
-archived: 2026-12-02
+revision: 15917908
+archived: 2027-01-02
 categories:
   - "[[Category - Canon articles]]"
   - "[[Category - Laser cannons]]"
@@ -31,6 +31,7 @@ The **composite-beam pinpoint laser turret** was a model of composite-beam [[Las
 - *[[Star Wars - Starfighter Missions|Star Wars: Starfighter Missions]]*
 - *[[Star Wars Battlefront II]]*
 - [[Star Wars - Episode II Attack of the Clones|*Star Wars*: Episode II *Attack of the Clones*]] (First appearance)
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
 - *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Legacy of Terror]]"
@@ -46,8 +47,7 @@ The **composite-beam pinpoint laser turret** was a model of composite-beam [[Las
 
 ## Sources
 
-
-   [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct) (First identified as composite-beam laser)
+- [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct) (First identified as composite-beam laser)
 - *[[Ultimate Star Wars]]* (First identified as composite-beam pinpoint laser turret)
 - *[[Star Wars - The Complete Visual Dictionary, New Edition|Star Wars: The Complete Visual Dictionary, New Edition]]*
 - *[[Ultimate Star Wars, New Edition]]*

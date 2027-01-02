@@ -1,8 +1,8 @@
 ---
 title: "Composite-beam laser"
 source: "https://starwars.fandom.com/wiki/Composite-beam_laser"
-revision: 15483879
-archived: 2026-12-02
+revision: 15917950
+archived: 2027-01-02
 categories:
   - "[[Category - Laser cannons]]"
   - "[[Category - Laser weaponry]]"
@@ -31,6 +31,11 @@ In some battles, beam cannon turrets were constructed by [[Engineer - Legends|en
 - ![CloneWarsLogoMini|52](https://static.wikia.nocookie.net/starwars/images/9/90/CloneWarsLogoMini.jpg/revision/latest/scale-to-width-down/800)
 
    *[[Star Wars - Clone Wars|Star Wars: Clone Wars]]* — "[[Chapter 5 (Star Wars - Clone Wars)|Chapter 5]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Supply Lines]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Landing at Point Rain]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Weapons Factory]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Legacy of Terror]]"
+- *[[Star Wars - The Clone Wars|Star Wars: The Clone Wars]]* — "[[Brain Invaders]]"
 - *[[Republic Commando - Triple Zero|Republic Commando: Triple Zero]]*
 - [[Star Wars - Episode IV A New Hope|*Star Wars*: Episode IV *A New Hope*]] (First appearance)
 - [[Star Wars - Episode VI Return of the Jedi|*Star Wars*: Episode VI *Return of the Jedi*]]
@@ -43,5 +48,4 @@ In some battles, beam cannon turrets were constructed by [[Engineer - Legends|en
 - [[Star Wars - Bounty Hunter - Prima's Official Strategy Guide|*Star Wars: Bounty Hunter*: Prima's Official Strategy Guide]]
 - *[[The New Essential Guide to Weapons and Technology]]*
 - *[[Star Wars Galaxies Trading Card Game]]* — *[[Squadrons Over Corellia]]* Card: [Heavy Particle Beam Cannon](https://swg.fandom.com/wiki/Special:Redirect/file/Heavy_Particle_Beam_Cannon_(card%29.JPG)  ([backup link](https://web.archive.org/web/20230509000000/https://swg.fandom.com/wiki/Special:Redirect/file/Heavy_Particle_Beam_Cannon_(card%29.JPG))
-
-   [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)
+- [Republic attack gunship](https://web.archive.org/web/20140104002810/http://starwars.com/explore/encyclopedia/technology/republicgunship) in the [[Encyclopedia (StarWars.com)|Encyclopedia]]  ([original site](http://starwars.com/explore/encyclopedia/technology/republicgunship) is defunct)

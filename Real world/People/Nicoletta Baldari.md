@@ -1,8 +1,8 @@
 ---
 title: "Nicoletta Baldari"
 source: "https://starwars.fandom.com/wiki/Nicoletta_Baldari"
-revision: 15877938
-archived: 2026-12-02
+revision: 15914567
+archived: 2027-01-02
 categories:
   - "[[Category - Comic book colorists]]"
   - "[[Category - Comic book cover artists]]"
@@ -33,3 +33,7 @@ tags:
    "[[Tales from Wild Space - The Heist|Tales from Wild Space: The Heist]]" — [[Star Wars Adventures (2017) 21|*Star Wars Adventures* (2017) 21]]
 - [[Star Wars Adventures - Return to Vader's Castle 4|*Star Wars Adventures: Return to Vader's Castle* 4]]
 - *[[Star Wars Adventures - Shadow of Vader's Castle|Star Wars Adventures: Shadow of Vader's Castle]]*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Nicoletta_Baldari)

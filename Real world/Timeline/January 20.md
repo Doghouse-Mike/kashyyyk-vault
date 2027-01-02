@@ -3,8 +3,8 @@ title: "January 20"
 aliases:
   - "Jan 20"
 source: "https://starwars.fandom.com/wiki/January_20"
-revision: 15728060
-archived: 2026-12-02
+revision: 15915153
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -28,6 +28,7 @@ tags:
 - [[2021]] – [[Doctor Aphra (2020) 7|*Doctor Aphra* (2020) 7]] published.
 - [[2027]] – The [[Ahsoka Season 2|second season]] of *[[Star Wars - Ahsoka|Star Wars: Ahsoka]]* to premiere on [[Disney+]].
 - 2027 – [[Ahsoka — Escape from Thrawn 1|*Ahsoka — Escape from Thrawn* 1]] to be published.
+- 2027 – [[Star Wars - Marvel - Hope Assembles 1|*Star Wars/Marvel: Hope Assembles* 1]] to be published.
 
 ## Notes and references
 

@@ -4,8 +4,8 @@ aliases:
   - "Ossus Academy"
   - "Ossus Academy Main Hangar"
 source: "https://starwars.fandom.com/wiki/Jedi_Academy_(Ossus)"
-revision: 15400234
-archived: 2026-12-02
+revision: 15916132
+archived: 2027-01-02
 categories:
   - "[[Category - Jedi academies]]"
   - "[[Category - Jedi temples]]"
@@ -158,4 +158,4 @@ In other languages
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%A0%9C%EB%8B%A4%EC%9D%B4_%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8_(%EC%98%A4%EC%84%9C%EC%8A%A4%29)
 
 - Related categories:
-- Ossus Academy locations
+- [[Category - Ossus Academy locations|Ossus Academy locations]]

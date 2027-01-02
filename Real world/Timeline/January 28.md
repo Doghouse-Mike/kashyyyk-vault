@@ -3,8 +3,8 @@ title: "January 28"
 aliases:
   - "Jan 28"
 source: "https://starwars.fandom.com/wiki/January_28"
-revision: 15735114
-archived: 2026-12-02
+revision: 15915622
+archived: 2027-01-02
 categories:
   - "[[Category - Dates]]"
 kind: "Timeline"
@@ -31,6 +31,7 @@ tags:
 - [[2014]] – *[[Maul - Lockdown|Maul: Lockdown]]* published.
 - [[2015]] – [[Star Wars Rebels Magazine 1|*Star Wars Rebels* Magazine 1]] published in the United Kingdom.
 - [[2016]] – [[Paul Kantner]] dies.
+- [[2017]] – [[LEGO Star Wars 20|*LEGO Star Wars* 20]] published.[^LSW20-2]
 - [[2020]] – *[[Star Wars - The Original Trilogy — The Movie Adaptations|Star Wars: The Original Trilogy — The Movie Adaptations]]* published.
 - 2020 – *[[Star Wars Adventures Omnibus, Volume 1]]* published.
 - [[2025]] – *[[Star Wars - Jango Fett – Trail of Lost Hope|Star Wars: Jango Fett – Trail of Lost Hope]]* published.
@@ -39,6 +40,7 @@ tags:
 ## Notes and references
 
 [^Andrew-Jack-1]: *[[This Week! in Star Wars]]* [Star Wars: The Clone Wars, The Child, Star Wars Nite, and More | This Week! In Star Wars](https://www.youtube.com/watch?v=Li4auBiXm_0) on the official *[[Star Wars]]* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200501233426/https://www.youtube.com/watch?v=Li4auBiXm_0))
+[^LSW20-2]: [LEGO Star Wars Magazin 20](https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-20) on [Jedi-Bibliothek](https://jedi-bibliothek.de) ([backup link](https://web.archive.org/web/20240303173302/https://jedi-bibliothek.de/datenbank/ausgabe/lego-star-wars-magazin-20))
 
 ## External links
 
